@@ -1,0 +1,226 @@
+{
+  "accepted_shape_steps": 0,
+  "source": "67e083b24c9adac5d7a8df19f5c3af5668d363098b04c857caf7d3bb3aa47287",
+  "pilot_sha256": "2b91f5f2353639cd898c8323673262ce084bf575cc8117282c364cb2aea3ed3f",
+  "diagnostic_sha256": "21d791158161a531e34ec69b5bde48957b29ec06a05a19f46cef1f370253c285",
+  "proposal_code_sha256": "5fec85c77aef5d6e48a3f8213129836d2b39d3dd90bf6031c7a910852aa36674",
+  "deltas": {
+    "total_energy": 0.0,
+    "crystal_energy": 0.0,
+    "gauge_energy": 0.0,
+    "max_internal": 0.0,
+    "certified_Jinv": 0.0,
+    "native_residuals.label": 0.0,
+    "native_residuals.melted_label": 0.0,
+    "native_residuals.unit_melt": 0.0,
+    "native_residuals.order_projected": 0.0,
+    "native_residuals.order_kkt": 0.0,
+    "native_residuals.amplitude_raw": 0.0,
+    "native_residuals.phase_raw": 0.0,
+    "native_residuals.carrier_metric": 0.0,
+    "current.feed_current": 0.0,
+    "current.bulk_current": 0.0,
+    "current.weak_disk_current": 0.0,
+    "current.incident_slice_current": 0.0,
+    "current.receiving_slice_current": 0.0,
+    "current.positive_slice_current": 0.0,
+    "current.port_error": 0.0,
+    "current.disk_minus_feed_current": 0.0,
+    "current.dense_total_subsonic_share": 0.0,
+    "current.total_axial_stress": 0.0,
+    "force.0": 0.0,
+    "force.1": 0.0,
+    "force.2": 0.0,
+    "force.3": 0.0,
+    "force.4": 0.0,
+    "force.5": 0.0
+  },
+  "identical_arrays": true,
+  "certificate": {
+    "physical_global_lower": 1.2839414828915002e-05,
+    "cell": [
+      25,
+      10,
+      11
+    ],
+    "cell_count": 28080,
+    "chart_global_lower": 2.2199990527579784e-05,
+    "limiting_chart_lower": 2.2199990527579784e-05,
+    "limiting_radial_metric_lower": 0.5802349799201375,
+    "limiting_sine_ratio_lower": 0.9967552562492528,
+    "global_xi_r_over_x_lower": 0.9386663015293323,
+    "global_sine_ratio_lower": 0.9967552562492528,
+    "angular_rule": "concavity",
+    "collar_patch_determinant_lower": 0.4892248970224547,
+    "collar_S_lower": 3.9998642234235255,
+    "physical_profile_bounds": [
+      3.1648417389141574,
+      4.000000169754222
+    ],
+    "reference_core_profile_lower": 3.97520746439121,
+    "core_metric_lower": 1.164191071535153,
+    "collar_metric_lower": 0.5802349799201375,
+    "coverage": "Both one-sided weld limits; regular coordinate-axis limits by Q1 nodal inequalities.",
+    "interpretation": "Conservative physical inverse-determinant lower bound over the entire held body."
+  },
+  "H_trans": [
+    [
+      78.9312371551553,
+      1.5571469855404223,
+      12.381147614234367,
+      -5.353893836532591,
+      9.351471951796475,
+      -0.6582929288791173
+    ],
+    [
+      1.557145744779942,
+      9.326900862666188,
+      36.59593603038413,
+      -28.558310427138633,
+      13.749669572012401,
+      0.07337697863651904
+    ],
+    [
+      12.38114650489841,
+      36.59593603333511,
+      169.83053376583288,
+      -132.45150885041744,
+      60.26881826016961,
+      0.33607931361034904
+    ],
+    [
+      -5.353894696259465,
+      -28.55831043058754,
+      -132.4515088505801,
+      114.50280038821313,
+      -37.0842279305611,
+      -0.16269690698567096
+    ],
+    [
+      9.351471415518509,
+      13.749669572835632,
+      60.26881826027563,
+      -37.084227930536116,
+      36.42768545645325,
+      0.3421808808579119
+    ],
+    [
+      -0.6582928939087747,
+      0.07337697854006299,
+      0.3360793134915693,
+      -0.1626969068831759,
+      0.3421808807502115,
+      8.875034487590632
+    ]
+  ],
+  "proposal": {
+    "eigenvalues": [
+      1.2633318617634408,
+      1.8079942121850319,
+      8.86073009874868,
+      21.86596718969611,
+      78.72436849424892,
+      305.3718002592692
+    ],
+    "regularized": [
+      1.2633318617634408,
+      1.8079942121850319,
+      8.86073009874868,
+      21.86596718969611,
+      78.72436849424892,
+      305.3718002592692
+    ],
+    "unconstrained": [
+      -0.013257980498770078,
+      -0.6570939960913847,
+      0.010799268772363157,
+      -0.11437735078484973,
+      0.13330277563221446,
+      -0.0033478419928398223
+    ],
+    "slope": -0.08993972904228688,
+    "direction": [
+      -0.0020176687928413575,
+      -0.1,
+      0.001643489186722269,
+      -0.017406543274661547,
+      0.020286713381212435,
+      -0.0005094920989620828
+    ]
+  },
+  "sectors": {
+    "amplitude": 0.17124458884676705,
+    "vortex_potential": 0.0420715521698742,
+    "phase": 2.264754125858219,
+    "order_gradient": 45835.47813488942,
+    "double_well": 46346.93531623331,
+    "vortex_side": -0.4074229136330655,
+    "exterior_crystal": 0.43314550371580535,
+    "order": 92182.41345112273,
+    "crystal_int": 0.3078920466175482,
+    "vortex_potential_and_side": -0.3653513614631913,
+    "total_closure": 0.0
+  },
+  "profile": {
+    "t": [
+      0.0,
+      0.15,
+      0.34,
+      0.5,
+      0.7,
+      0.85,
+      1.0
+    ],
+    "b": [
+      4.0,
+      3.9396513199212424,
+      3.8536572824890243,
+      3.7321308883988933,
+      3.4885170494187747,
+      3.2903670205806645,
+      3.1648419262069094
+    ],
+    "pole": [
+      4.0,
+      3.9467214627829823,
+      3.877944601653752,
+      3.743146669561071,
+      3.4885170494187756,
+      3.290367020580665,
+      3.16484192620691
+    ],
+    "equator": [
+      4.0,
+      3.9361162484903724,
+      3.841513622906661,
+      3.7266229978178047,
+      3.4885170494187756,
+      3.290367020580665,
+      3.16484192620691
+    ]
+  },
+  "passed": true,
+  "driver_sha256": "b1f9a10000d4a64ead7289a47479953d5f31e1de2a9ee139db7e3e0ca5a83b64",
+  "base_commit": "3ce3281380bc0a818698017c56b9e94f5f2e6014",
+  "raw_measurement": "_scratch/s11c/r4_newton_release615_01/zero/audit.json",
+  "raw_measurement_sha256": "6b93a05ac25537b8416012b392e23dac8be75de1f97507e96466b62a2ad3cc57",
+  "prior_solver_commit": "a947f85a0f50f6dd2f1aa77a6c4a9e393a90cd42",
+  "independent_local_review": {
+    "proposal_source": "Scoped clear for the step-5 curvature construction, positive spectral proposal, frozen-state source bindings, and sector/profile definitions.",
+    "continuation_source": "Scoped clear for the step-5 input and the source implementation of the bounded primary R4 continuation through step 15, including proposal construction, cap and refresh rules, transported and matched stops, checkpoint acceptance, and endpoint gates.",
+    "zero_step_evidence": "Scoped clear for admission from the archived step-5 state to the bounded primary R4 continuation, steps 6\u201315. The saved zero-step audit reproduces the ledger, and the twelve signed transported probes reproduce its proposal curvature."
+  },
+  "controls": "PASS: spectral sign and floor, trust cap and streak reset, two backtracks, physical pause on unaccepted trial, and inclusive line-search floor.",
+  "command": [
+    "/usr/bin/python3",
+    "-Bu",
+    "software/stage1_solver/tools/mouth_r4_transported_proposal.py",
+    "_scratch/s11c/r4_newton_release615_01/zero"
+  ],
+  "guard_exit_code": 0,
+  "start_utc": "2026-11-25T22:57:08.535005+00:00",
+  "end_utc_from_guard_file": "2026-11-25T23:00:37.648318+00:00",
+  "peak_memory_bytes": 9496670208,
+  "wall_seconds": 209.0746620078571,
+  "stdout": ""
+}

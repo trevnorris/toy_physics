@@ -2,6 +2,8 @@
 
 ## Common-medium research
 
+**The five-step radius-4 shape-release pilot reached its bound.** All five full proposals lowered energy. The exit radius fell from 3.30637727 to 3.16484193 and continued to drain, with 61.9683% of inward current dense and subsonic at the endpoint. The internal polish reached 1.73362e−5 and the mean-width shape force rose to +0.80525503 against the 0.0004 equilibrium target. Whether a later shape arrests narrowing remains open. [Five-step record and reviewed measurements](software/stage1_solver/reports/mouth_r4_release_pilot395.md)
+
 **Paired internal equilibrium at held radius 4 passed at step 395.** Peak internal residuals were 0.00001691319 and 0.00001690605 at the two gauges. Both admit the same carrier and order fields with inward current 10.70771659 and positive orientation throughout. The six held shape forces agree within 4.87 × 10⁻⁸. The exit still favors narrowing (−0.638270855), and the middle favors widening (+0.660848084). All six locks remain engaged for review. [Endpoint comparison, six forces and independent review](software/stage1_solver/reports/mouth_r4_held_pair395.md)
 
 **The held radius-4 benchmark paused after step 392.** Exact-Hessian CG met its forcing tolerance in ten energy-lowering, positively oriented steps. Fresh field updates raised the crystal force on all ten cycles. Its matched value reached 0.00003307470, rose twice and ended at 0.00005684467 against 0.000030. The secondary gauge and all six shape coordinates remain gated. [Cycle ledger, endpoint and review](software/stage1_solver/reports/mouth_r4_adaptive_cycles.md)

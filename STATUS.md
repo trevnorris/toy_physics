@@ -2,6 +2,8 @@
 
 ## Common-medium research
 
+**Radius 4 is paused at accepted outer step 10.** The narrowing exit reached 2.72400469 with intake 7.67593208 and a 39.60298% dense, subsonic incident current share. At fixed phase difference the phase sector accounts for essentially the full energy decrease since step 5. A frozen-field probe at exit 2.55896559 reversed the exit force from −0.71119104 to +0.94345665 as interior and exterior crystal energy rose. Sustained drainage at a relaxed neck remains open. [Step-10 decision record, phase ensemble and seven exit probes](software/stage1_solver/reports/mouth_r4_pause10.md)
+
 **The five-step radius-4 shape-release pilot reached its bound.** All five full proposals lowered energy. The exit radius fell from 3.30637727 to 3.16484193 and continued to drain, with 61.9683% of inward current dense and subsonic at the endpoint. The internal polish reached 1.73362e−5 and the mean-width shape force rose to +0.80525503 against the 0.0004 equilibrium target. Whether a later shape arrests narrowing remains open. [Five-step record and reviewed measurements](software/stage1_solver/reports/mouth_r4_release_pilot395.md)
 
 **Paired internal equilibrium at held radius 4 passed at step 395.** Peak internal residuals were 0.00001691319 and 0.00001690605 at the two gauges. Both admit the same carrier and order fields with inward current 10.70771659 and positive orientation throughout. The six held shape forces agree within 4.87 × 10⁻⁸. The exit still favors narrowing (−0.638270855), and the middle favors widening (+0.660848084). All six locks remain engaged for review. [Endpoint comparison, six forces and independent review](software/stage1_solver/reports/mouth_r4_held_pair395.md)

@@ -89,6 +89,19 @@ After compaction, resume from the [current research entry in STATUS.md](STATUS.m
 
 ## Reporting
 
+### Choosing sources for physics answers
+
+- Start with the latest accepted result for the specific question and model. Use STATUS and the
+  sector ledger to find it, then check the cited report, saved measurements and the code revision
+  that produced them. A newer commit in another sector does not supersede that result.
+- For claims about the production solver, use the accepted state's pinned solver and driver.
+  Identify any result from a standalone test by its preparation and assumptions. Distinguish
+  what was imposed, what was measured or derived, and what remains open in the production model.
+- If sources appear to disagree, name both claims and their models or revisions. Explain whether
+  a later result supersedes an earlier one, the tests used different assumptions, or the conflict
+  remains unresolved. Cite the local evidence for that judgment. Use older plans and prior-art
+  notes as historical context or when the question asks what was proposed.
+
 At each stop, write a short report (at most one page) covering:
 - what was done;
 - the commit IDs;

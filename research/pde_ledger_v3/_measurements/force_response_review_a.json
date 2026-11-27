@@ -1,0 +1,122 @@
+{
+  "scope": "Independent local optical check A; formal project review pending. Source-only review of angular and thickness sectors.",
+  "command": "python3 scripts/s11c_guarded_run.py --pool force-response-review-a --memory-gib 1 --log-directory _scratch/s11c/force_response_review_a03 -- python3 software/stage1_solver/tools/force_response_review_a.py --output _scratch/s11c/force_response_review_a03/check.json",
+  "source": "software/stage1_solver/tools/force_response_review_a.py",
+  "source_sha256": "00dd9da2a28f2e687fe1364c3febcf48dfcca190a4dd514658caa4fbdf44c441",
+  "primary_source": "software/stage1_solver/tools/force_response_experiments.py",
+  "primary_source_sha256": "7c0a3eb0282f0b5ef6e66865a4cafeb93374eb9bcc74ff8b07d5e7c9617930d5",
+  "executed_by": "parent agent through required host guard; authored independently by reviewer A",
+  "outcome": {
+    "exitCode": 0,
+    "wallSeconds": 0.2538212090730667,
+    "unit": "s11c-guard-07c951df9641",
+    "stderrBytes": 0,
+    "limitsVerified": true,
+    "childOutcome": {
+      "exitCode": 0,
+      "guardReason": null,
+      "wallSeconds": 0.16625095903873444,
+      "childPid": 152411
+    }
+  },
+  "effective_limits": {
+    "memory.max": "1073741824",
+    "memory.swap.max": "0",
+    "pids.max": "32",
+    "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-07c951df9641.service",
+    "nice": 0,
+    "affinity": [
+      7
+    ],
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "nativeAddressSpaceBytes": [
+      1073741824,
+      1073741824
+    ],
+    "systemd.CPUAffinity": "7",
+    "affinityEnforcement": "systemd-and-inherited-process"
+  },
+  "literal_stdout": [
+    "{\"dispersion_storage_speed\": 0.37802615357246283, \"dlog_phase_speed_dlog_width\": 0.35530087910560676, \"energy_difference\": 8.758115402030107e-47, \"frequency_ratio\": 0.12, \"group_speed\": 0.37802615357246283, \"impedance_residual\": 3.4211388289180104e-49, \"k\": 0.004845534879329691, \"phase_speed\": 0.38695418497521555, \"width\": 40.0}",
+    "{\"dispersion_storage_speed\": 0.4738355892774304, \"dlog_phase_speed_dlog_width\": 0.2698486446948857, \"energy_difference\": 4.3790577010150533e-47, \"frequency_ratio\": 0.12, \"group_speed\": 0.4738355892774304, \"impedance_residual\": 0.0, \"k\": 0.0038993781767534814, \"phase_speed\": 0.4808458977326162, \"width\": 80.0}",
+    "{\"dispersion_storage_speed\": 0.5566264309840595, \"dlog_phase_speed_dlog_width\": 0.18298627998408049, \"energy_difference\": 8.758115402030107e-47, \"frequency_ratio\": 0.12, \"group_speed\": 0.5566264309840595, \"impedance_residual\": 3.4211388289180104e-49, \"k\": 0.0033345124010439155, \"phase_speed\": 0.5623011026778624, \"width\": 160.0}",
+    "{\"dispersion_storage_speed\": 0.12717399096908533, \"dlog_phase_speed_dlog_width\": 0.43180617406388244, \"energy_difference\": 2.1895288505075267e-47, \"frequency_ratio\": 0.6, \"group_speed\": 0.12717399096908533, \"impedance_residual\": -5.473822126268817e-48, \"k\": 0.02798290068735429, \"phase_speed\": 0.335026025526962, \"width\": 80.0}",
+    "{\"dispersion_storage_speed\": 0.5571281118528102, \"dlog_phase_speed_dlog_width\": -0.11499120907230824, \"energy_difference\": 0.0, \"frequency_ratio\": 1.6, \"group_speed\": 0.5571281118528102, \"impedance_residual\": -1.0947644252537633e-47, \"k\": 0.02976009304873324, \"phase_speed\": 0.8400511369054386, \"width\": 80.0}",
+    "{\"dispersion_storage_speed\": 0.6630299334987895, \"dlog_phase_speed_dlog_width\": -0.038931135211068245, \"energy_difference\": 8.758115402030107e-47, \"frequency_ratio\": 2.5, \"group_speed\": 0.6630299334987895, \"impedance_residual\": 4.1053665947016125e-47, \"k\": 0.05227583069464003, \"phase_speed\": 0.7472382453026265, \"width\": 80.0}"
+  ],
+  "measurements": [
+    {
+      "width": 40.0,
+      "frequency_ratio": 0.12,
+      "k": 0.004845534879329691,
+      "phase_speed": 0.38695418497521555,
+      "group_speed": 0.37802615357246283,
+      "dlog_phase_speed_dlog_width": 0.35530087910560676,
+      "dispersion_storage_speed": 0.37802615357246283,
+      "energy_difference": 8.758115402030107e-47,
+      "impedance_residual": 3.4211388289180104e-49
+    },
+    {
+      "width": 80.0,
+      "frequency_ratio": 0.12,
+      "k": 0.0038993781767534814,
+      "phase_speed": 0.4808458977326162,
+      "group_speed": 0.4738355892774304,
+      "dlog_phase_speed_dlog_width": 0.2698486446948857,
+      "dispersion_storage_speed": 0.4738355892774304,
+      "energy_difference": 4.3790577010150533e-47,
+      "impedance_residual": 0.0
+    },
+    {
+      "width": 160.0,
+      "frequency_ratio": 0.12,
+      "k": 0.0033345124010439155,
+      "phase_speed": 0.5623011026778624,
+      "group_speed": 0.5566264309840595,
+      "dlog_phase_speed_dlog_width": 0.18298627998408049,
+      "dispersion_storage_speed": 0.5566264309840595,
+      "energy_difference": 8.758115402030107e-47,
+      "impedance_residual": 3.4211388289180104e-49
+    },
+    {
+      "width": 80.0,
+      "frequency_ratio": 0.6,
+      "k": 0.02798290068735429,
+      "phase_speed": 0.335026025526962,
+      "group_speed": 0.12717399096908533,
+      "dlog_phase_speed_dlog_width": 0.43180617406388244,
+      "dispersion_storage_speed": 0.12717399096908533,
+      "energy_difference": 2.1895288505075267e-47,
+      "impedance_residual": -5.473822126268817e-48
+    },
+    {
+      "width": 80.0,
+      "frequency_ratio": 1.6,
+      "k": 0.02976009304873324,
+      "phase_speed": 0.8400511369054386,
+      "group_speed": 0.5571281118528102,
+      "dlog_phase_speed_dlog_width": -0.11499120907230824,
+      "dispersion_storage_speed": 0.5571281118528102,
+      "energy_difference": 0.0,
+      "impedance_residual": -1.0947644252537633e-47
+    },
+    {
+      "width": 80.0,
+      "frequency_ratio": 2.5,
+      "k": 0.05227583069464003,
+      "phase_speed": 0.7472382453026265,
+      "group_speed": 0.6630299334987895,
+      "dlog_phase_speed_dlog_width": -0.038931135211068245,
+      "dispersion_storage_speed": 0.6630299334987895,
+      "energy_difference": 8.758115402030107e-47,
+      "impedance_residual": 4.1053665947016125e-47
+    }
+  ]
+}

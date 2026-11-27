@@ -6,7 +6,7 @@ sources:
   - research/4d/paper/4d.tex
   - research/brane_bulk_ontology/paper/brane_bulk_ontology.tex
   - research/pde/paper/pde.tex
-last_updated: 2026-11-26
+last_updated: 2026-11-27
 ---
 
 # Foundations
@@ -16,6 +16,14 @@ last_updated: 2026-11-26
 The current full-model reference is [Throat model force targets and candidate mechanisms](../../docs/throat_model_force_targets.md), following the user's 26 November 2026 direction. Keep the gravity, light and charge/magnetism targets visible together while brainstorming their material origin. Do not narrow that conceptual task to finishing 0PN first. The current next phase is iteration with the user and another AI; preserve the paused physical runs until their continuation is selected. Older broad maps are historical in the roles listed in the new reference.
 
 The [review follow-up audit](../../docs/force_target_review_followup.md) restores existing calculations that broad summaries can miss: `S_leak` and the later flux/conversion split; measured drain width loads; angular zero modes and source-selective excitation; prescribed moving-source currents and radiation; charged-collar binding that can favor shrinking. Return already means bulk-to-brane re-ordering, not an unassigned new source or mandatory local loop. `S_leak` is not conversion alone or optical leakage. Radius four remains paused at accepted outer step 10, and radius three remains blind for prediction rather than parameter selection.
+
+On 27 November the user authorized small exploratory experiments while away. The [response report](../../software/stage1_solver/reports/force_response_experiments.md) records optical thickness sensitivity that changes sign between sampled angular branches, finite-inertia rolls that need not maintain static divergence-free torque, and an imposed width profile whose translation inertia depends on the exchange law. These are standalone conditional preparations with explicit review status. They do not establish a production optical channel, unwanted radiation power or the actual throat's mass. R4 and the blind radius-three guardrail remain unchanged.
+
+The requested [follow-up batch](../../software/stage1_solver/reports/force_response_followup.md) is complete as checkpointed, unreviewed working results: density mismatch restores logarithmic inertia in the imposed unscreened profile; one-sided loading and clock geometry have distinct responses; a live contact leaves reversible ringing without driving exact coupled zero modes in the tested law. The user subsequently authorized a checkpoint of all working changes. Formal review remains pending, including the preceding batch.
+
+The [live-contact correction](../../software/stage1_solver/reports/force_live_band_cleanup.md) uses direct coordinate evolution in a `32³` box with an in-band drive. The stationary fixed-contact nullspace argument survives its independent check, but releasing the excited contact leaves persistent bare-zero kinetic drift. Do not extend the fixed-contact protection to renewing or disappearing attachments. This is an unreviewed standalone result with a half-time-step detachment check; production states remain untouched.
+
+**Standing rule from the user, 27 November:** substrate time `t` evolves all brane/bulk, drainage, conversion-front, contact and wave dynamics. Operational time `τ` measures a physical clock's ticks. Never impose particle time dilation or a GR metric factor on the substrate PDEs. State substrate-time phase/group propagation speeds and local oscillator frequency responses separately; an optical `B/A` does not determine clock `A`.
 
 Light, gravity and electromagnetism are observable behaviors to explain through the organization and motion of one underlying material. Their equations tell us what a deeper material law must reproduce. When several microscopic arrangements fit the same observation, propose a physically motivated local rule, say what was assumed, and test a prediction that distinguishes it from the alternatives. Use the same rule across mouths, radii and sectors. A result earns explanatory weight when a second outcome follows without having been supplied as an input. This is the user's standing research direction. [Research instructions](../../AGENTS.md#standing-direction-for-the-common-medium-research)
 

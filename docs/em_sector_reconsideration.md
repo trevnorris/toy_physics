@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Historical EM hypothesis. Its geon mechanism and claimed resolutions are not established properties of the current physical throat; preserve its scoped calculations and objections as history. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # EM Sector Reconsideration (v2, panel-hardened) — magnetism from the trapped-light geon in the MacCullagh shear
 
 **Status: WORKING DRAFT v2 (2026-07-11).** For the EM-sector re-derivation this supersedes v1 and the `conceptual_foundation.md` §3 v8 magnetism block. v1 was reviewed by three independent AI panels (Codex, Grok, GLM); v2 folds in their objections, **corrects errors v1 made**, and installs a new leading mechanism (the circulating trapped-light **geon**) that the panel's own critiques pointed toward. Still **not** a settled result — a *sharpened hypothesis with a cheap decisive test*. **Falsification welcome; the EM sector may still break.**

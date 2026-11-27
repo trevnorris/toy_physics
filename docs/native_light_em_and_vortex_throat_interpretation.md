@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Historical accepted interpretive baseline. Its original acceptance remains scoped to that version; it is superseded as the current cross-sector synthesis. This notice does not revoke individual results. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # Native meaning in the light and electromagnetic sectors
 
 ## A vortex-throat interpretation for the one-medium brane--bulk analog

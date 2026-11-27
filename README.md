@@ -1,8 +1,10 @@
 # Toy Superfluid Gravity
 
-Lightweight research sandbox for a toy superfluid model that reproduces Newtonian gravity and leading post-Newtonian effects.
+Research sandbox for a one-medium brane and draining-throat model, with conditional gravity, light and electromagnetic calculations and an open physical realization.
 
 > **Where is the work right now?** See [`STATUS.md`](STATUS.md) — the single front door to current state, the next step, and a map of which doc holds what.
+
+> **Current physical target map:** [Throat model force targets and candidate mechanisms](docs/throat_model_force_targets.md). Start here for the full gravity, light and charge/magnetism picture and the next brainstorming discussion. The [recovery evidence audit](docs/model_recovery_evidence_audit.md) preserves the detailed result inventory.
 
 ## Repository Layout
 

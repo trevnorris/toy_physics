@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Historical October handoff. Its read-first and next-action language is not the current resume instruction. No paused investigation is reopened by this notice. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # Light and electric throat investigation handoff
 
 Read this first when resuming the current investigation after compaction. This is a working continuity note, not a scientific result or execution gate. Original source files and frozen reports remain authoritative.

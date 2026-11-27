@@ -2,6 +2,8 @@
 
 ## Common-medium research
 
+**Current model-development direction, 26 November 2026:** use the [full throat force targets and candidate mechanisms](docs/throat_model_force_targets.md) for the next brainstorming iteration with the user and another AI. Gravity, light and charge/magnetism must constrain the same material picture; completing 0PN is not a prerequisite for that discussion. The [recovery audit](docs/model_recovery_evidence_audit.md) is preserved in checkpoint `20554fe8`. Older overview roles are superseded as listed in the new map. The physical calculation remains paused as recorded below.
+
 **Radius 4 is paused at accepted outer step 10.** The narrowing exit reached 2.72400469 with intake 7.67593208 and a 39.60298% dense, subsonic incident current share. At fixed phase difference the phase sector accounts for essentially the full energy decrease since step 5. A frozen-field probe at exit 2.55896559 reversed the exit force from −0.71119104 to +0.94345665 as interior and exterior crystal energy rose. Sustained drainage at a relaxed neck remains open. [Step-10 decision record, phase ensemble and seven exit probes](software/stage1_solver/reports/mouth_r4_pause10.md)
 
 **The five-step radius-4 shape-release pilot reached its bound.** All five full proposals lowered energy. The exit radius fell from 3.30637727 to 3.16484193 and continued to drain, with 61.9683% of inward current dense and subsonic at the endpoint. The internal polish reached 1.73362e−5 and the mean-width shape force rose to +0.80525503 against the 0.0004 equilibrium target. Whether a later shape arrests narrowing remains open. [Five-step record and reviewed measurements](software/stage1_solver/reports/mouth_r4_release_pilot395.md)

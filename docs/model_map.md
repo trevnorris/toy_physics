@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Historical model map. Its claims to be the current front or single high-level map are superseded; retain the derivation links and their original scopes. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # The Model Map — one-medium analog, derivation atlas + conceptual throughline
 
 > ⚠ **CURRENT FRONT (2026-07-31): `research/pde_ledger_v3/`** — start at `NEXT_SESSION.md`.

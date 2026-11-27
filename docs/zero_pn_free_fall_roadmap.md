@@ -1,5 +1,7 @@
 # Development plan for Newtonian free fall of two draining mouths
 
+> **Role clarified 26 November 2026:** this remains the 0PN sector calculation plan. The current [full throat force target map](throat_model_force_targets.md) governs the broader brainstorming discussion across gravity, light and charge/magnetism. That discussion need not wait for 0PN completion. Existing calculation pauses and physical gates below remain in force.
+
 ## Material assumed throughout
 
 The brane and receiving bulk are two phases of one material. The ordered brane is a supersolid. Its shear stiffness supports transverse waves for the light sector, and its coherent component can flow without friction. At the mouth the material turns into the fourth spatial direction and loses crystalline order. The receiving phase is a disordered, coherent superfluid with zero static shear modulus and zero shear viscosity in the model. Mass, pressure and momentum continue through the conversion. Gravity, light and charge must follow from compatible lower-level laws of this material. These are physical premises set by the user. The current coherent-carrier calculation tests one sector of them.

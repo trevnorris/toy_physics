@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Historical all-sector execution plan. Its simulation-deferred decision and next-action statements do not define the current task or automatically launch work. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # Development Plan — completing the PDE to "simulation-ready" (all sectors)
 
 **Why this doc exists.** On **2026-06-26** we made a scope decision (memory

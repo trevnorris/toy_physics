@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Historical walkthrough plan. Its IN USE and running-phase statements are dated; retain its methodological lessons and historical decisions without treating them as a present launch instruction. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # THE DERIVATION WALKTHROUGH — plan
 
 **Status: IN USE.** User decision 2026-07-30 to change method. Reviewed independently by Codex and Grok;

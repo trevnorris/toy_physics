@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Historical October reassessment. Its immediate priority and governing-interpretation links are superseded as current direction; the cited results and paused work retain their scopes. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # Shared light and electric support reassessment
 
 Status: documentary reassessment and proposed research direction, following the user's October 4, 2026 request. No new physical law is selected, no scientific calculation is performed, and no independent review or runtime clearance is claimed.

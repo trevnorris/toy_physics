@@ -26,6 +26,13 @@ Flag a concrete connection when one appears, and keep working in the agreed sect
 
 ### Standing direction for the common-medium research
 
+**Current full-model direction, 26 November 2026:** start with
+[Throat model force targets and candidate mechanisms](docs/throat_model_force_targets.md).
+The user wants the gravity, light and charge/magnetism requirements considered together to guide physical
+brainstorming about the same medium. The 0PN roadmap remains a sector calculation plan, not a prerequisite
+for discussing the other sectors. The current next phase is iteration with the user and another AI on this
+map. Preserve paused runs; a candidate in the map does not by itself authorize launching its calculation.
+
 The user authorizes Codex to pursue the [joint requirements](research/pde_ledger_v3/SUBSTRATE_REQUIREMENTS.md#joint-requirements-for-one-brane-and-bulk-medium) for light, 0PN gravity, electric charge, magnetism and gravitomagnetism. The aim is to find which physically plausible laws can coexist in one medium and what each would predict.
 
 The observable forces are behaviors we want to explain. Use what we know about them to constrain lower-level laws for the same material in its brane and bulk states. When the written equations allow several different outcomes, identify the material property or local interaction that could distinguish them. State each new law as a hypothesis, give an independent way to test it, and derive what an observer would measure. Assigning a mouth the desired charge or acceleration as input leaves its origin open. [Project memory](memory/topics/foundations.md#how-we-use-the-force-requirements)

@@ -6,12 +6,14 @@ sources:
   - research/4d/paper/4d.tex
   - research/brane_bulk_ontology/paper/brane_bulk_ontology.tex
   - research/pde/paper/pde.tex
-last_updated: 2026-11-22
+last_updated: 2026-11-26
 ---
 
 # Foundations
 
 ## How we use the force requirements
+
+The current full-model reference is [Throat model force targets and candidate mechanisms](../../docs/throat_model_force_targets.md), following the user's 26 November 2026 direction. Keep the gravity, light and charge/magnetism targets visible together while brainstorming their material origin. Do not narrow that conceptual task to finishing 0PN first. The current next phase is iteration with the user and another AI; preserve the paused physical runs until their continuation is selected. Older broad maps are historical in the roles listed in the new reference.
 
 Light, gravity and electromagnetism are observable behaviors to explain through the organization and motion of one underlying material. Their equations tell us what a deeper material law must reproduce. When several microscopic arrangements fit the same observation, propose a physically motivated local rule, say what was assumed, and test a prediction that distinguishes it from the alternatives. Use the same rule across mouths, radii and sectors. A result earns explanatory weight when a second outcome follows without having been supplied as an input. This is the user's standing research direction. [Research instructions](../../AGENTS.md#standing-direction-for-the-common-medium-research)
 
@@ -22,6 +24,8 @@ The user selects one coherent substrate. Its brane phase is a supersolid with fr
 For stationary 0PN mouth calculations, the crystalline lattice has zero mean drift relative to the held mouth as coherent material drains through it. This is a choice of preparation. The lattice can deform or oscillate, and the whole mouth may translate when released. Crystal-plane drift is no longer an outstanding calibration. [Finite-strain support test](../../software/stage1_solver/reports/mouth_stationary_finite_support.md)
 
 ## Working picture
+
+The following parent-action summary describes the archived gauged branch. Its supplied Maxwell sector is a conditional construction, not the uniquely selected material origin of charge in the current map.
 
 The project is a weak-field, slow-motion toy universe built in four spatial
 dimensions plus time. Its declared parent theory contains a confined gauged

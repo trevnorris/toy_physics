@@ -1,0 +1,292 @@
+# Throat model force targets and candidate mechanisms
+
+**Current working synthesis for model development and brainstorming. Updated 26 November 2026.** The recovery checkpoint is `20554fe8`; the latest physical radius-four result is recorded at `d580c7dc`. This document is the starting point for discussing how one physical draining throat and its surrounding material can account for gravity, electric charge, magnetism and light. The [evidence audit](model_recovery_evidence_audit.md) supplies the detailed historical reconstruction and source revisions. [STATUS](../STATUS.md) supplies the latest calculation state.
+
+The user's direction is to understand the full throat model by keeping the targets of all three force sectors visible together. We should brainstorm physical laws and structures that could satisfy those targets, examine their consequences in the other sectors, and then choose discriminating calculations. Completing Newtonian free fall is a valuable research milestone; it is not a prerequisite for discussing light, charge, relativistic gravity or their common material origin.
+
+This is a working map, not a newly accepted material law or a claim that the targets have been achieved. Proposed mechanisms may be added or revised explicitly. Existing calculation results retain their preparations, source pins and review scopes. Paused calculations remain paused while this document is prepared for the next discussion with the user and another AI.
+
+## How to read and update this map
+
+For each effect, distinguish the **observable target**, the **physical mechanism proposed**, the **calculation already available**, and the **unresolved material question**. A target can constrain a new material hypothesis; it cannot also count as a prediction of that hypothesis if it was used to fix the relevant response.
+
+The status terms are:
+
+- **Calculated within a preparation:** follows from the specified equations and boundary/state choices; its physical scope stays attached.
+- **Conditional:** follows after additional constitutive, source, support or response assumptions.
+- **Matched:** a target observable helped fix a coefficient or response.
+- **Candidate:** a proposed physical mechanism, with its construction or decisive test open.
+- **Failed candidate:** the specified implementation fails under the stated conditions; the broader idea is not automatically excluded.
+- **Open:** the physical result or its identification has not been established.
+
+For numerical or algebraic claims, follow the latest relevant sector report to its measurements and producing revision. A newer result in a different sector does not supersede it. A broad synthesis never upgrades “scoped clear” to acceptance of the whole physical model.
+
+## Physical starting point
+
+The intended object is a finite physical throat in a brane with three spatial directions and finite thickness along a fourth direction. Material approaches through the feeding brane, turns through the mouth and enters the receiving bulk. The brane and bulk are states of one material, not separate substances.
+
+The current material premise is an ordered, shear-supporting supersolid brane with coherent flow, adjoining a disordered coherent superfluid receiving phase. The receiving phase has zero static shear modulus and zero shear viscosity in this premise; mass, pressure, coherence and momentum continue through conversion. Classical viscous receiver examples remain useful conditional comparisons but are not the selected physical bulk. [Material premises](zero_pn_free_fall_roadmap.md#material-assumed-throughout)
+
+The medium can have several physical degrees of freedom: carrier density and phase, crystalline order and reference strain, internal orientation, thickness, and propagating or trapped excitations. “One medium” does not require every force to be the same scalar field. Every added degree of freedom still needs a material interpretation, energy and momentum accounting, and a relation to the brane and bulk phases.
+
+The production radius-four preparation has one receiving side. Opposite-side mouths and two-face angular constructions are separate geometries or constitutive examples. They cannot silently supply a charge-sign rule to the one-sided production state. An internal reversal could supply opposite charge on one side, but that is a hypothesis to construct.
+
+### Quantities that must remain distinct
+
+| Quantity | Meaning and required distinction |
+|---|---|
+| `Q_d` and `D` | Drainage volume rate and material mass intake. Convert explicitly using the applicable density; the solver's number current is not automatically either quantity. In the reduced feeding description, use the effective three-dimensional mass density consistently. |
+| `q_e` | Electric charge measured by exterior flux and interaction. Its sign and magnitude are not yet identified with intake, winding or mouth orientation in the physical throat. |
+| `Γ` | Circulation of the material velocity around a specified loop. The loop and continuation into the bulk matter. A winding quantum in the current throat is not a derived electric unit. |
+| `M` | Independently measured slow translational inertia of the complete responding object. A substrate mass parameter, fixed-end bend inertia and throat translation inertia are different quantities. |
+| `C` | Total held-mouth force per weak incident feeding-flow speed, with the receiving-side and other reactions included. |
+| `z₀` and `H` | Slab midpoint and thickness. Bending the midpoint and changing the thickness are different material responses. |
+| `c_γ` and `c_s` | Optical-mode speed and carrier sound speed. Their equality is a requirement of particular identifications, not an automatic property of one medium. Use measured far-reference `c` in observational targets. |
+
+## What the recent calculations give us
+
+The latest work provides physical constraints for brainstorming, not just missing-coefficient lists.
+
+- **Held internal equilibrium:** radius four passed the simultaneous internal residual target at two numerical gauge strengths at step 395. The internal fields and six held forces agreed closely; nonzero shape forces remained. [Held result](../software/stage1_solver/reports/mouth_r4_held_pair395.md)
+- **Open shape evolution:** accepted outer step 10 has exit radius `2.72400469`, depth `0.80961742` and inward current `7.67593208`. Its dense, subsonic share is `39.60298%` of positive incident disk current, including swirl. This state has one winding quantum, a held entrance, parked breathing mode and fixed distant phase difference. It is not a relaxed shape equilibrium. [Latest state](../software/stage1_solver/reports/mouth_r4_pause10.md)
+- **Opposition to narrowing:** a frozen-field probe at exit radius `2.55896559` reverses the exit force from `−0.71119104` to `+0.94345665`, with crystal energy supplying the dominant narrowing cost. A stationary neck after internal rematching remains open. [Force scan](../software/stage1_solver/reports/mouth_r4_pause10_tables.md)
+- **Carrier-driven acceleration:** a prescribed rigid shape with zero assigned bare mass acquires inertia and accelerates through its coherent carrier. The corrected force reconciles finite-box push, tow and energy work; the earlier large positive drag plateau was a readout error. The open-domain limit remains unresolved. [Force correction](../software/stage1_solver/reports/mouth_finite_wall_force_audit.md)
+- **A failed universality family:** at fixed depth and phase bias, the primary finite-box `C/M` falls from `0.0203862` at radius 1 to `0.0145464` at radius 8, while `C/D` stays near one. A physical shape-selection law must be tested, not replaced by per-mouth tuning. [Radius study](../software/stage1_solver/reports/mouth_radius_pivot.md)
+- **Conditional electromagnetic construction:** static flux stress, a Darwin exchange tensor, angular contacts, radiation from prescribed finite mouths and a constituent-loop detector have all been calculated in specified effective models. Their common realization on a draining throat remains open. [EM audit](model_recovery_evidence_audit.md#2-electricity-magnetism-and-light)
+- **Material response tests:** compact-drain density depletion, face pressure, width response, wave retention, signed shape forces and unequal internal-mode addition energies are available. They distinguish hypotheses about how the material responds. [Thinning audit](model_recovery_evidence_audit.md#5-slab-thinning) · [Particle and mode audit](model_recovery_evidence_audit.md#4-particle-characteristics)
+
+## Gravity targets
+
+### Attraction and universal free fall
+
+The leading far-field target for two masses is
+
+\[
+\mathbf F_{t\leftarrow s}=-\frac{GM_tM_s}{r^2}\hat{\mathbf r},
+\qquad U_{\rm orbital}=-\frac{GM_tM_s}{r},
+\]
+
+where `r̂` points from source to target. At weak, slow response, the drain mechanism gives the conditional magnitude
+
+\[
+a_t=\frac{C_t}{M_t}\frac{D_s}{4\pi\rho_3r^2}.
+\]
+
+**Physical ingredients:** three-dimensional feeding flow, intake through the mouth, receiving-side discharge, and the sharing of momentum between carrier, wall, order front and adjoining material. Thickness and strain may provide additional interactions if derived consistently.
+
+**What exists:** an inverse-square exterior momentum interaction, attractive reduced carrier pair-energy derivatives, and a carrier-supplied acceleration/inertia calculation. The current rigid fixed-depth family fails universal response. [0PN evidence](zero_pn_gravity.md) · [Current calculations and conditions](zero_pn_free_fall_roadmap.md)
+
+**What the material must explain:** common positive target `C/M`, source `D/M`, and, when no additional leading momentum load remains, reciprocal `C/D` across independently selected physical states. The object must be able to move relative to the distant lattice, with acceptable drag and no unexplained circulation-dependent transverse acceleration. Radius, charge, excitation and eventually composite binding are distinct tests; success on one throat establishes coexistence, not universality.
+
+**Energy question:** the effective negative orbital potential is not automatically the stored exterior flow energy. In the ideal fixed-intake benchmark, exterior interaction kinetic energy increases during attractive approach, requiring an interaction-energy contribution from the inner regions. The fixed-phase carrier calculation is a different ensemble. Determine reservoir work, stored energy, conversion and exported energy for the same preparation before identifying the complete conservative interaction. [Pair energy](../software/stage1_solver/reports/two_drain_energy.md)
+
+### Relativistic optical and clock effects
+
+| Effect and target | Physical candidates and established calculation | Unresolved material question |
+|---|---|---|
+| **Light bending:** `θ=4GM/(bc²)` in the weak static limit | Density-dependent optical stiffness/inertia; material flow with brane tilt; thickness, prestrain or mode loading. Historical index matches and accepted conditional flow/speed/tilt requirements exist. | Generate the required profile from a physical source, using the same independently measured orbital `GM`. Compact-drain Bernoulli depletion is approximately `r⁻⁴`. With constant optical speed and zero tilt, the retained optical flow branch needs `r⁻¹ᐟ²`, whereas conserved constant-density drainage gives `r⁻²`. |
+| **Shapiro delay:** one-way distant-endpoint target `Δt≈(2GM/c³) ln(4r_A r_B/b²)`; the corresponding static round trip doubles it | The same optical profile as bending. The accepted newer comparison concerns the far-endpoint logarithmic round-trip radar slope. | Obtain both observables from one material profile and common normalization; do not fit a separate delay coupling. |
+| **Gravitational redshift:** stationary clock rate relative to far time `dτ/dt≈1+Φ/c²`, `Φ=−GM/r` | Internal throat frequencies, bound-state energies, lengths and stresses responding to the environment. Explicit historical conditional clock-scaling examples exist. | Derive actual clocks and compare different clock mechanisms. Determine dimensionless ratios as well as dimensional frequencies; propagation slowdown alone does not supply clock slowdown. |
+
+Sources: [accepted optical comparison](../research/pde_ledger_v3/steps/S9b_flow_oracle_comparison.md), [optical requirements](../research/pde_ledger_v3/SUBSTRATE_REQUIREMENTS.md#r-s21-01--conditional-deflection-and-radar-slope-profile-requirements), [historical clock calculation](../research/1pn_optics/paper/1pn_optics.tex).
+
+The metric notation is a useful diagnostic rather than an assumed physical metric:
+
+\[
+ds^2=-A^2c^2dt^2+B^2d\mathbf x^2,
+\qquad N_{\rm optical}=B/A.
+\]
+
+Rays determine this ratio; static clocks depend on `A`; massive-body response requires its own derivation. A material hypothesis should state which observable it changes and how it affects the others.
+
+### Orbital corrections rotation and radiation
+
+| Effect and target | Physical candidates and established calculation | Unresolved material question |
+|---|---|---|
+| **Perihelion or periastron advance:** `Δϖ=6πGM/[a(1−e²)c²]` per orbit at leading order; `M` is the central mass in the test-body limit or total mass in the leading two-body comparison | Density-dependent inertia, added fluid mass, pressure-volume work, breathing and wake overlap. The archived inertia-response construction reproduces the target conditionally. | Determine coefficients from the physical throat. `κ_add=1/2` belongs to the specified impermeable exterior; `κ_PV=3/2` and the selected `11:2:5` energy partition depend on matching. The separate bare optical-metric coefficient 10 instead of 6 rejects that identification. |
+| **Full conservative orbital dynamics:** 1PN corrections of relative order `v²/c²` and `GM/(rc²)`, with the appropriate velocity tensors and many-body terms; higher-order structure beyond one radial power | Conditional two-body EIH equality, a many-body extension, full conservative two-body ADM matching through 2PN, and conditional 3PN/4PN reconstructions. | The moving throat must generate the required local responses, wake and geometry together. Retain the algebra while identifying which coefficients were target-matched. |
+| **Frame dragging:** distant precession `Ω_LT` of order `GJ/(c²r³)`, with angular dependence and reversal under `J→−J` | Orbital motion of draining mouths, compact rotating configurations and circulation/swirl. Historical rotating flow was calibrated to the target. | Fix strength using independent angular momentum and gravity normalization. Resolve compactness, circulation closure, tail energy and gyroscope response. A straight vortex is not the required compact rotating source. |
+| **Gravitational waves:** two tensor strain patterns, `+` and `×`, radiative amplitudes proportional to `1/r` in the far zone | Collective brane/bulk deformation excited by time-dependent throat quadrupoles. A conditional outgoing quadrupole channel exists in the PN archive. | Identify the physical tensor mode, propagation, tidal detector response and amplitude. Scalar thickness and the optical transverse pair do not by themselves provide this channel. |
+| **Radiation reaction:** averaged orbital loss equals outgoing gravitational power after other transfers are accounted for; leading circular-binary power scales as `a⁻⁵` at fixed masses and enters at 2.5PN | Conditional Burke–Thorne/Iyer–Will structure with quadrupole coefficient `γ_quad^eff=m̂₀²Γ₅`; target normalization `2G/(5c⁵)`. Separate carrier-acoustic radiation calculations exist. | Realize the channel and normalization, account for lower multipoles and other modes, and include reservoir/conversion work. Acoustic emission is not already identified as gravitational radiation. |
+
+Sources: [accepted PN provenance](../research/pde_ledger_v3/steps/S17_post_newtonian_ladder.md), [moving-mass requirements](../research/pde_ledger_v3/SUBSTRATE_REQUIREMENTS.md#joint-requirements-for-one-brane-and-bulk-medium), [outgoing carrier calibration](../software/stage1_solver/reports/mouth_outgoing_check.md).
+
+## Charge and magnetism targets
+
+### Electric signs units and static forces
+
+The target is a signed source with a common elementary spacing,
+
+\[
+q_e=nq_0,\qquad
+\partial_t\rho_e+\nabla\cdot\mathbf j_e=0,
+\qquad
+\mathbf F_{t\leftarrow s}=\frac{q_tq_s}{4\pi\varepsilon r^2}\hat{\mathbf r}.
+\]
+
+Here `r̂` points from source to target. Local conservation includes all physical recipients; a brane subsystem can exchange charge only through a specified, counted channel. The source should remain definable during feeding, translation, deformation, loss of order and any allowed change of sector. Neutral composites should retain gravitational response.
+
+**Candidates:** signed compact internal winding; nonlinear twist/disclination; an angular field tied to a collar; a conserved flux or material link structure. A throat may point to either side in a two-sided construction, or carry opposite internal states on the same side. Orientation, circulation and electric sign need a derived map.
+
+**What exists:** passive relaxed scalar bending gives the wrong like-charge sign in the tested ensemble. The original face-odd slab channel is short-ranged. The later curl-elastic exterior gives supplied-flux self-energy `q²(1/R−1/L)/(8πε)` and applied-field stress `qE₀`. A specific collar law selects one supplied flux spacing across a scale-related radius family, even with field redistribution. Angular-contact examples transmit or screen a unit depending on attachment. [Static and dynamic exterior](../software/stage1_solver/reports/resting_brane_electric_shear.md) · [Flux selection](../software/stage1_solver/reports/mouth_free_flux.md) · [Transmission](../software/stage1_solver/reports/mouth_collar_charge_transmission.md)
+
+**Open questions:** bind a nonzero sector to an actual draining throat; select both signs and a common sign convention; independently fix the spacing and helicity preference; determine the current when the charged structure melts or unwinds. Reflecting the existing charged carrier at fixed constituent charge did not reverse its source. A globally smooth angular potential has zero enclosing electric flux; a local winding alone is insufficient. The freely responding target must receive the exterior force through its actual material.
+
+If `Q_d` and `|q_e|` are both fixed multiples of one common amplitude while gravity needs `Q_d∝M`, different masses acquire different electric units. That rules out that proportional identification on the intended common-unit branch. It leaves a size-dependent flow plus an independent normalized signed state possible in one medium. [Source-scaling test](../research/pde_ledger_v3/SUBSTRATE_REQUIREMENTS.md#first-comparison-across-two-mouth-radii)
+
+### Magnetic response induction and moments
+
+| Effect and target | Physical candidates and established calculation | Unresolved material question |
+|---|---|---|
+| **Moving charge and Lorentz force:** `F=q_e(E+v×B)`; slow magnetic pair terms of relative order `v₁v₂/c²` with the correct tensor structure | Transverse response sourced by moving signed mouths; angular material contact; circulation or Magnus-type response as additional candidates. The July calculation gives the Darwin tensor and parallel/antiparallel reversal. | Derive static and moving coupling from the same charge, speed and material normalization. Its ratio `q_T²/(ρ_br A_E)` remains unselected. Include through-mouth momentum exchange. Translating irrotational drainage does not create vorticity by itself. |
+| **Currents and loops:** correct superposition, current reversal, parallel-current attraction, opposite-current repulsion and dipolar far fields of localized loops | Sums of moving signed throats and their transverse disturbances. Conditional pair exchange is a useful ingredient. | Construct extended currents and loop moments with the same source law and mechanical response, without fitting a new coupling. |
+| **Induction and displacement current:** `curl E=−∂ₜB`, `curl H=j_e+∂ₜD`, `div D=ρ_e`, `div B=0` | The November axial angular coordinate has `D=curl W`, `H=∂ₜW`, `E=D/ε`, `B=bH`; the exterior action gives the source-free curl equations. | Complete charged patches/defects and their moving current. Supply the magnetic Gauss initial condition and preserve massless modes. Uniform positive compact-phase stiffness gaps the two transverse modes in the tested law. |
+| **Dipoles and magnetic moments:** far `B∝μ_mag/r³` and `μ_mag=gq_eS/(2M)`; electronlike leading target `g≈2` | Charge-bearing internal circulation or angular motion and a resolved current distribution. Reduced magnetic-ratio constructions exist. | Measure moment, spin and translation inertia on one object. The minimal `g=1` statement uses the substrate mass parameter; the conditional `g=2` example assumes a particular half-integer response and equal support masses. Neither establishes physical R4 spin or moment. |
+
+Sources: [Darwin calculation](../software/em_charge_attribute/magnetism_moving_throat_result.md), [angular exterior and charge obstruction](../software/stage1_solver/reports/resting_brane_electric_shear.md), [spin and moment provenance](model_recovery_evidence_audit.md#4-particle-characteristics).
+
+Use constitutive relations with the field equations. In a uniform isotropic lossless branch, `D=εE`, `B=μH` and `c_γ²=1/(εμ)` connect static, magnetic and optical normalization. The observational vacuum equations using `μ₀` and `c` are the intended limit; they must not hide independently adjustable normalizations in the material model.
+
+The July field `curl u_T` is time-reversal even and therefore differs from Maxwell `B`. The November definition `B=b∂ₜW` is time-reversal odd. Keep the definitions attached to their own equations; the earlier parity failure does not reject every angular material model.
+
+### Electric self-pressure and support
+
+For a conserved charge on the reduced three-dimensional exterior,
+
+\[
+E_{\rm electric}\propto q_e^2/R,\qquad
+F_R=-\partial_RE\propto+q_e^2/R^2.
+\]
+
+The corresponding spherical local pressure scales as `q_e²/R⁴`. A positive wall/order cost can balance this radial force conditionally. The actual throat has a different full geometry, material stress and attachment. Charge must survive deformation, all relevant shape directions must be checked, and the charge-bearing energy must enter inertia and gravity. This term vanishes for zero charge, so it cannot alone explain a neutral elementary throat. [Flux-addition test](../software/em_charge_attribute/reports/flux_addition_energy.md)
+
+## Light targets
+
+| Effect and target | Physical candidates and established calculation | Unresolved material question |
+|---|---|---|
+| **Propagation:** two transverse polarizations, `ω²≈c_γ²k²` in the homogeneous long-wavelength reference regime, with controlled dispersion | Ordinary transverse brane shear and the later angular/torsional channel are distinct candidates with conditional spectra. | Identify which mode sources and detectors observe as light. A common reference speed does not prove identical physics or universal response. |
+| **Wave optics:** polarization, interference, diffraction and linear superposition in the appropriate weak regime | Linear transverse mode equations provide a starting point. | Carry their fields through actual sources, boundaries and detectors; determine birefringence, dispersion and coupling to other material motion. These consequences should use the same operator and coefficients. |
+| **Guidance:** negligible outward power over the relevant propagation distances and effectively three-dimensional fields | Finite slab, contrast with the bulk, guided-mode profiles; a separately supplied localized Maxwell sector is another benchmark. | Determine loss around curved draining mouths. Zero outward power is compatible with substantial bulk-tail energy: one angular example has `64.02%` there. Reconcile its receiver law with the coherent superfluid premise. |
+| **Emission and radiation:** far wave amplitude `1/r`, intensity `1/r²`, correct polarization and source dependence | Prescribed finite charged mouths, angular contacts and outgoing curl waves. A dipole-power comparison agrees within `0.012%` in one tested regime. | Derive preparation and motion of the sources from draining throats, rather than impose them. Preserve common static and moving couplings. |
+| **Detection absorption and reaction:** measured response to the same emitted channel, with compatible energy and momentum transfer | Constituent-loop detectors respond to the signed angular wave; held plus moving contact calibration predicts pair radiation within a specified family. | A reversible off-resonant readout is not a complete absorption law. Obtain uptake, relaxation and radiation reaction, including other modes and reservoir work. |
+| **Travelling localized excitation:** finite-energy, sufficiently persistent packet for the proposed soliton interpretation | Nonlinear guided transverse/angular waves with density, order or thickness dressing; existing linear modes and trapping are ingredients. | Derive a travelling nonlinear solution and its stability/lifetime. Linear guidance and standing resonances do not establish it. |
+| **Photon-level energy and momentum:** `E=ℏω`, `p=ℏk`, and quantized occupation where required | Possible action selection or a separate microscopic quantum construction. | Present classical mode action remains continuous. A classical localized packet and quantized radiation are distinct questions. No completed photon derivation is recorded. |
+
+Sources: [uniform polarization count](../research/pde_ledger_v3/steps/S10_two_transverse_photons.md), [S11c partial closeout](../research/pde_ledger_v3/steps/S11c_PARTIAL_CLOSEOUT.md), [angular material and detectors](../software/stage1_solver/reports/optical_matter_and_bulk.md), [finite moving sources](../software/stage1_solver/reports/moving_mirror_mouths.md), [photon scope survey](../research/pde_ledger_v3/PHOTON_POLARIZATION_SURVEY.md).
+
+The original symmetric slab's face-even optical displacement is linearly decoupled from the tested signed angular drive. The newer angular channel has positive source/detector results. Removing the exact reflection symmetry in a one-sided throat permits additional couplings, but does not calculate their magnitude, range or optical identity.
+
+Compression also supports an extra longitudinal material wave. The requirement is to determine its emission, absorption, propagation and population, not to remove every extra degree of freedom by definition. Its observable consequences belong to the same comparison. [Longitudinal channel](../research/pde_ledger_v3/steps/S11_stray_longitudinal.md)
+
+## Shared material questions
+
+### Thickness bending strain and optical loading
+
+Thinning remains an admissible supplemental mechanism. It can change confinement, participating inertia, couplings and throat energy; none of these changes has a predetermined favorable sign.
+
+For a local width perturbation `η=H−H₀`, a candidate quadratic energy is
+
+\[
+E_H=\frac12\int[T_H|\nabla\eta|^2+K_H\eta^2]d^3x.
+\]
+
+Outside a compact source it gives `exp(−r/ℓ_H)/r`, with `ℓ_H=√(T_H/K_H)`. A zero stiffness permits an unscreened component; the source must still supply a nonzero monopole. Coexistence does not alone remove every thickness-restoring term. If density relaxes too, the relevant stiffness can be `K_eff=k_W−C_mix²/B_density`.
+
+The actual carrier load is distributed. If the net load remains proportional to `−r⁻⁴`, positive stiffness gives a forced algebraic tail; zero stiffness allows an `r⁻²` particular response plus a possible `1/r` component fixed by the complete source and inner boundary. Midpoint recoil and width loading must be distinguished. [Measured load and width equation](../software/stage1_solver/reports/active_drain_width.md)
+
+For the calibrated ordinary shear laws `μ_T∝χ` and `ρ_T∝χ`, the ratio `c_γ²=μ_T/ρ_T` is unchanged. Uniform integration through thickness also multiplies stiffness and inertia together. A proposed optical effect therefore needs a differential response: prestrain, different constitutive dependencies, changing mode profile or derived bulk participation. A slower loaded angular example proves that loading can matter, not that thinning gives the required sign for the established optical mode. [Bulk-loading example](../software/stage1_solver/reports/optical_matter_and_bulk.md)
+
+Neutral material tests show that the same column loss can mean thinner and denser under compression or thinner and less dense under particle exchange. The actual drain must select the pressure/exchange combination. [Width-response tests](../software/stage1_solver/reports/neutral_patch_width_pressure.md)
+
+### Support inertia mobility and occupation
+
+Support can involve circulation, finite-strain elasticity, order/front energy, electric flux and occupied modes. Each has a different dependence on radius, shape and material history. A radial minimum does not establish stability of all shape modes, and a supported shape may still be pinned to the lattice or an extended vortex.
+
+The recent weak degree-12 standing-wave brace fails its amplitude requirement on the tested radii. Other native modes have calculated positive or negative forces depending on the displacement. Trapping, outward pressure, restoring sideways force, lifetime and spontaneous occupation are separate properties. The current step-10 breathing mode is parked. Do not treat stored wave energy as a selected ground-state support. [Wave-force bounds](../software/stage1_solver/reports/mouth_gallery_action.md)
+
+Measure rest/excess energy, translational inertia and gravitational response on the same object and reference. Internal energy or binding can change these quantities; the model must determine how. Fixed-end bend mass and added mass for an impermeable sphere are useful comparisons, not interchangeable particle masses. An independently justified effective boundary law can supply useful forces and energy exchange before every interior degree of freedom is resolved. [Energy current and boundary-law scope](../software/stage1_solver/reports/mouth_stress_energy.md)
+
+The broader source-particle requirements remain visible during force brainstorming:
+
+| Property | Target and current limitation |
+|---|---|
+| Rest and released energy | Relate measured rest energy and inertia consistently with the intended relativistic behavior, including `E₀=Mc²`, and account for the energy emitted in annihilation or transitions. The present carrier energy current and push inertia do not establish that comparison for one physical throat. |
+| Spin one half | Realize the required rotation response and its relation to angular momentum and magnetic moment. Conditional holonomy/rotor constructions exist; ordinary rotation in two spatial planes does not establish the result. Protection must survive the deformations and order loss allowed by the material. |
+| Antimatter partners | Allow opposite electric charge with positive inertia and gravitational response, and derive contact/annihilation outcomes. Reversing charge is not automatically reversing drainage. |
+| Particle families | Derive different persistent states and their masses from common material laws. The particular axial/support ladder failed; the newer unequal mode-addition energies are internal spectroscopy, not a replacement family derivation. |
+| Neutral and composite objects | Explain support and gravity when total electric charge vanishes; include binding and field energy in their measured response. Finite knots and connected throats remain candidates, not demonstrated nuclear particles. |
+
+[Particle evidence and historical qualifications](model_recovery_evidence_audit.md#4-particle-characteristics)
+
+### Cross-sector comparisons
+
+| Change made with the material law fixed | What it distinguishes |
+|---|---|
+| Reverse electric state while retaining inward drainage | Electric sign reversal with positive inertia and continued gravitational attraction; distinguishes `q_e` from `Q_d`. |
+| Reverse circulation or spin at fixed electric state | Magnetic moment and transverse forces versus electric charge; distinguishes `Γ` from `q_e`. |
+| Change radius or internal occupation within a physical family | Intake, force, inertia, charge spacing and optical coupling without per-state retuning. |
+| Translate or rotate the entire source | Current coupling, frame dragging, drag and the field of a moving source, including the reaction on the medium. |
+| Change ambient potential or material state | Shared bending/delay profile, clock response and dimensionless ratios. |
+| Compare motion relative to the medium | Preferred-frame effects, rods/clocks and propagation; one stationary speed match is insufficient. |
+| Change source frequency | Dispersion, mode conversion, radiation channels, absorption and reaction with the same contact law. |
+| Release a support or allow order loss | Mobility, charge retention/transfer, energy supply and whether the assumed excitation survives. |
+
+These are questions for the full model, not a demand to execute every experiment at once. The conceptual discussion should use them to detect conflicts and identify informative calculations.
+
+## Candidate mechanisms for the next discussion
+
+| Candidate family | Why retain it | Main question to develop |
+|---|---|---|
+| Coherent drainage with material-supported neck | Conditional attraction and inertia, held material equilibrium and frozen narrowing opposition already exist. | Which driving condition and material law select an open mobile family with the required source/response ratios? |
+| Circulation and finite elastic/order stresses | They can contribute support, angular momentum and shape-dependent energy. | Can their continuation and anchoring allow finite-energy localized motion without unwanted transverse forces? |
+| Supplemental width strain and loading | Measured face loads and material response can alter propagation and throat energy. | Does one physical response produce the optical tail/sign and compatible mechanics, rather than independent fitted profiles? |
+| Nonlinear twist and compact angular contacts | Explicit material examples transmit signed turns and waves. | Which structure binds a conserved electric unit, selects the sign, survives feeding and has the needed kinetic law? |
+| Unified angular electric and optical field | Conditional static stress, waves and source/detector calculations share a field in specific tests. | Realize its patched flux and current at a physical throat while preserving light and compatible bulk behavior. |
+| Added link/Maxwell description attached to material | Controlled localization and force benchmarks clarify the response needed. | Identify its material origin and attachment; a supplied Maxwell action is not already emergence from the neutral carrier. |
+| Trapped and travelling nonlinear modes | Internal spectra and force calculations are available. | Determine physical occupation, lifetime, support and moving energy/momentum rather than assign them. |
+| Collective tensor deformation | Needed if the model is to explain gravitational-wave strain. | Identify a real deformation variable and source/detector coupling distinct from scalar width and optical polarization. |
+| Separate microscopic quantum-medium construction | May address quantization and internal degrees of freedom. | State the architectural change explicitly and compare its predictions; it is not a prerequisite established by the classical throat results. |
+
+The failed scalar-bend Coulomb sign, original odd-channel range, compact-drain Bernoulli optical source, weak degree-12 brace, particular `1:9:25` mass ladder and exactly universal fixed-depth rigid family remain failed implementations. They do not reject every member of the candidate families above. Historical conditional PN matches remain available as response benchmarks.
+
+Strong/weak force ideas, finite composite knots, antimatter formation and spin one half remain in the broader particle inventory. The current discussion focuses on gravity, light and charge/magnetism, with particle properties included where they determine those sources and responses. No strong/weak implementation or replacement particle-family derivation is supplied by this document. [Preserved broader inventory](model_recovery_evidence_audit.md#3-strong-and-weak-force-ideas)
+
+## Iteration with the user and another AI
+
+The next phase is physical brainstorming across the full target map. Start from the existing results and propose a plausible common-medium mechanism, rather than treating a desired acceleration, charge or wave equation as an unexplained property assigned to the mouth.
+
+For each substantive proposal, record a short entry in this document or a linked focused note:
+
+1. **Physical idea:** what moves, strains, rotates, converts or stores energy, and where it resides.
+2. **New assumption:** the local law, degree of freedom, coupling or boundary condition being introduced, with its motivation.
+3. **Targets addressed:** which gravity, light and charge behaviors it could explain, and which remain unassigned.
+4. **Other consequences:** effects on support, inertia, modes, charge conservation, bulk response and energy/momentum exchange.
+5. **Independent input and prediction:** what fixes each parameter and what second preparation is predicted with it unchanged.
+6. **Discriminator and disposition:** a feasible calculation or observation distinguishing a plausible alternative; keep, revise, reject within a stated scope, or leave open.
+
+This is a compact discussion record, not a new review apparatus. A postulated material law is permitted and must be labeled; assigning the final force to the mouth leaves its material origin open. Do not silently choose a candidate, start a large calculation, reopen paused runs or replace the throat architecture merely because it appears in the brainstorming inventory.
+
+**Opening question for the next iteration:** Which organization and interactions of this one medium could let a draining throat retain a stable signed internal state, transmit force and move, while its surroundings support the required optical and gravitational responses? Develop candidates against the entire map and identify where one proposal helps or conflicts with another sector.
+
+## Document roles and supersession
+
+This document supersedes older broad maps as the **current target inventory and brainstorming direction**, by the user's 26 November 2026 instruction. It preserves their historical calculations and does not overwrite accepted result scopes or frozen source files.
+
+| Document or group | Role from this checkpoint onward |
+|---|---|
+| This document | Current common-medium targets, candidate mechanisms, open physical questions and discussion updates. |
+| [Evidence audit](model_recovery_evidence_audit.md) | Retained recovery snapshot and detailed evidence/provenance; its references to then-current work are dated. Its final narrow next-step emphasis does not restrict the broader brainstorming direction here. |
+| [STATUS](../STATUS.md) and cited sector reports/manifests | Current computation state and evidence for numerical/algebraic claims. |
+| [Substrate requirements](../research/pde_ledger_v3/SUBSTRATE_REQUIREMENTS.md) and accepted step records | Detailed conditional obligations and results, with their original scopes. |
+| [0PN roadmap](zero_pn_free_fall_roadmap.md) | Retained sector calculation plan. It does not limit conceptual discussion of other sectors. |
+| `model_map.md`, `model_definition_audit.md`, `toy_model_ontology_summary.md`, `native_light_em_and_vortex_throat_interpretation.md` | Historical maps/definitions/interpretations, superseded as the current cross-sector synthesis. Valid derivations and scoped interpretations remain citable. |
+| `development_plan.md`, `derivation_walkthrough_plan.md`, `em_medium_first_generative_plan.md`, `em_sector_reconsideration.md`, `em_gravity_requirements_inversion.md` | Historical planning and method decisions. Their “current,” “next” or selected-mechanism statements do not launch present work. |
+| `conceptual_foundation.md`, `light_em_support_reassessment.md`, `light_em_investigation_handoff.md`, `cross_sector_research_burdens_and_compatibility_gates.md` | Historical conceptual/reassessment/review material; consult the evidence cited there for its actual scope. |
+| `em_charge_attribute_requirements.md` | Mixed historical architecture and newer charge checkpoint. Retain the November requirement/evidence sections; its July architectural prescription is not the current selected ontology. |
+| `light_guided_photon_soliton_research_plan.md` | A retained candidate plan, not an established or uniquely selected photon construction. |
+
+Older files receive prominent status links rather than being deleted or moved, so citations continue to work. For conflicts, the user's latest direction governs task scope; the latest relevant accepted/scoped evidence governs scientific claims. This synthesis records no new physics run and claims no new formal review.
+
+## Current stopping point
+
+The checkpoint preserves the evidence audit and existing throat visualization. This document establishes the shared targets and candidates for the next discussion. Radius four remains paused at accepted outer step 10; its relaxed neck, physical mobility and whole-mouth free-fall response remain unresolved. Charge formation/conservation, a common source-light coupling, the physical optical source and a tensor gravitational-wave channel also remain open. The next action is the user's planned iteration with another AI using this map, not an automatic continuation of an older execution plan.

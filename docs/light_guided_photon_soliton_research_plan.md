@@ -1,3 +1,5 @@
+> **Document role updated 26 November 2026.** Retained candidate plan. A guided classical photon-soliton is an open hypothesis, not an established or uniquely selected light mechanism; no calculation is launched by this plan. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+
 # Guided Light and the Photon-Soliton Research Program
 
 ## Status and purpose

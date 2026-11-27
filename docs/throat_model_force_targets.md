@@ -304,6 +304,8 @@ This is a compact discussion record, not a new review apparatus. A postulated ma
 
 **Opening question for the next iteration:** Which organization and interactions of this one medium could let a draining throat retain a stable signed internal state, transmit force and move, while its surroundings support the required optical and gravitational responses? Develop candidates against the entire map and identify where one proposal helps or conflicts with another sector.
 
+**Recorded discussion entry (27 November 2026):** [Two-sided brane brainstorming, experiment review, and open to-dos](two_sided_brane_brainstorming_2026-11-27.md) reviews the three checkpointed working batches (`44040e04`), records the clarified two-sided `+w`/`-w` brane-and-charge picture, states the six-point candidate entry for isochoric order-boundary thinning with reversible bulk angular loading, and lists the prioritized brainstorming and discriminator to-dos. This is a working discussion record, not an accepted law or launch authorization.
+
 ## Document roles and supersession
 
 This document supersedes older broad maps as the **current target inventory and brainstorming direction**, by the user's 26 November 2026 instruction. It preserves their historical calculations and does not overwrite accepted result scopes or frozen source files.

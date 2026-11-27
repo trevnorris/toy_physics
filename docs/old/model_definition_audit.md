@@ -1,4 +1,4 @@
-> **Document role updated 26 November 2026.** Historical definition audit. Its current-state classifications are superseded as an overview; individual findings must be read with their original model and later sector evidence. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+> **Archived — 26 November 2026. Not a current model or execution plan.** Historical definition audit. Its current-state classifications are superseded as an overview; individual findings must be read with their original model and later sector evidence. Start with [Throat model force targets and candidate mechanisms](../throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../../STATUS.md) for the calculation state. The historical text below is preserved.
 
 # Model definition audit — what is actually DEFINED vs IMPORTED vs OPEN
 

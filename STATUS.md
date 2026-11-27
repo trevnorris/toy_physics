@@ -210,7 +210,7 @@ The [common-medium recap](research/pde_ledger_v3/SUBSTRATE_REQUIREMENTS.md#what-
 
 ## Electric charge requirements checkpoint
 
-The [charge requirements](docs/em_charge_attribute_requirements.md#november-checkpoint--what-a-charge-law-must-explain) collect the mirror, conservation, localization and force tests. The [calculation index](memory/topics/charge-and-electromagnetism.md#november-mouth-calculations-and-where-to-resume) links the working results. The next identified 0PN test is whether a drain leaves a net long-range slab bend after its receiving-side reaction is included.
+The [charge requirements](docs/old/em_charge_attribute_requirements.md#november-checkpoint--what-a-charge-law-must-explain) collect the mirror, conservation, localization and force tests. The [calculation index](memory/topics/charge-and-electromagnetism.md#november-mouth-calculations-and-where-to-resume) links the working results. The next identified 0PN test is whether a drain leaves a net long-range slab bend after its receiving-side reaction is included.
 
 ## Current S15 comparator status
 
@@ -460,7 +460,7 @@ force-balance handoffs. Material destination separates S12's drain-produced dens
 choice from S21's knit compatibility (`R-S21-01`). Each force states the flow it
 needs; S21 compares them, and a mismatch reopens S9b (user, 2026-10-19).
 
-The [throat/EM notes](docs/light_em_investigation_handoff.md) remain **exploratory and paused**, as input to
+The [throat/EM notes](docs/old/light_em_investigation_handoff.md) remain **exploratory and paused**, as input to
 S22/Q2 (with S12/Q3 connections), not adopted constitutive laws. Mixed numerical recovery, centre-drive
 implementation and new leakage workers remain parked. [Closeout, paused notes](research/pde_ledger_v3/steps/S11c_PARTIAL_CLOSEOUT.md).
 

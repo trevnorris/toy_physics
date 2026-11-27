@@ -1,4 +1,4 @@
-> **Document role updated 26 November 2026.** Historical strategy and candidate-selection record. Its selected native-sector gate and founding-method claims do not determine the current brainstorming scope. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+> **Archived — 26 November 2026. Not a current model or execution plan.** Historical strategy and candidate-selection record. Its selected native-sector gate and founding-method claims do not determine the current brainstorming scope. Start with [Throat model force targets and candidate mechanisms](../throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../../STATUS.md) for the calculation state. The historical text below is preserved.
 
 # Medium-first, generative — define the substructure, read off the forces (EM as the open sector)
 

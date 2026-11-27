@@ -26,7 +26,7 @@ PROJECT_ROOT = STAGE1_ROOT.parents[1]
 SCRATCH = STAGE1_ROOT / "_scratch"
 FREEZE_REPORT = STAGE1_ROOT / "reports" / "pathA_24_T0_freeze.md"
 PDE_TEX = PROJECT_ROOT / "research" / "pde" / "paper" / "pde.tex"
-CONCEPTUAL = PROJECT_ROOT / "docs" / "conceptual_foundation.md"
+CONCEPTUAL = PROJECT_ROOT / "docs" / "old" / "conceptual_foundation.md"
 PATHA23_STAGE0 = STAGE1_ROOT / "reports" / "pathA_23_stage0_action_and_contracts.md"
 
 EXPECTED_FREEZE_SHA256 = (

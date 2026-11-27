@@ -1,4 +1,4 @@
-> **Document role updated 26 November 2026.** Historical October reassessment. Its immediate priority and governing-interpretation links are superseded as current direction; the cited results and paused work retain their scopes. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+> **Archived — 26 November 2026. Not a current model or execution plan.** Historical October reassessment. Its immediate priority and governing-interpretation links are superseded as current direction; the cited results and paused work retain their scopes. Start with [Throat model force targets and candidate mechanisms](../throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../../STATUS.md) for the calculation state. The historical text below is preserved.
 
 # Shared light and electric support reassessment
 
@@ -12,7 +12,7 @@ New leakage workers and implementation of the latest selected centre-drive metho
 
 The September accepted [native interpretation](native_light_em_and_vortex_throat_interpretation.md) governs vocabulary and cross-sector interpretation; current calculation records govern computed results. Its sections 3.2, 3.6, 7 and 14 are central here. The July [charge-attribute requirements](em_charge_attribute_requirements.md) describe an earlier additional-sector hypothesis. Their own sections 8 and 9 distinguish conditional spin-ice consistency from a derivation in the existing medium. That route is not silently added to the native material model.
 
-The [v3 charter](../research/pde_ledger_v3/CHARTER.md#two-halves) allows an explicit postulated effective medium and asks whether the sectors' requirements can coexist. A postulate is an input to test, not a derived microscopic mechanism. The newer interpretation also requires the throat's effective mouth condition eventually to be realized by its core dynamics.
+The [v3 charter](../../research/pde_ledger_v3/CHARTER.md#two-halves) allows an explicit postulated effective medium and asks whether the sectors' requirements can coexist. A postulate is an input to test, not a derived microscopic mechanism. The newer interpretation also requires the throat's effective mouth condition eventually to be realized by its core dynamics.
 
 Useful saved results remain:
 
@@ -35,7 +35,7 @@ These facts justify preserving the work while changing the immediate priority. T
 | Throat orientation, s | A defect opens toward +w or -w | This labels candidate charge sign; it does not itself determine force, magnitude or conservation. |
 | Trapped support mode | Internal wave energy may exert stress that helps maintain the throat | Its energy and response must be distinguished from the incident probe wave. |
 
-The thickness and centre distinction is explicit in the existing [native geometry source](../research/pde_ledger_v3/scripts/S11c_a_interface_geometry_sympy_audit.py): `dof_fields` assigns opposite face displacements to DELTA_W and a common displacement to ZETA_C. This was source inspection only; no constructor was called.
+The thickness and centre distinction is explicit in the existing [native geometry source](../../research/pde_ledger_v3/scripts/S11c_a_interface_geometry_sympy_audit.py): `dof_fields` assigns opposite face displacements to DELTA_W and a common displacement to ZETA_C. This was source inspection only; no constructor was called.
 
 A selected light input failing to drive the centre would not show that the centre is absent, nor that an oriented throat cannot source normal displacement. Conversely, retaining a centre coordinate does not prove a healthy, localized electric mediator.
 

@@ -4,7 +4,7 @@
 
 ### What the existing light calculation measures
 
-S9b supplies a transverse displacement of the same material that carries the brane mass density and velocity. Its radar emitter specifies a ray endpoint. In the symmetric sharp slab with positive through-thickness stiffness and free surfaces, the lowest ordinary transverse displacement is constant across depth. The earlier opposite-face angular wave changes sign on exchanging the physical faces. Symmetry gives zero linear transfer between these motions in the resting slab. The prior moving-throat optical coupling contains an undetermined overlap. [S9b material and speed](../../../research/pde_ledger_v3/steps/S9b_light_bending.md) · [Symmetric slab solution](../../em_charge_attribute/reports/flat_mixed_shear.md) · [Moving-throat coupling](../../../docs/native_light_em_and_vortex_throat_interpretation.md)
+S9b supplies a transverse displacement of the same material that carries the brane mass density and velocity. Its radar emitter specifies a ray endpoint. In the symmetric sharp slab with positive through-thickness stiffness and free surfaces, the lowest ordinary transverse displacement is constant across depth. The earlier opposite-face angular wave changes sign on exchanging the physical faces. Symmetry gives zero linear transfer between these motions in the resting slab. The prior moving-throat optical coupling contains an undetermined overlap. [S9b material and speed](../../../research/pde_ledger_v3/steps/S9b_light_bending.md) · [Symmetric slab solution](../../em_charge_attribute/reports/flat_mixed_shear.md) · [Moving-throat coupling](../../../docs/old/native_light_em_and_vortex_throat_interpretation.md)
 
 ### Emission and detection in the same neutral resting medium
 

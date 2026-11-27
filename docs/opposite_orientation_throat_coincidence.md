@@ -2,7 +2,7 @@
 
 ## Status and purpose
 
-This document records a geometric extension and the calculations it requires. It is a derivation plan, not a claim that the required solutions already exist. It supplements, rather than replaces, the canonical [ontology and closure ledger](toy_model_ontology_summary.md). Definitions of flux, gravity-source symbols, projected and full coordinates, and epistemic status are imported from that ontology; the equations repeated here are only those needed to specify the focused two-interface calculation.
+This document records a geometric extension and the calculations it requires. It is a derivation plan, not a claim that the required solutions already exist. It supplements, rather than replaces, the canonical [ontology and closure ledger](old/toy_model_ontology_summary.md). Definitions of flux, gravity-source symbols, projected and full coordinates, and epistemic status are imported from that ontology; the equations repeated here are only those needed to specify the focused two-interface calculation.
 
 This plan is conceptually frozen with the ontology: revisions should now be driven by the slab, spectrum, Green-matrix, source-profile, and nonlinear-throat calculations rather than by adding untested mechanisms.
 

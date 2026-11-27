@@ -18,13 +18,13 @@ hash written in any doc, including this one.
 
 ## ⛔ ORIENTATION BUDGET — read these eight, in order, and nothing else
 
-1. ⭐ `docs/model_map.md` — **READ-FIRST master map**: the throughline, the per-sector atlas, and the
+1. ⭐ `docs/old/model_map.md` — **READ-FIRST master map**: the throughline, the per-sector atlas, and the
    earned/calibrated/R1/departure ledger
 2. `research/pde_ledger_v3/CHARTER.md` — what v3 is, and what its scope **excludes**
 3. `research/pde_ledger_v3/V3_STEP_PLAN.md` — ⭐ **§0 first**, then S0.5 → S2
 4. `research/pde_ledger_v3/DEFECT_REGISTER.md` — the known error surface
 5. `research/pde_ledger_v3/SESSION_REASONING.md` — how we got here
-6. `docs/derivation_walkthrough_plan.md` — **the method**; the charter defers to it and does not
+6. `docs/old/derivation_walkthrough_plan.md` — **the method**; the charter defers to it and does not
    restate it. ⭐ **check 6** (`:138-141`) governs what a mutation may be.
 7. `research/pde_ledger_v2/walkthrough/DECISIONS.md` — ⛔ **overturns the method doc where they
    disagree** (`derivation_walkthrough_plan.md:7-10`); holds O-01, O-02 and the `ħ` finding.
@@ -33,7 +33,7 @@ hash written in any doc, including this one.
 
 ⭐ **Why (1) was added (user decision, 2026-07-31):** this budget's omission of the master map is the
 measured reason the model's recorded throat-support mechanism (trapped standing-wave pressure) was
-invisible to v3 work, and the scope-widening argument itself came from `docs/model_map.md#shared-r1-throat-solve`.
+invisible to v3 work, and the scope-widening argument itself came from `docs/old/model_map.md#shared-r1-throat-solve`.
 
 ⚠ Still a **bounded** list — eight documents, not licence to read the corpus.
 ⛔ **Do not open** the v2 census, manifests, `archive/`, or the 43 stage notes "to get oriented".
@@ -74,7 +74,7 @@ orchestrator who had read the orientation budget.
    ⭐ Right: the throat is held open by **outward trapped standing-wave pressure** against inward brane
    tension plus superfluid backpressure, the trapped mode being a **brane-shear standing wave** with
    Wheeler-**geon** ancestry. ⚠ Contested by a later drain-flow reading, and the one computed result used
-   a scalar surrogate. → `docs/conceptual_foundation.md` §4 (the 2026-06-24 sharpening);
+   a scalar surrogate. → `docs/old/conceptual_foundation.md` §4 (the 2026-06-24 sharpening);
    `software/stage1_solver/decisions/15_em_medium_native_physical_picture.md` §16(B); and **PHASE 4b step
    Q2** in `V3_STEP_PLAN.md`, which now carries all three readings.
 
@@ -120,13 +120,13 @@ orchestrator who had read the orientation budget.
    1 of the simulation ladder** (the one nonlinear throat solve) in `R1_REQUIRED(...)` (`:329`); and "the
    shared R1" in the model map. ⚠ Two of the three are in the same file.
    → `research/pde_ledger_v2/notes/parameter_register.md:268` and `:329`;
-   `docs/model_map.md#shared-r1-throat-solve`.
+   `docs/old/model_map.md#shared-r1-throat-solve`.
 
 9. ⛔ **Wrong: *"the orientation budget is sufficient."***
-   ⭐ Right: **the omission RECURRED.** The first one was `docs/model_map.md`, the READ-FIRST master map
+   ⭐ Right: **the omission RECURRED.** The first one was `docs/old/model_map.md`, the READ-FIRST master map
    — which is why item 1 was missed, and where the scope-widening argument came from. ⚠ **Adding it did
    not make the list sufficient:** a later session read all five and was still missing **three**
-   documents that *govern* the work — `docs/derivation_walkthrough_plan.md` (**the method**, which
+   documents that *govern* the work — `docs/old/derivation_walkthrough_plan.md` (**the method**, which
    `CHARTER.md:16` defers to and ⛔ does not restate), `research/pde_ledger_v2/walkthrough/DECISIONS.md`
    (⛔ **overturns the method doc where they disagree**) and `docs/development_pipeline.md` (the
    **operative process** doc). ⇒ ⭐ **The durable form: a budget that omits a document the charter defers
@@ -166,9 +166,9 @@ a walkthrough step:
   reason for deferring them did not survive checking; the stronger argument is arithmetic — **one**
   nonlinear throat solve is the shared `R1` for gravity `{μ_R, ρ_br}`, electric `bc_selection` **and**
   magnetism `q_T`, so a deliverable naming some siblings and omitting others is **incomplete, not
-  scoped** (`docs/model_map.md#shared-r1-throat-solve`). **PHASE 4b (Q1–Q7)** is the new material.
+  scoped** (`docs/old/model_map.md#shared-r1-throat-solve`). **PHASE 4b (Q1–Q7)** is the new material.
   ⭐ Same commit corrected the **phase-6 knit rule** to **input-vs-consequence**
-  (`docs/derivation_walkthrough_plan.md#knit-rule`).
+  (`docs/old/derivation_walkthrough_plan.md#knit-rule`).
 - `b78dba6e` — **round-1 review folded: 8 blocking.** ⛔ The governing failure is this project's recurring
   one — the widening had been **APPENDED, not APPLIED**. Acceptance criterion ④ — the *definition of
   done* — still read *"the interior debts gravity depends on"*, so an executor could satisfy it with a
@@ -239,13 +239,13 @@ session ran out of context, and a half-fold is what caused three of the previous
    written** (the remainder `O((a²/r²)·Φ_ext/r)` carries **no** mass factor, so force sits opposite
    acceleration), records that as a **typo**, and cites the dimensionally correct form **separately** at
    `4d_1pn_full.tex:886` — ⛔ never as a quotation. ⚠ The repaired form appears nowhere as a quote.
-4. ✅ **DONE — and the residue was in TWO files, not one.** `docs/derivation_walkthrough_plan.md`'s
+4. ✅ **DONE — and the residue was in TWO files, not one.** `docs/old/derivation_walkthrough_plan.md`'s
    phase-6 table cell and its replacement rule carry **only** the corrected input-vs-consequence form
-   (`c13f9329`, `docs/derivation_walkthrough_plan.md#knit-rule`); **S21** in `V3_STEP_PLAN.md`, which still
+   (`c13f9329`, `docs/old/derivation_walkthrough_plan.md#knit-rule`); **S21** in `V3_STEP_PLAN.md`, which still
    stated the **superseded first** replacement, now quotes the corrected rule. ⭐ Fixing the governing doc
    alone would have left the step that *executes* the knit still forbidding exactly what the corrected rule
    expects it to produce.
-5. ⏸ **NARROWED to ONE bullet — both loci this residual named are marked at HEAD.** ✅ `docs/model_map.md`'s
+5. ⏸ **NARROWED to ONE bullet — both loci this residual named are marked at HEAD.** ✅ `docs/old/model_map.md`'s
    §4 earned-surplus list carries both `⛔ CONDITIONAL pending the S14a drain bridge, NOT earned` bullets,
    covering all **three** charter-conditional items (the `1/r²` exponent, the attractive sign, and the
    stage009 `RETURN_RESIDUAL_PREDICTION`) — `7e4dc71d`. ✅ **And the two loci recorded as still open were
@@ -253,20 +253,20 @@ session ran out of context, and a half-fold is what caused three of the previous
    `CONDITIONAL pending the S14a drain bridge` (`:38`), and the `pathA_29` atlas entry (`:97`) now **leads**
    with `⛔ **CONDITIONAL pending the S14a drain bridge, NOT earned**`, the *"held-out FALSIFIABLE
    PREDICTION"* claim explicitly suspended. ⛔ **What is left is one bullet:** `pathA_21c`
-   (`docs/model_map.md#pathA-21c`) still **leads** with the status token **`EARNED (form+sign), CALIBRATED
+   (`docs/old/model_map.md#pathA-21c`) still **leads** with the status token **`EARNED (form+sign), CALIBRATED
    magnitude.`** and carries the same conditional only as a rider at the *end* of a long bullet — so a
    reader scanning bold status tokens reads `EARNED` for the very `r⁻²` + attraction that `pathA_29`
    three lines below marks conditional. §3.2's preamble (`:93`) reads the same way (*"form/sign/fingerprint
    earned target-blind"* first, rider second). ⇒ ⭐ **Rewrite the leading token**, ⛔ do not append a third
    rider — appending is what left the residue. ⚠ Any fix must be **inline, zero line-count change**: about
-   40 v2 citations point into `docs/model_map.md` by line number. ⚠ The **count** in that list is a
+   40 v2 citations point into `docs/old/model_map.md` by line number. ⚠ The **count** in that list is a
    separate item and is ⛔ **not** an edit — see the pending queue.
 6. ⛔ **OPEN — unchanged.** **A13's branch choice does not propagate through S6** (the kink step): it is
    gated at **S1**, **S5** and **S12** only, and **S6**'s `Register:` line names **A2** alone — while S6
    solves the EL equation for `δ` and `σ_wall` out of the very constants the A13 branch selects.
 
 ⇒ ⭐ **What is left here is #2's deferral, #5's single remaining atlas bullet
-(`docs/model_map.md#pathA-21c`) and #6** — small, and both live ones are
+(`docs/old/model_map.md#pathA-21c`) and #6** — small, and both live ones are
 residue from a correction that was *appended rather than applied*.
 
 ---
@@ -294,12 +294,12 @@ residue from a correction that was *appended rather than applied*.
 4. **`scripts/check_citation_tags.py` owes a review leg.** ⛔ The orchestrator **authored** it
    (`931943d5`), and **the builder is not the reviewer**. ⚠ It is per-tooth ablated but not
    independently reviewed. **Blocker: a fresh reviewer.**
-5. ⚠ **`docs/model_map.md`'s earned-surplus COUNT.** The list is headed *"the earned surplus, **~6–7
-   structural + 1 departure**"* (`docs/model_map.md#earned-surplus`), and the same figure recurs in the
+5. ⚠ **`docs/old/model_map.md`'s earned-surplus COUNT.** The list is headed *"the earned surplus, **~6–7
+   structural + 1 departure**"* (`docs/old/model_map.md#earned-surplus`), and the same figure recurs in the
    **Midway Knob Audit headline** further down the same section. **Three of its items are now
    CONDITIONAL** pending S14a. ⛔ **The count was DELIBERATELY not adjusted, and that is the correct
    state:** the bullets are ⛔ not one-to-one with counted items, and the method doc requires the **§7a
-   closing certification** before any count is quoted (`docs/derivation_walkthrough_plan.md` §7a) —
+   closing certification** before any count is quoted (`docs/old/derivation_walkthrough_plan.md` §7a) —
    recomputing it here would be the exact move that rule forbids. ⇒ **It needs the certification, ⛔ not
    an edit.**
 6. **The `R1` namespace collision** — three different objects share the name (item **8** above): the

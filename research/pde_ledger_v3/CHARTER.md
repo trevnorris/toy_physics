@@ -21,16 +21,16 @@ complex?) has no answer *in the medium* — it is settled by what the drain law 
 demanded it resolved before the steps that would settle it.
 
 ⚠⚠ **Do NOT claim this is "a return to the project's original method."** The record is contested and
-BOTH sides are damaged: `docs/em_gravity_requirements_inversion.md` carries a ⛔ *"SUPERSEDED … Do NOT
-build on it"* banner, and `docs/em_medium_first_generative_plan.md` claims founding-method status for
+BOTH sides are damaged: `docs/old/em_gravity_requirements_inversion.md` carries a ⛔ *"SUPERSEDED … Do NOT
+build on it"* banner, and `docs/old/em_medium_first_generative_plan.md` claims founding-method status for
 **medium-first** while calling requirements-inversion *"not generative"*. ⇒ The direction rests on the
 **user's decision** plus the circularity argument, ⛔ not on a historical claim.
 
 ⚠ For contrast, the change this section originally warned about: census → walkthrough (2026-07-30) cost
 eleven commits and verified no physics.
 
-⇒ The method is `docs/derivation_walkthrough_plan.md`. ⛔ This charter does not restate it and does not
-supersede it. If you find yourself designing new apparatus, stop — that is the failure this project has
+⇒ The historical method record is `docs/old/derivation_walkthrough_plan.md`. Repository method remains in
+`CLAUDE.md` and `AGENTS.md`; the [current full-model target map](../../docs/throat_model_force_targets.md) governs the broader brainstorming direction. Archived plans do not authorize work. If you find yourself designing new apparatus, stop — that is the failure this project has
 already had twice.
 
 ⭐⭐ **Third hard constraint, added 2026-07-31: every step is walked SIDE BY SIDE with the user.** v2 was
@@ -56,7 +56,7 @@ description; it is not a courtesy stop-for-review but a change in who does the d
 
 **Widened 2026-07-31 (user decision): the EM/charge sector is IN scope.** ⭐ The reason is not appetite —
 it is that these are not independent sectors that happen to share a deadline, they share the **same
-unsolved object**. `docs/model_map.md#shared-r1-throat-solve` records that **"One nonlinear throat solve is the shared R1 for
+unsolved object**. `docs/old/model_map.md#shared-r1-throat-solve` records that **"One nonlinear throat solve is the shared R1 for
 gravity `{μ_R, ρ_br}` ... electric `bc_selection`, and magnetism `q_T` — one interior solve collapses
 several knobs at once"**, and the register books charge's debts against that same solve: `Q_E` and
 `bc_selection` each discharge *"under the shared sim-deferred throat solve (sibling of R10/R30)"*
@@ -249,7 +249,7 @@ equation(s) · class per new item · regime · departure.*
 - ⚠ **The v2 walkthrough step records** (`research/pde_ledger_v2/walkthrough/00_*`, `01_*`) are **prior
   art, ⛔ not authority** — v3 derives S1/S2 forward. ⭐ **But `DECISIONS.md` in that directory is
   different: its numbered decisions are USER CALLS and they bind**, and the method doc
-  (`docs/derivation_walkthrough_plan.md:7-10`) records that they **overturn** it where they disagree.
+  (`docs/old/derivation_walkthrough_plan.md:7-10`) records that they **overturn** it where they disagree.
 
 ---
 

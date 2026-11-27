@@ -16,13 +16,13 @@ Branch `ledger-v3-rebuild`. Run `git log --oneline -5` and `git status` first �
 ⛔ do not trust any hash written in a doc, including this one.
 
 ▶ **READ FIRST, AND IN FULL: `research/pde_ledger_v3/SESSION_2026-08-01.md`.**
-⚠ It is the **2026-08-01** record and it governs **for what it covers**. ⛔⛔ **It is NOT the latest.** The **2026-08-02** work — the two halves · `K`/`n_eos` · `ħ` · the drum-head charge picture · **S9, S10 and S11** · the two process changes — lives in **this file**, `CHARTER.md`, `V3_STEP_PLAN.md`, `DEFECT_REGISTER.md`, `steps/` and the memories. ⭐ For the light sector specifically, `steps/S11_stray_longitudinal.md` and `docs/model_map.md` §3.3 are the current statements and supersede anything older. It carries the direction change, the model's foundational
+⚠ It is the **2026-08-01** record and it governs **for what it covers**. ⛔⛔ **It is NOT the latest.** The **2026-08-02** work — the two halves · `K`/`n_eos` · `ħ` · the drum-head charge picture · **S9, S10 and S11** · the two process changes — lives in **this file**, `CHARTER.md`, `V3_STEP_PLAN.md`, `DEFECT_REGISTER.md`, `steps/` and the memories. ⭐ For the light sector specifically, `steps/S11_stray_longitudinal.md` and `docs/old/model_map.md` §3.3 are the current statements and supersede anything older. It carries the direction change, the model's foundational
 postulate, the five standing decisions, what was banked, the simulation track, the open physics, and
 §8 — how the previous session failed, by mechanism. ⛔ Do not start work before reading it.
 
 ▶ **THEN the orientation budget — and it is EIGHT documents, not the five `NEXT_SESSION.md` lists.**
 The three it omits all govern:
-- `docs/derivation_walkthrough_plan.md` — the method; **§5a** is why the registry is grown forward
+- `docs/old/derivation_walkthrough_plan.md` — the method; **§5a** is why the registry is grown forward
 - `research/pde_ledger_v2/walkthrough/DECISIONS.md` — ⛔ overturns the method doc where they disagree
 - `docs/development_pipeline.md` — the operative process doc
 

@@ -1,4 +1,4 @@
-> **Document role updated 26 November 2026.** Historical vision document. The older redirection to model_map.md below is also historical; use the new reference for the current physical picture. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+> **Archived — 26 November 2026. Not a current model or execution plan.** Historical vision document. The older redirection to model_map.md below is also historical; use the new reference for the current physical picture. Start with [Throat model force targets and candidate mechanisms](../throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../../STATUS.md) for the calculation state. The historical text below is preserved.
 
 # Conceptual Foundation — what each part of the model physically IS
 

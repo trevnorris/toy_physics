@@ -5,7 +5,8 @@ Seventeen controls. Every one exists because ignoring it cost a session — none
 out of the way; it changes presentation, **never authority** (design + preservation map:
 `CLAUDE_streamline_proposal_2026-09-05.md`; the M/E/G/S controls were preservation-checked against the
 prior version by two independent legs before commit).
-Full process: `docs/development_pipeline.md`. What we're building: `docs/development_plan.md`.
+Full process: `docs/development_pipeline.md`. Current physical model and targets: `docs/throat_model_force_targets.md`.
+Superseded model overviews and plans: `docs/old/README.md` (historical reference only).
 Where we are: `STATUS.md`.
 
 ⭐ **Correctness override (R11):** cost is **never** a reason to drop a control, narrow a check, or skip a

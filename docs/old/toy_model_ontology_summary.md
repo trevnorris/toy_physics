@@ -1,4 +1,4 @@
-> **Document role updated 26 November 2026.** Historical ontology and closure ledger. Superseded as the current cross-sector synthesis and selection of mechanisms; its definitions and conditional branch calculations remain references. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+> **Archived — 26 November 2026. Not a current model or execution plan.** Historical ontology and closure ledger. Superseded as the current cross-sector synthesis and selection of mechanisms; its definitions and conditional branch calculations remain references. Start with [Throat model force targets and candidate mechanisms](../throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../../STATUS.md) for the calculation state. The historical text below is preserved.
 
 # Ontology and Closure Ledger of the Toy Analog Physics Model
 
@@ -6,7 +6,7 @@
 
 This document is the canonical statement of what the model postulates, defines operationally, derives under stated assumptions, leaves open, and treats as a failure condition. It also serves as the frozen derivation-provenance and closure ledger. It describes a **classical toy analog**, not a claim that the real universe is literally made this way.
 
-The focused [opposite-orientation derivation plan](opposite_orientation_throat_coincidence.md) imports definitions and epistemic status from this ontology and develops the detailed two-interface contact calculation; it is not a second canonical source of definitions.
+The focused [opposite-orientation derivation plan](../opposite_orientation_throat_coincidence.md) imports definitions and epistemic status from this ontology and develops the detailed two-interface contact calculation; it is not a second canonical source of definitions.
 
 **Conceptual freeze rule.** After the present technical cleanup, new mechanisms, coefficients, or ontology branches should be added only when an explicit derivation exposes a missing assumption or a failed closure test. The next default step is calculation within this ledger, not further speculative expansion.
 
@@ -492,7 +492,7 @@ For the illustrative equal-amplitude outward pair, \(h_t^{\rm tot}=a_c\), so bef
 d_w^{\rm core}\simeq H_{\rm br}+2a_c.
 \]
 
-Projected mouth footprints can therefore overlap without full four-dimensional core contact. The fields \(h_\pm\) cease to be sufficient if overhangs, necks, reconnection, pinch-off, or topology change occurs; the parent fields and core level sets must then supply the full geometry and an interface-graph-independent ambient core-set distance. Whether exact projected coincidence yields separated cores, contact, reconnection, annihilation, exclusion, or a neutral composite is an open short-range question developed in the [opposite-orientation derivation plan](opposite_orientation_throat_coincidence.md).
+Projected mouth footprints can therefore overlap without full four-dimensional core contact. The fields \(h_\pm\) cease to be sufficient if overhangs, necks, reconnection, pinch-off, or topology change occurs; the parent fields and core level sets must then supply the full geometry and an interface-graph-independent ambient core-set distance. Whether exact projected coincidence yields separated cores, contact, reconnection, annihilation, exclusion, or a neutral composite is an open short-range question developed in the [opposite-orientation derivation plan](../opposite_orientation_throat_coincidence.md).
 
 Because parent fields may have noncompact tails, a nonlinear core is not the literal support of every disturbed field. Choose a solved, invariant or operationally specified localized core diagnostic \(\mathcal I_a(\mathbf X)\)—for example order depletion, defect density, or conversion intensity—and define a thresholded core set
 
@@ -1504,7 +1504,7 @@ This table records claim maturity rather than merely whether a script ran. “De
 
 Any change to a frozen input requires updating its row, rerunning every real downstream derivation listed here, and marking dependent claims as reopened until that propagation is complete.
 
-The [mechanical synchronization check](../software/check_ontology_shared_definitions.py) guards the repeated definitions of \(h_m,h_t\), the two-minus interface reflection map, the flux identity, \(\mathcal C_{\rm th}\), and the graph-regime core gap across this ontology and its focused companion. A passing result establishes documentation consistency only; it is not mathematical or physical validation.
+The [mechanical synchronization check](../../software/check_ontology_shared_definitions.py) guards the repeated definitions of \(h_m,h_t\), the two-minus interface reflection map, the flux identity, \(\mathcal C_{\rm th}\), and the graph-regime core gap across this ontology and its focused companion. A passing result establishes documentation consistency only; it is not mathematical or physical validation.
 
 ## 17. Explicit failure conditions
 

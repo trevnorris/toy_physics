@@ -6,6 +6,8 @@ Research sandbox for a one-medium brane and draining-throat model, with conditio
 
 > **Current physical target map:** [Throat model force targets and candidate mechanisms](docs/throat_model_force_targets.md). Start here for the full gravity, light and charge/magnetism picture and the next brainstorming discussion. The [recovery evidence audit](docs/model_recovery_evidence_audit.md) preserves the detailed result inventory.
 
+> **Older model documents:** Superseded overviews and plans are in [`docs/old/`](docs/old/README.md). They are historical references, not the current model or work instructions.
+
 ## Repository Layout
 
 ### `research/`

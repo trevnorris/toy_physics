@@ -1,4 +1,4 @@
-> **Document role updated 26 November 2026.** Historical reviewer memorandum. Its source documents no longer govern the current synthesis; retain the compatibility questions and their stated assumptions. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+> **Archived — 26 November 2026. Not a current model or execution plan.** Historical reviewer memorandum. Its source documents no longer govern the current synthesis; retain the compatibility questions and their stated assumptions. Start with [Throat model force targets and candidate mechanisms](../throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../../STATUS.md) for the calculation state. The historical text below is preserved.
 
 # Cross-Sector Research Burdens and Compatibility Gates
 
@@ -12,7 +12,7 @@ This memorandum records the largest unresolved cross-sector burdens identified d
 
 - [Ontology and Closure Ledger of the Toy Analog Physics Model](<toy_model_ontology_summary.md>)
 - [Guided Light and the Photon-Soliton Research Program](<light_guided_photon_soliton_research_plan.md>)
-- [Opposite-Orientation Throats, Projected Coincidence, and Core Contact](<opposite_orientation_throat_coincidence.md>)
+- [Opposite-Orientation Throats, Projected Coincidence, and Core Contact](<../opposite_orientation_throat_coincidence.md>)
 
 The three source documents remain authoritative for the model's definitions, epistemic labels, frozen assumptions, and formal failure criteria. This memorandum does not add a new field, force, coefficient, ontology branch, or physical mechanism. It collects reviewer-level inferences about where otherwise separate requirements may place competing demands on one frozen parent system.
 

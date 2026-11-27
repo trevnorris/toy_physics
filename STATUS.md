@@ -2,6 +2,8 @@
 
 ## Common-medium research
 
+**Review follow-up, 26 November 2026:** the [source audit](docs/force_target_review_followup.md) restores existing `S_leak`/conversion, width response, angular zero-mode/current and charged-collar results to the [current target map](docs/throat_model_force_targets.md). This is a documentation audit, not a new physics run. Radius four remains paused; radius three remains blind.
+
 **Current model-development direction, 26 November 2026:** use the [full throat force targets and candidate mechanisms](docs/throat_model_force_targets.md) for the next brainstorming iteration with the user and another AI. Gravity, light and charge/magnetism must constrain the same material picture; completing 0PN is not a prerequisite for that discussion. The [recovery audit](docs/model_recovery_evidence_audit.md) is preserved in checkpoint `20554fe8`. Older overview roles are superseded as listed in the new map. The physical calculation remains paused as recorded below.
 
 **Radius 4 is paused at accepted outer step 10.** The narrowing exit reached 2.72400469 with intake 7.67593208 and a 39.60298% dense, subsonic incident current share. At fixed phase difference the phase sector accounts for essentially the full energy decrease since step 5. A frozen-field probe at exit 2.55896559 reversed the exit force from −0.71119104 to +0.94345665 as interior and exterior crystal energy rose. Sustained drainage at a relaxed neck remains open. [Step-10 decision record, phase ensemble and seven exit probes](software/stage1_solver/reports/mouth_r4_pause10.md)

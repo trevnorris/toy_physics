@@ -4,7 +4,7 @@ Status: conceptual assessment only. Claude's literal verdict is **REQUIRES A PHY
 
 The useful finding is that **a stiff signed mouth does not establish the desired electric-force sign**. A simple conservative mouth-displacement model has a conditional sign obstruction. That is a reason to examine its physical coupling and work, not a universal rejection of the vortex throat, and not proof that an external power supply is necessary.
 
-The September [native interpretation](native_light_em_and_vortex_throat_interpretation.md), especially sections 3.2–3.6, 7 and Appendix C, remains the interpretation baseline. The goal remains like-orientation repulsion and opposite-orientation attraction from the same throat mechanism, with the same mechanism's light response and energy exchanges accounted for.
+The September [native interpretation](old/native_light_em_and_vortex_throat_interpretation.md), especially sections 3.2–3.6, 7 and Appendix C, remains the interpretation baseline. The goal remains like-orientation repulsion and opposite-orientation attraction from the same throat mechanism, with the same mechanism's light response and energy exchanges accounted for.
 
 ## What the report supports
 

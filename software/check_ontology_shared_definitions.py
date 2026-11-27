@@ -6,7 +6,7 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-ONTOLOGY = ROOT / "docs" / "toy_model_ontology_summary.md"
+ONTOLOGY = ROOT / "docs" / "old" / "toy_model_ontology_summary.md"
 COMPANION = ROOT / "docs" / "opposite_orientation_throat_coincidence.md"
 
 

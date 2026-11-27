@@ -20,7 +20,7 @@ These are assessed paper identities. They do not require another wording-only re
 
 ## The source follow-up narrows the missing physics
 
-The September [native interpretation, sections 3.2 and 5.3](native_light_em_and_vortex_throat_interpretation.md) already declares in-plane `u` to be physical material displacement and supplies its homogeneous quadratic inertia. The original [S11c-a definition, sections 1a and 1c](../research/pde_ledger_v3/directives/S11c_a_SHARED_PHYSICS.md) is even more explicit:
+The September [native interpretation, sections 3.2 and 5.3](old/native_light_em_and_vortex_throat_interpretation.md) already declares in-plane `u` to be physical material displacement and supplies its homogeneous quadratic inertia. The original [S11c-a definition, sections 1a and 1c](../research/pde_ledger_v3/directives/S11c_a_SHARED_PHYSICS.md) is even more explicit:
 
     x(X,t) = X + u(X,t)
     T_u = (1/2) rho_br^0 |partial_t u|^2.

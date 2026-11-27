@@ -1,7 +1,8 @@
 # v3 STEP PLAN — gravity, light, gravitomagnetism, charge, magnetism
 
 **Read `CHARTER.md` first** (scope, what it excludes, the two hard constraints). This file is the
-step-by-step route. **Method**: `docs/derivation_walkthrough_plan.md` — ⛔ not restated here.
+step-by-step route. **Historical method record**: `docs/old/derivation_walkthrough_plan.md` — not restated here.
+The [current full-model target map](../../docs/throat_model_force_targets.md) governs the broader brainstorming direction; archived plans do not authorize work. Repository method remains in `CLAUDE.md` and `AGENTS.md`.
 
 ---
 
@@ -78,7 +79,7 @@ medium block"* (S9) **collide**, because the live seed **already** carries `Q.me
 ⚠ **`R`-number namespace hazard — `R⟨n⟩` and `R1`-the-rung are DIFFERENT namespaces.** `R⟨n⟩` (`R1`,
 `R3`, `R10`, `R60`–`R73`) are **parameter-register edges** (`parameter_register.md:268` —
 `| R1 | c_s0 = √(5K ρ0⁴/m_GNLS) | DERIVED |`); `R1`-the-**rung** is the **one nonlinear throat solve**
-(`parameter_register.md:329` — `R1_REQUIRED(bc_selection)`; `docs/model_map.md#shared-r1-throat-solve`).
+(`parameter_register.md:329` — `R1_REQUIRED(bc_selection)`; `docs/old/model_map.md#shared-r1-throat-solve`).
 ⛔ `R1_REQUIRED(x)` means **blocked on the throat solve**, ⛔ **not** on the sound-speed edge `R1`. {#s05-r-namespace-hazard}
 
 ⇒ Executing S1–S3 against the seed as-is either **accepts the O-01 universe hole** or requires surgery
@@ -111,7 +112,7 @@ dead; this is **not yet born**.
 A retired-but-present row is dead weight a reader must filter.
 
 ⭐ **The precedent is deletion.** Step ① deleted `Q.medium.a_pin` outright — *"`Q.medium.a_pin` are
-**deleted**, and no class needs picking"* (`docs/derivation_walkthrough_plan.md#classification-test`).
+**deleted**, and no class needs picking"* (`docs/old/derivation_walkthrough_plan.md#classification-test`).
 
 ⚠ This also **moots** any question about whether removed quantities keep their `source_loci` — there are
 no removed-but-present rows.
@@ -460,7 +461,7 @@ rethink produced is carried by the **`h`-branon**. The committed sources keep th
   *"It is NOT the committed charge scalar (that's the `h`-branon, `h≠u_L`; `h` remains the committed
   mediator for the conditional `1/R²` falloff); `u_L` is a separate charge-odd density mode BC'd to
   relax to 0."*
-- `docs/model_map.md#superseded-charge-routes` — the *"leftover-scalar `u_L`-clamp"* is listed among the
+- `docs/old/model_map.md#superseded-charge-routes` — the *"leftover-scalar `u_L`-clamp"* is listed among the
   **superseded** charge routes.
 
 ⇒ ⛔ **Never write that the stray longitudinal *is*, *becomes*, or *supplies* the `±w` displacement.**
@@ -468,9 +469,9 @@ rethink produced is carried by the **`h`-branon**. The committed sources keep th
 ⚠⚠ **FALSIFIED ROUTE — the wrong-power signature** (user, recalling the history 2026-07-31).
 Charge-as-a-4D-interaction-seen-as-a-3D-shadow gives **`1/r³`**; the brane-tug (`±w` puncture) view gives
 **`1/r²`**. ⛔⛔ **This is RECALLED HISTORY, ⛔ not a located computation.** The *power-counting statement*
-is in the corpus — `docs/conceptual_foundation.md:236` (*"a source acting through the **4D bulk** naively
+is in the corpus — `docs/old/conceptual_foundation.md:236` (*"a source acting through the **4D bulk** naively
 gives the **wrong** falloff (4-space → `1/R²` potential → `1/R³` force)"*) and
-`docs/em_sector_reconsideration.md:62` (*"**CORRECTED (was backwards).** A finite bulk source gives
+`docs/old/em_sector_reconsideration.md:62` (*"**CORRECTED (was backwards).** A finite bulk source gives
 `1/r³` at large `r`, not `1/r²`"*) — but the **calculation that landed `1/r³` for charge is
 `UNLOCATED IN CORPUS`**; ⛔ do not cite one, and ⛔ do not manufacture a locus for it.
 
@@ -533,7 +534,7 @@ composition. [Joint disposition, mixed-term issue](_measurements/S11c_upstream_r
 interpretation needs the drain frozen. Nothing transfers to live conversion without its own dynamics.
 [Clean-condition disposition, round 5](directives/_measurements/S11c_d_clean_condition_review_disposition.md).
 Real defect support and response remain Q2/Q3/S22 work; S20a retains speed calibration and S22/R10 its
-proposed derivation. The [exploratory throat/EM notes](../../docs/light_em_investigation_handoff.md)
+proposed derivation. The [exploratory throat/EM notes](../../docs/old/light_em_investigation_handoff.md)
 are paused inputs to those later questions, not adopted laws.
 
 #### ⭐ `S_leak` EXISTS ALREADY, and it is an IDENTITY — ⛔ not an ansatz {#s11b-sleak}
@@ -851,7 +852,7 @@ PARTIAL; it did not establish a linear charge holder, nonuniform confinement or 
 The question remains relevant to this phase, but a loss number is not a prerequisite for every Q-sector
 calculation, and the partial result is not a no-go for linear support. [S11c closeout, downstream uses](steps/S11c_PARTIAL_CLOSEOUT.md).
 Actual holder/response choices remain Q2/S22; the nonlinear-parent debt C6 is neither discharged nor
-proved necessary by the unresolved scattering benchmark. The [paused exploratory notes](../../docs/light_em_investigation_handoff.md)
+proved necessary by the unresolved scattering benchmark. The [paused exploratory notes](../../docs/old/light_em_investigation_handoff.md)
 are input to those questions, not an adopted core model.
 
 ⛔⛔ **AND "GO NONLINEAR" IS NOT A MATTER OF KEEPING MORE TERMS.** ⚠ **C6**: every form in the corpus is
@@ -918,7 +919,7 @@ physical holder** — ⛔ do not write "the deflection is held by the puncture" 
 agent holds the throat open is exactly what the deferred nonlinear throat solve is for.
 1. **Trapped standing-wave pressure.** The equilibrium throat radius `R*` is set by **outward**
    trapped-wave pressure against **inward** brane TENSION plus ground-state superfluid BACKPRESSURE
-   (`docs/conceptual_foundation.md:483`); the trapped mode is a **brane-shear standing wave** with
+   (`docs/old/conceptual_foundation.md:483`); the trapped mode is a **brane-shear standing wave** with
    Wheeler-**geon** ancestry
    (`software/stage1_solver/decisions/15_em_medium_native_physical_picture.md:304-306`), whose *"only job
    is **structural** — it holds the throat **open**"*
@@ -960,7 +961,7 @@ tier-A"* (`parameter_register.md:143`, edge **R65** `:331`;
 `software/em_charge_attribute/puncture_deflection_electric_sign_result.md:51`).
 
 **What it waits on — ⛔ THREE DIFFERENT CLASSES, not one bucket.** ⛔ Give each item the method doc's
-class (`docs/derivation_walkthrough_plan.md#classification-test`); ⛔ the shared `FREE-UNREDUCED` register label is **not**
+class (`docs/old/derivation_walkthrough_plan.md#classification-test`); ⛔ the shared `FREE-UNREDUCED` register label is **not**
 a class, and one of these is not an interior debt at all:
 - **`a`** (throat mouth radius) — **`postulated`**: `FREE-UNREDUCED`, ⛔ **no defining equation**, value
   undetermined, and ⛔ **no named reduction route** (`parameter_register.md:132`). ⚠ **Count `a` only** —
@@ -1015,10 +1016,10 @@ J_{T,i} = q_T s_i η_a V_i
    ⛔ **Route A never touches `J_T`** (`ledger_stage036_route_a_maxwell_darwin_reference.md:214`) — it is a
    reference object, ⛔ not the moving-throat result.
 3. **The direct moving-throat route (Route B)** — ⛔ **R1**: `R1_REQUIRED(direct_moving_throat)`, its
-   magnitude carried by `q_T` (`parameter_register.md:238`, R71 `:337`; `docs/model_map.md#q-direct-route-b`).
+   magnitude carried by `q_T` (`parameter_register.md:238`, R71 `:337`; `docs/old/model_map.md#q-direct-route-b`).
 4. **The structural COMPARISON of the two routes** — `BOOST_STRUCTURAL_RELATION_HOLDS`, **EARNED
    target-blind**: tensor structure, `R⁻²` falloff and `O(V₁V₂)` order agree, with the prefactor-stripped
-   kernels symbolically equal (`parameter_register.md:238`; `docs/model_map.md#magnetism-part-v`). ⛔ **Emergent Lorentz
+   kernels symbolically equal (`parameter_register.md:238`; `docs/old/model_map.md#magnetism-part-v`). ⛔ **Emergent Lorentz
    is NOT claimed** — that needs `δ_BA = 0` **and** `r_cone = 1` **and** a closed `O(v⁴/c_γ⁴)`.
 
 **Expected new:** the throat current **form**, the Route-A **reference** kernel, and the **structural**
@@ -1155,7 +1156,7 @@ predictive — absolute constants are convention here, and only dimensionless ra
 
 ### S21 · What light and gravity share
 Both ride the brane; both consume `{ρ_br, μ_R}`. ⛔ **Use the method doc's CORRECTED rule**
-(`docs/derivation_walkthrough_plan.md#knit-rule`), ⛔ **not** the earlier blanket ban on anything new:
+(`docs/old/derivation_walkthrough_plan.md#knit-rule`), ⛔ **not** the earlier blanket ban on anything new:
 
 > ⛔ the knit may not introduce a new **input** — action, constitutive, source or BC — **that revises what
 > an earlier sector already derived** (such an input falsifies **completeness of the proposed substrate**,
@@ -1228,7 +1229,7 @@ cannot bank without confronting them. ⚠ **C9 is a live source disagreement** (
 *"likely DERIVED"* for the same three symbols): preserve both readings as unresolved; ⛔ do not pick one
 silently.
 ⭐⭐ **The organizing spine is ONE nonlinear throat solve** — ⛔ not a per-sector debt list
-(`docs/model_map.md#shared-r1-throat-solve`):
+(`docs/old/model_map.md#shared-r1-throat-solve`):
 
 > *"One nonlinear throat solve is the shared R1 for gravity {μ_R, ρ_br} … electric `bc_selection`, and
 > magnetism `q_T` — one interior solve collapses several knobs at once"*
@@ -1260,7 +1261,7 @@ is undeclared (**C4**), `m_defect` has only a dimensional bridge (**C3**), and n
 
 **(i-b) Throat interior — charge-side** (PHASE 4b; siblings of R10/R30,
 `parameter_register.md:143`, `:329`). ⛔ **One heading is not one class.** The class column is the method
-doc's — `debt` · `postulated` · `calibrated` (`docs/derivation_walkthrough_plan.md#classification-test`) — and ⛔ a
+doc's — `debt` · `postulated` · `calibrated` (`docs/old/derivation_walkthrough_plan.md#classification-test`) — and ⛔ a
 **blocked OUTPUT is not an input debt at all**:
 
 | quantity | class | what it blocks / why listed |
@@ -1285,7 +1286,7 @@ recorded as **siblings of the ONE deferred throat-interior solve**, via R30/R33/
 (`parameter_register.md:49`), which is why they re-appear sector-by-sector above.
 ⛔ **That sibling relation is WEAKER than a six-way collapse, and the map says so in as many words:**
 gravity's shared R1 is `{mu_R, rho_br}` via **R10 + R30 + R33 — *"not all six"***
-(`docs/model_map.md#shared-r1-throat-solve`). ⇒ Claim the siblinghood; ⛔ do **not** claim one solve is known to discharge
+(`docs/old/model_map.md#shared-r1-throat-solve`). ⇒ Claim the siblinghood; ⛔ do **not** claim one solve is known to discharge
 all six.
 
 **(ii) Brane constitutive** — would survive a throat solve untouched:

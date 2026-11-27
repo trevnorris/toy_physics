@@ -50,7 +50,7 @@ it, with the coefficient map and review limits stated in [S11b, transverse mode 
 This earns a conditional confinement result; it does not derive the rotational stiffness itself or establish
 its mechanical admissibility. The original `S_leak` window identity is a lead, not an imported authority
 ([plan, S_leak](../research/pde_ledger_v3/V3_STEP_PLAN.md)). Reference/stress/torque closure remains open
-([native interpretation, §§5.7, 14.3](native_light_em_and_vortex_throat_interpretation.md)).
+([native interpretation, §§5.7, 14.3](old/native_light_em_and_vortex_throat_interpretation.md)).
 
 ### 2. Additional motion is retained; nonuniform conversion is unresolved
 This is the direct differentiator. The thickness/breathing (longitudinal-ish) sector genuinely *exists* in

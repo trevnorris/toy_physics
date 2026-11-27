@@ -24,7 +24,7 @@ Where the brane changes, the equations contain conversion routes, but their size
 
 - **UNRESOLVED:** c2 sets the direct three-leg `[0,2]` entry to zero while keeping the iterated product. Retaining `eta*sigma_W` means order counting does not justify that zero. **Whether the complete closed response has a nonzero direct term is unresolved.** This is not proof of a missing physical term or its effect on the benchmark. [Joint disposition, mixed-term issue](../_measurements/S11c_upstream_repair_review_joint_disposition.md); [d, equations](S11c_d_profile_conditioned_scattering.md#equations-what-was-repaired-and-what-remains-open).
 - **UNRESOLVED:** the omega=3 benchmark establishes neither “leakage below 1 ppm” nor physical gain. Source identities, finite packet checks and first-order flux cancellation do not constitute a complete loss calculation. [d, benchmark and intermediate results](S11c_d_profile_conditioned_scattering.md).
-- **OPEN — material audit/Q2/S22:** uniform confinement is derived within the supplied linear model; nonuniform confinement and the physical admissibility of rotational stiffness are not established. That is the useful but limited MacCullagh distinction. [Native interpretation, §§5.7, 14.3](../../../docs/native_light_em_and_vortex_throat_interpretation.md); [framing essay, differentiators](../../../docs/s11_maccullagh_differentiation.md).
+- **OPEN — material audit/Q2/S22:** uniform confinement is derived within the supplied linear model; nonuniform confinement and the physical admissibility of rotational stiffness are not established. That is the useful but limited MacCullagh distinction. [Native interpretation, §§5.7, 14.3](../../../docs/old/native_light_em_and_vortex_throat_interpretation.md); [framing essay, differentiators](../../../docs/s11_maccullagh_differentiation.md).
 
 ## Actual downstream uses and next step
 
@@ -34,6 +34,6 @@ Where the brane changes, the equations contain conversion routes, but their size
 
 ## Exploratory notes, paused
 
-The [throat/EM handoff in docs/](../../../docs/light_em_investigation_handoff.md) indexes the preserved support, oriented-core, conversion/work and elastic-reference notes. These are **exploratory inputs for S22/Q2**, with S12/Q3 connections, not adopted laws or solved throats. Their review disagreements remain with their own assessments. [Phase 1 review, C6](../cleanup_2026_10/PHASE1_REVIEW.md).
+The [throat/EM handoff in docs/](../../../docs/old/light_em_investigation_handoff.md) indexes the preserved support, oriented-core, conversion/work and elastic-reference notes. These are **exploratory inputs for S22/Q2**, with S12/Q3 connections, not adopted laws or solved throats. Their review disagreements remain with their own assessments. [Phase 1 review, C6](../cleanup_2026_10/PHASE1_REVIEW.md).
 
 The full history lives in `archive/pre-cleanup-2026-10-04`; the [cleanup record](../cleanup_2026_10/FINDINGS.md) separates findings from unresolved work. No archived result is upgraded by this closure.

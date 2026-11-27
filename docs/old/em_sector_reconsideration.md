@@ -1,4 +1,4 @@
-> **Document role updated 26 November 2026.** Historical EM hypothesis. Its geon mechanism and claimed resolutions are not established properties of the current physical throat; preserve its scoped calculations and objections as history. Start with [Throat model force targets and candidate mechanisms](throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../STATUS.md) for the calculation state. The historical text below is preserved.
+> **Archived — 26 November 2026. Not a current model or execution plan.** Historical EM hypothesis. Its geon mechanism and claimed resolutions are not established properties of the current physical throat; preserve its scoped calculations and objections as history. Start with [Throat model force targets and candidate mechanisms](../throat_model_force_targets.md) for the current targets, candidates and brainstorming direction, and [STATUS](../../STATUS.md) for the calculation state. The historical text below is preserved.
 
 # EM Sector Reconsideration (v2, panel-hardened) — magnetism from the trapped-light geon in the MacCullagh shear
 

@@ -1,0 +1,44 @@
+{
+  "origin": "Baseline independent review leg, handed off explicitly by the user after Round 3",
+  "baseline_commit": "a635c83c9f8394daf071c9c007cc9ce8d3977428",
+  "included_in_baseline_commit": false,
+  "original_path": "/tmp/review_zero_pn_m1_m3_fc01/indep_box_bias.py",
+  "original_source_sha256": "15f87ab91170d390626ea59340fdea86fc568df3cf71ce193df913f996765286",
+  "original_source": "\"\"\"Reviewer: static periodic-box bias of the held-width two-mouth preparation, by an independent route:\n1/k^2 = int_0^inf exp(-tau k^2) dtau => separable products of truncated 1D theta sums (same odd-N mode set).\nCompares J_box and F_box/F_open with the runs' recorded preparation values, then extends to large L.\"\"\"\nimport json,numpy as np\nfrom scipy.integrate import quad\nrho,Dp=1.0,0.02;R=np.array([1.,4.]);s2=(R/np.sqrt(np.pi))**2\ndef theta(u,L,N,r=0.,deriv=False):\n    n=np.arange(-(N-1)//2,(N-1)//2+1);k=2*np.pi*n/L;e=np.exp(-u*k*k)\n    return np.sum(-k*e*np.sin(k*r)) if deriv else np.sum(e*np.cos(k*r))\ndef Jbox(i,j,d,L,N,deriv=False):\n    s=0.5*(s2[i]+s2[j]);r=d if i!=j else 0.\n    f=lambda tau: (theta(s+tau,L,N,r,deriv)*theta(s+tau,L,N)**2-(0 if deriv else 1))\n    tmax=60*(L/(2*np.pi))**2\n    val=quad(f,0,tmax,limit=2000,points=[1,10,100,1000])[0]\n    return val/L**3\ndef ratio(d,L,N):\n    J=np.array([[Jbox(0,0,d,L,N),Jbox(0,1,d,L,N)],[Jbox(1,0,d,L,N),Jbox(1,1,d,L,N)]])\n    q=np.linalg.solve(J,[Dp,Dp]);Fb=rho*q.prod()*abs(Jbox(0,1,d,L,N,True))\n    Ji=np.array([[1/(4*np.pi*R[0]),1/(4*np.pi*d)],[1/(4*np.pi*d),1/(4*np.pi*R[1])]]);qi=np.linalg.solve(Ji,[Dp,Dp]);Fo=rho*qi.prod()/(4*np.pi*d*d)\n    return J,q,Fb/Fo\nM='/var/projects/toy_physics/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_'\nfor name in ('z05_d40','z05_d40_box','z05_d40_box384','z05_d80','z05_d80_box','z05_d80_box384'):\n    p=json.load(open(M+name+'.json'));c=p['config'];pr=p['rows'][0]\n    J,q,rat=ratio(c['separation'],c['L'],c['N'])\n    print('%-15s L=%d N=%d  J_box(indep)=%s  J_box(run)=%s  D(indep)=%s D(run)=%s  Fbox/Fopen indep=%.10f run=%.10f'%(name,c['L'],c['N'],np.array2string(J.ravel(),precision=10),np.array2string(np.array(pr['J_box']).ravel(),precision=10),np.array2string(rho*q,precision=8),np.array2string(np.array(pr['D_static_box']),precision=8),rat,pr['box_force_ratio_to_open']))\nprint('Extension to larger boxes (dx ~ 0.75, odd N):')\nfor d in (40.,80.):\n    for L in (192,384,768,1536,3072,6144):\n        N=int(L/0.75)|1;J,q,rat=ratio(d,L,N)\n        print('  d=%g L=%5d N=%5d  Fbox/Fopen-1=%+.6f   (Fbox/Fopen-1)*L=%+.3f'%(d,L,N,rat-1,(rat-1)*L))\n",
+  "original_stdout_sha256": "2fedd61197536e27814d3e9f04a82a93e38316960887cd8839c768f0cedc8aa7",
+  "original_stdout": "z05_d40         L=192 N=255  J_box(indep)=[0.0783872509 0.0008539829 0.0008539829 0.0187191241]  J_box(run)=[0.0783872509 0.0008539829 0.0008539829 0.0187191241]  D(indep)=[0.24362474 1.05731168] D(run)=[0.24362474 1.05731168]  Fbox/Fopen indep=1.1064984069 run=1.1064984069\nz05_d40_box     L=256 N=383  J_box(indep)=[0.0786931206 0.001124099  0.001124099  0.019012699 ]  J_box(run)=[0.0786931206 0.001124099  0.001124099  0.019012699 ]  D(indep)=[0.23932758 1.0377786 ] D(run)=[0.23932758 1.0377786 ]  Fbox/Fopen indep=1.0955327740 run=1.0955327740\nz05_d40_box384  L=384 N=511  J_box(indep)=[0.0789755631 0.0014062884 0.0014062884 0.0193064762]  J_box(run)=[0.0789755631 0.0014062884 0.0014062884 0.0193064762]  D(indep)=[0.23510155 1.01879697] D(run)=[0.23510155 1.01879697]  Fbox/Fopen indep=1.0696810588 run=1.0696810588\nz05_d80         L=192 N=255  J_box(indep)=[7.8387250888e-02 1.1243237952e-05 1.1243237952e-05 1.8719124115e-02]  J_box(run)=[7.8387250888e-02 1.1243237952e-05 1.1243237952e-05 1.8719124115e-02]  D(indep)=[0.25499031 1.0682729 ] D(run)=[0.25499031 1.0682729 ]  Fbox/Fopen indep=0.5995734094 run=0.5995734094\nz05_d80_box     L=256 N=383  J_box(indep)=[0.0786931206 0.0001859615 0.0001859615 0.019012699 ]  J_box(run)=[0.0786931206 0.0001859615 0.0001859615 0.019012699 ]  D(indep)=[0.2516718  1.04946693] D(run)=[0.2516718  1.04946693]  Fbox/Fopen indep=0.9274265809 run=0.9274265809\nz05_d80_box384  L=384 N=511  J_box(indep)=[0.0789755631 0.0004268481 0.0004268481 0.0193064762]  J_box(run)=[0.0789755631 0.0004268481 0.0004268481 0.0193064762]  D(indep)=[0.24767353 1.03044599] D(run)=[0.24767353 1.03044599]  Fbox/Fopen indep=1.0293160748 run=1.0293160748\nExtension to larger boxes (dx ~ 0.75, odd N):\n  d=40 L=  192 N=  257  Fbox/Fopen-1=+0.106478   (Fbox/Fopen-1)*L=+20.444\n  d=40 L=  384 N=  513  Fbox/Fopen-1=+0.069671   (Fbox/Fopen-1)*L=+26.754\n  d=40 L=  768 N= 1025  Fbox/Fopen-1=+0.036039   (Fbox/Fopen-1)*L=+27.678\n  d=40 L= 1536 N= 2049  Fbox/Fopen-1=+0.018106   (Fbox/Fopen-1)*L=+27.812\n  d=40 L= 3072 N= 4097  Fbox/Fopen-1=+0.009107   (Fbox/Fopen-1)*L=+27.976\n  d=40 L= 6144 N= 8193  Fbox/Fopen-1=+0.004626   (Fbox/Fopen-1)*L=+28.420\n  d=80 L=  192 N=  257  Fbox/Fopen-1=-0.400438   (Fbox/Fopen-1)*L=-76.884\n  d=80 L=  384 N=  513  Fbox/Fopen-1=+0.029307   (Fbox/Fopen-1)*L=+11.254\n  d=80 L=  768 N= 1025  Fbox/Fopen-1=+0.032181   (Fbox/Fopen-1)*L=+24.715\n  d=80 L= 1536 N= 2049  Fbox/Fopen-1=+0.017907   (Fbox/Fopen-1)*L=+27.506\n  d=80 L= 3072 N= 4097  Fbox/Fopen-1=+0.009212   (Fbox/Fopen-1)*L=+28.298\n  d=80 L= 6144 N= 8193  Fbox/Fopen-1=+0.004704   (Fbox/Fopen-1)*L=+28.898\n",
+  "adapted_source": "calculations/static_box_bias.py",
+  "adapted_source_sha256": "00de3269a0c9de07501453cc7380a9f0954ea9d0735bea56a6be2f9305704839",
+  "adaptation": {
+    "original_line": "M='/var/projects/toy_physics/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_'",
+    "replacement": "from pathlib import Path\nM=str(Path(__file__).resolve().parents[1] / 'evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_')",
+    "scope": "Input path relocation only. Numerical algorithm, quadrature, mode sets, parameters and output format unchanged."
+  },
+  "inputs": [
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json",
+      "sha256": "a5b7468c6154a8f63b6a4f78aad40083889614bce0f956bc060014f8faac3fa7"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json",
+      "sha256": "99878fd359b157cbf66d87a0628efd28ed802d5d78131ea4b5ad8d6466a30c9a"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json",
+      "sha256": "641c63824fb4191dd6f6bd640d18a5c105bf9600cb4fcba3da183e0e71487771"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json",
+      "sha256": "f4e9e505d72eea82c71a65f01d9e9017d2b6c4c8f8399de1261c9fb9380ec07f"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json",
+      "sha256": "0091e61ab71eb7b20820cce001f37c7b8acd20f1bb081486365c01500eef8209"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json",
+      "sha256": "ce367bf4daeaa2cdbb8d33e165afe1923aefd7a7ab06b26eb066f39b158eae07"
+    }
+  ],
+  "scope": "Static held-width periodic Green function; six frozen-preparation cross-checks and twelve static box extensions; no PDE/ODE evolution. Not a causal trajectory error bound or a new formal review leg."
+}

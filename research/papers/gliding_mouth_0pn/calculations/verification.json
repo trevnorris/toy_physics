@@ -1,0 +1,238 @@
+{
+  "scope": "Author algebra and plotting reproduction plus explicitly handed-off historical static-sum instrument; no new evolution or formal review",
+  "baseline": "a635c83c",
+  "runs": [
+    {
+      "target": "algebra-sympy",
+      "portable_command": "python3 reproduce.py algebra-sympy",
+      "executed_command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/scripts/s11c_guarded_run.py",
+        "--pool",
+        "gliding-paper",
+        "--memory-gib",
+        "2",
+        "--log-directory",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/_scratch/s11c/algebra-sympy-20261128T182932230902",
+        "--",
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/calculations/derive_sympy.py"
+      ],
+      "source": "calculations/derive_sympy.py",
+      "source_sha256": "ed1801b908f2ef53ffa65cd107f84728725183427d159ff3e725cf06cb916464",
+      "literal_stdout": "{\"engine\": \"SymPy\", \"version\": \"1.14.0\", \"python\": \"3.12.3\"}\n{\"name\": \"isotropic_gradient_fraction\", \"computed\": \"1/3\", \"comparison\": \"1/3\", \"residual\": \"0\"}\n{\"name\": \"carrier_mass\", \"computed\": \"2*Ef/(3*cs**2)\", \"comparison\": \"2*Ef/(3*cs**2)\", \"residual\": \"0\"}\n{\"name\": \"rim_mass\", \"computed\": \"2*Er/(3*cw**2)\", \"comparison\": \"2*Er/(3*cw**2)\", \"residual\": \"0\"}\n{\"name\": \"internal_mass\", \"computed\": \"4*Ei/(3*cg**2)\", \"comparison\": \"4*Ei/(3*cg**2)\", \"residual\": \"0\"}\n{\"name\": \"radial_equilibrium\", \"computed\": \"R**2*a*(z + 1)\", \"comparison\": \"R**2*a*(z + 1)\", \"residual\": \"0\"}\n{\"name\": \"radial_hessian\", \"computed\": \"2*a*(z + 1)/R\", \"comparison\": \"2*a*(z + 1)/R\", \"residual\": \"0\"}\n{\"name\": \"equal_speed_closure\", \"computed\": \"2*R*a*(z + 1)/c**2\", \"comparison\": \"2*R*a*(z + 1)/c**2\", \"residual\": \"0\"}\n{\"name\": \"compactness\", \"computed\": \"1/(z + 1)\", \"comparison\": \"1/(z + 1)\", \"residual\": \"0\"}\n{\"name\": \"live_radius_stationarity\", \"gradient_coefficients\": [\"2*a*h1*z/p + 2*a*h1/p - 2*a*q\", \"2*a*h2*z/q + 2*a*h2/q - 2*a*p\"], \"solution\": {\"h1\": \"p*q/(z + 1)\", \"h2\": \"p*q/(z + 1)\"}}\n{\"name\": \"radius1_first_order\", \"computed\": \"p*q/(z + 1)\", \"comparison\": \"p*q/(z + 1)\", \"residual\": \"0\"}\n{\"name\": \"radius2_first_order\", \"computed\": \"p*q/(z + 1)\", \"comparison\": \"p*q/(z + 1)\", \"residual\": \"0\"}\n{\"name\": \"binding_energy\", \"computed\": \"-2*a*p*q*x + 2*a*p*z + 2*a*p + 2*a*q*z + 2*a*q + a*(-2*p**2*q*z - 2*p**2*q - 2*p*q**2*z - 2*p*q**2)/(p*q)\", \"comparison\": \"-2*a*p*q*x\", \"residual\": \"0\"}\n{\"name\": \"binding_source_ratio\", \"computed\": \"2*z\", \"comparison\": \"2*z\", \"residual\": \"0\"}\n{\"name\": \"force_shielding\", \"computed\": \"x*(-p + p/(z + 1) - q + q/(z + 1)) + 1\", \"comparison\": \"-x*z*(p + q)/(z + 1) + 1\", \"residual\": \"0\"}\n{\"name\": \"monopole_kepler\", \"computed\": \"4*p*q*v**5*z**2/(c**5*(p + q)**2)\", \"comparison\": \"4*p*q*v**5*z**2/(c**5*(p + q)**2)\", \"residual\": \"0\"}\n{\"name\": \"no_rim_intake1\", \"computed\": \"drop*(4*pi*p*q*x/((-p*x + 1)*(-q*x + 1)*(p*q*x**2/((-p*x + 1)*(-q*x + 1)) - 1)) - 4*pi*p/((-q*x + 1)*(p*q*x**2/((-p*x + 1)*(-q*x + 1)) - 1)))\", \"comparison\": \"4*pi*drop*p\", \"residual\": \"0\"}\n{\"name\": \"no_rim_intake2\", \"computed\": \"drop*(4*pi*p*q*x/((-p*x + 1)*(-q*x + 1)*(p*q*x**2/((-p*x + 1)*(-q*x + 1)) - 1)) - 4*pi*q/((-p*x + 1)*(p*q*x**2/((-p*x + 1)*(-q*x + 1)) - 1)))\", \"comparison\": \"4*pi*drop*q\", \"residual\": \"0\"}\n{\"name\": \"collinear_uniform_velocity\", \"computed\": \"1\", \"comparison\": \"1\", \"residual\": \"0\"}\n{\"name\": \"collinear_linear_acceleration\", \"computed\": \"0\", \"comparison\": \"0\", \"residual\": \"0\"}\n{\"name\": \"collinear_acceleration_series\", \"computed\": \"-3/(4*(beta - 1)**2)\", \"order\": \"coefficient of eps^2; constant source and locally constant acceleration only\"}\n{\"name\": \"outgoing_zero_frequency_mass\", \"computed\": \"qq**2*rho/(12*pi*R*cs**2)\", \"comparison\": \"qq**2*rho/(12*pi*R*cs**2)\", \"residual\": \"0\"}\n{\"name\": \"ritz_error\", \"saved\": \"9.86960441298482\", \"absolute_residual\": \"1.18954613812e-8\"}\n{\"name\": \"ritz_error\", \"saved\": \"9.869604401089433\", \"absolute_residual\": \"7.43811655090e-14\"}\n{\"equalities_checked\": 19, \"new_trajectories\": 0, \"scope\": \"Author algebra reproduction; not independent review or microscopic derivation\"}\n",
+      "literal_stderr": "",
+      "exit_code": 0,
+      "memory_max": 2147483648,
+      "swap_max": 0,
+      "wall_deadline": null,
+      "inactivity_deadline": null,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-1304c7e2fffe.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      }
+    },
+    {
+      "target": "algebra-wolfram",
+      "portable_command": "python3 reproduce.py algebra-wolfram",
+      "executed_command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/scripts/s11c_guarded_run.py",
+        "--pool",
+        "gliding-paper",
+        "--memory-gib",
+        "2",
+        "--log-directory",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/_scratch/s11c/algebra-wolfram-20261128T183329472208",
+        "--",
+        "math",
+        "-script",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/calculations/derive.wl"
+      ],
+      "source": "calculations/derive.wl",
+      "source_sha256": "0b07dd5019df7e9a63342f5972989d08d10abc33108d6ae016ab4d734588d045",
+      "literal_stdout": "engine | 15.0.1 for Linux x86 (64-bit) (July 2, 2026)\nisotropic slope | computed InputForm[1/3] | comparison InputForm[1/3] | residual InputForm[0]\ncarrier mass | computed InputForm[(2*ef)/(3*cs^2)] | comparison InputForm[(2*ef)/(3*cs^2)] | residual InputForm[0]\nrim mass | computed InputForm[(2*er)/(3*cw^2)] | comparison InputForm[(2*er)/(3*cw^2)] | residual InputForm[0]\ninternal mass | computed InputForm[(4*ei)/(3*cg^2)] | comparison InputForm[(4*ei)/(3*cg^2)] | residual InputForm[0]\nradial stationarity | computed InputForm[a*r^2 + a*r^2*z] | comparison InputForm[a*r^2*(1 + z)] | residual InputForm[0]\nradial Hessian | computed InputForm[(2*(a*r^2 + a*r^2*z))/r^3] | comparison InputForm[(2*a*(1 + z))/r] | residual InputForm[0]\nequal speed closure | computed InputForm[(2*a*r*(1 + z))/c^2] | comparison InputForm[(a*r*(1 + z) + (a*r^2 + a*r^2*z)/r)/c^2] | residual InputForm[0]\ncompactness | computed InputForm[(1 + z)^(-1)] | comparison InputForm[(1 + z)^(-1)] | residual InputForm[0]\nlive radius gradient | InputForm[{a*(-2*q + (2*h1*(1 + z))/p), a*(-2*p + (2*h2*(1 + z))/q)}] | solution InputForm[{h1 -> (p*q)/(1 + z), h2 -> (p*q)/(1 + z)}]\nradius 1 | computed InputForm[(p*q)/(1 + z)] | comparison InputForm[(p*q)/(1 + z)] | residual InputForm[0]\nradius 2 | computed InputForm[(p*q)/(1 + z)] | comparison InputForm[(p*q)/(1 + z)] | residual InputForm[0]\nbinding energy | computed InputForm[-2*a*p*q*x] | comparison InputForm[-2*a*p*q*x] | residual InputForm[0]\nbinding source ratio | computed InputForm[2*z] | comparison InputForm[2*z] | residual InputForm[0]\nshielding | computed InputForm[1 - ((p + q)*x*z)/(1 + z)] | comparison InputForm[1 - ((p + q)*x*z)/(1 + z)] | residual InputForm[0]\nmonopole Kepler | computed InputForm[(p*q*(4*drop*p*Pi + 4*drop*Pi*q)^2*v^5*z^2*((4*drop^2*p*Pi*rho*(1 + z))/c^2 + (4*drop^2*Pi*q*rho*(1 + z))/c^2))/(16*c^3*drop^4*Pi^3*(p + q)^5*rho*(1 + z))] | comparison InputForm[(4*p*q*v^5*z^2)/(c^5*(p + q)^2)] | residual InputForm[0]\nno rim intake 1 | computed InputForm[(4*drop*p*Pi*(-1 + (q*x)/(1 - p*x)))/((1 - q*x)*(-1 + (p*q*x^2)/((1 - p*x)*(1 - q*x))))] | comparison InputForm[4*drop*p*Pi] | residual InputForm[0]\nno rim intake 2 | computed InputForm[(4*drop*Pi*q*(-1 + (p*x)/(1 - q*x)))/((1 - p*x)*(-1 + (p*q*x^2)/((1 - p*x)*(1 - q*x))))] | comparison InputForm[4*drop*Pi*q] | residual InputForm[0]\ncollinear uniform velocity | computed InputForm[1] | comparison InputForm[1] | residual InputForm[0]\ncollinear linear acceleration | computed InputForm[0] | comparison InputForm[0] | residual InputForm[0]\ncollinear quadratic coefficient | InputForm[-3/(4*(-1 + beta)^2)]\nzero frequency self mass | computed InputForm[(qq^2*rho)/(12*cs^2*Pi*r)] | comparison InputForm[(qq^2*rho)/(12*cs^2*Pi*r)] | residual InputForm[0]\nequalities checked | 19 | new trajectories 0 | formal review pending\n",
+      "literal_stderr": "",
+      "exit_code": 0,
+      "memory_max": 2147483648,
+      "swap_max": 0,
+      "wall_deadline": null,
+      "inactivity_deadline": null,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-3dca31c2b147.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      }
+    },
+    {
+      "target": "figures",
+      "portable_command": "python3 reproduce.py figures",
+      "executed_command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/scripts/s11c_guarded_run.py",
+        "--pool",
+        "gliding-paper",
+        "--memory-gib",
+        "2",
+        "--log-directory",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/_scratch/s11c/figures-20261128T191459801715",
+        "--",
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/render_figures.py"
+      ],
+      "source": "render_figures.py",
+      "source_sha256": "082edaffc383fd54271994985214fadb7670d75cb9c3b3c58962aaeec8224faf",
+      "literal_stdout": "{\"vector_figures\": 4, \"physics_evolutions\": 0}\n",
+      "literal_stderr": "",
+      "exit_code": 0,
+      "memory_max": 2147483648,
+      "swap_max": 0,
+      "wall_deadline": null,
+      "inactivity_deadline": null,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-647a2672370b.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      }
+    },
+    {
+      "target": "static-box-bias",
+      "portable_command": "python3 reproduce.py static-box-bias",
+      "executed_command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/scripts/s11c_guarded_run.py",
+        "--pool",
+        "gliding-paper",
+        "--memory-gib",
+        "2",
+        "--log-directory",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/_scratch/s11c/static-box-bias-20261128T192756824867",
+        "--",
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/gliding_mouth_0pn/calculations/static_box_bias.py"
+      ],
+      "source": "calculations/static_box_bias.py",
+      "source_sha256": "00de3269a0c9de07501453cc7380a9f0954ea9d0735bea56a6be2f9305704839",
+      "literal_stdout": "z05_d40         L=192 N=255  J_box(indep)=[0.0783872509 0.0008539829 0.0008539829 0.0187191241]  J_box(run)=[0.0783872509 0.0008539829 0.0008539829 0.0187191241]  D(indep)=[0.24362474 1.05731168] D(run)=[0.24362474 1.05731168]  Fbox/Fopen indep=1.1064984069 run=1.1064984069\nz05_d40_box     L=256 N=383  J_box(indep)=[0.0786931206 0.001124099  0.001124099  0.019012699 ]  J_box(run)=[0.0786931206 0.001124099  0.001124099  0.019012699 ]  D(indep)=[0.23932758 1.0377786 ] D(run)=[0.23932758 1.0377786 ]  Fbox/Fopen indep=1.0955327740 run=1.0955327740\nz05_d40_box384  L=384 N=511  J_box(indep)=[0.0789755631 0.0014062884 0.0014062884 0.0193064762]  J_box(run)=[0.0789755631 0.0014062884 0.0014062884 0.0193064762]  D(indep)=[0.23510155 1.01879697] D(run)=[0.23510155 1.01879697]  Fbox/Fopen indep=1.0696810588 run=1.0696810588\nz05_d80         L=192 N=255  J_box(indep)=[7.8387250888e-02 1.1243237952e-05 1.1243237952e-05 1.8719124115e-02]  J_box(run)=[7.8387250888e-02 1.1243237952e-05 1.1243237952e-05 1.8719124115e-02]  D(indep)=[0.25499031 1.0682729 ] D(run)=[0.25499031 1.0682729 ]  Fbox/Fopen indep=0.5995734094 run=0.5995734094\nz05_d80_box     L=256 N=383  J_box(indep)=[0.0786931206 0.0001859615 0.0001859615 0.019012699 ]  J_box(run)=[0.0786931206 0.0001859615 0.0001859615 0.019012699 ]  D(indep)=[0.2516718  1.04946693] D(run)=[0.2516718  1.04946693]  Fbox/Fopen indep=0.9274265809 run=0.9274265809\nz05_d80_box384  L=384 N=511  J_box(indep)=[0.0789755631 0.0004268481 0.0004268481 0.0193064762]  J_box(run)=[0.0789755631 0.0004268481 0.0004268481 0.0193064762]  D(indep)=[0.24767353 1.03044599] D(run)=[0.24767353 1.03044599]  Fbox/Fopen indep=1.0293160748 run=1.0293160748\nExtension to larger boxes (dx ~ 0.75, odd N):\n  d=40 L=  192 N=  257  Fbox/Fopen-1=+0.106478   (Fbox/Fopen-1)*L=+20.444\n  d=40 L=  384 N=  513  Fbox/Fopen-1=+0.069671   (Fbox/Fopen-1)*L=+26.754\n  d=40 L=  768 N= 1025  Fbox/Fopen-1=+0.036039   (Fbox/Fopen-1)*L=+27.678\n  d=40 L= 1536 N= 2049  Fbox/Fopen-1=+0.018106   (Fbox/Fopen-1)*L=+27.812\n  d=40 L= 3072 N= 4097  Fbox/Fopen-1=+0.009107   (Fbox/Fopen-1)*L=+27.976\n  d=40 L= 6144 N= 8193  Fbox/Fopen-1=+0.004626   (Fbox/Fopen-1)*L=+28.420\n  d=80 L=  192 N=  257  Fbox/Fopen-1=-0.400438   (Fbox/Fopen-1)*L=-76.884\n  d=80 L=  384 N=  513  Fbox/Fopen-1=+0.029307   (Fbox/Fopen-1)*L=+11.254\n  d=80 L=  768 N= 1025  Fbox/Fopen-1=+0.032181   (Fbox/Fopen-1)*L=+24.715\n  d=80 L= 1536 N= 2049  Fbox/Fopen-1=+0.017907   (Fbox/Fopen-1)*L=+27.506\n  d=80 L= 3072 N= 4097  Fbox/Fopen-1=+0.009212   (Fbox/Fopen-1)*L=+28.298\n  d=80 L= 6144 N= 8193  Fbox/Fopen-1=+0.004704   (Fbox/Fopen-1)*L=+28.898\n",
+      "literal_stderr": "",
+      "exit_code": 0,
+      "memory_max": 2147483648,
+      "swap_max": 0,
+      "wall_deadline": null,
+      "inactivity_deadline": null,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-5d6290781960.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "provenance": "calculations/static_box_provenance.json",
+      "inputs": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json",
+          "sha256": "a5b7468c6154a8f63b6a4f78aad40083889614bce0f956bc060014f8faac3fa7"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json",
+          "sha256": "99878fd359b157cbf66d87a0628efd28ed802d5d78131ea4b5ad8d6466a30c9a"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json",
+          "sha256": "641c63824fb4191dd6f6bd640d18a5c105bf9600cb4fcba3da183e0e71487771"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json",
+          "sha256": "f4e9e505d72eea82c71a65f01d9e9017d2b6c4c8f8399de1261c9fb9380ec07f"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json",
+          "sha256": "0091e61ab71eb7b20820cce001f37c7b8acd20f1bb081486365c01500eef8209"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json",
+          "sha256": "ce367bf4daeaa2cdbb8d33e165afe1923aefd7a7ab06b26eb066f39b158eae07"
+        }
+      ],
+      "scope": "Static held-width periodic Green function; six frozen-preparation cross-checks and twelve static box extensions; no PDE/ODE evolution. Not a causal trajectory error bound or a new formal review leg.",
+      "cross_checks_printed_force_ratio_matches": 6,
+      "extension_rows": 12,
+      "historical_stdout_identical": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "base_commit": "89ab484edf54cd71b0dec3b3a46cfe54a48b0168",
+  "runs": [
+    {
+      "name": "z0_d40",
+      "log": "_scratch/s11c/zero_pn_wave_z0_d40_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json"
+    },
+    {
+      "name": "z0_d80",
+      "log": "_scratch/s11c/zero_pn_wave_z0_d80_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json"
+    },
+    {
+      "name": "z05_d40",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d40_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json"
+    },
+    {
+      "name": "z05_d80",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d80_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json"
+    },
+    {
+      "name": "z05_d40_dt",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d40_dt_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json"
+    },
+    {
+      "name": "z05_d80_dt",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d80_dt_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json"
+    },
+    {
+      "name": "z05_d40_grid",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d40_grid_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json"
+    },
+    {
+      "name": "z05_d80_grid",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d80_grid_02",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json"
+    },
+    {
+      "name": "z05_d40_box",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d40_box_03",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json"
+    },
+    {
+      "name": "z05_d80_box",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d80_box_03",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json"
+    },
+    {
+      "name": "z05_d40_curved",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d40_curved_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json"
+    },
+    {
+      "name": "ode_live",
+      "log": "_scratch/s11c/zero_pn_ode_live_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_live.json"
+    },
+    {
+      "name": "ode_summary",
+      "log": "_scratch/s11c/zero_pn_ode_summary_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_summary.json"
+    },
+    {
+      "name": "wave_summary",
+      "log": "_scratch/s11c/zero_pn_wave_causal_summary_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json"
+    },
+    {
+      "name": "z05_d40_box384",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d40_box384_02",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json"
+    },
+    {
+      "name": "z05_d80_box384",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d80_box384_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json"
+    },
+    {
+      "name": "z05_d40_causal",
+      "log": "_scratch/s11c/zero_pn_wave_z05_d40_causal_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_causal.json"
+    },
+    {
+      "name": "causal_existing",
+      "log": "_scratch/s11c/zero_pn_causal_existing_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_causal_existing.json",
+      "pinned_source": "software/stage1_solver/tools/zero_pn_effective_wave_summary_causal_stage1.py"
+    },
+    {
+      "name": "crossing_check",
+      "log": "_scratch/s11c/zero_pn_crossing_check_01",
+      "result": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_crossing_check.json",
+      "pinned_source": "software/stage1_solver/tools/zero_pn_effective_wave_summary_causal_stage1.py"
+    }
+  ],
+  "ode": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_live.json",
+  "predictions": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+  "wave_summary": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
+  "wave_config_directory": "software/stage1_solver/tools/zero_pn_effective_wave_configs",
+  "sources": [
+    "software/stage1_solver/tools/zero_pn_effective_wave.py",
+    "software/stage1_solver/tools/zero_pn_effective_wave_summary.py",
+    "software/stage1_solver/tools/zero_pn_effective_wave_summary_config.json",
+    "software/stage1_solver/tools/zero_pn_effective_ode.py",
+    "software/stage1_solver/tools/zero_pn_effective_ode_live_config.json",
+    "software/stage1_solver/tools/zero_pn_effective_ode_summary.py",
+    "software/stage1_solver/tools/zero_pn_effective_m2.py",
+    "software/stage1_solver/tools/zero_pn_effective_m1.py",
+    "software/stage1_solver/tools/zero_pn_effective_prepare.py",
+    "software/stage1_solver/tools/zero_pn_effective_causal_comparator.py",
+    "software/stage1_solver/tools/zero_pn_effective_wave_causal_existing_config.json",
+    "software/stage1_solver/tools/zero_pn_effective_wave_summary_instantaneous.py",
+    "software/stage1_solver/tools/zero_pn_effective_wave_crossing_check_config.json",
+    "software/stage1_solver/tools/zero_pn_effective_wave_summary_causal_stage1.py"
+  ],
+  "predecessors": [
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_resume.json",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_reserved.json",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_m3_instantaneous.json",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary_instantaneous.json"
+  ],
+  "figures": [
+    "software/stage1_solver/reports/figures/zero_pn_effective_ode_live.png",
+    "software/stage1_solver/reports/figures/zero_pn_effective_wave_live.png",
+    "software/stage1_solver/reports/figures/zero_pn_effective_wave_causal.png"
+  ],
+  "prior_wave_summary": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary_instantaneous.json"
+}

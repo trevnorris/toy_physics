@@ -1,0 +1,14 @@
+{
+  "base_commit": "89ab484edf54cd71b0dec3b3a46cfe54a48b0168",
+  "rho_3": 1.0, "delta_phi": 0.02,
+  "c_s": 1.0, "c_gamma": 1.0, "c_w": 1.0, "c": 1.0,
+  "rim_ratios": [0.0, 0.5],
+  "calibration_radii": [1.0, 4.0], "reserved_radii": [7.0, 10.0],
+  "pair_separations": [40.0, 80.0], "kepler_separations": [40.0, 80.0, 160.0],
+  "predecessor_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+  "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+  "ode_duration_in_inverse_kepler": 0.15,
+  "ode_steps": [128, 256],
+  "tangential_fraction_of_circular": 0.5,
+  "comparison_energy_endpoint_fraction": 0.99
+}

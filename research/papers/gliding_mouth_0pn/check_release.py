@@ -17,7 +17,7 @@ def main():
   if hashlib.sha256((root/r['path']).read_bytes()).hexdigest()!=r['sha256']:raise RuntimeError('Extracted hash mismatch')
  commands=[['bash','build.sh'],[sys.executable,'validate_package.py']]
  plans=[]
- targets=['static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','gliding-summary','rim-summary']
+ targets=['static-collapse','static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','gliding-summary','rim-summary']
  for t in targets:plans.append([sys.executable,'reproduce.py',t,'--plan'])
  for p in sorted((root/'evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs').glob('*.json')):
   plans.append([sys.executable,'reproduce.py','wave','--case',p.stem,'--plan'])

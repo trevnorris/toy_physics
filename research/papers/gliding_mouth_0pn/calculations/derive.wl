@@ -63,6 +63,15 @@ Do[check[row[[1]],FullSimplify[(((mass/.energy)/.{cs->row[[3]]c,cw->c,cg->c})/mi
 intake0=4 Pi rho drop r;ge=(intake0/mis)^2/(4 Pi rho);
 check["compactness",ge mis/(r c^2)/.a->2 Pi rho drop^2,1/(1+z)];
 
+(* General-speed compactness, derived independently of equal-speed G. *)
+mgen=FullSimplify[mass/.energy];ggen=(intake0/mgen)^2/(4 Pi rho);
+kgen=FullSimplify[(ggen mgen/(r c^2))/.a->2 Pi rho drop^2];
+check["compactness_general_speeds",kgen,1/(c^2/(3 cs^2)+z c^2/(3 cw^2)+2(1+z)c^2/(3 cg^2))];
+check["compactness_energy_identity",kgen,2 a r/(mgen c^2)];
+check["compactness_slow_carrier",Limit[kgen/cs^2,cs->0,Assumptions->c>0&&cw>0&&cg>0&&z>=0],3/c^2];
+check["compactness_slow_internal",Limit[kgen/cg^2,cg->0,Assumptions->c>0&&cw>0&&cs>0&&z>=0],3/(2(1+z)c^2)];
+check["carrier_inertia_fraction_rim_half",(mf/.energy)/mis/.{cs->c,z->1/2},2/9];
+
 (* Sensitivity at fixed rest-energy coefficients, derived from sector momenta. *)
 mspeed=(mass/.energy)/.{cs->c(1+small ds),cw->c(1+small dw),cg->c(1+small dg)};
 speedcoef=FullSimplify[D[mspeed/mis-1,small]/.small->0];

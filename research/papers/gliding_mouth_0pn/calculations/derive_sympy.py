@@ -88,6 +88,16 @@ rho,drop=s.symbols('rho drop',positive=True); D=4*s.pi*rho*drop*R
 Ge=s.factor((D/Mis)**2/(4*s.pi*rho))
 emit('compactness',(Ge*Mis/(R*c**2)).subs(a,2*s.pi*rho*drop**2),1/(1+z))
 
+# General speeds: derive G from source/inertia, not the equal-speed expression.
+Mgen=s.factor(M.subs(energy)); Ggen=(D/Mgen)**2/(4*s.pi*rho)
+Kgen=s.factor((Ggen*Mgen/(R*c**2)).subs(a,2*s.pi*rho*drop**2))
+Kexpected=1/(c**2/(3*cs**2)+z*c**2/(3*cw**2)+2*(1+z)*c**2/(3*cg**2))
+emit('compactness_general_speeds',Kgen,Kexpected)
+emit('compactness_energy_identity',Kgen,2*a*R/(Mgen*c**2))
+emit('compactness_slow_carrier',s.limit(Kgen/cs**2,cs,0),3/c**2)
+emit('compactness_slow_internal',s.limit(Kgen/cg**2,cg,0),3/(2*(1+z)*c**2))
+emit('carrier_inertia_fraction_rim_half',(mf.subs(energy)/Mis).subs({cs:c,z:s.Rational(1,2)}),s.Rational(2,9))
+
 # Analytic sensitivity of this action, holding rest-energy coefficients fixed.
 ds,dw,dg,small=s.symbols('ds dw dg small',real=True)
 Mspeed=M.subs(energy).subs({cs:c*(1+small*ds),cw:c*(1+small*dw),cg:c*(1+small*dg)})

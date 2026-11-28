@@ -182,7 +182,7 @@ The handed-off Part 2 audit source and stdout were inspected at the user-supplie
 
 | Claim | Type | Reproducible evidence | Qualification |
 |---|---|---|---|
-| Speed mismatch coefficients from the derived sector inertia | D | Current 81-check SymPy/Mathematica output: speed_linear_sensitivity and four related checks | Rest-energy coefficients held fixed. The two-thirds internal weighting describes a common fractional speed change; material correlations are not derived. |
+| Speed mismatch coefficients from the derived sector inertia | D | Current 86-check SymPy/Mathematica output: speed_linear_sensitivity and four related checks | Rest-energy coefficients held fixed. The two-thirds internal weighting describes a common fractional speed change; material correlations are not derived. |
 | Isotropic membrane mass and stress | A, D | Explicit Nambu–Goto area hypothesis; membrane_geometric_integrand, membrane_mass, membrane_shape, membrane_contracted | Kernel derived using the cofactor area map and transformed normal velocity. Not present in any frozen trajectory. |
 | Membrane preserves equal-speed closure while breaking radius universality | D | membrane_radial_support, membrane_radial_hessian, membrane_virial_stress, membrane_total_mass, membrane_laue_closure; area_universality_* | All four speeds equal; nonnegative area tension. Fixed-support radius shifts explicitly checked. Small eta at fixed Q, not a uniform expansion for unlimited mass ratios. |
 | Historical 0.274% symmetric spread | N, earlier ansatz | evidence/software/stage1_solver/tools/virial_sink_0pn.py and embedded results in evidence/research/pde_ledger_v3/_measurements/gliding_virial_0pn.json | Earlier energy/mass ansatz corroborates isolated scaling arithmetic. It is not independent verification of the new membrane action. |
@@ -190,3 +190,54 @@ The handed-off Part 2 audit source and stdout were inspected at the user-supplie
 | Proposed open-domain algorithms | U, literature | Vico2016 and EngquistMajda1977; LITERATURE.md | Candidate initialization and wave-boundary methods, not a validated constrained-mouth solver or physical return law. |
 
 These additions are post-baseline analytic work explicitly requested by the user. All 105 scientific snapshot files, the static periodic-sum instrument and the four figure data/renderings remain unchanged. The two engines each executed the extended 81-check source once under the 2 GiB/zero-swap guard. Both emitted 81 zero residuals with matching check-name inventories. Formal independent review remains pending.
+
+
+## Compactness, emergent inertia and static-factor revision
+
+| Claim | Type | Evidence | Qualification |
+|---|---|---|---|
+| General-speed compactness equals 2 E_f/(M c^2) and the inverse speed-weighted denominator | D | Five added checks in both current 86-check sources; compactness_general_speeds and compactness_energy_identity derive G from (D/M)^2/(4 pi rho), using the derived sector inertia | Common constitutive parameters; spherical isolated equilibrium. Binding ratio 2 zeta and quoted Kepler damping remain equal-speed statements. |
+| Slow carrier or confined speed lowers compactness | D | compactness_slow_carrier and compactness_slow_internal | Other speeds finite; at fixed order-one zeta this abandons equal-reference-speed energy–inertia closure. Slow carrier means slow force propagation relative to c. |
+| Large rim lowers compactness while changing binding and monopole hierarchy | D | Existing leading pair expansion plus general isolated identity | Damping coefficient grows as zeta^2 only within R_i/d << 1. At fixed speed, increasing zeta eventually violates this domain. Composite-body inheritance not derived. No astronomical bound. |
+| Proton/femtometre scale illustrations | D, conditional illustration | calculations/static_collapse.py and its source-pinned JSON; CODATA2022 verified primary constants | Identifies model G,c,M with physical G, vacuum c and proton mass for illustration only. Schwarzschild-length comparison is not a horizon result; sub-Planck continuum validity unestablished. |
+| Carrier inertia fraction 2/9 at rim ratio 1/2 | D | carrier_inertia_fraction_rim_half in both CAS scripts | Isolated equal-speed reference share, not a claim that every periodic current-intake mass has exactly this fraction. |
+| Equivalent carrier-mass sensitivity 0.33978510378400717% | D, N interpretation | Frozen pre-crossing maximum 0.0007550780084089048 divided by 2/9, multiplied by 100 in static_collapse.py | Linear mass-error scale only. Force, history and box errors not isolated, so not an independently measured inertia uncertainty. |
+| Static-factor collapse | N, algebraic diagnostic | static_collapse.py reads six frozen preparation/state records and computes the raw ratios divided by each initial static-factor ratio; results and hashes in static_collapse.json | Range/mean spreads 0.15106374980623277% and 0.027329226269211634%. No correction to raw trajectories or assertion of open-domain convergence. |
+| Pre-crossing geometric lag explains most residual offset | D, N interpretation | Ratio of squared current/frozen distance ratios across BOTH d0 preparations; no fitted factor | At L=384, factors 0.9946728773234031 and 0.979217085837469 leave residuals +0.19026105282129446% and +0.2474582445745277%. Does not exactly remove the offset or isolate all effects. |
+| Canonical pseudomomentum versus physical bulk transport | D, U | Translation charge of the specified action; McIntyre1981; obligation table row 2 | Field contribution exchanges with material; total Noether charge is conserved. Physical transport into a receiving bulk remains unmodeled. |
+
+The new reduction and two algebra checks each ran once under the 2 GiB/zero-swap/no-deadline guard. Existing evidence, static_box_bias.py and figures were unchanged. Earlier 81-check receipts remain historical records pinned to 8771b331, with 86-check receipts matching the current source hashes. Formal two-leg review remains pending.
+
+### Additional full-precision display mappings
+
+These numbers are deterministic reductions or conditional illustrations, **not new physics measurements**. Selectors and qualifications are in NUMBER_PROVENANCE.json.
+
+- `3.912562276111599` → `3.9126`; rows/0/collapsed_ratio/0.
+- `3.7959800488005393` → `3.7960`; rows/0/collapsed_ratio/1.
+- `1.8454761161402475` → `1.8455`; rows/0/static_factor_ratio.
+- `3.918478079021622` → `3.9185`; rows/1/collapsed_ratio/0.
+- `3.7970175780589703` → `3.7970`; rows/1/collapsed_ratio/1.
+- `1.1812609176083377` → `1.1813`; rows/1/static_factor_ratio.
+- `3.9172505173190286` → `3.9173`; rows/2/collapsed_ratio/0.
+- `3.7962299518212124` → `3.7962`; rows/2/collapsed_ratio/1.
+- `1.0392153440093104` → `1.0392`; rows/2/static_factor_ratio.
+- `0.15106374980623277` → `0.151`; spread_percent_range_over_mean/0.
+- `0.027329226269211634` → `0.0273`; spread_percent_range_over_mean/1.
+- `-0.3434647588073547` → `-0.343`; collapsed_offset_percent/0 (text says below).
+- `-1.8359760751343712` → `-1.836`; collapsed_offset_percent/1 (text says below).
+- `39.524737467019094` → `39.525`; rows/2/preparations/0/frozen_distances/0.
+- `39.879410770888015` → `39.879`; rows/2/preparations/0/frozen_distances/1.
+- `39.40414823790711` → `39.404`; rows/2/preparations/0/current_distance.
+- `0.9946728773234031` → `0.9947`; rows/2/geometry_ratio_of_ratios/0.
+- `0.979217085837469` → `0.9792`; rows/2/geometry_ratio_of_ratios/1.
+- `3.9098116684752577` → `3.9098`; geometry_adjusted_references/0.
+- `3.786859056874559` → `3.7869`; geometry_adjusted_references/1.
+- `0.19026105282129446` → `0.190`; remaining_offset_percent/0.
+- `0.2474582445745277` → `0.247`; remaining_offset_percent/1.
+- `0.9998832967959174` → `0.99988`; rows/2/preparations/0/intake_end_over_start/1.
+- `0.33978510378400717` → `0.34`; carrier_equivalent_mass_error_percent.
+- `1.8631737737619948e-54` → `1.86e-54`; si_illustration/rim_half_radius_m.
+- `1.1527721464787596e-19` → `1.15e-19`; si_illustration/radius_over_planck_length.
+- `1.242115849174663e-39` → `1.24e-39`; si_illustration/femtometre_compactness.
+- `8.050778843732335e+38` → `8.05e38`; si_illustration/femtometre_zeta.
+- `13333.333333333332` → `1.33e4`; si_illustration/equal_radius_d_over_R_at_v_over_c_001.

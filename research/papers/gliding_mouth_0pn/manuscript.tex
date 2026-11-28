@@ -6,7 +6,7 @@
 \usepackage{amsmath,amssymb,bm,booktabs,tabularx,array,graphicx}
 \usepackage[font=small,labelfont=bf]{caption}
 \usepackage[numbers,sort&compress]{natbib}
-\usepackage{xcolor,placeins,float}
+\usepackage{xcolor,placeins,float,needspace}
 \usepackage{hyperref}
 \hypersetup{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black,pdftitle={A conditional Newtonian continuum of gliding mouths}}
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
@@ -36,20 +36,19 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-An inverse-square sink-flow force does not by itself imply universal free fall: the response depends on how a mobile sink acquires inertia, retains horizontal momentum, and sustains its intake. We study a conditional effective construction comprising a Gaussian conversion source, an isotropic linear rim, and a neutral confined mode with conserved adiabatic action. No bare particle mass or impermeable carrier wall is assigned. At radial equilibrium the sector momenta give
-$M=2E_f/(3c_s^2)+2E_r/(3c_w^2)+4E_i/(3c_\gamma^2)$ with $E_i=E_f+E_r$; equal characteristic speeds yield $M=E_0/c^2$. Common constitutive parameters make intake and inertia proportional to radius, producing a universal Newtonian limit within this family. The equal-speed family has exact compactness $\Ge M/(R_0c^2)=1/(1+\zeta)$, where $\zeta$ is the rim-to-carrier rest-energy ratio. A conservative leading-kinetic reduction exposes finite-separation shielding and a retained radial acoustic monopole channel. Seventy-two reduced trajectories test integration of that model. Fourteen direct constrained wave-PDE cases, with fixed widths and material-only body masses, test carrier inertia and reciprocal momentum exchange. Before nominal wave crossing, a frozen-partner comparator with open-space self inertia agrees to a maximum fractional discrepancy of $7.55\times10^{-4}$ in the $L=256$, initial-separation-40 case. A longer run distinguishes frozen from current-position forcing after crossing. Raw three-box results track substantial periodic-box bias and do not resolve an infinite-domain limit. These consistency tests remain conditional on independent material laws for mobility, recoil capture, support, confinement, replenishment, and characteristic speeds; they establish neither a microscopic throat nor general-relativistic radiation.
+An inverse-square sink-flow force does not by itself imply universal free fall: inertia, horizontal recoil capture, and sustained intake must also be explained. We study a conditional effective construction comprising a Gaussian conversion source, a linear rim, and a neutral confined mode. No bare particle mass or impermeable carrier wall is assigned. At radial equilibrium the sector momenta give $M=2E_f/(3c_s^2)+2E_r/(3c_w^2)+4E_i/(3c_\gamma^2)$ with $E_i=E_f+E_r$. Common constitutive parameters produce a universal Newtonian limit within the stabilized family; equal speeds give $M=E_0/c^2$. Fourteen constrained wave-PDE cases test fixed-width unequal-body dynamics with material-only body masses. At rim ratio $\zeta=1/2$, the carrier contributes $2/9$ of isolated inertia dynamically. A pre-crossing frozen-partner comparator agrees within $7.55\times10^{-4}$, equivalent to $0.34\%$ of that inertia contribution on a linear mass-error scale, without separately isolating force and mass errors. A longer run distinguishes frozen from current-position forcing after crossing. A structural compactness--binding--monopole constraint accompanies this result: $\Ge M/(R_0c^2)=2E_f/(Mc^2)$ becomes $1/(1+\zeta)$ at equal speeds, while leading binding-source matching requires $\zeta=1/2$ and retains radial monopole radiation. Weak compactness therefore requires changing the rim or speed hierarchy, with coupled costs. Static-factor division nearly collapses three-box acceleration ratios, but does not establish an evolved open-domain limit. The construction remains conditional on independent material laws for mobility, recoil capture, support, confinement, replenishment, and characteristic speeds.
 \end{abstract}
 
 \section{Question, scope, and relation to earlier work}
 Can the same effective continuum supply both the attractive interaction and the inertia of unequal mobile drains, without selecting a different acceleration law for each radius? The question is more restrictive than obtaining a $1/d^2$ force. A source coefficient, a force-response coefficient, and an inertial coefficient must have the appropriate common scaling, and their energy and momentum transfers must be compatible with causal field evolution.
 
-There is substantial prior work on the individual ingredients. Lagally developed force and moment relations for potential-flow singularities and boundaries \cite{Lagally1922}. Stress-balanced energy--inertia relations are likewise classical: Laue's treatment of complete static systems makes the role of integrated stresses explicit \cite{Laue1911}. Neither sink attraction nor stress cancellation is claimed here as new.\footnote{A later sink-gravity proposal assumes common elementary sink strengths and initial masses, with associated mass growth and damping \cite{Wang2017}. It is related prior art, not established gravitational physics.}
+There is substantial prior work on the individual ingredients. Bjerknes studied hydrodynamic force analogies, including pulsating bodies \cite{Bjerknes1906}; Lagally developed force and moment relations for potential-flow singularities and boundaries \cite{Lagally1922}. Stress-balanced energy--inertia relations are likewise classical: Laue's treatment of complete static systems makes the role of integrated stresses explicit \cite{Laue1911}. Neither sink attraction nor stress cancellation is claimed here as new.\footnote{A later sink-gravity proposal assumes common elementary sink strengths and initial masses, with associated mass growth and damping \cite{Wang2017}. It is related prior art, not established gravitational physics.}
 
 The acoustic-gravity program initiated by Unruh concerns wave propagation and sonic horizons \cite{Unruh1981}. The distinction between emergent propagation kinematics and gravitational backreaction is central to the wider analogue-gravity literature \cite{Barcelo2011,Volovik2003}. Dynamical analogues also predate this work. O'Dell and collaborators proposed laser-induced $1/r$ interatomic attraction and self-bound condensates \cite{ODell2000}. Girelli, Liberati, and Sindoni obtained a modified, short-range Poisson equation for massive quasiparticles \cite{Girelli2008}. Sindoni subsequently identified strong material restrictions and symmetry conditions allowing long-range coupling with a restricted equivalence principle in a multicomponent condensate \cite{Sindoni2011}. Belenchia, Liberati, and Mohd obtained an emergent Nordstr\"om-type scalar gravitational equation in a relativistic condensate \cite{Belenchia2014}. Thus neither dynamical analogue gravity nor conditional universality is an unoccupied subject.
 
 The contribution assessed here is the \emph{integrated effective construction}: a specified source ensemble, explicit support and confinement laws, inertia obtained from its sectors, failure modes for alternative preparations, and unequal-body causal numerical checks with reproducible bookkeeping. This is a plausible contribution relative to the sources examined, not a demonstrated priority claim. The focused comparison does not establish that no equivalent construction exists elsewhere.
 
-Two linked restrictions sharpen the result: equal-speed compactness is fixed at $\Ge M/(R_0c^2)=1/(1+\zeta)$, and leading binding-energy source matching at $\zeta=1/2$ retains a radial monopole radiation channel. These are discriminators for a physical completion, alongside the successful isolated-family scaling.
+The central dynamical test leaves the carrier's $2/9$ share of isolated inertia to emerge from field evolution. Its structural counterpart is the identity $\Ge M/(R_0c^2)=2E_f/(Mc^2)$, linking weak compactness to the same sector inertia. At equal speeds compactness is fixed at $\Ge M/(R_0c^2)=1/(1+\zeta)$, and leading binding-energy source matching at $\zeta=1/2$ retains a radial monopole radiation channel. Reducing compactness through a large rim ratio or a slow sector alters the binding or speed hierarchy. Section~\ref{sec:structure} assembles these linked restrictions, including the domain of validity of the radiation expansion.
 
 We use ``mouth'' for a mobile conversion region in a three-dimensional carrier. It is not a geometrically resolved throat. ``0PN'' denotes the leading slow-motion, large-separation Newtonian limit, not a completed post-Newtonian metric theory. Every evolution equation uses substrate time $t$. Operational clock time $\tau$ does not rescale any PDE. 
 
@@ -124,7 +123,7 @@ Differentiating the source coupling gives $\mathbf F_i=D_i\langle\nabla\phi\rang
 \begin{equation}
  T^f_{ab}=\rho_3\left(\partial_a\phi\partial_b\phi-\tfrac12\delta_{ab}|\nabla\phi|^2\right)
 \end{equation}
-has divergence $\partial_bT^f_{ab}=-\sum_iD_i f_i\partial_a\phi$, giving the opposite field reaction. These are consequences of the reciprocal coupling, not an independent measurement of bulk recoil retention.
+has divergence $\partial_bT^f_{ab}=-\sum_iD_i f_i\partial_a\phi$, giving the opposite field reaction. These are consequences of the reciprocal coupling, not an independent measurement of bulk recoil retention. The associated field translation charge is canonical pseudomomentum; identifying it with momentum carried by converted material requires a separate bulk model \cite{McIntyre1981}.
 
 The added probe $\Phi_b(\mathbf X)=\mathbf U_b\cdot\mathbf X$ produces $\mathbf F_{\mathrm{bulk}}=-D\mathbf U_b$. Thus the two uniform-stream terms cancel for $\mathbf U_s=\mathbf U_b=-\mathbf u$. The saved tow values evaluate this identity; the literal constant-drop model does not independently derive the receiving-stream coefficient. A resolved receiver must justify it before this cancellation can be interpreted as physical frame-independent tow.
 
@@ -182,6 +181,8 @@ Total & 0.0075398\\
 
 The rest energy is $0.0075398$. These numerical values corroborate the analytic identity; their rounding differences are not a physical discrepancy. With $c_\gamma=c_w=c=1$, changing $c_s$ to $0.5$ or $2$ produces fractional $M/(E_0/c^2)-1$ of $+2/3$ or $-1/6$ on this branch. For the no-rim branch the corresponding deviations are $+1$ and $-1/4$. Speeds cannot be identified by convention without physical evidence.
 
+Stabilizing stresses have classical antecedents in Poincar\'e's electron model and Laue's energy--momentum treatment \cite{Poincare1906,Laue1911}. Confined-field energies balanced by a confining medium also occur in the bag model \cite{Chodos1974}; its constant volume-energy density differs from the linear rim law used here. These precedents motivate the stress accounting, not this particular constitutive choice.
+
 \subsection{Universality, its domain, and predeclaration}
 For common $\rho_3$, $\Dphi$, $\zeta$, and speeds, Eqs.~\eqref{eq:virial}--\eqref{eq:mass} make $D$, $C$, and $M$ linear in $R_0$. Thus $D/M$ and $C/M$ are radius independent even if the common speeds differ. Speed equality is specifically needed for Eq.~\eqref{eq:closure}. With full recoil, define
 \begin{equation}\label{eq:G}
@@ -205,15 +206,15 @@ Differentiation at $u=0,s=1$ yields $M_{\mathrm{area}}=E_{\mathrm{area}}/(3c_a^2
  \frac{D}{M}=\frac{4\pi\rho_3\Dphi c^2}
  {2a(1+\zeta)+3S_{\mathrm{area}}R}.
 \end{equation}
-Thus exact equal-speed energy--inertia closure survives, while radius universality fails. Comparing two equilibrated mouths, define the fractional difference as $(D/M)_{\mathcal Q}/(D/M)_{\rm ref}-1$. At fixed conserved support strengths,
+Thus exact equal-speed energy--inertia closure survives, while radius universality fails. Comparing two equilibrated mouths, define the fractional difference as $(D/M)_{\chi}/(D/M)_{\rm ref}-1$. At fixed conserved support strengths,
 \begin{equation}\label{eq:area-sensitivity}
  \frac{\Delta(D/M)}{(D/M)_{\rm ref}}
- =-\frac{3}{2(1+\zeta)}\eta(\mathcal Q-1)+O(\eta^2),
+ =-\frac{3}{2(1+\zeta)}\eta(\chi-1)+O(\eta^2),
  \qquad \eta=\frac{S_{\mathrm{area}}R_{\rm ref}}a.
 \end{equation}
-Here $R_{\rm ref}$ and $\mathcal Q$ are the reference radius and radius ratio at zero area tension; the expansion holds for fixed $\mathcal Q$ with $\eta\max(1,\mathcal Q)/(1+\zeta)\ll1$. The induced radius shifts do not change this first-order coefficient. It becomes $-3\eta(\mathcal Q-1)/2$ at $\zeta=0$ and $-\eta(\mathcal Q-1)$ at $\zeta=1/2$.
+Here $R_{\rm ref}$ and $\chi$ are the reference radius and radius ratio at zero area tension; the expansion holds for fixed $\chi$ with $\eta\max(1,\chi)/(1+\zeta)\ll1$. The induced radius shifts do not change this first-order coefficient. It becomes $-3\eta(\chi-1)/2$ at $\zeta=0$ and $-\eta(\chi-1)$ at $\zeta=1/2$.
 
-The supplied earlier no-rim sensitivity calculation gives a symmetric spread of $0.274\%$ for $\mathcal Q=1836$, $\eta=10^{-6}$; the leading reference-normalized formula gives about $0.275\%$. That calculation used the earlier equal-speed energy/mass ansatz and corroborates the isolated scaling arithmetic, not the newly specified membrane action. These preparations are not identified with the unlike materials compared by MICROSCOPE \cite{Touboul2022}. A support law needs independent material justification, not radius-specific tuning to restore $D/M$.
+The supplied earlier no-rim sensitivity calculation gives a symmetric spread of $0.274\%$ for $\chi=1836$, $\eta=10^{-6}$; the leading reference-normalized formula gives about $0.275\%$. That calculation used the earlier equal-speed energy/mass ansatz and corroborates the isolated scaling arithmetic, not the newly specified membrane action. These preparations are not identified with the unlike materials compared by MICROSCOPE \cite{Touboul2022}. A support law needs independent material justification, not radius-specific tuning to restore $D/M$.
 
 \section{Collective coordinates, shielding, and radiation}
 \label{sec:ode}
@@ -274,12 +275,29 @@ Equation~\eqref{eq:binding} holds for arbitrary positive isolated mass ratios at
 
 For comparison, the supplementary hard-sphere image calculation has the same isolated equal-speed total mass on its $\alpha=1$ branch, although its sector assignment differs. At $\zeta=1/2$ it gives
 $\Delta Q/Q_\infty-U_{\rm bind}/[(M_1+M_2)c^2]=-R_{10}R_{20}/(3d^2)+O(d^{-3})$.
-That second-order coefficient belongs to the hard-sphere preparation; it is not established here for the Gaussian action. Neither comparison independently fixes a microscopic rim law.
+That second-order coefficient belongs to the hard-sphere preparation; it is not established here for the Gaussian action.
+
+\subsection{Structural constraint: compactness, binding, and monopole radiation}
+\label{sec:structure}
+For arbitrary positive sector speeds shared by the family, $D=4\pi\rho_3\Dphi R_0$, $\Ge=(D/M)^2/(4\pi\rho_3)$, and $E_f=2\pi\rho_3\Dphi^2R_0$ give the exact isolated identity
+\begin{equation}\label{eq:generalcompactness}
+ \mathcal C\equiv\frac{\Ge M}{R_0c^2}
+ =\frac{2E_f}{Mc^2}
+ =\left[\frac{c^2}{3c_s^2}+\frac{\zeta c^2}{3c_w^2}
+       +\frac{2(1+\zeta)c^2}{3c_\gamma^2}\right]^{-1}.
+\end{equation}
+Here $c$ is the reference speed used in the energy--inertia comparison. Equation~\eqref{eq:generalcompactness}, the equal-speed binding ratio in Eq.~\eqref{eq:binding}, and the monopole coefficient in Eq.~\eqref{eq:kepler} impose a coupled structural restriction.
+
+With equal speeds and $\zeta=O(1)$, $R_0=(1+\zeta)\Ge M/c^2$. At $\zeta=1/2$ this is $1.5\Ge M/c^2$, smaller than the GR Schwarzschild length $2GM/c^2$ if $\Ge$ is identified with $G$; this comparison supplies no metric or horizon to the present model. Identifying also $M$ with the proton mass and $c$ with the vacuum light speed gives $R_0\simeq1.86\times10^{-54}\,\mathrm m$, about $1.15\times10^{-19}$ Planck lengths \cite{CODATA2022}. This is an illustrative extrapolation, not a calibrated particle model or a claim of continuum validity at that scale. For equal radii, $\zeta=1/2$, and $v_K/c=10^{-2}$, the Kepler relation requires $d/R_0\simeq1.33\times10^4$.
+
+With equal speeds and $\zeta\gg1$, compactness falls as $\zeta^{-1}$, but leading binding-source tracking differs by $2\zeta$. The same proton-mass illustration at $R_0=1\,\mathrm{fm}$ requires $\mathcal C\simeq1.24\times10^{-39}$ and $\zeta\simeq8.05\times10^{38}$. At fixed radius ratio, the coefficient of $(v_K/c)^5$ in Eq.~\eqref{eq:kepler} grows as $\zeta^2$. This statement applies only while $R_{i0}/d\ll1$: equivalently, $(1+\zeta)(v_K/c)^2\ll1$ for comparable radii. Extrapolating the large-$\zeta$ coefficient at fixed nonzero orbital speed eventually leaves that domain. Applying this pair-level restriction to composite bodies would additionally require deriving their source and inertia scaling.
+
+Alternatively, a sufficiently slow carrier gives $\mathcal C\sim3c_s^2/c^2$, or a sufficiently slow confined sector gives $\mathcal C\sim3c_\gamma^2/[2(1+\zeta)c^2]$, with the other speeds held finite. Such changes can retain radius-independent $D/M$ but, at fixed $\zeta=O(1)$, weak compactness is incompatible with $M=E_0/c^2$. A slow $c_s$ also makes the gravitational carrier slow relative to the reference light speed. These alternatives expose a material hierarchy that isolated-family universality alone does not resolve.
 
 \subsection{What the 72 trajectories test}
 The ODE integrates Eq.~\eqref{eq:V} with the low-frequency relative damping force $-\gamma_d\dot d$ and an accumulator $\dot E_{\mathrm{rad}}=\gamma_d\dot d^2$. Thus $\dd(T+V+E_{\mathrm{rad}})/\dd t=0$ analytically. Two rim branches, three initial separations (40, 80, 160), two radius preparations, three protocols (radial, spatially reflected, curved), and two step counts (128, 256) give 72 trajectories. Duration is $0.15/\Omega_K(d_0)$; the curved preparation starts at half the isolated circular relative speed. The integrator is classical fourth-order Runge--Kutta.
 
-For relaxed rim-bearing radial runs, final ratios $|a_1|d^2/(\Ge M_2)$ are $0.95489$, $0.97821$, and $0.98929$, evaluated at current separation. The saved quadratic through the three inverse-separation samples has intercept $0.99997$. It has zero remaining degrees of freedom and is exact interpolation, not an independent convergence fit. The asymptotic claim rests on Eq.~\eqref{eq:shielding}. Across all trajectories the maximum closed-energy error is $1.3878\times10^{-17}$, momentum norm $1.2122\times10^{-19}$, and angular-momentum error $9.7145\times10^{-17}$. They verify integration of the supplied reduction; they are not independent evidence that the reduction captures all causal dynamics.
+For relaxed rim-bearing radial runs, final ratios $|a_1|d^2/(\Ge M_2)$ are $0.95489$, $0.97821$, and $0.98929$, evaluated at current separation. The saved quadratic through the three inverse-separation samples has intercept $0.99997$. It has zero remaining degrees of freedom and is exact interpolation, not an independent convergence fit. The asymptotic claim rests on Eq.~\eqref{eq:shielding}. Across all trajectories the maximum closed-energy error is $1.3878\times10^{-17}$, momentum norm $1.2122\times10^{-19}$, and angular-momentum error $9.7145\times10^{-17}$. They verify integration of the supplied reduction; causal dynamics is tested separately below.
 
 Figure~\ref{fig:family} displays the endpoint samples.
 \begin{figure}[htbp]\centering
@@ -301,6 +319,7 @@ Periodic cubes remove the zero Fourier mode, giving source $\sum_iq_i(f_i-1/V)$ 
 
 Odd grids avoid an unmatched Nyquist plane under continuous source translations. The real Fourier representation uses conjugacy weights. A velocity-Verlet RATTLE scheme \cite{Andersen1983} constrains both mean drops and their time derivatives; it solves two multiplier equations rather than imposing a Newtonian pair force. Position-constraint tolerance is $10^{-13}$ with up to 12 Newton iterations. The explicit wave condition $c_s k_{\max}\Delta t<2$ is checked. The initial carrier is the static discrete-capacity solution with $\phi_t=0$, also in the curved preparation, whose initial relative transverse speed is $0.02$.
 
+\Needspace{9\baselineskip}
 For example, the observation-time intake is obtained by differentiating the constraint twice. With $\mathbf h_i=\nabla_{X_i}\langle\phi\rangle_i$ and the same discrete inner products as the action, the solved system is
 \begin{align}
  \sum_j\left[\frac{c_s^2}{\rho_3}\langle f_i,f_j\rangle
@@ -338,6 +357,8 @@ For unweighted volume-scaled Fourier coefficients $\widetilde\phi_{\mathbf k}$ a
  E_{\rm total}&=\sum_i\tfrac12M_{\mathrm{body},i}|\dot{\mathbf X}_i|^2+E_\phi+\sum_i(E_{r,i}+E_{i,i}),\\
  \mathbf P_{\rm total}&=\sum_iM_{\mathrm{body},i}\dot{\mathbf X}_i+\mathbf P_\phi.\label{eq:ptotal}
 \end{align}
+Here $\mathbf P_\phi$ is the canonical Noether field momentum, or wave pseudomomentum, of the linear action \cite{McIntyre1981}. It exchanges with the mouths; the conserved translation charge is $\mathbf P_{\rm total}$, not $\mathbf P_\phi$ alone. This bookkeeping does not identify a physical mass-transport momentum into the receiving bulk; Table~\ref{tab:obligations}, row 2, states the missing recoil-capture obligation.
+
 The implementation absorbs $\sqrt{w_{\mathbf k}}$ into modal arrays. Equations~\eqref{eq:efield}--\eqref{eq:ptotal} display the equivalent unweighted convention. A sum of isolated dressed $M_i\dot{\mathbf X}_i$ and the unsubtracted full carrier momentum would count self dressing twice. A consistent alternative would subtract self-field dressing from the field term. Conservation alone does not select the correct inertia: using an excessive mass consistently in dynamics and diagnostics can still conserve momentum while predicting the wrong acceleration.
 
 {\raggedright For the crossing run, the largest energy error is $1.3791\times10^{-10}$, or $3.423\times10^{-6}$ of the material kinetic transfer. Maximum total-momentum change is $1.3884\times10^{-18}$ and sampled drop error $4.6445\times10^{-14}$. Across fourteen cases the largest sampled mean-drop error is $2.1223\times10^{-13}$, negligible relative to $\Dphi=0.02$. Sampled, independently recomputed errors include the initial preparation and are distinct from the integrator's internal position-constraint maxima. Energy remains inside the periodic system; the PDE budget does not add a second radiated-energy accumulator to the resolved field energy.\par}
@@ -381,6 +402,8 @@ Both this comparator and the current-position static comparator use the \emph{ob
 \label{tab:causal}
 \end{table}
 
+At equal speeds and $\zeta=1/2$, the isolated carrier share is $M_f/M=1/[3(1+\zeta)]=2/9$ ($22.2\%$). The PDE assigns none of this carrier mass to the body. Its emergence is tested by Eq.~\eqref{eq:cmp}: the maximum pre-crossing discrepancy $7.55\times10^{-4}$ corresponds to $0.34\%$ of the isolated carrier contribution on a linear equivalent-mass-error scale, or $7.34\times10^{-4}$ total discrepancy in the largest box. This sensitivity conversion assumes the discrepancy is attributed to inertia; it is not a separate mass measurement or uncertainty bound, since forcing, memory, and finite-box errors can also contribute. The comparator itself uses current-intake dressing, which need not equal the isolated reference fraction.
+
 Before crossing the $L=256$ data discriminate the open self mass (at most about $0.076\%$ discrepancy) from a static box self mass (about $0.99\%$) or current-position forcing (about $2.4\%$). After crossing, current-position forcing agrees far better than frozen forcing (Table~\ref{tab:causal}), but the $0.61\%$ open-mass versus $0.49\%$ box-mass comparison does not isolate the mass prescription. For constant-strength collinear scalar Li\'enard--Wiechert forcing, the uniform-velocity correction along the separation axis cancels exactly when expressed at current separation; there is no $O(v^2/c_s^2)$ term. The locally constant-acceleration expansion instead leaves a scale $O((a d/c_s^2)^2)$. The observed $v_{\rm rel}^2/c_s^2\simeq0.012$--$0.017$ over $50\leq t\leq60$ is therefore not itself a residual estimate. Time-dependent intake, higher time derivatives, finite width, and images require separate treatment. No independent velocity/acceleration sweep or general three-dimensional coefficient determination was performed. The crossing run ends at $t=60$, before the initial cross-image flight scale $216$.
 
 
@@ -391,21 +414,32 @@ Figure~\ref{fig:causal} shows the change in comparator performance across crossi
 \caption{Crossing-run acceleration divided by the frozen-partner or current-position comparator, for both mouths. The nominal crossing time is $t=40$. Both comparators use open-space self mass and observed positions and intake; neither is an independently evolved open-domain trajectory.}\label{fig:causal}
 \end{figure}
 
+\FloatBarrier
 \subsection{Raw box trends and numerical controls}
 The raw ratios are listed in Table~\ref{tab:ratios} and plotted in Fig.~\ref{fig:boxes}.
 
-These are measured periodic trajectories at $t=24$, without image multipliers or local-mass replacements. They should not be required to equal four at finite separation: actual separations, source shielding, and dressing differ between runs. Open static held-width references with current-intake self masses, evaluated at the final box's observed separations, are $3.9308$ and $3.8672$. Those too are algebraic references, not causal trajectories.
+These are measured periodic trajectories at $t=24$, without image multipliers or local-mass replacements. They should not be required to equal four at finite separation: actual separations, source shielding, and dressing differ between runs. Open static held-width references with current-intake self masses, evaluated at the final box's observed separations, are $3.9308$ and $3.8672$.
 
 \begin{table}[H]\centering\small
-\begin{tabular}{rrrr}
-\toprule $L$ & Body 1 & Body 2 & $(d_{80}/d_{40})^2$\\
+\begin{tabular}{rrrrrrr}
+\toprule $L$ & Raw 1 & Raw 2 & $(d_{80}/d_{40})^2$ & $S_L$ & Divided 1 & Divided 2\\
 \midrule
-192 & 7.2205 & 7.0054 & 4.1156\\
-256 & 4.6287 & 4.4853 & 4.1103\\
-384 & 4.0709 & 3.9451 & 4.1065\\
+192 & 7.2205 & 7.0054 & 4.1156 & 1.8455 & 3.9126 & 3.7960\\
+256 & 4.6287 & 4.4853 & 4.1103 & 1.1813 & 3.9185 & 3.7970\\
+384 & 4.0709 & 3.9451 & 4.1065 & 1.0392 & 3.9173 & 3.7962\\
 \bottomrule
 \end{tabular}
-\caption{Raw acceleration ratio $|a_i(d_0=40)|/|a_i(d_0=80)|$ at $t=24$ and the corresponding current-separation ratio.}\label{tab:ratios}\end{table}
+\caption{Raw acceleration ratio $|a_i(d_0=40)|/|a_i(d_0=80)|$ at $t=24$ and the corresponding current-separation ratio. $S_L$ is the ratio of initial static box/open force factors for $d_0=40$ and $80$. Divided columns show raw ratios divided by $S_L$, an algebraic diagnostic.}\label{tab:ratios}\end{table}
+
+Dividing by $S_L$ collapses the three-box values to a range/mean spread of $0.151\%$ for mouth 1 and $0.0273\%$ for mouth 2. At $L=384$ the divided ratios remain $0.343\%$ and $1.836\%$ below the instantaneous open-static references. Much of this offset is the pre-crossing geometric lag: at $t=24<d_0/c_s$, the receiver samples a partner field initialized at $\mathbf X_j(0)$. Define $d_{\mathrm{frozen},i}=|\mathbf X_i(t)-\mathbf X_j(0)|$. In the $d_0=40$ run these distances are $39.525$ and $39.879$, versus current separation $39.404$. For the acceleration \emph{ratio between preparations}, the geometric factor is
+\begin{equation}
+ H_i=\frac{(d_{\rm curr}/d_{\mathrm{frozen},i})_{40}^{\,2}}
+           {(d_{\rm curr}/d_{\mathrm{frozen},i})_{80}^{\,2}},
+ \qquad H_1=0.9947,\quad H_2=0.9792.
+\end{equation}
+Thus the references shift to $3.9098$ and $3.7869$, leaving residual offsets of $+0.190\%$ and $+0.247\%$. Geometry explains the dominant offset, not the entire finite-box dynamical comparison. Mouth 2's intake changes little: $D_2(24)/D_2(0)=0.99988$ in the $L=384$, $d_0=40$ run.
+
+Static division is a diagnostic within the pre-image window, not an independently evolved open-domain trajectory. Periodicity changes the initial intake, the $D_i^2$ self-inertia and the subsequent positions; newly emitted image waves also return on scales $t\sim(L-d_0)/c_s$. These effects remain in the raw data and cannot all be removed by dividing an endpoint ratio.
 
 The $L=384$ initial static box/open force ratios are $1.0697$ at $d_0=40$ and $1.0293$ at $d_0=80$. Their ratio, $1.039$, accounts for essentially the $3.6\%$ gap between the final raw body-1 ratio $4.071$ and its open-static reference $3.931$. A supplementary static periodic-sum analysis reports asymptotic relative bias $\sim+28/L$ in these units, requiring $L\gtrsim1900$ for a bias below $1.5\%$. This is a static estimate, not a bound on the causal trajectory. At $d_0=80$ the static bias is non-monotone: $-40.0\%$ at $L=192$, $+2.9\%$ at $384$, and $+3.2\%$ at $768$, while the largest fixed-spacing boxes retain a spectral-cutoff offset relative to the continuum reference.
 

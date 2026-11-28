@@ -37,7 +37,7 @@
 \maketitle
 \begin{abstract}
 An inverse-square sink-flow force does not by itself imply universal free fall: the response depends on how a mobile sink acquires inertia, retains horizontal momentum, and sustains its intake. We study a conditional effective construction comprising a Gaussian conversion source, an isotropic linear rim, and a neutral confined mode with conserved adiabatic action. No bare particle mass or impermeable carrier wall is assigned. At radial equilibrium the sector momenta give
-$M=2E_f/(3c_s^2)+2E_r/(3c_w^2)+4E_i/(3c_\gamma^2)$ with $E_i=E_f+E_r$; equal characteristic speeds yield $M=E_0/c^2$. Common constitutive parameters make intake and inertia proportional to radius, producing a universal Newtonian limit within this family. The equal-speed family has exact compactness $\Ge M/(R_0c^2)=1/(1+\zeta)$, where $\zeta$ is the rim-to-carrier rest-energy ratio. A conservative leading-kinetic reduction exposes finite-separation shielding and a retained radial acoustic monopole channel. Seventy-two reduced trajectories test integration of that model. Fourteen direct constrained wave-PDE cases, with fixed widths and material-only body masses, test carrier inertia and reciprocal momentum exchange. Before nominal wave crossing, a frozen-partner comparator with open-space self inertia agrees to a maximum fractional discrepancy of $7.55\times10^{-4}$ in the $L=256$, initial-separation-40 case. A longer run distinguishes frozen from current-position forcing after crossing. Raw three-box results track substantial periodic-box bias and do not resolve an infinite-domain limit. These are consistency tests of an imposed effective action, not a microscopic throat derivation, a general equivalence principle, or evidence for general-relativistic radiation.
+$M=2E_f/(3c_s^2)+2E_r/(3c_w^2)+4E_i/(3c_\gamma^2)$ with $E_i=E_f+E_r$; equal characteristic speeds yield $M=E_0/c^2$. Common constitutive parameters make intake and inertia proportional to radius, producing a universal Newtonian limit within this family. The equal-speed family has exact compactness $\Ge M/(R_0c^2)=1/(1+\zeta)$, where $\zeta$ is the rim-to-carrier rest-energy ratio. A conservative leading-kinetic reduction exposes finite-separation shielding and a retained radial acoustic monopole channel. Seventy-two reduced trajectories test integration of that model. Fourteen direct constrained wave-PDE cases, with fixed widths and material-only body masses, test carrier inertia and reciprocal momentum exchange. Before nominal wave crossing, a frozen-partner comparator with open-space self inertia agrees to a maximum fractional discrepancy of $7.55\times10^{-4}$ in the $L=256$, initial-separation-40 case. A longer run distinguishes frozen from current-position forcing after crossing. Raw three-box results track substantial periodic-box bias and do not resolve an infinite-domain limit. These consistency tests remain conditional on independent material laws for mobility, recoil capture, support, confinement, replenishment, and characteristic speeds; they establish neither a microscopic throat nor general-relativistic radiation.
 \end{abstract}
 
 \section{Question, scope, and relation to earlier work}
@@ -68,6 +68,8 @@ Removing the impermeable carrier wall removes that particular cubic inertia. It 
 
 \section{Effective action, ensemble, and static interaction}
 \label{sec:action}
+The three sectors are minimal structural representatives of a wall-free conversion defect in an acoustic or superfluid-like carrier coupled to a receiving bulk, not a microscopic throat derivation. A smooth Gaussian source avoids imposing the rigid-wall $R^3$ added inertia while retaining the $1/(4\pi r)$ far-field kernel; its width is chosen to give self-capacitance kernel $1/(4\pi R)$. A line or perimeter opening energy scales as $S_{\mathrm{len}}R$, preserves the isolated-family homogeneity that an area term generally breaks, and introduces the rim parameter $\zeta=S_{\mathrm{len}}/a$ governing the equal-speed binding/monopole trade-off. Here $a=2\pi\rho_3\Dphi^2$ is the isolated carrier-energy coefficient. A neutral trapped mode with conserved adiabatic action contributes $B/R$, providing radial support and outward integrated stress $+E_i/3$ to balance the two contracting sectors. These choices represent the required functions economically; their material realization and selectivity remain hypotheses.
+
 Define volume intake $q_i=D_i/\rho_3$, unrelated to electric charge. For the $i$th mouth at $\mathbf X_i$, take the normalized Gaussian
 \begin{equation}
  f_{R_i}(\mathbf x-\mathbf X_i)=
@@ -155,8 +157,18 @@ The integrated stresses are $-E_f/3$, $-E_r/3$, and $+E_i/3$ in a principal dire
 \end{equation}
 This recovers a stress-balanced energy--inertia relation of the type established by Laue \cite{Laue1911}, here through the stipulated sectors. It is not an assumption that each sector separately contributes $E/c^2$. The internal wave's stress is understood in its adiabatic, cycle-averaged description. Radial stability and one stationary shape direction do not prove stability against every deformation.
 
+The local sensitivity of this closure follows directly from Eq.~\eqref{eq:mass}. At fixed rest-energy coefficients, let $c_\alpha=c(1+\delta_\alpha)$ for $\alpha=s,w,\gamma$, with small fractional deviations from a fixed reference speed $c$. Then
+\begin{equation}\label{eq:speed-sensitivity}
+ \frac{M-E_0/c^2}{E_0/c^2}
+ =-\frac{2\delta_s}{3(1+\zeta)}
+  -\frac{2\zeta\delta_w}{3(1+\zeta)}
+  -\frac43\delta_\gamma+O(\|\boldsymbol\delta\|^2).
+\end{equation}
+For $\zeta=1/2$ the coefficients are $-4/9$, $-2/9$, and $-4/3$. When all three speeds undergo the same fractional change, the total coefficient is $-2$ and the confined mode supplies two-thirds of it, independently of $\zeta$. This weighting does not imply dominance for arbitrary independent perturbations. Mismatches shared across the radius family generally spoil closure relative to $c$ while preserving radius-independent $D/M$; composition-dependent shifts generically change $D/M$ at first order unless the weighted changes cancel. Material correlations between speed and rest-energy coefficients require a separate constitutive calculation.
+
 For $R=1$, $\rho_3=1$, $\Dphi=0.02$, equal unit speeds and $\zeta=S_{\mathrm{len}}/a=1/2$, the order-6 rest calculation gives Table~\ref{tab:inertia}.
-\begin{table}[htbp]\centering
+
+\begin{table}[H]\centering
 \begin{tabular}{lr}
 \toprule Sector & $P/u$ at rest \\
 \midrule Carrier & 0.0016755\\
@@ -167,6 +179,7 @@ Total & 0.0075398\\
 \end{tabular}
 \caption{Sector inertias in solver units at $R=1$, $\zeta=1/2$ and equal unit speeds.}\label{tab:inertia}
 \end{table}
+
 The rest energy is $0.0075398$. These numerical values corroborate the analytic identity; their rounding differences are not a physical discrepancy. With $c_\gamma=c_w=c=1$, changing $c_s$ to $0.5$ or $2$ produces fractional $M/(E_0/c^2)-1$ of $+2/3$ or $-1/6$ on this branch. For the no-rim branch the corresponding deviations are $+1$ and $-1/4$. Speeds cannot be identified by convention without physical evidence.
 
 \subsection{Universality, its domain, and predeclaration}
@@ -179,14 +192,28 @@ at leading order. At equal speeds, $D/M=c^2/[(1+\zeta)\Dphi]$. Oriented accelera
 
 Calibration on radii 1 and 4 gave $D/M=50$ for radius 1 on the no-rim branch and $100/3$ on the rim branch (up to floating-point roundoff), with respective $\Ge=198.94$ and $88.419$. A saved declaration preceded a separate evaluation of reserved radii 7 and 10. The largest absolute fractional residual over $R,D,C,M,C/M,D/M$ and both branches is $2.2204\times10^{-16}$. This tests implementation of linear homogeneity: the stipulated laws guarantee the scaling at every radius. It is not an independent empirical prediction of free fall.
 
-An $R^2$ area-energy term or a conductance crossover can break the common scaling. In an earlier no-rim, equal-speed sensitivity model with sector ansatz $M=(E_f+E_i+E_r)/c^2$, an area term $S_{\mathrm{area}}R^2$ gave
-\begin{equation}
- \frac{\Delta(D/M)}{D/M}\simeq-\frac32\eta(\mathcal Q-1),\qquad
- \eta=\frac{S_{\mathrm{area}}R_{\rm ref}}a,
+An area-energy term provides a direct sensitivity test within the present sector construction. As an explicit extension, absent from the reported trajectories, add an isotropic Nambu--Goto membrane with $E_{\mathrm{area}}=S_{\mathrm{area}}R^2$, $S_{\mathrm{area}}\geq0$, and characteristic speed $c_a$. For a longitudinal deformation $R_x=sR$, let $\mu$ be the undeformed normal's longitudinal direction cosine. The transformed area element and normal velocity give
+\begin{equation}\label{eq:area-action}
+ L_{\mathrm{area}}=-E_{\mathrm{area}}\int_0^1
+ \sqrt{s^2(1-\mu^2)+(1-u^2/c_a^2)\mu^2}\,\dd\mu.
 \end{equation}
-where $\mathcal Q$ is the leading radius (hence mass) ratio. The saved symmetric spread is $0.274\%$ for $\mathcal Q=1836$, $\eta=10^{-6}$; the leading baseline-relative formula gives about $0.275\%$. This is a sensitivity test of that earlier mass ansatz, not a coefficient derived from Eq.~\eqref{eq:mass}. Nor are these preparations identified with the unlike materials compared by MICROSCOPE \cite{Touboul2022}. A support law needs independent material justification, not radius-specific tuning to restore $D/M$.
+Differentiation at $u=0,s=1$ yields $M_{\mathrm{area}}=E_{\mathrm{area}}/(3c_a^2)$ and $\partial_sL_{\mathrm{area}}=-2E_{\mathrm{area}}/3$. At $s=\sqrt{1-u^2/c_a^2}$ the same action pulls back to $-E_{\mathrm{area}}\sqrt{1-u^2/c_a^2}$. Radial equilibrium now requires $E_i=E_f+E_r+2E_{\mathrm{area}}$, cancelling the total integrated stress. When all four speeds equal $c$,
+\begin{equation}\label{eq:area-closure}
+ M=\frac{E_0^{(\mathrm{area})}}{c^2}
+  =\frac{2a(1+\zeta)R+3S_{\mathrm{area}}R^2}{c^2},
+ \qquad
+ \frac{D}{M}=\frac{4\pi\rho_3\Dphi c^2}
+ {2a(1+\zeta)+3S_{\mathrm{area}}R}.
+\end{equation}
+Thus exact equal-speed energy--inertia closure survives, while radius universality fails. Comparing two equilibrated mouths, define the fractional difference as $(D/M)_{\mathcal Q}/(D/M)_{\rm ref}-1$. At fixed conserved support strengths,
+\begin{equation}\label{eq:area-sensitivity}
+ \frac{\Delta(D/M)}{(D/M)_{\rm ref}}
+ =-\frac{3}{2(1+\zeta)}\eta(\mathcal Q-1)+O(\eta^2),
+ \qquad \eta=\frac{S_{\mathrm{area}}R_{\rm ref}}a.
+\end{equation}
+Here $R_{\rm ref}$ and $\mathcal Q$ are the reference radius and radius ratio at zero area tension; the expansion holds for fixed $\mathcal Q$ with $\eta\max(1,\mathcal Q)/(1+\zeta)\ll1$. The induced radius shifts do not change this first-order coefficient. It becomes $-3\eta(\mathcal Q-1)/2$ at $\zeta=0$ and $-\eta(\mathcal Q-1)$ at $\zeta=1/2$.
 
-
+The supplied earlier no-rim sensitivity calculation gives a symmetric spread of $0.274\%$ for $\mathcal Q=1836$, $\eta=10^{-6}$; the leading reference-normalized formula gives about $0.275\%$. That calculation used the earlier equal-speed energy/mass ansatz and corroborates the isolated scaling arithmetic, not the newly specified membrane action. These preparations are not identified with the unlike materials compared by MICROSCOPE \cite{Touboul2022}. A support law needs independent material justification, not radius-specific tuning to restore $D/M$.
 
 \section{Collective coordinates, shielding, and radiation}
 \label{sec:ode}
@@ -380,7 +407,10 @@ These are measured periodic trajectories at $t=24$, without image multipliers or
 \end{tabular}
 \caption{Raw acceleration ratio $|a_i(d_0=40)|/|a_i(d_0=80)|$ at $t=24$ and the corresponding current-separation ratio.}\label{tab:ratios}\end{table}
 
-The $L=384$ initial static box/open force ratios are $1.0697$ at $d_0=40$ and $1.0293$ at $d_0=80$. Their ratio, $1.039$, accounts for essentially the $3.6\%$ gap between the final raw body-1 ratio $4.071$ and its open-static reference $3.931$. A supplementary static periodic-sum analysis reports asymptotic relative bias $\sim+28/L$ in these units, requiring $L\gtrsim1900$ for a bias below $1.5\%$. This is a static estimate, not a bound on the causal trajectory. At $d_0=80$ the static bias is non-monotone: $-40.0\%$ at $L=192$, $+2.9\%$ at $384$, and $+3.2\%$ at $768$, before the asymptotic $1/L$ regime.
+The $L=384$ initial static box/open force ratios are $1.0697$ at $d_0=40$ and $1.0293$ at $d_0=80$. Their ratio, $1.039$, accounts for essentially the $3.6\%$ gap between the final raw body-1 ratio $4.071$ and its open-static reference $3.931$. A supplementary static periodic-sum analysis reports asymptotic relative bias $\sim+28/L$ in these units, requiring $L\gtrsim1900$ for a bias below $1.5\%$. This is a static estimate, not a bound on the causal trajectory. At $d_0=80$ the static bias is non-monotone: $-40.0\%$ at $L=192$, $+2.9\%$ at $384$, and $+3.2\%$ at $768$, while the largest fixed-spacing boxes retain a spectral-cutoff offset relative to the continuum reference.
+
+
+At comparable resolution, periodic enlargement has an $N^3$ storage barrier: the $L=384$, $N=511$ preparation already contains $1.33\times10^8$ Fourier modes under a 28\,GiB cap, whereas $L\simeq1920$, $N=2561$ would contain $1.68\times10^{10}$ modes, approximately $126$ times as many. Scaling the existing allocation by that count gives about $3.4$\,TiB, an allocation extrapolation rather than measured peak memory, making brute-force enlargement impractical for the present implementation. A practical open-domain test therefore calls for an algorithmic change, for example free-space or zero-padded Poisson initialization \cite{Vico2016} paired with absorbing wave boundaries \cite{EngquistMajda1977}, or validated absorbing layers and nested/multipole methods; the relaxed branch additionally requires live-radius PDE dynamics, and numerical absorption does not supply a physical replenishment law.
 
 Table~\ref{tab:rawG} displays the opposite directions of the raw source-target normalizations. For body 1 at $d_0=40$, successive steps grow in magnitude, from $-0.0037$ to $-0.0166$. Thus the three boxes establish consistency with static periodic-box bias, not open-domain convergence. Small changes in a ratio are not an infinite-domain error bound.
 \begin{table}[htbp]
@@ -396,7 +426,7 @@ $L$ & Body 1 & Body 2 & Body 1 & Body 2\\\midrule
 \end{table}
 
 
-\begin{figure}[htbp]\centering
+\begin{figure}[H]\centering
 \includegraphics[width=.88\linewidth]{figures/boxes.pdf}
 \caption{Raw periodic-box acceleration ratios at $t=24$. Horizontal references are open-static, held-width values evaluated at the largest box's observed separations. They are algebraic comparisons, not evolved open-domain trajectories. No correction is applied to the data.}\label{fig:boxes}
 \end{figure}
@@ -450,7 +480,7 @@ At $\zeta=1/2$ the retained 2.5PN radial monopole is an eccentric-orbit discrimi
 \section{Conclusion}
 Within the specified effective action, radial support, sector momentum, and reciprocal coupling yield an isolated family with universal leading Newtonian response. The analytic large-separation expansion establishes that limit. The completed calculations check the eigenmode contribution, exact linear-family scaling, reduced integration, and causal fixed-width field dynamics. They also expose finite-separation shielding, a retained radial monopole, and substantial periodic-box effects.
 
-The strongest numerical conclusion is causal consistency of unequal-mouth evolution with the stated inertia and momentum accounting in the tested preparations. The comparator is conditioned on observed trajectories and intake, and the three-box sequence has remaining finite-box bias. The result is therefore a conditional effective-model construction with a specific microscopic research burden. Its microscopic material realization remains to be established.
+The strongest numerical conclusion is causal consistency of unequal-mouth evolution with the stated inertia and momentum accounting in the tested preparations. The comparator is conditioned on observed trajectories and intake, and the three-box sequence has remaining finite-box bias. The result is therefore a conditional effective-model construction with a specific microscopic research burden. Table~\ref{tab:obligations} makes that burden concrete: eight falsifiable material and dynamical obligations that any single-medium realization of this construction must discharge. None is supplied merely by matching the leading force law.
 
 \section*{Data and code availability}
 The accompanying reproducibility supplement contains the calculation sources, explicit inputs, saved numerical outputs, symbolic checks, and figure and document build scripts. A checksum manifest identifies the immutable scientific checkpoint. All reported trajectories are reused from that checkpoint; the publication figures are rendered directly from its saved data. The supplement distinguishes executed checks from supplied rerun commands. A public archival identifier will be added upon deposit.

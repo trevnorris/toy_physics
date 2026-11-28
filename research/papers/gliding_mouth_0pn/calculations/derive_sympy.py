@@ -1,73 +1,237 @@
-"""Algebraic reproduction of stated effective-model equations; not a review leg.
-Inputs are the manuscript's action kernels and support laws. No PDE/ODE evolution.
-Every computed operand and residual is emitted before its equality check.
+"""Author CAS reproduction from the stipulated kernels, not independent review.
+Domains: positive energies/radii/speeds, z>=0, |u|<sector speeds, shape>0;
+large-separation branch with nonsingular capacity. The zero-rim exact branch
+uses (p+q)*x<1. LW source strength is constant and its local path quadratic.
+No PDE/ODE evolution. Operands and residuals are printed before every guard.
 """
-import json,sys
+import json, sys
 import sympy as s
 print(json.dumps({'engine':'SymPy','version':s.__version__,'python':sys.version.split()[0]}),flush=True)
 nchecks=0
+names=[]
 def emit(name,lhs,rhs):
  global nchecks
- res=s.factor(s.simplify(lhs-rhs));print(json.dumps({'name':name,'computed':str(lhs),'comparison':str(rhs),'residual':str(res)}),flush=True)
- if res!=0:raise ArithmeticError(name)
- nchecks+=1
-u,mu,R,B,a,z,cs,cw,cg,c,Ef,Er,Ei=s.symbols('u mu R B a z cs cw cg c Ef Er Ei',positive=True)
-# Fixed-shape expansion of the two angular integrals, before differentiating.
-j=s.integrate(1+u**2*mu**2/cs**2,(mu,0,1));Lf=s.series(-Ef/j,u,0,3).removeO()
-Lr=-Er*s.integrate(1-u**2*(1-mu**2)/(2*cw**2),(mu,0,1))
-# Isotropic Feynman-Hellmann slope is independently an angular average.
-slope=s.integrate(mu**2,(mu,-1,1))/2
-emit('isotropic_gradient_fraction',slope,s.Rational(1,3))
-b=1-u**2/cg**2;Li=-Ei*s.sqrt((1-u**2/cg**2)*(1+slope*(b-1)))
-masses=[s.diff(L,u,2).subs(u,0) for L in (Lf,Lr,Li)]
-for name,m,expected in zip(('carrier_mass','rim_mass','internal_mass'),masses,(2*Ef/(3*cs**2),2*Er/(3*cw**2),4*Ei/(3*cg**2))):emit(name,m,expected)
-E=(1+z)*a*R+B/R;Beq=s.solve(s.diff(E,R),B)[0]
+ lhs=s.factor(lhs); rhs=s.sympify(rhs)
+ res=s.factor(s.simplify(lhs-rhs))
+ print(json.dumps({'name':name,'computed':str(lhs),'comparison':str(rhs),'residual':str(res)}),flush=True)
+ if res!=0: raise ArithmeticError(name)
+ names.append(name); nchecks+=1
+def report(name,**values):
+ print(json.dumps({'name':name,**{k:str(v) for k,v in values.items()}}),flush=True)
+def tay(expr,var,order):
+ # Differentiate the unexpanded expression; truncate only afterwards.
+ out=0
+ for k in range(order+1):
+  out+=s.factor(expr.subs(var,0))*var**k/s.factorial(k)
+  if k<order: expr=s.diff(expr,var)
+ return s.factor(out)
+u,mu,h,R,B,a,cs,cw,cg,c,Ef,Er,Ei=s.symbols('u mu h R B a cs cw cg c Ef Er Ei',positive=True)
+z=s.symbols('z',nonnegative=True)
+# Exact Appendix A integrands, with live longitudinal shape h=s.
+gf=1/((1-u**2*mu**2/cs**2)*s.sqrt(1+(h**2-1)*mu**2))
+gr=s.sqrt(h**2*mu**2+(1-u**2/cw**2)*(1-mu**2))
+Lf=-Ef/s.Integral(gf,(mu,0,1)); Lr=-Er*s.Integral(gr,(mu,0,1))
+rest={u:0,h:1}
+mf=s.diff(Lf,u,2).subs(rest).doit(); mr=s.diff(Lr,u,2).subs(rest).doit()
+sf=s.diff(Lf,h).subs(rest).doit(); sr=s.diff(Lr,h).subs(rest).doit()
+emit('carrier_mass',mf,2*Ef/(3*cs**2)); emit('rim_mass',mr,2*Er/(3*cw**2))
+emit('carrier_shape',sf,-Ef/3); emit('rim_shape',sr,-Er/3)
+# Unit-ball Dirichlet mode; radial gradient integral evaluated by verified
+# integration by parts, including the removable origin and both endpoint terms.
+r=s.symbols('r',positive=True); psi=s.sin(s.pi*r)/r
+lap=s.diff(r**2*s.diff(psi,r),r)/r**2
+emit('ball_eigen_equation',-lap,s.pi**2*psi)
+emit('ball_boundary',psi.subs(r,1),0); emit('ball_origin',s.limit(psi,r,0),s.pi)
+bound=r**2*psi*s.diff(psi,r)
+emit('ball_gradient_ibp',s.diff(bound,r),r**2*s.diff(psi,r)**2+r**2*psi*lap)
+emit('ball_origin_flux',s.limit(bound,r,0),0); emit('ball_boundary_flux',bound.subs(r,1),0)
+normrad=s.integrate(r**2*psi**2,(r,0,1))
+energyrad=s.limit(bound,r,1)-s.limit(bound,r,0)+s.pi**2*normrad
+norm3=4*s.pi*normrad; grad3=4*s.pi*energyrad
+xgrad3=2*s.pi*s.integrate(mu**2,(mu,-1,1))*energyrad
+report('ball_volume_integrals',norm=norm3,gradient=grad3,x_gradient=xgrad3)
+emit('ball_rayleigh',grad3/norm3,s.pi**2)
+slope=s.factor(xgrad3/grad3); emit('isotropic_gradient_fraction',slope,s.Rational(1,3))
+# Do not replace lambda(b) by a linear function. Its first derivative is
+# supplied by the computed Hellmann--Feynman volume quotient above.
+lam=s.Function('lam'); b=1-u**2/cg**2
+Li=-Ei*s.sqrt(b*lam(b/h**2)/lam(1))
+mi_general=s.simplify(s.diff(Li,u,2).subs(rest))
+# diff(lam(t),t).subs(t,1) is SymPy's canonical representation at 1.
+t=s.symbols('t'); lprime=s.diff(lam(t),t).subs(t,1)
+emit('internal_mass_arbitrary_lambda',mi_general,Ei*(lam(1)+lprime)/(cg**2*lam(1)))
+lsecond=s.diff(lam(t),t,2).subs(t,1)
+emit('internal_lambda_second_coefficient',s.diff(mi_general.xreplace({lsecond:s.Symbol('lambda_second')}),s.Symbol('lambda_second')),0)
+spectrum={lprime:xgrad3/norm3,lam(1):grad3/norm3}
+mi=s.simplify(mi_general.xreplace(spectrum)); si=s.simplify(s.diff(Li,h).subs(rest).xreplace(spectrum))
+emit('internal_mass',mi,4*Ei/(3*cg**2)); emit('internal_shape',si,Ei/3)
+emit('virial_shape_sum',(sf+sr+si).subs(Ei,Ef+Er),0)
+# Exact contracted pullback, 0<h<=1 and u^2=c^2(1-h^2).
+contract={u**2:c**2*(1-h**2),cs:c,cw:c,cg:c}
+gfc=s.simplify(gf.subs({cs:c,u**2:c**2*(1-h**2)}))
+primitive=mu/s.sqrt(1-(1-h**2)*mu**2)
+emit('contracted_carrier_primitive',s.diff(primitive,mu),gfc)
+jc=primitive.subs(mu,1)-primitive.subs(mu,0)
+emit('contracted_carrier',-Ef/jc,-Ef*h)
+emit('contracted_rim',-Er*s.integrate(s.simplify(gr.subs({cw:c,u**2:c**2*(1-h**2)})),(mu,0,1)),-Er*h)
+emit('contracted_internal',s.simplify(Li.subs({cg:c,u**2:c**2*(1-h**2)})),-Ei*h)
+E=(1+z)*a*R+B/R; Beq=s.solve(s.diff(E,R),B)[0]
 emit('radial_equilibrium',Beq,a*(1+z)*R**2)
 emit('radial_hessian',s.diff(E,R,2).subs(B,Beq),2*a*(1+z)/R)
-M=sum(masses);iso={Ef:a*R,Er:a*z*R,Ei:a*(1+z)*R,cs:c,cw:c,cg:c}
-Mis=s.simplify(M.subs(iso));emit('equal_speed_closure',Mis,E.subs(B,Beq)/c**2)
-rho,drop=s.symbols('rho drop',positive=True);D=4*s.pi*rho*drop*R
-Ge=s.simplify((D/Mis)**2/(4*s.pi*rho));emit('compactness',(Ge*Mis/(R*c**2)).subs(a,2*s.pi*rho*drop**2),1/(1+z))
-# Invert the live two-source capacity matrix. x=1/d; p,q isolated radii.
-r1,r2,p,q,x=s.symbols('r1 r2 p q x',positive=True)
+M=mf+mr+mi; energy={Ef:a*R,Er:a*z*R,Ei:a*(1+z)*R}
+Mis=s.factor(M.subs(energy).subs({cs:c,cw:c,cg:c}))
+emit('equal_speed_closure',Mis,E.subs(B,Beq)/c**2)
+for zz,cc,expected in [(s.Rational(1,2),s.Rational(1,2),s.Rational(2,3)),(s.Rational(1,2),2,-s.Rational(1,6)),(0,s.Rational(1,2),1),(0,2,-s.Rational(1,4))]:
+ deviation=(M.subs(energy).subs({cs:cc*c,cw:c,cg:c})/Mis-1).subs(z,zz)
+ emit('unequal_speed_z'+str(zz)+'_cs'+str(cc),deviation,expected)
+rho,drop=s.symbols('rho drop',positive=True); D=4*s.pi*rho*drop*R
+Ge=s.factor((D/Mis)**2/(4*s.pi*rho))
+emit('compactness',(Ge*Mis/(R*c**2)).subs(a,2*s.pi*rho*drop**2),1/(1+z))
+
+# Analytic sensitivity of this action, holding rest-energy coefficients fixed.
+ds,dw,dg,small=s.symbols('ds dw dg small',real=True)
+Mspeed=M.subs(energy).subs({cs:c*(1+small*ds),cw:c*(1+small*dw),cg:c*(1+small*dg)})
+speedcoef=s.factor(s.diff(Mspeed/Mis-1,small).subs(small,0))
+speed_expected=-2*ds/(3*(1+z))-2*z*dw/(3*(1+z))-4*dg/3
+emit('speed_linear_sensitivity',speedcoef,speed_expected)
+emit('speed_linear_rim_half',speedcoef.subs(z,s.Rational(1,2)),-4*ds/9-2*dw/9-4*dg/3)
+emit('speed_common_fractional_change',speedcoef.subs({ds:1,dw:1,dg:1}),-2)
+emit('speed_internal_common_fraction',s.diff(speedcoef,dg)/sum(s.diff(speedcoef,dv) for dv in (ds,dw,dg)),s.Rational(2,3))
+emit('speed_common_radius_independence',s.diff(D/Mspeed,R),0)
+# Explicit new sensitivity sector, absent from all baseline ODE/PDE runs:
+# an isotropic Nambu--Goto membrane with geometric area transformation.
+Ea,ca,Sa,Rref,Q0,Rbar=s.symbols('Ea ca Sa Rref Q0 Rbar',positive=True)
+eta,radial_shift=s.symbols('eta radial_shift',real=True)
+deformation=s.diag(h,1,1); normal=s.Matrix([mu,s.sqrt(1-mu**2),0])
+area_vector=deformation.det()*deformation.inv().T*normal
+area_sq=s.expand(area_vector.dot(area_vector))
+normal_x_sq=s.factor(area_vector[0]**2/area_sq)
+ga=s.sqrt(s.factor(area_sq*(1-u**2*normal_x_sq/ca**2)))
+emit('membrane_geometric_integrand',ga,s.sqrt(h**2*(1-mu**2)+(1-u**2/ca**2)*mu**2))
+La=-Ea*s.Integral(ga,(mu,0,1))
+ma=s.diff(La,u,2).subs(rest).doit(); sa=s.diff(La,h).subs(rest).doit()
+emit('membrane_mass',ma,Ea/(3*ca**2))
+emit('membrane_shape',sa,-2*Ea/3)
+emit('membrane_contracted',-Ea*s.integrate(s.simplify(ga.subs({ca:c,u**2:c**2*(1-h**2)})),(mu,0,1)),-Ea*h)
+Eplus=(1+z)*a*R+Sa*R**2+B/R
+Bplus=s.solve(s.diff(Eplus,R),B)[0]
+emit('membrane_radial_support',Bplus/R,a*(1+z)*R+2*Sa*R**2)
+emit('membrane_radial_hessian',s.diff(Eplus,R,2).subs(B,Bplus),2*a*(1+z)/R+6*Sa)
+emit('membrane_virial_stress',(sf+sr+si+sa).subs(Ei,Ef+Er+2*Ea),0)
+Mplus=s.factor((M+ma).subs({Ef:a*R,Er:a*z*R,Ei:a*(1+z)*R+2*Sa*R**2,Ea:Sa*R**2}).subs({cs:c,cw:c,cg:c,ca:c}))
+emit('membrane_total_mass',Mplus,(2*a*(1+z)*R+3*Sa*R**2)/c**2)
+emit('membrane_laue_closure',Mplus,Eplus.subs(B,Bplus)/c**2)
+DMarea=s.factor(D/Mplus)
+spread=s.factor(DMarea.subs(R,Q0*Rref)/DMarea.subs(R,Rref)-1)
+area_coefficient=s.factor(s.diff(spread.subs(Sa,eta*a/Rref),eta).subs(eta,0))
+emit('area_universality_linear',area_coefficient,-3*(Q0-1)/(2*(1+z)))
+emit('area_universality_no_rim',area_coefficient.subs(z,0),-3*(Q0-1)/2)
+emit('area_universality_rim_half',area_coefficient.subs(z,s.Rational(1,2)),-(Q0-1))
+# Fixed conserved support: verify that the induced radius changes do not
+# change this leading coefficient, using Q0 as the unperturbed radius ratio.
+support_poly=a*(1+z)*R**2+2*eta*a*R**3/Rref-a*(1+z)*Rbar**2
+shift_eq=s.diff(support_poly.subs(R,Rbar+radial_shift*eta),eta).subs(eta,0)
+shift_sol=s.solve(shift_eq,radial_shift)[0]
+emit('area_fixed_support_radius_shift',shift_sol,-Rbar**2/((1+z)*Rref))
+radius_ref=Rref+shift_sol.subs(Rbar,Rref)*eta
+radius_other=Q0*Rref+shift_sol.subs(Rbar,Q0*Rref)*eta
+dm_eta=DMarea.subs(Sa,eta*a/Rref)
+fixed_support_spread=dm_eta.subs(R,radius_other)/dm_eta.subs(R,radius_ref)-1
+emit('area_fixed_support_universality',s.diff(fixed_support_spread,eta).subs(eta,0),area_coefficient)
+
+# Live monopole-mutual capacity; exponentially small Gaussian overlap omitted.
+r1,r2,p,q,x,S,B1,B2=s.symbols('r1 r2 p q x S B1 B2',positive=True)
 J=s.Matrix([[1/(4*s.pi*r1),x/(4*s.pi)],[x/(4*s.pi),1/(4*s.pi*r2)]])
-intake=J.inv()*s.ones(2,1)*drop
-V=s.factor((rho*drop*sum(intake)/2).subs(rho,a/(2*s.pi*drop**2))+a*z*(r1+r2)+a*(1+z)*(p**2/r1+q**2/r2))
-h1,h2=s.symbols('h1 h2',real=True);trial={r1:p+h1*x,r2:q+h2*x}
-grad=[s.series(s.diff(V,r).subs(trial),x,0,2).removeO().coeff(x,1) for r in (r1,r2)]
-sol=s.solve(grad,(h1,h2));print(json.dumps({'name':'live_radius_stationarity','gradient_coefficients':list(map(str,grad)),'solution':{str(k):str(v) for k,v in sol.items()}}),flush=True)
-emit('radius1_first_order',sol[h1],p*q/(1+z));emit('radius2_first_order',sol[h2],p*q/(1+z))
+intake=(J.inv()*s.ones(2,1)*drop).applyfunc(s.factor)
+Vraw=rho*drop*sum(intake)/2+S*(r1+r2)+B1/r1+B2/r2
+for i,(rr,bb) in enumerate([(r1,B1),(r2,B2)]):
+ emit('potential_radius'+str(i+1),s.diff(Vraw,rr),rho*intake[i]**2/(8*s.pi*rr**2)+S-bb/rr**2)
+emit('potential_force',-x**2*s.diff(Vraw,x),rho*intake[0]*intake[1]*x**2/(4*s.pi))
+V=s.factor(Vraw.subs({rho:a/(2*s.pi*drop**2),S:a*z,B1:a*(1+z)*p**2,B2:a*(1+z)*q**2}))
+h1,h2,g1,g2=s.symbols('h1 h2 g1 g2',real=True)
+grad=[s.diff(V,rr) for rr in (r1,r2)]
+trial={r1:p+h1*x,r2:q+h2*x}
+grad1=[s.diff(f.subs(trial),x).subs(x,0) for f in grad]
+sol=s.solve(grad1,(h1,h2)); report('live_radius_first_order',gradients=grad1,solution=sol)
+emit('radius1_first_order',sol[h1],p*q/(1+z)); emit('radius2_first_order',sol[h2],p*q/(1+z))
 live={r1:p+sol[h1]*x,r2:q+sol[h2]*x}
-Q=sum(intake);Qinf=Q.subs({r1:p,r2:q,x:0})
-qfrac=s.series(Q.subs(live)/Qinf-1,x,0,2).removeO()
-ub=s.series(V.subs(live)-V.subs({r1:p,r2:q,x:0}),x,0,2).removeO()
+trial2={r1:live[r1]+g1*x**2,r2:live[r2]+g2*x**2}
+grad2=[s.diff(f.subs(trial2),x,2).subs(x,0)/2 for f in grad]
+sol2=s.solve(grad2,(g1,g2)); report('live_radius_second_order',gradients=grad2,solution=sol2)
+live2={rr:val.subs(sol2) for rr,val in trial2.items()}
+for i,f in enumerate(grad):emit('stationarity_through_x2_'+str(i+1),tay(f.subs(live2),x,2),0)
+# Total and partial derivatives are independently formed BEFORE truncation.
+Ftotal=-x**2*tay(s.diff(V.subs(live2),x),x,2)
+Fpartial=-x**2*tay(s.diff(V,x).subs(live2),x,2)
+emit('envelope_through_x4',Ftotal,Fpartial)
+Q=sum(intake); Qinf=Q.subs({r1:p,r2:q,x:0})
+qfrac=tay(Q.subs(live)/Qinf-1,x,1)
+ub=tay(V.subs(live)-V.subs({r1:p,r2:q,x:0}),x,1)
 masssum=2*a*(1+z)*(p+q)/c**2
 emit('binding_energy',ub,-2*a*p*q*x)
 emit('binding_source_ratio',s.cancel(qfrac/(ub/(masssum*c**2))),2*z)
-force=-x*x*s.diff(V,x);F0=2*a*p*q*x*x
-emit('force_shielding',s.series(force.subs(live)/F0,x,0,2).removeO(),1-z*(p+q)*x/(1+z))
-Qprime=-x*x*s.diff(qfrac*Qinf,x);gamma=rho*Qprime**2/(4*s.pi*c)
-m1=2*a*(1+z)*p/c**2;m2=2*a*(1+z)*q/c**2;reduced=m1*m2/(m1+m2)
-v=s.symbols('v',positive=True);ratio=(gamma/(reduced*v*x)).subs({a:2*s.pi*rho*drop**2})
-emit('monopole_kepler',s.simplify(ratio.subs(x,(1+z)*v**2/(c**2*(p+q)))),4*z*z*p*q/(p+q)**2*(v/c)**5)
-# Exact no-rim monopole-mutual solution.
+force=-x*x*s.diff(V,x); F0=2*a*p*q*x*x
+emit('force_shielding',tay((force/F0).subs(live),x,1),1-z*(p+q)*x/(1+z))
+emit('held_width_shielding',tay((force/F0).subs({r1:p,r2:q}),x,1),1-(p+q)*x)
+Qprime=-x**2*tay(s.diff(Q.subs(live2),x),x,0)
+emit('intake_derivative_signed',Qprime,8*s.pi*drop*p*q*z*x**2/(1+z))
+gamma=rho*Qprime**2/(4*s.pi*c); m1=2*a*(1+z)*p/c**2; m2=2*a*(1+z)*q/c**2
+reduced=m1*m2/(m1+m2); v=s.symbols('v',positive=True)
+ratio=(gamma/(reduced*v*x)).subs({a:2*s.pi*rho*drop**2})
+emit('monopole_kepler',s.factor(ratio.subs(x,(1+z)*v**2/(c**2*(p+q)))),4*z*z*p*q/(p+q)**2*(v/c)**5)
 zero={z:0,r1:p/(1-q*x),r2:q/(1-p*x)}
-emit('no_rim_intake1',intake[0].subs(zero),4*s.pi*drop*p)
-emit('no_rim_intake2',intake[1].subs(zero),4*s.pi*drop*q)
-# Collinear point source with constant strength and locally constant acceleration.
-# R_ret=c*tau, beta=v(now)/c, eps=a*R_ret/c^2;
-# r_now=R_ret*(1-beta+eps/2), kappa=1-beta+eps.
-beta,eps=s.symbols('beta eps',real=True)
-LW=(1-beta+eps/2)**2*(1-beta+2*eps)/(1-beta+eps)**3
-emit('collinear_uniform_velocity',LW.subs(eps,0),s.Integer(1))
-emit('collinear_linear_acceleration',s.diff(LW,eps).subs(eps,0),s.Integer(0))
-print(json.dumps({'name':'collinear_acceleration_series','computed':str(s.factor(s.diff(LW,eps,2).subs(eps,0)/2)),'order':'coefficient of eps^2; constant source and locally constant acceleration only'}),flush=True)
-# Outgoing self-inertia integral at zero frequency.
-k,sigma,qq=s.symbols('k sigma qq',positive=True)
+for i in range(2):
+ emit('no_rim_stationarity'+str(i+1),grad[i].subs(zero),0)
+ emit('no_rim_intake'+str(i+1),intake[i].subs(zero),4*s.pi*drop*[p,q][i])
+# Derive the scalar LW force on each side by implicit differentiation of
+# retardation. tau=t-tr, source position now=0, observer coordinate xo.
+tau,xo,vel,acc,beta,eps,enow,k1,k2=s.symbols('tau xo vel acc beta eps enow k1 k2',real=True)
+qq=s.symbols('qq',positive=True)
+for side in (1,-1):
+ suffix='plus' if side==1 else 'minus'
+ xs=-vel*tau+acc*tau**2/2; vr=vel-acc*tau
+ retard=cs*tau-side*(xo-xs)
+ taux=s.factor(-s.diff(retard,xo)/s.diff(retard,tau))
+ phi=qq/(4*s.pi*cs*tau*(1-side*vr/cs))
+ f=-s.diff(phi,tau)*taux
+ xonow=s.solve(retard,xo)[0]; dnow=side*xonow
+ ratioLW=s.factor((f*4*s.pi*xo**2/(side*qq)).subs(xo,xonow))
+ LW=s.factor(ratioLW.subs({vel:beta*cs,acc:eps*cs/tau}))
+ report('lw_implicit_'+suffix,retardation=retard,delay_gradient=taux,force=f,derived_ratio=LW)
+ expected=(1-side*beta+side*eps/2)**2*(1-side*beta+2*side*eps)/(1-side*beta+side*eps)**3
+ emit('lw_retarded_ratio_'+suffix,LW,expected)
+ emit('lw_uniform_velocity_'+suffix,LW.subs(eps,0),1)
+ emit('lw_velocity_quadratic_'+suffix,s.diff(LW.subs(eps,0),beta,2),0)
+ nowmap=s.factor((acc*dnow/cs**2).subs({vel:beta*cs,acc:eps*cs/tau}))
+ invtrial=k1*enow+k2*enow**2
+ invpoly=tay(nowmap.subs(eps,invtrial)-enow,enow,2)
+ invsol=s.solve([s.expand(invpoly).coeff(enow,j) for j in (1,2)],(k1,k2),dict=True)[0]
+ inv=invtrial.subs(invsol); emit('lw_separation_inverse_'+suffix,tay(nowmap.subs(eps,inv),enow,2),enow)
+ nowseries=tay(LW.subs(eps,inv),enow,2)
+ report('lw_current_separation_series_'+suffix,series=nowseries,parameter='enow=a*dnow/cs^2; signed acceleration')
+ emit('lw_current_linear_'+suffix,s.expand(nowseries).coeff(enow,1),0)
+ emit('lw_current_quadratic_'+suffix,s.expand(nowseries).coeff(enow,2),-s.Rational(3,4)/(1-side*beta)**4)
+# Conditional continuum static asymptote. The Green-function rank-one shift
+# is a SUPPLIED asymptotic kernel, not derived or fitted from finite boxes.
+xi,ell=s.symbols('xi ell',positive=True)
+Jshift=J-xi*ell/(4*s.pi)*s.ones(2)
+shiftintake=(Jshift.inv()*s.ones(2,1)*drop).applyfunc(s.factor)
+staticratio=s.factor(shiftintake[0]*shiftintake[1]/(intake[0]*intake[1]))
+coefficient=s.factor(s.diff(staticratio,ell).subs(ell,0))
+emit('static_rank_one_coefficient',coefficient,2*xi*(r1+r2-2*r1*r2*x)/(1-r1*r2*x*x))
+emit('static_distant_coefficient',coefficient.subs({r1:1,r2:4,x:0}),10*xi)
+# Outgoing self-inertia at zero frequency.
+k,sigma=s.symbols('k sigma',positive=True)
 mzero=rho*qq**2/(6*s.pi**2*cs**2)*s.integrate(s.exp(-sigma*sigma*k*k),(k,0,s.oo))
 Efq=rho*qq**2/(8*s.pi*R)
 emit('outgoing_zero_frequency_mass',mzero.subs(sigma,R/s.sqrt(s.pi)),2*Efq/(3*cs**2))
-# Residuals from saved Ritz values: arithmetic display, not an eigenproblem rerun.
 for val in ('9.86960441298482','9.869604401089433'):
- print(json.dumps({'name':'ritz_error','saved':val,'absolute_residual':str(s.N(abs(s.Float(val,30)-s.pi**2),12))}),flush=True)
-print(json.dumps({'equalities_checked':nchecks,'new_trajectories':0,'scope':'Author algebra reproduction; not independent review or microscopic derivation'}))
+ report('ritz_error',saved=val,absolute_residual=s.N(abs(s.Float(val,30)-s.pi**2),12))
+
+from pathlib import Path
+boxconfig=json.loads((Path(__file__).resolve().parents[1]/'evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box384.json').read_text())
+nold=boxconfig['N']; nnew=int(1920/s.Rational(3,4))|1
+mode_ratio=s.Rational(nnew**3,nold**3); scaled_cap_tib=28*mode_ratio/1024
+report('periodic_allocation_scaling',baseline_L=boxconfig['L'],baseline_N=nold,baseline_modes=nold**3,proposed_L=1920,proposed_N=nnew,proposed_modes=nnew**3,mode_ratio_exact=mode_ratio,mode_ratio_decimal=s.N(mode_ratio,17),baseline_cap_gib=28,scaled_cap_tib=s.N(scaled_cap_tib,17),qualification='Cap scaling only, not measured peak memory; proposed grid is not run.')
+
+print(json.dumps({'equalities_checked':nchecks,'check_names':names,'new_trajectories':0,'scope':'Author algebra reproduction; no microscopic derivation or formal review'}),flush=True)

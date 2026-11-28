@@ -1,0 +1,285 @@
+{
+  "config": {
+    "base_commit": "89ab484edf54cd71b0dec3b3a46cfe54a48b0168",
+    "rho_3": 1.0,
+    "delta_phi": 0.02,
+    "c_s": 1.0,
+    "c_gamma": 1.0,
+    "c_w": 1.0,
+    "c": 1.0,
+    "rim_ratios": [
+      0.0,
+      0.5
+    ],
+    "calibration_radii": [
+      1.0,
+      4.0
+    ],
+    "reserved_radii": [
+      7.0,
+      10.0
+    ],
+    "pair_separations": [
+      40.0,
+      80.0
+    ],
+    "kepler_separations": [
+      40.0,
+      80.0,
+      160.0
+    ],
+    "predecessor_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+    "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+    "ode_duration_in_inverse_kepler": 0.15,
+    "ode_steps": [
+      128,
+      256
+    ],
+    "tangential_fraction_of_circular": 0.5,
+    "comparison_energy_endpoint_fraction": 0.99
+  },
+  "predeclaration_sha256": "5b8e14dd183bf58653fe0768da10eb321f355cb5e9d9749b4a56b53c14dd1af1",
+  "source_sha256": "45b5a7491525196253cc05036cf2ce49d4aa9034797c52bee3a065f7dd3486ef",
+  "rows": [
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.0,
+      "d": 40.0,
+      "radii_mode": "relaxed",
+      "R": [
+        1.1111111111111112,
+        4.102564102564102
+      ],
+      "D": [
+        0.25132741228718347,
+        1.0053096491487337
+      ],
+      "M": [
+        0.005026548245743666,
+        0.02010619298297467
+      ],
+      "force": 1.256637061435917e-05,
+      "accelerations": [
+        0.002500000000000001,
+        -0.0006250000000000001
+      ],
+      "predicted_accelerations": [
+        0.002500000000000002,
+        -0.0006250000000000002
+      ],
+      "force_over_predeclared_newtonian": 0.9999999999999996,
+      "gamma": 0.0,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    },
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.0,
+      "d": 40.0,
+      "radii_mode": "held",
+      "R": [
+        0.9999999999999999,
+        3.9999999999999996
+      ],
+      "D": [
+        0.22676157499595495,
+        0.982633491649138
+      ],
+      "M": [
+        0.005026548245743666,
+        0.02010619298297467
+      ],
+      "force": 1.1082332612584261e-05,
+      "accelerations": [
+        0.002204760020351631,
+        -0.0005511900050879076
+      ],
+      "predicted_accelerations": [
+        0.002500000000000002,
+        -0.0006250000000000002
+      ],
+      "force_over_predeclared_newtonian": 0.8819040081406517,
+      "gamma": 9.773553550585921e-08,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    },
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.0,
+      "d": 80.0,
+      "radii_mode": "relaxed",
+      "R": [
+        1.0526315789473681,
+        4.050632911392405
+      ],
+      "D": [
+        0.2513274122871834,
+        1.005309649148734
+      ],
+      "M": [
+        0.005026548245743666,
+        0.02010619298297467
+      ],
+      "force": 3.1415926535897933e-06,
+      "accelerations": [
+        0.0006250000000000003,
+        -0.00015625000000000006
+      ],
+      "predicted_accelerations": [
+        0.0006250000000000004,
+        -0.00015625000000000006
+      ],
+      "force_over_predeclared_newtonian": 0.9999999999999999,
+      "gamma": 5.261786339342783e-40,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    },
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.0,
+      "d": 80.0,
+      "radii_mode": "held",
+      "R": [
+        0.9999999999999999,
+        3.9999999999999996
+      ],
+      "D": [
+        0.23891036064822938,
+        0.9933641311163222
+      ],
+      "M": [
+        0.005026548245743666,
+        0.02010619298297467
+      ],
+      "force": 2.950894073047235e-06,
+      "accelerations": [
+        0.0005870617228325553,
+        -0.00014676543070813879
+      ],
+      "predicted_accelerations": [
+        0.0006250000000000004,
+        -0.00015625000000000006
+      ],
+      "force_over_predeclared_newtonian": 0.9392987565320877,
+      "gamma": 6.929427833677939e-09,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    },
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.5,
+      "d": 40.0,
+      "radii_mode": "relaxed",
+      "R": [
+        1.0694601073630217,
+        4.065003717457258
+      ],
+      "D": [
+        0.24212726104998597,
+        0.9970406598396653
+      ],
+      "M": [
+        0.007539822368615499,
+        0.030159289474461996
+      ],
+      "force": 1.2006784393588e-05,
+      "accelerations": [
+        0.0015924492390651304,
+        -0.0003981123097662826
+      ],
+      "predicted_accelerations": [
+        0.0016666666666666679,
+        -0.00041666666666666696
+      ],
+      "force_over_predeclared_newtonian": 0.9554695434390775,
+      "gamma": 1.6471788166653142e-08,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    },
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.5,
+      "d": 40.0,
+      "radii_mode": "held",
+      "R": [
+        0.9999999999999999,
+        3.9999999999999996
+      ],
+      "D": [
+        0.22676157499595495,
+        0.982633491649138
+      ],
+      "M": [
+        0.007539822368615499,
+        0.030159289474461996
+      ],
+      "force": 1.1082332612584261e-05,
+      "accelerations": [
+        0.0014698400135677542,
+        -0.00036746000339193854
+      ],
+      "predicted_accelerations": [
+        0.0016666666666666679,
+        -0.00041666666666666696
+      ],
+      "force_over_predeclared_newtonian": 0.8819040081406517,
+      "gamma": 9.773553550585921e-08,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    },
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.5,
+      "d": 80.0,
+      "radii_mode": "relaxed",
+      "R": [
+        1.0340302245536068,
+        4.032953097879646
+      ],
+      "D": [
+        0.2469399897155772,
+        1.001142948509249
+      ],
+      "M": [
+        0.007539822368615499,
+        0.030159289474461996
+      ],
+      "force": 3.0739562384837964e-06,
+      "accelerations": [
+        0.000407696108502388,
+        -0.000101924027125597
+      ],
+      "predicted_accelerations": [
+        0.00041666666666666696,
+        -0.00010416666666666674
+      ],
+      "force_over_predeclared_newtonian": 0.9784706604057304,
+      "gamma": 9.48204681569007e-10,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    },
+    {
+      "test": "initial_pair",
+      "rim_ratio": 0.5,
+      "d": 80.0,
+      "radii_mode": "held",
+      "R": [
+        0.9999999999999999,
+        3.9999999999999996
+      ],
+      "D": [
+        0.23891036064822938,
+        0.9933641311163222
+      ],
+      "M": [
+        0.007539822368615499,
+        0.030159289474461996
+      ],
+      "force": 2.950894073047235e-06,
+      "accelerations": [
+        0.0003913744818883702,
+        -9.784362047209255e-05
+      ],
+      "predicted_accelerations": [
+        0.00041666666666666696,
+        -0.00010416666666666674
+      ],
+      "force_over_predeclared_newtonian": 0.9392987565320877,
+      "gamma": 6.929427833677939e-09,
+      "scope": "Leading isolated kinetic term, unexpanded static energy; source shielding is physical, not integration error."
+    }
+  ]
+}

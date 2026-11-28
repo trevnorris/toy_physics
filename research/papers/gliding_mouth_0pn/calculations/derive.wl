@@ -1,0 +1,48 @@
+(* Independent CAS syntax for the paper's stipulated action and leading expansion.
+   Author reproduction, NOT a non-author review leg or microscopic proof. *)
+ClearAll["Global`*"];$HistoryLength=0;
+Print["engine | ",$Version];count=0;
+check[name_,lhs_,rhs_]:=Module[{r=FullSimplify[lhs-rhs]},
+ Print[name," | computed ",InputForm[lhs]," | comparison ",InputForm[rhs]," | residual ",InputForm[r]];
+ If[r=!=0,Exit[1]];count++];
+$Assumptions=And@@Thread[{ef,er,ei,cs,cw,cg,c,r,a,b,z,rho,drop,p,q,r1,r2}>0];
+j=Integrate[1+u^2 mu^2/cs^2,{mu,0,1}];lf=Normal[Series[-ef/j,{u,0,2}]];
+lr=-er Integrate[1-u^2(1-mu^2)/(2 cw^2),{mu,0,1}];
+slope=Integrate[mu^2,{mu,-1,1}]/2;
+li=-ei Sqrt[(1-u^2/cg^2)(1+slope(-u^2/cg^2))];
+masses=FullSimplify[(D[#, {u,2}]/.u->0)&/@{lf,lr,li}];
+check["isotropic slope",slope,1/3];
+MapThread[check,{ {"carrier mass","rim mass","internal mass"},masses,{2 ef/(3 cs^2),2 er/(3 cw^2),4 ei/(3 cg^2)}}];
+e0=a(1+z)r+b/r;beq=b/.First[Solve[D[e0,r]==0,b]];
+check["radial stationarity",beq,a(1+z)r^2];check["radial Hessian",D[e0,{r,2}]/.b->beq,2 a(1+z)/r];
+mis=FullSimplify[Total[masses]/.{ef->a r,er->a z r,ei->a(1+z)r,cs->c,cw->c,cg->c}];
+check["equal speed closure",mis,(e0/.b->beq)/c^2];
+intake0=4 Pi rho drop r;ge=(intake0/mis)^2/(4 Pi rho);
+check["compactness",ge mis/(r c^2)/.a->2 Pi rho drop^2,1/(1+z)];
+mat={{1/(4 Pi r1),x/(4 Pi)},{x/(4 Pi),1/(4 Pi r2)}};
+intakes=FullSimplify[Inverse[mat].{drop,drop}];
+vpot=FullSimplify[(rho drop Total[intakes]/2/.rho->a/(2 Pi drop^2))+a z(r1+r2)+a(1+z)(p^2/r1+q^2/r2)];
+trial={r1->p+h1 x,r2->q+h2 x};
+grad=Coefficient[Normal[Series[D[vpot,#]/.trial,{x,0,1}]],x]&/@{r1,r2};
+sol=First[Solve[Thread[grad==0],{h1,h2}]];
+Print["live radius gradient | ",InputForm[grad]," | solution ",InputForm[sol]];
+check["radius 1",h1/.sol,p q/(1+z)];check["radius 2",h2/.sol,p q/(1+z)];
+live=trial/.sol;qt=Total[intakes];qinf=qt/.{r1->p,r2->q,x->0};
+qfrac=FullSimplify[Normal[Series[(qt/.live)/qinf-1,{x,0,1}]]];
+ub=FullSimplify[Normal[Series[(vpot/.live)-(vpot/.{r1->p,r2->q,x->0}),{x,0,1}]]];
+msum=2 a(1+z)(p+q)/c^2;
+check["binding energy",ub,-2 a p q x];check["binding source ratio",qfrac/(ub/(msum c^2)),2 z];
+force=-x^2 D[vpot,x];
+check["shielding",Normal[Series[(force/.live)/(2 a p q x^2),{x,0,1}]],1-z(p+q)x/(1+z)];
+qp=-x^2 D[qfrac qinf,x];gamma=rho qp^2/(4 Pi c);m1=2 a(1+z)p/c^2;m2=2 a(1+z)q/c^2;
+ratio=gamma/(m1 m2/(m1+m2) v x)/.a->2 Pi rho drop^2;
+check["monopole Kepler",ratio/.x->(1+z)v^2/(c^2(p+q)),4 z^2 p q/(p+q)^2(v/c)^5];
+check["no rim intake 1",intakes[[1]]/.{r1->p/(1-q x),r2->q/(1-p x)},4 Pi drop p];
+check["no rim intake 2",intakes[[2]]/.{r1->p/(1-q x),r2->q/(1-p x)},4 Pi drop q];
+lw=(1-beta+eps/2)^2(1-beta+2 eps)/(1-beta+eps)^3;
+check["collinear uniform velocity",lw/.eps->0,1];
+check["collinear linear acceleration",D[lw,eps]/.eps->0,0];
+Print["collinear quadratic coefficient | ",InputForm[FullSimplify[(D[lw,{eps,2}]/.eps->0)/2]]];
+mzero=rho qq^2/(6 Pi^2 cs^2) Integrate[Exp[-sigma^2 k^2],{k,0,Infinity},Assumptions->sigma>0];
+check["zero frequency self mass",mzero/.sigma->r/Sqrt[Pi],2(rho qq^2/(8 Pi r))/(3 cs^2)];
+Print["equalities checked | ",count," | new trajectories 0 | formal review pending"];

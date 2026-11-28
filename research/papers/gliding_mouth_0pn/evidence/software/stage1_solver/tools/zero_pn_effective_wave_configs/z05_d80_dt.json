@@ -1,0 +1,20 @@
+{
+  "rho_3": 1,
+  "delta_phi": 0.02,
+  "c_s": 1,
+  "c_gamma": 1,
+  "c_w": 1,
+  "c": 1,
+  "rim_ratio": 0.5,
+  "separation": 80,
+  "radius_preparation": "isolated_held",
+  "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+  "L": 192,
+  "N": 255,
+  "dt": 0.075,
+  "time_end": 24,
+  "observe_every": 16,
+  "initial_relative_tangent_speed": 0,
+  "constraint_tolerance": 1e-13,
+  "newton_iterations": 12
+}

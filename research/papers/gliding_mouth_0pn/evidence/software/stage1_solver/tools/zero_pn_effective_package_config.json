@@ -1,0 +1,24 @@
+{
+  "base_commit": "89ab484edf54cd71b0dec3b3a46cfe54a48b0168",
+  "source_files": [
+    "software/stage1_solver/tools/zero_pn_effective_m1.py",
+    "software/stage1_solver/tools/zero_pn_effective_m2.py",
+    "software/stage1_solver/tools/zero_pn_effective_package.py",
+    "software/stage1_solver/tools/zero_pn_effective_config.json",
+    "software/stage1_solver/tools/zero_pn_effective_m2_config.json",
+    "scripts/s11c_guarded_run.py"
+  ],
+  "runs": [
+    {
+      "label": "milestone_1",
+      "log_directory": "_scratch/s11c/zero_pn_m1_01",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool zero-pn-m1 --memory-gib 2 --log-directory _scratch/s11c/zero_pn_m1_01 -- python3 software/stage1_solver/tools/zero_pn_effective_m1.py --input software/stage1_solver/tools/zero_pn_effective_config.json --output _scratch/s11c/zero_pn_m1_01/result.json"
+    },
+    {
+      "label": "milestone_2",
+      "log_directory": "_scratch/s11c/zero_pn_m2_01",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool zero-pn-m2 --memory-gib 2 --log-directory _scratch/s11c/zero_pn_m2_01 -- python3 software/stage1_solver/tools/zero_pn_effective_m2.py --input software/stage1_solver/tools/zero_pn_effective_m2_config.json --output _scratch/s11c/zero_pn_m2_01/result.json"
+    }
+  ],
+  "packaging_guarded_command": "python3 scripts/s11c_guarded_run.py --pool zero-pn-package --memory-gib 2 --log-directory _scratch/s11c/zero_pn_package_01 -- python3 software/stage1_solver/tools/zero_pn_effective_package.py --input software/stage1_solver/tools/zero_pn_effective_package_config.json --output research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json --figure-output software/stage1_solver/reports/figures/zero_pn_effective_closeout.png"
+}

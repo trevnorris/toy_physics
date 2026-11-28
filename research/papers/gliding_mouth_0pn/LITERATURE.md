@@ -44,3 +44,12 @@ The revised bibliography has 15 entries: the nine above, five additional origina
 | WeinbergWitten1980 | [Publisher record](https://www.sciencedirect.com/science/article/pii/0370269380902129) and [original four-page scan](https://hep.physics.uoc.gr/Erasmus-IP-2013/files/lectures/chiral-symmetry/Weinberg-Witten.pdf): Steven Weinberg, Edward Witten, *Limits on massless particles*, Physics Letters B **96**(1–2), 59–62 (1980), 20 October | Theorem 2 requires a conserved Lorentz-covariant stress tensor whose integral is the energy–momentum four-vector. Original paper explicitly discusses exceptions. It is not a general no-go theorem for a preferred-frame substrate; the scalar-polarization deficiency follows directly from the field content. |
 
 The Wang source is now a footnote. The Nordtvedt title protects `{Theory}`. DOI labels are explicit. No optional Finazzi entry was added because it is not needed for the focused argument. The integrated-construction novelty remains a plausible contribution requiring specialist review.
+
+## Numerical-method outlook anchors
+
+Two original numerical-method papers bring the current bibliography to 17 entries. They motivate possible future algorithms; no solver implementation or error guarantee is imported.
+
+| Key | Primary source verified | Scope |
+|---|---|---|
+| Vico2016 | [Author preprint](https://arxiv.org/abs/1604.03155) and [institutional author manuscript with publication metadata](https://riunet.upv.es/server/api/core/bitstreams/4530afd9-3152-4435-9dbe-4bd7b348dc7e/content): Felipe Vico, Leslie Greengard, Miguel Ferrando, Fast convolution with free-space Green's functions, Journal of Computational Physics 323, 191–203 (2016), DOI 10.1016/j.jcp.2016.07.028. Direct publisher DOI retrieval failed; the institutional cover verifies the final metadata. | Free-space volume potentials and FFT-based convolution/zero-padding. Application here would need controlled truncation of Gaussian tails and coupling to the dynamical constraints. |
+| EngquistMajda1977 | [Original PNAS article supplied by the publisher to PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC430991/): Björn Engquist and Andrew Majda, Absorbing boundary conditions for numerical simulation of waves, PNAS 74(5), 1765–1766 (1977), DOI 10.1073/pnas.74.5.1765. | Local artificial wave-boundary conditions designed to reduce reflections. This citation does not validate PML, sponge or conservation properties for the present constrained model. |

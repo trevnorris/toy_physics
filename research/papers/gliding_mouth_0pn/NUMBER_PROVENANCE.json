@@ -895,7 +895,8 @@
       "+28.420",
       "+28.898"
     ],
-    "qualification": "Approximate static scaling description. Not an independently fitted coefficient or an exact infinite-L limit; decimal-rounding validation does not certify this estimate."
+    "qualification": "Approximate static scaling description. Not an independently fitted coefficient or an exact infinite-L limit; decimal-rounding validation does not certify this estimate.",
+    "cutoff_qualification": "Fixed grid spacing leaves a spectral cutoff relative to the continuum open reference; the extension is not a pure continuum 1/L sequence. See REPRODUCIBILITY.md. The rank-one coefficient is checked conditional on its supplied Green-function shift."
   },
   {
     "kind": "approximate_static_estimate",
@@ -911,6 +912,47 @@
       "1900",
       "1.5%"
     ],
-    "qualification": "Inferred approximate box-size estimate, not an evaluated L=1900 case or certified error threshold. Static only; not a causal trajectory bound."
+    "qualification": "Inferred approximate box-size estimate, not an evaluated L=1900 case or certified error threshold. Static only; not a causal trajectory bound.",
+    "cutoff_qualification": "Fixed grid spacing leaves a spectral cutoff relative to the continuum open reference; the extension is not a pure continuum 1/L sequence. See REPRODUCIBILITY.md. The rank-one coefficient is checked conditional on its supplied Green-function shift."
+  },
+  {
+    "original": "133432831",
+    "rounded": "1.33e8",
+    "tex": "1.33\\times10^8",
+    "sources": [
+      "calculations/verification.json"
+    ],
+    "selector": "current algebra-sympy / periodic_allocation_scaling / baseline_modes",
+    "qualification": "Derived grid-count/allocation arithmetic; proposed grid not run, scaled allocation not measured peak memory."
+  },
+  {
+    "original": "16796884481",
+    "rounded": "1.68e10",
+    "tex": "1.68\\times10^{10}",
+    "sources": [
+      "calculations/verification.json"
+    ],
+    "selector": "current algebra-sympy / periodic_allocation_scaling / proposed_modes",
+    "qualification": "Derived grid-count/allocation arithmetic; proposed grid not run, scaled allocation not measured peak memory."
+  },
+  {
+    "original": "125.88269584867011",
+    "rounded": "126",
+    "tex": "126",
+    "sources": [
+      "calculations/verification.json"
+    ],
+    "selector": "current algebra-sympy / periodic_allocation_scaling / mode_ratio_decimal",
+    "qualification": "Derived grid-count/allocation arithmetic; proposed grid not run, scaled allocation not measured peak memory."
+  },
+  {
+    "original": "3.4421049646120732",
+    "rounded": "3.4",
+    "tex": "3.4",
+    "sources": [
+      "calculations/verification.json"
+    ],
+    "selector": "current algebra-sympy / periodic_allocation_scaling / scaled_cap_tib",
+    "qualification": "Derived grid-count/allocation arithmetic; proposed grid not run, scaled allocation not measured peak memory."
   }
 ]

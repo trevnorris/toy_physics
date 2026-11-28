@@ -8,7 +8,7 @@ E=P/'evidence';T=E/'software/stage1_solver/tools';M=E/'research/pde_ledger_v3/_m
 
 def main():
  ap=argparse.ArgumentParser(description=__doc__)
- ap.add_argument('target',choices=['static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','wave','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','rigid-throat','gliding-summary','rim-summary'])
+ ap.add_argument('target',choices=['static-collapse','static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','wave','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','rigid-throat','gliding-summary','rim-summary'])
  ap.add_argument('--case',default='z05_d40');ap.add_argument('--plan',action='store_true');a=ap.parse_args()
  manifest=json.loads((P/'SOURCE_MANIFEST.json').read_text())
  for r in manifest['files']:
@@ -27,7 +27,8 @@ def main():
    if not p.is_file():raise FileNotFoundError('Unbundled input: '+x)
    return str(p)
   return x
- if a.target=='static-box-bias':cmd=[sys.executable,str(P/'calculations/static_box_bias.py')]
+ if a.target=='static-collapse':cmd=[sys.executable,str(P/'calculations/static_collapse.py')]
+ elif a.target=='static-box-bias':cmd=[sys.executable,str(P/'calculations/static_box_bias.py')]
  elif a.target=='figures':cmd=[sys.executable,str(P/'render_figures.py')]
  elif a.target.startswith('algebra-'):
   cmd=([sys.executable,str(P/'calculations/derive_sympy.py')] if a.target.endswith('sympy') else ['math','-script',str(P/'calculations/derive.wl')])

@@ -1,0 +1,221 @@
+{
+  "scope": "Frozen-data algebraic diagnostic, not an evolved open-domain prediction; no new trajectories",
+  "inputs": [
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json",
+      "sha256": "a5b7468c6154a8f63b6a4f78aad40083889614bce0f956bc060014f8faac3fa7"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json",
+      "sha256": "f4e9e505d72eea82c71a65f01d9e9017d2b6c4c8f8399de1261c9fb9380ec07f"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json",
+      "sha256": "99878fd359b157cbf66d87a0628efd28ed802d5d78131ea4b5ad8d6466a30c9a"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json",
+      "sha256": "0091e61ab71eb7b20820cce001f37c7b8acd20f1bb081486365c01500eef8209"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json",
+      "sha256": "641c63824fb4191dd6f6bd640d18a5c105bf9600cb4fcba3da183e0e71487771"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json",
+      "sha256": "ce367bf4daeaa2cdbb8d33e165afe1923aefd7a7ab06b26eb066f39b158eae07"
+    }
+  ],
+  "rows": [
+    {
+      "L": 192,
+      "preparations": [
+        {
+          "d0": 40,
+          "current_distance": 39.391774223802976,
+          "frozen_distances": [
+            39.514887364554674,
+            39.8768868592483
+          ],
+          "intake_end_over_start": [
+            0.9981009144858237,
+            0.9998837294498334
+          ],
+          "static_factor": 1.1064984068636166,
+          "accelerations": [
+            0.001691738258900949,
+            0.0004002510940437617
+          ]
+        },
+        {
+          "d0": 80,
+          "current_distance": 79.91386932105912,
+          "frozen_distances": [
+            79.93154692424756,
+            79.98232239681157
+          ],
+          "intake_end_over_start": [
+            0.999964396569912,
+            0.9999976405961806
+          ],
+          "static_factor": 0.5995734093691885,
+          "accelerations": [
+            0.0002342952471974119,
+            5.71347297555016e-05
+          ]
+        }
+      ],
+      "static_factor_ratio": 1.8454761161402475,
+      "raw_ratio": [
+        7.22054023347528,
+        7.005390517406287
+      ],
+      "collapsed_ratio": [
+        3.912562276111599,
+        3.7959800488005393
+      ],
+      "geometry_ratio_of_ratios": [
+        0.9942181913506952,
+        0.9774899351228711
+      ]
+    },
+    {
+      "L": 256,
+      "preparations": [
+        {
+          "d0": 40,
+          "current_distance": 39.39375688007548,
+          "frozen_distances": [
+            39.51646671686875,
+            39.87729016320673
+          ],
+          "intake_end_over_start": [
+            0.9980742756114435,
+            0.9998819144938161
+          ],
+          "static_factor": 1.0955327739885907,
+          "accelerations": [
+            0.0016852592993833843,
+            0.00039953237593770834
+          ]
+        },
+        {
+          "d0": 80,
+          "current_distance": 79.86603440817723,
+          "frozen_distances": [
+            79.89355593364351,
+            79.9724784745337
+          ],
+          "intake_end_over_start": [
+            0.9999126711488724,
+            0.9999941611960966
+          ],
+          "static_factor": 0.9274265809171796,
+          "accelerations": [
+            0.00036408557725393014,
+            8.907658008647535e-05
+          ]
+        }
+      ],
+      "static_factor_ratio": 1.1812609176083377,
+      "raw_ratio": [
+        4.628745011253238,
+        4.485268468432928
+      ],
+      "collapsed_ratio": [
+        3.918478079021622,
+        3.7970175780589703
+      ],
+      "geometry_ratio_of_ratios": [
+        0.9944841121658982,
+        0.9784990161893938
+      ]
+    },
+    {
+      "L": 384,
+      "preparations": [
+        {
+          "d0": 40,
+          "current_distance": 39.40414823790711,
+          "frozen_distances": [
+            39.524737467019094,
+            39.879410770888015
+          ],
+          "intake_end_over_start": [
+            0.9980999136459904,
+            0.9998832967959174
+          ],
+          "static_factor": 1.0696810587620165,
+          "accelerations": [
+            0.0016559020834231006,
+            0.0003932670555002986
+          ]
+        },
+        {
+          "d0": 80,
+          "current_distance": 79.85033968378809,
+          "frozen_distances": [
+            79.88108508281924,
+            79.96925460096885
+          ],
+          "intake_end_over_start": [
+            0.9998889944862973,
+            0.9999925453321693
+          ],
+          "static_factor": 1.029316074794632,
+          "accelerations": [
+            0.00040676891357762664,
+            9.968492917774481e-05
+          ]
+        }
+      ],
+      "static_factor_ratio": 1.0392153440093104,
+      "raw_ratio": [
+        4.070866843926344,
+        3.945100415320329
+      ],
+      "collapsed_ratio": [
+        3.9172505173190286,
+        3.7962299518212124
+      ],
+      "geometry_ratio_of_ratios": [
+        0.9946728773234031,
+        0.979217085837469
+      ]
+    }
+  ],
+  "spread_percent_range_over_mean": [
+    0.15106374980623277,
+    0.027329226269211634
+  ],
+  "open_static_references": [
+    3.9307512626626497,
+    3.867231395003563
+  ],
+  "collapsed_offset_percent": [
+    -0.3434647588073547,
+    -1.8359760751343712
+  ],
+  "geometry_adjusted_references": [
+    3.9098116684752577,
+    3.786859056874559
+  ],
+  "remaining_offset_percent": [
+    0.19026105282129446,
+    0.2474582445745277
+  ],
+  "carrier_equivalent_mass_error_percent": 0.33978510378400717,
+  "si_illustration": {
+    "source": "https://physics.nist.gov/cuu/pdf/wall_2022.pdf",
+    "adjustment": "CODATA 2022; central values",
+    "G_SI": 6.6743e-11,
+    "proton_mass_kg": 1.67262192595e-27,
+    "c_SI": 299792458.0,
+    "h_SI": 6.62607015e-34,
+    "rim_half_radius_m": 1.8631737737619948e-54,
+    "radius_over_planck_length": 1.1527721464787596e-19,
+    "femtometre_compactness": 1.242115849174663e-39,
+    "femtometre_zeta": 8.050778843732335e+38,
+    "equal_radius_d_over_R_at_v_over_c_001": 13333.333333333332
+  }
+}

@@ -27,7 +27,7 @@ Every equality emits its computed operand, comparison operand and residual befor
 
 ## Speed and membrane sensitivity extension
 
-The current scripts execute 81 equality checks, retaining all 62 checks above and adding 19. The completed 62-check source is preserved under history/cas62/, with its original hashes and results marked superseded in verification.json.
+The sensitivity revision added 19 checks to the preceding 62 (81 total). The completed 62-check source is preserved under history/cas62/, with its original hashes and results marked superseded in verification.json.
 
 - Speed response is differentiated from the derived sector mass at fixed rest-energy coefficients. Checks cover the general linear combination, zeta=1/2 coefficients, a common fractional shift, the internal fraction for that common shift, and exact radius-independence with common speeds.
 - Membrane geometry is computed from the cofactor of diag(h,1,1) acting on the undeformed normal. The resulting area element times the Nambu–Goto normal-velocity factor yields the live-shape kernel before any expansion. Four checks cover this kernel, mass, stress and contracted action.
@@ -37,3 +37,12 @@ The current scripts execute 81 equality checks, retaining all 62 checks above an
 This is an explicitly added constitutive sensitivity sector, not a new microscopic derivation or an alteration of the frozen three-sector simulations. The conserved-support expansion treats Q as the unperturbed radius ratio. Its domain requires eta*max(1,Q)/(1+zeta) much less than one. The observed 0.274% historical spread remains from the earlier energy/mass ansatz, not a numerical test of the membrane kernel.
 
 The supplementary periodic_allocation_scaling output is exact grid-size arithmetic followed by decimal display, not an additional physics check or a measured scaling benchmark. The input grid configuration is bundled and hashed. No proposed N=2561 trajectory is run.
+
+
+## Structural constraint revision (86 current equality checks)
+
+Five checks derive G from the common source-to-inertia ratio at arbitrary positive sector speeds, obtain compactness both as the inverse speed-weighted denominator and as 2 E_f/(M c^2), take separate slow-carrier and slow-confined-mode limits with other speeds finite, and obtain the isolated carrier inertia fraction 2/9 at zeta=1/2. These are exact isolated-family identities. The 81-check source/results are pinned to commit 8771b331; the active records cover the current source hashes.
+
+The leading binding ratio and monopole formula retain their **equal-speed**, large-separation domain. The manuscript's large-zeta discussion imposes the induced restriction on v_K/c instead of extrapolating the formula outside that domain. No new strong-equivalence or composite-body theorem is claimed.
+
+The separate static_collapse.py target performs deterministic reductions of six frozen endpoint records and conditional SI scale arithmetic; its source, results, input hashes and one guarded execution are bundled. It does not claim independence from the paper authors or produce a new trajectory. The manuscript radius ratio is chi; computational qzero/Q symbols used for the earlier area-sensitivity check still mean the unperturbed radius ratio, not volume intake.

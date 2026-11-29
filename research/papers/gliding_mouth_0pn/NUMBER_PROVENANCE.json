@@ -1194,7 +1194,8 @@
       "calculations/static_collapse.json"
     ],
     "selector": "carrier_equivalent_mass_error_percent",
-    "qualification": "Linear equivalent-mass sensitivity using isolated 2/9 share, not an independent mass uncertainty."
+    "qualification": "Linear equivalent-mass sensitivity using isolated 2/9 share, not an independent mass uncertainty.",
+    "status": "replaced_by_analytic_or_editorial_form"
   },
   {
     "original": "1.8631737737619948e-54",
@@ -1255,7 +1256,8 @@
       "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_m3.json",
       "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
       "evidence/software/stage1_solver/reports/zero_pn_effective_closeout.md"
-    ]
+    ],
+    "status": "replaced_by_analytic_or_editorial_form"
   },
   {
     "original": "0.0003953798037754641",
@@ -1277,7 +1279,8 @@
     ],
     "selector": "results/primary-0.3/gamma_relative_error",
     "scale": "100",
-    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only.",
+    "status": "replaced_by_analytic_or_editorial_form"
   },
   {
     "original": "0.0010943003330907697",
@@ -1299,7 +1302,8 @@
     ],
     "selector": "results/primary-0.5/gamma_relative_error",
     "scale": "100",
-    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only.",
+    "status": "replaced_by_analytic_or_editorial_form"
   },
   {
     "original": "0.002472690549225609",
@@ -1343,7 +1347,8 @@
     ],
     "selector": "results/primary-1/gamma_relative_error",
     "scale": "100",
-    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only.",
+    "status": "replaced_by_analytic_or_editorial_form"
   },
   {
     "original": "0.0006312335304292649",
@@ -1747,5 +1752,445 @@
     ],
     "selector": "results/4/background_harmonic_shift_over_M0",
     "qualification": "Positive apparent mass shift for a=-omega^2 X; normalized by open zero-frequency carrier mass."
+  },
+  {
+    "original": "0.0003953798037754641",
+    "rounded": "0.03954",
+    "tex": "0.03954",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.00013684145755532562",
+    "rounded": "0.01368",
+    "tex": "0.01368",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "2.889327626575523",
+    "rounded": "2.889",
+    "tex": "2.889",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "5.0662008815279456e-05",
+    "rounded": "+0.005066",
+    "tex": "+0.005066",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.0002516748307199723",
+    "rounded": "0.02517",
+    "tex": "0.02517",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/damping/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.00022240659640027083",
+    "rounded": "0.02224",
+    "tex": "0.02224",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/damping/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "1.131597869817794",
+    "rounded": "1.132",
+    "tex": "1.132",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/damping/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.00021265051829370366",
+    "rounded": "+0.021265",
+    "tex": "+0.021265",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/damping/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.0010943003330907697",
+    "rounded": "0.10943",
+    "tex": "0.10943",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/reactive_mass/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.0002955847880394824",
+    "rounded": "0.02956",
+    "tex": "0.02956",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/reactive_mass/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "3.702153755438185",
+    "rounded": "3.702",
+    "tex": "3.702",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/reactive_mass/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "2.9346273022386644e-05",
+    "rounded": "+0.002935",
+    "tex": "+0.002935",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/reactive_mass/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.00012070867554503373",
+    "rounded": "0.01207",
+    "tex": "0.01207",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/damping/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "3.00888472157812e-05",
+    "rounded": "0.00301",
+    "tex": "0.00301",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/damping/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "4.011741449560209",
+    "rounded": "4.012",
+    "tex": "4.012",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/damping/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "-1.1776222730297548e-07",
+    "rounded": "-0.000012",
+    "tex": "-0.000012",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/damping/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.002472690549225609",
+    "rounded": "0.24727",
+    "tex": "0.24727",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/reactive_mass/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.0006312335304292649",
+    "rounded": "0.06312",
+    "tex": "0.06312",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/reactive_mass/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "3.917235745610784",
+    "rounded": "3.917",
+    "tex": "3.917",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/reactive_mass/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "1.7414524163816836e-05",
+    "rounded": "+0.001741",
+    "tex": "+0.001741",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/reactive_mass/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.0002672963258392169",
+    "rounded": "0.02673",
+    "tex": "0.02673",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/damping/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "6.631268209522645e-05",
+    "rounded": "0.00663",
+    "tex": "0.00663",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/damping/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "4.0308477563216885",
+    "rounded": "4.031",
+    "tex": "4.031",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/damping/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "-6.818658194370405e-07",
+    "rounded": "-0.000068",
+    "tex": "-0.000068",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/damping/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.007341332908111342",
+    "rounded": "0.73413",
+    "tex": "0.73413",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/reactive_mass/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.0018430734671317506",
+    "rounded": "0.18431",
+    "tex": "0.18431",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/reactive_mass/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "3.983201450746376",
+    "rounded": "3.983",
+    "tex": "3.983",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/reactive_mass/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "1.0320320138553404e-05",
+    "rounded": "+0.001032",
+    "tex": "+0.001032",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/reactive_mass/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.0006825423481937598",
+    "rounded": "0.06825",
+    "tex": "0.06825",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/damping/coarse_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "0.00017053573666059307",
+    "rounded": "0.01705",
+    "tex": "0.01705",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/damping/fine_relative_error",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "4.00234204020347",
+    "rounded": "4.002",
+    "tex": "4.002",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/damping/signed_error_ratio",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "-1.3313385046250423e-07",
+    "rounded": "-0.000013",
+    "tex": "-0.000013",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/damping/richardson_relative_residual",
+    "qualification": "Signed relative error or ratio. Two-level normalized-response Richardson estimate assumes leading dt^2 error without a third step size; low-frequency residual retained."
+  },
+  {
+    "original": "2.889327626575523",
+    "rounded": "2.89",
+    "tex": "2.89",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/signed_error_ratio",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "1.131597869817794",
+    "rounded": "1.13",
+    "tex": "1.13",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/damping/signed_error_ratio",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "5.0662008815279456e-05",
+    "rounded": "0.0051",
+    "tex": "0.0051",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/richardson_relative_residual",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "9.232897136424167e-05",
+    "rounded": "0.0092",
+    "tex": "0.0092",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/0/background_accounted/open_relative_error_max",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "6.741573033707865e-05",
+    "rounded": "0.7",
+    "tex": "+0.7",
+    "scale": "10000",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "llr_convention_arithmetic/converted_eta",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "0.00011235955056179776",
+    "rounded": "1.1",
+    "tex": "1.1",
+    "scale": "10000",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "llr_convention_arithmetic/converted_eta_sigma",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "5.617977528089888e-05",
+    "rounded": "5.6",
+    "tex": "5.6\\times10^{-5}",
+    "scale": "100000",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "llr_convention_arithmetic/converted_zeta_sigma",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "8.98876404494382e-05",
+    "rounded": "9",
+    "tex": "9\\times10^{-5}",
+    "scale": "100000",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "llr_convention_arithmetic/converted_absolute_one_sigma_envelope",
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
   }
 ]

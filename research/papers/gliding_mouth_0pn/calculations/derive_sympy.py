@@ -113,6 +113,41 @@ W,S=s.symbols('W S',positive=True)
 deltaQ=4*s.pi*drop*(-z/(1+z))*2*W
 Ug=-2*a*W;Mcluster=2*a*(1+z)*S/c**2
 emit('cluster_weak_binding',s.cancel((deltaQ/(4*s.pi*drop*S))/(Ug/(Mcluster*c**2))),2*z)
+# Equal-speed relaxed cluster: retain self shifts and carrier cross tensor.
+ctef=a*rk0*(2*local[dq]-local[dr]/rk0)
+cter=z*a*local[dr]
+ctei=-a*(1+z)*local[dr]
+emit('cluster_self_virial_shift',(-ctef-cter+ctei)/3,0)
+ctmass=(2*ctef+2*cter+4*ctei)/(3*c**2)
+emit('cluster_local_self_mass',ctmass,-2*a*rk0*pot/c**2)
+# sum_i R_i0 pot_i=2W counts each unordered edge twice.
+emit('cluster_total_self_mass',ctmass.subs(pot,2*W/rk0),2*Ug/c**2)
+# The regulated convolution of Coulomb Green functions is -|d|/(8pi)
+# up to a separation-independent infrared constant. Its mixed Hessian
+# is the convergent cross-gradient integral; no finite core enters at 1/d.
+ctv=s.Matrix(s.symbols('ct_x ct_y ct_z',real=True));ctd=s.sqrt(ctv.dot(ctv))
+ctconv=-ctd/(8*s.pi)
+ctlap=sum(s.diff(ctconv,v,2) for v in ctv)
+emit('cluster_green_convolution_poisson',ctlap,-1/(4*s.pi*ctd))
+ctK=-s.hessian(ctconv,ctv);ctn=ctv/ctd
+ctexpected=(s.eye(3)-ctn*ctn.T)/(8*s.pi*ctd)
+def tensorcheck(name,computed,comparison):
+ # Sum of squares of all real component residuals, emitted before guard.
+ report(name+'_operands',computed=computed,comparison=comparison)
+ emit(name,sum(s.factor(v)**2 for v in computed-comparison),0)
+tensorcheck('cluster_cross_gradient_tensor',ctK,ctexpected)
+ctqi,ctqj=s.symbols('ct_qi ct_qj',positive=True)
+ctu=-rho*ctqi*ctqj/(4*s.pi*ctd)
+ctcross=2*rho*ctqi*ctqj*ctK/c**2
+ctstress=rho*ctqi*ctqj*(2*ctK-s.eye(3)*s.trace(ctK))
+tensorcheck('cluster_cross_momentum_tensor',ctcross,ctu*(-s.eye(3)+ctn*ctn.T)/c**2)
+tensorcheck('cluster_cross_stress_tensor',ctstress,ctu*ctn*ctn.T)
+cttotal=2*ctu*s.eye(3)/c**2+ctcross
+tensorcheck('cluster_total_inertia_tensor',cttotal,ctu*(s.eye(3)+ctn*ctn.T)/c**2)
+tensorcheck('cluster_anisotropy_equals_stress',c**2*cttotal-ctu*s.eye(3),ctstress)
+# This is the stress contribution only. Any balancing energy must be counted
+# separately; its boost law is an additional completion assumption.
+tensorcheck('cluster_balancing_stress_cancellation',cttotal-ctstress/c**2,ctu*s.eye(3)/c**2)
 epsb=s.symbols('epsb',real=True)
 emit('conditional_nordtvedt',s.diff((1+2*z*epsb)/(1+epsb),epsb).subs(epsb,0),2*z-1)
 rr,LL=s.symbols('rr LL',positive=True)

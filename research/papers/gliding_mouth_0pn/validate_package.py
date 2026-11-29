@@ -43,7 +43,7 @@ def main():
  wlsummary=json.loads(wlout.split('SUMMARY_JSON ',1)[1])
  wlchecks=re.findall(r'^([^|\n]+) \| computed .* \| comparison .* \| residual InputForm\[0\]$',wlout,re.M)
  checked_names=[r['name'] for r in pychecks]
- if checked_names!=wlchecks or len(checked_names)!=101 or len(set(checked_names))!=101:raise RuntimeError('CAS check inventories differ or are incomplete')
+ if checked_names!=wlchecks or len(checked_names)!=111 or len(set(checked_names))!=111:raise RuntimeError('CAS check inventories differ or are incomplete')
  for summary in (pysummary,wlsummary):
   if summary['check_names']!=checked_names or summary['equalities_checked']!=len(checked_names) or summary['new_trajectories']!=0:raise RuntimeError('CAS output summary mismatch')
  for r in algebra.values():
@@ -69,7 +69,7 @@ def main():
  if len(summaries)!=1:raise RuntimeError('Missing signal reduction record')
  summary=summaries[0]
  if sha(P/summary['output'])!=summary['output_sha256'] or probe!=jsondocs(summary['literal_stdout'])[-1]:raise RuntimeError('Signal reduction output/receipt mismatch')
- if len(probe['results'])!=10:raise RuntimeError('Incomplete single-mouth controls')
+ if len(probe['results'])!=13:raise RuntimeError('Incomplete single-mouth controls')
  plateaus=[r for r in probe['results'] if 'background_accounted' in r]
  if [r['case'] for r in plateaus]!=['primary-0','box-0','grid-0']:raise RuntimeError('Incomplete background diagnostics')
  for r in plateaus:
@@ -77,12 +77,25 @@ def main():
  for inp in probe['inputs']:
   if sha(P/inp['path'])!=inp['sha256']:raise RuntimeError('Probe trajectory changed')
  drivers=[r for r in ver['runs'] if r['target'].startswith('single-mouth-probe:')]
- if len(drivers)!=10:raise RuntimeError('Missing guarded PDE execution record')
+ if len(drivers)!=13:raise RuntimeError('Missing guarded PDE execution record')
  for r in drivers:
   if sha(P/r['output'])!=r['output_sha256']:raise RuntimeError('PDE result changed')
   result=json.loads((P/r['output']).read_text())
   if result['source_sha256']!=r['source_sha256']:raise RuntimeError('PDE source mismatch')
   if result['config']['end']>=result['config']['L']:raise RuntimeError('Probe crosses image return')
+ # Full-frequency refinement uses matching preparations and extraction windows.
+ if [r['omega'] for r in probe['refinement']]!=[.3,.5,.7,1.]:raise RuntimeError('Incomplete frequency refinement')
+ bycase={r['case']:r for r in probe['results']}
+ for r in probe['refinement']:
+  coarse=bycase[r['coarse_case']];fine=bycase[r['fine_case']]
+  if coarse['window']!=fine['window'] or r['window']!=coarse['window']:raise RuntimeError('Mismatched extraction windows')
+  for key in ['coarse_case','fine_case']:
+   raw=json.loads((P/'calculations/single_mouth_runs'/(r[key]+'.json')).read_text())
+   expected=.1 if key=='coarse_case' else .05
+   if (raw['config']['L'],raw['config']['N'],raw['config']['dt'])!=(128,255,expected):raise RuntimeError('Refinement preparation mismatch')
+ # Every earlier trajectory and every earlier reported response is preserved.
+ oldprobe=json.loads((P/'calculations/history/pre_refinement/single_mouth_probe.json').read_text())
+ if oldprobe['results']!=probe['results'][:10]:raise RuntimeError('Prior response changed')
  # The user-authorized handoff is separate from the immutable snapshot.
  handoff=json.loads((P/'calculations/static_box_provenance.json').read_text())
  original=handoff['original_source'];adapt=handoff['adaptation']
@@ -145,6 +158,6 @@ def main():
    modules=([node.module] if isinstance(node,ast.ImportFrom) and node.module else [n.name for n in node.names] if isinstance(node,ast.Import) else [])
    imports.update(m.split('.')[0] for m in modules)
  outputs=['manuscript.tex','manuscript.pdf','references.bib','README.md','CLAIM_EVIDENCE.md','LITERATURE.md','AUTHOR_DECISIONS.md','REPRODUCIBILITY.md','requirements.txt','reproduce.py','render_figures.py','build.sh','snapshot_baseline.py','validate_package.py','NUMBER_PROVENANCE.json','SOURCE_MANIFEST.json','figures/provenance.json','calculations/verification.json','calculations/static_box_bias.py','calculations/static_box_provenance.json','calculations/derive_sympy.py','calculations/derive.wl','calculations/COVERAGE.md','calculations/static_collapse.py','calculations/static_collapse.json','calculations/single_mouth_probe.py','calculations/single_mouth_summary.py','calculations/single_mouth_probe.json']
- result={'baseline_commit':manifest['baseline_commit'],'snapshot_files_verified':len(manifest['files']),'active_baseline_pins_verified_by_snapshot':len(manifest['active_pin_checks']),'vector_figures':len(prov['figures']),'float_labels_referenced':labels,'bibliography_entries':len(keys),'number_mapping_records':len(nums),'rounded_displays_present':displayed,'approximate_static_estimates_traced':estimates,'static_box_cross_checks':len(pairs),'static_extension_rows':12,'static_historical_stdout_identical':True,'rounding_scope':'Half-last-place decimal serialization checks; not independent physical validation','python_source_count':len(sources),'python_import_inventory':sorted(imports),'new_algebra_checks':len(checked_names),'algebra_check_names':checked_names,'algebra_engines':['SymPy','Mathematica'],'pdf_pages':pages,'warnings':False,'new_evolution_runs':10,'evolution_count_scope':'Ten retained post-baseline Option B runs; none executed in the uniform-background revision','current_revision_evolution_runs':0,'formal_review_rounds':0,'commits_created':0,'review_status':'Formal two-leg review pending','artifacts_sha256':{n:sha(P/n) for n in outputs}}
+ result={'baseline_commit':manifest['baseline_commit'],'snapshot_files_verified':len(manifest['files']),'active_baseline_pins_verified_by_snapshot':len(manifest['active_pin_checks']),'vector_figures':len(prov['figures']),'float_labels_referenced':labels,'bibliography_entries':len(keys),'number_mapping_records':len(nums),'rounded_displays_present':displayed,'approximate_static_estimates_traced':estimates,'static_box_cross_checks':len(pairs),'static_extension_rows':12,'static_historical_stdout_identical':True,'rounding_scope':'Half-last-place decimal serialization checks; not independent physical validation','python_source_count':len(sources),'python_import_inventory':sorted(imports),'new_algebra_checks':len(checked_names),'algebra_check_names':checked_names,'algebra_engines':['SymPy','Mathematica'],'pdf_pages':pages,'warnings':False,'new_evolution_runs':13,'evolution_count_scope':'Ten retained Option B runs plus only three new half-step controls in this revision','current_revision_evolution_runs':3,'formal_review_rounds':0,'commits_created':0,'review_status':'Formal two-leg review pending','artifacts_sha256':{n:sha(P/n) for n in outputs}}
  (P/'VALIDATION.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:v for k,v in result.items() if k not in ('artifacts_sha256','python_import_inventory')}))
 if __name__=='__main__':main()

@@ -1,0 +1,267 @@
+{
+  "base_commit": "356445e1",
+  "checks": [
+    {
+      "kind": "source_hash",
+      "path": "software/stage1_solver/tools/charge_light_stage1_em.py",
+      "expected": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+      "actual": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+      "same": true
+    },
+    {
+      "kind": "source_hash",
+      "path": "software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "expected": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+      "actual": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+      "same": true
+    },
+    {
+      "kind": "source_hash",
+      "path": "software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "expected": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+      "actual": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+      "same": true
+    },
+    {
+      "kind": "source_hash",
+      "path": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "expected": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "actual": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "same": true
+    },
+    {
+      "kind": "source_hash",
+      "path": "software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "expected": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+      "actual": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+      "same": true
+    },
+    {
+      "kind": "source_hash",
+      "path": "software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "expected": "e00bf23a6e15664eed2f278343803fb5206288c73b71b4624d068f4bdc07d1a5",
+      "actual": "e00bf23a6e15664eed2f278343803fb5206288c73b71b4624d068f4bdc07d1a5",
+      "same": true
+    },
+    {
+      "kind": "source_hash",
+      "path": "software/stage1_solver/tools/charge_light_stage1_summary_config.json",
+      "expected": "0552b7bdc4110b5b5999025b3abd267e40e364fa8175bfb9cfae81fff16ccea3",
+      "actual": "0552b7bdc4110b5b5999025b3abd267e40e364fa8175bfb9cfae81fff16ccea3",
+      "same": true
+    },
+    {
+      "kind": "source_hash",
+      "path": "scripts/s11c_guarded_run.py",
+      "expected": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "actual": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "same": true
+    },
+    {
+      "kind": "baseline_hash",
+      "path": "software/stage1_solver/tools/force_live_band_cleanup.py",
+      "same": true
+    },
+    {
+      "kind": "baseline_hash",
+      "path": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "same": true
+    },
+    {
+      "kind": "baseline_hash",
+      "path": "software/stage1_solver/reports/force_live_band_cleanup.md",
+      "same": true
+    },
+    {
+      "kind": "baseline_hash",
+      "path": "software/stage1_solver/reports/zero_pn_effective_closeout.md",
+      "same": true
+    },
+    {
+      "kind": "baseline_hash",
+      "path": "software/stage1_solver/reports/mouth_free_flux.md",
+      "same": true
+    },
+    {
+      "kind": "baseline_hash",
+      "path": "software/em_charge_attribute/magnetism_moving_throat_result.md",
+      "same": true
+    },
+    {
+      "kind": "input_hash",
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_em.json",
+      "same": true
+    },
+    {
+      "kind": "input_hash",
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "same": true
+    },
+    {
+      "kind": "input_hash",
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_balance.json",
+      "same": true
+    },
+    {
+      "kind": "input_hash",
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_remaining.json",
+      "same": true
+    },
+    {
+      "kind": "input_hash",
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_refined.json",
+      "same": true
+    },
+    {
+      "kind": "input_hash",
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_checks.json",
+      "same": true
+    },
+    {
+      "kind": "syntax",
+      "path": "software/stage1_solver/tools/charge_light_stage1_em.py",
+      "parsed": true
+    },
+    {
+      "kind": "syntax",
+      "path": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "parsed": true
+    },
+    {
+      "kind": "syntax",
+      "path": "software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "parsed": true
+    },
+    {
+      "kind": "syntax",
+      "path": "software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "parsed": true
+    },
+    {
+      "kind": "syntax",
+      "path": "software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "parsed": true
+    },
+    {
+      "kind": "syntax",
+      "path": "software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "parsed": true
+    },
+    {
+      "kind": "syntax",
+      "path": "software/stage1_solver/tools/charge_light_stage1_validate.py",
+      "parsed": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_discriminators.md",
+      "target": "charge_light_stage1_methods.md",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_discriminators.md",
+      "target": "../../../research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_discriminators.md",
+      "target": "figures/charge_light_stage1_discriminators.png",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "target": "charge_light_stage1_discriminators.md",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "target": "../tools/mouth_torsion_power.py",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "target": "force_live_band_cleanup.md",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "target": "mouth_free_flux.md",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "target": "../../../research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "exists": true
+    },
+    {
+      "kind": "local_link",
+      "document": "software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "target": "../../../research/papers/gliding_mouth_0pn/manuscript.tex",
+      "exists": true
+    },
+    {
+      "kind": "paper_protection",
+      "tracked_changes": [],
+      "untracked_files": []
+    },
+    {
+      "kind": "base",
+      "actual_head": "356445e17929ae54feb33262599758ed96f1658f",
+      "specified": "356445e1"
+    },
+    {
+      "kind": "figure_hash",
+      "path": "software/stage1_solver/reports/figures/charge_light_stage1_discriminators.png",
+      "same": true
+    }
+  ],
+  "final_reduction": {
+    "manifest_path": "research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+    "manifest_sha256": "dcccb6c726d848b06638ee8a85743ee005b266e0321cf6ceea40674c909a17e6",
+    "command": [
+      "python3",
+      "scripts/s11c_guarded_run.py",
+      "--pool",
+      "charge-light-stage1-final-summary",
+      "--memory-gib",
+      "2",
+      "--log-directory",
+      "_scratch/s11c/charge_light_stage1_final_summary",
+      "--",
+      "python3",
+      "software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "--input",
+      "software/stage1_solver/tools/charge_light_stage1_summary_config.json",
+      "--output",
+      "research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "--figure",
+      "software/stage1_solver/reports/figures/charge_light_stage1_discriminators.png"
+    ],
+    "literal_stdout": "{\"test\": \"refinement\", \"protocol\": \"B_closed_loop\", \"zero_fractional_change\": 0.005926482598863414, \"transverse_fractional_change\": 8.83142269809678e-05, \"ratio_fractional_change\": -0.00580377241565333, \"coarse_error\": 1.9616944909777259e-13, \"fine_error\": 4.9046236633982215e-14, \"scope\": \"B zero is roundoff, so its relative change has no physical interpretation\"}\n{\"test\": \"refinement\", \"protocol\": \"C_mismatch_01\", \"zero_fractional_change\": 4.3486367473644094e-05, \"transverse_fractional_change\": 8.884931261765594e-05, \"ratio_fractional_change\": 4.5360972560137824e-05, \"coarse_error\": 1.9620983528686528e-13, \"fine_error\": 4.905845188036905e-14, \"scope\": \"B zero is roundoff, so its relative change has no physical interpretation\"}\n{\"test\": \"mismatch_scaling\", \"epsilon\": [0.001, 0.01, 0.03], \"Ezero_over_Etransverse\": [2.1138413044153417e-06, 0.00021187027541513418, 0.0019163745293691785], \"fitted_log_slope\": 2.001967368878495, \"scope\": \"three specified perturbations; asymptotic quadratic behavior of linear forced null directions, not all nonlinear contact mechanisms\"}\n{\"test\": \"family_comparisons\", \"families\": {\"neutral\": {\"D_over_M_min\": 33.33333333333333, \"D_over_M_max\": 33.33333333333333, \"fractional_spread_over_min\": 0.0, \"max_abs_MminusE\": 1.734723475976807e-18, \"radii\": [1.6286750396763996, 3.2573500793527996, 6.514700158705599]}, \"mixed_plus\": {\"D_over_M_min\": 33.33333333333333, \"D_over_M_max\": 33.333333333333336, \"fractional_spread_over_min\": 2.220446049250313e-16, \"max_abs_MminusE\": 6.938893903907228e-18, \"radii\": [2.3002510462014363, 3.6399041237573235, 6.714155989290436]}, \"mixed_minus\": {\"D_over_M_min\": 33.33333333333333, \"D_over_M_max\": 33.333333333333336, \"fractional_spread_over_min\": 2.220446049250313e-16, \"max_abs_MminusE\": 6.938893903907228e-18, \"radii\": [2.3002510462014363, 3.6399041237573235, 6.714155989290436]}, \"electric_only\": {\"D_over_M_min\": 33.33333333333333, \"D_over_M_max\": 33.33333333333333, \"fractional_spread_over_min\": 0.0, \"max_abs_MminusE\": 0.0, \"radii\": [1.624368335903492]}, \"negative_collar\": {\"D_over_M_min\": 33.333333333333336, \"D_over_M_max\": 33.333333333333336, \"fractional_spread_over_min\": 0.0, \"max_abs_MminusE\": 1.734723475976807e-18, \"radii\": [0.7186839241237707, 1.780193519721624, 3.335691251038326]}, \"area_collar\": {\"D_over_M_min\": 27.027500288418203, \"D_over_M_max\": 31.38404305930619, \"fractional_spread_over_min\": 0.1611892599906788, \"max_abs_MminusE\": 6.938893903907228e-18, \"radii\": [1.5610164676426062, 2.177873766784089, 3.353757171565933, 5.8637635170895095]}, \"speed_low\": {\"D_over_M_min\": 19.999999999999996, \"D_over_M_max\": 20.000000000000004, \"fractional_spread_over_min\": 4.440892098500626e-16, \"max_abs_MminusE\": 0.03374902900961721, \"radii\": [1.624368335903492, 2.3002510462014363, 3.6399041237573235, 6.714155989290436]}, \"speed_high\": {\"D_over_M_min\": 40.0, \"D_over_M_max\": 40.00000000000001, \"fractional_spread_over_min\": 2.220446049250313e-16, \"max_abs_MminusE\": 0.008437257252404302, \"radii\": [1.624368335903492, 2.3002510462014363, 3.6399041237573235, 6.714155989290436]}, \"different_lambda\": {\"D_over_M_min\": 33.333333333333336, \"D_over_M_max\": 33.33333333333719, \"fractional_spread_over_min\": 1.1546319456101628e-13, \"max_abs_MminusE\": 3.5344990823027445e-17, \"radii\": [0.16243683359036326, 1.6367553603919498, 3.2613977470352413, 6.516724935329526]}}}\n{\"test\": \"optical_loss_bound\", \"frequency_ratio\": 0.0001, \"linearized_D_over_Iomega0_for_0p1percent_loss\": 5.99958736455302e-08, \"scope\": \"weak-loss local tangent; not an exact root at the requested bound\", \"max_group_energy_error\": 5.555670992024221e-35}\n{\"test\": \"provenance\", \"label\": \"lattice_A_initial\", \"exit_code\": 1, \"memory_max\": \"8589934592\", \"swap_max\": \"0\", \"deadlines\": [null, null]}\n{\"test\": \"provenance\", \"label\": \"em\", \"exit_code\": 0, \"memory_max\": \"2147483648\", \"swap_max\": \"0\", \"deadlines\": [null, null]}\n{\"test\": \"provenance\", \"label\": \"bulk\", \"exit_code\": 0, \"memory_max\": \"2147483648\", \"swap_max\": \"0\", \"deadlines\": [null, null]}\n{\"test\": \"provenance\", \"label\": \"lattice_remaining\", \"exit_code\": 0, \"memory_max\": \"8589934592\", \"swap_max\": \"0\", \"deadlines\": [null, null]}\n{\"test\": \"provenance\", \"label\": \"balance\", \"exit_code\": 0, \"memory_max\": \"2147483648\", \"swap_max\": \"0\", \"deadlines\": [null, null]}\n{\"test\": \"provenance\", \"label\": \"lattice_refined\", \"exit_code\": 0, \"memory_max\": \"8589934592\", \"swap_max\": \"0\", \"deadlines\": [null, null]}\n{\"test\": \"provenance\", \"label\": \"checks\", \"exit_code\": 0, \"memory_max\": \"2147483648\", \"swap_max\": \"0\", \"deadlines\": [null, null]}\n",
+    "literal_stderr": "",
+    "exit_code": 0,
+    "memory_max": "2147483648",
+    "swap_max": "0",
+    "wall_deadline": null,
+    "inactivity_deadline": null
+  },
+  "artifacts": {
+    "software/stage1_solver/tools/charge_light_stage1_em.py": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+    "software/stage1_solver/tools/charge_light_stage1_lattice.py": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+    "software/stage1_solver/tools/charge_light_stage1_bulk.py": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+    "software/stage1_solver/tools/charge_light_stage1_balance.py": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+    "software/stage1_solver/tools/charge_light_stage1_checks.py": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+    "software/stage1_solver/tools/charge_light_stage1_summary.py": "e00bf23a6e15664eed2f278343803fb5206288c73b71b4624d068f4bdc07d1a5",
+    "software/stage1_solver/tools/charge_light_stage1_validate.py": "5697e338999f00ae8453bf8059a0e2e845ea15a2f7176a62a1f1dcf8805c5ebb",
+    "software/stage1_solver/reports/charge_light_stage1_discriminators.md": "6922613ac70c7b3d9e3cc330c01686ad82ef6442181c0d64b5a478e162272a94",
+    "software/stage1_solver/reports/charge_light_stage1_methods.md": "206fb24dc927089ffe02ecc392f0634405e5b571a05ec3879fde66292c342eeb"
+  },
+  "validator_source_sha256": "5697e338999f00ae8453bf8059a0e2e845ea15a2f7176a62a1f1dcf8805c5ebb"
+}

@@ -1,0 +1,718 @@
+{
+  "config": {
+    "base_commit": "356445e1",
+    "C": 2,
+    "rho": 4,
+    "I_ref": 8192,
+    "H": 80,
+    "frequency_ratios": [
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      0.3,
+      0.6
+    ],
+    "damping_ratios": [
+      1e-08,
+      1e-06,
+      0.0001
+    ],
+    "c_s": 1,
+    "c_w": 1,
+    "c": 1,
+    "phase_strain_coupling": 0.2,
+    "T_H": 0.7,
+    "I_H": 1,
+    "K_H": 0,
+    "T_z": 0.8,
+    "I_z": 1,
+    "B_z": 0.1,
+    "bulk_wave_numbers": [
+      0.01,
+      0.1,
+      1
+    ]
+  },
+  "source_sha256": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+  "rows": [
+    {
+      "test": "bulk_action",
+      "L_bulk": "rho_b dot U_a^2/2 + I_b sum_m dot theta_ma^2/2 - C sum_m(partial_m U_a-theta_ma)^2/2; plus independent coherent phase fluid",
+      "internal_solution": "C/(C - I*D_b*omega - I_b*omega**2)",
+      "dynamic_modulus": "-I*C*omega*(D_b - I*I_b*omega)/(C - I*D_b*omega - I_b*omega**2)",
+      "static_modulus": "0",
+      "zero_drag_imaginary_modulus": "0",
+      "low_frequency_modulus": "-I_b**2*omega**4/C - I_b*omega**2 + O(omega**5)",
+      "static_relaxation": "theta_ma=partial_m U_a gives zero minimized angular shear energy",
+      "scope": "zero positional shear and viscosity are imposed; internal-reference inertia and elastic slip are added constitutive content, not derived from phase coherence"
+    },
+    {
+      "test": "guided",
+      "ratio": 0.0001,
+      "omega": 1.5625e-06,
+      "k": 3.226001291194513e-06,
+      "c_ph": 0.4843457453860605,
+      "c_g": 0.48434574060320196,
+      "alpha_H": 0.2654091996458332,
+      "dispersion": 9.874885076104116e-09,
+      "dispersion_over_ratio_squared": 0.9874885076104115,
+      "bulk_energy_fraction": 0.2654092012429787,
+      "energy_speed": 0.48434574060320196,
+      "power_group_residual": -5.555670992024221e-35,
+      "beta": 0.02209708703707961,
+      "outward_power_per_face": 0.0,
+      "polarization_eigenvalues": [
+        2.44140625e-12,
+        2.44140625e-12
+      ],
+      "fractional_polarization_split": 0.0,
+      "traction_residual": 2.6727647100921956e-50
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.0001,
+      "D_over_Iomega0": 1e-08,
+      "k_real": 3.2260012925488334e-06,
+      "k_imag": 4.281052255895202e-11,
+      "power_log_loss_per_wavelength": 0.0001667615242166031,
+      "power_survival_per_wavelength": 0.9998332523797134,
+      "root_residual": 9.645041913612811e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.0001,
+      "D_over_Iomega0": 1e-06,
+      "k_real": 3.2260148339427557e-06,
+      "k_imag": 4.280980780684757e-09,
+      "power_log_loss_per_wavelength": 0.016675804003444303,
+      "power_survival_per_wavelength": 0.9834624675527881,
+      "root_residual": 2.0045221462508725e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.0001,
+      "D_over_Iomega0": 0.0001,
+      "k_real": 3.3308650437006073e-06,
+      "k_imag": 3.773854812547528e-07,
+      "power_log_loss_per_wavelength": 1.4237640251724906,
+      "power_survival_per_wavelength": 0.2408059093948044,
+      "root_residual": 1.6792213126589426e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "guided",
+      "ratio": 0.001,
+      "omega": 1.5625e-05,
+      "k": 3.226002868088442e-05,
+      "c_ph": 0.48434550863429776,
+      "c_g": 0.48434503034785314,
+      "alpha_H": 0.26540950020708404,
+      "dispersion": 9.874902029424587e-07,
+      "dispersion_over_ratio_squared": 0.9874902029424589,
+      "bulk_energy_fraction": 0.26540965992224036,
+      "energy_speed": 0.48434503034785314,
+      "power_group_residual": -4.834220517756657e-37,
+      "beta": 0.02209709941209933,
+      "outward_power_per_face": 0.0,
+      "polarization_eigenvalues": [
+        2.44140625e-10,
+        2.44140625e-10
+      ],
+      "fractional_polarization_split": 0.0,
+      "traction_residual": 6.842277657836021e-49
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.001,
+      "D_over_Iomega0": 1e-08,
+      "k_real": 3.226002868101985e-05,
+      "k_imag": 4.2810749726052436e-11,
+      "power_log_loss_per_wavelength": 1.667623276642242e-05,
+      "power_survival_per_wavelength": 0.9999833239062812,
+      "root_residual": 1.5770081545977606e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.001,
+      "D_over_Iomega0": 1e-06,
+      "k_real": 3.2260030035198944e-05,
+      "k_imag": 4.2810742578216496e-09,
+      "power_log_loss_per_wavelength": 0.001667622928208093,
+      "power_survival_per_wavelength": 0.9983337667822956,
+      "root_residual": 1.269707939120051e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.001,
+      "D_over_Iomega0": 0.0001,
+      "k_real": 3.2273526299919106e-05,
+      "k_imag": 4.2739587131962124e-07,
+      "power_log_loss_per_wavelength": 0.16641549696609337,
+      "power_survival_per_wavelength": 0.8466943621548968,
+      "root_residual": 8.569370100757829e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "guided",
+      "ratio": 0.01,
+      "omega": 0.00015625,
+      "k": 0.00032261605828346645,
+      "c_ph": 0.48432183082068103,
+      "c_g": 0.48427399630284323,
+      "alpha_H": 0.2654395595177044,
+      "dispersion": 9.876597500620383e-05,
+      "dispersion_over_ratio_squared": 0.9876597500620383,
+      "bulk_energy_fraction": 0.26545553714951964,
+      "energy_speed": 0.48427399630284323,
+      "power_group_residual": -2.9329961585458443e-39,
+      "beta": 0.022098337109295405,
+      "outward_power_per_face": 0.0,
+      "polarization_eigenvalues": [
+        2.44140625e-08,
+        2.44140625e-08
+      ],
+      "fractional_polarization_split": 0.0,
+      "traction_residual": 2.627434620609032e-46
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.01,
+      "D_over_Iomega0": 1e-08,
+      "k_real": 0.00032261605828347995,
+      "k_imag": 4.283346552048779e-11,
+      "power_log_loss_per_wavelength": 1.6684265665252754e-06,
+      "power_survival_per_wavelength": 0.9999983315748253,
+      "root_residual": 1.0973918598745096e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.01,
+      "D_over_Iomega0": 1e-06,
+      "k_real": 0.00032261605841884167,
+      "k_imag": 4.283346544901611e-09,
+      "power_log_loss_per_wavelength": 0.00016684265630413178,
+      "power_survival_per_wavelength": 0.9998331712611578,
+      "root_residual": 1.3750241198331157e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.01,
+      "D_over_Iomega0": 0.0001,
+      "k_real": 0.0003226174119900043,
+      "k_imag": 4.2832750764676607e-07,
+      "power_log_loss_per_wavelength": 0.016683917251127143,
+      "power_survival_per_wavelength": 0.98345448851057,
+      "root_residual": 1.977607122013931e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "guided",
+      "ratio": 0.1,
+      "omega": 0.0015625,
+      "k": 0.0032421898470063413,
+      "c_ph": 0.4819273619781167,
+      "c_g": 0.47708518043334347,
+      "alpha_H": 0.26847765324034206,
+      "dispersion": 0.010047533978768237,
+      "dispersion_over_ratio_squared": 1.0047533978768235,
+      "bulk_energy_fraction": 0.27013707806811227,
+      "energy_speed": 0.47708518043334347,
+      "power_group_residual": -5.739718509874451e-42,
+      "beta": 0.022224091263852185,
+      "outward_power_per_face": 0.0,
+      "polarization_eigenvalues": [
+        2.44140625e-06,
+        2.44140625e-06
+      ],
+      "fractional_polarization_split": 0.0,
+      "traction_residual": 5.605193857299268e-45
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.1,
+      "D_over_Iomega0": 1e-08,
+      "k_real": 0.0032421898470063426,
+      "k_imag": 4.516810823768594e-11,
+      "power_log_loss_per_wavelength": 1.7506661079342424e-07,
+      "power_survival_per_wavelength": 0.9999998249334046,
+      "root_residual": 8.96831017167884e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.1,
+      "D_over_Iomega0": 1e-06,
+      "k_real": 0.003242189847019269,
+      "k_imag": 4.5168108236976965e-09,
+      "power_log_loss_per_wavelength": 1.7506661078997836e-05,
+      "power_survival_per_wavelength": 0.9999824934921617,
+      "root_residual": 1.5134023414882637e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.1,
+      "D_over_Iomega0": 0.0001,
+      "k_real": 0.0032421899762787284,
+      "k_imag": 4.5168101147197353e-07,
+      "power_log_loss_per_wavelength": 0.001750665763312284,
+      "power_survival_per_wavelength": 0.9982508657581374,
+      "root_residual": 5.044675214003929e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "guided",
+      "ratio": 0.3,
+      "omega": 0.0046875,
+      "k": 0.010181205478691174,
+      "c_ph": 0.46040716983963603,
+      "c_g": 0.4126437312291742,
+      "alpha_H": 0.29557992243290576,
+      "dispersion": 0.10374173501055228,
+      "dispersion_over_ratio_squared": 1.152685944561692,
+      "bulk_energy_fraction": 0.31529363098400326,
+      "energy_speed": 0.4126437312291742,
+      "power_group_residual": -5.739718509874451e-42,
+      "beta": 0.02340924779866562,
+      "outward_power_per_face": 0.0,
+      "polarization_eigenvalues": [
+        2.197265625e-05,
+        2.197265625e-05
+      ],
+      "fractional_polarization_split": 0.0,
+      "traction_residual": 0.0
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.3,
+      "D_over_Iomega0": 1e-08,
+      "k_real": 0.010181205478691174,
+      "k_imag": 6.979721086324469e-11,
+      "power_log_loss_per_wavelength": 8.614870030782078e-08,
+      "power_survival_per_wavelength": 0.9999999138513034,
+      "root_residual": 8.96831017167883e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.3,
+      "D_over_Iomega0": 1e-06,
+      "k_real": 0.010181205478692152,
+      "k_imag": 6.979721086315217e-09,
+      "power_log_loss_per_wavelength": 8.61487003076983e-06,
+      "power_survival_per_wavelength": 0.9999913851670771,
+      "root_residual": 8.968310171695143e-44,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.3,
+      "D_over_Iomega0": 0.0001,
+      "k_real": 0.010181205488488963,
+      "k_imag": 6.979720993795488e-07,
+      "power_log_loss_per_wavelength": 0.0008614869908285763,
+      "power_survival_per_wavelength": 0.9991388839825519,
+      "root_residual": 0.0,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "guided",
+      "ratio": 0.6,
+      "omega": 0.009375,
+      "k": 0.02798290068735429,
+      "c_ph": 0.335026025526962,
+      "c_g": 0.12717399096908533,
+      "alpha_H": 0.43180617406388244,
+      "dispersion": 0.6204056363410767,
+      "dispersion_over_ratio_squared": 1.7233489898363243,
+      "bulk_energy_fraction": 0.5750858355185305,
+      "energy_speed": 0.12717399096908533,
+      "power_group_residual": 0.0,
+      "beta": 0.033098983834527806,
+      "outward_power_per_face": 0.0,
+      "polarization_eigenvalues": [
+        8.7890625e-05,
+        8.7890625e-05
+      ],
+      "fractional_polarization_split": 0.0,
+      "traction_residual": 7.174648137343064e-43
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.6,
+      "D_over_Iomega0": 1e-08,
+      "k_real": 0.027982900687354276,
+      "k_imag": 4.81818267875714e-10,
+      "power_log_loss_per_wavelength": 2.1637166891818995e-07,
+      "power_survival_per_wavelength": 0.9999997836283545,
+      "root_residual": 1.4349296274686127e-42,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.6,
+      "D_over_Iomega0": 1e-06,
+      "k_real": 0.02798290068722164,
+      "k_imag": 4.818182678714324e-08,
+      "power_log_loss_per_wavelength": 2.1637166891729277e-05,
+      "power_survival_per_wavelength": 0.9999783630671901,
+      "root_residual": 7.174648137395266e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "loss_control",
+      "ratio": 0.6,
+      "D_over_Iomega0": 0.0001,
+      "k_real": 0.027982899360866748,
+      "k_imag": 4.818182250553478e-06,
+      "power_log_loss_per_wavelength": 0.00216371659945486,
+      "power_survival_per_wavelength": 0.9978386225479183,
+      "root_residual": 7.174648137343064e-43,
+      "convention": "exp(i k x-i omega t)"
+    },
+    {
+      "test": "joint_action",
+      "brane": "-delta_rho dot phi-delta_rho^2/(2 chi)-rho_s |grad phi|^2/2-g delta_rho div u+rho_l dot u^2/2-lambda(div u)^2/2-mu e_ij e_ij+I_W dot W_odd^2/2-K_W|curl W_odd|^2/2+L_eta+L_z0; optional W_even registration sector",
+      "scalar_determinant": "-chi*g**2*rho_s - chi*lambda*v2 - 2*chi*mu*v2 + chi*rho_l*v2**2 + lambda*rho_s + 2*mu*rho_s - rho_l*rho_s*v2",
+      "longitudinal_speeds": [
+        0.9933405281965719,
+        2.003315899962399
+      ],
+      "optical_c_gamma": 0.4843457453860605,
+      "c_s": 1,
+      "c_w": 1,
+      "c": 1,
+      "all_couplings": "phase-strain g explicit; other allowed mixing set to zero as a test hypothesis; arbitrary mixing within helicity blocks changes eigenvalues, not available helicity representations"
+    },
+    {
+      "test": "mode",
+      "sector": "phase-crystal longitudinal 0",
+      "helicities": [
+        0
+      ],
+      "multiplicity": 1,
+      "dispersion": "omega=c_a k",
+      "c_a": 0.9933405281965719,
+      "speed_over_cgamma": 2.0508914089971073,
+      "linear_source": "D_mass and longitudinal stress, depending on source overlap"
+    },
+    {
+      "test": "mode",
+      "sector": "phase-crystal longitudinal 1",
+      "helicities": [
+        0
+      ],
+      "multiplicity": 1,
+      "dispersion": "omega=c_a k",
+      "c_a": 2.003315899962399,
+      "speed_over_cgamma": 4.136127795167486,
+      "linear_source": "D_mass and longitudinal stress, depending on source overlap"
+    },
+    {
+      "test": "mode",
+      "sector": "ordinary elastic transverse",
+      "helicities": [
+        -1,
+        1
+      ],
+      "multiplicity": 2,
+      "dispersion": "omega=sqrt(mu/rho_l) k",
+      "c_a": 1.0,
+      "speed_over_cgamma": 2.064640826364488,
+      "linear_source": "transverse divergence of stress; not universal T_munu coupling"
+    },
+    {
+      "test": "mode",
+      "sector": "opposite-face angular light",
+      "helicities": [
+        -1,
+        1
+      ],
+      "multiplicity": 2,
+      "dispersion": "guided omega(k), linear only at low frequency",
+      "c_a": 0.4843457453860605,
+      "speed_over_cgamma": 1.0,
+      "linear_source": "q_e current if the E1 coupling is supplied"
+    },
+    {
+      "test": "mode",
+      "sector": "angular longitudinal",
+      "helicities": [
+        0
+      ],
+      "multiplicity": 1,
+      "dispersion": "omega=0",
+      "linear_source": "not removed by Maxwell naming; direct open contacts can excite physical null directions"
+    },
+    {
+      "test": "mode",
+      "sector": "mechanical corner completion",
+      "helicities": [
+        "three internal plaquette roll coordinates; cubic lattice, not exact SO(2) helicity irreps at finite k"
+      ],
+      "multiplicity": 3,
+      "dispersion": "omega=0",
+      "linear_source": "contact torque; together with longitudinal edge mode gives four zeros per nonzero k"
+    },
+    {
+      "test": "mode",
+      "sector": "thickness",
+      "helicities": [
+        0
+      ],
+      "multiplicity": 1,
+      "dispersion": "omega^2=(0+0.7 k^2+0 k^4)/1",
+      "low_k_speed": 0.8366600265340756,
+      "linear_source": "normal traction or derivative of mouth energy; independent source law needed"
+    },
+    {
+      "test": "mode",
+      "sector": "midpoint",
+      "helicities": [
+        0
+      ],
+      "multiplicity": 1,
+      "dispersion": "omega^2=(0+0.8 k^2+0.1 k^4)/1",
+      "low_k_speed": 0.8944271909999159,
+      "linear_source": "normal traction or derivative of mouth energy; independent source law needed"
+    },
+    {
+      "test": "mode",
+      "sector": "common-face angular control",
+      "helicities": [
+        -1,
+        0,
+        1
+      ],
+      "multiplicity": 3,
+      "dispersion": "gapped if independent positive registration is added; absent only under exact counterrotation constraint",
+      "linear_source": "symmetric face torques",
+      "scope": "not silently counted as a constrained optical polarization"
+    },
+    {
+      "test": "bulk_census",
+      "k": 0.01,
+      "branch": "zero",
+      "omega_squared": [
+        -5.158742573454911e-20,
+        2.4091263742385712e-20,
+        4.1048689148232193e-20
+      ],
+      "helicities": [
+        -0.9999999999999997,
+        -8.326672684688674e-17,
+        0.9999999999999998
+      ],
+      "multiplicity": 3,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 0.01,
+      "branch": "internal gap",
+      "omega_squared": [
+        0.00024414062499999973,
+        0.0002441406249999999,
+        0.00024414062499999992,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999997,
+        0.00024414062499999997
+      ],
+      "helicities": [
+        -2.0000000000000004,
+        -1.0000000000000002,
+        -1.0,
+        -1.824915163191126e-17,
+        4.014355287947854e-17,
+        1.0000730810368834e-16,
+        1.0,
+        1.0,
+        2.0
+      ],
+      "multiplicity": 9,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 0.01,
+      "branch": "coupled gap",
+      "omega_squared": [
+        0.00029414062499999986,
+        0.0002941406249999999,
+        0.0002941406249999999
+      ],
+      "helicities": [
+        -0.9999999999999998,
+        0.0,
+        0.9999999999999998
+      ],
+      "multiplicity": 3,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 0.1,
+      "branch": "zero",
+      "omega_squared": [
+        0.0,
+        0.0,
+        5.421010862427522e-20
+      ],
+      "helicities": [
+        -0.9999999999999996,
+        0.0,
+        0.9999999999999996
+      ],
+      "multiplicity": 3,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 0.1,
+      "branch": "internal gap",
+      "omega_squared": [
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995
+      ],
+      "helicities": [
+        -2.0,
+        -1.0,
+        -0.9999999999999993,
+        -1.8492053720153823e-16,
+        0.0,
+        8.673617379884035e-18,
+        0.9999999999999996,
+        1.0,
+        2.0
+      ],
+      "multiplicity": 9,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 0.1,
+      "branch": "coupled gap",
+      "omega_squared": [
+        0.005244140625000001,
+        0.005244140625000001,
+        0.005244140625000001
+      ],
+      "helicities": [
+        -0.9999999999999998,
+        0.0,
+        0.9999999999999998
+      ],
+      "multiplicity": 3,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 1,
+      "branch": "zero",
+      "omega_squared": [
+        0.0,
+        0.0,
+        5.421010862427522e-20
+      ],
+      "helicities": [
+        -0.9999999999999998,
+        0.0,
+        0.9999999999999998
+      ],
+      "multiplicity": 3,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 1,
+      "branch": "internal gap",
+      "omega_squared": [
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995,
+        0.00024414062499999995
+      ],
+      "helicities": [
+        -2.0,
+        -1.0,
+        -0.9999999999999993,
+        -1.8492053720153823e-16,
+        0.0,
+        8.673617379884035e-18,
+        0.9999999999999996,
+        1.0,
+        2.0
+      ],
+      "multiplicity": 9,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "bulk_census",
+      "k": 1,
+      "branch": "coupled gap",
+      "omega_squared": [
+        0.500244140625,
+        0.500244140625,
+        0.500244140625
+      ],
+      "helicities": [
+        -1.0,
+        0.0,
+        1.0
+      ],
+      "multiplicity": 3,
+      "helicity_commutator_norm": 0.0
+    },
+    {
+      "test": "elastic_TT",
+      "strain": [
+        [
+          "0",
+          "0",
+          "I*k*ux/2"
+        ],
+        [
+          "0",
+          "0",
+          "I*k*uy/2"
+        ],
+        [
+          "I*k*ux/2",
+          "I*k*uy/2",
+          "I*k*uz"
+        ]
+      ],
+      "plus": "0",
+      "cross": "0",
+      "gate2": "no gapless helicity +/-2; dualization cannot add physical phonons",
+      "duality_sources": [
+        "https://arxiv.org/abs/1711.11044",
+        "https://arxiv.org/abs/1804.01536"
+      ],
+      "dimensional_correction": "2D symmetric rank-2 elasticity dual is not automatically the 3D dual; 3D construction uses rank-4 gauge potentials",
+      "gate3": "independent scalar carrier still propagates and is sourced by D_mass; no screening or flux cancellation in this action"
+    }
+  ]
+}

@@ -1403,5 +1403,78 @@
     "water_1kg_radius_m": 0.062035049089940016,
     "water_1kg_shielding": 11565018458795.389,
     "water_1kg_gravitational_energy_fraction": -7.182546361833639e-27
+  },
+  "pulsar_illustration": {
+    "scope": "Retained weak-field total-intake monopole, additive GR quadrupole and unchanged Kepler energy/masses. Not a timing likelihood or calibrated strong-field prediction. The power budget uses the published central value plus two quoted sigma for B1913, and the quoted 95-percent precision scale (not a new one-sided fit) for J0737.",
+    "ratio_formula": "(15/8)*A_squared*e^2*(4+e^2)/(96+292*e^2+37*e^4)",
+    "quadrupole_source": "https://doi.org/10.1103/PhysRev.131.435",
+    "benchmarks": [
+      {
+        "name": "PSR B1913+16",
+        "eccentricity_decimal": "0.61713",
+        "eccentricity_exact": "61713/100000",
+        "source": "https://doi.org/10.3847/0004-637X/829/1/55",
+        "cases": [
+          {
+            "coefficient_squared": 1,
+            "zeta": 0,
+            "kappa": -1,
+            "power_ratio_exact": "834222020593523540805/56686599583338864538552",
+            "power_ratio": 0.014716388471442469,
+            "power_percent": 1.471638847144247,
+            "observed_ratio": 0.9983,
+            "quoted_sigma": 0.0016,
+            "additive_fixed_GR_sigma_residual": 10.260242794651543,
+            "positive_excess_budget_two_sigma": 0.0015,
+            "qdot_suppression_for_two_sigma_budget": 3.132239717459108
+          },
+          {
+            "coefficient_squared": 4,
+            "zeta": 0.5,
+            "kappa": -1,
+            "power_ratio_exact": "834222020593523540805/14171649895834716134638",
+            "power_ratio": 0.058865553885769875,
+            "power_percent": 5.886555388576988,
+            "observed_ratio": 0.9983,
+            "quoted_sigma": 0.0016,
+            "additive_fixed_GR_sigma_residual": 37.85347117860617,
+            "positive_excess_budget_two_sigma": 0.0015,
+            "qdot_suppression_for_two_sigma_budget": 6.264479434918216
+          }
+        ]
+      },
+      {
+        "name": "PSR J0737-3039A/B",
+        "eccentricity_decimal": "0.08778",
+        "eccentricity_exact": "4389/50000",
+        "source": "https://doi.org/10.1103/PhysRevX.11.041050",
+        "cases": [
+          {
+            "coefficient_squared": 1,
+            "zeta": 0,
+            "kappa": -1,
+            "power_ratio_exact": "965021427679745205/1637535877666213638712",
+            "power_ratio": 0.0005893131508392208,
+            "power_percent": 0.05893131508392208,
+            "quoted_95_percent_precision": 0.00013,
+            "power_over_quoted_precision": 4.533178083378622,
+            "qdot_suppression_for_quoted_precision": 2.1291261313925536
+          },
+          {
+            "coefficient_squared": 4,
+            "zeta": 0.5,
+            "kappa": -1,
+            "power_ratio_exact": "965021427679745205/409383969416553409678",
+            "power_ratio": 0.0023572526033568833,
+            "power_percent": 0.23572526033568833,
+            "quoted_95_percent_precision": 0.00013,
+            "power_over_quoted_precision": 18.132712333514487,
+            "qdot_suppression_for_quoted_precision": 4.258252262785107
+          }
+        ]
+      }
+    ],
+    "suppression_relation": "Power scales as Qdot^2: amplitude reduction required for a specified positive excess budget is sqrt(power_ratio/budget).",
+    "strong_field_caveat": "Uniform-ball static shielding ~0.31 at compactness 0.17 and zeta=1/2 is an illustrative diagnostic, not a stellar charge or radiation calculation."
   }
 }

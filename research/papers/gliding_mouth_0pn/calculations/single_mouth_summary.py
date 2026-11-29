@@ -44,6 +44,18 @@ for name in cases:
      'accounted_Mf_over_open':float(ci),'predicted_raw_fractional_shift':float(pi)}
      for ti,fi,ri,ci,pi in zip(t[mask],fbg,mf/op,accounted/op,predicted_shift)],
    'scope':'Leading uniform-background subtraction from saved periodic samples; no evolved open-domain trajectory, fitted coefficient, or rigorous remainder bound.'}
+  # Saved-data intake slope with an independently fitted intercept; neither
+  # coefficient is fixed to its analytic value. Keep through-origin fit too.
+  vx2=a('v')**2;intake_shift=a('D')/rows[0]['D']-1-a('U')*a('X')/.02
+  slope,intercept=np.linalg.lstsq(np.column_stack([vx2,np.ones(len(vx2))]),intake_shift,rcond=None)[0]
+  fitted=slope*vx2+intercept
+  r['speed_intake']={'slope':float(slope),'intercept':float(intercept),'kappa':float(2*slope),
+   'slope_relative_error':float(slope/(-1/3)-1),
+   'through_origin_slope':float(np.dot(vx2,intake_shift)/np.dot(vx2,vx2)),
+   'fit_rms':float(np.sqrt(np.mean((intake_shift-fitted)**2))),
+   'x_range':[float(vx2.min()),float(vx2.max())],
+   'definition':'OLS with free intercept of D(t)/D(0)-1-U(t)X(t)/DeltaPhi vs v(t)^2/cs^2 on the unchanged 40..75 plateau window; unit cs.',
+   'rows':[{'t':float(ti),'beta_squared':float(xx),'intake_shift':float(yy)} for ti,xx,yy in zip(t[mask],vx2,intake_shift)]}
  else:
   tt=t[mask];design=np.column_stack([np.cos(w*tt),np.sin(w*tt),np.ones(len(tt)),tt-tt.mean()])
   def demod(key):
@@ -73,6 +85,10 @@ for w in [.3,.5,.7,1.]:
    'signed_error_ratio':ec/ef,'richardson_relative_residual':(4*ef-ec)/3,
    'coarse_measured':coarse[key+'_measured'],'fine_measured':fine[key+'_measured'],
    'richardson_normalized_response':1+(4*ef-ec)/3}
+ ebg=coarse['background_harmonic_shift_over_M0']*coarse['M0_open']/coarse['Re_Mf_exact']
+ item['reactive_mass']['harmonic_background_relative_shift']=ebg
+ item['reactive_mass']['background_accounted_richardson_residual']=item['reactive_mass']['richardson_relative_residual']-ebg
+ item['reactive_mass']['background_scope']='Leading local uniform-return harmonic term, normalized by reactive mass; no fit, new trajectory or rigorous remainder bound. Damping is unchanged.'
  refinement.append(item)
 llr={'direct_eta':-.2e-4,'direct_eta_sigma':1.1e-4,'earth_moon_ratio':-3e-14,
  'earth_moon_sigma':5e-14,'negative_self_energy_contrast':-4.45e-10}
@@ -82,6 +98,8 @@ for route in ['direct','converted']:
  llr[route+'_zeta_offset']=llr[route+'_eta']/2
  llr[route+'_zeta_sigma']=llr[route+'_eta_sigma']/2
  llr[route+'_absolute_one_sigma_envelope']=abs(llr[route+'_zeta_offset'])+llr[route+'_zeta_sigma']
+llr['mapping_scope']='Offsets are eta/2. The central zeta root depends on support: 1/2 for zero-energy or energy-tracking support, 0 for relaxed/contracted kinetic support. Fully held mutual widths give eta=2*zeta+11/6 and no nonnegative root; the mixed 1/12 assignment is discarded.'
+llr['reference_roots']={'zero_energy_or_tracking':.5,'kinetic_relaxed_contracted':0.}
 # Independent small full-cube vs compressed sums for a nontrivial axial field.
 n=3;idx=np.arange(-n,n+1);kx,ky,kz=np.meshgrid(idx,idx,idx,indexing='ij')
 k2=kx*kx+ky*ky+kz*kz;g=np.exp(-.07*k2)

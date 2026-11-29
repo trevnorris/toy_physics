@@ -4,7 +4,8 @@
   "section4_6_before": 50,
   "section4_6_after": 10,
   "method": "Case-insensitive whole-word count in manuscript.tex; qualifications retained, no word-quota acceptance test.",
-  "abstract_words": 211,
-  "abstract_count_method": "Whitespace tokens after replacing each inline math expression by one FORMULA token; hyphenated compounds count once.",
-  "current_not_words": 37
+  "abstract_words": 208,
+  "abstract_count_method": "Whitespace tokens after replacing each inline math expression by FORMULA, without adding spaces around adjacent punctuation; hyphenated compounds count once.",
+  "current_not_words": 38,
+  "previous_revision_not_words": 40
 }

@@ -241,6 +241,56 @@ bgmass=bgD^2/(12 Pi bgrho bgR bgcs^2);bgshift=Factor[-bgforce/(bgmass bgacc)];
 check["probe_background_mass_shift",bgshift,-4 Pi bgR bgcs^2 bgx/(bgL^3 bgacc)];
 (* For pure harmonic motion a=-omega^2 X, hence a positive apparent-mass shift. *)
 check["probe_background_harmonic_shift",bgshift/.bgacc->-bgom^2 bgx,4 Pi bgR bgcs^2/(bgom^2 bgL^3)];
+(* Intake response, differentiating the exact angular kernel before integration. *)
+kvkernel=gf/.{h->1,cs->c,u->kvbeta c};
+kvjrules={kvj[0]->Integrate[kvkernel/.kvbeta->0,{mu,0,1}],
+ Derivative[1][kvj][0]->Integrate[D[kvkernel,kvbeta]/.kvbeta->0,{mu,0,1}],
+ Derivative[2][kvj][0]->Integrate[D[kvkernel,{kvbeta,2}]/.kvbeta->0,{mu,0,1}]};
+kvfixed=((D[1/kvj[kvbeta],{kvbeta,2}]/.kvbeta->0)/.kvjrules)/2;
+check["intake_fixed_beta2",kvfixed,-1/3];
+check["intake_kappa_fixed",2 kvfixed,-2/3];
+check["intake_contracted_exact",1/jc,h];
+kvcontractB=b/.First[Solve[D[-e0 h,r]==0,b]];
+check["intake_contracted_radius_independent",kvcontractB,beq];
+kvcontract=D[Sqrt[1-kvbeta^2],{kvbeta,2}]/.kvbeta->0;
+check["intake_kappa_contracted",kvcontract,-1];
+kvMfree=(mass/.{ef->a r,er->z a r,ei->b/r})/.{cs->c,cw->c,cg->c};
+kvL=-e0+kvMfree c^2 kvbeta^2/2;kvR=kvR0(1+kvr kvbeta^2);
+kvstat=D[kvL,r]/.{b->a(1+z)kvR0^2,r->kvR};
+kvsol=kvr/.First[Solve[(D[kvstat,{kvbeta,2}]/.kvbeta->0)==0,kvr]];
+check["intake_relaxed_radius_beta2",kvsol,-1/6];
+kvqrel=(kvR/kvR0)/kvj[kvbeta];
+kvrel=(((D[kvqrel,{kvbeta,2}]/.kvbeta->0)/.kvjrules)/.kvr->kvsol)/2;
+check["intake_relaxed_beta2",kvrel,-1/2];
+check["intake_kappa_relaxed",2 kvrel,-1];
+kvsource=kappa(kvM1 kvv1^2+kvM2 kvv2^2)/(2(kvM1+kvM2)c^2);
+check["intake_common_kinetic_weight",kvsource,kappa(kvM1 kvv1^2/2+kvM2 kvv2^2/2)/((kvM1+kvM2)c^2)];
+kvqorb=(2 z kvU+kappa(kvOrb-kvU))/kvMc2;kvcoef=D[kvqorb,kvU]kvMc2;
+check["intake_eccentric_monopole_derivative",kvcoef,2 z-kappa];
+check["intake_eccentric_monopole_square",kvcoef^2,(2 z-kappa)^2];
+check["intake_quasistatic_monopole_limit",kvcoef^2/.kappa->0,4 z^2];
+check["intake_negative_kappa_nonvanishing",(kvcoef^2-kappa^2)/.kappa->-kveta,4 z(z+kveta)];
+(* Ebal's source weight and the inertial energy law are explicit premises. *)
+kvMG=1+kveps(2 z kvU+kappa kvEb)/kvMc2;kvMI=1+kveps(kvU+kvEb)/kvMc2;
+kvlinear=D[kvMG/kvMI-1,kveps]/.kveps->0;
+check["intake_general_bound_mass_ratio",kvlinear,((2 z-1)kvU+(kappa-1)kvEb)/kvMc2];
+check["intake_zero_balancing_energy",(kvlinear/.kvEb->0)kvMc2/kvU,2 z-1];
+check["intake_energy_tracking_balance",(kvlinear/.kappa->1)kvMc2/kvU,2 z-1];
+kvvirial=Factor[(kvlinear/.kvEb->-kvU/2)kvMc2/kvU];
+check["intake_kinetic_nordtvedt",kvvirial,2 z-(1+kappa)/2];
+kvheldweight=Cancel[(tay[(qt/qinf)/.{r1->p,r2->q},x,1]-1)/(ub/(msum c^2))];
+kvheldeta=kvheldweight-(1+2 kvfixed)/2;
+check["intake_held_kinetic_expression",kvheldeta,2 z+11/6];
+check["intake_held_kinetic_positive",Boole[FullSimplify[kvheldeta>0,Assumptions->z>=0]],1];
+check["intake_kinetic_root_relaxed",z/.First[Solve[(kvvirial/.kappa->-1)==0,z]],0];
+check["intake_tracking_joint_eta",kvvirial/.{kappa->1,z->1/2},0];
+check["intake_tracking_joint_monopole",kvcoef^2/.{kappa->1,z->1/2},0];
+check["intake_internal_energy_composition",D[kvlinear,kvEb],(kappa-1)/kvMc2];
+kvheldq=tay[(qt/qinf)/.{r1->p,r2->q},x,1]-1;
+check["intake_held_binding_source_weight",Cancel[kvheldq/(ub/(msum c^2))],2(1+z)];
+kvbg=(-bgforce/(kvReM bgacc))/.bgacc->-bgom^2 bgx;
+check["probe_background_relative_reactive_mass",kvbg,4 Pi bgR bgcs^2 bgmass/(bgom^2 bgL^3 kvReM)];
+Get[FileNameJoin[{DirectoryName[$InputFileName],"derivation_steps.wl"}]];
 boxconfig=Import[FileNameJoin[{DirectoryName[$InputFileName],"..","evidence","software","stage1_solver","tools","zero_pn_effective_wave_configs","z05_d40_box384.json"}],"RawJSON"];
 nold=boxconfig["N"];nnew=BitOr[Floor[1920/(3/4)],1];
 modeRatio=nnew^3/nold^3;scaledCapTiB=28 modeRatio/1024;

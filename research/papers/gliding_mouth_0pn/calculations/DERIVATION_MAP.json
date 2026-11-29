@@ -1,0 +1,1000 @@
+{
+  "scope": "Author CAS traceability, not formal proof or independent review. Every numbered display is classified; derived steps have named checks. Constitutive inputs, standard analytic theorems and empirical reductions are explicitly separated.",
+  "manuscript": "manuscript.tex",
+  "cas_sources": [
+    "calculations/derive_sympy.py",
+    "calculations/derive.wl",
+    "calculations/derivation_steps.py",
+    "calculations/derivation_steps.wl"
+  ],
+  "display_blocks": [
+    {
+      "block": 1,
+      "title": "Gaussian source",
+      "kind": "definition + normalization",
+      "checks": [
+        "steps_gaussian_normalization",
+        "steps_gaussian_fourier",
+        "steps_gaussian_self_kernel"
+      ],
+      "scope": "The Gaussian profile and capacity-radius convention are chosen; normalization, transform and self kernel are evaluated.",
+      "line": 73,
+      "environment": "equation",
+      "latex": "\n f_{R_i}(\\mathbf x-\\mathbf X_i)=\n \\frac{\\exp[-|\\mathbf x-\\mathbf X_i|^2/(2\\sigma_i^2)]}{(2\\pi\\sigma_i^2)^{3/2}},\n \\qquad \\sigma_i=R_i/\\sqrt\\pi,\n \\qquad \\langle\\phi\\rangle_i=\\int f_{R_i}\\phi\\,\\dd^3x.\n",
+      "sha256": "0b73a8446c2bb418cb706e7031581ee629474449b7b8b2994b047f5de627d37a"
+    },
+    {
+      "block": 2,
+      "title": "Effective action",
+      "kind": "constitutive premise",
+      "checks": [
+        "steps_wave_euler_lagrange",
+        "steps_multiplier_constraint",
+        "steps_reciprocal_probe_force"
+      ],
+      "scope": "The action, reversible conversion and receiving-stream coupling are imposed, not inferred from microscopic matter.",
+      "line": 80,
+      "environment": "equation",
+      "latex": "\n\\label{eq:action}\n S=\\int\\dd t\\left\\{\n \\frac{\\rho_3}{2}\\int\\left(c_s^{-2}\\phi_t^2-|\\nabla\\phi|^2\\right)\\dd^3x\n +\\sum_iD_i\\left[\\langle\\phi\\rangle_i-\\Phi_b(\\mathbf X_i)-\\Dphi\\right]\n +L_{\\mathrm{NG}}+L_\\psi\\right\\}.\n",
+      "sha256": "70f86a25655b8571d07caf85f80a18fe5e251799fd1a70bb4e937a3d6758bab5"
+    },
+    {
+      "block": 3,
+      "title": "Neutral cavity action",
+      "kind": "constitutive premise",
+      "checks": [
+        "ball_eigen_equation",
+        "kernel_cavity_gauged_operator"
+      ],
+      "scope": "Neutral scalar dynamics, Dirichlet confinement and adiabatic mode action are inputs. The mode and moving-coordinate consequences are computed.",
+      "line": 88,
+      "environment": "equation",
+      "latex": "\n L_\\psi=\\frac12\\int_{\\mathrm{cavity}}\n \\left(c_\\gamma^{-2}\\psi_t^2-|\\nabla\\psi|^2\\right)\\dd^3x\n",
+      "sha256": "2240fff90d1818d5bd29f63911add110dfc0b2be0127df41a157e396dd980ee4"
+    },
+    {
+      "block": 4,
+      "title": "Wave PDE and drop",
+      "kind": "derived",
+      "checks": [
+        "steps_wave_euler_lagrange",
+        "steps_multiplier_constraint"
+      ],
+      "scope": "Euler-Lagrange variations; integrations by parts require the stated boundary conditions.",
+      "line": 95,
+      "environment": "equation",
+      "latex": "\n\\label{eq:wave}\n (c_s^{-2}\\partial_t^2-\\nabla^2)\\phi=\\sum_iq_i f_{R_i},\n \\qquad \\langle\\phi\\rangle_i-\\Phi_b(\\mathbf X_i)=\\Dphi.\n",
+      "sha256": "2c873ed1091207081de4877d30f1b8c7af233d2bea3a3e46fa245b3ba8b46be7"
+    },
+    {
+      "block": 5,
+      "title": "Gaussian capacity matrix",
+      "kind": "derived",
+      "checks": [
+        "steps_gaussian_mutual_kernel",
+        "steps_gaussian_self_kernel",
+        "steps_capacity_energy"
+      ],
+      "scope": "Coulomb kernel from the Fourier integral, including the self limit; invert a nonsingular symmetric capacity matrix.",
+      "line": 103,
+      "environment": "equation",
+      "latex": "\n\\label{eq:capacity}\n J_{ii}=\\frac1{4\\pi R_i},\\quad\n J_{12}=\\frac{\\operatorname{erf}\\!\\left[d/\\sqrt{2(\\sigma_1^2+\\sigma_2^2)}\\right]}{4\\pi d},\n \\quad \\mathbf q=\\Dphi J^{-1}\\mathbf 1.\n",
+      "sha256": "a46bc2ff65be055a6a32b980e9a363692d380f8ae1cc0a1506597dd9dd595a08"
+    },
+    {
+      "block": 6,
+      "title": "Static field energy and action",
+      "kind": "derived",
+      "checks": [
+        "steps_capacity_energy",
+        "steps_static_eliminated_action"
+      ],
+      "scope": "On-constraint static elimination, with fixed drop.",
+      "line": 110,
+      "environment": "equation",
+      "latex": "\n E_f=\\frac{\\rho_3\\Dphi^2}{2}\\mathbf1^TJ^{-1}\\mathbf1,\n \\qquad L_{\\mathrm{static},f}=-E_f.\n",
+      "sha256": "6cdb85dfbe5d654f97d9b116b1fcd909c45cf4f59fab69f8f4f0826b8aaf218e"
+    },
+    {
+      "block": 7,
+      "title": "Leading attraction",
+      "kind": "derived",
+      "checks": [
+        "binding_energy",
+        "potential_force",
+        "held_width_shielding"
+      ],
+      "scope": "Differentiate/expand the live two-body capacity potential; first-order isolated support changes vanish at equilibrium.",
+      "line": 115,
+      "environment": "equation",
+      "latex": "\n\\label{eq:attraction}\n E_f=a(R_1+R_2)-\\frac{D_{1,\\infty}D_{2,\\infty}}{4\\pi\\rho_3d}+O(d^{-2}).\n",
+      "sha256": "b9c8c468721de846217d13684457b93f4ba5bc6bc9203def20fdcf280ca0ff46"
+    },
+    {
+      "block": 8,
+      "title": "Static stress",
+      "kind": "derived",
+      "checks": [
+        "kernel_static_noether_stress",
+        "steps_static_stress_divergence_0",
+        "steps_static_stress_divergence_1",
+        "steps_static_stress_divergence_2"
+      ],
+      "scope": "Noether stress from density; static Poisson equation gives the reaction sign.",
+      "line": 123,
+      "environment": "equation",
+      "latex": "\n T^f_{ab}=\\rho_3\\left(\\partial_a\\phi\\partial_b\\phi-\\tfrac12\\delta_{ab}|\\nabla\\phi|^2\\right)\n",
+      "sha256": "7c91f63cb67d6360b0ccf6cf6e52455f01ac3bb3b6b445f6e1efb3afde1e655e"
+    },
+    {
+      "block": 9,
+      "title": "Rest energy",
+      "kind": "constitutive premise",
+      "checks": [
+        "radial_equilibrium",
+        "radial_hessian"
+      ],
+      "scope": "Linear carrier/rim and inverse-radius neutral-mode energies are the stated constitutive family.",
+      "line": 133,
+      "environment": "equation",
+      "latex": "\n E_0(R)=(a+S_{\\mathrm{len}})R+B/R\n",
+      "sha256": "d2de0264e2205a3febce59a31dab23213b9bddaba08478dd853c6c416bf0ec69"
+    },
+    {
+      "block": 10,
+      "title": "Virial relation",
+      "kind": "derived",
+      "checks": [
+        "radial_equilibrium",
+        "virial_shape_sum"
+      ],
+      "scope": "Radial stationarity and integrated stress sum.",
+      "line": 137,
+      "environment": "equation",
+      "latex": "\\label{eq:virial}\n E_i=E_f+E_r.\n",
+      "sha256": "4158c363c4e8a1e5e63cf0083300136ba3ce9fb84764a28144f26b54bf5917c8"
+    },
+    {
+      "block": 11,
+      "title": "Cavity frequency and action",
+      "kind": "derived with adiabatic premise",
+      "checks": [
+        "kernel_cavity_first_derivative",
+        "kernel_cavity_gauged_operator",
+        "kernel_cavity_frequency_ratio_squared",
+        "internal_mass_arbitrary_lambda"
+      ],
+      "scope": "Moving-coordinate wave equation and phase gauge; positive-frequency branch and conserved mode action. Hellmann-Feynman identity is a spectral theorem premise, its volume quotient is explicitly evaluated.",
+      "line": 143,
+      "environment": "equation",
+      "latex": "\n \\frac{\\omega}{\\omega_0}=\\sqrt{\\frac{(1-u^2/c_\\gamma^2)\\lambda(b)}{\\lambda(1)}},\n \\qquad L_i=-E_i\\omega/\\omega_0.\n",
+      "sha256": "a4857a03381a293d0e1a7cfea0c46cd5dd2f4bae682753aa4290e9d96f4b5494"
+    },
+    {
+      "block": 12,
+      "title": "Sector inertia",
+      "kind": "derived",
+      "checks": [
+        "carrier_mass",
+        "rim_mass",
+        "internal_mass",
+        "internal_lambda_second_coefficient"
+      ],
+      "scope": "Differentiate exact kernels before rest/shape substitution; arbitrary eigenvalue function is kept live.",
+      "line": 150,
+      "environment": "equation",
+      "latex": "\\label{eq:mass}\n M=\\frac{2E_f}{3c_s^2}+\\frac{2E_r}{3c_w^2}+\\frac{4E_i}{3c_\\gamma^2}.\n",
+      "sha256": "f7f658da380b5b158c4dc941908c31881c6cd5e5b94c9f8e10123616fef65dac"
+    },
+    {
+      "block": 13,
+      "title": "Equal-speed closure",
+      "kind": "derived",
+      "checks": [
+        "equal_speed_closure",
+        "virial_shape_sum"
+      ],
+      "scope": "Uses radial equilibrium, common speed and zero additional bare mass.",
+      "line": 154,
+      "environment": "equation",
+      "latex": "\\label{eq:closure}\n M=E_0/c^2=2(a+S_{\\mathrm{len}})R_0/c^2.\n",
+      "sha256": "22cd923fc629f61ec9e45acaa74e7cacf54158bf607a0573289d4e1882d885c3"
+    },
+    {
+      "block": 14,
+      "title": "Linear speed sensitivity",
+      "kind": "derived",
+      "checks": [
+        "speed_linear_sensitivity",
+        "speed_linear_rim_half",
+        "speed_common_fractional_change",
+        "speed_internal_common_fraction",
+        "speed_common_radius_independence"
+      ],
+      "scope": "First derivatives at fixed rest-energy coefficients; physical coefficient correlations are not supplied.",
+      "line": 160,
+      "environment": "equation",
+      "latex": "\\label{eq:speed-sensitivity}\n \\frac{M-E_0/c^2}{E_0/c^2}\n =-\\frac{2\\delta_s}{3(1+\\zeta)}\n  -\\frac{2\\zeta\\delta_w}{3(1+\\zeta)}\n  -\\frac43\\delta_\\gamma+O(\\|\\boldsymbol\\delta\\|^2).\n",
+      "sha256": "8a8630131377f38999f3ab0ec52b0d3a3eae27e30360c22ffeb55a78d2b56602"
+    },
+    {
+      "block": 15,
+      "title": "Newtonian coupling and acceleration",
+      "kind": "definition + derived normalization",
+      "checks": [
+        "potential_force",
+        "compactness_general_speeds",
+        "speed_common_radius_independence"
+      ],
+      "scope": "G is defined by common source/inertia ratio; pair force and isolated masses yield the displayed acceleration.",
+      "line": 188,
+      "environment": "equation",
+      "latex": "\\label{eq:G}\n \\Ge=\\frac{(D/M)^2}{4\\pi\\rho_3},\\qquad\n |a_1|=\\Ge M_2/d^2,\\qquad |a_2|=\\Ge M_1/d^2\n",
+      "sha256": "74c7361fbbada73130aa09f5ba7edea67dc972b1ab4fc6bd604c78e291fffaa4"
+    },
+    {
+      "block": 16,
+      "title": "Membrane kernel",
+      "kind": "derived from constitutive extension",
+      "checks": [
+        "membrane_geometric_integrand",
+        "membrane_mass",
+        "membrane_shape",
+        "membrane_contracted"
+      ],
+      "scope": "Cofactor geometry and Nambu-Goto normal-velocity factor; the membrane law itself is added as a hypothesis.",
+      "line": 197,
+      "environment": "equation",
+      "latex": "\\label{eq:area-action}\n L_{\\mathrm{area}}=-E_{\\mathrm{area}}\\int_0^1\n \\sqrt{s^2(1-\\mu^2)+(1-u^2/c_a^2)\\mu^2}\\,\\dd\\mu.\n",
+      "sha256": "f0eb33a2c81867595e9164ff98ddbfb2b396f5347794b25710ff14f227dacdbc"
+    },
+    {
+      "block": 17,
+      "title": "Membrane mass and D/M",
+      "kind": "derived",
+      "checks": [
+        "membrane_radial_support",
+        "membrane_virial_stress",
+        "membrane_total_mass",
+        "membrane_laue_closure"
+      ],
+      "scope": "Fixed conserved support, equal four speeds.",
+      "line": 202,
+      "environment": "equation",
+      "latex": "\\label{eq:area-closure}\n M=\\frac{E_0^{(\\mathrm{area})}}{c^2}\n  =\\frac{2a(1+\\zeta)R+3S_{\\mathrm{area}}R^2}{c^2},\n \\qquad\n \\frac{D}{M}=\\frac{4\\pi\\rho_3\\Dphi c^2}\n {2a(1+\\zeta)+3S_{\\mathrm{area}}R}.\n",
+      "sha256": "61a87775d6437d1c910b1fc0e24ba5a7e1ea98fa4e4b0cb090d73e93c0c7883d"
+    },
+    {
+      "block": 18,
+      "title": "Area universality sensitivity",
+      "kind": "derived",
+      "checks": [
+        "area_universality_linear",
+        "area_universality_no_rim",
+        "area_universality_rim_half",
+        "area_fixed_support_radius_shift",
+        "area_fixed_support_universality"
+      ],
+      "scope": "Small eta at fixed unperturbed radius ratio; includes induced radius shift.",
+      "line": 210,
+      "environment": "equation",
+      "latex": "\\label{eq:area-sensitivity}\n \\frac{\\Delta(D/M)}{(D/M)_{\\rm ref}}\n =-\\frac{3}{2(1+\\zeta)}\\eta(\\chi-1)+O(\\eta^2),\n \\qquad \\eta=\\frac{S_{\\mathrm{area}}R_{\\rm ref}}a.\n",
+      "sha256": "44582fbc3365edb17f9028f01dfda271955af60491dbfd08779a5d41c4b51fb4"
+    },
+    {
+      "block": 19,
+      "title": "Reduced mechanical action",
+      "kind": "reduction premise + derived potential",
+      "checks": [
+        "steps_static_eliminated_action",
+        "potential_radius1",
+        "potential_radius2",
+        "steps_ode_energy_balance"
+      ],
+      "scope": "Isolated translational masses are a declared leading approximation, not a full live-radius kinetic metric.",
+      "line": 222,
+      "environment": "equation",
+      "latex": "\\label{eq:V}\n L_{\\mathrm{red}}=\\sum_i\\tfrac12M_{i,\\infty}\\dot{\\mathbf X}_i^2-V,\n \\quad V=\\tfrac12\\rho_3\\Dphi(q_1+q_2)+S_{\\mathrm{len}}(R_1+R_2)+B_1/R_1+B_2/R_2.\n",
+      "sha256": "84b234026a762025c13b4ca92f391ac33ab275d83aca3bbd8812ce70d70592bd"
+    },
+    {
+      "block": 20,
+      "title": "Radius equations and force",
+      "kind": "derived",
+      "checks": [
+        "potential_radius1",
+        "potential_radius2",
+        "potential_force",
+        "envelope_through_x4"
+      ],
+      "scope": "Exact partial derivatives; total versus partial force checked through x^4, x=1/d.",
+      "line": 229,
+      "environment": "equation",
+      "latex": "\n \\frac{\\rho_3 q_i^2}{8\\pi R_i^2}+S_{\\mathrm{len}}-\\frac{B_i}{R_i^2}=0,\n \\qquad F=\\frac{\\rho_3q_1q_2}{4\\pi d^2}.\n",
+      "sha256": "d05b5b2c21f13dbf8a3e6a0799b6988039dd6c0c945909d06953246cb1caeaae"
+    },
+    {
+      "block": 21,
+      "title": "Relaxed radii and shielding",
+      "kind": "derived",
+      "checks": [
+        "radius1_first_order",
+        "radius2_first_order",
+        "force_shielding",
+        "held_width_shielding"
+      ],
+      "scope": "Positive large-separation equilibrium branch; held-width coefficient separately checked.",
+      "line": 234,
+      "environment": "align",
+      "latex": "\n R_i&=R_{i0}\\left[1+\\frac{R_{j0}}{(1+\\zeta)d}+O(d^{-2})\\right],\\\\\n \\frac{F}{F_{N,\\infty}}&=1-\\frac{\\zeta}{1+\\zeta}\\frac{R_{10}+R_{20}}d+O(d^{-2}).\\label{eq:shielding}\n",
+      "sha256": "1ff892be6c0ef6fa945cd8b4519dd3af4a2a4bc2ab5d1a35a6a29e52931d4be2"
+    },
+    {
+      "block": 22,
+      "title": "Compactness and Kepler speed",
+      "kind": "derived",
+      "checks": [
+        "compactness",
+        "monopole_kepler"
+      ],
+      "scope": "Use v_K^2=G(M1+M2)/d and the derived common mass/radius ratio.",
+      "line": 241,
+      "environment": "equation",
+      "latex": "\n \\frac{\\Ge M}{R_0c^2}=\\frac1{1+\\zeta},\\qquad\n (v_K/c)^2=\\frac{R_{10}+R_{20}}{(1+\\zeta)d}.\n",
+      "sha256": "4a6af5f6c68826e9205d67b613b7459ea3df91ea8718eb069cd0b0119d0f5514"
+    },
+    {
+      "block": 23,
+      "title": "Quasistatic total intake",
+      "kind": "derived",
+      "checks": [
+        "binding_source_ratio",
+        "intake_derivative_signed"
+      ],
+      "scope": "Sum inverted capacity charges along solved relaxed radii; derivative is checked with its sign.",
+      "line": 249,
+      "environment": "equation",
+      "latex": "\n Q=4\\pi\\Dphi(R_{10}+R_{20})-\n \\frac{8\\pi\\Dphi\\zeta R_{10}R_{20}}{(1+\\zeta)d}+O(d^{-2}).\n",
+      "sha256": "5e61a2f9784353286f2034a54aaa820bcd40491cb05048ab08db3b9780f84129"
+    },
+    {
+      "block": 24,
+      "title": "Monopole flux and damping",
+      "kind": "derived",
+      "checks": [
+        "steps_outgoing_monopole_flux",
+        "steps_radial_radiation_coefficient"
+      ],
+      "scope": "Retarded 1/r field, far-zone flux, Qdot=Qprime*d_dot. Retained total-intake channel only.",
+      "line": 254,
+      "environment": "equation",
+      "latex": "\\label{eq:radiation}\n P_{\\mathrm{mono}}=\\frac{\\rho_3}{4\\pi c_s}\\dot Q^2,\n \\qquad \\gamma_d(0)=\\frac{\\rho_3}{4\\pi c_s}[Q'(d)]^2.\n",
+      "sha256": "9bd9f6fb4484ed9fa46b5ca603c6e12218a25f3ae9a537e875eafa6427129d5d"
+    },
+    {
+      "block": 25,
+      "title": "Quasistatic Kepler power counting",
+      "kind": "derived",
+      "checks": [
+        "monopole_kepler",
+        "intake_quasistatic_monopole_limit"
+      ],
+      "scope": "Equal speeds, fixed isolated radius ratio, large separation; kappa=0 in this reduced coefficient.",
+      "line": 261,
+      "environment": "equation",
+      "latex": "\\label{eq:kepler}\n \\frac{\\gamma_d}{\\mu\\Omega_K}\n =4\\zeta^2\\frac{R_{10}R_{20}}{(R_{10}+R_{20})^2}\n \\left(\\frac{v_K}{c}\\right)^5[1+O(R_{i0}/d)],\n \\quad \\mu=\\frac{M_1M_2}{M_1+M_2}.\n",
+      "sha256": "599f86fe481444b3ea22b7e07afa57567053d0d096671e4c8453488c249c01c5"
+    },
+    {
+      "block": 26,
+      "title": "Binding energy and source ratio",
+      "kind": "derived",
+      "checks": [
+        "binding_energy",
+        "binding_source_ratio"
+      ],
+      "scope": "Arbitrary positive isolated radii at equal speeds; leading order only.",
+      "line": 270,
+      "environment": "align",
+      "latex": "\n U_{\\rm bind}&=-\\frac{2aR_{10}R_{20}}d+O(d^{-2}),\\\\\n \\frac{\\Delta Q/Q_\\infty}{U_{\\rm bind}/[(M_1+M_2)c^2]}&=2\\zeta+O(d^{-1}).\\label{eq:binding}\n",
+      "sha256": "1a08b335e4261dea4847f951edea547f65348835486ddfbb0d4592a61050e17c"
+    },
+    {
+      "block": 27,
+      "title": "General-speed compactness",
+      "kind": "derived",
+      "checks": [
+        "compactness_general_speeds",
+        "compactness_energy_identity"
+      ],
+      "scope": "Positive sector speeds, common parameters.",
+      "line": 283,
+      "environment": "equation",
+      "latex": "\\label{eq:generalcompactness}\n \\mathcal C\\equiv\\frac{\\Ge M}{R_0c^2}\n =\\frac{2E_f}{Mc^2}\n =\\left[\\frac{c^2}{3c_s^2}+\\frac{\\zeta c^2}{3c_w^2}\n       +\\frac{2(1+\\zeta)c^2}{3c_\\gamma^2}\\right]^{-1}.\n",
+      "sha256": "7c01cdeefc1551396bdd43c7a05c2fb734c5cea0a99a31cada9a6c12965c0036"
+    },
+    {
+      "block": 28,
+      "title": "Compactness/rest-energy relation",
+      "kind": "derived",
+      "checks": [
+        "compactness_rest_energy"
+      ],
+      "scope": "Uses virial E0=2(1+zeta)Ef at arbitrary sector speeds.",
+      "line": 292,
+      "environment": "equation",
+      "latex": "\n \\mathcal C=\\frac{E_0}{(1+\\zeta)Mc^2}.\n",
+      "sha256": "e3c5bfa6fb434120da101d8aed5c13b3e08c2df88b61d84444b50c68b2761aef"
+    },
+    {
+      "block": 29,
+      "title": "N-mouth stationarity",
+      "kind": "derived",
+      "checks": [
+        "cluster_stationarity"
+      ],
+      "scope": "Differentiate inverse capacity locally; exact within monopole-mutual kernel, not for arbitrary overlap.",
+      "line": 304,
+      "environment": "equation",
+      "latex": "\\label{eq:cluster}\n \\left(\\frac{q_k}{q_{k0}}\\right)^2+\\zeta\\left(\\frac{R_k}{R_{k0}}\\right)^2=1+\\zeta.\n",
+      "sha256": "bf12a86c90525b26af8a59898eea48edb30537f527da510395d5f5c7b33f2d5b"
+    },
+    {
+      "block": 30,
+      "title": "Weak-cluster binding source",
+      "kind": "derived",
+      "checks": [
+        "cluster_local_intake",
+        "cluster_weak_binding"
+      ],
+      "scope": "Generic row with arbitrary incident potential; unordered pair sum W and radius sum S, no equal-radius assumption.",
+      "line": 308,
+      "environment": "equation",
+      "latex": "\\label{eq:cluster-weak}\n \\Delta Q=-\\frac{8\\pi\\Dphi\\zeta W}{1+\\zeta},\\quad\n U_g=-2aW,\\quad M_{\\rm iso}c^2=2a(1+\\zeta)S,\\quad\n \\frac{\\Delta Q}{Q_\\infty}=\\frac{2\\zeta U_g}{M_{\\rm iso}c^2}\n",
+      "sha256": "5c4d0a1a859a047d50cef676a41be82f698ddc6045d4b115c382c7cbad0a4de2"
+    },
+    {
+      "block": 31,
+      "title": "Held-width velocity intake",
+      "kind": "derived",
+      "checks": [
+        "intake_fixed_beta2",
+        "intake_kappa_fixed"
+      ],
+      "scope": "Exact angular kernel differentiated at rest before truncation.",
+      "line": 321,
+      "environment": "equation",
+      "latex": "\\label{eq:intake-fixed}\n \\frac{q(R_0,u,1)}{q_0}=1-\\frac{\\beta^2}{3}+O(\\beta^4),\n \\qquad \\kappa_{\\rm fixed}=-\\frac23.\n",
+      "sha256": "db9a48f2ba9d630497abe025c85172af8ed26fdddee024d12a36f79bff2426b2"
+    },
+    {
+      "block": 32,
+      "title": "Off-equilibrium inertia and moving radius",
+      "kind": "derived",
+      "checks": [
+        "intake_relaxed_radius_beta2",
+        "intake_relaxed_beta2",
+        "intake_kappa_relaxed"
+      ],
+      "scope": "Differentiate live R at fixed B; equal speeds; O(beta^2).",
+      "line": 326,
+      "environment": "equation",
+      "latex": "\n M(R)=\\frac{2a(1+\\zeta)R+4B/R}{3c^2},\\qquad\n \\partial_R[-E_0(R)+\\tfrac12M(R)u^2]=0.\n",
+      "sha256": "d2b42b4577154e59c6b7d7c6937aa50c937bfa52002a4c8397a0c603aa64b7ac"
+    },
+    {
+      "block": 33,
+      "title": "Eccentric monopole coefficient",
+      "kind": "derived",
+      "checks": [
+        "intake_common_kinetic_weight",
+        "intake_eccentric_monopole_derivative",
+        "intake_eccentric_monopole_square",
+        "intake_negative_kappa_nonvanishing"
+      ],
+      "scope": "Relaxed static support and consistent kappa=-1; full PN scalar radiation remains open.",
+      "line": 333,
+      "environment": "equation",
+      "latex": "\\label{eq:monopole-kappa}\n \\frac{\\dot Q}{Q_\\infty}=\\frac{(2\\zeta-\\kappa)\\dot U_g}{M_{\\rm iso}c^2},\\qquad\n 4\\zeta^2\\ \\longrightarrow\\ (2\\zeta-\\kappa)^2\n",
+      "sha256": "e5709a5c6c5718f0b73c82df34abd4b4351230e9e0be13b20632828fb04b301a"
+    },
+    {
+      "block": 34,
+      "title": "Cluster sector energy shifts",
+      "kind": "derived",
+      "checks": [
+        "cluster_self_virial_shift",
+        "cluster_local_self_mass",
+        "cluster_total_self_mass"
+      ],
+      "scope": "Leading 1/d, arbitrary incident potential and unordered pair sum.",
+      "line": 340,
+      "environment": "equation",
+      "latex": "\n (\\delta E_{f,k},\\delta E_{r,k},\\delta E_{i,k})\n =\\frac{aR_{k0}h_k}{1+\\zeta}(-(1+2\\zeta),\\zeta,-(1+\\zeta)).\n",
+      "sha256": "cb32704948d60c1f7f940065380fa578853d726ea723f7eccc1441777ca5b2a1"
+    },
+    {
+      "block": 35,
+      "title": "Cross-gradient tensor",
+      "kind": "derived with Green-function boundary premise",
+      "checks": [
+        "cluster_green_convolution_poisson",
+        "cluster_cross_gradient_tensor"
+      ],
+      "scope": "Regulated Coulomb convolution is checked against its Poisson equation and differentiated as a tensor; infrared constant drops out. Green-function boundary/uniqueness facts are analytic premises.",
+      "line": 346,
+      "environment": "equation",
+      "latex": "\n \\int\\partial_a\\phi_i\\partial_b\\phi_j\\,\\dd^3x\n =\\frac{q_{i0}q_{j0}}{8\\pi d_{ij}}(\\delta_{ab}-\\hat d_{ij,a}\\hat d_{ij,b}).\n",
+      "sha256": "c0c8192d2757705d684f22889749b8bb486d8f1309dfdee1c9c8c71c6671de6d"
+    },
+    {
+      "block": 36,
+      "title": "Cross and total cluster inertia",
+      "kind": "derived",
+      "checks": [
+        "cluster_cross_momentum_tensor",
+        "cluster_cross_stress_tensor",
+        "cluster_total_inertia_tensor",
+        "cluster_anisotropy_equals_stress",
+        "cluster_balancing_stress_cancellation"
+      ],
+      "scope": "Common infinitesimal translation, equal speeds, leading 1/d. Balancing matter must supply its own energy-stress boost law.",
+      "line": 351,
+      "environment": "align",
+      "latex": "\n \\Delta M_{\\phi,\\rm cross,ab}&=-\\frac{U_g}{c^2}\\delta_{ab}\n       +\\frac1{c^2}\\sum_{i<j}U_{g,ij}\\hat d_{ij,a}\\hat d_{ij,b},\\\\\n \\Delta M_{\\rm mouth+field,ab}&=\\frac{U_g}{c^2}\\delta_{ab}\n       +\\frac1{c^2}\\sum_{i<j}U_{g,ij}\\hat d_{ij,a}\\hat d_{ij,b}.\n \\label{eq:cluster-inertia}\n",
+      "sha256": "de3496874ed7903249302e60333a7ea9fc1280af9f7cdea70a98e85accf25504"
+    },
+    {
+      "block": 37,
+      "title": "General bound-mass ratio",
+      "kind": "conditional derived",
+      "checks": [
+        "intake_general_bound_mass_ratio",
+        "intake_zero_balancing_energy",
+        "intake_energy_tracking_balance"
+      ],
+      "scope": "Inertial-energy completion and specified source weight of balancing energy are explicit hypotheses.",
+      "line": 362,
+      "environment": "equation",
+      "latex": "\\label{eq:nordtvedt}\n \\frac{M_G}{M_I}-1=\n \\frac{(2\\zeta-1)U_g+(\\kappa-1)E_{\\rm bal}}{M_{\\rm iso}c^2}\n +O(\\epsilon^2),\\qquad\n \\epsilon=\\frac{|U_g|+|E_{\\rm bal}|}{M_{\\rm iso}c^2}.\n",
+      "sha256": "dcb8b8808b1061e4d63b18b9b6a561dd7316933495a0a939be4cb15f3657ff5e"
+    },
+    {
+      "block": 38,
+      "title": "Kinetic Nordtvedt coefficient",
+      "kind": "conditional derived",
+      "checks": [
+        "intake_kinetic_nordtvedt",
+        "intake_kinetic_root_relaxed",
+        "intake_held_kinetic_expression",
+        "intake_held_kinetic_positive"
+      ],
+      "scope": "Virial kinetic support, negative Ug. Relaxed kappa=-1 root0; fully held expression 2*zeta+11/6 positive. No mixed-assignment root retained.",
+      "line": 371,
+      "environment": "equation",
+      "latex": "\\label{eq:eta-kinetic}\n \\eta_N=2\\zeta-\\frac{1+\\kappa}{2}.\n",
+      "sha256": "e0ae400cd69bb10ae6dcbb27185f0db8122e1027bf3ca89590cf3c9a7711445b"
+    },
+    {
+      "block": 39,
+      "title": "PDE material mass and force",
+      "kind": "derived within reduction",
+      "checks": [
+        "rim_mass",
+        "internal_mass",
+        "steps_reciprocal_probe_force"
+      ],
+      "scope": "Material-only constant mass is the leading held-width kinetic approximation; the carrier remains dynamical.",
+      "line": 395,
+      "environment": "equation",
+      "latex": "\\label{eq:bodymass}\n M_{\\mathrm{body},i}=2E_{r,i}/(3c_w^2)+4E_{i,i}/(3c_\\gamma^2),\\qquad\n M_{\\mathrm{body},i}\\ddot{\\mathbf X}_i=D_i\\langle\\nabla\\phi\\rangle_i.\n",
+      "sha256": "d42a017491563870f81f56d005ca00f01a34339c4309f7a5acd8e2f7e33cfd0b"
+    },
+    {
+      "block": 40,
+      "title": "Twice-differentiated constraint",
+      "kind": "derived",
+      "checks": [
+        "steps_probe_constraint_second",
+        "steps_probe_intake_jacobian",
+        "steps_probe_intake_rhs"
+      ],
+      "scope": "Directional chain rule along the mouth path; h_xx*v^2 generalizes as v^a v^b h_ab. Zero external probe gives the two-body formula; overlap matrix supplies off-diagonal field terms.",
+      "line": 407,
+      "environment": "align",
+      "latex": "\n \\sum_j\\left[\\frac{c_s^2}{\\rho_3}\\langle f_i,f_j\\rangle\n +\\delta_{ij}\\frac{|\\mathbf h_i|^2}{M_{\\mathrm{body},i}}\\right]D_j\n ={}&-c_s^2\\langle f_i,\\nabla^2\\phi\\rangle\n -2\\mathbf v_i\\cdot\\langle\\nabla_{X_i}f_i,\\phi_t\\rangle\\nonumber\\\\\n &-v_i^av_i^b\\langle\\partial_{X_i^a}\\partial_{X_i^b}f_i,\\phi\\rangle.\n",
+      "sha256": "a7956429b8535371107fd32624c8933999eb79941daee12a30b152ab3650a45f"
+    },
+    {
+      "block": 41,
+      "title": "Fourier energy and pseudomomentum",
+      "kind": "derived + total definitions",
+      "checks": [
+        "kernel_hamiltonian_density",
+        "kernel_translation_density",
+        "steps_fourier_kinetic_pair",
+        "steps_fourier_gradient_pair",
+        "steps_fourier_momentum_pair",
+        "steps_local_energy_balance",
+        "steps_local_momentum_balance_0",
+        "steps_local_momentum_balance_1",
+        "steps_local_momentum_balance_2"
+      ],
+      "scope": "Explicit conjugate-mode integrals establish weights/signs; periodic orthogonality then sums modes. The material-only split avoids duplicate carrier inertia.",
+      "line": 435,
+      "environment": "align",
+      "latex": "\n E_\\phi&=\\frac{\\rho_3}{2V}\\sum_{\\mathbf k}w_{\\mathbf k}\n \\left(c_s^{-2}|\\dot{\\widetilde\\phi}_{\\mathbf k}|^2+k^2|\\widetilde\\phi_{\\mathbf k}|^2\\right),\\label{eq:efield}\\\\\n \\mathbf P_\\phi&=\\frac{\\rho_3}{c_s^2V}\\sum_{\\mathbf k}w_{\\mathbf k}\\mathbf k\\,\n \\operatorname{Im}(\\dot{\\widetilde\\phi}_{\\mathbf k}^{*}\\widetilde\\phi_{\\mathbf k}),\\label{eq:pfield}\\\\\n E_{\\rm total}&=\\sum_i\\tfrac12M_{\\mathrm{body},i}|\\dot{\\mathbf X}_i|^2+E_\\phi+\\sum_i(E_{r,i}+E_{i,i}),\\\\\n \\mathbf P_{\\rm total}&=\\sum_iM_{\\mathrm{body},i}\\dot{\\mathbf X}_i+\\mathbf P_\\phi.\\label{eq:ptotal}\n",
+      "sha256": "098527e1c5c90844fd022e8dea0140ece5b1149141a4909ad9a96dcd36fc32f0"
+    },
+    {
+      "block": 42,
+      "title": "Frozen-field comparator",
+      "kind": "diagnostic definition + derived kernel",
+      "checks": [
+        "steps_frozen_fourier_gradient",
+        "steps_gaussian_fourier",
+        "outgoing_zero_frequency_mass"
+      ],
+      "scope": "Observed positions and intake are inputs; this is a consistency comparator, not an evolved open-domain solution.",
+      "line": 459,
+      "environment": "align",
+      "latex": "\n \\mathbf g^{(0)}_{ij}(\\mathbf X_i(t))&=\n \\frac1V\\operatorname{Re}\\sum_{\\mathbf k\\ne0}\\frac{i\\mathbf k}{k^2}\n e^{-(\\sigma_i^2+\\sigma_j^2)k^2/2}\n e^{i\\mathbf k\\cdot[\\mathbf X_i(t)-\\mathbf X_j(0)]},\\\\\n \\mathbf F_{i,\\mathrm{frozen}}&=D_i(t)q_j^{(0)}\\mathbf g^{(0)}_{ij},\\\\\n M_{i,\\mathrm{cmp}}(t)&=M_{\\mathrm{body},i}+\\frac{D_i(t)^2}{12\\pi\\rho_3R_i c_s^2}.\\label{eq:cmp}\n",
+      "sha256": "35a462229025e450864b4a9d360e30443d0d38a8c0c737f464835c3d198964be"
+    },
+    {
+      "block": 43,
+      "title": "Geometry ratio H",
+      "kind": "saved-data diagnostic",
+      "checks": [],
+      "scope": "Defined ratio of observed current/frozen distances; static_collapse.py and its literal output provide all values.",
+      "line": 518,
+      "environment": "equation",
+      "latex": "\n H_i=\\frac{(d_{\\rm curr}/d_{\\mathrm{frozen},i})_{40}^{\\,2}}\n           {(d_{\\rm curr}/d_{\\mathrm{frozen},i})_{80}^{\\,2}},\n \\qquad H_1=0.9947,\\quad H_2=0.9792.\n",
+      "sha256": "4a31932d26f7e32a26e44ac609e2726311664f3563d5796147844abb10bbc795"
+    },
+    {
+      "block": 44,
+      "title": "Periodic gradient term",
+      "kind": "derived asymptotic term",
+      "checks": [
+        "periodic_background_gauss",
+        "periodic_gradient_factor"
+      ],
+      "scope": "Uniform return gives cubic term; harmonic cubic-symmetric image expansion supplies the stated higher-order remainder, not its coefficient.",
+      "line": 529,
+      "environment": "equation",
+      "latex": "\\label{eq:periodic-gradient}\n \\frac{g_{\\rm per}}{g_{\\rm open}}=1-\\frac{4\\pi d^3}{3L^3}\n +O(d^5/L^5).\n",
+      "sha256": "fe4f03c4b28d16f78cba6f5be7be9a83f95790b8e3acc1567557777f0bd21bbb"
+    },
+    {
+      "block": 45,
+      "title": "Single-mouth probe equations",
+      "kind": "derived",
+      "checks": [
+        "steps_multiplier_constraint",
+        "steps_probe_constraint_first",
+        "steps_reciprocal_probe_force"
+      ],
+      "scope": "Probe enters constraint and force consistently; time-dependent work checked separately.",
+      "line": 546,
+      "environment": "align",
+      "latex": "\n \\langle\\phi\\rangle-U_bX_x&=\\Dphi,\\\\\n \\langle\\phi_t\\rangle+\\langle\\nabla\\phi\\rangle\\cdot\\mathbf v-\\dot U_bX_x-U_bv_x&=0,\\\\\n M_{\\rm body}\\dot v_x&=D(\\langle\\partial_x\\phi\\rangle-U_b).\n",
+      "sha256": "e6ebfb50413900d6b87b90b0f8c4d2d3eb3335e5df266b551716c8de21885459"
+    },
+    {
+      "block": 46,
+      "title": "Dawson reactive mass and damping",
+      "kind": "derived",
+      "checks": [
+        "impedance_imaginary_axis_integral",
+        "impedance_dawson_real",
+        "impedance_damping_residue"
+      ],
+      "scope": "Convergent imaginary-axis integral and specified outgoing analytic continuation; linear translation and frozen internal/rim response.",
+      "line": 554,
+      "environment": "equation",
+      "latex": "\\label{eq:dawson}\n \\operatorname{Re}M_f=M_f(0)[1-2zD_+(z)],\\quad\n \\gamma=\\frac{D^2\\omega^2}{12\\pi\\rho_3c_s^3}e^{-z^2},\n \\qquad z=\\sigma\\omega/c_s,\n",
+      "sha256": "6c7fc693367b374bd5d3eae0e8b6b7f6169644d3aa3ecb783606eb1760c832ec"
+    },
+    {
+      "block": 47,
+      "title": "Local return potential and force",
+      "kind": "derived",
+      "checks": [
+        "probe_background_potential_coefficient",
+        "probe_background_poisson",
+        "probe_background_force"
+      ],
+      "scope": "Local isotropic quadratic term; leading probe amplitude approximates D(t)D(0) by D(t)^2.",
+      "line": 560,
+      "environment": "equation",
+      "latex": "\\label{eq:probe-background}\n \\delta\\phi_{\\rm bg}=\\frac{q}{6L^3}(x^2+y^2+z^2),\\qquad\n -\\nabla^2\\delta\\phi_{\\rm bg}=-\\frac{q}{L^3},\\qquad\n F_{\\rm bg}=\\frac{D^2 X_x}{3\\rho_3L^3}.\n",
+      "sha256": "797a9a99c169e0b952bb290e90ee9e501c8697aa1f886fddc0852322befb8669"
+    },
+    {
+      "block": 48,
+      "title": "Plateau mass accounting",
+      "kind": "derived + estimator definition",
+      "checks": [
+        "probe_background_mass_shift"
+      ],
+      "scope": "Applied to saved trajectories, not a removal of the periodic term from evolution.",
+      "line": 566,
+      "environment": "equation",
+      "latex": "\\label{eq:probe-background-mass}\n \\begin{aligned}\n \\frac{\\delta M_{f,\\rm raw}}{M_{f,\\rm open}}\n &=-\\frac{F_{\\rm bg}}{M_{f,\\rm open}\\dot v_x}\n =-\\frac{4\\pi R c_s^2}{L^3}\\frac{X_x}{\\dot v_x},\\\\\n M_{f,\\rm accounted}&=\\frac{F_{\\rm ext}+F_{\\rm bg}}{\\dot v_x}-M_{\\rm body}.\n \\end{aligned}\n",
+      "sha256": "3a28b4e5d0850390370c896f9c6b8500126d1c87306a992547cc83148014e94c"
+    },
+    {
+      "block": 49,
+      "title": "Intake regression",
+      "kind": "statistical definition",
+      "checks": [
+        "intake_fixed_beta2"
+      ],
+      "scope": "OLS with free intercept is an estimator; numerical slope, fit windows and residuals are in single_mouth_summary.py/output.",
+      "line": 577,
+      "environment": "equation",
+      "latex": "\n \\frac{D(t)}{D(0)}-1-\\frac{U_b(t)X_x(t)}{\\Dphi}\n =b_0+b_2\\frac{v_x^2}{c_s^2}\n",
+      "sha256": "a355c990bf2000e0fda9d6829cc2f889c2a9674b8dcdde2fd79e700056424f27"
+    },
+    {
+      "block": 50,
+      "title": "Harmonic background normalization",
+      "kind": "derived",
+      "checks": [
+        "probe_background_harmonic_shift",
+        "probe_background_relative_reactive_mass"
+      ],
+      "scope": "a=-omega^2 X; nonzero reactive mass; leading local background only.",
+      "line": 586,
+      "environment": "equation",
+      "latex": "\\label{eq:harmonic-accounting}\n e_{\\rm bg}(\\omega)=\\frac{4\\pi R c_s^2}{\\omega^2L^3}\n \\frac{M_f(0)}{\\operatorname{Re}M_f(\\omega)}.\n",
+      "sha256": "17e02592a43d46d4b402b2c4e45453a0c1730a726f956cc5cc0183d140c794b4"
+    },
+    {
+      "block": 51,
+      "title": "Pulsar power ratio",
+      "kind": "conditional derived",
+      "checks": [
+        "orbit_instantaneous_monopole",
+        "orbit_radial_speed",
+        "orbit_anomaly_unit_circle",
+        "orbit_anomaly_jacobian",
+        "orbit_anomaly_integrand",
+        "orbit_monopole_integral",
+        "orbit_time_average_measure",
+        "orbit_quadrupole_third_derivative",
+        "orbit_quadrupole_instantaneous",
+        "orbit_peters_mathews_average",
+        "orbit_mass_scale_cancellation",
+        "orbit_rational_power_ratio",
+        "orbit_period_decay_power_ratio"
+      ],
+      "scope": "Bound Kepler orbit; GR quadrupole flux law is an external premise for the additive-completion illustration, not a prediction of this scalar action. The orbital tensor, derivatives and averages are computed.",
+      "line": 652,
+      "environment": "equation",
+      "latex": "\\label{eq:pulsar}\n \\frac{\\langle P_{\\rm mono}\\rangle}{\\langle P_{\\rm GR}\\rangle}\n =\\frac{15}{8}A^2\\frac{e^2(4+e^2)}{96+292e^2+37e^4}.\n",
+      "sha256": "1e760cfd92915c08d8e59d6243ff9b9beacf793bd5ef236310f9875ef2b593b2"
+    },
+    {
+      "block": 52,
+      "title": "Exact finite-speed sector kernels",
+      "kind": "derived from stated sector actions",
+      "checks": [
+        "kernel_carrier_radial_reduction",
+        "kernel_rim_geometric_integrand_squared",
+        "carrier_mass",
+        "rim_mass",
+        "carrier_shape",
+        "rim_shape",
+        "contracted_carrier_primitive",
+        "contracted_carrier",
+        "contracted_rim",
+        "contracted_internal"
+      ],
+      "scope": "Gaussian radial Fourier integral and transformed tangent/normal velocity yield kernels before expansion. Positive branches/subsonic domain stated.",
+      "line": 676,
+      "environment": "align",
+      "latex": "\n j(u,s)&=\\int_0^1\\frac{\\dd\\mu}{(1-u^2\\mu^2/c_s^2)\\sqrt{1+(s^2-1)\\mu^2}},\\quad L_f=-E_f/j,\\\\\n L_r&=-E_r\\int_0^1\\sqrt{s^2\\mu^2+(1-u^2/c_w^2)(1-\\mu^2)}\\,\\dd\\mu.\n",
+      "sha256": "22c39cf0cde7de2cc0eda4ebb21bdedc68b8b6227795fba5148f844b34cac06d"
+    },
+    {
+      "block": 53,
+      "title": "Outgoing translational response",
+      "kind": "derived",
+      "checks": [
+        "steps_translational_response_kernel",
+        "steps_translational_response_angular",
+        "outgoing_zero_frequency_mass",
+        "steps_impedance_sign"
+      ],
+      "scope": "Displaced source plus sampling of initial field; isotropic angular integral; linear response and outgoing Green prescription.",
+      "line": 688,
+      "environment": "equation",
+      "latex": "\n M_f(\\omega)=\\frac{\\rho_3q^2}{6\\pi^2c_s^2}\n \\int_0^\\infty\\frac{k^2e^{-\\sigma^2k^2}}{k^2-(\\omega+i0)^2/c_s^2}\\,\\dd k,\n \\qquad M_f(0)=\\frac{2E_f}{3c_s^2}.\n",
+      "sha256": "13bcf3a0828cf2bbcb84d81e617af54413cfaabe42e31fc82d1d538647e320cd"
+    },
+    {
+      "block": 54,
+      "title": "Translation resistance",
+      "kind": "derived",
+      "checks": [
+        "impedance_damping_residue",
+        "steps_impedance_sign"
+      ],
+      "scope": "Outgoing pole imaginary part, e^(-i*omega*t) convention.",
+      "line": 694,
+      "environment": "equation",
+      "latex": "\n \\gamma_{\\mathrm{translation}}=\n \\frac{\\rho_3q^2\\omega^2}{12\\pi c_s^3}e^{-\\sigma^2\\omega^2/c_s^2}.\n",
+      "sha256": "a48f80b77c26e47185029535634db9d68ff3b4df611f72f2154ae80a23311976"
+    }
+  ],
+  "inline_groups": [
+    {
+      "title": "Rigid-sphere added mass",
+      "checks": [
+        "steps_rigid_boundary",
+        "steps_rigid_added_mass"
+      ],
+      "scope": "Exterior potential boundary condition and volume kinetic-energy integral."
+    },
+    {
+      "title": "Radius stability, shape stresses and speed deviations",
+      "checks": [
+        "radial_hessian",
+        "carrier_shape",
+        "rim_shape",
+        "internal_shape",
+        "virial_shape_sum",
+        "unequal_speed_z1/2_cs1/2",
+        "unequal_speed_z1/2_cs2",
+        "unequal_speed_z0_cs1/2",
+        "unequal_speed_z0_cs2"
+      ],
+      "scope": "Radial Hessian only; full shape stability remains open."
+    },
+    {
+      "title": "Dirichlet ground mode and HF quotient",
+      "checks": [
+        "ball_eigen_equation",
+        "ball_boundary",
+        "ball_origin",
+        "ball_gradient_ibp",
+        "ball_origin_flux",
+        "ball_boundary_flux",
+        "ball_rayleigh",
+        "isotropic_gradient_fraction",
+        "internal_mass_arbitrary_lambda",
+        "internal_lambda_second_coefficient"
+      ],
+      "scope": "Explicit 3D volume integrals; spectral HF theorem and ground-state ordering are analytic premises."
+    },
+    {
+      "title": "Mean-field 6/5 and sphere capacity",
+      "checks": [
+        "steps_uniform_ball_mean_potential",
+        "steps_enclosing_sphere_capacity"
+      ],
+      "scope": "Sphere capacity evaluated; monotonicity for compact supports is a variational premise, not a CAS theorem. The extension to Gaussian/strong shielding is qualified in prose."
+    },
+    {
+      "title": "Slow-sector compactness limits",
+      "checks": [
+        "compactness_slow_carrier",
+        "compactness_slow_internal"
+      ],
+      "scope": "Other speeds held finite; SI substitutions are deterministic arithmetic only."
+    },
+    {
+      "title": "Exact no-rim equilibria",
+      "checks": [
+        "no_rim_stationarity1",
+        "no_rim_intake1",
+        "no_rim_stationarity2",
+        "no_rim_intake2"
+      ],
+      "scope": "Zero-rim physical branch with positive widths and nonsingular capacity."
+    },
+    {
+      "title": "Contracted/relaxed speed intake",
+      "checks": [
+        "intake_contracted_exact",
+        "intake_contracted_radius_independent",
+        "intake_kappa_contracted",
+        "intake_relaxed_radius_beta2",
+        "intake_relaxed_beta2",
+        "intake_kappa_relaxed"
+      ],
+      "scope": "Distinct preparations; no equality of the ODE and PDE reductions asserted."
+    },
+    {
+      "title": "Joint tracking cancellation and composition derivative",
+      "checks": [
+        "intake_tracking_joint_eta",
+        "intake_tracking_joint_monopole",
+        "intake_internal_energy_composition"
+      ],
+      "scope": "kappa=+1 is a hypothetical changed coupling, absent from the present action."
+    },
+    {
+      "title": "ODE implicit derivative and conserved energy",
+      "checks": [
+        "steps_implicit_radial_response_0",
+        "steps_implicit_radial_response_1",
+        "envelope_through_x4",
+        "steps_ode_energy_balance"
+      ],
+      "scope": "Nonsingular radial Hessian and declared damping accumulator."
+    },
+    {
+      "title": "Verlet stability and RATTLE derivative",
+      "checks": [
+        "steps_verlet_characteristic",
+        "steps_verlet_discriminant",
+        "steps_rattle_position_jacobian"
+      ],
+      "scope": "Linear free-wave stability polynomial; nonlinear solver convergence is measured, not proved."
+    },
+    {
+      "title": "Collinear Lienard-Wiechert expansion",
+      "checks": [
+        "lw_retarded_ratio_plus",
+        "lw_uniform_velocity_plus",
+        "lw_velocity_quadratic_plus",
+        "lw_separation_inverse_plus",
+        "lw_current_linear_plus",
+        "lw_current_quadratic_plus",
+        "lw_retarded_ratio_minus",
+        "lw_uniform_velocity_minus",
+        "lw_velocity_quadratic_minus",
+        "lw_separation_inverse_minus",
+        "lw_current_linear_minus",
+        "lw_current_quadratic_minus"
+      ],
+      "scope": "Both observer sides; constant intake and locally quadratic source history, current-separation acceleration parameter."
+    },
+    {
+      "title": "Static rank-one periodic asymptote",
+      "checks": [
+        "static_rank_one_coefficient",
+        "static_distant_coefficient"
+      ],
+      "scope": "Madelung constant and rank-one periodic Green shift are supplied continuum asymptotic input. Finite truncated sums are separate numerical evidence."
+    },
+    {
+      "title": "Single-mouth external work",
+      "checks": [
+        "steps_probe_total_work"
+      ],
+      "scope": "D*dU/dt*X follows from first differentiated constraint and field/material work."
+    },
+    {
+      "title": "Subsonic shell, return kernels and divergent quasistatic radial tail",
+      "checks": [
+        "steps_subsonic_denominator",
+        "steps_screened_gradient",
+        "steps_harmonic_gradient",
+        "steps_radial_tail_divergence"
+      ],
+      "scope": "Imposed Helmholtz/static return is separate from uniform return; boundary/outgoing conditions are explicit."
+    }
+  ],
+  "baseline_cas": [
+    {
+      "claim": "Hard-sphere O(d^-2) source-binding residual, different preparation",
+      "source": "evidence/software/stage1_solver/tools/rim_pair_binding_0pn.py",
+      "function": "symbolic, unequal_expansion",
+      "result": "evidence/research/pde_ledger_v3/_measurements/rim_pair_binding_0pn.json",
+      "scope": "Previously executed frozen SymPy calculation; no replay and no transfer of its higher-order result to the Gaussian model."
+    }
+  ],
+  "external_premises": [
+    "Integrations by parts and Fourier orthogonality under the stated regularity/boundary conditions.",
+    "Hellmann-Feynman theorem for a simple differentiable eigenmode; ground-state ordering on the Dirichlet ball.",
+    "Green-function uniqueness, outgoing analytic continuation and regulated convolution boundary choice.",
+    "Capacity monotonicity for nonoverlapping compact-support conductors; no literal compact-support inequality claimed for Gaussians.",
+    "GR quadrupole flux law G*sum(Ithird_ab^2)/(5*c^5) for the explicitly hypothetical tensor completion.",
+    "The simple-cubic periodic Green shift and its Madelung constant, with finite-sum numerical reproduction kept separate."
+  ],
+  "numerical_and_definition_scope": "Tables, fits, raw trajectories, tolerances, empirical convergence, SI substitutions and literature estimates are not symbolic derivations. They are traced by NUMBER_PROVENANCE.json, SOURCE_MANIFEST.json, verification.json and the deterministic reduction scripts. Scripts do not certify microscopic applicability, full PN radiation, extrapolation error bounds, or formal review."
+}

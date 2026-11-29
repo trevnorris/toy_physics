@@ -124,6 +124,36 @@ out['cluster_illustration']=cluster
 print(json.dumps({'cluster_raw':cluster},indent=2))
 
 
+# Published eccentricities rounded as declared; deterministic weak-field illustration.
+# All fitting/strong-field assumptions are external to this arithmetic.
+from fractions import Fraction
+pulsars=[]
+for name,estr,source in [('PSR B1913+16','0.61713','https://doi.org/10.3847/0004-637X/829/1/55'),
+                         ('PSR J0737-3039A/B','0.08778','https://doi.org/10.1103/PhysRevX.11.041050')]:
+ e=Fraction(estr);base=Fraction(15,8)*e*e*(4+e*e)/(96+292*e*e+37*e**4)
+ cases=[]
+ for a2 in (1,4):
+  ratio=base*a2
+  row={'coefficient_squared':a2,'zeta':0 if a2==1 else .5,'kappa':-1,
+       'power_ratio_exact':str(ratio),'power_ratio':float(ratio),'power_percent':float(100*ratio)}
+  if name=='PSR B1913+16':
+   obs=Fraction('0.9983');sig=Fraction('0.0016');budget=obs+2*sig-1
+   row.update(observed_ratio=float(obs),quoted_sigma=float(sig),
+    additive_fixed_GR_sigma_residual=float((1+ratio-obs)/sig),
+    positive_excess_budget_two_sigma=float(budget),
+    qdot_suppression_for_two_sigma_budget=math.sqrt(float(ratio/budget)))
+  else:
+   scale=Fraction('0.00013')
+   row.update(quoted_95_percent_precision=float(scale),power_over_quoted_precision=float(ratio/scale),
+    qdot_suppression_for_quoted_precision=math.sqrt(float(ratio/scale)))
+  cases.append(row)
+ pulsars.append({'name':name,'eccentricity_decimal':estr,'eccentricity_exact':str(e),'source':source,'cases':cases})
+out['pulsar_illustration']={'scope':'Retained weak-field total-intake monopole, additive GR quadrupole and unchanged Kepler energy/masses. Not a timing likelihood or calibrated strong-field prediction. The power budget uses the published central value plus two quoted sigma for B1913, and the quoted 95-percent precision scale (not a new one-sided fit) for J0737.',
+ 'ratio_formula':'(15/8)*A_squared*e^2*(4+e^2)/(96+292*e^2+37*e^4)',
+ 'quadrupole_source':'https://doi.org/10.1103/PhysRev.131.435','benchmarks':pulsars,
+ 'suppression_relation':'Power scales as Qdot^2: amplitude reduction required for a specified positive excess budget is sqrt(power_ratio/budget).',
+ 'strong_field_caveat':'Uniform-ball static shielding ~0.31 at compactness 0.17 and zeta=1/2 is an illustrative diagnostic, not a stellar charge or radiation calculation.'}
+
 print(json.dumps(out,indent=2),flush=True)
 if charges.min()<=0:raise ArithmeticError('Positive-intake cluster assumption failed')
 (P/'calculations/static_collapse.json').write_text(json.dumps(out,indent=2)+'\n')

@@ -13,6 +13,11 @@ def jsondocs(text):
  return out
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def retains(old,new):
+ """Allow added diagnostic fields while preserving every earlier value."""
+ if isinstance(old,dict):return isinstance(new,dict) and all(k in new and retains(v,new[k]) for k,v in old.items())
+ if isinstance(old,list):return isinstance(new,list) and len(old)==len(new) and all(retains(a,b) for a,b in zip(old,new))
+ return old==new
 def main():
  manifest=json.loads((P/'SOURCE_MANIFEST.json').read_text())
  for r in manifest['files']:
@@ -43,7 +48,7 @@ def main():
  wlsummary=json.loads(wlout.split('SUMMARY_JSON ',1)[1])
  wlchecks=re.findall(r'^([^|\n]+) \| computed .* \| comparison .* \| residual InputForm\[0\]$',wlout,re.M)
  checked_names=[r['name'] for r in pychecks]
- if checked_names!=wlchecks or len(checked_names)!=111 or len(set(checked_names))!=111:raise RuntimeError('CAS check inventories differ or are incomplete')
+ if checked_names!=wlchecks or len(checked_names)!=201 or len(set(checked_names))!=201:raise RuntimeError('CAS check inventories differ or are incomplete')
  for summary in (pysummary,wlsummary):
   if summary['check_names']!=checked_names or summary['equalities_checked']!=len(checked_names) or summary['new_trajectories']!=0:raise RuntimeError('CAS output summary mismatch')
  for r in algebra.values():
@@ -74,6 +79,7 @@ def main():
  if [r['case'] for r in plateaus]!=['primary-0','box-0','grid-0']:raise RuntimeError('Incomplete background diagnostics')
  for r in plateaus:
   if r['window']!=[40,75] or not r['background_accounted']['rows']:raise RuntimeError('Background window changed or empty')
+  if not r['speed_intake']['rows'] or 'intercept' not in r['speed_intake']:raise RuntimeError('Incomplete intake diagnostic')
  for inp in probe['inputs']:
   if sha(P/inp['path'])!=inp['sha256']:raise RuntimeError('Probe trajectory changed')
  drivers=[r for r in ver['runs'] if r['target'].startswith('single-mouth-probe:')]
@@ -93,9 +99,16 @@ def main():
    raw=json.loads((P/'calculations/single_mouth_runs'/(r[key]+'.json')).read_text())
    expected=.1 if key=='coarse_case' else .05
    if (raw['config']['L'],raw['config']['N'],raw['config']['dt'])!=(128,255,expected):raise RuntimeError('Refinement preparation mismatch')
+  for key in ['harmonic_background_relative_shift','background_accounted_richardson_residual','background_scope']:
+   if key not in r['reactive_mass']:raise RuntimeError('Incomplete harmonic background accounting')
  # Every earlier trajectory and every earlier reported response is preserved.
  oldprobe=json.loads((P/'calculations/history/pre_refinement/single_mouth_probe.json').read_text())
- if oldprobe['results']!=probe['results'][:10]:raise RuntimeError('Prior response changed')
+ if not retains(oldprobe['results'],probe['results'][:10]):raise RuntimeError('Prior response changed')
+ oldprobe=json.loads((P/'calculations/history/pre_intake/single_mouth_probe.json').read_text())
+ for key in ['results','refinement','inputs']:
+  if not retains(oldprobe[key],probe[key]):raise RuntimeError('Pre-intake response or trajectory inventory changed')
+ for key in ['intake_fixed_beta2','intake_contracted_exact','intake_relaxed_radius_beta2','intake_eccentric_monopole_derivative','intake_general_bound_mass_ratio','intake_held_binding_source_weight','probe_background_relative_reactive_mass']:
+  if key not in checked_names:raise RuntimeError('Missing intake equality '+key)
  # The user-authorized handoff is separate from the immutable snapshot.
  handoff=json.loads((P/'calculations/static_box_provenance.json').read_text())
  original=handoff['original_source'];adapt=handoff['adaptation']
@@ -114,6 +127,34 @@ def main():
  if len(pairs)!=6 or any(a!=b for a,b in pairs):raise RuntimeError('Static printed force-ratio mismatch')
  if len(re.findall(r'^  d=',stdout,re.M))!=12:raise RuntimeError('Missing static extension rows')
  tex=(P/'manuscript.tex').read_text();bib=(P/'references.bib').read_text()
+ # Pin every displayed derivation and require actual executed identities.
+ coverage=json.loads((P/'calculations/DERIVATION_MAP.json').read_text())
+ blocks=list(re.finditer(r'\\begin\{(equation\*?|align\*?)\}(.*?)\\end\{\1\}',tex,re.S))
+ if len(blocks)!=len(coverage['display_blocks']):raise RuntimeError('Unmapped equation environment')
+ for i,(m,row) in enumerate(zip(blocks,coverage['display_blocks']),1):
+  if row['block']!=i or row['sha256']!=hashlib.sha256(m.group(0).encode()).hexdigest() or row['latex']!=m.group(2):raise RuntimeError('Derivation map stale')
+  if row['kind'].startswith(('derived','conditional')) and not row['checks']:raise RuntimeError('Derived equation lacks CAS trace')
+ for row in coverage['display_blocks']+coverage['inline_groups']:
+  if any(name not in checked_names for name in row['checks']):raise RuntimeError('Unexecuted mapped equality')
+ for row in coverage['baseline_cas']:
+  if not (P/row['source']).is_file() or not (P/row['result']).is_file():raise RuntimeError('Missing historical CAS trace')
+ for target,suffix in [('algebra-sympy','py'),('algebra-wolfram','wl')]:
+  aux='calculations/derivation_steps.'+suffix
+  if not any(x['path']==aux and x['sha256']==sha(P/aux) for x in algebra[target]['inputs']):raise RuntimeError('Auxiliary CAS source unpinned')
+ # Compare benchmark exact rational strings to actual SymPy output, not a
+ # duplicated implementation of the orbital formula. WL inventory also matches.
+ pyreports={r['name']:r for r in pyrows if 'name' in r}
+ for tag,benchmark in zip(['B1913','J0737'],cdata['pulsar_illustration']['benchmarks']):
+  for case in benchmark['cases']:
+   name='orbit_benchmark_'+tag+'_'+str(case['coefficient_squared'])
+   if pyreports[name]['ratio_exact']!=case['power_ratio_exact']:raise RuntimeError('Benchmark differs from CAS')
+ if 'intake_kinetic_root_fixed' in checked_names or r'\zeta=1/12' in tex:raise RuntimeError('Mixed-assignment root retained')
+
+ counts=json.loads((P/'calculations/editorial_counts.json').read_text())
+ abstract=tex.split(r'\begin{abstract}',1)[1].split(r'\end{abstract}',1)[0]
+ abstract_words=len(re.sub(r'\$[^$]*\$','FORMULA',abstract).split())
+ not_words=len(re.findall(r'\bnot\b',tex,re.I))
+ if (abstract_words,not_words)!=(counts['abstract_words'],counts['current_not_words']):raise RuntimeError('Editorial counts stale')
  for name,s in [('manuscript',tex),('bibliography',bib)]:
   if any(ord(c)<32 and c not in '\n\t' for c in s):raise RuntimeError('Control character in '+name)
  keys=set(re.findall(r'@\w+\{([^,]+)',bib));cited={k for group in re.findall(r'\\cite\{([^}]+)\}',tex) for k in group.split(',')}
@@ -146,6 +187,7 @@ def main():
   if re.search(r'(^!|Warning(?::|--)|Overfull \\[hv]box)',log,re.M):raise RuntimeError('Typesetting diagnostic in '+name)
  info=subprocess.check_output(['pdfinfo',str(P/'manuscript.pdf')],text=True)
  pages=int(re.search(r'^Pages:\s+(\d+)',info,re.M).group(1))
+ if pages>27:raise RuntimeError('User page limit exceeded')
  text=subprocess.check_output(['pdftotext',str(P/'manuscript.pdf'),'-'],text=True)
  if '??' in text:raise RuntimeError('Unresolved PDF references')
  for token in ['constitutive','observed','periodic']:
@@ -157,7 +199,7 @@ def main():
   for node in ast.walk(tree):
    modules=([node.module] if isinstance(node,ast.ImportFrom) and node.module else [n.name for n in node.names] if isinstance(node,ast.Import) else [])
    imports.update(m.split('.')[0] for m in modules)
- outputs=['manuscript.tex','manuscript.pdf','references.bib','README.md','CLAIM_EVIDENCE.md','LITERATURE.md','AUTHOR_DECISIONS.md','REPRODUCIBILITY.md','requirements.txt','reproduce.py','render_figures.py','build.sh','snapshot_baseline.py','validate_package.py','NUMBER_PROVENANCE.json','SOURCE_MANIFEST.json','figures/provenance.json','calculations/verification.json','calculations/static_box_bias.py','calculations/static_box_provenance.json','calculations/derive_sympy.py','calculations/derive.wl','calculations/COVERAGE.md','calculations/static_collapse.py','calculations/static_collapse.json','calculations/single_mouth_probe.py','calculations/single_mouth_summary.py','calculations/single_mouth_probe.json']
- result={'baseline_commit':manifest['baseline_commit'],'snapshot_files_verified':len(manifest['files']),'active_baseline_pins_verified_by_snapshot':len(manifest['active_pin_checks']),'vector_figures':len(prov['figures']),'float_labels_referenced':labels,'bibliography_entries':len(keys),'number_mapping_records':len(nums),'rounded_displays_present':displayed,'approximate_static_estimates_traced':estimates,'static_box_cross_checks':len(pairs),'static_extension_rows':12,'static_historical_stdout_identical':True,'rounding_scope':'Half-last-place decimal serialization checks; not independent physical validation','python_source_count':len(sources),'python_import_inventory':sorted(imports),'new_algebra_checks':len(checked_names),'algebra_check_names':checked_names,'algebra_engines':['SymPy','Mathematica'],'pdf_pages':pages,'warnings':False,'new_evolution_runs':13,'evolution_count_scope':'Ten retained Option B runs plus only three new half-step controls in this revision','current_revision_evolution_runs':3,'formal_review_rounds':0,'commits_created':0,'review_status':'Formal two-leg review pending','artifacts_sha256':{n:sha(P/n) for n in outputs}}
+ outputs=['calculations/DERIVATION_MAP.json','calculations/DERIVATION_MAP.md','calculations/derivation_steps.py','calculations/derivation_steps.wl','manuscript.tex','manuscript.pdf','references.bib','README.md','CLAIM_EVIDENCE.md','LITERATURE.md','AUTHOR_DECISIONS.md','REPRODUCIBILITY.md','requirements.txt','reproduce.py','render_figures.py','build.sh','snapshot_baseline.py','validate_package.py','NUMBER_PROVENANCE.json','SOURCE_MANIFEST.json','figures/provenance.json','calculations/verification.json','calculations/static_box_bias.py','calculations/static_box_provenance.json','calculations/derive_sympy.py','calculations/derive.wl','calculations/COVERAGE.md','calculations/static_collapse.py','calculations/static_collapse.json','calculations/single_mouth_probe.py','calculations/single_mouth_summary.py','calculations/single_mouth_probe.json']
+ result={'baseline_commit':manifest['baseline_commit'],'snapshot_files_verified':len(manifest['files']),'active_baseline_pins_verified_by_snapshot':len(manifest['active_pin_checks']),'vector_figures':len(prov['figures']),'float_labels_referenced':labels,'bibliography_entries':len(keys),'number_mapping_records':len(nums),'rounded_displays_present':displayed,'approximate_static_estimates_traced':estimates,'static_box_cross_checks':len(pairs),'static_extension_rows':12,'static_historical_stdout_identical':True,'rounding_scope':'Half-last-place decimal serialization checks; not independent physical validation','python_source_count':len(sources),'python_import_inventory':sorted(imports),'mapped_display_blocks':len(blocks),'mapped_inline_groups':len(coverage['inline_groups']),'new_algebra_checks':len(checked_names),'algebra_check_names':checked_names,'algebra_engines':['SymPy','Mathematica'],'pdf_pages':pages,'warnings':False,'new_evolution_runs':13,'evolution_count_scope':'All thirteen Option B raw trajectories retained unchanged; zero evolutions in the pulsar/derivation revision','current_revision_evolution_runs':0,'formal_review_rounds':0,'commits_created':0,'review_status':'Formal two-leg review pending','artifacts_sha256':{n:sha(P/n) for n in outputs}}
  (P/'VALIDATION.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:v for k,v in result.items() if k not in ('artifacts_sha256','python_import_inventory')}))
 if __name__=='__main__':main()

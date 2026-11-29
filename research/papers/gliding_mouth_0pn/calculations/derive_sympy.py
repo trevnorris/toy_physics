@@ -319,8 +319,69 @@ bgshift=s.factor(-bgforce/(bgmass*bgacc))
 emit('probe_background_mass_shift',bgshift,-4*s.pi*bgR*bgcs**2*bgx/(bgL**3*bgacc))
 # Harmonic acceleration has the opposite sign to displacement.
 emit('probe_background_harmonic_shift',bgshift.subs(bgacc,-bgom**2*bgx),4*s.pi*bgR*bgcs**2/(bgom**2*bgL**3))
+# Speed-dependent intake from exact kernels. Radius is live until equilibrium.
+kvbeta,kvR0=s.symbols('kvbeta kvR0',positive=True)
+kvr=s.symbols('kv_radius_coefficient',real=True)
+kvj=s.Integral(gf.subs({h:1,cs:c,u:kvbeta*c}),(mu,0,1))
+kvfixed=s.diff(1/kvj,kvbeta,2).subs(kvbeta,0).doit()/2
+emit('intake_fixed_beta2',kvfixed,-s.Rational(1,3))
+emit('intake_kappa_fixed',2*kvfixed,-s.Rational(2,3))
+emit('intake_contracted_exact',1/jc,h)
+kvcontractB=s.solve(s.diff(-E*h,R),B)[0]
+emit('intake_contracted_radius_independent',kvcontractB,Beq)
+kvcontract=s.diff(s.sqrt(1-kvbeta**2),kvbeta,2).subs(kvbeta,0)
+emit('intake_kappa_contracted',kvcontract,-1)
+kvMfree=M.subs({Ef:a*R,Er:z*a*R,Ei:B/R}).subs({cs:c,cw:c,cg:c})
+kvL=-E+kvMfree*c**2*kvbeta**2/2
+kvR=kvR0*(1+kvr*kvbeta**2)
+kvstat=s.diff(kvL,R).subs({B:a*(1+z)*kvR0**2,R:kvR})
+kvsol=s.solve(s.diff(kvstat,kvbeta,2).subs(kvbeta,0),kvr)[0]
+emit('intake_relaxed_radius_beta2',kvsol,-s.Rational(1,6))
+kvqrel=(kvR/kvR0)/kvj
+kvrel=s.diff(kvqrel,kvbeta,2).subs(kvbeta,0).doit().subs(kvr,kvsol)/2
+emit('intake_relaxed_beta2',kvrel,-s.Rational(1,2))
+emit('intake_kappa_relaxed',2*kvrel,-1)
+# Common q0/M weights turn the sum of moving-source changes into kappa K/Mc2.
+kvM1,kvM2,kvv1,kvv2,kveta=s.symbols('kvM1 kvM2 kvv1 kvv2 kveta',positive=True)
+kappa,kveps,kvU,kvEb,kvOrb=s.symbols('kappa kveps kvU kvEb kvOrb',real=True)
+kvMc2=s.symbols('kvMc2',positive=True)
+kvsource=kappa*(kvM1*kvv1**2+kvM2*kvv2**2)/(2*(kvM1+kvM2)*c**2)
+emit('intake_common_kinetic_weight',kvsource,kappa*(kvM1*kvv1**2/2+kvM2*kvv2**2/2)/((kvM1+kvM2)*c**2))
+kvqorb=(2*z*kvU+kappa*(kvOrb-kvU))/kvMc2
+kvcoef=s.diff(kvqorb,kvU)*kvMc2
+emit('intake_eccentric_monopole_derivative',kvcoef,2*z-kappa)
+emit('intake_eccentric_monopole_square',kvcoef**2,(2*z-kappa)**2)
+emit('intake_quasistatic_monopole_limit',(kvcoef**2).subs(kappa,0),4*z**2)
+emit('intake_negative_kappa_nonvanishing',((kvcoef**2)-kappa**2).subs(kappa,-kveta),4*z*(z+kveta))
+# Ebal must carry source weight kappa; inertial energy closure is a premise.
+kvMG=1+kveps*(2*z*kvU+kappa*kvEb)/kvMc2
+kvMI=1+kveps*(kvU+kvEb)/kvMc2
+kvlinear=s.diff(kvMG/kvMI-1,kveps).subs(kveps,0)
+emit('intake_general_bound_mass_ratio',kvlinear,((2*z-1)*kvU+(kappa-1)*kvEb)/kvMc2)
+emit('intake_zero_balancing_energy',kvlinear.subs(kvEb,0)*kvMc2/kvU,2*z-1)
+emit('intake_energy_tracking_balance',kvlinear.subs(kappa,1)*kvMc2/kvU,2*z-1)
+kvvirial=s.factor(kvlinear.subs(kvEb,-kvU/2)*kvMc2/kvU)
+emit('intake_kinetic_nordtvedt',kvvirial,2*z-(1+kappa)/2)
+kvheldweight=s.cancel(tay((Q/Qinf).subs({r1:p,r2:q})-1,x,1)/(ub/(masssum*c**2)))
+kvheldeta=kvheldweight-(1+2*kvfixed)/2
+emit('intake_held_kinetic_expression',kvheldeta,2*z+s.Rational(11,6))
+emit('intake_held_kinetic_positive',int(s.ask(s.Q.positive(s.factor(kvheldeta)))),1)
+emit('intake_kinetic_root_relaxed',s.solve(kvvirial.subs(kappa,-1),z)[0],0)
+emit('intake_tracking_joint_eta',kvvirial.subs({kappa:1,z:s.Rational(1,2)}),0)
+emit('intake_tracking_joint_monopole',(kvcoef**2).subs({kappa:1,z:s.Rational(1,2)}),0)
+emit('intake_internal_energy_composition',s.diff(kvlinear,kvEb), (kappa-1)/kvMc2)
+# A fully held-width mutual preparation has a different static source weight.
+kvheldq=tay((Q/Qinf).subs({r1:p,r2:q})-1,x,1)
+emit('intake_held_binding_source_weight',s.cancel(kvheldq/(ub/(masssum*c**2))),2*(1+z))
+# Normalize the harmonic background force by reactive mass at this frequency.
+kvReM=s.symbols('kvReM',positive=True)
+kvbg=(-bgforce/(kvReM*bgacc)).subs(bgacc,-bgom**2*bgx)
+emit('probe_background_relative_reactive_mass',kvbg,4*s.pi*bgR*bgcs**2*bgmass/(bgom**2*bgL**3*kvReM))
 for val in ('9.86960441298482','9.869604401089433'):
  report('ritz_error',saved=val,absolute_residual=s.N(abs(s.Float(val,30)-s.pi**2),12))
+
+from derivation_steps import run as run_derivation_steps
+run_derivation_steps(emit,report)
 
 from pathlib import Path
 boxconfig=json.loads((Path(__file__).resolve().parents[1]/'evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box384.json').read_text())

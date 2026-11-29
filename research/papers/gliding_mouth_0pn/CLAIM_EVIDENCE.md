@@ -243,14 +243,14 @@ These numbers are deterministic reductions or conditional illustrations, **not n
 - `13333.333333333332` → `1.33e4`; si_illustration/equal_radius_d_over_R_at_v_over_c_001.
 
 
-## Option B: direct post-baseline probe and cluster extensions
+## Original Option B: direct post-baseline probe and cluster extensions (historical; current qualifications below)
 
 | Claim | Type | Evidence | Scope and unresolved issue |
 |---|---|---|---|
 | Compactness equals E0/[(1+zeta)Mc^2] | D | compactness_rest_energy in both 101-check CAS outputs | Isolated common-material family; slow-sector weak compactness sacrifices reference-speed energy/inertia closure. |
 | N-mouth radial stationarity and weak-source ratio | D | cluster_stationarity, cluster_local_intake, cluster_weak_binding | Stationarity exact within the monopole kernel; source/binding relation leading order in shielding, arbitrary finite N and positive isolated radii. |
 | Large-rim assembly loses mass proportionality | A, D, N | static_collapse.json cluster_illustration; manuscript Sec. 5.2 | Positive intake, fixed drop, compact-region capacity bound; Gaussian/discrete approximation and particle assembly explicitly conditional. New deterministic 200-mouth static preparation is not frozen baseline data. |
-| eta_N=2*zeta-1 | A, D, literature | conditional_nordtvedt; Hofmann2018 and Williams2004 | Requires unproved bound-cluster inertia closure and weak-field orbital applicability; not a direct empirical bound on this model. |
+| eta_N=2*zeta-1 (zero-energy or energy-tracking support only) | A, D, literature | conditional_nordtvedt; Hofmann2018 and Williams2004 | Requires unproved bound-cluster inertia closure and weak-field orbital applicability; not a direct empirical bound on this model. |
 | Background gradient and static acceleration division | D, N | periodic_background_gauss, periodic_gradient_factor; static_collapse.json | Twelve residuals retain current/frozen geometry and initial self-mass shifts. Algebraic diagnostic, not a new open-domain evolution. |
 | Outgoing reactive mass and damping | D | impedance_imaginary_axis_integral, impedance_dawson_real, impedance_damping_residue | Analytic continuation of Gaussian integral, linear outgoing response. |
 | Direct driven inertia/impedance | N | single_mouth_probe.py; ten single_mouth_runs/*.json; single_mouth_summary.py and single_mouth_probe.json | New, authorized, post-baseline fixed-width evolutions. No assigned carrier mass; external law imposed. Exact axial compression, small amplitude, pre-image windows, finite box and time step. |
@@ -277,3 +277,40 @@ The raw maximum fractional discrepancies remain 0.012851150504968767 and 0.03035
 - **Measured:** Three additional half-step trajectories complete all four frequencies. All ten prior raw files and prior observable fields remain unchanged. Full signed errors, ratios and Richardson values are under `refinement` in calculations/single_mouth_probe.json, pinned in NUMBER_PROVENANCE.json and literal guarded stdout. The omega=.3 damping ratio is 1.131597869817794, retaining residual 0.00021265051829370366 after two-level extrapolation. Fourfold convergence across all four frequencies is not established.
 - **Conditional observational mapping:** U_g is negative. Direct eta fit and arithmetic conversion of the Earth–Moon differential ratio are distinct. Their one-sigma zeta uncertainties are about 5.5–5.6e-5; central offsets give a common approximately 9e-5 envelope. Composition-dependent acceleration and orbital applicability remain assumptions.
 - **Presentation:** Raw periodic trends moved to Appendix C; no raw measurements removed. The abstract count is in calculations/editorial_counts.json. The static background remains in all evolved periodic trajectories. Formal two-leg review remains pending.
+
+## Preceding intake revision: assumptions, derivations and saved-data tests
+
+This section supersedes the earlier generic Nordtvedt pin and any extension of the quasistatic zero-rim monopole cancellation to moving sources. The original measurements and ODEs are unchanged. Both author CAS engines pass 135 identical ordered checks; formal two-leg review is pending.
+
+| Claim | Type | Evidence | Qualification |
+|---|---|---|---|
+| kappa_fixed=-2/3; kappa_relaxed=kappa_contracted=-1 | D | Exact-kernel and live-radius `intake_*` checks in both CAS scripts and literal outputs | Equal speeds; distinct width/shape preparations. Contracted radius is exactly speed independent; uncontracted radius result is through beta^2. |
+| Retained orbital coefficient is (2*zeta-kappa)^2 | D, A | `intake_eccentric_monopole_derivative`, square and limiting checks | Relaxed static binding, common q/M, K=Eorb-Ug; retained total-intake channel only, not complete PN radiation. |
+| Fully held mutual widths have static coefficient 2(1+zeta) | D | `intake_held_binding_source_weight` | Prevents silently combining held-PDE kappa with relaxed static support. The mixed-assignment root retained in that revision is superseded below; the consistent relaxed/contracted root is zero. |
+| General composite ratio has (2*zeta-1)Ug+(kappa-1)Ebal | A, D | `intake_general_bound_mass_ratio` and support limiting cases | Assumes inertial-energy completion and source weight kappa for Ebal. Other balancing matter requires its own coupling. LLR values are illustrative offsets from support-dependent roots, not a universal zeta=1/2 bound. |
+| Internal kinetic-energy sensitivity | A, D | `intake_internal_energy_composition` | At fixed binding contribution; compensating stress source is absent. Connects to the universality obligation, not arbitrary-composition WEP. |
+| Plateau intake agrees with -beta^2/3 | N, diagnostic | `single_mouth_summary.py`, results/0,5,7/speed_intake | Free-intercept OLS on saved 40..75 windows; through-origin alternatives are retained. No velocity scan or new evolution. |
+| Harmonic background explains much of the Richardson reactive residual | D, N, diagnostic | `probe_background_relative_reactive_mass`; refinement/*/reactive_mass in summary | Local uniform-return term normalized by Re Mf, not Mf(0). Raw errors and damping unchanged. No open-domain or certified error bound. |
+
+Full-precision plateau slopes: -0.3327468159697021 (primary), -0.33297414376341505 (box), -0.3327467480805794 (grid). The matching inferred kappas are -0.6654936319394043, -0.6659482875268301 and -0.6654934961611588. Maximum fractional slope discrepancy is 0.0017597557582617052. Intercepts, through-origin slopes and all selected samples are in the summary and PROBE_METHOD.md.
+
+At omega=.3,.5,.7,1 the harmonic background terms, relative to reactive mass, are 7.05446187944474e-05, 2.8230534076801477e-05, 1.7018575472378635e-05 and 1.2412863170438357e-05. The accounted Richardson residuals are -1.9882609979167942e-05, 1.115738945585167e-06, 3.9594869143820107e-07 and -2.0925430318849527e-06. Damping residuals remain 0.00021265051829370366, -1.1776222730297548e-07, -6.818658194370405e-07 and -1.3313385046250423e-07. All are fractional, not percentages. NUMBER_PROVENANCE.json maps displayed rounding to these saved values.
+
+The 105 baseline files, thirteen raw trajectories, probe driver and historical static-box script are byte-preserved. Current changes involve no PDE/ODE evolution. SI examples are uncalibrated illustrations; 200-mouth shielding is a static capacity-matrix calculation without multi-mouth PDE verification.
+
+## Current final derivation and pulsar claims
+
+- **D, conditional:** 201 identical ordered CAS checks in both engines. All numbered math environments have explicit traces in `calculations/DERIVATION_MAP.json`; the readable map lists domain and theorem premises. Kernels, phase gauge, canonical conservation densities, Fourier conventions and the complete orbital averaging chain are derived in the auxiliary scripts. This is same-author verification, not formal review.
+- **D, preparation correction:** Consistent relaxed/contracted kinetic support has eta_N=2*zeta and root zero. Fully held mutual widths have eta_N=2*zeta+11/6>0 at nonnegative zeta. The mixed zeta=1/12 assignment is removed. Zero-energy or energy-tracking support retains its conditional near-1/2 mapping.
+- **A, D:** The pulsar illustration assumes a GR tensor quadrupole completion, unchanged Kepler dynamics, and the retained scalar total-intake channel. The rational ratio follows by explicit time weighting and anomaly transformation; GR quadrupole flux is a stated external law, its orbital average is computed. Strong-field source suppression and other scalar multipole/interference terms are unresolved.
+
+Full-precision deterministic ratios and budget arithmetic, also emitted by the guarded reduction:
+
+- PSR B1913+16, e=0.61713:
+  - A^2=1: power ratio 0.014716388471442469, percent 1.471638847144247; exact 834222020593523540805/56686599583338864538552.
+  - A^2=4: power ratio 0.058865553885769875, percent 5.886555388576988; exact 834222020593523540805/14171649895834716134638.
+- PSR J0737-3039A/B, e=0.08778:
+  - A^2=1: power ratio 0.0005893131508392208, percent 0.05893131508392208; exact 965021427679745205/1637535877666213638712.
+  - A^2=4: power ratio 0.0023572526033568833, percent 0.23572526033568833; exact 965021427679745205/409383969416553409678.
+
+The formal fixed-GR additive discrepancy for the minimum B1913 case is 10.260242794651543 quoted sigma. The minimum J0737 power is 4.533178083378622 times the quoted 95-percent precision. These are different comparisons, not equivalent statistical significances. Positive-excess budgets give Q-dot suppression factors 3.132239717459108 / 6.264479434918216 for B1913 and 2.1291261313925536 / 4.258252262785107 for J0737 (A^2=1 / 4). Thus the manuscript says roughly 2–6, with explicit budget qualifications, rather than 3–10. All frozen and trajectory data are untouched.

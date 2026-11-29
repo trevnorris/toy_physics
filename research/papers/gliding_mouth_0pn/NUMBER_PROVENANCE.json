@@ -2136,7 +2136,8 @@
       "calculations/single_mouth_probe.json"
     ],
     "selector": "refinement/0/reactive_mass/richardson_relative_residual",
-    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+    "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error.",
+    "status": "replaced_by_analytic_or_editorial_form"
   },
   {
     "original": "9.232897136424167e-05",
@@ -2192,5 +2193,197 @@
     ],
     "selector": "llr_convention_arithmetic/converted_absolute_one_sigma_envelope",
     "qualification": "Rounded guarded reduction output; LLR arithmetic is a conditional conversion, not an additional observational fit. Richardson assumes leading quadratic step error."
+  },
+  {
+    "original": "-0.3327468159697021",
+    "rounded": "-0.332747",
+    "tex": "-0.332747",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/0/speed_intake/slope",
+    "qualification": "Free-intercept OLS, saved 40..75 plateau; through-origin alternative retained, finite-box diagnostic."
+  },
+  {
+    "original": "-0.33297414376341505",
+    "rounded": "-0.332974",
+    "tex": "-0.332974",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/5/speed_intake/slope",
+    "qualification": "Free-intercept OLS, saved 40..75 plateau; through-origin alternative retained, finite-box diagnostic."
+  },
+  {
+    "original": "-0.3327467480805794",
+    "rounded": "-0.332747",
+    "tex": "-0.332747",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/7/speed_intake/slope",
+    "qualification": "Free-intercept OLS, saved 40..75 plateau; through-origin alternative retained, finite-box diagnostic."
+  },
+  {
+    "original": "-0.0017597557582617052",
+    "rounded": "0.176",
+    "tex": "0.176",
+    "scale": "-100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/7/speed_intake/slope_relative_error",
+    "qualification": "Magnitude of largest fractional slope discrepancy, expressed as percent; no independent velocity scan."
+  },
+  {
+    "original": "7.05446187944474e-05",
+    "rounded": "0.007054",
+    "tex": "0.007054",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/harmonic_background_relative_shift",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "-1.9882609979167942e-05",
+    "rounded": "-0.001988",
+    "tex": "-0.001988",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/0/reactive_mass/background_accounted_richardson_residual",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "2.8230534076801477e-05",
+    "rounded": "0.002823",
+    "tex": "0.002823",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/reactive_mass/harmonic_background_relative_shift",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "1.115738945585167e-06",
+    "rounded": "+0.000112",
+    "tex": "+0.000112",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/1/reactive_mass/background_accounted_richardson_residual",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "1.7018575472378635e-05",
+    "rounded": "0.001702",
+    "tex": "0.001702",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/reactive_mass/harmonic_background_relative_shift",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "3.9594869143820107e-07",
+    "rounded": "+0.000040",
+    "tex": "+0.000040",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/2/reactive_mass/background_accounted_richardson_residual",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "1.2412863170438357e-05",
+    "rounded": "0.001241",
+    "tex": "0.001241",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/reactive_mass/harmonic_background_relative_shift",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "-2.0925430318849527e-06",
+    "rounded": "-0.000209",
+    "tex": "-0.000209",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "refinement/3/reactive_mass/background_accounted_richardson_residual",
+    "qualification": "Local uniform-return accounting of two-level normalized Richardson response; no evolved open-domain limit or certified error bound."
+  },
+  {
+    "original": "1.471638847144247",
+    "rounded": "1.47",
+    "tex": "1.47\\%",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "pulsar_illustration/benchmarks/0/cases/0/power_percent",
+    "qualification": "Conditional retained weak-field scalar add-on to a GR quadrupole completion; no strong-field timing fit."
+  },
+  {
+    "original": "5.886555388576988",
+    "rounded": "5.89",
+    "tex": "5.89\\%",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "pulsar_illustration/benchmarks/0/cases/1/power_percent",
+    "qualification": "Conditional retained weak-field scalar add-on to a GR quadrupole completion; no strong-field timing fit."
+  },
+  {
+    "original": "0.05893131508392208",
+    "rounded": "0.059",
+    "tex": "0.059\\%",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "pulsar_illustration/benchmarks/1/cases/0/power_percent",
+    "qualification": "Conditional retained weak-field scalar add-on to a GR quadrupole completion; no strong-field timing fit."
+  },
+  {
+    "original": "0.23572526033568833",
+    "rounded": "0.24",
+    "tex": "0.24\\%",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "pulsar_illustration/benchmarks/1/cases/1/power_percent",
+    "qualification": "Conditional retained weak-field scalar add-on to a GR quadrupole completion; no strong-field timing fit."
+  },
+  {
+    "original": "10.260242794651543",
+    "rounded": "10",
+    "tex": "10\\sigma",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "pulsar_illustration/benchmarks/0/cases/0/additive_fixed_GR_sigma_residual",
+    "qualification": "Formal fixed-GR add-on comparison; sigma and precision multiple are distinct."
+  },
+  {
+    "original": "4.533178083378622",
+    "rounded": "4.5",
+    "tex": "4.5",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "pulsar_illustration/benchmarks/1/cases/0/power_over_quoted_precision",
+    "qualification": "Formal fixed-GR add-on comparison; sigma and precision multiple are distinct."
   }
 ]

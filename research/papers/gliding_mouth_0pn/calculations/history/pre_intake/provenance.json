@@ -1,0 +1,55 @@
+{
+  "baseline_commit": "a635c83c9f8394daf071c9c007cc9ce8d3977428",
+  "renderer": "render_figures.py",
+  "renderer_sha256": "4ea077c5cef3f3849cb274375db28d78edc811705f228b3c65f26c0ce18c7f56",
+  "inputs": [
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_ode_summary.json",
+      "sha256": "61e63dff522d765eaa7c783e47fba89e87bc9c3626936d3f89b5a26878b3deba"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
+      "sha256": "6e0d4a94d9cf9c09c067d6e7d6763bad45950bb810db92e350e95a000e6cf94b"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_causal.json",
+      "sha256": "a1fc22180a33742491ad033d9df07c3225d2a95fb1b2ae59b027a239a5128a15"
+    },
+    {
+      "path": "calculations/single_mouth_probe.json",
+      "sha256": "f413febedd91270ab21b38fe2fc98c1ad21e81d62d97b481bfeb02501951c830"
+    }
+  ],
+  "figures": [
+    {
+      "file": "family.pdf",
+      "sha256": "d0ecfc2e90a2299cabeb770db1080f937eaf99ee6b9dac999564fb2f524a9402",
+      "selection": "asymptotic_fit rows, phase=final; saved samples only; held series nearly coincide"
+    },
+    {
+      "file": "causal.pdf",
+      "sha256": "85562c777cdeb2134168608b538e60fcd5ca5e2dbfa4782fbf8c4b2c254fbb0e",
+      "selection": "wave_causal_state, name=z05_d40_causal; ratios read directly"
+    },
+    {
+      "file": "boxes.pdf",
+      "sha256": "62f63a687505e1e6708c83031477e6ac14b4629e7cd7d7f61bc8a6b8ac97d5dc",
+      "selection": "raw_box_sequence acceleration_ratios; L=384 wave_separation_comparison static references"
+    },
+    {
+      "file": "momentum.pdf",
+      "sha256": "661438789a874e5912cea44eb5797602e3f2369dc56ee53ea61d5a58cfb894cc",
+      "selection": "state rows from crossing trajectory, x components of saved canonical momenta"
+    },
+    {
+      "file": "impedance.pdf",
+      "sha256": "cb3d3957e928c7d3ec016e4844c4c582609e29e5e8deda77c8d0d7bdc9d32311",
+      "selection": "Saved primary responses, raw and uniform-background-accounted plateau means, and outgoing curve; no fitted coefficient or new evolution"
+    }
+  ],
+  "physics_evolutions": 0,
+  "fits": 0,
+  "backend": "3.6.3",
+  "command": "python3 reproduce.py figures",
+  "determinism": "Fixed style, fonts and data order; PDF timestamps omitted. Exact bytes depend on pinned matplotlib/font environment."
+}

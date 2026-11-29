@@ -1,0 +1,1 @@
+Byte-preserved successful 111-check and thirteen-trajectory reduction sources/results from 5e397bae, preceding the intake-speed revision. Historical provenance only; use current reproduce.py entry points. No trajectory is changed or replayed.

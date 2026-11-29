@@ -1,0 +1,1 @@
+Preserved successful 135-check intake revision before the pulsar/derivation-coverage update. Historical sources/results only; current entry points use the paper-local scripts. All raw trajectories remain in their original locations.

@@ -348,7 +348,8 @@
       "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_m3.json",
       "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_m3_instantaneous.json",
       "evidence/software/stage1_solver/reports/zero_pn_effective_closeout_methods.md"
-    ]
+    ],
+    "status": "replaced_by_analytic_or_editorial_form"
   },
   {
     "original": "1.029316074794632",
@@ -1255,5 +1256,496 @@
       "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
       "evidence/software/stage1_solver/reports/zero_pn_effective_closeout.md"
     ]
+  },
+  {
+    "original": "0.0003953798037754641",
+    "rounded": "0.0395",
+    "tex": "0.0395",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.3/Re_Mf_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.0002516748307199723",
+    "rounded": "0.0252",
+    "tex": "0.0252",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.3/gamma_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.0010943003330907697",
+    "rounded": "0.109",
+    "tex": "0.109",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.5/Re_Mf_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.00012070867554503373",
+    "rounded": "0.0121",
+    "tex": "0.0121",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.5/gamma_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.002472690549225609",
+    "rounded": "0.247",
+    "tex": "0.247",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.7/Re_Mf_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.0002672963258392169",
+    "rounded": "0.0267",
+    "tex": "0.0267",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.7/gamma_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.007341332908111342",
+    "rounded": "0.734",
+    "tex": "0.734",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-1/Re_Mf_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.0006825423481937598",
+    "rounded": "0.0683",
+    "tex": "0.0683",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-1/gamma_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.0006312335304292649",
+    "rounded": "0.0631",
+    "tex": "0.0631",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/dt-0.7/Re_Mf_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "6.631268209522645e-05",
+    "rounded": "0.00663",
+    "tex": "0.00663",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/dt-0.7/gamma_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.0024685437276674715",
+    "rounded": "0.247",
+    "tex": "0.247",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/box-0.7/Re_Mf_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.002428088574975451",
+    "rounded": "0.243",
+    "tex": "0.243",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/grid-0.7/Re_Mf_relative_error",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.9927694529317844",
+    "rounded": "0.99277",
+    "tex": "0.99277",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0/Mf_over_open",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.9828978806846436",
+    "rounded": "0.98290",
+    "tex": "0.98290",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/box-0/Mf_over_open",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.012851150504968767",
+    "rounded": "1.29",
+    "tex": "1.29",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0/open_relative_error_max",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.0303587483092016",
+    "rounded": "3.04",
+    "tex": "3.04",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/box-0/open_relative_error_max",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.019782705538471834",
+    "rounded": "1.98",
+    "tex": "1.98",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0/box_relative_error_max",
+    "scale": "100",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "9.306557019053753e-06",
+    "rounded": "9.31e-6",
+    "tex": "9.31\\times10^{-6}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/grid-0/maximum_v_squared",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "6.8869344187769784e-06",
+    "rounded": "6.89e-6",
+    "tex": "6.89\\times10^{-6}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/grid-0/maximum_probe_drop_fraction",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "9.998946115530316e-15",
+    "rounded": "1.00e-14",
+    "tex": "1.00\\times10^{-14}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.5/max_constraint",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "3.8775241676898626e-16",
+    "rounded": "3.88e-16",
+    "tex": "3.88\\times10^{-16}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.3/max_velocity_constraint",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "9.167884379049854e-14",
+    "rounded": "9.17e-14",
+    "tex": "9.17\\times10^{-14}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-0.3/max_energy_work_residual",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.000512193683876489",
+    "rounded": "5.12e-4",
+    "tex": "5.12\\times10^{-4}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/primary-1/energy_residual_over_transfer",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.10784386265569879",
+    "rounded": "0.108",
+    "tex": "0.108",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "absolute_acceleration_diagnostic/4/residual_percent/0",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.22457264243995745",
+    "rounded": "0.225",
+    "tex": "0.225",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "absolute_acceleration_diagnostic/4/residual_percent/1",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.035376904549710986",
+    "rounded": "0.0354",
+    "tex": "0.0354",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "absolute_acceleration_diagnostic/5/residual_percent/0",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.02778490814316914",
+    "rounded": "0.0278",
+    "tex": "0.0278",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "absolute_acceleration_diagnostic/5/residual_percent/1",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.3295799654570164",
+    "rounded": "0.330",
+    "tex": "0.330",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "absolute_acceleration_diagnostic/1/residual_percent/0",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "1.0344462487197728",
+    "rounded": "1.0344",
+    "tex": "1.0344",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "background_factor_ratio_L384",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.5223720571855208",
+    "rounded": "0.5224",
+    "tex": "0.5224",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "absolute_acceleration_diagnostic/1/gradient_factor",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.6969914493065401",
+    "rounded": "0.6970",
+    "tex": "0.6970",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "absolute_acceleration_diagnostic/1/background_gradient_factor",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.5202821631785771",
+    "rounded": "0.52028",
+    "tex": "0.52028",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "cluster_illustration/held_Q_over_isolated",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.5202822610844304",
+    "rounded": "0.52028",
+    "tex": "0.52028",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "cluster_illustration/relaxed_Q_over_isolated",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.5102040816326531",
+    "rounded": "0.51020",
+    "tex": "0.51020",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "cluster_illustration/mean_field",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "1.8241643547074802e-08",
+    "rounded": "18.2",
+    "tex": "18.2",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "cluster_illustration/water_unity_shielding_radius_m",
+    "scale": "1e9",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "11565018458795.389",
+    "rounded": "1.16e13",
+    "tex": "1.16\\times10^{13}",
+    "sources": [
+      "calculations/static_collapse.json"
+    ],
+    "selector": "cluster_illustration/water_1kg_shielding",
+    "scale": "1",
+    "qualification": "Post-baseline result or deterministic reduction; finite-box and constitutive scope as stated in text. Decimal tolerance is serialization only."
+  },
+  {
+    "original": "0.9927380775607495",
+    "rounded": "0.99274",
+    "tex": "0.99274",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/7/Mf_over_open"
+  },
+  {
+    "original": "9.232897136424167e-05",
+    "rounded": "0.00923",
+    "tex": "0.00923",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/0/background_accounted/open_relative_error_max",
+    "qualification": "Saved periodic plateau, fixed 40..75 window; analytic background accounting without a fitted coefficient or new evolution."
+  },
+  {
+    "original": "0.9999331193080478",
+    "rounded": "0.99993",
+    "tex": "0.99993",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/0/background_accounted/Mf_over_open",
+    "qualification": "Saved periodic plateau, fixed 40..75 window; analytic background accounting without a fitted coefficient or new evolution."
+  },
+  {
+    "original": "0.00021658451443262727",
+    "rounded": "0.0217",
+    "tex": "0.0217",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/5/background_accounted/open_relative_error_max",
+    "qualification": "Saved periodic plateau, fixed 40..75 window; analytic background accounting without a fitted coefficient or new evolution."
+  },
+  {
+    "original": "0.9998422402806303",
+    "rounded": "0.99984",
+    "tex": "0.99984",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/5/background_accounted/Mf_over_open",
+    "qualification": "Saved periodic plateau, fixed 40..75 window; analytic background accounting without a fitted coefficient or new evolution."
+  },
+  {
+    "original": "0.00012370264415950682",
+    "rounded": "0.0124",
+    "tex": "0.0124",
+    "scale": "100",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/7/background_accounted/open_relative_error_max",
+    "qualification": "Saved periodic plateau, fixed 40..75 window; analytic background accounting without a fitted coefficient or new evolution."
+  },
+  {
+    "original": "0.9999017469633138",
+    "rounded": "0.99990",
+    "tex": "0.99990",
+    "scale": "1",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/7/background_accounted/Mf_over_open",
+    "qualification": "Saved periodic plateau, fixed 40..75 window; analytic background accounting without a fitted coefficient or new evolution."
+  },
+  {
+    "original": "6.657902725198096e-05",
+    "rounded": "6.66e-5",
+    "tex": "6.66\\times10^{-5}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/1/background_harmonic_shift_over_M0",
+    "qualification": "Positive apparent mass shift for a=-omega^2 X; normalized by open zero-frequency carrier mass."
+  },
+  {
+    "original": "5.992112452678286e-06",
+    "rounded": "5.99e-6",
+    "tex": "5.99\\times10^{-6}",
+    "sources": [
+      "calculations/single_mouth_probe.json"
+    ],
+    "selector": "results/4/background_harmonic_shift_over_M0",
+    "qualification": "Positive apparent mass shift for a=-omega^2 X; normalized by open zero-frequency carrier mass."
   }
 ]

@@ -10,7 +10,7 @@ def main():
  paths=[P/n for n in ROOT_FILES]
  for folder in ('evidence','calculations','scripts'):
   paths += [p for p in (P/folder).rglob('*') if p.is_file() and '__pycache__' not in p.parts]
- paths += [P/'figures'/n for n in ('family.pdf','causal.pdf','boxes.pdf','momentum.pdf','provenance.json')]
+ paths += [P/'figures'/n for n in ('family.pdf','causal.pdf','boxes.pdf','momentum.pdf','impedance.pdf','provenance.json')]
  paths=sorted(set(paths));records=[]
  for p in paths:
   if not p.is_file() or p.is_symlink():raise RuntimeError('Missing/nonregular release file: '+str(p))

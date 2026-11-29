@@ -2,7 +2,7 @@
 
 Scientific baseline: `a635c83c9f8394daf071c9c007cc9ce8d3977428`. Baseline paths below refer to byte-for-byte copies under `evidence/`, never the changing checkout. Explicitly named `calculations/` files are separately pinned publication supplements. `SOURCE_MANIFEST.json` identifies every file and its SHA-256. This map is an authoring aid, not an independent review verdict.
 
-Deliverable: a reproducible, conditional effective-model manuscript for author inspection. No new evolution experiments, production-state reads, reserved-radius evaluations, or formal review rounds are part of this package. Paper-local algebra reproductions and pure plotting are separately identified below.
+Deliverable: a reproducible, conditional effective-model manuscript for author inspection. The original evidence remains frozen; Option B adds ten explicitly authorized, separately identified single-mouth evolution experiments. No production-state reads, reserved-radius evaluations or formal review rounds were performed. Paper-local algebra, static reductions and plotting are identified below.
 
 ## Evidence register
 
@@ -182,7 +182,7 @@ The handed-off Part 2 audit source and stdout were inspected at the user-supplie
 
 | Claim | Type | Reproducible evidence | Qualification |
 |---|---|---|---|
-| Speed mismatch coefficients from the derived sector inertia | D | Current 86-check SymPy/Mathematica output: speed_linear_sensitivity and four related checks | Rest-energy coefficients held fixed. The two-thirds internal weighting describes a common fractional speed change; material correlations are not derived. |
+| Speed mismatch coefficients from the derived sector inertia | D | Current 101-check SymPy/Mathematica output: speed_linear_sensitivity and four related checks | Rest-energy coefficients held fixed. The two-thirds internal weighting describes a common fractional speed change; material correlations are not derived. |
 | Isotropic membrane mass and stress | A, D | Explicit Nambu–Goto area hypothesis; membrane_geometric_integrand, membrane_mass, membrane_shape, membrane_contracted | Kernel derived using the cofactor area map and transformed normal velocity. Not present in any frozen trajectory. |
 | Membrane preserves equal-speed closure while breaking radius universality | D | membrane_radial_support, membrane_radial_hessian, membrane_virial_stress, membrane_total_mass, membrane_laue_closure; area_universality_* | All four speeds equal; nonnegative area tension. Fixed-support radius shifts explicitly checked. Small eta at fixed Q, not a uniform expansion for unlimited mass ratios. |
 | Historical 0.274% symmetric spread | N, earlier ansatz | evidence/software/stage1_solver/tools/virial_sink_0pn.py and embedded results in evidence/research/pde_ledger_v3/_measurements/gliding_virial_0pn.json | Earlier energy/mass ansatz corroborates isolated scaling arithmetic. It is not independent verification of the new membrane action. |
@@ -196,7 +196,7 @@ These additions are post-baseline analytic work explicitly requested by the user
 
 | Claim | Type | Evidence | Qualification |
 |---|---|---|---|
-| General-speed compactness equals 2 E_f/(M c^2) and the inverse speed-weighted denominator | D | Five added checks in both current 86-check sources; compactness_general_speeds and compactness_energy_identity derive G from (D/M)^2/(4 pi rho), using the derived sector inertia | Common constitutive parameters; spherical isolated equilibrium. Binding ratio 2 zeta and quoted Kepler damping remain equal-speed statements. |
+| General-speed compactness equals 2 E_f/(M c^2) and the inverse speed-weighted denominator | D | Five added checks in both current 101-check sources; compactness_general_speeds and compactness_energy_identity derive G from (D/M)^2/(4 pi rho), using the derived sector inertia | Common constitutive parameters; spherical isolated equilibrium. Binding ratio 2 zeta and quoted Kepler damping remain equal-speed statements. |
 | Slow carrier or confined speed lowers compactness | D | compactness_slow_carrier and compactness_slow_internal | Other speeds finite; at fixed order-one zeta this abandons equal-reference-speed energy–inertia closure. Slow carrier means slow force propagation relative to c. |
 | Large rim lowers compactness while changing binding and monopole hierarchy | D | Existing leading pair expansion plus general isolated identity | Damping coefficient grows as zeta^2 only within R_i/d << 1. At fixed speed, increasing zeta eventually violates this domain. Composite-body inheritance not derived. No astronomical bound. |
 | Proton/femtometre scale illustrations | D, conditional illustration | calculations/static_collapse.py and its source-pinned JSON; CODATA2022 verified primary constants | Identifies model G,c,M with physical G, vacuum c and proton mass for illustration only. Schwarzschild-length comparison is not a horizon result; sub-Planck continuum validity unestablished. |
@@ -206,7 +206,7 @@ These additions are post-baseline analytic work explicitly requested by the user
 | Pre-crossing geometric lag explains most residual offset | D, N interpretation | Ratio of squared current/frozen distance ratios across BOTH d0 preparations; no fitted factor | At L=384, factors 0.9946728773234031 and 0.979217085837469 leave residuals +0.19026105282129446% and +0.2474582445745277%. Does not exactly remove the offset or isolate all effects. |
 | Canonical pseudomomentum versus physical bulk transport | D, U | Translation charge of the specified action; McIntyre1981; obligation table row 2 | Field contribution exchanges with material; total Noether charge is conserved. Physical transport into a receiving bulk remains unmodeled. |
 
-The new reduction and two algebra checks each ran once under the 2 GiB/zero-swap/no-deadline guard. Existing evidence, static_box_bias.py and figures were unchanged. Earlier 81-check receipts remain historical records pinned to 8771b331, with 86-check receipts matching the current source hashes. Formal two-leg review remains pending.
+The new reduction and two algebra checks each ran once under the 2 GiB/zero-swap/no-deadline guard. Existing evidence, static_box_bias.py and figures were unchanged. Earlier 81-check receipts remain historical records pinned to 8771b331, with the earlier 86-check receipts pinned to f41aa494 and current 101-check receipts matching source hashes. Formal two-leg review remains pending.
 
 ### Additional full-precision display mappings
 
@@ -241,3 +241,32 @@ These numbers are deterministic reductions or conditional illustrations, **not n
 - `1.242115849174663e-39` → `1.24e-39`; si_illustration/femtometre_compactness.
 - `8.050778843732335e+38` → `8.05e38`; si_illustration/femtometre_zeta.
 - `13333.333333333332` → `1.33e4`; si_illustration/equal_radius_d_over_R_at_v_over_c_001.
+
+
+## Option B: direct post-baseline probe and cluster extensions
+
+| Claim | Type | Evidence | Scope and unresolved issue |
+|---|---|---|---|
+| Compactness equals E0/[(1+zeta)Mc^2] | D | compactness_rest_energy in both 101-check CAS outputs | Isolated common-material family; slow-sector weak compactness sacrifices reference-speed energy/inertia closure. |
+| N-mouth radial stationarity and weak-source ratio | D | cluster_stationarity, cluster_local_intake, cluster_weak_binding | Stationarity exact within the monopole kernel; source/binding relation leading order in shielding, arbitrary finite N and positive isolated radii. |
+| Large-rim assembly loses mass proportionality | A, D, N | static_collapse.json cluster_illustration; manuscript Sec. 5.2 | Positive intake, fixed drop, compact-region capacity bound; Gaussian/discrete approximation and particle assembly explicitly conditional. New deterministic 200-mouth static preparation is not frozen baseline data. |
+| eta_N=2*zeta-1 | A, D, literature | conditional_nordtvedt; Hofmann2018 and Williams2004 | Requires unproved bound-cluster inertia closure and weak-field orbital applicability; not a direct empirical bound on this model. |
+| Background gradient and static acceleration division | D, N | periodic_background_gauss, periodic_gradient_factor; static_collapse.json | Twelve residuals retain current/frozen geometry and initial self-mass shifts. Algebraic diagnostic, not a new open-domain evolution. |
+| Outgoing reactive mass and damping | D | impedance_imaginary_axis_integral, impedance_dawson_real, impedance_damping_residue | Analytic continuation of Gaussian integral, linear outgoing response. |
+| Direct driven inertia/impedance | N | single_mouth_probe.py; ten single_mouth_runs/*.json; single_mouth_summary.py and single_mouth_probe.json | New, authorized, post-baseline fixed-width evolutions. No assigned carrier mass; external law imposed. Exact axial compression, small amplitude, pre-image windows, finite box and time step. |
+| Raw plateau has box-dependent drift | N, U | primary-0, box-0, grid-0 and their summary | Primary mean ratio 0.9927694529317844; maximum fractional open-mass discrepancies 0.012851150504968767 (L=128) and 0.0303587483092016 (L=96). No resolved infinite-domain zero-frequency accuracy claim. |
+| Frequency response improves with step refinement | N | primary-0.7, dt-0.7 and summary | Reactive/damping fractional errors 0.002472690549225609 / 0.0002672963258392169 become 0.0006312335304292649 / 6.631268209522645e-05. Step control at one frequency only. |
+
+The current ten-evolution inventory is separate from all fourteen frozen two-body cases. Both CAS sources, the static reduction, each PDE case, the signal summary and the five-figure rendering have guarded command/source/output records in calculations/verification.json. Formal two-leg review remains pending. No existing evidence or static_box_bias.py byte changed.
+
+
+## Uniform-return explanation of the saved plateau drift
+
+| Claim | Type | Evidence | Qualification |
+|---|---|---|---|
+| Local quadratic potential q r^2/(6L^3) | D | probe_background_potential_coefficient and probe_background_poisson in both 101-check engines | Isotropic local term of the initialized periodic field about X(0)=0; not the full evolving Green field. |
+| Fbg=D^2 X/(3 rho L^3), and raw fractional shift -4 pi R cs^2 X/(L^3 a) | D | probe_background_force, probe_background_mass_shift | Leading small-amplitude replacement of D(t)D(0) by D(t)^2; acceleration must be nonzero in the diagnostic window. |
+| Harmonic apparent-mass shift is positive | D | probe_background_harmonic_shift | a=-omega^2 X gives +4 pi R cs^2/(omega^2 L^3), correcting the sign in the supplied review prompt. |
+| Background accounts for dominant plateau drift | N, diagnostic | single_mouth_summary.py, results/*/background_accounted in single_mouth_probe.json | Saved window remains 40..75, no fitted coefficient. Maximum fractional residuals: 9.232897136424167e-05 (primary), 0.00021658451443262727 (box), 0.00012370264415950682 (grid). |
+
+The raw maximum fractional discrepancies remain 0.012851150504968767 and 0.0303587483092016 for L=128 and L=96. Background-accounted mean ratios are 0.9999331193080478, 0.9998422402806303, and 0.9999017469633138. The complete time-dependent diagnostic values are emitted and saved. No existing evolution is changed; higher image/history effects and numerical errors remain, and the residual is not a certified infinite-domain error bound. Current verification records replace the prior 96-check execution records while retaining their exact sources and outputs as historical provenance.

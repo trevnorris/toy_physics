@@ -1,5 +1,6 @@
 """Standalone guarded entry points. No Git, network, production states or shared paths.
-Use --plan to describe a command without launching it. Explicit selection runs one workload.
+Use --plan to describe commands without launching them. The single-mouth target
+defaults to the ten-case suite and its summary; --case selects one evolution.
 """
 from pathlib import Path
 import argparse,datetime,hashlib,json,subprocess,sys
@@ -8,8 +9,19 @@ E=P/'evidence';T=E/'software/stage1_solver/tools';M=E/'research/pde_ledger_v3/_m
 
 def main():
  ap=argparse.ArgumentParser(description=__doc__)
- ap.add_argument('target',choices=['static-collapse','static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','wave','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','rigid-throat','gliding-summary','rim-summary'])
- ap.add_argument('--case',default='z05_d40');ap.add_argument('--plan',action='store_true');a=ap.parse_args()
+ ap.add_argument('target',choices=['single-mouth-probe','single-mouth-summary','static-collapse','static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','wave','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','rigid-throat','gliding-summary','rim-summary'])
+ ap.add_argument('--case');ap.add_argument('--plan',action='store_true');a=ap.parse_args()
+ if a.target=='single-mouth-probe' and a.case is None:
+  cases=['primary-0','primary-0.3','primary-0.5','primary-0.7','primary-1','box-0','box-0.7','grid-0','grid-0.7','dt-0.7']
+  commands=[[sys.executable,str(P/'reproduce.py'),a.target,'--case',case] for case in cases]
+  commands.append([sys.executable,str(P/'reproduce.py'),'single-mouth-summary'])
+  if a.plan:
+   plans=[json.loads(subprocess.check_output(cmd+['--plan'],cwd=P,text=True)) for cmd in commands]
+   print(json.dumps({'commands':plans,'runs':False,'swap':0,'deadlines':None},indent=2))
+  else:
+   for cmd in commands:subprocess.run(cmd,cwd=P,check=True)
+  return
+ if a.case is None:a.case='z05_d40'
  manifest=json.loads((P/'SOURCE_MANIFEST.json').read_text())
  for r in manifest['files']:
   if hashlib.sha256((E/r['path']).read_bytes()).hexdigest()!=r['sha256']:raise RuntimeError('Source changed: '+r['path'])
@@ -27,7 +39,10 @@ def main():
    if not p.is_file():raise FileNotFoundError('Unbundled input: '+x)
    return str(p)
   return x
- if a.target=='static-collapse':cmd=[sys.executable,str(P/'calculations/static_collapse.py')]
+ if a.target=='single-mouth-probe':
+  cmd=[sys.executable,str(P/'calculations/single_mouth_probe.py'),'--case',a.case]
+ elif a.target=='single-mouth-summary':cmd=[sys.executable,str(P/'calculations/single_mouth_summary.py')]
+ elif a.target=='static-collapse':cmd=[sys.executable,str(P/'calculations/static_collapse.py')]
  elif a.target=='static-box-bias':cmd=[sys.executable,str(P/'calculations/static_box_bias.py')]
  elif a.target=='figures':cmd=[sys.executable,str(P/'render_figures.py')]
  elif a.target.startswith('algebra-'):
@@ -65,7 +80,7 @@ def main():
  elif a.target=='wave-summary':
   cfg=pathmap(json.loads((T/'zero_pn_effective_wave_summary_config.json').read_text()));cap=28
   cmd=script('zero_pn_effective_wave_summary')+['--input',str(run/'input.json'),'--output',str(out),'--figure-output',str(run/'original.png'),'--causal-figure-output',str(run/'causal.png')]
- guarded=[sys.executable,str(P/'scripts/s11c_guarded_run.py'),'--pool','gliding-paper','--memory-gib',str(cap),'--log-directory',str(log),'--']+cmd
+ guarded=[sys.executable,str(P/'scripts/s11c_guarded_run.py'),'--pool','paper1_gliding_mouth','--memory-gib',str(cap),'--log-directory',str(log),'--']+cmd
  if a.plan:
   print(json.dumps({'command':guarded,'configuration':cfg,'embedded_inputs':list(extra_inputs),'memory_gib':cap,'swap':0,'deadlines':None,'runs':False},indent=2));return
  run.mkdir(parents=True)

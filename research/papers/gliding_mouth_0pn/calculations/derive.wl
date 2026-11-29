@@ -72,6 +72,18 @@ check["compactness_slow_carrier",Limit[kgen/cs^2,cs->0,Assumptions->c>0&&cw>0&&c
 check["compactness_slow_internal",Limit[kgen/cg^2,cg->0,Assumptions->c>0&&cw>0&&cs>0&&z>=0],3/(2(1+z)c^2)];
 check["carrier_inertia_fraction_rim_half",(mf/.energy)/mis/.{cs->c,z->1/2},2/9];
 
+check["compactness_rest_energy",kgen,(e0/.b->beq)/((1+z)mgen c^2)];
+station=rho qk^2/(8 Pi rk^2)+z a-a(1+z)rk0^2/rk^2;
+check["cluster_stationarity",(station rk^2/(a rk0^2))/.a->2 Pi rho drop^2,(qk/(4 Pi drop rk0))^2+z(rk/rk0)^2-1-z];
+local=First[Solve[{dq-dr/rk0+pot==0,dq+z dr/rk0==0},{dq,dr}]];
+check["cluster_local_intake",dq/.local,-z pot/(1+z)];
+deltaQ=4 Pi drop(-z/(1+z))2 ww;ug=-2 a ww;mcluster=2 a(1+z)ss/c^2;
+check["cluster_weak_binding",(deltaQ/(4 Pi drop ss))/(ug/(mcluster c^2)),2 z];
+check["conditional_nordtvedt",D[(1+2 z epsb)/(1+epsb),epsb]/.epsb->0,2 z-1];
+background=4 Pi rr^3/(3 ll^3);
+check["periodic_background_gauss",D[background,rr],4 Pi rr^2/ll^3];
+check["periodic_gradient_factor",1-background,1-4 Pi rr^3/(3 ll^3)];
+
 (* Sensitivity at fixed rest-energy coefficients, derived from sector momenta. *)
 mspeed=(mass/.energy)/.{cs->c(1+small ds),cw->c(1+small dw),cg->c(1+small dg)};
 speedcoef=FullSimplify[D[mspeed/mis-1,small]/.small->0];
@@ -185,6 +197,26 @@ mzero=rho qq^2/(6 Pi^2 cs^2)Integrate[Exp[-sigma^2 k^2],{k,0,Infinity},Assumptio
 check["outgoing_zero_frequency_mass",mzero/.sigma->r/Sqrt[Pi],2(rho qq^2/(8 Pi r))/(3 cs^2)];
 
 (* Resource arithmetic: counts and allocation extrapolation, no trajectory. *)
+ii=Integrate[k^2 Exp[-sigma^2 k^2]/(k^2+kap^2),{k,0,Infinity},Assumptions->sigma>0&&kap>0];
+ic=Sqrt[Pi]/(2 sigma)-Pi kap Exp[kap^2 sigma^2]Erfc[kap sigma]/2;
+check["impedance_imaginary_axis_integral",ii,ic];
+oc=ComplexExpand[ic/.kap->-I om/cs,TargetFunctions->{Re,Im}];
+zz=om sigma/cs;dawson=Sqrt[Pi]Exp[-zz^2]Erfi[zz]/2;
+check["impedance_dawson_real",FullSimplify[ComplexExpand[Re[oc]],Assumptions->sigma>0&&om>0&&cs>0],Sqrt[Pi]/(2 sigma)(1-2 zz dawson)];
+check["impedance_damping_residue",FullSimplify[ComplexExpand[Im[oc]],Assumptions->sigma>0&&om>0&&cs>0]rho qq^2 om/(6 Pi^2 cs^2),rho qq^2 om^2 Exp[-zz^2]/(12 Pi cs^3)];
+(* Local quadratic periodic background; not the complete evolving self field. *)
+bgtrial=bgcoef(bgx^2+bgy^2+bgz^2);
+bglap=Total[D[bgtrial,{#,2}]&/@{bgx,bgy,bgz}];
+bgsolution=bgcoef/.First[Solve[-bglap==-bgq/bgL^3,bgcoef]];
+check["probe_background_potential_coefficient",bgsolution,bgq/(6 bgL^3)];
+bgphi=bgtrial/.bgcoef->bgsolution;
+check["probe_background_poisson",-Total[D[bgphi,{#,2}]&/@{bgx,bgy,bgz}],-bgq/bgL^3];
+bgforce=(bgD D[bgphi,bgx])/.bgq->bgD/bgrho;
+check["probe_background_force",bgforce,bgD^2 bgx/(3 bgrho bgL^3)];
+bgmass=bgD^2/(12 Pi bgrho bgR bgcs^2);bgshift=Factor[-bgforce/(bgmass bgacc)];
+check["probe_background_mass_shift",bgshift,-4 Pi bgR bgcs^2 bgx/(bgL^3 bgacc)];
+(* For pure harmonic motion a=-omega^2 X, hence a positive apparent-mass shift. *)
+check["probe_background_harmonic_shift",bgshift/.bgacc->-bgom^2 bgx,4 Pi bgR bgcs^2/(bgom^2 bgL^3)];
 boxconfig=Import[FileNameJoin[{DirectoryName[$InputFileName],"..","evidence","software","stage1_solver","tools","zero_pn_effective_wave_configs","z05_d40_box384.json"}],"RawJSON"];
 nold=boxconfig["N"];nnew=BitOr[Floor[1920/(3/4)],1];
 modeRatio=nnew^3/nold^3;scaledCapTiB=28 modeRatio/1024;

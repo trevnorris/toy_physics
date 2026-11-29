@@ -39,10 +39,25 @@ This is an explicitly added constitutive sensitivity sector, not a new microscop
 The supplementary periodic_allocation_scaling output is exact grid-size arithmetic followed by decimal display, not an additional physics check or a measured scaling benchmark. The input grid configuration is bundled and hashed. No proposed N=2561 trajectory is run.
 
 
-## Structural constraint revision (86 current equality checks)
+## Earlier structural constraint revision (86 equality checks, f41aa494)
 
-Five checks derive G from the common source-to-inertia ratio at arbitrary positive sector speeds, obtain compactness both as the inverse speed-weighted denominator and as 2 E_f/(M c^2), take separate slow-carrier and slow-confined-mode limits with other speeds finite, and obtain the isolated carrier inertia fraction 2/9 at zeta=1/2. These are exact isolated-family identities. The 81-check source/results are pinned to commit 8771b331; the active records cover the current source hashes.
+Five checks derive G from the common source-to-inertia ratio at arbitrary positive sector speeds, obtain compactness both as the inverse speed-weighted denominator and as 2 E_f/(M c^2), take separate slow-carrier and slow-confined-mode limits with other speeds finite, and obtain the isolated carrier inertia fraction 2/9 at zeta=1/2. These are exact isolated-family identities. The 81-check source/results are pinned to commit 8771b331; the 86-check records are now archived, while active records cover the extended 96-check sources.
 
 The leading binding ratio and monopole formula retain their **equal-speed**, large-separation domain. The manuscript's large-zeta discussion imposes the induced restriction on v_K/c instead of extrapolating the formula outside that domain. No new strong-equivalence or composite-body theorem is claimed.
 
 The separate static_collapse.py target performs deterministic reductions of six frozen endpoint records and conditional SI scale arithmetic; its source, results, input hashes and one guarded execution are bundled. It does not claim independence from the paper authors or produce a new trajectory. The manuscript radius ratio is chi; computational qzero/Q symbols used for the earlier area-sensitivity check still mean the unperturbed radius ratio, not volume intake.
+
+## Option B revision (96 paired equalities)
+
+Ten additions cover rest-energy compactness, exact local monopole-mutual N-body stationarity, the local weak-shielding solution and arbitrary-edge-sum binding identity, conditional Nordtvedt coefficient, uniform-background Gauss law/force factor, and the Gaussian self-response. The response is integrated on the convergent positive imaginary-frequency axis, continued to the outgoing boundary, and split into Dawson real part and damping imaginary part.
+
+The arbitrary-N argument solves a generic local row with arbitrary incident potential, then sums unordered edge weights W and isolated radii S. This is first-order algebra, not empirical generalization from a finite-N sample. The bound-cluster inertia law is an added hypothesis. These checks do not prove capacity monotonicity or microscopic laws.
+
+Ten single-mouth PDE experiments and signal reduction have separate execution manifests. PROBE_METHOD.md specifies constraint Jacobians, external-work accounting, exact Fourier multiplicities and extraction conventions. These are author checks, not independent review legs.
+
+
+## Uniform-background diagnostic (101 paired equalities)
+
+Five new checks solve for the isotropic quadratic potential coefficient from the uniform-return Poisson source, differentiate its axial force, and obtain the raw inferred-mass shift. The harmonic specialization uses a=-omega^2 X and therefore has a positive apparent-mass shift, +4*pi*R*cs^2/(omega^2*L^3). The quadratic field is the leading local term around the initialized source at X(0)=0. It is not the complete evolving periodic self field. Using D(t)^2 for D(t)D(0) is the leading small-amplitude approximation; the diagnostic retains measured intake. The actual residual after this subtraction is measured from saved trajectories, not forced to vanish by a guard.
+
+The preceding 96-check sources, uncorrected signal summary and renderer are archived byte-for-byte under history/pre_background/. Their successful execution records remain superseded provenance. This revision runs no PDE evolution.

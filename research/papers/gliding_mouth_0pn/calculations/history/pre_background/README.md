@@ -1,0 +1,1 @@
+Historical successful sources and summary immediately before the uniform-background diagnostic. These belong to the uncommitted Option B revision, not commit f41aa494. Hashes and original commands remain in superseded_runs of calculations/verification.json. These relocated files are provenance, not standalone entry points. Use the current reproduce.py targets.

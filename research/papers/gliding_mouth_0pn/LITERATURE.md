@@ -63,3 +63,11 @@ Two original numerical-method papers bring the current bibliography to 17 entrie
 - [NIST SP 961, CODATA 2022 central values, May 2024](https://physics.nist.gov/cuu/pdf/wall_2022.pdf): G = 6.67430e-11 SI, proton mass = 1.67262192595e-27 kg, c = 299792458 m/s (exact), h = 6.62607015e-34 J s (exact). Used only for conditional SI scale illustrations, with inputs/formulas bundled in calculations/static_collapse.py. No model calibration, microscopic proton identification, or sub-Planck continuum validity is asserted.
 
 These references establish precedents and metadata, not novelty clearance. The integrated construction's priority and formal two-leg review remain pending.
+
+## Second-referee revision
+
+Hofmann and Müller, *Classical and Quantum Gravity* **35**(3), 035015 (2018), DOI [10.1088/1361-6382/aa8f7a](https://doi.org/10.1088/1361-6382/aa8f7a). Publisher access was blocked; the [authors' institutional publication record](https://research.uni-hannover.de/en/publications/relativistic-tests-with-lunar-laser-ranging%28d22f689d-c9c3-4d84-aebf-94985e0b1ded%29.html) supplies the original abstract, signed fit eta=(-0.2 +/- 1.1)e-4, authors, year, volume, issue, article number and DOI. The paper uses LLR observations through January 2015 and a specified ephemeris/model; this is a cited fit, not a claim about the latest available limit. Its application to this medium requires the additional bound-cluster inertia and weak-field orbital assumptions spelled out in the manuscript.
+
+The enclosing-sphere argument uses capacity monotonicity for compact conversion regions with positive intake. It is an approximate scaling transfer to well-separated monopoles and is not asserted as an exact theorem about noncompact Gaussian tails or arbitrary signed discrete solutions.
+
+Williams, Turyshev and Boggs (2004), *Phys. Rev. Lett.* 93, 261101, DOI 10.1103/PhysRevLett.93.261101: [original preprint](https://arxiv.org/pdf/gr-qc/0411113), Eq. (3), gives the Earth-minus-Moon self-energy fraction -4.45e-10. This directly sourced contrast is used instead of treating the review's approximate -4.6e-10 Earth number as a newly calculated quantity. Its older signed eta fit is not substituted for Hofmann–Müller.

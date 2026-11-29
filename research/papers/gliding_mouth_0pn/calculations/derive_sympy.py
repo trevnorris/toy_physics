@@ -98,6 +98,28 @@ emit('compactness_slow_carrier',s.limit(Kgen/cs**2,cs,0),3/c**2)
 emit('compactness_slow_internal',s.limit(Kgen/cg**2,cg,0),3/(2*(1+z)*c**2))
 emit('carrier_inertia_fraction_rim_half',(mf.subs(energy)/Mis).subs({cs:c,z:s.Rational(1,2)}),s.Rational(2,9))
 
+# Cluster identities in the monopole-mutual approximation.
+emit('compactness_rest_energy',Kgen,E.subs(B,Beq)/((1+z)*Mgen*c**2))
+rk,rk0,qk=s.symbols('rk rk0 qk',positive=True)
+station=rho*qk**2/(8*s.pi*rk**2)+z*a-a*(1+z)*rk0**2/rk**2
+normalized=s.factor((station*rk**2/(a*rk0**2)).subs(a,2*s.pi*rho*drop**2))
+emit('cluster_stationarity',normalized,(qk/(4*s.pi*drop*rk0))**2+z*(rk/rk0)**2-1-z)
+# Each unordered edge contributes R_i R_j/d_ij to W; S=sum R_i0.
+# The local first-order drop and stationarity equations are solved before summing.
+pot,dr,dq=s.symbols('pot dr dq',real=True)
+local=s.solve([dq-dr/rk0+pot,dq+z*dr/rk0],(dq,dr))
+emit('cluster_local_intake',local[dq],-z*pot/(1+z))
+W,S=s.symbols('W S',positive=True)
+deltaQ=4*s.pi*drop*(-z/(1+z))*2*W
+Ug=-2*a*W;Mcluster=2*a*(1+z)*S/c**2
+emit('cluster_weak_binding',s.cancel((deltaQ/(4*s.pi*drop*S))/(Ug/(Mcluster*c**2))),2*z)
+epsb=s.symbols('epsb',real=True)
+emit('conditional_nordtvedt',s.diff((1+2*z*epsb)/(1+epsb),epsb).subs(epsb,0),2*z-1)
+rr,LL=s.symbols('rr LL',positive=True)
+background=4*s.pi*rr**3/(3*LL**3)
+emit('periodic_background_gauss',s.diff(background,rr),4*s.pi*rr**2/LL**3)
+emit('periodic_gradient_factor',(1-background),1-4*s.pi*rr**3/(3*LL**3))
+
 # Analytic sensitivity of this action, holding rest-energy coefficients fixed.
 ds,dw,dg,small=s.symbols('ds dw dg small',real=True)
 Mspeed=M.subs(energy).subs({cs:c*(1+small*ds),cw:c*(1+small*dw),cg:c*(1+small*dg)})
@@ -235,6 +257,33 @@ k,sigma=s.symbols('k sigma',positive=True)
 mzero=rho*qq**2/(6*s.pi**2*cs**2)*s.integrate(s.exp(-sigma*sigma*k*k),(k,0,s.oo))
 Efq=rho*qq**2/(8*s.pi*R)
 emit('outgoing_zero_frequency_mass',mzero.subs(sigma,R/s.sqrt(s.pi)),2*Efq/(3*cs**2))
+# Evaluate the convergent imaginary-frequency integral, then continue to
+# kappa=-i omega/c_s (outgoing boundary value); no hand-expanded integrand.
+kap,om=s.symbols('kap om',positive=True)
+Iimag=s.integrate(k**2*s.exp(-sigma**2*k**2)/(k**2+kap**2),(k,0,s.oo))
+Iclosed=s.sqrt(s.pi)/(2*sigma)-s.pi*kap*s.exp(kap**2*sigma**2)*s.erfc(kap*sigma)/2
+emit('impedance_imaginary_axis_integral',Iimag,Iclosed)
+outgoing=s.expand_complex(Iclosed.subs(kap,-s.I*om/cs)).rewrite(s.erfi)
+zz=om*sigma/cs;dawson=s.sqrt(s.pi)*s.exp(-zz**2)*s.erfi(zz)/2
+emit('impedance_dawson_real',s.re(outgoing),s.sqrt(s.pi)/(2*sigma)*(1-2*zz*dawson))
+emit('impedance_damping_residue',s.im(outgoing)*rho*qq**2*om/(6*s.pi**2*cs**2),rho*qq**2*om**2*s.exp(-zz**2)/(12*s.pi*cs**3))
+# Local isotropic quadratic term of the initialized periodic Green field.
+# This is a leading-background diagnostic, not the entire evolving self field.
+bgx,bgy,bgz,bgcoef,bgacc=s.symbols('bgx bgy bgz bgcoef bgacc',real=True)
+bgq,bgL,bgD,bgrho,bgR,bgcs,bgom=s.symbols('bgq bgL bgD bgrho bgR bgcs bgom',positive=True)
+bgtrial=bgcoef*(bgx**2+bgy**2+bgz**2)
+bglap=sum(s.diff(bgtrial,v,2) for v in (bgx,bgy,bgz))
+bgsolution=s.solve(-bglap+bgq/bgL**3,bgcoef)[0]
+emit('probe_background_potential_coefficient',bgsolution,bgq/(6*bgL**3))
+bgphi=bgtrial.subs(bgcoef,bgsolution)
+emit('probe_background_poisson',-sum(s.diff(bgphi,v,2) for v in (bgx,bgy,bgz)),-bgq/bgL**3)
+bgforce=(bgD*s.diff(bgphi,bgx)).subs(bgq,bgD/bgrho)
+emit('probe_background_force',bgforce,bgD**2*bgx/(3*bgrho*bgL**3))
+bgmass=bgD**2/(12*s.pi*bgrho*bgR*bgcs**2)
+bgshift=s.factor(-bgforce/(bgmass*bgacc))
+emit('probe_background_mass_shift',bgshift,-4*s.pi*bgR*bgcs**2*bgx/(bgL**3*bgacc))
+# Harmonic acceleration has the opposite sign to displacement.
+emit('probe_background_harmonic_shift',bgshift.subs(bgacc,-bgom**2*bgx),4*s.pi*bgR*bgcs**2/(bgom**2*bgL**3))
 for val in ('9.86960441298482','9.869604401089433'):
  report('ritz_error',saved=val,absolute_residual=s.N(abs(s.Float(val,30)-s.pi**2),12))
 

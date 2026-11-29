@@ -10,7 +10,8 @@ M=P/'evidence/research/pde_ledger_v3/_measurements'
 inputs=[]
 def load(name):
  p=M/('zero_pn_effective_wave_'+name+'.json')
- inputs.append({'path':str(p.relative_to(P)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
+ record={'path':str(p.relative_to(P)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+ if record not in inputs:inputs.append(record)
  return json.loads(p.read_text())
 def norm(v):return math.sqrt(sum(x*x for x in v))
 def distance(a,b):return norm([x-y for x,y in zip(a,b)])
@@ -61,5 +62,68 @@ out={'scope':'Frozen-data algebraic diagnostic, not an evolved open-domain predi
  'G_SI':G,'proton_mass_kg':mp,'c_SI':c,'h_SI':h,'rim_half_radius_m':1.5*rg,'radius_over_planck_length':1.5*rg/planck,
  'femtometre_compactness':rg/1e-15,'femtometre_zeta':1e-15/rg-1,
  'equal_radius_d_over_R_at_v_over_c_001':2/(1.5*.01**2)}}
-print(json.dumps(out,indent=2))
+
+# Initial static acceleration factors and endpoint frozen-distance references.
+absolute=[]
+for row in rows:
+ for case in row['preparations']:
+  suffix={192:'',256:'_box',384:'_box384'}[row['L']]
+  data=load('z05_d'+str(case['d0'])+suffix)
+  prep=next(r for r in data['rows'] if r['test']=='preparation')
+  end=next(r for r in data['rows'] if r['test']=='state' and abs(r['t']-24)<1e-9)
+  d=case['current_distance'];R=[1.,4.];drop=.02
+  qs=[4*math.pi*drop*R[i]*(1-R[1-i]/d)/(1-4/d**2) for i in range(2)]
+  ms=[prep['M_body'][i]+qs[i]**2/(12*math.pi*R[i]) for i in range(2)]
+  F=qs[0]*qs[1]/(4*math.pi*d*d)
+  mb=[prep['M_body'][i]+prep['D_static_box'][i]**2/(12*math.pi*R[i]) for i in range(2)]
+  mo=[prep['M_body'][i]+prep['D_static_infinite'][i]**2/(12*math.pi*R[i]) for i in range(2)]
+  Af=[prep['box_force_ratio_to_open']*mo[i]/mb[i] for i in range(2)]
+  raw=[end['G_from_a'+str(i+1)]/end['isolated_G'] for i in range(2)]
+  lag=[F/ms[i]*d*d/(end['isolated_G']*prep['M_isolated'][1-i])*(d/case['frozen_distances'][i])**2 for i in range(2)]
+  corrected=[raw[i]/Af[i] for i in range(2)]
+  boost=math.prod(prep['D_static_box'])/math.prod(prep['D_static_infinite'])
+  absolute.append(dict(L=row['L'],d0=case['d0'],intake_product_boost=boost,
+   gradient_factor=prep['box_force_ratio_to_open']/boost,
+   background_gradient_factor=1-4*math.pi*case['d0']**3/(3*row['L']**3),
+   acceleration_factor=Af,raw_G=raw,divided_G=corrected,lagged_reference=lag,
+   residual_percent=[100*(corrected[i]/lag[i]-1) for i in range(2)]))
+out['absolute_acceleration_diagnostic']=absolute
+out['background_factor_ratio_L384']=(1-4*math.pi*40**3/(3*384**3))/(1-4*math.pi*80**3/(3*384**3))
+# A separately labeled synthetic cluster spot check, not frozen trajectory data.
+import numpy as np
+rng=np.random.default_rng(20261129);Ncluster=200;Rcluster=.004
+positions=[]
+while len(positions)<Ncluster:
+ v=rng.uniform(-1,1,3)
+ if np.linalg.norm(v)<1 and all(np.linalg.norm(v-p)>2*Rcluster for p in positions):positions.append(v)
+X=np.array(positions);dist=np.linalg.norm(X[:,None,:]-X[None,:,:],axis=2)
+inverse=np.zeros_like(dist);np.divide(1,dist,out=inverse,where=dist>0)
+J=(inverse+np.eye(Ncluster)/Rcluster)/(4*math.pi)
+charges=np.linalg.solve(J,np.ones(Ncluster))
+zcluster=1e6;radii=np.full(Ncluster,Rcluster)
+for iteration in range(20):
+ jr=(inverse+np.diag(1/radii))/(4*math.pi)
+ qr=np.linalg.solve(jr,np.ones(Ncluster))
+ updated=Rcluster*np.sqrt(1+(1-(qr/(4*math.pi*Rcluster))**2)/zcluster)
+ if np.max(abs(updated-radii))<1e-16:break
+ radii=updated
+cluster=dict(seed=20261129,N=Ncluster,R0=Rcluster,Rb=1,positions=X.tolist(),
+ minimum_separation=float(dist[dist>0].min()),minimum_intake=float(charges.min()),
+ held_Q_over_isolated=float(charges.sum()/(Ncluster*4*math.pi*Rcluster)),
+ relaxed_zeta=zcluster,relaxed_Q_over_isolated=float(qr.sum()/(Ncluster*4*math.pi*Rcluster)),
+ relaxed_stationarity_residual=float(np.max(abs((qr/(4*math.pi*Rcluster))**2+zcluster*(radii/Rcluster)**2-1-zcluster))),
+ mean_field=1/(1+6/5*Ncluster*Rcluster),
+ capacity_bound_ratio=1/(Ncluster*Rcluster),
+ scope='Deterministic nonoverlapping monopole cluster, not baseline PDE data; mean field is approximate.')
+density=1000.;r0=1e-15;Rb1=(3/(4*math.pi*density))**(1/3)
+cluster['water_unity_shielding_radius_m']=math.sqrt(5*mp/(8*math.pi*density*r0))
+cluster['water_1kg_radius_m']=Rb1
+cluster['water_1kg_shielding']=8*math.pi/5*density/mp*r0*Rb1**2
+cluster['water_1kg_gravitational_energy_fraction']=-3*G/(5*Rb1*c*c)
+out['cluster_illustration']=cluster
+print(json.dumps({'cluster_raw':cluster},indent=2))
+
+
+print(json.dumps(out,indent=2),flush=True)
+if charges.min()<=0:raise ArithmeticError('Positive-intake cluster assumption failed')
 (P/'calculations/static_collapse.json').write_text(json.dumps(out,indent=2)+'\n')

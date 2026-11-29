@@ -51,6 +51,27 @@ for key,label,ls in [('P_body',r'$P_{\mathrm{body},x}$','-'),('P_field',r'$P_{\p
  ax.plot([r['t'] for r in states],[r[key][0] for r in states],ls=ls,label=label)
 ax.axvline(40,color='.35',ls=':',lw=1);ax.set(xlabel=r'Substrate time $t$',ylabel=r'Longitudinal momentum');ax.ticklabel_format(axis='y',style='sci',scilimits=(0,0),useMathText=True);ax.legend(loc='upper left')
 save(fig,'momentum','state rows from crossing trajectory, x components of saved canonical momenta')
+probe_path=P/'calculations/single_mouth_probe.json'
+inputs.append({'path':str(probe_path.relative_to(P)),'sha256':hashlib.sha256(probe_path.read_bytes()).hexdigest()})
+probe=json.loads(probe_path.read_text())
+fig,axes=plt.subplots(1,2,figsize=(7.0,3.3))
+curve=probe['analytic_curve'];freq=[r['omega'] for r in curve]
+axes[0].plot(freq,[r['real_normalized'] for r in curve],color='k',lw=1,label='Outgoing analytic')
+axes[1].plot(freq,[r['gamma_over_M0'] for r in curve],color='k',lw=1,label='Outgoing analytic')
+for r in probe['results']:
+ if not r['case'].startswith('primary'):continue
+ if 'omega' not in r:
+  axes[0].plot(0,r['Mf_over_open'],'s',color='C0',label='Raw plateau')
+  axes[0].plot(0,r['background_accounted']['Mf_over_open'],'D',color='C1',mfc='none',markersize=7,label='Background-accounted plateau')
+ else:
+  axes[0].plot(r['omega'],r['Re_Mf_measured']/r['M0_open'],'o',color='C0')
+  axes[1].plot(r['omega'],r['gamma_measured']/r['M0_open'],'o',color='C0')
+for ax in axes:
+ ax.plot([],[],'o',color='C0',label='Oscillating PDE');ax.set_xlabel(r'Frequency $\omega$');ax.grid(alpha=.18)
+axes[0].legend(fontsize=8,loc='lower left');axes[1].legend(fontsize=8,loc='upper left')
+axes[0].set_ylabel(r'$\mathrm{Re}\,M_f(\omega)/M_f(0)$')
+axes[1].set_ylabel(r'$\gamma(\omega)/M_f(0)$')
+save(fig,'impedance','Saved primary responses, raw and uniform-background-accounted plateau means, and outgoing curve; no fitted coefficient or new evolution')
 manifest={'baseline_commit':'a635c83c9f8394daf071c9c007cc9ce8d3977428','renderer':'render_figures.py','renderer_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'inputs':inputs,'figures':outputs,'physics_evolutions':0,'fits':0,'backend':matplotlib.__version__,'command':'python3 reproduce.py figures','determinism':'Fixed style, fonts and data order; PDF timestamps omitted. Exact bytes depend on pinned matplotlib/font environment.'}
 (F/'provenance.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print(json.dumps({'vector_figures':len(outputs),'physics_evolutions':0}))

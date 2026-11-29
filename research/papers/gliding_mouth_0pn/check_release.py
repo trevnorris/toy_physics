@@ -16,8 +16,10 @@ def main():
  for r in manifest['files']:
   if hashlib.sha256((root/r['path']).read_bytes()).hexdigest()!=r['sha256']:raise RuntimeError('Extracted hash mismatch')
  commands=[['bash','build.sh'],[sys.executable,'validate_package.py']]
- plans=[]
- targets=['static-collapse','static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','gliding-summary','rim-summary']
+ plans=[[sys.executable,'reproduce.py','single-mouth-probe','--plan']]
+ targets=['single-mouth-summary','static-collapse','static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','gliding-summary','rim-summary']
+ for case in ['primary-0','primary-0.3','primary-0.5','primary-0.7','primary-1','box-0','box-0.7','grid-0','grid-0.7','dt-0.7']:
+  plans.append([sys.executable,'reproduce.py','single-mouth-probe','--case',case,'--plan'])
  for t in targets:plans.append([sys.executable,'reproduce.py',t,'--plan'])
  for p in sorted((root/'evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs').glob('*.json')):
   plans.append([sys.executable,'reproduce.py','wave','--case',p.stem,'--plan'])

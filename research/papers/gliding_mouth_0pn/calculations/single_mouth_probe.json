@@ -1,11 +1,137 @@
 {
   "scope": "Post-baseline fixed-width axial single-mouth PDE; no pair forcing. Analytic impedance comparison in linear response, before image return. Uniform periodic return remains imposed.",
+  "refinement": [
+    {
+      "omega": 0.3,
+      "coarse_case": "primary-0.3",
+      "fine_case": "dt-0.3",
+      "window": [
+        58.11209795213609,
+        100
+      ],
+      "reactive_mass": {
+        "coarse_relative_error": 0.0003953798037754641,
+        "fine_relative_error": 0.00013684145755532562,
+        "signed_error_ratio": 2.889327626575523,
+        "richardson_relative_residual": 5.0662008815279456e-05,
+        "coarse_measured": 0.0016544828538163003,
+        "fine_measured": 0.0016540552758119538,
+        "richardson_normalized_response": 1.0000506620088152
+      },
+      "damping": {
+        "coarse_relative_error": 0.0002516748307199723,
+        "fine_relative_error": 0.00022240659640027083,
+        "signed_error_ratio": 1.131597869817794,
+        "richardson_relative_residual": 0.00021265051829370366,
+        "coarse_measured": 0.00015329472651939927,
+        "fine_measured": 0.00015329024100092418,
+        "richardson_normalized_response": 1.0002126505182938
+      }
+    },
+    {
+      "omega": 0.5,
+      "coarse_case": "primary-0.5",
+      "fine_case": "dt-0.5",
+      "window": [
+        49.73451754256331,
+        100
+      ],
+      "reactive_mass": {
+        "coarse_relative_error": 0.0010943003330907697,
+        "fine_relative_error": 0.0002955847880394824,
+        "signed_error_ratio": 3.702153755438185,
+        "richardson_relative_residual": 2.9346273022386644e-05,
+        "coarse_measured": 0.001489405249511658,
+        "fine_measured": 0.0014882169387543994,
+        "richardson_normalized_response": 1.0000293462730223
+      },
+      "damping": {
+        "coarse_relative_error": 0.00012070867554503373,
+        "fine_relative_error": 3.00888472157812e-05,
+        "signed_error_ratio": 4.011741449560209,
+        "richardson_relative_residual": -1.1776222730297548e-07,
+        "coarse_measured": 0.0004046219244031016,
+        "fine_measured": 0.00040458526205911465,
+        "richardson_normalized_response": 0.9999998822377727
+      }
+    },
+    {
+      "omega": 0.7,
+      "coarse_case": "primary-0.7",
+      "fine_case": "dt-0.7",
+      "window": [
+        48.072062969230345,
+        75
+      ],
+      "reactive_mass": {
+        "coarse_relative_error": 0.002472690549225609,
+        "fine_relative_error": 0.0006312335304292649,
+        "signed_error_ratio": 3.917235745610784,
+        "richardson_relative_residual": 1.7414524163816836e-05,
+        "coarse_measured": 0.0012622641817003804,
+        "fine_measured": 0.0012599455098257703,
+        "richardson_normalized_response": 1.0000174145241638
+      },
+      "damping": {
+        "coarse_relative_error": 0.0002672963258392169,
+        "fine_relative_error": 6.631268209522645e-05,
+        "signed_error_ratio": 4.0308477563216885,
+        "richardson_relative_residual": -6.818658194370405e-07,
+        "coarse_measured": 0.000734837780658731,
+        "fine_measured": 0.0007346901297530754,
+        "richardson_normalized_response": 0.9999993181341805
+      }
+    },
+    {
+      "omega": 1.0,
+      "coarse_case": "primary-1",
+      "fine_case": "dt-1",
+      "window": [
+        43.451332235383724,
+        100
+      ],
+      "reactive_mass": {
+        "coarse_relative_error": 0.007341332908111342,
+        "fine_relative_error": 0.0018430734671317506,
+        "signed_error_ratio": 3.983201450746376,
+        "richardson_relative_residual": 1.0320320138553404e-05,
+        "coarse_measured": 0.0008521218052082846,
+        "fine_measured": 0.0008474707632953622,
+        "richardson_normalized_response": 1.0000103203201385
+      },
+      "damping": {
+        "coarse_relative_error": 0.0006825423481937598,
+        "fine_relative_error": 0.00017053573666059307,
+        "signed_error_ratio": 4.00234204020347,
+        "richardson_relative_residual": -1.3313385046250423e-07,
+        "coarse_measured": 0.0012754784747803954,
+        "fine_measured": 0.0012748258668015845,
+        "richardson_normalized_response": 0.9999998668661495
+      }
+    }
+  ],
+  "llr_convention_arithmetic": {
+    "direct_eta": -2e-05,
+    "direct_eta_sigma": 0.00011,
+    "earth_moon_ratio": -3e-14,
+    "earth_moon_sigma": 5e-14,
+    "negative_self_energy_contrast": -4.45e-10,
+    "converted_eta": 6.741573033707865e-05,
+    "converted_eta_sigma": 0.00011235955056179776,
+    "direct_zeta_offset": -1e-05,
+    "direct_zeta_sigma": 5.5e-05,
+    "direct_absolute_one_sigma_envelope": 6.500000000000001e-05,
+    "converted_zeta_offset": 3.370786516853932e-05,
+    "converted_zeta_sigma": 5.617977528089888e-05,
+    "converted_absolute_one_sigma_envelope": 8.98876404494382e-05
+  },
+  "refinement_scope": "Signed relative errors; Richardson applied to response divided by each run analytic mean-D-squared reference. Two levels assume dt^2 dominance; a third step size is absent.",
   "compression_checks": {
     "norm": 1.7763568394002505e-15,
     "drop": 3.019806626980426e-14,
     "gradient": 0.0
   },
-  "source_sha256": "0f3cbb5922426f5f3c15e41524c20ad8c74d54f320219f969fed03386b43b804",
+  "source_sha256": "3def65cf42063b42b7381cc7f3fffb2db877900a79144cd5961662f7ae1943cf",
   "inputs": [
     {
       "path": "calculations/single_mouth_runs/primary-0.json",
@@ -46,6 +172,18 @@
     {
       "path": "calculations/single_mouth_runs/dt-0.7.json",
       "sha256": "14e47172ad97493a04998de286b3d2cc63bfe6443c9640b169d1f08d1b448dc5"
+    },
+    {
+      "path": "calculations/single_mouth_runs/dt-0.3.json",
+      "sha256": "7ec1a020fbdfe34725c8724877c647a023354acba20039c2f9923efded45c04b"
+    },
+    {
+      "path": "calculations/single_mouth_runs/dt-0.5.json",
+      "sha256": "e08998f1bec8b1a454b3ddaaa57d4e8c9167232944ed3e7ad682ce7b93cdacd3"
+    },
+    {
+      "path": "calculations/single_mouth_runs/dt-1.json",
+      "sha256": "b1061b352b6c34b45e9898231fc9977028c59c6f5baa1b60eca9630739e39b9f"
     }
   ],
   "results": [
@@ -7785,6 +7923,123 @@
         -0.004986976257568702
       ],
       "background_harmonic_shift_over_M0": 1.2228800923833239e-05
+    },
+    {
+      "case": "dt-0.3",
+      "window": [
+        58.11209795213609,
+        100
+      ],
+      "cycles": 2,
+      "M0_open": 0.001752334610356541,
+      "Mbody": 0.005864306286700947,
+      "maximum_v_squared": 2.866848410522554e-08,
+      "maximum_probe_drop_fraction": 2.3559945504169647e-07,
+      "max_constraint": 9.998946115530316e-15,
+      "max_velocity_constraint": 1.5197217771274473e-16,
+      "max_energy_work_residual": 2.2801506796783475e-14,
+      "max_energy_transfer": 1.2980569891532512e-09,
+      "energy_residual_over_transfer": 1.7565874986472944e-05,
+      "omega": 0.3,
+      "Re_Mf_measured": 0.0016540552758119538,
+      "Re_Mf_exact": 0.0016538289634460486,
+      "Re_Mf_relative_error": 0.00013684145755532562,
+      "gamma_measured": 0.00015329024100092418,
+      "gamma_exact": 0.00015325615582093065,
+      "gamma_relative_error": 0.00022240659640027083,
+      "force_phasor": [
+        -2.8370536048772583e-15,
+        -2.570242388466919e-07
+      ],
+      "velocity_phasor": [
+        0.00011343008771779434,
+        -7.709006000618873e-06
+      ],
+      "velocity_fit_rms": 4.864655586371675e-09,
+      "force_fit_rms": 1.7400083916171908e-14,
+      "Z": [
+        0.00015329024100092418,
+        -0.00225550846875387
+      ],
+      "background_harmonic_shift_over_M0": 6.657902725198096e-05
+    },
+    {
+      "case": "dt-0.5",
+      "window": [
+        49.73451754256331,
+        100
+      ],
+      "cycles": 4,
+      "M0_open": 0.001752334612951391,
+      "Mbody": 0.005864306286700947,
+      "maximum_v_squared": 5.046659387131888e-09,
+      "maximum_probe_drop_fraction": 1.067881983200154e-08,
+      "max_constraint": 9.998946115530316e-15,
+      "max_velocity_constraint": 1.263552062055412e-16,
+      "max_energy_work_residual": 6.794882009432183e-15,
+      "max_energy_transfer": 1.2752418652312025e-10,
+      "energy_residual_over_transfer": 5.328308452452088e-05,
+      "omega": 0.5,
+      "Re_Mf_measured": 0.0014882169387543994,
+      "Re_Mf_exact": 0.0014877771744536386,
+      "Re_Mf_relative_error": 0.0002955847880394824,
+      "gamma_measured": 0.00040458526205911465,
+      "gamma_exact": 0.0004045730889212545,
+      "gamma_relative_error": 3.00888472157812e-05,
+      "force_phasor": [
+        -4.1978087937723704e-16,
+        -2.5702423762766637e-07
+      ],
+      "velocity_phasor": [
+        6.907791149375671e-05,
+        -7.602262376328076e-06
+      ],
+      "velocity_fit_rms": 2.0007402071339562e-10,
+      "force_fit_rms": 4.0988279792317936e-16,
+      "Z": [
+        0.00040458526205911465,
+        -0.0036762616127276734
+      ],
+      "background_harmonic_shift_over_M0": 2.3968449810713143e-05
+    },
+    {
+      "case": "dt-1",
+      "window": [
+        43.451332235383724,
+        100
+      ],
+      "cycles": 9,
+      "M0_open": 0.001752334605603287,
+      "Mbody": 0.005864306286700947,
+      "maximum_v_squared": 1.4404533501662438e-09,
+      "maximum_probe_drop_fraction": 3.2427228448376806e-09,
+      "max_constraint": 9.998946115530316e-15,
+      "max_velocity_constraint": 1.3514830954298857e-16,
+      "max_energy_work_residual": 1.3396486151356243e-14,
+      "max_energy_transfer": 9.16803742298522e-11,
+      "energy_residual_over_transfer": 0.0001461216346889015,
+      "omega": 1.0,
+      "Re_Mf_measured": 0.0008474707632953622,
+      "Re_Mf_exact": 0.000845911685911522,
+      "Re_Mf_relative_error": 0.0018430734671317506,
+      "gamma_measured": 0.0012748258668015845,
+      "gamma_exact": 0.0012746085005019977,
+      "gamma_relative_error": 0.00017053573666059307,
+      "force_phasor": [
+        -1.5608587598157217e-16,
+        -2.5702423671273367e-07
+      ],
+      "velocity_phasor": [
+        3.696108003135935e-05,
+        -7.020337638451833e-06
+      ],
+      "velocity_fit_rms": 5.449677638586711e-11,
+      "force_fit_rms": 1.5536220679854853e-16,
+      "Z": [
+        0.0012748258668015845,
+        -0.0067117770499963095
+      ],
+      "background_harmonic_shift_over_M0": 5.992112452678286e-06
     }
   ],
   "energy_identity": "d(Tbody+Efield)/dt = D*dU/dt*X from the time-dependent constraint; trapezoid work integral at every step.",

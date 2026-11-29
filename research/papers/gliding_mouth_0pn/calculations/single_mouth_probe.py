@@ -10,7 +10,7 @@ import numpy as np
 P=Path(__file__).resolve().parents[1]
 CASES={}
 for label,L,N,dt,end in [('primary',128,255,.1,100),('box',96,191,.1,80),('grid',128,191,.1,100),('dt',128,255,.05,100)]:
- for w in ([0,.3,.5,.7,1.] if label=='primary' else [0,.7] if label!='dt' else [.7]):
+ for w in ([0,.3,.5,.7,1.] if label=='primary' else [0,.7] if label!='dt' else [.3,.5,.7,1.]):
   CASES[f'{label}-{w:g}']=dict(L=L,N=N,dt=dt,end=end,omega=w,U0=1e-6,ramp=20.)
 def probe(t,c):
  T=c['ramp'];x=min(max(t/T,0.),1.)

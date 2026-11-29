@@ -4,7 +4,7 @@ import json,hashlib,math
 import numpy as np
 from scipy.special import dawsn
 P=Path(__file__).resolve().parents[1]
-cases=['primary-0','primary-0.3','primary-0.5','primary-0.7','primary-1','box-0','box-0.7','grid-0','grid-0.7','dt-0.7']
+cases=['primary-0','primary-0.3','primary-0.5','primary-0.7','primary-1','box-0','box-0.7','grid-0','grid-0.7','dt-0.7','dt-0.3','dt-0.5','dt-1']
 results=[];inputs=[]
 for name in cases:
  f=P/'calculations/single_mouth_runs'/(name+'.json');d=json.loads(f.read_text())
@@ -59,6 +59,29 @@ for name in cases:
    velocity_fit_rms=vr,force_fit_rms=fr,Z=[Z.real,Z.imag])
   r['background_harmonic_shift_over_M0']=float(4*np.pi/(w*w*c['L']**3))
  results.append(r)
+# Normalize each response by its own measured mean D^2 analytic reference.
+# Richardson assumes a leading dt^2 term; two levels cannot establish the order
+# independently of a residual floor. Report signed errors without acceptance targets.
+bycase={r['case']:r for r in results};refinement=[]
+for w in [.3,.5,.7,1.]:
+ tag=format(w,'g');coarse=bycase['primary-'+tag];fine=bycase['dt-'+tag]
+ item={'omega':w,'coarse_case':coarse['case'],'fine_case':fine['case'],'window':coarse['window']}
+ if coarse['window']!=fine['window']:raise ValueError('Refinement windows differ')
+ for observable,key in [('reactive_mass','Re_Mf'),('damping','gamma')]:
+  ec=coarse[key+'_relative_error'];ef=fine[key+'_relative_error']
+  item[observable]={'coarse_relative_error':ec,'fine_relative_error':ef,
+   'signed_error_ratio':ec/ef,'richardson_relative_residual':(4*ef-ec)/3,
+   'coarse_measured':coarse[key+'_measured'],'fine_measured':fine[key+'_measured'],
+   'richardson_normalized_response':1+(4*ef-ec)/3}
+ refinement.append(item)
+llr={'direct_eta':-.2e-4,'direct_eta_sigma':1.1e-4,'earth_moon_ratio':-3e-14,
+ 'earth_moon_sigma':5e-14,'negative_self_energy_contrast':-4.45e-10}
+llr['converted_eta']=llr['earth_moon_ratio']/llr['negative_self_energy_contrast']
+llr['converted_eta_sigma']=llr['earth_moon_sigma']/abs(llr['negative_self_energy_contrast'])
+for route in ['direct','converted']:
+ llr[route+'_zeta_offset']=llr[route+'_eta']/2
+ llr[route+'_zeta_sigma']=llr[route+'_eta_sigma']/2
+ llr[route+'_absolute_one_sigma_envelope']=abs(llr[route+'_zeta_offset'])+llr[route+'_zeta_sigma']
 # Independent small full-cube vs compressed sums for a nontrivial axial field.
 n=3;idx=np.arange(-n,n+1);kx,ky,kz=np.meshgrid(idx,idx,idx,indexing='ij')
 k2=kx*kx+ky*ky+kz*kz;g=np.exp(-.07*k2)
@@ -73,7 +96,7 @@ checks={'norm':float(abs(np.vdot(full,full)-np.vdot(reduced,reduced))),
 print(json.dumps({'compression_checks':checks}),flush=True)
 if max(checks.values())>1e-12:raise ArithmeticError('Fourier compression control failed')
 out={'scope':'Post-baseline fixed-width axial single-mouth PDE; no pair forcing. Analytic impedance comparison in linear response, before image return. Uniform periodic return remains imposed.',
- 'compression_checks':checks,'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'inputs':inputs,'results':results,
+ 'refinement':refinement,'llr_convention_arithmetic':llr,'refinement_scope':'Signed relative errors; Richardson applied to response divided by each run analytic mean-D-squared reference. Two levels assume dt^2 dominance; a third step size is absent.','compression_checks':checks,'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'inputs':inputs,'results':results,
  'energy_identity':'d(Tbody+Efield)/dt = D*dU/dt*X from the time-dependent constraint; trapezoid work integral at every step.',
  'demodulation':'Least squares cos,sin,constant,linear trend over complete-period windows; convention exp(-i omega t). No analytic response used to evolve or fit a parameter.',
  'analytic_curve':[{'omega':float(w),'real_normalized':float(1-2*w/np.sqrt(np.pi)*dawsn(w/np.sqrt(np.pi))),

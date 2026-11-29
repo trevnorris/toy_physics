@@ -1,6 +1,6 @@
 """Standalone guarded entry points. No Git, network, production states or shared paths.
 Use --plan to describe commands without launching them. The single-mouth target
-defaults to the ten-case suite and its summary; --case selects one evolution.
+defaults to the thirteen-case suite and its summary; --case selects one evolution.
 """
 from pathlib import Path
 import argparse,datetime,hashlib,json,subprocess,sys
@@ -12,7 +12,7 @@ def main():
  ap.add_argument('target',choices=['single-mouth-probe','single-mouth-summary','static-collapse','static-box-bias','figures','algebra-sympy','algebra-wolfram','m1','m2','reserved','ode','wave','ode-summary','wave-summary','rigid-gliding','gliding-controls','virial','rim','energy-sympy','energy-wolfram','rigid-throat','gliding-summary','rim-summary'])
  ap.add_argument('--case');ap.add_argument('--plan',action='store_true');a=ap.parse_args()
  if a.target=='single-mouth-probe' and a.case is None:
-  cases=['primary-0','primary-0.3','primary-0.5','primary-0.7','primary-1','box-0','box-0.7','grid-0','grid-0.7','dt-0.7']
+  cases=['primary-0','primary-0.3','primary-0.5','primary-0.7','primary-1','box-0','box-0.7','grid-0','grid-0.7','dt-0.7','dt-0.3','dt-0.5','dt-1']
   commands=[[sys.executable,str(P/'reproduce.py'),a.target,'--case',case] for case in cases]
   commands.append([sys.executable,str(P/'reproduce.py'),'single-mouth-summary'])
   if a.plan:

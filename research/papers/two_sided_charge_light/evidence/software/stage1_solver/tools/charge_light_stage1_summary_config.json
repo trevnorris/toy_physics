@@ -1,0 +1,22 @@
+{
+ "base_commit":"356445e1",
+ "measurements":{
+ "em":"research/pde_ledger_v3/_measurements/charge_light_stage1_em.json",
+ "bulk":"research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+ "balance":"research/pde_ledger_v3/_measurements/charge_light_stage1_balance.json",
+ "lattice_remaining":"research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_remaining.json",
+ "lattice_refined":"research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_refined.json",
+ "checks":"research/pde_ledger_v3/_measurements/charge_light_stage1_checks.json"
+ },
+ "runs":[
+ {"label":"lattice_A_initial","log_directory":"_scratch/s11c/charge_light_stage1_lattice_02"},
+ {"label":"em","log_directory":"_scratch/s11c/charge_light_stage1_em"},
+ {"label":"bulk","log_directory":"_scratch/s11c/charge_light_stage1_bulk"},
+ {"label":"lattice_remaining","log_directory":"_scratch/s11c/charge_light_stage1_lattice_remaining"},
+ {"label":"balance","log_directory":"_scratch/s11c/charge_light_stage1_balance"},
+ {"label":"lattice_refined","log_directory":"_scratch/s11c/charge_light_stage1_lattice_refinement"},
+ {"label":"checks","log_directory":"_scratch/s11c/charge_light_stage1_checks"}
+ ],
+ "sources":["software/stage1_solver/tools/charge_light_stage1_em.py","software/stage1_solver/tools/charge_light_stage1_bulk.py","software/stage1_solver/tools/charge_light_stage1_balance.py","software/stage1_solver/tools/charge_light_stage1_lattice.py","software/stage1_solver/tools/charge_light_stage1_checks.py","software/stage1_solver/tools/charge_light_stage1_summary.py","software/stage1_solver/tools/charge_light_stage1_summary_config.json","scripts/s11c_guarded_run.py"],
+ "baselines":["software/stage1_solver/tools/force_live_band_cleanup.py","software/stage1_solver/tools/mouth_torsion_power.py","software/stage1_solver/reports/force_live_band_cleanup.md","software/stage1_solver/reports/zero_pn_effective_closeout.md","software/stage1_solver/reports/mouth_free_flux.md","software/em_charge_attribute/magnetism_moving_throat_result.md"]
+}

@@ -1,0 +1,11 @@
+# Author report: final derivation and pulsar revision
+
+Completed the consistent-branch correction, exact retained-monopole orbit average, four verified primary references, and explicit derivation coverage. Both CAS engines pass 201 matching checks, including action variations, canonical densities, Fourier normalization, finite-speed kernels, moving-cavity phase gauge, anomaly Jacobian and independently averaged orbital quadrupole. The bound-orbit domain is explicit. Constitutive laws and external analytic premises are labeled; same-author agreement is not a formal proof or independent review.
+
+Read manuscript.pdf, calculations/DERIVATION_MAP.md, calculations/COVERAGE.md, calculations/verification.json and CLAIM_EVIDENCE.md. All 54 numbered display environments are pinned to the map; additional inline derivations and frozen hard-sphere CAS evidence are traced separately.
+
+The relaxed/contracted kinetic branch gives eta_N=2*zeta with root zero; fully held widths give 2*zeta+11/6>0 for nonnegative zeta. The mixed zeta=1/12 mapping is removed. Conditional retained-monopole/GR ratios are 0.014716388471442469 and 0.058865553885769875 for B1913+16, and 0.0005893131508392208 and 0.0023572526033568833 for J0737 (coefficient squared 1 and 4). Explicit positive-excess budgets imply Q-dot suppression factors about 2–6, rather than the review's generic 3–10. This comparison assumes a GR tensor completion and unchanged Kepler dynamics; stellar charge, strong-field suppression and other scalar multipoles/interference remain unresolved.
+
+The PDF has 27 pages, 208 abstract words and 38 whole-word occurrences of “not”; final TeX/BibTeX warnings and overfull boxes are zero. The release is rebuilt and checked from a fresh offline extraction; its checksum is in release/SHA256SUMS. All 105 baseline files and 13 saved trajectories are unchanged; no new evolution was launched. The previous numerical observables are retained exactly.
+
+No commit or push was made; preceding HEAD is 5e397bae, with immutable scientific baseline a635c83c. R4 remains paused at accepted step 10; radius 3 remains blind. Formal two-leg review, microscopic obligations, a complete PN/strong-field theory, and author/license/DOI metadata remain pending. AUTHOR_DECISIONS.md lists the outstanding decisions for submission.

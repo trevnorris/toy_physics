@@ -1,0 +1,66 @@
+{
+  "archive_sha256": "70958d255229a9abaf6f29ffcc01bad2dd265c5ad65659bc2ec332e7939c2f31",
+  "payload_files": 227,
+  "safe_members_and_hashes": true,
+  "reproduced": {
+    "calculations/b1_results.json": true,
+    "NUMBER_PROVENANCE.json": true,
+    "numbers.tex": true,
+    "figures/transport.pdf": true,
+    "figures/causal_em.pdf": true,
+    "figures/retardation.pdf": true,
+    "figures/guided_interface.pdf": true,
+    "figures/bulk_response.pdf": true
+  },
+  "mechanical_validation": {
+    "mechanical_integrity": "pass",
+    "scientific_review": "not performed",
+    "scope": "Mechanical packaging, source identity, selection and formatting only; not independent scientific review.",
+    "errors": []
+  },
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "calculations/b1_saved_data.py",
+      "--input",
+      "calculations/b1_config.json",
+      "--output",
+      "calculations/b1_results.json"
+    ],
+    [
+      "/usr/bin/python3",
+      "render_figures.py",
+      "--input",
+      ".",
+      "--output",
+      "figures"
+    ],
+    [
+      "/usr/bin/python3",
+      "prepare_numbers.py",
+      "--input",
+      "number_selection.json",
+      "--output",
+      "NUMBER_PROVENANCE.json",
+      "--tex-output",
+      "numbers.tex"
+    ],
+    [
+      "bash",
+      "build.sh"
+    ],
+    [
+      "/usr/bin/python3",
+      "validate_package.py",
+      "--input",
+      ".",
+      "--output",
+      "validation"
+    ]
+  ],
+  "network_required": false,
+  "git_required": false,
+  "archived_physics_executed": false,
+  "CAS_replayed": false,
+  "note": "CAS source/input hashes and paired residuals validated; licensed symbolic rerun is a separate explicit command. PDF timestamps may differ."
+}

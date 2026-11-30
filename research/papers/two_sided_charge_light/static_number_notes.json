@@ -1,0 +1,141 @@
+{
+  "report_only_numbers": [
+    {
+      "id": "B1-residual-range",
+      "source": "evidence/software/stage1_solver/reports/charge_light_stage2_methods.md",
+      "text_anchor": "`~3%\u20136%` periodic-box residual",
+      "original_literal": "~3%\u20136%",
+      "rounded_display": "roughly 3\u20136%",
+      "units": "percent",
+      "preparation": "reviewed corrected E1/E2 comparison",
+      "statistic_window": "late-window range of diagnostic alternatives",
+      "kind": "review interpretation",
+      "full_precision_available": false,
+      "limitation": "Approximate range, not an error bar or fit."
+    },
+    {
+      "id": "sharp-percent-gap",
+      "source": "evidence/software/stage1_solver/reports/charge_light_stage2_methods.md",
+      "text_anchor": "discrepancy remains approximately 0.85%",
+      "original_literal": "approximately 0.85%",
+      "rounded_display": "approximately 0.85%",
+      "units": "percent of fixed continuum delay",
+      "preparation": "refined sharp thinning",
+      "statistic_window": "half-input delay gap, final packet window",
+      "kind": "rounded saved-data comparison",
+      "full_precision_available": true,
+      "full_precision_source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "full_precision_selector": "/rows/7/half_input_ratio",
+      "limitation": "The exact ratio is separately recorded in number id fineratio; percentage is the reviewed rounded interpretation, not an extrapolation."
+    },
+    {
+      "id": "N1-sharp-metric-energy",
+      "source": "evidence/software/stage1_solver/reports/charge_light_stage2_methods.md",
+      "text_anchor": "`\u22121.1\u00d710\u207b\u2074` with it vs. `+1.5%` without",
+      "original_literal": [
+        "\u22121.1\u00d710\u207b\u2074",
+        "+1.5%"
+      ],
+      "rounded_display": [
+        "-1.1e-4",
+        "+1.5%"
+      ],
+      "units": "signed relative physical energy discrepancy (second value percent)",
+      "preparation": "sharp-metric O(h^2) physical energy convergence, with and without (s/J) partial_xi U cross-term",
+      "statistic_window": "saved N1 sensitivity report; no underlying full-precision N1 output pinned",
+      "kind": "report-only metric control",
+      "full_precision_available": false,
+      "limitation": "Preserves original report precision; not a new ablation, nor isolated causal test of interface law"
+    }
+  ],
+  "structural_and_imposed_numbers": [
+    {
+      "id": "lattice-size",
+      "display": "32^3; 15 per cell; two rolls; 491,522 DOF",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_remaining.json",
+      "selector": "/rows/0",
+      "units": "counts",
+      "kind": "imposed preparation",
+      "preparation": "real-coordinate angular lattice",
+      "statistic_window": "setup",
+      "limitation": "15 lattice coordinates are distinct from the separate 15-coordinate homogeneous bulk census."
+    },
+    {
+      "id": "EM-run-count",
+      "display": "seven runs",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics.json",
+      "selector": "/runs",
+      "units": "count",
+      "kind": "inventory",
+      "selection_rule": "names em_e1, em_e2, em_e3_parallel, em_e3_antiparallel, em_e3_turnon, em_e4_grid, em_e4_dt",
+      "statistic_window": "completed manifest inventory",
+      "limitation": "The E1\u2013E4 family comprises seven configurations, not four runs."
+    },
+    {
+      "id": "sharp-run-count",
+      "display": "five runs; two resolutions; no refined thickening",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows",
+      "units": "count",
+      "kind": "inventory",
+      "selection_rule": "test=sharp_run",
+      "statistic_window": "completed sharp summary",
+      "limitation": "No extrapolated continuum order."
+    },
+    {
+      "id": "audit-counts",
+      "display": "101 checks; 98 compatible; three incompatible",
+      "source": "evidence/research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json",
+      "selector": "/rows",
+      "units": "count",
+      "kind": "inventory including negative controls",
+      "selection_rule": "test=dimension_check, then compatible boolean",
+      "statistic_window": "saved audit",
+      "limitation": "Not 101 compatible identities or physics passes."
+    },
+    {
+      "id": "mode-counts",
+      "display": "15 bulk coordinates = 3 U + 12 theta; 3 zero, 9 internal gapped, 3 coupled gapped",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows",
+      "units": "count",
+      "kind": "declared homogeneous block and saved census",
+      "selection_rule": "test=bulk_census; brane modes are separate test=mode records",
+      "statistic_window": "homogeneous bulk wavevector samples",
+      "limitation": "Not the combined brane/bulk mode count; local gapped helicity2 is not a gravitational wave."
+    },
+    {
+      "id": "four-box-numbers",
+      "display": "1, .02, 8, 2, 1, 4, 8192, 80, 1/64; bare 1/sqrt(2), loaded approximately .484346",
+      "source": "evidence/research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json",
+      "selector": "/rows",
+      "units": "independent native box units; physical dimensions in each box record",
+      "kind": "imposed registry and saved speed benchmark",
+      "selection_rule": "test=unit_registry and test=lattice_EM_map; exact loaded speed id cphase",
+      "statistic_window": "reference conversions, not measured SI constants",
+      "limitation": "Independent M,L,T,Q,Theta and ell_U scales remain."
+    },
+    {
+      "id": "analytic-constants",
+      "display": "0,1,2,3,4,8,12,15,pi,2pi,4/3,399/400, +/-1, +/-2, 1/2, g=2, E=hbar omega",
+      "source": "CLAIM_EVIDENCE.json",
+      "selector": "/claims",
+      "units": "exact coefficients, identities or explicitly excluded quantum claims",
+      "kind": "exact mathematical/structural constants, not measured values",
+      "selection_rule": "C01,C04,C06,C10,C12\u2013C18 equation/source map",
+      "statistic_window": "none",
+      "limitation": "Identities hold under their stated laws. Mentioned quantum relations and spin are non-claims; no quantum parameter was calibrated."
+    },
+    {
+      "id": "EM-windows-and-crossings",
+      "display": "0\u201330; 8\u201314; 24\u201330; older 25\u201330; partner 20; cross-image 44",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows",
+      "units": "EM substrate time",
+      "kind": "imposed/selected windows and geometric comparison",
+      "selection_rule": "em_summary time_end/pre_window; closeout_LW_rows window; raw em_e1 /rows/1 causal_partner_crossing_time and cross_image_time; old summary code mask t>=25",
+      "statistic_window": "as displayed",
+      "limitation": "The two late windows are deliberately distinguished; no box extrapolation."
+    }
+  ]
+}

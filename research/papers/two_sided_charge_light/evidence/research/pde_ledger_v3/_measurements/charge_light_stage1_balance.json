@@ -1,0 +1,757 @@
+{
+  "config": {
+    "base_commit": "356445e1",
+    "rho_bulk": 1,
+    "Q_volume": 1,
+    "core_radius": 1,
+    "cv_outer_radii": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "delta_pressures": [
+      0,
+      0.001
+    ],
+    "dimple_radii": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "chiral_stiffnesses": [
+      0,
+      0.001,
+      0.01
+    ],
+    "optical_wave_numbers": [
+      0.0001,
+      0.01,
+      0.1,
+      1
+    ],
+    "gyroscopic_coefficients": [
+      0,
+      0.001,
+      0.01
+    ]
+  },
+  "source_sha256": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+  "rows": [
+    {
+      "test": "closed_4D_CV",
+      "half_solid_angle": "pi**2",
+      "velocity": "Q_volume/(pi**2*r**3)",
+      "normal_angular_integral": "4*pi/3",
+      "outer_advective": "4*Q_volume**2*rho_bulk/(3*pi**3*r**3)",
+      "outer_Bernoulli": "-2*Q_volume**2*rho_bulk/(3*pi**3*r**3)",
+      "outer_net": "2*Q_volume**2*rho_bulk/(3*pi**3*r**3)",
+      "plane_pressure_momentum_flux": "2*Q_volume**2*rho_bulk/(3*pi**3*r0**3) - 2*Q_volume**2*rho_bulk/(3*pi**3*L**3)",
+      "inner_core_momentum_flux": "-2*Q_volume**2*rho_bulk/(3*pi**3*r0**3)",
+      "complete_flux_sum": "0",
+      "scope": "steady incompressible radial discharge into +w half-space; delta p=-rho v^2/2; ambient pressure subtracted consistently; core injection stress required, not inferred from vanishing far advective flux"
+    },
+    {
+      "test": "normal_budget",
+      "L": 2,
+      "inner_radius": 1,
+      "delta_P": 0,
+      "outer_advective": 0.005375255738866581,
+      "outer_dynamic_pressure": -0.0026876278694332907,
+      "plane_dynamic_pressure_flux": 0.01881339508603304,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 3.469446951953614e-18,
+      "ambient_jump_force_on_annulus": 0.0,
+      "required_balancing_reservoir_or_tension_force": -0.0,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 2,
+      "inner_radius": 1,
+      "delta_P": 0.001,
+      "outer_advective": 0.005375255738866581,
+      "outer_dynamic_pressure": -0.0026876278694332907,
+      "plane_dynamic_pressure_flux": 0.01881339508603304,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 3.469446951953614e-18,
+      "ambient_jump_force_on_annulus": 0.02932153143350474,
+      "required_balancing_reservoir_or_tension_force": -0.02932153143350474,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 4,
+      "inner_radius": 1,
+      "delta_P": 0,
+      "outer_advective": 0.0006719069673583227,
+      "outer_dynamic_pressure": -0.00033595348367916134,
+      "plane_dynamic_pressure_flux": 0.021165069471787167,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 3.469446951953614e-18,
+      "ambient_jump_force_on_annulus": 0.0,
+      "required_balancing_reservoir_or_tension_force": -0.0,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 4,
+      "inner_radius": 1,
+      "delta_P": 0.001,
+      "outer_advective": 0.0006719069673583227,
+      "outer_dynamic_pressure": -0.00033595348367916134,
+      "plane_dynamic_pressure_flux": 0.021165069471787167,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 3.469446951953614e-18,
+      "ambient_jump_force_on_annulus": 0.26389378290154264,
+      "required_balancing_reservoir_or_tension_force": -0.26389378290154264,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 8,
+      "inner_radius": 1,
+      "delta_P": 0,
+      "outer_advective": 8.398837091979033e-05,
+      "outer_dynamic_pressure": -4.199418545989517e-05,
+      "plane_dynamic_pressure_flux": 0.02145902877000643,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 0.0,
+      "ambient_jump_force_on_annulus": 0.0,
+      "required_balancing_reservoir_or_tension_force": -0.0,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 8,
+      "inner_radius": 1,
+      "delta_P": 0.001,
+      "outer_advective": 8.398837091979033e-05,
+      "outer_dynamic_pressure": -4.199418545989517e-05,
+      "plane_dynamic_pressure_flux": 0.02145902877000643,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 0.0,
+      "ambient_jump_force_on_annulus": 2.140471794645846,
+      "required_balancing_reservoir_or_tension_force": -2.140471794645846,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 16,
+      "inner_radius": 1,
+      "delta_P": 0,
+      "outer_advective": 1.0498546364973792e-05,
+      "outer_dynamic_pressure": -5.249273182486896e-06,
+      "plane_dynamic_pressure_flux": 0.021495773682283847,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 6.938893903907228e-18,
+      "ambient_jump_force_on_annulus": 0.0,
+      "required_balancing_reservoir_or_tension_force": -0.0,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 16,
+      "inner_radius": 1,
+      "delta_P": 0.001,
+      "outer_advective": 1.0498546364973792e-05,
+      "outer_dynamic_pressure": -5.249273182486896e-06,
+      "plane_dynamic_pressure_flux": 0.021495773682283847,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 6.938893903907228e-18,
+      "ambient_jump_force_on_annulus": 17.153095888600273,
+      "required_balancing_reservoir_or_tension_force": -17.153095888600273,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 32,
+      "inner_radius": 1,
+      "delta_P": 0,
+      "outer_advective": 1.312318295621724e-06,
+      "outer_dynamic_pressure": -6.56159147810862e-07,
+      "plane_dynamic_pressure_flux": 0.02150036679631853,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 1.3877787807814457e-17,
+      "ambient_jump_force_on_annulus": 0.0,
+      "required_balancing_reservoir_or_tension_force": -0.0,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 32,
+      "inner_radius": 1,
+      "delta_P": 0.001,
+      "outer_advective": 1.312318295621724e-06,
+      "outer_dynamic_pressure": -6.56159147810862e-07,
+      "plane_dynamic_pressure_flux": 0.02150036679631853,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 1.3877787807814457e-17,
+      "ambient_jump_force_on_annulus": 137.25408864023566,
+      "required_balancing_reservoir_or_tension_force": -137.25408864023566,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 64,
+      "inner_radius": 1,
+      "delta_P": 0,
+      "outer_advective": 1.640397869527155e-07,
+      "outer_dynamic_pressure": -8.201989347635775e-08,
+      "plane_dynamic_pressure_flux": 0.02150094093557285,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 3.469446951953614e-18,
+      "ambient_jump_force_on_annulus": 0.0,
+      "required_balancing_reservoir_or_tension_force": -0.0,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "normal_budget",
+      "L": 64,
+      "inner_radius": 1,
+      "delta_P": 0.001,
+      "outer_advective": 1.640397869527155e-07,
+      "outer_dynamic_pressure": -8.201989347635775e-08,
+      "plane_dynamic_pressure_flux": 0.02150094093557285,
+      "inner_core_flux": -0.021501022955466326,
+      "closed_dynamic_sum": 3.469446951953614e-18,
+      "ambient_jump_force_on_annulus": 1098.062030653319,
+      "required_balancing_reservoir_or_tension_force": -1098.062030653319,
+      "scope": "F_total=0 only after all core, face, reservoir and tension terms included; ambient jump is separate across the two faces"
+    },
+    {
+      "test": "midpoint_green",
+      "operator": "K_z - T_z laplacian + B_z laplacian^2",
+      "K_z": 0,
+      "tension_bending_point_G": "(1 - exp(-sqrt(T_z)*r/sqrt(B_z)))/(4*pi*T_z*r)",
+      "outside_residual": "0",
+      "pure_tension": "F_w/(4*pi*T_z*r)",
+      "pure_bending": "-F_w*r/(8*pi*B_z), up to homogeneous pieces",
+      "normal_force_condition": "F_core+F_face_pressure+F_order_traction+F_reservoir-dP_bulk_w/dt=0; cannot infer F_core from far discharge alone",
+      "correction": "F_w != 0 does not imply unbounded displacement for a three-dimensional tensionful brane. A 1/r tail is decaying but transmits net force to infinity; finite unsupported total system recoils. Pure bending gives unbounded linear tail."
+    },
+    {
+      "test": "dimple",
+      "r": 1,
+      "z_nonzero_net_force": 0.054326703635256414,
+      "z_zero_net_force": 0.02385450650695665,
+      "T_z": 1.0,
+      "net_force_cases": [
+        1.0,
+        0.0
+      ],
+      "scope": "prescribed loads, not a solved conversion throat; establishes different force multipoles"
+    },
+    {
+      "test": "dimple",
+      "r": 2,
+      "z_nonzero_net_force": 0.03797833779520105,
+      "z_zero_net_force": 0.010814985977572841,
+      "T_z": 1.0,
+      "net_force_cases": [
+        1.0,
+        0.0
+      ],
+      "scope": "prescribed loads, not a solved conversion throat; establishes different force multipoles"
+    },
+    {
+      "test": "dimple",
+      "r": 4,
+      "z_nonzero_net_force": 0.019893107727814018,
+      "z_zero_net_force": 0.0009039388302134931,
+      "T_z": 1.0,
+      "net_force_cases": [
+        1.0,
+        0.0
+      ],
+      "scope": "prescribed loads, not a solved conversion throat; establishes different force multipoles"
+    },
+    {
+      "test": "dimple",
+      "r": 8,
+      "z_nonzero_net_force": 0.009947183943243447,
+      "z_zero_net_force": 6.300793364378353e-07,
+      "T_z": 1.0,
+      "net_force_cases": [
+        1.0,
+        0.0
+      ],
+      "scope": "prescribed loads, not a solved conversion throat; establishes different force multipoles"
+    },
+    {
+      "test": "dimple",
+      "r": 16,
+      "z_nonzero_net_force": 0.0049735919716217296,
+      "z_zero_net_force": 6.0739759541837995e-18,
+      "T_z": 1.0,
+      "net_force_cases": [
+        1.0,
+        0.0
+      ],
+      "scope": "prescribed loads, not a solved conversion throat; establishes different force multipoles"
+    },
+    {
+      "test": "pair_registration",
+      "h_pair1": -1,
+      "h_pair2": -1,
+      "pair_charges": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "upward_charge_product": 1,
+      "neutral_each_pair": [
+        0,
+        0
+      ]
+    },
+    {
+      "test": "pair_registration",
+      "h_pair1": -1,
+      "h_pair2": 1,
+      "pair_charges": [
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "upward_charge_product": -1,
+      "neutral_each_pair": [
+        0,
+        0
+      ]
+    },
+    {
+      "test": "pair_registration",
+      "h_pair1": 1,
+      "h_pair2": -1,
+      "pair_charges": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "upward_charge_product": -1,
+      "neutral_each_pair": [
+        0,
+        0
+      ]
+    },
+    {
+      "test": "pair_registration",
+      "h_pair1": 1,
+      "h_pair2": 1,
+      "pair_charges": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "upward_charge_product": 1,
+      "neutral_each_pair": [
+        0,
+        0
+      ]
+    },
+    {
+      "test": "sign_selection",
+      "mechanism": "P_w_only",
+      "allowed_plus_minus_charge_pairs": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "universal_side_sign": false,
+      "assumptions": "uniform h=-1 selects n=s; spontaneous opposite domain selects reversed global convention; domain alignment/formation not calculated",
+      "far_optical_consequence": "symmetry permits parity-odd response but does not fix its coefficient or require nonzero far-brane coupling"
+    },
+    {
+      "test": "sign_selection",
+      "mechanism": "paired_registration",
+      "allowed_plus_minus_charge_pairs": [
+        [
+          -1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "universal_side_sign": false,
+      "assumptions": "uniform h=-1 selects n=s; spontaneous opposite domain selects reversed global convention; domain alignment/formation not calculated",
+      "far_optical_consequence": "symmetry permits parity-odd response but does not fix its coefficient or require nonzero far-brane coupling"
+    },
+    {
+      "test": "sign_selection",
+      "mechanism": "uniform_chiral_order",
+      "allowed_plus_minus_charge_pairs": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "universal_side_sign": true,
+      "assumptions": "uniform h=-1 selects n=s; spontaneous opposite domain selects reversed global convention; domain alignment/formation not calculated",
+      "far_optical_consequence": "symmetry permits parity-odd response but does not fix its coefficient or require nonzero far-brane coupling"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0,
+      "k": 0.0001,
+      "omega_squared": [
+        1e-08,
+        1e-08
+      ],
+      "omega": [
+        0.0001,
+        0.0001
+      ],
+      "fractional_split": 0.0,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0,
+      "k": 0.01,
+      "omega_squared": [
+        0.0001,
+        0.0001
+      ],
+      "omega": [
+        0.01,
+        0.01
+      ],
+      "fractional_split": 0.0,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0,
+      "k": 0.1,
+      "omega_squared": [
+        0.010000000000000002,
+        0.010000000000000002
+      ],
+      "omega": [
+        0.1,
+        0.1
+      ],
+      "fractional_split": 0.0,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0,
+      "k": 1,
+      "omega_squared": [
+        1.0,
+        1.0
+      ],
+      "omega": [
+        1.0,
+        1.0
+      ],
+      "fractional_split": 0.0,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.001,
+      "k": 0.0001,
+      "omega_squared": [
+        9.999999e-09,
+        1.0000001e-08
+      ],
+      "omega": [
+        9.999999499999988e-05,
+        0.00010000000499999988
+      ],
+      "fractional_split": 1.0000000000699565e-07,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.001,
+      "k": 0.01,
+      "omega_squared": [
+        9.9999e-05,
+        0.00010000100000000001
+      ],
+      "omega": [
+        0.009999949999875,
+        0.010000049999875001
+      ],
+      "fractional_split": 1.0000000000239083e-05,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.001,
+      "k": 0.1,
+      "omega_squared": [
+        0.009999000000000003,
+        0.010001000000000001
+      ],
+      "omega": [
+        0.09999499987499376,
+        0.10000499987500626
+      ],
+      "fractional_split": 0.00010000000025000009,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.001,
+      "k": 1,
+      "omega_squared": [
+        0.9990000000000001,
+        1.001
+      ],
+      "omega": [
+        0.999499874937461,
+        1.000499875062461
+      ],
+      "fractional_split": 0.0010000002500000814,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.01,
+      "k": 0.0001,
+      "omega_squared": [
+        9.99999e-09,
+        1.000001e-08
+      ],
+      "omega": [
+        9.99999499999875e-05,
+        0.0001000000499999875
+      ],
+      "fractional_split": 9.99999999934555e-07,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.01,
+      "k": 0.01,
+      "omega_squared": [
+        9.999000000000002e-05,
+        0.00010001
+      ],
+      "omega": [
+        0.009999499987499376,
+        0.010000499987500624
+      ],
+      "fractional_split": 0.00010000000024982661,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.01,
+      "k": 0.1,
+      "omega_squared": [
+        0.009990000000000002,
+        0.010010000000000002
+      ],
+      "omega": [
+        0.0999499874937461,
+        0.10004998750624611
+      ],
+      "fractional_split": 0.0010000002500001092,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "natural_optical_activity",
+      "chi": 0.01,
+      "k": 1,
+      "omega_squared": [
+        0.99,
+        1.01
+      ],
+      "omega": [
+        0.99498743710662,
+        1.004987562112089
+      ],
+      "fractional_split": 0.010000250012500694,
+      "stability_condition": "|chi| k < K, within specified continuum cutoff",
+      "time_reversal": "even chiral order; reciprocal optical activity, not Faraday rotation",
+      "uniform_h": "same value can coexist with chi=0 if far-brane optical overlap vanishes; independent coefficient"
+    },
+    {
+      "test": "chiral_low_derivative_control",
+      "stiffness_eigenvalues": [
+        "K*k**2 - chi*k",
+        "K*k**2 + chi*k"
+      ],
+      "obstruction": "W.curlW term gives negative stiffness at sufficiently small k for any nonzero chi if no mass/gap is added; uniform W^2 gap sacrifices two gapless optical modes"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0,
+      "k": 0.0001,
+      "omega": [
+        0.0001,
+        0.0001
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0,
+      "k": 0.01,
+      "omega": [
+        0.01,
+        0.01
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0,
+      "k": 0.1,
+      "omega": [
+        0.1,
+        0.1
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0,
+      "k": 1,
+      "omega": [
+        1.0,
+        1.0
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.001,
+      "k": 0.0001,
+      "omega": [
+        9.90195135927845e-06,
+        0.0010099019513592784
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.001,
+      "k": 0.01,
+      "omega": [
+        0.009512492197250392,
+        0.010512492197250393
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.001,
+      "k": 0.1,
+      "omega": [
+        0.09950124999218761,
+        0.10050124999218761
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.001,
+      "k": 1,
+      "omega": [
+        0.9995001249999922,
+        1.000500124999992
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.01,
+      "k": 0.0001,
+      "omega": [
+        9.99900019994955e-07,
+        0.010000999900019996
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.01,
+      "k": 0.01,
+      "omega": [
+        0.0061803398874989484,
+        0.016180339887498948
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.01,
+      "k": 0.1,
+      "omega": [
+        0.09512492197250394,
+        0.10512492197250395
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    },
+    {
+      "test": "Faraday_control",
+      "gyro": 0.01,
+      "k": 1,
+      "omega": [
+        0.995012499921876,
+        1.005012499921876
+      ],
+      "scope": "requires T-odd axial order beyond T-even handedness; at nonzero gyro one branch gapped and other quadratic as k->0"
+    }
+  ]
+}

@@ -1,0 +1,2799 @@
+{
+  "active_source_pins": [
+    {
+      "measurement": "charge_light_stage1_balance.json",
+      "field": "source_sha256",
+      "sha256": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage1_balance.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage1_bulk.json",
+      "field": "source_sha256",
+      "sha256": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage1_bulk.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage1_checks.json",
+      "field": "source_sha256",
+      "sha256": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage1_checks.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage1_em.json",
+      "field": "source_sha256",
+      "sha256": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage1_em.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage1_lattice_refined.json",
+      "field": "source_sha256",
+      "sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage1_lattice.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage1_lattice_remaining.json",
+      "field": "source_sha256",
+      "sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage1_lattice.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_dual_action.json",
+      "field": "source_sha256",
+      "sha256": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_dual_action.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_dynamics.json",
+      "field": "closeout_source_sha256",
+      "sha256": "d7aab1efe8432c08d08911ac0ed3bf563e56695939d54bacf2e98f5afe5752cf",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_manifest_closeout.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_em_e1.json",
+      "field": "source_sha256",
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_em_e2.json",
+      "field": "source_sha256",
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_em_e3_antiparallel.json",
+      "field": "source_sha256",
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_em_e3_parallel.json",
+      "field": "source_sha256",
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_em_e3_turnon.json",
+      "field": "source_sha256",
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_em_e4_dt.json",
+      "field": "source_sha256",
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_em_e4_grid.json",
+      "field": "source_sha256",
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_guided_thick.json",
+      "field": "source_sha256",
+      "sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_guided_thin.json",
+      "field": "source_sha256",
+      "sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_guided_thin_refine.json",
+      "field": "source_sha256",
+      "sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_guided_uniform.json",
+      "field": "source_sha256",
+      "sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_guided_uniform_refine.json",
+      "field": "source_sha256",
+      "sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_monopole.json",
+      "field": "source_sha256",
+      "sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_monopole.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_monopole_refine.json",
+      "field": "source_sha256",
+      "sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_monopole.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_optical_audit.json",
+      "field": "source_sha256",
+      "sha256": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_optical_audit.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_sharp_summary.json",
+      "field": "source_sha256",
+      "sha256": "9f1477bd065e36a22741344508b9cc838be4bacb557390277471ac0ef95ca126",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_sharp_summary.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_sharp_summary_primary.json",
+      "field": "source_sha256",
+      "sha256": "9f1477bd065e36a22741344508b9cc838be4bacb557390277471ac0ef95ca126",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_sharp_summary.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_sharp_thick.json",
+      "field": "source_sha256",
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_sharp_thin.json",
+      "field": "source_sha256",
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_sharp_thin_refine.json",
+      "field": "source_sha256",
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_sharp_uniform.json",
+      "field": "source_sha256",
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_sharp_uniform_refine.json",
+      "field": "source_sha256",
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_summary.json",
+      "field": "source_sha256",
+      "sha256": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_summary.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_summary_closeout.json",
+      "field": "source_sha256",
+      "sha256": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_summary.py"
+      ]
+    },
+    {
+      "measurement": "charge_light_stage2_summary_closeout.json",
+      "field": "closeout_source_sha256",
+      "sha256": "7ecde3f5be78cdab6aeac00598e94ebe54746fb3d69e9f72fed9ab0ceb9e60a9",
+      "frozen_sources": [
+        "software/stage1_solver/tools/charge_light_stage2_summary_closeout.py"
+      ]
+    },
+    {
+      "measurement": "cross_sector_dimensional_audit.json",
+      "field": "source_sha256",
+      "sha256": "63bb2403168b020c0545f021b07d89c8f11863aaebd0a43369b11829c8d6c4a7",
+      "frozen_sources": [
+        "software/stage1_solver/tools/cross_sector_dimensional_audit.py"
+      ]
+    }
+  ],
+  "historical_references": [
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/0/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_lattice.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "recorded_sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/0/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_lattice_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice_config.json",
+      "recorded_sha256": "1da0fa18e456b646dec5c94072b6bb1289b00964c1da0661cf510d077f73d204",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/1/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_em.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_em.py",
+      "recorded_sha256": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/1/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_em_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_em_config.json",
+      "recorded_sha256": "503fc1592335a42c7b4b99f1d45be3564afa12e542e8fda43881ae83d6cbeca6",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/2/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_bulk.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "recorded_sha256": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/2/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_bulk_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_bulk_config.json",
+      "recorded_sha256": "7253fdf4268a03956d1d44a201ae0cb8adb642206ae41fa267bcf2e166b6b431",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/3/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_lattice.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "recorded_sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/3/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_lattice_remaining_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice_remaining_config.json",
+      "recorded_sha256": "7bf597aa0fae0efb63e3b944ee154dcb517544d96e42d4b14b5c97ce40344e73",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/4/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_balance.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "recorded_sha256": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/4/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_balance_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_balance_config.json",
+      "recorded_sha256": "ec42cca5607ab972f890fca580d6aa8f02f698402ff35db53ebe3b3f25d24e19",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/5/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_lattice.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "recorded_sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/5/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_lattice_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice_refine_config.json",
+      "recorded_sha256": "8eff0c7742e604fb41fad496353599bddc95c1f9c388ee8c9dd69fbbcd55abf5",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/6/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_checks.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "recorded_sha256": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/runs/6/sources_current_sha256/software~1stage1_solver~1tools~1charge_light_stage1_checks_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_checks_config.json",
+      "recorded_sha256": "64638e5bcc9d3a465fc50152fa02f45faedb39eeaaeee45bbd31f74ad2dcd473",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1charge_light_stage1_em.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_em.py",
+      "recorded_sha256": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1charge_light_stage1_bulk.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "recorded_sha256": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1charge_light_stage1_balance.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "recorded_sha256": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1charge_light_stage1_lattice.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "recorded_sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1charge_light_stage1_checks.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "recorded_sha256": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1charge_light_stage1_summary.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "recorded_sha256": "e00bf23a6e15664eed2f278343803fb5206288c73b71b4624d068f4bdc07d1a5",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1charge_light_stage1_summary_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage1_summary_config.json",
+      "recorded_sha256": "0552b7bdc4110b5b5999025b3abd267e40e364fa8175bfb9cfae81fff16ccea3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/baseline_hashes/software~1stage1_solver~1tools~1force_live_band_cleanup.py",
+      "target": "software/stage1_solver/tools/force_live_band_cleanup.py",
+      "recorded_sha256": "a6d6466d40cf1dbffb82b1e42e2e2ee1a0f1c4fcc9f3b3fe127e227638bf6eee",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/baseline_hashes/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/baseline_hashes/software~1stage1_solver~1reports~1force_live_band_cleanup.md",
+      "target": "software/stage1_solver/reports/force_live_band_cleanup.md",
+      "recorded_sha256": "00a4358390f00bdb631e658246e8701cc8bd1a96ed5f60ada3d974b58c9d749b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/baseline_hashes/software~1stage1_solver~1reports~1zero_pn_effective_closeout.md",
+      "target": "software/stage1_solver/reports/zero_pn_effective_closeout.md",
+      "recorded_sha256": "c4e92100c563eb826f61b3dd7fd33ee4378902a63dbfb497ab03451b9ed653bc",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/baseline_hashes/software~1stage1_solver~1reports~1mouth_free_flux.md",
+      "target": "software/stage1_solver/reports/mouth_free_flux.md",
+      "recorded_sha256": "dede54c38040684b479c2aba5bfbc51e8790ec07623f963e340385890ce70d62",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_discriminators.json",
+      "pointer": "/baseline_hashes/software~1em_charge_attribute~1magnetism_moving_throat_result.md",
+      "target": "software/em_charge_attribute/magnetism_moving_throat_result.md",
+      "recorded_sha256": "2f13684a97b875db6f79736bee27e82c6a8c4c4af566341ba3c3810afd08f4b7",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1tools~1charge_light_stage1_em.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_em.py",
+      "recorded_sha256": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1tools~1charge_light_stage1_lattice.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "recorded_sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1tools~1charge_light_stage1_bulk.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "recorded_sha256": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1tools~1charge_light_stage1_balance.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "recorded_sha256": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1tools~1charge_light_stage1_checks.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "recorded_sha256": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1tools~1charge_light_stage1_summary.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "recorded_sha256": "e00bf23a6e15664eed2f278343803fb5206288c73b71b4624d068f4bdc07d1a5",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1tools~1charge_light_stage1_validate.py",
+      "target": "software/stage1_solver/tools/charge_light_stage1_validate.py",
+      "recorded_sha256": "5697e338999f00ae8453bf8059a0e2e845ea15a2f7176a62a1f1dcf8805c5ebb",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1reports~1charge_light_stage1_discriminators.md",
+      "target": "software/stage1_solver/reports/charge_light_stage1_discriminators.md",
+      "recorded_sha256": "6922613ac70c7b3d9e3cc330c01686ad82ef6442181c0d64b5a478e162272a94",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage1_validation.json",
+      "pointer": "/artifacts/software~1stage1_solver~1reports~1charge_light_stage1_methods.md",
+      "target": "software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "recorded_sha256": "206fb24dc927089ffe02ecc392f0634405e5b571a05ec3879fde66292c342eeb",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/0/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_dual_action.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_dual_action.py",
+      "recorded_sha256": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/0/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_dual_action_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_dual_action_config.json",
+      "recorded_sha256": "ff1acc42f7a4b0ebf715511294ebef604ec827811459b2af9d3f7e2b3eba5963",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/0/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/1/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole.py",
+      "recorded_sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/1/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole_config.json",
+      "recorded_sha256": "9a398d71fe39214ebadee041b002187108bd41cb66e52f0475b2e1b6ee0234a0",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/1/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/1/input_source_sha256/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/2/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole.py",
+      "recorded_sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/2/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole_refine_config.json",
+      "recorded_sha256": "09db978864c7e1718132dd8569edcbbee2e960843a877c92f61b5bd0672614a1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/2/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/2/input_source_sha256/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/3/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/3/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e1_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e1_config.json",
+      "recorded_sha256": "1fba31fb38a2960e6617e18042aa9bed32646ee5747d3838e45ba177fc214463",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/3/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/4/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/4/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e2_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e2_config.json",
+      "recorded_sha256": "8f022bb47ce773495d52f7bea5d80c9793c4d6c83d32fed178539b31f8101847",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/4/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/5/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/5/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e3_parallel_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e3_parallel_config.json",
+      "recorded_sha256": "bc5305a7dc7eba46b0c6a0ba7f0cd9df0c556f9045a246b5cad9535b29a495d5",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/5/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/6/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/6/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e3_antiparallel_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e3_antiparallel_config.json",
+      "recorded_sha256": "bdf5009a9caedbd5c6e0bbcd25f3a4406eb414234e9b6d2645868c4ad2a43391",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/6/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/7/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/7/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e3_turnon_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+      "recorded_sha256": "1f490b5482b86e511c9c9727d4d855424698c6ab2df227f01f5cf09dffe5335e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/7/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/8/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/8/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e4_grid_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e4_grid_config.json",
+      "recorded_sha256": "deff21ae18532de84fdcb60f1f86f4f0ff9e24c5899759df70a8f6f69244fd5e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/8/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/9/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/9/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e4_dt_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e4_dt_config.json",
+      "recorded_sha256": "eee53b85dcb90652efcdae43ece4736a836cf91f4f0255ce5073364b0c1b8aa7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/9/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/10/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/10/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_uniform_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_uniform_config.json",
+      "recorded_sha256": "fd2c0ec1836eb007e1ebb23ec1b2587343ff277c909c2e03ab8b082ccc81b001",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/10/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/11/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/11/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_thin_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_thin_config.json",
+      "recorded_sha256": "74bb268e8e58a6bd2c5ac9d0e191f9068dc6886f12c39e33ada7d98656f32c25",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/11/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/12/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/12/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_thick_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_thick_config.json",
+      "recorded_sha256": "a85379832702a16cbb56e38665cbe0ff5339979dcacd099e03b1e1f8e7a58eb8",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/12/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/13/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/13/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_uniform_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_uniform_refine_config.json",
+      "recorded_sha256": "1ad08d7cd2b892db0c5100d1f48f73f11394acee7e3749a7b92bbdca3926d2e4",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/13/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/14/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/14/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_thin_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_thin_refine_config.json",
+      "recorded_sha256": "2455d14d549036ded1026cfbb35ff00efad0e22bdd2fe96cf60c8dbbde1a28ba",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/14/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary.py",
+      "recorded_sha256": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+      "recorded_sha256": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "recorded_sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "recorded_sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e1.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "recorded_sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e2.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "recorded_sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_parallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "recorded_sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_antiparallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "recorded_sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_turnon.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "recorded_sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_grid.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "recorded_sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_dt.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "recorded_sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_optical_audit.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_optical_audit.py",
+      "recorded_sha256": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+      "recorded_sha256": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/0/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_sharp.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "recorded_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/0/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_uniform_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_uniform_config.json",
+      "recorded_sha256": "b113be01100dfaf123679975647c0ce019aa7b51a1a0458a028c4edf9bb61296",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/0/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/1/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_sharp.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "recorded_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/1/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_thin_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_thin_config.json",
+      "recorded_sha256": "71584570d50f1f37b1e2da47e484362a26ee9b0942f5211ab2de25ffa235d5e8",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/1/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/2/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_sharp.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "recorded_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/2/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_thick_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_thick_config.json",
+      "recorded_sha256": "62063cd22a0a4d9eb6ee1ab887ef90ca0a3591512daceb32c6fb89024d043eb6",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/2/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/3/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_sharp.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "recorded_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/3/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_uniform_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_uniform_refine_config.json",
+      "recorded_sha256": "0eb182cfd90c1e8bdc510b578d93a2f525b54df1501f12dbb1f81ca8c18ade2c",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/3/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/4/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_sharp.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "recorded_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/4/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_thin_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_thin_refine_config.json",
+      "recorded_sha256": "6bc12fb83996173a641082fd7aa323904c62c01bc5c7a25a8ed5d09e484d2c8d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/4/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_summary.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_summary.py",
+      "recorded_sha256": "9f1477bd065e36a22741344508b9cc838be4bacb557390277471ac0ef95ca126",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_summary_primary_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_summary_primary_config.json",
+      "recorded_sha256": "56b6d4093603a443aae3fa3525b477dcfd8a0e266fe4ec46535ae682af6542d8",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "recorded_sha256": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "recorded_sha256": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+      "recorded_sha256": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/5/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_summary.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_summary.py",
+      "recorded_sha256": "9f1477bd065e36a22741344508b9cc838be4bacb557390277471ac0ef95ca126",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_sharp_summary_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_sharp_summary_config.json",
+      "recorded_sha256": "869d7ee274dabd3d92950c01a4c404d7819aaa2b726de9d910868e104abfcd7f",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "recorded_sha256": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "recorded_sha256": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+      "recorded_sha256": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+      "recorded_sha256": "3b5b2f367dfdd173d2e4e656686113344c7f9f7cec52efc5abe1c164d4fe6d7f",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json",
+      "recorded_sha256": "ff6ff54727d9dc381ffcfcf05277c8b9be77af9e69667f6ad8cd05cd9097a421",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/6/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary_closeout.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary_closeout.py",
+      "recorded_sha256": "7ecde3f5be78cdab6aeac00598e94ebe54746fb3d69e9f72fed9ab0ceb9e60a9",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/source_input_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary_closeout_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary_closeout_config.json",
+      "recorded_sha256": "57aa55f93a64e6dd23dba6db6ebdd7694c724c50617b46ef95d10fd8896369b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "recorded_sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "recorded_sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e1.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "recorded_sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e2.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "recorded_sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_parallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "recorded_sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_antiparallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "recorded_sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_turnon.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "recorded_sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_grid.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "recorded_sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_dt.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "recorded_sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/7/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/8/source_input_sha256/software~1stage1_solver~1tools~1cross_sector_dimensional_audit.py",
+      "target": "software/stage1_solver/tools/cross_sector_dimensional_audit.py",
+      "recorded_sha256": "63bb2403168b020c0545f021b07d89c8f11863aaebd0a43369b11829c8d6c4a7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/8/source_input_sha256/software~1stage1_solver~1tools~1cross_sector_dimensional_audit_config.json",
+      "target": "software/stage1_solver/tools/cross_sector_dimensional_audit_config.json",
+      "recorded_sha256": "426378a064fda620ef7cbff7bdcdc923ed9838699af6f839fa838dd3c1c645f7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/closeout_runs/8/source_input_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/artifact_sha256/docs~1throat_model_force_targets.md",
+      "target": "docs/throat_model_force_targets.md",
+      "recorded_sha256": "55cbc89e59890f9055e10f1065d7e36755abddb4c116b8342c43098fb1278e28",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/artifact_sha256/software~1stage1_solver~1reports~1charge_light_stage2_dynamics.md",
+      "target": "software/stage1_solver/reports/charge_light_stage2_dynamics.md",
+      "recorded_sha256": "c7aa4d97158dfdeb6e5d76c5de9e362cf43f00c9bea0059a46768b2f766b6ada",
+      "status": "historical version differs"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/artifact_sha256/software~1stage1_solver~1reports~1charge_light_stage2_methods.md",
+      "target": "software/stage1_solver/reports/charge_light_stage2_methods.md",
+      "recorded_sha256": "64402ff892436fb0307a933c07f4d0c6ad345d177aff7c1dc07b04c4046ed2d6",
+      "status": "historical version differs"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/artifact_sha256/software~1stage1_solver~1reports~1figures~1charge_light_stage2_guided.png",
+      "target": "software/stage1_solver/reports/figures/charge_light_stage2_guided.png",
+      "recorded_sha256": "2beea21972685a08b37996a631a488bbe77a417e12bb76e6aabc32e508dab565",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/artifact_sha256/software~1stage1_solver~1reports~1figures~1charge_light_stage2_em.png",
+      "target": "software/stage1_solver/reports/figures/charge_light_stage2_em.png",
+      "recorded_sha256": "1aa421392740dee8534832e5cabe3040b9e4e1415088317ef9e721ab7bb40747",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/artifact_sha256/software~1stage1_solver~1reports~1figures~1charge_light_stage2_guided_pre_sharp.png",
+      "target": "software/stage1_solver/reports/figures/charge_light_stage2_guided_pre_sharp.png",
+      "recorded_sha256": "8870fbd2785ea9c186667aa7ce620e1a0e4d76f5746bbea23d8c6b8f82ed51f0",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics.json",
+      "pointer": "/artifact_sha256/software~1stage1_solver~1reports~1figures~1charge_light_stage2_em_pre_sharp.png",
+      "target": "software/stage1_solver/reports/figures/charge_light_stage2_em_pre_sharp.png",
+      "recorded_sha256": "89d6dba209e6714aa4d734437af6ab3eeb1baf5b08719d458d5fce94fe680fdc",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/0/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_dual_action.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_dual_action.py",
+      "recorded_sha256": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/0/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_dual_action_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_dual_action_config.json",
+      "recorded_sha256": "ff1acc42f7a4b0ebf715511294ebef604ec827811459b2af9d3f7e2b3eba5963",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/0/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/1/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole.py",
+      "recorded_sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/1/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole_config.json",
+      "recorded_sha256": "9a398d71fe39214ebadee041b002187108bd41cb66e52f0475b2e1b6ee0234a0",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/1/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/1/input_source_sha256/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/2/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole.py",
+      "recorded_sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/2/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_monopole_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_monopole_refine_config.json",
+      "recorded_sha256": "09db978864c7e1718132dd8569edcbbee2e960843a877c92f61b5bd0672614a1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/2/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/2/input_source_sha256/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/3/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/3/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e1_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e1_config.json",
+      "recorded_sha256": "1fba31fb38a2960e6617e18042aa9bed32646ee5747d3838e45ba177fc214463",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/3/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/4/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/4/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e2_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e2_config.json",
+      "recorded_sha256": "8f022bb47ce773495d52f7bea5d80c9793c4d6c83d32fed178539b31f8101847",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/4/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/5/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/5/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e3_parallel_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e3_parallel_config.json",
+      "recorded_sha256": "bc5305a7dc7eba46b0c6a0ba7f0cd9df0c556f9045a246b5cad9535b29a495d5",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/5/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/6/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/6/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e3_antiparallel_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e3_antiparallel_config.json",
+      "recorded_sha256": "bdf5009a9caedbd5c6e0bbcd25f3a4406eb414234e9b6d2645868c4ad2a43391",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/6/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/7/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/7/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e3_turnon_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+      "recorded_sha256": "1f490b5482b86e511c9c9727d4d855424698c6ab2df227f01f5cf09dffe5335e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/7/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/8/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/8/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e4_grid_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e4_grid_config.json",
+      "recorded_sha256": "deff21ae18532de84fdcb60f1f86f4f0ff9e24c5899759df70a8f6f69244fd5e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/8/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/9/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_pde.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "recorded_sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/9/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_em_e4_dt_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_em_e4_dt_config.json",
+      "recorded_sha256": "eee53b85dcb90652efcdae43ece4736a836cf91f4f0255ce5073364b0c1b8aa7",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/9/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/10/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/10/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_uniform_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_uniform_config.json",
+      "recorded_sha256": "fd2c0ec1836eb007e1ebb23ec1b2587343ff277c909c2e03ab8b082ccc81b001",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/10/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/11/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/11/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_thin_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_thin_config.json",
+      "recorded_sha256": "74bb268e8e58a6bd2c5ac9d0e191f9068dc6886f12c39e33ada7d98656f32c25",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/11/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/12/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/12/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_thick_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_thick_config.json",
+      "recorded_sha256": "a85379832702a16cbb56e38665cbe0ff5339979dcacd099e03b1e1f8e7a58eb8",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/12/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/13/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/13/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_uniform_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_uniform_refine_config.json",
+      "recorded_sha256": "1ad08d7cd2b892db0c5100d1f48f73f11394acee7e3749a7b92bbdca3926d2e4",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/13/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/14/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_packet.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "recorded_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/14/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_guided_thin_refine_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_guided_thin_refine_config.json",
+      "recorded_sha256": "2455d14d549036ded1026cfbb35ff00efad0e22bdd2fe96cf60c8dbbde1a28ba",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/14/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary.py",
+      "recorded_sha256": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+      "recorded_sha256": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "recorded_sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "recorded_sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e1.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "recorded_sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e2.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "recorded_sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_parallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "recorded_sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_antiparallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "recorded_sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_turnon.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "recorded_sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_grid.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "recorded_sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_dt.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "recorded_sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/15/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_optical_audit.py",
+      "target": "software/stage1_solver/tools/charge_light_stage2_optical_audit.py",
+      "recorded_sha256": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_source_sha256/software~1stage1_solver~1tools~1charge_light_stage2_summary_config.json",
+      "target": "software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+      "recorded_sha256": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_dynamics_pre_sharp.json",
+      "pointer": "/runs/16/input_measurement_hashes_recorded_by_workload/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_optical_audit.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_optical_audit.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_optical_audit.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_optical_audit.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_optical_audit.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "recorded_sha256": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "recorded_sha256": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+      "recorded_sha256": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+      "recorded_sha256": "3b5b2f367dfdd173d2e4e656686113344c7f9f7cec52efc5abe1c164d4fe6d7f",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json",
+      "recorded_sha256": "ff6ff54727d9dc381ffcfcf05277c8b9be77af9e69667f6ad8cd05cd9097a421",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary_primary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "recorded_sha256": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary_primary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "recorded_sha256": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary_primary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_sharp_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+      "recorded_sha256": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary_primary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary_primary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary_primary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_sharp_summary_primary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "recorded_sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "recorded_sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e1.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "recorded_sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e2.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "recorded_sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_parallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "recorded_sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_antiparallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "recorded_sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_turnon.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "recorded_sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_grid.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "recorded_sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_dt.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "recorded_sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "recorded_sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_monopole_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "recorded_sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e1.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "recorded_sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e2.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "recorded_sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_parallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "recorded_sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_antiparallel.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "recorded_sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e3_turnon.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "recorded_sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_grid.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "recorded_sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e4_dt.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "recorded_sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "recorded_sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "recorded_sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thick.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "recorded_sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_uniform_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "recorded_sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/inputs_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_guided_thin_refine.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "recorded_sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/closeout_input_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_summary.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_summary.json",
+      "recorded_sha256": "c962c8c8bd34196169286208fba32eab5b748937f97815c6f2c46bfae6f509f5",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/closeout_input_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e1.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "recorded_sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "charge_light_stage2_summary_closeout.json",
+      "pointer": "/closeout_input_sha256/research~1pde_ledger_v3~1_measurements~1charge_light_stage2_em_e2.json",
+      "target": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "recorded_sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_live_band_cleanup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_live_band_cleanup.py",
+      "target": "software/stage1_solver/tools/force_live_band_cleanup.py",
+      "recorded_sha256": "a6d6466d40cf1dbffb82b1e42e2e2ee1a0f1c4fcc9f3b3fe127e227638bf6eee",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_live_band_cleanup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_live_band_summary.py",
+      "target": "software/stage1_solver/tools/force_live_band_summary.py",
+      "recorded_sha256": "db965d49318cd34117e7832d719b44baed3816f1ffa996cb5362fcb833692525",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_live_band_cleanup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_followup_summary.py",
+      "target": "software/stage1_solver/tools/force_followup_summary.py",
+      "recorded_sha256": "6b327ea75b8c67038aeae875beb2cd9c8b774202819a59d178751ff946b57c51",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_live_band_cleanup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_followup_crossover.py",
+      "target": "software/stage1_solver/tools/force_followup_crossover.py",
+      "recorded_sha256": "7de7a9e2934b832a2d1d188793805830b61dd7f5943f443175f1e73932c4972f",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_live_band_cleanup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_response_followup.py",
+      "target": "software/stage1_solver/tools/force_response_followup.py",
+      "recorded_sha256": "6317f0be9d80b8fafd1e171ecc21f02441799bb71f342c32213ed5245c7a7335",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_live_band_cleanup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_live_band_cleanup.json",
+      "pointer": "/sources/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_experiments.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1force_response_experiments.py",
+      "target": "software/stage1_solver/tools/force_response_experiments.py",
+      "recorded_sha256": "7c0a3eb0282f0b5ef6e66865a4cafeb93374eb9bcc74ff8b07d5e7c9617930d5",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_experiments.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1mouth_torsion_contact.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_contact.py",
+      "recorded_sha256": "b6d8082b847b895efeee0bb6e1cd3099afee260554ecd16943a0304b7a4e8b6a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_experiments.json",
+      "pointer": "/source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_followup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_response_followup.py",
+      "target": "software/stage1_solver/tools/force_response_followup.py",
+      "recorded_sha256": "6317f0be9d80b8fafd1e171ecc21f02441799bb71f342c32213ed5245c7a7335",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_followup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_followup_summary.py",
+      "target": "software/stage1_solver/tools/force_followup_summary.py",
+      "recorded_sha256": "e28c7634109f19514d1c504ad94b37efb8fb157fa510488a05adc548f9e870a8",
+      "status": "historical version differs"
+    },
+    {
+      "manifest": "force_response_followup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1force_followup_crossover.py",
+      "target": "software/stage1_solver/tools/force_followup_crossover.py",
+      "recorded_sha256": "e9a6ed6489b89dde8326250c5e40341d0e5ca5edda9858be081e7faac9e192df",
+      "status": "historical version differs"
+    },
+    {
+      "manifest": "force_response_followup.json",
+      "pointer": "/sources/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_followup.json",
+      "pointer": "/sources/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_review_b.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1force_response_review_b.py",
+      "target": "software/stage1_solver/tools/force_response_review_b.py",
+      "recorded_sha256": "16c7f9c0092755d9cdba80ecd771b08530b68ef300d2d741b365ad96a912b7c2",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_review_b.json",
+      "pointer": "/source_sha256/software~1stage1_solver~1tools~1mouth_torsion_contact.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_contact.py",
+      "recorded_sha256": "b6d8082b847b895efeee0bb6e1cd3099afee260554ecd16943a0304b7a4e8b6a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "force_response_review_b.json",
+      "pointer": "/source_sha256/scripts~1s11c_guarded_run.py",
+      "target": "scripts/s11c_guarded_run.py",
+      "recorded_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/prior_report/software~1stage1_solver~1reports~1mouth_coherence_energy.md",
+      "target": "software/stage1_solver/reports/mouth_coherence_energy.md",
+      "recorded_sha256": "59c7151fe6d3118ee05cbb1449f731286ce8046e27418a84e15810da2b21ae2e",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_patch_sympy01/input_sha256/software~1stage1_solver~1tools~1mouth_flux_patch_trials.py",
+      "target": "software/stage1_solver/tools/mouth_flux_patch_trials.py",
+      "recorded_sha256": "6c1c3848c8c3ad406a137ff7eb237c3321f23f743a98515c4e6e9fced7ca3cd1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_bound02/input_sha256/software~1stage1_solver~1tools~1mouth_flux_relaxation_bound.py",
+      "target": "software/stage1_solver/tools/mouth_flux_relaxation_bound.py",
+      "recorded_sha256": "bf5fe9750736d7a67f679c81b014f048696b8c2cc28f32b66cb693d19774f1d9",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz01/input_sha256/software~1stage1_solver~1tools~1mouth_flux_ritz.py",
+      "target": "software/stage1_solver/tools/mouth_flux_ritz.py",
+      "recorded_sha256": "e87791869afd949dd524c48b146c159f5cce43bf605d3977c050f41f2f2f716b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz_stability01/input_sha256/software~1stage1_solver~1tools~1mouth_flux_ritz_stability.py",
+      "target": "software/stage1_solver/tools/mouth_flux_ritz_stability.py",
+      "recorded_sha256": "66ac1ac6bf6d94240b0a7a13531b06d704a78eecb487a274d91b09c086e82862",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz_stability01/input_sha256/software~1stage1_solver~1tools~1mouth_flux_ritz.py",
+      "target": "software/stage1_solver/tools/mouth_flux_ritz.py",
+      "recorded_sha256": "e87791869afd949dd524c48b146c159f5cce43bf605d3977c050f41f2f2f716b",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz_stability01/input_sha256/_scratch~1s11c~1mouth_flux_ritz01~1fields~1n-1_1.2_l3.npz",
+      "target": "_scratch/s11c/mouth_flux_ritz01/fields/n-1_1.2_l3.npz",
+      "recorded_sha256": "f69c32578475ee50677ea3462d86449084a29e8f4ae779d6ff10cd34069977f0",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz_stability01/input_sha256/_scratch~1s11c~1mouth_flux_ritz01~1fields~1n-1_1.5_l3.npz",
+      "target": "_scratch/s11c/mouth_flux_ritz01/fields/n-1_1.5_l3.npz",
+      "recorded_sha256": "69273823ba5f751b440a8e327ef5f78c2c6a9d5ef8179b93a43bb129bed73adf",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz_stability01/input_sha256/_scratch~1s11c~1mouth_flux_ritz01~1fields~1n0_1.2_l3.npz",
+      "target": "_scratch/s11c/mouth_flux_ritz01/fields/n0_1.2_l3.npz",
+      "recorded_sha256": "a1c89a2f9c08deb00bb788e5a7a6b55ea9daa2666880f18400549a8f055e2de6",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz_stability01/input_sha256/_scratch~1s11c~1mouth_flux_ritz01~1fields~1n0_1.5_l3.npz",
+      "target": "_scratch/s11c/mouth_flux_ritz01/fields/n0_1.5_l3.npz",
+      "recorded_sha256": "709868cde936a63bbbea0d5070d9ded17a6858e73aca46e688d5e49d02dbc812",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_ritz_stability01/input_sha256/_scratch~1s11c~1mouth_flux_ritz01~1fields~1n1_1.2_l3.npz",
+      "target": "_scratch/s11c/mouth_flux_ritz01/fields/n1_1.2_l3.npz",
+      "recorded_sha256": "2c6b7b568e9098e63d0a557e2b57baed019a2415cc8bfa2eb29fefc779f369db",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_relaxation_wolfram01/input_sha256/software~1stage1_solver~1tools~1mouth_flux_relaxation.wl",
+      "target": "software/stage1_solver/tools/mouth_flux_relaxation.wl",
+      "recorded_sha256": "1425af1b3a0d33c0cd9c51dff764e75eee11f5a3379159935e175afba80f0f5d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_free_cert01/input_sha256/software~1stage1_solver~1tools~1mouth_flux_free_certificate.py",
+      "target": "software/stage1_solver/tools/mouth_flux_free_certificate.py",
+      "recorded_sha256": "288479bf72ee9eb333ecb3c08fa44332e5d7615a740f342d1d84f7b919c69e8c",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_flux_handed_probe01/input_sha256/software~1stage1_solver~1tools~1mouth_flux_handed_probe.py",
+      "target": "software/stage1_solver/tools/mouth_flux_handed_probe.py",
+      "recorded_sha256": "d68ec6920d4528ffd0301a8027782efbe85d889da93cc0324af7951311a37e1d",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_handed_pair_force01/input_sha256/software~1stage1_solver~1tools~1mouth_handed_pair_force.py",
+      "target": "software/stage1_solver/tools/mouth_handed_pair_force.py",
+      "recorded_sha256": "a2df0926b3ef2f0aed6fe822cf4f1b78c0aa041c8b2f26c4ec833d7c59d39d34",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_handed_pair_force_wolfram01/input_sha256/software~1stage1_solver~1tools~1mouth_handed_pair_force.wl",
+      "target": "software/stage1_solver/tools/mouth_handed_pair_force.wl",
+      "recorded_sha256": "c6f3781ef55645fb720edcb41a872e5bfc0d73a2e3e2330bfa83cd524099bf36",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_formation_match_sympy01/input_sha256/software~1stage1_solver~1tools~1mouth_formation_spin_match.py",
+      "target": "software/stage1_solver/tools/mouth_formation_spin_match.py",
+      "recorded_sha256": "827de49e3f7c3d7350297609ffd519e36f7f63311074ec67b513898c9bd4b050",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_free_flux.json",
+      "pointer": "/runs/mouth_formation_match_wolfram01/input_sha256/software~1stage1_solver~1tools~1mouth_formation_spin_match.wl",
+      "target": "software/stage1_solver/tools/mouth_formation_spin_match.wl",
+      "recorded_sha256": "251cb1a0dd9a6eef0624efaa7b88fbc721538e9726095be02ef42252dbb6d6b4",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_torsional_light.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1reports~1mouth_pair_bulk_stiffness.md",
+      "target": "software/stage1_solver/reports/mouth_pair_bulk_stiffness.md",
+      "recorded_sha256": "76f2a14471eb3fb90353f3485819a8b063248642f0aeb08d76091a1de529c548",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_torsional_light.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1reports~1mouth_material_connections.md",
+      "target": "software/stage1_solver/reports/mouth_material_connections.md",
+      "recorded_sha256": "3db1a0b286cd833bb59e30c2eaf6b85a98ab229baa9a1c7692eee050d6f5ea9a",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "mouth_torsional_light.json",
+      "pointer": "/runs/mouth_torsion_probes01/imported_sources/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_torsional_light.json",
+      "pointer": "/runs/mouth_torsion_wave_overlap01/imported_sources/software~1stage1_solver~1tools~1mouth_torsion_contact.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_contact.py",
+      "recorded_sha256": "b6d8082b847b895efeee0bb6e1cd3099afee260554ecd16943a0304b7a4e8b6a",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "mouth_torsional_light.json",
+      "pointer": "/runs/mouth_torsion_wave_overlap01/imported_sources/software~1stage1_solver~1tools~1mouth_torsion_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "recorded_sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1reports~1mouth_torsional_light.md",
+      "target": "software/stage1_solver/reports/mouth_torsional_light.md",
+      "recorded_sha256": "70db9087c43271186dda86c14f9944189dbec15ac13a7e17f0677ddea58d33c3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1reports~1optical_matter_and_bulk.md",
+      "target": "software/stage1_solver/reports/optical_matter_and_bulk.md",
+      "recorded_sha256": "6c97f934f68bfa69228ea8c9730304554cf126d5286d23da23fa40fbe745e6a1",
+      "status": "historical version differs"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1reports~1resting_brane_electric_shear.md",
+      "target": "software/stage1_solver/reports/resting_brane_electric_shear.md",
+      "recorded_sha256": "18dcdd828a299021b7c471646f6854b356564b101a2de18be29a245edd288ab1",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/reference_inputs/software~1em_charge_attribute~1reports~1stationary_mouth_charge.md",
+      "target": "software/em_charge_attribute/reports/stationary_mouth_charge.md",
+      "recorded_sha256": "4ae3f695890d482300af9669c9510b69b0d5a70f62b7005da703ada3cebcfa70",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1tools~1mouth_torsion_exterior.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_exterior.py",
+      "recorded_sha256": "da1b69a61d79dd22bea04d85fda58d0650305fcc9d7bab95538ef2423a1067eb",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1tools~1mouth_pair_optical_polarization.py",
+      "target": "software/stage1_solver/tools/mouth_pair_optical_polarization.py",
+      "recorded_sha256": "65fedeaae7e917350421ca2747d7d6118d236e27b5aaa79fb6ed031b64b0935f",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/runs/mouth_pair_contact_motion01/imported_sources/software~1stage1_solver~1tools~1mouth_pair_translating_cuts.py",
+      "target": "software/stage1_solver/tools/mouth_pair_translating_cuts.py",
+      "recorded_sha256": "fadad190e1dbf4848f3b0c8902f3acd1efaa9448192d2fd602b62bbe7b61b427",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/runs/mouth_pair_remote_current01/imported_sources/software~1stage1_solver~1tools~1mouth_pair_translating_cuts.py",
+      "target": "software/stage1_solver/tools/mouth_pair_translating_cuts.py",
+      "recorded_sha256": "fadad190e1dbf4848f3b0c8902f3acd1efaa9448192d2fd602b62bbe7b61b427",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/runs/mouth_held_contact_prediction01/imported_sources/software~1stage1_solver~1tools~1mouth_pair_translating_cuts.py",
+      "target": "software/stage1_solver/tools/mouth_pair_translating_cuts.py",
+      "recorded_sha256": "fadad190e1dbf4848f3b0c8902f3acd1efaa9448192d2fd602b62bbe7b61b427",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/runs/mouth_held_contact_prediction01/imported_sources/software~1stage1_solver~1tools~1mouth_pair_contact_motion.py",
+      "target": "software/stage1_solver/tools/mouth_pair_contact_motion.py",
+      "recorded_sha256": "fa2cc5f539ac1ce3de19829389eea3faf137190a993376dfa20d09ea05b6311e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/runs/mouth_translation_load01/imported_sources/software~1stage1_solver~1tools~1mouth_pair_translating_cuts.py",
+      "target": "software/stage1_solver/tools/mouth_pair_translating_cuts.py",
+      "recorded_sha256": "fadad190e1dbf4848f3b0c8902f3acd1efaa9448192d2fd602b62bbe7b61b427",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/runs/mouth_translation_load01/imported_sources/software~1stage1_solver~1tools~1mouth_held_contact_prediction.py",
+      "target": "software/stage1_solver/tools/mouth_held_contact_prediction.py",
+      "recorded_sha256": "ded43a0437490035320a74fb92658bc5bcda936e042ed7281623f6dba6074b12",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "moving_mirror_mouths.json",
+      "pointer": "/runs/mouth_translation_load01/imported_sources/software~1stage1_solver~1tools~1mouth_pair_contact_motion.py",
+      "target": "software/stage1_solver/tools/mouth_pair_contact_motion.py",
+      "recorded_sha256": "fa2cc5f539ac1ce3de19829389eea3faf137190a993376dfa20d09ea05b6311e",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1reports~1mouth_torsional_light.md",
+      "target": "software/stage1_solver/reports/mouth_torsional_light.md",
+      "recorded_sha256": "70db9087c43271186dda86c14f9944189dbec15ac13a7e17f0677ddea58d33c3",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1reports~1mouth_material_connections.md",
+      "target": "software/stage1_solver/reports/mouth_material_connections.md",
+      "recorded_sha256": "3db1a0b286cd833bb59e30c2eaf6b85a98ab229baa9a1c7692eee050d6f5ea9a",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1tools~1mouth_material_pair_hop.wl",
+      "target": "software/stage1_solver/tools/mouth_material_pair_hop.wl",
+      "recorded_sha256": "c979d255db67e0f011d609a34cdd3ee54e71760b0d0fa49661579926d9c95af1",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/software~1stage1_solver~1tools~1mouth_torsion_loop.wl",
+      "target": "software/stage1_solver/tools/mouth_torsion_loop.wl",
+      "recorded_sha256": "56cdda1a3fcd8df7e2a7aed5da1bcb186c86aa17bb1dd5bae23fa4f90b43a2ad",
+      "status": "matches snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/software~1em_charge_attribute~1reports~1flat_mixed_shear.md",
+      "target": "software/em_charge_attribute/reports/flat_mixed_shear.md",
+      "recorded_sha256": "c0f9bbe74d97808cd8a1415f757a0abd2f6f8e254cc1e439d37e047869cf2709",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/software~1em_charge_attribute~1reports~1conversion_layer_reflection.md",
+      "target": "software/em_charge_attribute/reports/conversion_layer_reflection.md",
+      "recorded_sha256": "d63e15edd7cbdbd4d3e2790c629b947f5efe79bbe0e37a10958e9b81aa8777c4",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/research~1pde_ledger_v3~1steps~1S9b_light_bending.md",
+      "target": "research/pde_ledger_v3/steps/S9b_light_bending.md",
+      "recorded_sha256": "9921a4f314a79dcd67c4ec792cc14a8c4ce086f93cef5c86a58b51069a844a70",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/reference_inputs/research~1pde_ledger_v3~1steps~1S11bA_interface_response.md",
+      "target": "research/pde_ledger_v3/steps/S11bA_interface_response.md",
+      "recorded_sha256": "c571273fe6bfe6667c3f85ac16aabb935c0ba976c84e7badf5369421c67b0426",
+      "status": "runtime/context reference not in selected snapshot"
+    },
+    {
+      "manifest": "optical_matter_and_bulk.json",
+      "pointer": "/runs/mouth_torsion_guided_power01/imported_sources/software~1stage1_solver~1tools~1mouth_torsion_bulk_power.py",
+      "target": "software/stage1_solver/tools/mouth_torsion_bulk_power.py",
+      "recorded_sha256": "7aa48aed59fe70c06409053a00c981610cf5acb31fb657098ddb61625c8a0af1",
+      "status": "matches snapshot"
+    }
+  ],
+  "note": "Historical/context references may differ from the selected checkpoint. They are retained, not rewritten; current active producing source pins are checked separately. Runtime logs are not required by standalone reproduction."
+}

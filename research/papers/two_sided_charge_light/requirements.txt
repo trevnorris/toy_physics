@@ -1,0 +1,12 @@
+# Saved-data rendering/validation environment used for this package.
+numpy==1.26.4
+matplotlib==3.6.3
+sympy==1.14.0
+# Python 3.12.3; standard library only for number selection and validation.
+# Typesetting: TeX Live (pdflatex, bibtex), lmodern, microtype, natbib,
+# geometry, amsmath, amssymb, bm, booktabs, array, longtable, placeins, hyperref, fancyhdr, caption.
+# Inspection: Poppler pdftoppm, pdftotext, pdfinfo; ripgrep for build diagnostics.
+# Archived solvers have other dependencies and must not be launched here.
+
+# Paired symbolic check: licensed Wolfram Language / Mathematica (math executable).
+# Saved-data plotting/build/validation do not launch Wolfram; they validate saved CAS results.

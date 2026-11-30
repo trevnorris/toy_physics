@@ -1,0 +1,881 @@
+{
+  "baseline_commit": "a635c83c9f8394daf071c9c007cc9ce8d3977428",
+  "selection": "Explicit effective-model reports, code and measurement allowlist; no production states",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 9710,
+      "sha256": "5bc791aa54dbf59fbd0613642ebdbb3667c6136b4e7fc7354c8eefcb6a5a0080"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 31053,
+      "sha256": "587bf0aa7c01339337ba0d89abc8f5092be8f6e2ba4b6e6220454260b2542e97"
+    },
+    {
+      "path": "docs/_measurements/two_drain_energy.json",
+      "bytes": 21177,
+      "sha256": "118523a5da482d603dd912442895c9f13925eaf31283f0f95057df76d18e5b35"
+    },
+    {
+      "path": "docs/notes/zero_pn_analog_gravity_paper_plan_2026-11-27.md",
+      "bytes": 10715,
+      "sha256": "4f4d11bbcf5f9bb277cebc2d170a5b00573e61bc0c15f6353158e107caaf7382"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/gliding_virial_0pn.json",
+      "bytes": 1954946,
+      "sha256": "0e34dd5009200f25a884bb213e257ae658f68eee51c252966ac6e0b8c78bcbf3"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json",
+      "bytes": 254866,
+      "sha256": "deaab25f18026c01425cf7c58b961a6f03be4eb78300b54f2c709b40777df651"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_radius_pivot.json",
+      "bytes": 46232,
+      "sha256": "6c5f6dc46531b84a6cca099452ccaa1bcbe838f1e17ddc6d1b03c3ce5fa691c2"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/rim_pair_binding_0pn.json",
+      "bytes": 3097350,
+      "sha256": "20b11cdd7806f516cf5530a0b298847c8eb03c556d5cfd22496f8b301312fadd"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+      "bytes": 371848,
+      "sha256": "7a7d6f68720fc5703c815f070bd595bef50a32a24506febbacf01d9fc2ae6b55"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3.json",
+      "bytes": 4020807,
+      "sha256": "c0884a395b7c55248d871ffbab1d52fda69c3ac062828571b4eaa757790db3ee"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3_build.json",
+      "bytes": 64456,
+      "sha256": "c02faebdc8fb2f4c308d92529ca9bdd71bb7cb06e2ab1c2eaa276d6d97982bb7"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3_instantaneous.json",
+      "bytes": 2363034,
+      "sha256": "2025e0cf1cb43eb6bded1538af2ad176d7e4c50a78538aacea696c96ea75b535"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_initial.json",
+      "bytes": 7565,
+      "sha256": "420e24a00b2929848b4146fb291917ad83ce96c4a8deeb5f287081a0cb12a203"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_live.json",
+      "bytes": 3408466,
+      "sha256": "4d109f9ea7fc2708f71c79ef71a5b5cf2c8f88b9337e9b35c2dadbbb323260ff"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_summary.json",
+      "bytes": 25857,
+      "sha256": "61e63dff522d765eaa7c783e47fba89e87bc9c3626936d3f89b5a26878b3deba"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+      "bytes": 17466,
+      "sha256": "5b8e14dd183bf58653fe0768da10eb321f355cb5e9d9749b4a56b53c14dd1af1"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_reserved.json",
+      "bytes": 6123,
+      "sha256": "ca6d8ca9d634f4b9fb18e24e43dbccf1d9a46ffd4ac609eeb9f28fe11eec5251"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_resume.json",
+      "bytes": 60121,
+      "sha256": "c1a7eebe2d5ab74086d17ffec098ef7c5b4434ca4984dc051f38d0c6b7f09824"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_causal_existing.json",
+      "bytes": 551777,
+      "sha256": "8a6c55d459b7a12ad2e06857094aa63566ac7726e6f34efcd3401d8c3e656eef"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_crossing_check.json",
+      "bytes": 667236,
+      "sha256": "7aba3f8f82c805c2eb24803a7080ed107181250d4282fef6076fcb8c9bc5e13c"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
+      "bytes": 769796,
+      "sha256": "6e0d4a94d9cf9c09c067d6e7d6763bad45950bb810db92e350e95a000e6cf94b"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary_instantaneous.json",
+      "bytes": 58981,
+      "sha256": "bd63e8e94f9cb1aad9b73edf33926be074585d82e0efb50e4303463343cb0ad7"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json",
+      "bytes": 75383,
+      "sha256": "a5b7468c6154a8f63b6a4f78aad40083889614bce0f956bc060014f8faac3fa7"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json",
+      "bytes": 75210,
+      "sha256": "99878fd359b157cbf66d87a0628efd28ed802d5d78131ea4b5ad8d6466a30c9a"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json",
+      "bytes": 75322,
+      "sha256": "641c63824fb4191dd6f6bd640d18a5c105bf9600cb4fcba3da183e0e71487771"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_causal.json",
+      "bytes": 179490,
+      "sha256": "a1fc22180a33742491ad033d9df07c3225d2a95fb1b2ae59b027a239a5128a15"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json",
+      "bytes": 76111,
+      "sha256": "cbc5b2b3700bbae48b4495c0943d15268f96ecdf5441766a889126d400512b58"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json",
+      "bytes": 75403,
+      "sha256": "2cf6a8fa53035cd3d9f5f8aebc7d7e34f449b5752f26202594699c3e349c1bd8"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json",
+      "bytes": 75515,
+      "sha256": "94ce7dd3505108714f76f6d83d1cbdaee2fe7b4169cd46742d23928a24294a89"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json",
+      "bytes": 75430,
+      "sha256": "f4e9e505d72eea82c71a65f01d9e9017d2b6c4c8f8399de1261c9fb9380ec07f"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json",
+      "bytes": 75479,
+      "sha256": "0091e61ab71eb7b20820cce001f37c7b8acd20f1bb081486365c01500eef8209"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json",
+      "bytes": 75386,
+      "sha256": "ce367bf4daeaa2cdbb8d33e165afe1923aefd7a7ab06b26eb066f39b158eae07"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json",
+      "bytes": 75340,
+      "sha256": "8800445ad8179682df3630903c00b33986388bb53961cd420f8bbd9a51f7f12c"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json",
+      "bytes": 75487,
+      "sha256": "accfff72f3801711f3c260b18152154f806fd55e5a17e1a4cf374ee33092d552"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json",
+      "bytes": 75407,
+      "sha256": "1735dd17c7a0e5e3699a1a8027eef7fe496504b098eaaa5451a842a79117ae54"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json",
+      "bytes": 75399,
+      "sha256": "d3747989a1787607a4770722cf0082810563913974fa280185b5a11b13c12fb5"
+    },
+    {
+      "path": "scripts/s11c_guarded_run.py",
+      "bytes": 27888,
+      "sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+    },
+    {
+      "path": "software/stage1_solver/reports/figures/zero_pn_effective_ode_live.png",
+      "bytes": 183805,
+      "sha256": "8357efce8e2efbd7605c6723606ffdbab600c543841707c1991aa556ed44d81c"
+    },
+    {
+      "path": "software/stage1_solver/reports/figures/zero_pn_effective_wave_causal.png",
+      "bytes": 369843,
+      "sha256": "c98d99dcaa5a6b6f41c30f525691e9270be98376a63d2b549d95d96b1e88c907"
+    },
+    {
+      "path": "software/stage1_solver/reports/gliding_virial_0pn.md",
+      "bytes": 11518,
+      "sha256": "5d44bb000fa191942eeacd1f6b3bde258d83ae0f1e72abb400eea51876856a43"
+    },
+    {
+      "path": "software/stage1_solver/reports/gliding_virial_0pn_methods.md",
+      "bytes": 10532,
+      "sha256": "9bd01aaeaa0dfc3f0b25c0e985e1126c739471745e7012346459540a25c213c7"
+    },
+    {
+      "path": "software/stage1_solver/reports/mouth_carrier_0pn.md",
+      "bytes": 3664,
+      "sha256": "cd3e5bc474e67332dc42551d8bd4839584eee71b9a8a930cf9541f82dbf6397c"
+    },
+    {
+      "path": "software/stage1_solver/reports/mouth_radius_pivot.md",
+      "bytes": 4776,
+      "sha256": "3258989dd7ef299d084e1fbb72ab8c41db97b5d081dff1743c0fa9e8904afe05"
+    },
+    {
+      "path": "software/stage1_solver/reports/rim_pair_binding_0pn.md",
+      "bytes": 9765,
+      "sha256": "1f9ca576adaeced70410e7f93702b90127cc1446d8aee5cdd38ab9970b90d8ec"
+    },
+    {
+      "path": "software/stage1_solver/reports/two_drain_energy.md",
+      "bytes": 4166,
+      "sha256": "64eede697a60d02deaf59069c768f0797624a077fa5bb799e28f96aacedda99c"
+    },
+    {
+      "path": "software/stage1_solver/reports/zero_pn_effective_closeout.md",
+      "bytes": 6848,
+      "sha256": "c4e92100c563eb826f61b3dd7fd33ee4378902a63dbfb497ab03451b9ed653bc"
+    },
+    {
+      "path": "software/stage1_solver/reports/zero_pn_effective_closeout_methods.md",
+      "bytes": 57337,
+      "sha256": "1f778f166c51e9f4c6e21764240eec95fc31822dbd88f7896be2363225ee1ad4"
+    },
+    {
+      "path": "software/stage1_solver/tools/gliding_sink_0pn.py",
+      "bytes": 6296,
+      "sha256": "b39f1d571b267db3a874d50987ba3a539ed9312118d1c687fa8867385e184dd0"
+    },
+    {
+      "path": "software/stage1_solver/tools/gliding_sink_controls.py",
+      "bytes": 1552,
+      "sha256": "511e6b16824876afcb6aa879c48bd5972f06018abf15a3232bee3f71571eb22f"
+    },
+    {
+      "path": "software/stage1_solver/tools/gliding_virial_0pn_summary.py",
+      "bytes": 7214,
+      "sha256": "219f260b01936ae5f6b59f2059d1936af7cd1ede907cb00dded884803de9dc4d"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_lateral_inertia.py",
+      "bytes": 5783,
+      "sha256": "8e7719fea244aa40e4855d3d89b573005b2fbb7d562829fe118e12f62a30c493"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_lateral_response.py",
+      "bytes": 9409,
+      "sha256": "155b4930d034cda599c176c6ce80b516c46a94de9b6fe32efa65c9743a5404e8"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_matched_bias.py",
+      "bytes": 4277,
+      "sha256": "499e0d460657446ccde41a373317063706d01900834eeb59377b32907105f8d9"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_radius_family.py",
+      "bytes": 6429,
+      "sha256": "57eff082861fcc4261a80f64f1c50cc41b18dc0ab39c3ec22f474afe3f5da794"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_weak_radius.py",
+      "bytes": 4649,
+      "sha256": "243b8d0381bd0ca807e209d2d47344c1f431c707c798ff07b6ec807bd4d884a5"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_curved_phase.py",
+      "bytes": 13005,
+      "sha256": "a4fcce44db09af35bb2ad5348a04f4119df1ab52e725691fc251d7a00264d42c"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_curved_phase_stability.py",
+      "bytes": 5995,
+      "sha256": "8b595f66561f4944d2bd66494fa72932f4640b317448c22313055cafcc0b70d9"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flared_receiver.py",
+      "bytes": 11932,
+      "sha256": "eccab02a48db65b1760c577702d5173d8a2de84a9da739f615cdc33bced9c171"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_free_contact.py",
+      "bytes": 6118,
+      "sha256": "26e8c7c2d70d67e6a50a3ee794ea8b57e96f77dcac665b57a1e74effd5e4c206"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_radius_pivot.py",
+      "bytes": 6100,
+      "sha256": "2c4f0585d6de477fdaf7e683e8ae870213838db5f5bada6103833adf4e2aba04"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_radius_pivot_summary.py",
+      "bytes": 8092,
+      "sha256": "62235b98cf5a3a9dc309c1c441791fc4f1565b99e10892b22c3768c3f2d09ca0"
+    },
+    {
+      "path": "software/stage1_solver/tools/plot_gliding_virial_0pn.py",
+      "bytes": 3581,
+      "sha256": "837cb47a8b2148003e7b217c4e8b441e0c70948d776bfe35fb64274fcdfa4ed0"
+    },
+    {
+      "path": "software/stage1_solver/tools/rim_pair_binding_0pn.py",
+      "bytes": 9282,
+      "sha256": "f3fe39689760b23f9696eb8058181bf7f0a37e6e4077469620f2e2db2e9d6e4e"
+    },
+    {
+      "path": "software/stage1_solver/tools/rim_pair_binding_0pn_config.json",
+      "bytes": 543,
+      "sha256": "b63af55f8ece8bf381f58e7fdc4c6041e6c34e05a23f53175b559225f754ffe6"
+    },
+    {
+      "path": "software/stage1_solver/tools/rim_pair_binding_summary.py",
+      "bytes": 3969,
+      "sha256": "5cab7ab02ef2f250a1829b28630afe93d9ebe27d43c9f356e1761f0ec91e7232"
+    },
+    {
+      "path": "software/stage1_solver/tools/two_drain_energy.py",
+      "bytes": 5101,
+      "sha256": "03073fd1cf0974c2e606a1bf0f91481acf8259619af2ee80b54ab4a5cda99241"
+    },
+    {
+      "path": "software/stage1_solver/tools/two_drain_energy.wl",
+      "bytes": 4751,
+      "sha256": "d329a4810782f8b52a5dd1cd638c762c5effe5b056e818ca2a0b556ba0473a00"
+    },
+    {
+      "path": "software/stage1_solver/tools/virial_sink_0pn.py",
+      "bytes": 6917,
+      "sha256": "7b2c862d8687726989399eb803dd745496fec1524b3a2e7b6855f8761fe63a3e"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_causal_comparator.py",
+      "bytes": 4697,
+      "sha256": "95e1fec0a8e8102a55c497e8563ec0bfb100d3ae5ab0a694c586e601f768a82f"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_config.json",
+      "bytes": 512,
+      "sha256": "0c70c10902c901e42c0e0901dd5aa3887a2f9af9f95b7e7dcb450285f83b1691"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest.py",
+      "bytes": 8581,
+      "sha256": "c32cdb79678031cf6f77f41f1bae3086bdf5f010f0bbd6c57fdead2313e12537"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest_config.json",
+      "bytes": 6223,
+      "sha256": "034a06df417856356ce48adc5677d6bcf87d01754ba5729af80b1fedff71e3bd"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m1.py",
+      "bytes": 7674,
+      "sha256": "796c4a712b8be940646c2c12e9507472fe156b75c54be1736627da20dcc8177e"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m2.py",
+      "bytes": 8544,
+      "sha256": "2a7c0631db368c85d4bb30987320d67af446e783968e1515b79e887b7b378065"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m2_config.json",
+      "bytes": 657,
+      "sha256": "772ee8a32ec16197786d954371c79692562e6681af257f7e4aebf4de2e635e72"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m3_config.json",
+      "bytes": 680,
+      "sha256": "a9173b2689e32418dbced8469d207b1b360c642b932cc92dd5af2cd93b3ba393"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode.py",
+      "bytes": 4975,
+      "sha256": "45b5a7491525196253cc05036cf2ce49d4aa9034797c52bee3a065f7dd3486ef"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode_live_config.json",
+      "bytes": 687,
+      "sha256": "d27edf02feb08d66ad0410e273424218f77241d9532e4b31593b356c641e93e1"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode_summary.py",
+      "bytes": 3637,
+      "sha256": "850b8227533b836694aeb941c8298becb4d96aa032a8506415eb2ee34a617f30"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_package.py",
+      "bytes": 5280,
+      "sha256": "6b5a75602681cef32090d800f45692de35e7d030f3c7330c2b2ae1f175530267"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_package_config.json",
+      "bytes": 1761,
+      "sha256": "8bacff777c97cbbe4a4f22882cde23991e8b04d8c1be02a56c29131d1a236ad9"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_prepare.py",
+      "bytes": 5548,
+      "sha256": "ec6aff8fc04d7d4abe657846b829dec486cc924fa5a8eb457ad0503739e3a10e"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_resume_package.py",
+      "bytes": 4047,
+      "sha256": "37cf3acf1d12e81311a44a9994403e64313947868919cfe17bc6716b92a29b5f"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_resume_package_config.json",
+      "bytes": 2632,
+      "sha256": "f5b007c319494f07d893ec5aa74cb9690cbb9dc2d9b4cb433111bfbe0610defb"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave.py",
+      "bytes": 10728,
+      "sha256": "f613d0db4086a6bb03b50603827eb94d845d4bbf50ee6c16e9b339a322c9e4de"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_causal_existing_config.json",
+      "bytes": 2487,
+      "sha256": "f965d096f4f6967214637c5b2a42369f22dd2df8eccdf02b7bfb2ac2fa756b07"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40.json",
+      "bytes": 446,
+      "sha256": "ef37c5d294c85b480fe5dd27a4f47e56ffb3e686bd97864b614ac3a47a995199"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box.json",
+      "bytes": 446,
+      "sha256": "2f631ac1897f78359a5159c79da09813581107f450934e686a0843ea237887d1"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box384.json",
+      "bytes": 446,
+      "sha256": "88612b029c32e48194d58d1293c67146b4674561b68ea77df9fcd97c3308e16f"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_causal.json",
+      "bytes": 446,
+      "sha256": "6a566e9bb7dbe08478d72aa30729205072b2c87b3e8c101d539b29b78a957de9"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_curved.json",
+      "bytes": 449,
+      "sha256": "ae51a7f3c072d718b094da73624d5085882bc5138df3e6e59e8481e662696f01"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_dt.json",
+      "bytes": 448,
+      "sha256": "075d208b5c591428b3708f63a95a10e85c563ffac9502f6de98b61b33079dced"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_grid.json",
+      "bytes": 446,
+      "sha256": "e461507aaca3b88bb65eec23c6d83fce5e2d42dbb99b5ad42c1b49b5821f3d93"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80.json",
+      "bytes": 446,
+      "sha256": "49a568736c46587bb18e698e3d3d31b7e0c388c8c43c154e8f74581c635df7ef"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box.json",
+      "bytes": 446,
+      "sha256": "a1b9dadc7027f15573e4f2aad5c2216dba170023ac068195ee67a47d08c406c1"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box384.json",
+      "bytes": 446,
+      "sha256": "44f9a80807003efef9036094108159a6062e22e781d64779340c2d9236bc8edd"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_dt.json",
+      "bytes": 448,
+      "sha256": "bcb58c8c25e9f3b5b46486c31654d67b7379b53c6a15ea142297bbf8b46660a4"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_grid.json",
+      "bytes": 446,
+      "sha256": "dd493ec4096b3f3846d19abd66f7eaf297401a7b5b2d09b1fb699a212c5d9854"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d40.json",
+      "bytes": 444,
+      "sha256": "4b8ff91b6ae61497d33d298043611de80e107acab81a1f5ce0c4f70c1ffd1136"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d80.json",
+      "bytes": 444,
+      "sha256": "046e3c00738f25b4aa2150e64113f56c0d4cdec51ed1e6f445d9840de3b9579d"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_crossing_check_config.json",
+      "bytes": 2766,
+      "sha256": "77997130212841bc379c5421fea52e638c6f2473a1e9ba956cf6a294d3ea4968"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary.py",
+      "bytes": 13860,
+      "sha256": "7c6b3e8baf306004997876cc6bce4fac7f2a5d8c95e3cf834f6d1933e67285ee"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_causal_stage1.py",
+      "bytes": 12708,
+      "sha256": "c973cbee965ac5c028c90b5205f11e804f392f4a19de471617ce40dbf70ae844"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_config.json",
+      "bytes": 3161,
+      "sha256": "c0374f038a33d5a8a60dd9340a8275b39109ef29d35f86fe8816f265dbbce4a4"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_instantaneous.py",
+      "bytes": 7404,
+      "sha256": "47b13d4594ba0336d89256f7424b06b1d43214bf9aae53811cce8b92d008c0b2"
+    }
+  ],
+  "active_pin_checks": [
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave.py",
+      "sha256": "f613d0db4086a6bb03b50603827eb94d845d4bbf50ee6c16e9b339a322c9e4de",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary.py",
+      "sha256": "7c6b3e8baf306004997876cc6bce4fac7f2a5d8c95e3cf834f6d1933e67285ee",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_config.json",
+      "sha256": "c0374f038a33d5a8a60dd9340a8275b39109ef29d35f86fe8816f265dbbce4a4",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode.py",
+      "sha256": "45b5a7491525196253cc05036cf2ce49d4aa9034797c52bee3a065f7dd3486ef",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode_live_config.json",
+      "sha256": "d27edf02feb08d66ad0410e273424218f77241d9532e4b31593b356c641e93e1",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode_summary.py",
+      "sha256": "850b8227533b836694aeb941c8298becb4d96aa032a8506415eb2ee34a617f30",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_m2.py",
+      "sha256": "2a7c0631db368c85d4bb30987320d67af446e783968e1515b79e887b7b378065",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_m1.py",
+      "sha256": "796c4a712b8be940646c2c12e9507472fe156b75c54be1736627da20dcc8177e",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_prepare.py",
+      "sha256": "ec6aff8fc04d7d4abe657846b829dec486cc924fa5a8eb457ad0503739e3a10e",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_causal_comparator.py",
+      "sha256": "95e1fec0a8e8102a55c497e8563ec0bfb100d3ae5ab0a694c586e601f768a82f",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_causal_existing_config.json",
+      "sha256": "f965d096f4f6967214637c5b2a42369f22dd2df8eccdf02b7bfb2ac2fa756b07",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_instantaneous.py",
+      "sha256": "47b13d4594ba0336d89256f7424b06b1d43214bf9aae53811cce8b92d008c0b2",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_crossing_check_config.json",
+      "sha256": "77997130212841bc379c5421fea52e638c6f2473a1e9ba956cf6a294d3ea4968",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_causal_stage1.py",
+      "sha256": "c973cbee965ac5c028c90b5205f11e804f392f4a19de471617ce40dbf70ae844",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest_config.json",
+      "sha256": "034a06df417856356ce48adc5677d6bcf87d01754ba5729af80b1fedff71e3bd",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest.py",
+      "sha256": "c32cdb79678031cf6f77f41f1bae3086bdf5f010f0bbd6c57fdead2313e12537",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40.json",
+      "sha256": "ef37c5d294c85b480fe5dd27a4f47e56ffb3e686bd97864b614ac3a47a995199",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box.json",
+      "sha256": "2f631ac1897f78359a5159c79da09813581107f450934e686a0843ea237887d1",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box384.json",
+      "sha256": "88612b029c32e48194d58d1293c67146b4674561b68ea77df9fcd97c3308e16f",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_causal.json",
+      "sha256": "6a566e9bb7dbe08478d72aa30729205072b2c87b3e8c101d539b29b78a957de9",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_curved.json",
+      "sha256": "ae51a7f3c072d718b094da73624d5085882bc5138df3e6e59e8481e662696f01",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_dt.json",
+      "sha256": "075d208b5c591428b3708f63a95a10e85c563ffac9502f6de98b61b33079dced",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_grid.json",
+      "sha256": "e461507aaca3b88bb65eec23c6d83fce5e2d42dbb99b5ad42c1b49b5821f3d93",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80.json",
+      "sha256": "49a568736c46587bb18e698e3d3d31b7e0c388c8c43c154e8f74581c635df7ef",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box.json",
+      "sha256": "a1b9dadc7027f15573e4f2aad5c2216dba170023ac068195ee67a47d08c406c1",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box384.json",
+      "sha256": "44f9a80807003efef9036094108159a6062e22e781d64779340c2d9236bc8edd",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_dt.json",
+      "sha256": "bcb58c8c25e9f3b5b46486c31654d67b7379b53c6a15ea142297bbf8b46660a4",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_grid.json",
+      "sha256": "dd493ec4096b3f3846d19abd66f7eaf297401a7b5b2d09b1fb699a212c5d9854",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d40.json",
+      "sha256": "4b8ff91b6ae61497d33d298043611de80e107acab81a1f5ce0c4f70c1ffd1136",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d80.json",
+      "sha256": "046e3c00738f25b4aa2150e64113f56c0d4cdec51ed1e6f445d9840de3b9579d",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+      "sha256": "7a7d6f68720fc5703c815f070bd595bef50a32a24506febbacf01d9fc2ae6b55",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_resume.json",
+      "sha256": "c1a7eebe2d5ab74086d17ffec098ef7c5b4434ca4984dc051f38d0c6b7f09824",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+      "sha256": "5b8e14dd183bf58653fe0768da10eb321f355cb5e9d9749b4a56b53c14dd1af1",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_reserved.json",
+      "sha256": "ca6d8ca9d634f4b9fb18e24e43dbccf1d9a46ffd4ac609eeb9f28fe11eec5251",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3_instantaneous.json",
+      "sha256": "2025e0cf1cb43eb6bded1538af2ad176d7e4c50a78538aacea696c96ea75b535",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary_instantaneous.json",
+      "sha256": "bd63e8e94f9cb1aad9b73edf33926be074585d82e0efb50e4303463343cb0ad7",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json",
+      "sha256": "1735dd17c7a0e5e3699a1a8027eef7fe496504b098eaaa5451a842a79117ae54",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json",
+      "sha256": "d3747989a1787607a4770722cf0082810563913974fa280185b5a11b13c12fb5",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json",
+      "sha256": "a5b7468c6154a8f63b6a4f78aad40083889614bce0f956bc060014f8faac3fa7",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json",
+      "sha256": "f4e9e505d72eea82c71a65f01d9e9017d2b6c4c8f8399de1261c9fb9380ec07f",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json",
+      "sha256": "2cf6a8fa53035cd3d9f5f8aebc7d7e34f449b5752f26202594699c3e349c1bd8",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json",
+      "sha256": "8800445ad8179682df3630903c00b33986388bb53961cd420f8bbd9a51f7f12c",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json",
+      "sha256": "94ce7dd3505108714f76f6d83d1cbdaee2fe7b4169cd46742d23928a24294a89",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json",
+      "sha256": "accfff72f3801711f3c260b18152154f806fd55e5a17e1a4cf374ee33092d552",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json",
+      "sha256": "99878fd359b157cbf66d87a0628efd28ed802d5d78131ea4b5ad8d6466a30c9a",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json",
+      "sha256": "0091e61ab71eb7b20820cce001f37c7b8acd20f1bb081486365c01500eef8209",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json",
+      "sha256": "cbc5b2b3700bbae48b4495c0943d15268f96ecdf5441766a889126d400512b58",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_live.json",
+      "sha256": "4d109f9ea7fc2708f71c79ef71a5b5cf2c8f88b9337e9b35c2dadbbb323260ff",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_summary.json",
+      "sha256": "61e63dff522d765eaa7c783e47fba89e87bc9c3626936d3f89b5a26878b3deba",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
+      "sha256": "6e0d4a94d9cf9c09c067d6e7d6763bad45950bb810db92e350e95a000e6cf94b",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json",
+      "sha256": "641c63824fb4191dd6f6bd640d18a5c105bf9600cb4fcba3da183e0e71487771",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json",
+      "sha256": "ce367bf4daeaa2cdbb8d33e165afe1923aefd7a7ab06b26eb066f39b158eae07",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_causal.json",
+      "sha256": "a1fc22180a33742491ad033d9df07c3225d2a95fb1b2ae59b027a239a5128a15",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_causal_existing.json",
+      "sha256": "8a6c55d459b7a12ad2e06857094aa63566ac7726e6f34efcd3401d8c3e656eef",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_crossing_check.json",
+      "sha256": "7aba3f8f82c805c2eb24803a7080ed107181250d4282fef6076fcb8c9bc5e13c",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3_build.json",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3.json",
+      "sha256": "c0884a395b7c55248d871ffbab1d52fda69c3ac062828571b4eaa757790db3ee",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3_build.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest.py",
+      "sha256": "c32cdb79678031cf6f77f41f1bae3086bdf5f010f0bbd6c57fdead2313e12537",
+      "matches": true
+    },
+    {
+      "manifest": "zero_pn_effective_m3_build.json",
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest_config.json",
+      "sha256": "034a06df417856356ce48adc5677d6bcf87d01754ba5729af80b1fedff71e3bd",
+      "matches": true
+    }
+  ]
+}

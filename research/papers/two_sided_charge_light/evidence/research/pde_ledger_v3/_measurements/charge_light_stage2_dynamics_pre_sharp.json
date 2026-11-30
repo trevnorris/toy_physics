@@ -1,0 +1,1523 @@
+{
+  "base_commit": "a1dc79f9034951d37772fb29fc3e0ec47b7948ea",
+  "status": "Run set and reductions complete; optical variable-thickness mechanism unresolved; stop for review",
+  "review": "pending, no formal review launched",
+  "created_utc": "2026-11-29T23:14:55.842212+00:00",
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "sympy": "1.14.0",
+    "matplotlib": "3.6.3"
+  },
+  "runs": [
+    {
+      "name": "dual_action_resumed",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-dual-action",
+        "--memory-gib",
+        "2",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_dual_action_resumed",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_dual_action.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_dual_action_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_dual_action.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_dual_action.py": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7",
+        "software/stage1_solver/tools/charge_light_stage2_dual_action_config.json": "ff1acc42f7a4b0ebf715511294ebef604ec827811459b2af9d3f7e2b3eba5963",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7",
+      "start_utc": "2026-11-29T14:18:22.044240+00:00",
+      "elapsed_wall_seconds": 1.0976355830207467,
+      "end_utc_from_start_plus_duration": "2026-11-29T14:18:23.141876+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 81575936,
+      "memory_cap_bytes": 2147483648,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-84fe2d85f883.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_dual_action.json",
+        "sha256": "1e510a1653af1f40917ac4c711c5f2a0fd9f153114d849affa5607de49807747",
+        "bytes": 8424
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_dual_action_resumed/stdout",
+        "sha256": "d00c2cea409282f269df9e57d4660ebd6af49a30d3c3a0e659eb053f3228d08a",
+        "bytes": 7004,
+        "literal_evidence_lines": [
+          "{\"test\": \"field_variation\", \"EL\": [\"(b*epsilon*Derivative(W0(x, y, z, t), (t, 2)) - Derivative(S1(x, y, z, t), z) + Derivative(S2(x, y, z, t), y) - Derivative(W0(x, y, z, t), (y, 2)) - Derivative(W0(x, y, z, t), (z, 2)) + Derivative(W1(x, y, z, t), x, y) + Derivative(W2(x, y, z, t), x, z))/epsilon\", \"(b*epsilon*Derivative(W1(x, y, z, t), (t, 2)) + Derivative(S0(x, y, z, t), z) - Derivative(S2(x, y, z, t), x) - Derivative(W1(x, y, z, t), (x, 2)) - Derivative(W1(x, y, z, t), (z, 2)) + Derivative(W0(x, y, z, t), x, y) + Derivative(W2(x, y, z, t), y, z))/epsilon\", \"(b*epsilon*Derivative(W2(x, y, z, t), (t, 2)) - Derivative(S0(x, y, z, t), y) + Derivative(S1(x, y, z, t), x) - Derivative(W2(x, y, z, t), (x, 2)) - Derivative(W2(x, y, z, t), (y, 2)) + Derivative(W0(x, y, z, t), x, z) + Derivative(W1(x, y, z, t), y, z))/epsilon\"], \"Faraday_EL_difference\": [\"0\", \"0\", \"0\"], \"Ampere_identity\": [\"0\", \"0\", \"0\"], \"Gauss_identity\": \"0\", \"magnetic_Gauss\": \"div B is conserved by Faraday; initial div B=0 remains a separate condition\", \"c_gamma_squared\": \"1/(epsilon*b)\"}",
+          "{\"test\": \"sheet_relabeling\", \"delta_L\": \"Ld0**2*b/2 - Ld0*Wd0*b + Ld1**2*b/2 - Ld1*Wd1*b + Ld2**2*b/2 - Ld2*Wd2*b\", \"D_EM_change\": \"0\", \"B_change\": [\"-b*Lambda_dot_0\", \"-b*Lambda_dot_1\", \"-b*Lambda_dot_2\"], \"current_change\": \"-curl Lambda_dot\", \"residual_same_field_same_current_symmetry\": \"time-independent Lambda (up to separately constrained longitudinal components); arbitrary time-dependent Lambda is not a symmetry of the written temporal-gauge action\", \"scope\": \"No extra temporal sheet field or scalar potential has been inserted\"}",
+          "{\"test\": \"worldline_current_variation\", \"identity\": \"delta j = partial_t(q delta X f) + curl(q delta X cross v f)\", \"residual\": [\"0\", \"0\", \"0\"], \"history_variation\": \"delta D_string=-q delta X f-curl Lambda_history; Lambda_history(t)=integral_0^t q delta X cross v f ds, delta X(0)=0\", \"fixed_W_endpoint_force\": \"q[E+v cross (B(t)-B(tf))]\", \"physical_D_endpoint\": \"delta D_EM(tf)=0 implies delta W(tf)=Lambda_history(tf) modulo curl-free directions, when delta X(tf)=0\", \"field_endpoint_term\": \"integral B(tf).delta W(tf) = integral q delta X.[v cross B(tf)] dt\", \"result_with_physical_endpoint\": \"q(E+v cross B)\", \"obligation\": \"endpoint variational ensemble must be stated; fixed W endpoints give a different, future-boundary-dependent force\"}",
+          "{\"test\": \"worldline_FD\", \"h\": 0.01, \"raw_action_derivative\": -0.010768869332724999, \"fixed_W_force_integral\": -0.010768985476195914, \"endpoint_term\": -0.004182964848145092, \"with_endpoint\": -0.01495183418087009, \"Lorentz_work_integral\": -0.014951950324341006, \"raw_difference\": 1.1614347091536137e-07, \"completed_difference\": 1.1614347091536137e-07, \"scope\": \"vacuum-wave finite-Gaussian test-charge variation at linear order in q; not a self-consistent two-body run\"}",
+          "{\"test\": \"worldline_FD\", \"h\": 0.001, \"raw_action_derivative\": -0.010768984314756522, \"fixed_W_force_integral\": -0.010768985476195914, \"endpoint_term\": -0.004182964848145092, \"with_endpoint\": -0.014951949162901615, \"Lorentz_work_integral\": -0.014951950324341006, \"raw_difference\": 1.1614393925774014e-09, \"completed_difference\": 1.1614393908426779e-09, \"scope\": \"vacuum-wave finite-Gaussian test-charge variation at linear order in q; not a self-consistent two-body run\"}",
+          "{\"test\": \"worldline_FD\", \"h\": 0.0001, \"raw_action_derivative\": -0.010768985464581875, \"fixed_W_force_integral\": -0.010768985476195914, \"endpoint_term\": -0.004182964848145092, \"with_endpoint\": -0.014951950312726968, \"Lorentz_work_integral\": -0.014951950324341006, \"raw_difference\": 1.161403959115681e-11, \"completed_difference\": 1.1614037856433335e-11, \"scope\": \"vacuum-wave finite-Gaussian test-charge variation at linear order in q; not a self-consistent two-body run\"}",
+          "{\"test\": \"time_dependent_sheet_control\", \"Lambda_amplitude\": 0.01, \"action_change_per_unit_spatial_norm\": 0.00010727830870749305, \"physical_D_change\": 0.0, \"scope\": \"W initially zero; Lambda vanishes at both temporal endpoints but changes B and generally j, so not an admissible same-current gauge relabeling\"}",
+          "{\"test\": \"time_dependent_sheet_control\", \"Lambda_amplitude\": 0.1, \"action_change_per_unit_spatial_norm\": 0.010727830870749303, \"physical_D_change\": 0.0, \"scope\": \"W initially zero; Lambda vanishes at both temporal endpoints but changes B and generally j, so not an admissible same-current gauge relabeling\"}",
+          "{\"test\": \"time_dependent_sheet_control\", \"Lambda_amplitude\": 1, \"action_change_per_unit_spatial_norm\": 1.0727830870749304, \"physical_D_change\": 0.0, \"scope\": \"W initially zero; Lambda vanishes at both temporal endpoints but changes B and generally j, so not an admissible same-current gauge relabeling\"}",
+          "{\"test\": \"Peierls_sheet_shift\", \"sigma\": 1, \"q_flux\": 6.283185307179586, \"maximum_cell_integrated_history_flux_shift\": 0.3527936567736993, \"shift_over_pi\": 0.11229770873399954, \"principal_branch_energy\": 0.12438270221407421, \"cut_energy_at_pi\": 9.372583002030478, \"small_angle_energy\": 0.12446336425975874, \"definition\": \"one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source\", \"scope\": \"increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility\"}",
+          "{\"test\": \"Peierls_sheet_shift\", \"sigma\": 2, \"q_flux\": 6.283185307179586, \"maximum_cell_integrated_history_flux_shift\": 0.04833979590916984, \"shift_over_pi\": 0.015387034933995522, \"principal_branch_energy\": 0.0023367074294355916, \"cut_energy_at_pi\": 9.372583002030478, \"small_angle_energy\": 0.0023367358685401933, \"definition\": \"one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source\", \"scope\": \"increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility\"}",
+          "{\"test\": \"Peierls_sheet_shift\", \"sigma\": 4, \"q_flux\": 6.283185307179586, \"maximum_cell_integrated_history_flux_shift\": 0.006185014167094631, \"shift_over_pi\": 0.001968751155573025, \"principal_branch_energy\": 3.825439262428176e-05, \"cut_energy_at_pi\": 9.372583002030478, \"small_angle_energy\": 3.8254400247161284e-05, \"definition\": \"one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source\", \"scope\": \"increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility\"}",
+          "{\"test\": \"Peierls_sheet_shift\", \"sigma\": 8, \"q_flux\": 6.283185307179586, \"maximum_cell_integrated_history_flux_shift\": 0.0007776641780828699, \"shift_over_pi\": 0.00024753819601476947, \"principal_branch_energy\": 6.047615705995213e-07, \"cut_energy_at_pi\": 9.372583002030478, \"small_angle_energy\": 6.047615738733056e-07, \"definition\": \"one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source\", \"scope\": \"increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility\"}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "monopole",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-monopole",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_monopole",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_monopole.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_monopole_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_monopole.py": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+        "software/stage1_solver/tools/charge_light_stage2_monopole_config.json": "9a398d71fe39214ebadee041b002187108bd41cb66e52f0475b2e1b6ee0234a0",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "software/stage1_solver/tools/mouth_torsion_power.py": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1"
+      },
+      "source_hash_recorded_by_workload": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "start_utc": "2026-11-29T14:21:24.416925+00:00",
+      "elapsed_wall_seconds": 113.82100925315171,
+      "end_utc_from_start_plus_duration": "2026-11-29T14:23:18.237934+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 504918016,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-0782804f30ef.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+        "sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+        "bytes": 255061
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_monopole/stdout",
+        "sha256": "194048b1839a6eb59c6a5e3a86bf7038b9316d6e61e179a6cd8ce7056ff9f08d",
+        "bytes": 212819,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"dofs\": 491522, \"side\": 32, \"T\": 22.71903401681266, \"charge\": 0.001, \"dt\": 0.04, \"zero_modes\": 131074, \"initial_negative_cube\": [14, 16, 16], \"initial_positive_cube\": [16, 16, 16], \"final_positive_cube\": [17, 16, 16], \"source_law\": \"E=K/2 ||S x-offset(t)||^2; D_EM=curl a+D_string, sum_corner(offset)=D_string\", \"time\": \"substrate t\"}",
+          "{\"test\": \"static\", \"protocol\": \"M1_symmetric\", \"initial_energy\": 4.1976459204896176e-07, \"final_equilibrium_energy\": 4.505537911159391e-07, \"delta_static\": 3.078919906697736e-08, \"initial_force_residual\": 2.209400188842801e-17, \"final_force_residual\": 3.0262935227152663e-17}",
+          "{\"test\": \"summary\", \"protocol\": \"M1_symmetric\", \"actual_dt\": 0.0399982993253744, \"post_E_zero\": 2.7976124912972678e-36, \"post_E_transverse\": 4.217590461329399e-10, \"post_E_gapped\": 1.9707193868680266e-16, \"post_E_corner_zero\": 5.161964601944213e-40, \"post_E_longitudinal_zero\": 2.797096262852654e-36, \"post_E_harmonic_zero\": 3.198441930171867e-44, \"drift_quadratic_coefficient\": -9.096781272057439e-36, \"twice_Ezero\": 5.5952249825945356e-36, \"max_energy_work_error\": 6.07255173166885e-13, \"max_Gauss\": 2.371692252312041e-19, \"max_continuity\": 0.0, \"max_Ampere\": 0.0, \"delta_static\": 3.078919906697736e-08, \"final_work\": 3.121096059869137e-08}",
+          "{\"test\": \"static\", \"protocol\": \"M2_single_spring\", \"initial_energy\": 4.1976459204896176e-07, \"final_equilibrium_energy\": 4.505537911159393e-07, \"delta_static\": 3.078919906697752e-08, \"initial_force_residual\": 2.209400188842801e-17, \"final_force_residual\": 3.43885817927424e-17}",
+          "{\"test\": \"summary\", \"protocol\": \"M2_single_spring\", \"actual_dt\": 0.0399982993253744, \"post_E_zero\": 2.7981923960830916e-36, \"post_E_transverse\": 4.2285177097730425e-10, \"post_E_gapped\": 3.1477008862016904e-14, \"post_E_corner_zero\": 8.01329973905461e-40, \"post_E_longitudinal_zero\": 2.7973910056611172e-36, \"post_E_harmonic_zero\": 6.044806818078384e-44, \"drift_quadratic_coefficient\": -9.101839982078235e-36, \"twice_Ezero\": 5.596384792166183e-36, \"max_energy_work_error\": 6.073156434048548e-13, \"max_Gauss\": 2.710505431213761e-19, \"max_continuity\": 0.0, \"max_Ampere\": 0.0, \"delta_static\": 3.078919906697752e-08, \"final_work\": 3.121208466947587e-08}",
+          "{\"test\": \"static\", \"protocol\": \"M3_gaussian\", \"initial_energy\": 1.5425255344755078e-08, \"final_equilibrium_energy\": 1.554732565725189e-08, \"delta_static\": 1.2207031249681336e-10, \"initial_force_residual\": 7.915434535095767e-21, \"final_force_residual\": 6.9196338664225166e-18}",
+          "{\"test\": \"summary\", \"protocol\": \"M3_gaussian\", \"actual_dt\": 0.0399982993253744, \"post_E_zero\": 8.7377738773687e-36, \"post_E_transverse\": 1.0516874460071447e-09, \"post_E_gapped\": 7.548993453961995e-20, \"post_E_corner_zero\": 4.271511995201522e-40, \"post_E_longitudinal_zero\": 8.737346171352096e-36, \"post_E_harmonic_zero\": 5.548170814532603e-43, \"drift_quadratic_coefficient\": -3.2549865277837976e-35, \"twice_Ezero\": 1.74755477547374e-35, \"max_energy_work_error\": 6.6290190251744566e-15, \"max_Gauss\": 6.776263578034403e-21, \"max_continuity\": 2.9778502051908996e-22, \"max_Ampere\": 0.0, \"delta_static\": 1.2207031249681336e-10, \"final_work\": 1.1737612572091773e-09}",
+          "{\"test\": \"sample\", \"protocol\": \"M1_symmetric\", \"t\": 0.0, \"T\": 22.71903401681266, \"energy\": 4.1976459204896176e-07, \"work\": 0.0, \"energy_work_error\": 0.0, \"Gauss_max\": 8.942111411877832e-20, \"continuity_max\": 0.0, \"Ampere_max\": 0.0, \"rho_c1\": 0.001, \"rho_c2\": 0.0, \"total_charge\": 0.0, \"E_zero\": 0.0, \"E_corner_zero\": 0.0, \"E_longitudinal_zero\": 0.0, \"E_harmonic_zero\": 0.0, \"E_transverse\": 6.055448650945712e-07, \"E_gapped\": 6.110145652001122e-08, \"E_roll\": 0.0, \"zero_displacement_squared\": 2.5426452215686275e-37, \"energy_minus_final_static\": -3.078919906697736e-08}",
+          "{\"test\": \"sample\", \"protocol\": \"M3_gaussian\", \"t\": 45.43806803362532, \"T\": 22.71903401681266, \"energy\": 1.659901101087961e-08, \"work\": 1.1737612572091773e-09, \"energy_work_error\": -5.591084644386734e-15, \"Gauss_max\": 4.235164736271502e-21, \"continuity_max\": 0.0, \"Ampere_max\": 0.0, \"rho_c1\": 4.684190970091177e-06, \"rho_c2\": 6.776535513183225e-06, \"total_charge\": 0.0, \"E_zero\": 1.4781882281176038e-35, \"E_corner_zero\": 5.774223138540449e-40, \"E_longitudinal_zero\": 1.4781303322845644e-35, \"E_harmonic_zero\": 1.5360165402068644e-42, \"E_transverse\": 1.0516853535513373e-09, \"E_gapped\": 7.550860600845301e-20, \"E_roll\": 0.0, \"zero_displacement_squared\": 2.264994858070699e-33, \"energy_minus_final_static\": 1.0516853536277196e-09}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "monopole_refine",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-monopole-refine",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_monopole_refine",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_monopole.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_monopole_refine_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_monopole.py": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+        "software/stage1_solver/tools/charge_light_stage2_monopole_refine_config.json": "09db978864c7e1718132dd8569edcbbee2e960843a877c92f61b5bd0672614a1",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "software/stage1_solver/tools/mouth_torsion_power.py": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1"
+      },
+      "source_hash_recorded_by_workload": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "start_utc": "2026-11-29T14:27:15.478987+00:00",
+      "elapsed_wall_seconds": 82.67623513191938,
+      "end_utc_from_start_plus_duration": "2026-11-29T14:28:38.155222+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 504913920,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-69255dbe2358.service",
+        "nice": 0,
+        "affinity": [
+          6
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "6",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+        "sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+        "bytes": 81228
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_monopole_refine/stdout",
+        "sha256": "8fb625b3c6ae407f287bff983d0fa4c8bdc59135d6d4ae52cb744b5e5e1f762a",
+        "bytes": 67393,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"dofs\": 491522, \"side\": 32, \"T\": 22.71903401681266, \"charge\": 0.001, \"dt\": 0.02, \"zero_modes\": 131074, \"initial_negative_cube\": [14, 16, 16], \"initial_positive_cube\": [16, 16, 16], \"final_positive_cube\": [17, 16, 16], \"source_law\": \"E=K/2 ||S x-offset(t)||^2; D_EM=curl a+D_string, sum_corner(offset)=D_string\", \"time\": \"substrate t\"}",
+          "{\"test\": \"static\", \"protocol\": \"M1_symmetric\", \"initial_energy\": 4.1976459204896176e-07, \"final_equilibrium_energy\": 4.505537911159391e-07, \"delta_static\": 3.078919906697736e-08, \"initial_force_residual\": 2.209400188842801e-17, \"final_force_residual\": 3.0262935227152663e-17}",
+          "{\"test\": \"summary\", \"protocol\": \"M1_symmetric\", \"actual_dt\": 0.0199991496626872, \"post_E_zero\": 2.802320482041115e-36, \"post_E_transverse\": 4.217660976021675e-10, \"post_E_gapped\": 1.9831153295763853e-16, \"post_E_corner_zero\": 1.3681797591006538e-39, \"post_E_longitudinal_zero\": 2.8009522878489173e-36, \"post_E_harmonic_zero\": 1.443309667186299e-44, \"drift_quadratic_coefficient\": -9.134920971872676e-36, \"twice_Ezero\": 5.60464096408223e-36, \"max_energy_work_error\": 1.5181636093644323e-13, \"max_Gauss\": 2.168404344971009e-19, \"max_continuity\": 0.0, \"max_Ampere\": 0.0, \"delta_static\": 3.078919906697736e-08, \"final_work\": 3.121096593524156e-08}",
+          "{\"test\": \"sample\", \"protocol\": \"M1_symmetric\", \"t\": 0.0, \"T\": 22.71903401681266, \"energy\": 4.1976459204896176e-07, \"work\": 0.0, \"energy_work_error\": 0.0, \"Gauss_max\": 8.942111411877832e-20, \"continuity_max\": 0.0, \"Ampere_max\": 0.0, \"rho_c1\": 0.001, \"rho_c2\": 0.0, \"total_charge\": 0.0, \"E_zero\": 0.0, \"E_corner_zero\": 0.0, \"E_longitudinal_zero\": 0.0, \"E_harmonic_zero\": 0.0, \"E_transverse\": 6.055448650945712e-07, \"E_gapped\": 6.110145652001122e-08, \"E_roll\": 0.0, \"zero_displacement_squared\": 2.5426452215686275e-37, \"energy_minus_final_static\": -3.078919906697736e-08}",
+          "{\"test\": \"sample\", \"protocol\": \"M1_symmetric\", \"t\": 45.43806803362532, \"T\": 22.71903401681266, \"energy\": 4.509755570562322e-07, \"work\": 3.121096593524156e-08, \"energy_work_error\": -9.279711275896258e-16, \"Gauss_max\": 6.098637220230962e-20, \"continuity_max\": 0.0, \"Ampere_max\": 0.0, \"rho_c1\": -6.098637220230962e-20, \"rho_c2\": 0.001, \"total_charge\": 0.0, \"E_zero\": 4.619263166603199e-36, \"E_corner_zero\": 1.4935698404566394e-39, \"E_longitudinal_zero\": 4.617769586680781e-36, \"E_harmonic_zero\": 1.008196057823654e-44, \"E_transverse\": 4.217657419818914e-10, \"E_gapped\": 1.9830353649159355e-16, \"E_roll\": 0.0, \"zero_displacement_squared\": 7.555314722090857e-34, \"energy_minus_final_static\": 4.217659402930713e-10}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "em_e1",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-em-e1",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_em_e1",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_em_e1_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+        "software/stage1_solver/tools/charge_light_stage2_em_e1_config.json": "1fba31fb38a2960e6617e18042aa9bed32646ee5747d3838e45ba177fc214463",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "start_utc": "2026-11-29T14:23:35.602058+00:00",
+      "elapsed_wall_seconds": 934.195647708606,
+      "end_utc_from_start_plus_duration": "2026-11-29T14:39:09.797706+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 1423020032,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-4ae4bb49ef71.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+        "sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+        "bytes": 141158
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_em_e1/stdout",
+        "sha256": "8a54cf72ad360355478ffaa24511804fa989634f3bff7bfc469490f106473a91",
+        "bytes": 88215,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"name\": \"E1_opposite\", \"grid_N\": 95, \"L\": 64, \"dx\": 0.6736842105263158, \"actual_dt\": 0.05, \"max_omega_dt\": 0.3996026724328512, \"body_mass\": [0.03, 0.06], \"electric_energy_open\": [0.014965593510430548, 0.01122419513282291], \"EM_mass_open_benchmark\": [0.019954124680574063, 0.014965593510430546], \"c_s\": 1, \"c_gamma\": 1.0, \"c_w\": 1, \"c\": 1, \"uniform_charge_background\": 0.0, \"time\": \"substrate t\", \"longitudinal_projection\": false, \"k_zero_current\": \"retained, including uniform electric response to net torus current\", \"boost_scope\": \"steady nonzero-k translating Gaussian fields; a nonzero mean current cannot be a strictly steady periodic Maxwell solution\"}",
+          "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"X\": [[-10.0, 0.0, 0.0], [10.0, 0.0, 0.0]], \"velocity\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"separation\": 20.0, \"acceleration\": [[0.00552622508513787, -4.517509052022936e-18, 1.807003620809174e-18], [-0.002763112542568935, 4.517509052022935e-19, -1.807003620809174e-18]], \"electric_force_by_source\": [[[-2.0577983345396777e-20, -5.64237288394698e-37, -1.504632769052528e-36], [0.00016578675255413613, -1.3552527156068805e-19, 5.421010862427522e-20]], [[-0.00016578675255413607, 2.710505431213761e-20, -1.0842021724855044e-19], [-1.9473682526391657e-20, 3.76158192263132e-37, -7.52316384526264e-37]]], \"magnetic_force_by_source\": [[[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], [[-0.0, -0.0, -0.0], [-0.0, -0.0, -0.0]]], \"finite_box_Darwin_magnetic\": [[0.0, 0.0, 0.0], [-0.0, -0.0, -0.0]], \"finite_box_steady_magnetic\": [[0.0, 0.0, 0.0], [-0.0, -0.0, -0.0]], \"frozen_partner_open_dressed_acceleration\": [[0.0033187800529834235, -2.7129946211106475e-18, 1.085197848444259e-18], [-0.0022115045688402223, 3.6156659399176603e-19, -1.4462663759670641e-18]], \"instantaneous_open_dressed_acceleration\": [[0.0033187800529834235, -2.7129946211106475e-18, 1.085197848444259e-18], [-0.0022115045688402223, 3.6156659399176603e-19, -1.4462663759670641e-18]], \"radial_over_frozen\": [1.6651374893524684, 1.249426558507176], \"radial_over_instantaneous\": [1.6651374893524684, 1.249426558507176], \"body_kinetic\": 0.0, \"field_energy\": 0.021918697749499134, \"total_energy\": 0.021918697749499134, \"energy_error\": 0.0, \"body_momentum\": [0.0, 0.0, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.0, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.2608403299169648e-17, \"gauss_relative\": 1.296503427938778e-16, \"magnetic_gauss_L2\": 0.0, \"longitudinal_W_kinetic\": 0.0, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}",
+          "{\"test\": \"sample\", \"t\": 30.0, \"X\": [[-8.331004863726015, 7.200494522094657e-18, -1.5762079274266492e-16], [8.92731365730251, -8.516471221716367e-18, 4.0936012861849526e-17]], \"velocity\": [[0.11358486709283491, 1.5518475157850443e-18, -1.755103766605964e-17], [-0.07324855698844793, -1.3097174010206232e-18, 1.2092750764630926e-18]], \"separation\": 17.258318521028524, \"acceleration\": [[0.004578660659851078, -4.278204269510564e-18, -5.564588273421667e-18], [-0.0029306633296546664, -4.3181356108238986e-19, 4.9668771677784394e-20]], \"electric_force_by_source\": [[[-8.895203222685878e-05, 0.0, -5.844527336054672e-20], [0.00022631185202239113, -1.2874900798265365e-19, -1.0842021724855044e-19]], [[-0.00021792689291755154, -2.710505431213761e-20, -0.0], [4.208709313827158e-05, 9.529120656610879e-22, 2.964615315390051e-21]]], \"magnetic_force_by_source\": [[[-1.4025124691519267e-38, 2.1045964786247614e-22, -7.215759355284897e-23], [-2.628931949969341e-39, 1.924202494742639e-22, -8.765773396995858e-41]], [[-4.4374951610269635e-39, 2.481757644321985e-22, 4.1925023454867e-41], [3.4274378537823353e-40, -4.8471828990663766e-24, 1.5510985277012406e-23]]], \"finite_box_Darwin_magnetic\": [[8.544028837400359e-39, -6.253658107913577e-22, 5.837401562057345e-55], [2.6801847549898343e-38, -1.2408788221609925e-22, 1.489054586593191e-21]], \"finite_box_steady_magnetic\": [[1.2353108820567622e-37, -3.3673543657996183e-22, 7.696809978970556e-22], [1.8607480893436726e-38, -1.2408788221609925e-22, 9.92703057728794e-22]], \"frozen_partner_open_dressed_acceleration\": [[0.0041562639507837715, -8.138983863331943e-19, -6.511187090665554e-18], [-0.0025553253796864336, 7.231331879835321e-19, -7.231331879835321e-19]], \"instantaneous_open_dressed_acceleration\": [[0.004811256213042563, -1.6277967726663885e-18, 0.0], [-0.0032060320139141447, 3.6156659399176603e-19, -0.0]], \"radial_over_frozen\": [1.1016289422589856, 1.1468846014491865], \"radial_over_instantaneous\": [0.951655961999913, 0.9141091907178777], \"body_kinetic\": 0.00035448336351415167, \"field_energy\": 0.02156421438597374, \"total_energy\": 0.021918697749487893, \"energy_error\": -1.124100812432971e-14, \"body_momentum\": [-0.0009873674065218278, -3.202761858768607e-20, -4.539746253940036e-19], \"field_momentum\": [0.0009873674064956228, -3.3881317890172014e-21, -1.0842021724855044e-19], \"total_momentum\": [-2.6204949668540145e-14, -3.541575037670327e-20, -5.62394842642554e-19], \"momentum_error\": [-2.6204949668540145e-14, -3.541575037670327e-20, -5.62394842642554e-19], \"gauss_L2\": 8.542355677840203e-14, \"gauss_relative\": 8.78397776182714e-13, \"magnetic_gauss_L2\": 1.885272069972074e-18, \"longitudinal_W_kinetic\": 3.758813188000196e-36, \"uniform_E\": [-1.0458684841047255e-05, -5.99554662468377e-23, 7.574341034107759e-22], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "em_e2",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-em-e2",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_em_e2",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_em_e2_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+        "software/stage1_solver/tools/charge_light_stage2_em_e2_config.json": "8f022bb47ce773495d52f7bea5d80c9793c4d6c83d32fed178539b31f8101847",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "start_utc": "2026-11-29T14:30:29.519867+00:00",
+      "elapsed_wall_seconds": 1249.34795887582,
+      "end_utc_from_start_plus_duration": "2026-11-29T14:51:18.867826+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 1415983104,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-f8d409bf879f.service",
+        "nice": 0,
+        "affinity": [
+          5
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "5",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+        "sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+        "bytes": 132452
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_em_e2/stdout",
+        "sha256": "76038760bb1beda6937a0c30f7f88cb3c86846041ee931639ca9f1bbcc490071",
+        "bytes": 79517,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"name\": \"e2\", \"grid_N\": 95, \"L\": 64, \"dx\": 0.6736842105263158, \"actual_dt\": 0.05, \"max_omega_dt\": 0.3996026724328512, \"body_mass\": [0.03, 0.03], \"electric_energy_open\": [0.014965593510430548, 0.014965593510430548], \"EM_mass_open_benchmark\": [0.019954124680574063, 0.019954124680574063], \"c_s\": 1, \"c_gamma\": 1.0, \"c_w\": 1, \"c\": 1, \"uniform_charge_background\": -7.62939453125e-06, \"time\": \"substrate t\", \"longitudinal_projection\": false, \"k_zero_current\": \"retained, including uniform electric response to net torus current\", \"boost_scope\": \"steady nonzero-k translating Gaussian fields; a nonzero mean current cannot be a strictly steady periodic Maxwell solution\"}",
+          "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"X\": [[-10.0, 0.0, 0.0], [10.0, 0.0, 0.0]], \"velocity\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"separation\": 20.0, \"acceleration\": [[-0.005526225085138411, 2.710505431213761e-18, -1.807003620809174e-18], [0.005526225085138411, -2.710505431213761e-18, 1.807003620809174e-18]], \"electric_force_by_source\": [[[-2.0577983345396777e-20, -5.64237288394698e-37, -1.504632769052528e-36], [-0.0001657867525541523, 8.131516293641283e-20, -5.421010862427522e-20]], [[0.0001657867525541523, -8.131516293641283e-20, 5.421010862427522e-20], [2.0577983345396777e-20, 5.64237288394698e-37, 1.504632769052528e-36]]], \"magnetic_force_by_source\": [[[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]]], \"finite_box_Darwin_magnetic\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"finite_box_steady_magnetic\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"frozen_partner_open_dressed_acceleration\": [[-0.0033187800529837475, 1.6277967726663885e-18, -1.085197848444259e-18], [0.0033187800529837475, -1.6277967726663885e-18, 1.085197848444259e-18]], \"instantaneous_open_dressed_acceleration\": [[-0.0033187800529837475, 1.6277967726663885e-18, -1.085197848444259e-18], [0.0033187800529837475, -1.6277967726663885e-18, 1.085197848444259e-18]], \"radial_over_frozen\": [1.6651374893524689, 1.6651374893524689], \"radial_over_instantaneous\": [1.6651374893524689, 1.6651374893524689], \"body_kinetic\": 0.0, \"field_energy\": 0.027163664069787055, \"total_energy\": 0.027163664069787055, \"energy_error\": 0.0, \"body_momentum\": [0.0, 0.0, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.0, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.4202295842503152e-17, \"gauss_relative\": 1.2320747672798497e-16, \"magnetic_gauss_L2\": 0.0, \"longitudinal_W_kinetic\": 0.0, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}",
+          "{\"test\": \"sample\", \"t\": 30.0, \"X\": [[-11.526022228927415, 1.1759447341312788e-17, 9.384772346103675e-17], [11.526022228927415, -1.1759447341312788e-17, -9.384772346103675e-17]], \"velocity\": [[-0.0935384888593913, -7.193511211532192e-19, 9.682920442266288e-18], [0.0935384888593913, 7.193511211532192e-19, -9.682920442266288e-18]], \"separation\": 23.05204445785483, \"acceleration\": [[-0.0023328561994755605, 4.5885290946191565e-20, -2.2430301561445335e-19], [0.0023328561994755605, -4.5885290946191565e-20, 2.2430301561445335e-19]], \"electric_force_by_source\": [[[5.2185671690652916e-05, 1.7999450129153882e-21, -6.3527471044072525e-21], [-0.00012217135767491973, 0.0, 0.0]], [[0.00012217135767491973, 0.0, 0.0], [-5.2185671690652916e-05, -1.7999450129153882e-21, 6.3527471044072525e-21]]], \"magnetic_force_by_source\": [[[2.747446190301146e-38, -1.064655569285063e-22, 2.5749809117592217e-22], [-6.317676472088944e-38, -3.16920727601135e-22, -6.3384145520227e-22]], [[6.317676472088944e-38, 3.16920727601135e-22, 6.3384145520227e-22], [-2.747446190301146e-38, 1.064655569285063e-22, -2.5749809117592217e-22]]], \"finite_box_Darwin_magnetic\": [[1.1172999103551256e-37, 2.53536582080908e-21, 1.26768291040454e-21], [-1.1172999103551256e-37, -2.53536582080908e-21, -1.26768291040454e-21]], \"finite_box_steady_magnetic\": [[4.874512802088772e-39, -6.3384145520227e-22, 1.0823592693418087e-54], [-4.874512802088772e-39, 6.3384145520227e-22, -1.0823592693418087e-54]], \"frozen_partner_open_dressed_acceleration\": [[-0.0026949578111327725, 1.6277967726663885e-18, -1.085197848444259e-18], [0.0026949578111327725, -1.6277967726663885e-18, 1.085197848444259e-18]], \"instantaneous_open_dressed_acceleration\": [[-0.002168363974038733, -2.170395696888518e-18, -2.170395696888518e-18], [0.002168363974038733, 2.170395696888518e-18, 2.170395696888518e-18]], \"radial_over_frozen\": [0.8656373728147493, 0.8656373728147493], \"radial_over_instantaneous\": [1.075860061966649, 1.075860061966649], \"body_kinetic\": 0.0002624834669429541, \"field_energy\": 0.02690118060283245, \"total_energy\": 0.027163664069775405, \"energy_error\": -1.1650402864660236e-14, \"body_momentum\": [0.0, 0.0, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.0, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 7.951601678493664e-14, \"gauss_relative\": 6.898157802214483e-13, \"magnetic_gauss_L2\": 2.3972975660812845e-18, \"longitudinal_W_kinetic\": 8.98338798281964e-36, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "em_e3_parallel",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-em-e3-parallel",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_em_e3_parallel",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_em_e3_parallel_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+        "software/stage1_solver/tools/charge_light_stage2_em_e3_parallel_config.json": "bc5305a7dc7eba46b0c6a0ba7f0cd9df0c556f9045a246b5cad9535b29a495d5",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "start_utc": "2026-11-29T14:42:29.862295+00:00",
+      "elapsed_wall_seconds": 1104.7708672662266,
+      "end_utc_from_start_plus_duration": "2026-11-29T15:00:54.633162+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 1413398528,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-a6084010e317.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+        "sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+        "bytes": 140070
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_em_e3_parallel/stdout",
+        "sha256": "cd91e87e9027fe1e415d6e59c8a6ddd4ebc48bd29c938e14e9e69b1a7e830c6b",
+        "bytes": 87120,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"name\": \"e3_parallel\", \"grid_N\": 95, \"L\": 64, \"dx\": 0.6736842105263158, \"actual_dt\": 0.05, \"max_omega_dt\": 0.3996026724328512, \"body_mass\": [0.5, 0.5], \"electric_energy_open\": [0.014965593510430548, 0.014965593510430548], \"EM_mass_open_benchmark\": [0.019954124680574063, 0.019954124680574063], \"c_s\": 1, \"c_gamma\": 1.0, \"c_w\": 1, \"c\": 1, \"uniform_charge_background\": 0.0, \"time\": \"substrate t\", \"longitudinal_projection\": false, \"k_zero_current\": \"retained, including uniform electric response to net torus current\", \"boost_scope\": \"steady nonzero-k translating Gaussian fields; a nonzero mean current cannot be a strictly steady periodic Maxwell solution\"}",
+          "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"X\": [[-10.0, 0.0, 0.0], [10.0, 0.0, 0.0]], \"velocity\": [[0.0, 0.05, 0.0], [0.0, 0.05, 0.0]], \"separation\": 20.0, \"acceleration\": [[0.00033112760170333133, -5.421010862427522e-20, -1.094366567852556e-19], [-0.00033112760170333133, 5.421010862427522e-20, 1.094366567852556e-19]], \"electric_force_by_source\": [[[1.2015124044786317e-20, -1.88079096131566e-37, -1.128474576789396e-36], [0.0001659787477209681, -2.710505431213761e-20, -5.421010862427522e-20]], [[-0.0001659787477209681, 2.710505431213761e-20, 5.421010862427522e-20], [-1.2015124044786317e-20, 1.88079096131566e-37, 1.128474576789396e-36]]], \"magnetic_force_by_source\": [[[-1.374176964425034e-23, 0.0, -1.1754943508222876e-39], [-4.1494686930242074e-07, 0.0, -5.082197683525803e-22]], [[4.1494686930242074e-07, -0.0, 5.082197683525803e-22], [1.374176964425034e-23, -0.0, 1.1754943508222876e-39]]], \"finite_box_Darwin_magnetic\": [[-4.144668813853809e-07, 0.0, 1.6940658945086008e-22], [4.144668813853809e-07, -0.0, -1.6940658945086008e-22]], \"finite_box_steady_magnetic\": [[-4.1494686930242074e-07, 0.0, -5.082197683525803e-22], [4.1494686930242074e-07, -0.0, 5.082197683525803e-22]], \"frozen_partner_open_dressed_acceleration\": [[0.00031884880739430787, -1.5638911026307862e-19, 1.0425940684205241e-19], [-0.00031884880739430787, 1.5638911026307862e-19, -1.0425940684205241e-19]], \"instantaneous_open_dressed_acceleration\": [[0.00031884880739430787, -1.5638911026307862e-19, 1.0425940684205241e-19], [-0.00031884880739430787, 1.5638911026307862e-19, -1.0425940684205241e-19]], \"radial_over_frozen\": [1.0385097702242265, 1.0385097702242265], \"radial_over_instantaneous\": [1.0385097702242265, 1.0385097702242265], \"body_kinetic\": 0.0012500000000000002, \"field_energy\": 0.025704763334934908, \"total_energy\": 0.02695476333493491, \"energy_error\": 0.0, \"body_momentum\": [0.0, 0.05, 0.0], \"field_momentum\": [0.0, 0.0017858413076566946, -6.776263578034403e-21], \"total_momentum\": [0.0, 0.0517858413076567, -6.776263578034403e-21], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.4717524552370916e-17, \"gauss_relative\": 1.2760393222821994e-16, \"magnetic_gauss_L2\": 1.3353493846829772e-19, \"longitudinal_W_kinetic\": 1.984656717697624e-38, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}",
+          "{\"test\": \"sample\", \"t\": 30.0, \"X\": [[-9.85528681550934, 1.5000233525320024, -2.0186278493678852e-17], [9.85528681550934, 1.5000233525320024, 1.9634999306096745e-17]], \"velocity\": [[0.009660478403026774, 0.05000236474117894, -9.252762064740314e-19], [-0.009660478403026774, 0.05000236474117893, 1.0878952536719985e-18]], \"separation\": 19.71057363101868, \"acceleration\": [[0.00032763175035645855, 1.6097665382206552e-07, 4.371099893192386e-19], [-0.0003276317503564584, 1.609766538228414e-07, -2.4113138792103686e-21]], \"electric_force_by_source\": [[[-6.697781770868792e-06, -5.7259396838580865e-06, 1.376428539288238e-21], [0.00017093249787654134, 5.725507763200562e-06, 2.168404344971009e-19]], [[-0.0001709324978765413, 5.725507763200779e-06, -0.0], [6.697781770868806e-06, -5.725939683857915e-06, -1.0058516248644817e-21]]], \"magnetic_force_by_source\": [[[8.56259137563083e-09, -1.65429634151088e-09, 7.485163712544253e-24], [-4.274035188189077e-07, 8.257454391006777e-08, 3.306464595176402e-22]], [[4.274035188189085e-07, 8.257454391006795e-08, -1.694146015056212e-22], [-8.562591375631167e-09, -1.6542963415109457e-09, -3.039071323508153e-23]]], \"finite_box_Darwin_magnetic\": [[-4.3100295288298505e-07, 8.326995612145268e-08, -2.4548230480806855e-23], [4.310029528829853e-07, 8.326995612145275e-08, 2.0214557548003034e-22]], \"finite_box_steady_magnetic\": [[-4.314678710308565e-07, 8.335977850785252e-08, -1.857800884928258e-22], [4.3146787103085735e-07, 8.335977850785269e-08, -8.182743493602285e-24]], \"frozen_partner_open_dressed_acceleration\": [[0.0003219814466755556, -2.712166448646206e-05, 0.0], [-0.0003219814466755555, -2.712166448646232e-05, -2.0851881368410482e-19]], \"instantaneous_open_dressed_acceleration\": [[0.00033153862381418605, 1.5638911026307862e-19, 4.1703762736820965e-19], [-0.0003315386238141862, -1.5638911026307862e-19, -4.1703762736820965e-19]], \"radial_over_frozen\": [1.0175485380888933, 1.0175485380888931], \"radial_over_instantaneous\": [0.9882159326935098, 0.9882159326935088], \"body_kinetic\": 0.0012967806613426204, \"field_energy\": 0.025657982673592216, \"total_energy\": 0.026954763334934836, \"energy_error\": -7.28583859910259e-17, \"body_momentum\": [0.0, 0.05000236474117893, 8.130952359898351e-20], \"field_momentum\": [4.743384504624082e-20, 0.0017834765664769907, -1.3552527156068805e-20], \"total_momentum\": [4.743384504624082e-20, 0.05178584130765592, 6.77569964429147e-20], \"momentum_error\": [4.743384504624082e-20, -7.771561172376096e-16, 7.45332600209491e-20], \"gauss_L2\": 1.542081785934476e-15, \"gauss_relative\": 1.3370162828847171e-14, \"magnetic_gauss_L2\": 2.5183179727380965e-18, \"longitudinal_W_kinetic\": 1.0240308628146428e-35, \"uniform_E\": [-1.1040739783528906e-06, 0.0, 1.5190611953649749e-22], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "em_e3_antiparallel",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-em-e3-antiparallel",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_em_e3_antiparallel",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_em_e3_antiparallel_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+        "software/stage1_solver/tools/charge_light_stage2_em_e3_antiparallel_config.json": "bdf5009a9caedbd5c6e0bbcd25f3a4406eb414234e9b6d2645868c4ad2a43391",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "start_utc": "2026-11-29T15:00:59.940367+00:00",
+      "elapsed_wall_seconds": 750.1467578168958,
+      "end_utc_from_start_plus_duration": "2026-11-29T15:13:30.087125+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 1423745024,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-65db42e428b8.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+        "sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+        "bytes": 134790
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_em_e3_antiparallel/stdout",
+        "sha256": "5b417213c57fbc991a62855ec7295e0bf548cc643603970e6d7caa7910322db0",
+        "bytes": 81835,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"name\": \"e3_antiparallel\", \"grid_N\": 95, \"L\": 64, \"dx\": 0.6736842105263158, \"actual_dt\": 0.05, \"max_omega_dt\": 0.3996026724328512, \"body_mass\": [0.5, 0.5], \"electric_energy_open\": [0.014965593510430548, 0.014965593510430548], \"EM_mass_open_benchmark\": [0.019954124680574063, 0.019954124680574063], \"c_s\": 1, \"c_gamma\": 1.0, \"c_w\": 1, \"c\": 1, \"uniform_charge_background\": 0.0, \"time\": \"substrate t\", \"longitudinal_projection\": false, \"k_zero_current\": \"retained, including uniform electric response to net torus current\", \"boost_scope\": \"steady nonzero-k translating Gaussian fields; a nonzero mean current cannot be a strictly steady periodic Maxwell solution\"}",
+          "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"X\": [[-10.0, 0.0, 0.0], [10.0, 0.0, 0.0]], \"velocity\": [[0.0, 0.05, 0.0], [0.0, -0.05, 0.0]], \"separation\": 20.0, \"acceleration\": [[0.00033278738918054106, -5.421010862427522e-20, -1.0740377771184528e-19], [-0.00033278738918054106, 5.421010862427522e-20, 1.0740377771184528e-19]], \"electric_force_by_source\": [[[1.2015124044786317e-20, -1.88079096131566e-37, -1.128474576789396e-36], [0.0001659787477209681, -2.710505431213761e-20, -5.421010862427522e-20]], [[-0.0001659787477209681, 2.710505431213761e-20, 5.421010862427522e-20], [-1.2015124044786317e-20, 1.88079096131566e-37, 1.128474576789396e-36]]], \"magnetic_force_by_source\": [[[-1.374176964425034e-23, 0.0, -1.1754943508222876e-39], [4.1494686930242074e-07, -0.0, 5.082197683525803e-22]], [[-4.1494686930242074e-07, -0.0, -5.082197683525803e-22], [1.374176964425034e-23, 0.0, 1.1754943508222876e-39]]], \"finite_box_Darwin_magnetic\": [[4.144668813853809e-07, 0.0, -1.6940658945086008e-22], [-4.144668813853809e-07, -0.0, 1.6940658945086008e-22]], \"finite_box_steady_magnetic\": [[4.1494686930242074e-07, -0.0, 5.082197683525803e-22], [-4.1494686930242074e-07, -0.0, -5.082197683525803e-22]], \"frozen_partner_open_dressed_acceleration\": [[0.00031884880739430787, -1.5638911026307862e-19, 1.0425940684205241e-19], [-0.00031884880739430787, 1.5638911026307862e-19, -1.0425940684205241e-19]], \"instantaneous_open_dressed_acceleration\": [[0.00031884880739430787, -1.5638911026307862e-19, 1.0425940684205241e-19], [-0.00031884880739430787, 1.5638911026307862e-19, -1.0425940684205241e-19]], \"radial_over_frozen\": [1.0437153329822428, 1.0437153329822428], \"radial_over_instantaneous\": [1.0437153329822428, 1.0437153329822428], \"body_kinetic\": 0.0012500000000000002, \"field_energy\": 0.02570359362096658, \"total_energy\": 0.02695359362096658, \"energy_error\": 0.0, \"body_momentum\": [0.0, 0.0, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.0, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.4717524552370916e-17, \"gauss_relative\": 1.2760393222821994e-16, \"magnetic_gauss_L2\": 1.426369005077964e-19, \"longitudinal_W_kinetic\": 2.373380019488625e-38, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}",
+          "{\"test\": \"sample\", \"t\": 30.0, \"X\": [[-9.855501674397338, 1.4885514779212206, 1.6551211172757467e-17], [9.855501674397338, -1.4885514779212206, -1.6551211172757467e-17]], \"velocity\": [[0.009583500772218435, 0.04885849114462674, 1.1195721015100121e-18], [-0.009583500772218435, -0.04885849114462674, -1.1195721015100121e-18]], \"separation\": 19.934562825050385, \"acceleration\": [[0.00031667499952109466, -7.584218655561443e-05, 2.1638907375112664e-19], [-0.00031667499952109466, 7.584218655561443e-05, -2.1638907375112664e-19]], \"electric_force_by_source\": [[[-6.520325651205634e-06, -4.324447780787164e-06, -8.999725064576941e-22], [0.00016443997842453627, -3.3514685599551935e-05, 1.0842021724855044e-19]], [[-0.00016443997842453627, 3.3514685599551935e-05, -1.0842021724855044e-19], [6.520325651205634e-06, 4.324447780787164e-06, 8.999725064576941e-22]]], \"magnetic_force_by_source\": [[[8.31795709694717e-09, -1.631551576693333e-09, 2.8371187236667175e-23], [4.095290301197536e-07, -8.032834589142139e-08, 6.4592094623388905e-22]], [[-4.095290301197536e-07, 8.032834589142139e-08, -6.4592094623388905e-22], [-8.31795709694717e-09, 1.631551576693333e-09, -2.8371187236667175e-23]]], \"finite_box_Darwin_magnetic\": [[4.0896006029363327e-07, -8.02167435344871e-08, 1.5742146610641925e-22], [-4.0896006029363327e-07, 8.02167435344871e-08, -1.5742146610641925e-22]], \"finite_box_steady_magnetic\": [[4.0945288174703915e-07, -8.031340953191426e-08, -2.435262271231813e-23], [-4.0945288174703915e-07, 8.031340953191426e-08, 2.435262271231813e-23]], \"frozen_partner_open_dressed_acceleration\": [[0.0003220198657355433, -2.6917208125762233e-05, 0.0], [-0.0003220198657355433, 2.6917208125762233e-05, -0.0]], \"instantaneous_open_dressed_acceleration\": [[0.0003189846059389653, -5.3533445225885494e-05, 0.0], [-0.0003189846059389653, 5.3533445225885494e-05, -0.0]], \"radial_over_frozen\": [1.0062702777840464, 1.0062702777840464], \"radial_over_instantaneous\": [1.0032404443673923, 1.0032404443673923], \"body_kinetic\": 0.0012394978219903404, \"field_energy\": 0.02571409579897621, \"total_energy\": 0.02695359362096655, \"energy_error\": -3.122502256758253e-17, \"body_momentum\": [0.0, 0.0, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.0, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.8776828559344452e-15, \"gauss_relative\": 1.6279892385581322e-14, \"magnetic_gauss_L2\": 2.446881381535142e-18, \"longitudinal_W_kinetic\": 8.348697403246266e-36, \"uniform_E\": [-1.1024347351277516e-06, -1.1356746505136265e-05, -1.2627572000699972e-22], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "em_e3_turnon",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-em-e3-turnon",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_em_e3_turnon",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+        "software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json": "1f490b5482b86e511c9c9727d4d855424698c6ab2df227f01f5cf09dffe5335e",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "start_utc": "2026-11-29T15:13:44.967141+00:00",
+      "elapsed_wall_seconds": 612.4149940847419,
+      "end_utc_from_start_plus_duration": "2026-11-29T15:23:57.382135+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 1413795840,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-ed4dfd588100.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+        "sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+        "bytes": 139612
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_em_e3_turnon/stdout",
+        "sha256": "b401fbe528dc661f6b17cc6c164ed9007e9847daa1d9890a9c7f91a974bba070",
+        "bytes": 86665,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"name\": \"e3_turnon\", \"grid_N\": 95, \"L\": 64, \"dx\": 0.6736842105263158, \"actual_dt\": 0.05, \"max_omega_dt\": 0.3996026724328512, \"body_mass\": [0.5, 0.5], \"electric_energy_open\": [0.014965593510430548, 0.014965593510430548], \"EM_mass_open_benchmark\": [0.019954124680574063, 0.019954124680574063], \"c_s\": 1, \"c_gamma\": 1.0, \"c_w\": 1, \"c\": 1, \"uniform_charge_background\": 0.0, \"time\": \"substrate t\", \"longitudinal_projection\": false, \"k_zero_current\": \"retained, including uniform electric response to net torus current\", \"boost_scope\": \"steady nonzero-k translating Gaussian fields; a nonzero mean current cannot be a strictly steady periodic Maxwell solution\"}",
+          "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"X\": [[-10.0, 0.0, 0.0], [10.0, 0.0, 0.0]], \"velocity\": [[0.0, 0.05, 0.0], [0.0, 0.05, 0.0]], \"separation\": 20.0, \"acceleration\": [[0.00033157350510830457, -1.6263032587282567e-19, 1.0842021724855044e-19], [-0.00033157350510830457, 1.6263032587282567e-19, -1.0842021724855044e-19]], \"electric_force_by_source\": [[[-2.0577983345396777e-20, -5.64237288394698e-37, -1.504632769052528e-36], [0.0001657867525541523, -8.131516293641283e-20, 5.421010862427522e-20]], [[-0.0001657867525541523, 8.131516293641283e-20, -5.421010862427522e-20], [2.0577983345396777e-20, 5.64237288394698e-37, 1.504632769052528e-36]]], \"magnetic_force_by_source\": [[[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], [[-0.0, -0.0, -0.0], [-0.0, -0.0, -0.0]]], \"finite_box_Darwin_magnetic\": [[-4.144668813853809e-07, 0.0, 1.6940658945086008e-22], [4.144668813853809e-07, -0.0, -1.6940658945086008e-22]], \"finite_box_steady_magnetic\": [[-4.1494686930242074e-07, 0.0, -5.082197683525803e-22], [4.1494686930242074e-07, -0.0, 5.082197683525803e-22]], \"frozen_partner_open_dressed_acceleration\": [[0.00031884880739430787, -1.5638911026307862e-19, 1.0425940684205241e-19], [-0.00031884880739430787, 1.5638911026307862e-19, -1.0425940684205241e-19]], \"instantaneous_open_dressed_acceleration\": [[0.00031884880739430787, -1.5638911026307862e-19, 1.0425940684205241e-19], [-0.00031884880739430787, 1.5638911026307862e-19, -1.0425940684205241e-19]], \"radial_over_frozen\": [1.039908249361148, 1.039908249361148], \"radial_over_instantaneous\": [1.039908249361148, 1.039908249361148], \"body_kinetic\": 0.0012500000000000002, \"field_energy\": 0.025660096127106766, \"total_energy\": 0.026910096127106767, \"energy_error\": 0.0, \"body_momentum\": [0.0, 0.05, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.05, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.4527305075352564e-17, \"gauss_relative\": 1.2595469066129983e-16, \"magnetic_gauss_L2\": 0.0, \"longitudinal_W_kinetic\": 0.0, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}",
+          "{\"test\": \"sample\", \"t\": 30.0, \"X\": [[-9.855244900938974, 1.4477728823892813, -1.2724955671130321e-17], [9.855244900938974, 1.4477728823892813, 1.713326713013445e-17]], \"velocity\": [[0.00966102647834584, 0.04824229565929545, -6.326896917654067e-19], [-0.00966102647834584, 0.048242295659295456, 9.419776575106726e-19]], \"separation\": 19.710489801877948, \"acceleration\": [[0.0003277463072729411, -1.6231145701387955e-06, 2.171887760297566e-19], [-0.0003277463072729413, -1.6231145701389938e-06, 6.45807610688637e-19]], \"electric_force_by_source\": [[[-6.697959513406586e-06, -1.8201147528242108e-06, 4.764560328305439e-22], [0.00017103321855267554, 9.160160065492518e-07, 1.0842021724855044e-19]], [[-0.00017103321855267565, 9.160160065491705e-07, 3.2526065174565133e-19], [6.697959513406582e-06, -1.8201147528242284e-06, -2.329340604949326e-21]]], \"magnetic_force_by_source\": [[[7.531842315413639e-09, -1.508330543675448e-09, 2.4617244494175316e-23], [-4.6963724511380213e-07, 9.404979174923661e-08, -3.269025109968509e-22]], [[4.696372451138018e-07, 9.404979174923653e-08, -8.183207731455111e-24], [-7.531842315413914e-09, -1.5083305436755028e-09, -1.932258865201878e-23]]], \"finite_box_Darwin_magnetic\": [[-4.0119914183792636e-07, 8.034434264404659e-08, -3.4326892645976116e-22], [4.0119914183792684e-07, 8.034434264404667e-08, 1.798176709613357e-22]], \"finite_box_steady_magnetic\": [[-4.0159971969187703e-07, 8.042456256726475e-08, -8.183207731455111e-24], [4.0159971969187693e-07, 8.042456256726471e-08, 1.6366415462910222e-23]], \"frozen_partner_open_dressed_acceleration\": [[0.00032219761538946316, -2.6193950284792037e-05, -2.0851881368410482e-19], [-0.0003221976153894631, -2.6193950284792037e-05, 2.0851881368410482e-19]], \"instantaneous_open_dressed_acceleration\": [[0.0003315423685263279, 5.2129703421026206e-20, 0.0], [-0.00033154236852632793, -2.0851881368410482e-19, -0.0]], \"radial_over_frozen\": [1.01722139338856, 1.017221393388561], \"radial_over_instantaneous\": [0.9885502982009211, 0.9885502982009216], \"body_kinetic\": 0.001210327261547088, \"field_energy\": 0.025699768864472113, \"total_energy\": 0.0269100961260192, \"energy_error\": -1.0875675360288994e-12, \"body_momentum\": [0.0, 0.048242295659295456, 1.5464398287263295e-19], \"field_momentum\": [-6.776263578034403e-21, 0.00175770434067259, 0.0], \"total_momentum\": [-6.776263578034403e-21, 0.04999999999996805, 1.5464398287263295e-19], \"momentum_error\": [-6.776263578034403e-21, -3.1953606427492787e-14, 1.5464398287263295e-19], \"gauss_L2\": 1.1941299569414535e-15, \"gauss_relative\": 1.0353349678815212e-14, \"magnetic_gauss_L2\": 2.8832382450075366e-18, \"longitudinal_W_kinetic\": 1.2225671762350348e-35, \"uniform_E\": [-1.1043937611467077e-06, 0.0, 1.1390008087640675e-22], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "em_e4_grid",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-em-e4-grid",
+        "--memory-gib",
+        "12",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_em_e4_grid",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_em_e4_grid_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+        "software/stage1_solver/tools/charge_light_stage2_em_e4_grid_config.json": "deff21ae18532de84fdcb60f1f86f4f0ff9e24c5899759df70a8f6f69244fd5e",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "start_utc": "2026-11-29T15:23:59.999404+00:00",
+      "elapsed_wall_seconds": 1478.6394128911197,
+      "end_utc_from_start_plus_duration": "2026-11-29T15:48:38.638817+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 3243405312,
+      "memory_cap_bytes": 12884901888,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "12884901888",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-22d7b8f0a987.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          12884901888,
+          12884901888
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+        "sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+        "bytes": 142147
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_em_e4_grid/stdout",
+        "sha256": "417f48c7d5d95d7a6e473504995d0cbc5354e8c50a096af59d46ef1cd3a5130d",
+        "bytes": 89207,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"name\": \"e4_grid\", \"grid_N\": 127, \"L\": 64, \"dx\": 0.5039370078740157, \"actual_dt\": 0.05, \"max_omega_dt\": 0.5356376247504174, \"body_mass\": [0.03, 0.06], \"electric_energy_open\": [0.014965593510430548, 0.01122419513282291], \"EM_mass_open_benchmark\": [0.019954124680574063, 0.014965593510430546], \"c_s\": 1, \"c_gamma\": 1.0, \"c_w\": 1, \"c\": 1, \"uniform_charge_background\": 0.0, \"time\": \"substrate t\", \"longitudinal_projection\": false, \"k_zero_current\": \"retained, including uniform electric response to net torus current\", \"boost_scope\": \"steady nonzero-k translating Gaussian fields; a nonzero mean current cannot be a strictly steady periodic Maxwell solution\"}",
+          "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"X\": [[-10.0, 0.0, 0.0], [10.0, 0.0, 0.0]], \"velocity\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"separation\": 20.0, \"acceleration\": [[0.005526225085137873, -9.03501810404587e-19, -8.131516293641283e-18], [-0.002763112542568937, 1.5811281682080274e-18, 4.065758146820642e-18]], \"electric_force_by_source\": [[[-2.057798334539677e-20, -7.52316384526264e-37, 7.52316384526264e-37], [0.0001657867525541362, -2.710505431213761e-20, -2.439454888092385e-19]], [[-0.00016578675255413618, 9.486769009248164e-20, 2.439454888092385e-19], [-1.9473682526391667e-20, -0.0, -1.504632769052528e-36]]], \"magnetic_force_by_source\": [[[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], [[-0.0, -0.0, -0.0], [-0.0, -0.0, -0.0]]], \"finite_box_Darwin_magnetic\": [[0.0, 0.0, 0.0], [-0.0, -0.0, -0.0]], \"finite_box_steady_magnetic\": [[0.0, 0.0, 0.0], [-0.0, -0.0, -0.0]], \"frozen_partner_open_dressed_acceleration\": [[0.0033187800529834253, -5.425989242221295e-19, -4.8833903179991655e-18], [-0.002211504568840224, 1.2654830789711811e-18, 3.2540993459258942e-18]], \"instantaneous_open_dressed_acceleration\": [[0.0033187800529834253, -5.425989242221295e-19, -4.8833903179991655e-18], [-0.002211504568840224, 1.2654830789711811e-18, 3.2540993459258942e-18]], \"radial_over_frozen\": [1.6651374893524686, 1.249426558507176], \"radial_over_instantaneous\": [1.6651374893524686, 1.249426558507176], \"body_kinetic\": 0.0, \"field_energy\": 0.021918697749499137, \"total_energy\": 0.021918697749499137, \"energy_error\": 0.0, \"body_momentum\": [0.0, 0.0, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.0, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.2608403299169647e-17, \"gauss_relative\": 1.2965034279387776e-16, \"magnetic_gauss_L2\": 0.0, \"longitudinal_W_kinetic\": 0.0, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}",
+          "{\"test\": \"sample\", \"t\": 30.0, \"X\": [[-8.331004863726019, -1.4841386630347981e-16, -9.308400580840954e-16], [8.92731365730251, 5.567312127877526e-17, 2.3527951791739013e-17]], \"velocity\": [[0.11358486709283457, -1.4331625142303725e-17, -1.954574423872156e-16], [-0.07324855698844791, 1.7704220805060286e-18, -1.3410776705491306e-17]], \"separation\": 17.258318521028528, \"acceleration\": [[0.0045786606598509465, 4.579564788922426e-19, -4.2267588667567564e-17], [-0.002930663329654667, -2.256065400433746e-18, -9.808146447879301e-18]], \"electric_force_by_source\": [[[-8.895203222686264e-05, -8.184455852844677e-20, -1.5121655690857397e-18], [0.00022631185202239104, 9.486769009248164e-20, 2.439454888092385e-19]], [[-0.0002179268929175515, -1.3552527156068805e-19, -5.963111948670274e-19], [4.208709313827148e-05, 2.117582368135751e-22, 8.787966827763366e-21]]], \"magnetic_force_by_source\": [[[-6.326458871617519e-37, 2.345121790467584e-22, -3.848404989485266e-22], [1.0540501543443318e-36, 4.810506236856583e-22, 5.7726074842278995e-22]], [[1.8025030965241076e-37, -6.204394110804961e-23, -9.927030577287938e-22], [-4.688548157909124e-39, 1.1633238957759303e-23, 2.7144224234771707e-23]]], \"finite_box_Darwin_magnetic\": [[-1.6798676522467672e-36, -1.924202494742633e-22, -9.621012473713166e-22], [6.106314050415136e-37, -1.0547469988368435e-21, -3.4744607020507785e-21]], \"finite_box_steady_magnetic\": [[-2.0972420014376814e-37, 9.621012473713166e-22, -1.924202494742633e-22], [1.2010939784236213e-36, -1.2408788221609923e-22, -6.576657757453259e-21]], \"frozen_partner_open_dressed_acceleration\": [[0.004156263950783767, -2.7129946211106475e-18, 3.7981924695549065e-18], [-0.0025553253796864336, 8.135248364814736e-19, -1.8078329699588302e-19]], \"instantaneous_open_dressed_acceleration\": [[0.004811256213042559, -1.085197848444259e-18, 1.6277967726663885e-18], [-0.0032060320139141417, -1.8078329699588302e-19, -1.2654830789711811e-18]], \"radial_over_frozen\": [1.101628942258955, 1.1468846014491867], \"radial_over_instantaneous\": [0.9516559619998863, 0.9141091907178787], \"body_kinetic\": 0.0003544833635141504, \"field_energy\": 0.02156421438597374, \"total_energy\": 0.021918697749487893, \"energy_error\": -1.1244477571281664e-14, \"body_momentum\": [-0.0009873674065218373, -3.2372342943875004e-19, -6.668369873945946e-18], \"field_momentum\": [0.000987367406495619, -4.404571325722362e-20, -7.267542687441897e-19], \"total_momentum\": [-2.6218393775478965e-14, -3.6776914269597365e-19, -7.395124142690136e-18], \"momentum_error\": [-2.6218393775478965e-14, -3.6776914269597365e-19, -7.395124142690136e-18], \"gauss_L2\": 8.534590250142039e-14, \"gauss_relative\": 8.775992687594201e-13, \"magnetic_gauss_L2\": 1.9838699613333583e-18, \"longitudinal_W_kinetic\": 4.017796293118423e-36, \"uniform_E\": [-1.0458684841047248e-05, 7.785300734796718e-22, 3.6406250376733185e-21], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "em_e4_dt",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-em-e4-dt",
+        "--memory-gib",
+        "8",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_em_e4_dt",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_em_e4_dt_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_em_pde.py": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+        "software/stage1_solver/tools/charge_light_stage2_em_e4_dt_config.json": "eee53b85dcb90652efcdae43ece4736a836cf91f4f0255ce5073364b0c1b8aa7",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "start_utc": "2026-11-29T15:48:45.106619+00:00",
+      "elapsed_wall_seconds": 1209.2764575169422,
+      "end_utc_from_start_plus_duration": "2026-11-29T16:08:54.383077+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 1421717504,
+      "memory_cap_bytes": 8589934592,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "8589934592",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-baf1683ee2e1.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          8589934592,
+          8589934592
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+        "sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+        "bytes": 140791
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_em_e4_dt/stdout",
+        "sha256": "d50796a89bead92e293284f56646b38139d5368a4e8b21660fdcdf673a3ac202",
+        "bytes": 87853,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"name\": \"e4_dt\", \"grid_N\": 95, \"L\": 64, \"dx\": 0.6736842105263158, \"actual_dt\": 0.025, \"max_omega_dt\": 0.1998013362164256, \"body_mass\": [0.03, 0.06], \"electric_energy_open\": [0.014965593510430548, 0.01122419513282291], \"EM_mass_open_benchmark\": [0.019954124680574063, 0.014965593510430546], \"c_s\": 1, \"c_gamma\": 1.0, \"c_w\": 1, \"c\": 1, \"uniform_charge_background\": 0.0, \"time\": \"substrate t\", \"longitudinal_projection\": false, \"k_zero_current\": \"retained, including uniform electric response to net torus current\", \"boost_scope\": \"steady nonzero-k translating Gaussian fields; a nonzero mean current cannot be a strictly steady periodic Maxwell solution\"}",
+          "{\"test\": \"completed\", \"steps\": 1200, \"actual_dt\": 0.025}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"X\": [[-10.0, 0.0, 0.0], [10.0, 0.0, 0.0]], \"velocity\": [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], \"separation\": 20.0, \"acceleration\": [[0.00552622508513787, -4.517509052022936e-18, 1.807003620809174e-18], [-0.002763112542568935, 4.517509052022935e-19, -1.807003620809174e-18]], \"electric_force_by_source\": [[[-2.0577983345396777e-20, -5.64237288394698e-37, -1.504632769052528e-36], [0.00016578675255413613, -1.3552527156068805e-19, 5.421010862427522e-20]], [[-0.00016578675255413607, 2.710505431213761e-20, -1.0842021724855044e-19], [-1.9473682526391657e-20, 3.76158192263132e-37, -7.52316384526264e-37]]], \"magnetic_force_by_source\": [[[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]], [[-0.0, -0.0, -0.0], [-0.0, -0.0, -0.0]]], \"finite_box_Darwin_magnetic\": [[0.0, 0.0, 0.0], [-0.0, -0.0, -0.0]], \"finite_box_steady_magnetic\": [[0.0, 0.0, 0.0], [-0.0, -0.0, -0.0]], \"frozen_partner_open_dressed_acceleration\": [[0.0033187800529834235, -2.7129946211106475e-18, 1.085197848444259e-18], [-0.0022115045688402223, 3.6156659399176603e-19, -1.4462663759670641e-18]], \"instantaneous_open_dressed_acceleration\": [[0.0033187800529834235, -2.7129946211106475e-18, 1.085197848444259e-18], [-0.0022115045688402223, 3.6156659399176603e-19, -1.4462663759670641e-18]], \"radial_over_frozen\": [1.6651374893524684, 1.249426558507176], \"radial_over_instantaneous\": [1.6651374893524684, 1.249426558507176], \"body_kinetic\": 0.0, \"field_energy\": 0.021918697749499134, \"total_energy\": 0.021918697749499134, \"energy_error\": 0.0, \"body_momentum\": [0.0, 0.0, 0.0], \"field_momentum\": [0.0, 0.0, 0.0], \"total_momentum\": [0.0, 0.0, 0.0], \"momentum_error\": [0.0, 0.0, 0.0], \"gauss_L2\": 1.2608403299169648e-17, \"gauss_relative\": 1.296503427938778e-16, \"magnetic_gauss_L2\": 0.0, \"longitudinal_W_kinetic\": 0.0, \"uniform_E\": [0.0, 0.0, 0.0], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}",
+          "{\"test\": \"sample\", \"t\": 30.0, \"X\": [[-8.33100486372698, 3.289640244214187e-17, -9.135251229382439e-17], [8.927313657302383, -3.0716888207921955e-17, 4.060613905643537e-17]], \"velocity\": [[0.11358486709541606, 2.2194908785077818e-18, -6.71260258913498e-18], [-0.07324855698854998, -2.0983359151450316e-18, 1.0882707416450918e-18]], \"separation\": 17.258318521029363, \"acceleration\": [[0.0045786606604889665, -5.43993858445206e-18, -7.942239073395909e-18], [-0.0029306633296909434, -4.3580791718940425e-19, 1.6674309172811572e-20]], \"electric_force_by_source\": [[[-8.895203220836348e-05, -4.235164736271502e-22, -2.286988957586611e-20], [0.00022631185202303246, -1.6263032587282567e-19, -2.168404344971009e-19]], [[-0.00021792689291771003, -2.710505431213761e-20, -0.0], [4.208709313625343e-05, 8.470329472543003e-22, -0.0]]], \"magnetic_force_by_source\": [[[-2.8658227044821256e-39, -1.443151871089774e-22, -9.621012473931826e-23], [9.097272887714959e-38, 3.545733231519355e-40, 1.5393619958290922e-21]], [[1.1194099470230553e-38, 1.2408788221627214e-22, 9.927030577301771e-22], [5.317938157448876e-40, -1.4541548697219392e-23, 7.755492638517009e-24]]], \"finite_box_Darwin_magnetic\": [[-1.2893916571481847e-37, -3.8484049895727305e-22, -2.3090429937436384e-21], [3.8196900805804315e-39, 1.2408788221627214e-22, 4.963515288650886e-22]], \"finite_box_steady_magnetic\": [[2.067980090249131e-38, -1.058311372132501e-21, 4.1743983830199896e-55], [-1.2441517581743919e-38, 4.343075877569525e-22, -0.0]], \"frozen_partner_open_dressed_acceleration\": [[0.0041562639507832285, -2.7129946211106475e-19, -2.170395696888518e-18], [-0.002555325379686482, -1.0846997819752981e-18, -7.231331879835321e-19]], \"instantaneous_open_dressed_acceleration\": [[0.004811256213042005, -5.425989242221295e-19, 2.170395696888518e-18], [-0.0032060320139137735, 1.2654830789711811e-18, -1.4462663759670641e-18]], \"radial_over_frozen\": [1.1016289424126058, 1.1468846014633614], \"radial_over_instantaneous\": [0.9516559621326057, 0.9141091907292987], \"body_kinetic\": 0.0003544833635233956, \"field_energy\": 0.021564214385975267, \"total_energy\": 0.021918697749498662, \"energy_error\": -4.718447854656915e-16, \"body_momentum\": [-0.0009873674064505172, -5.931542855346844e-20, -1.360818331753439e-19], \"field_momentum\": [0.0009873674064498246, -1.3552527156068805e-20, 0.0], \"total_momentum\": [-6.925883477837402e-16, -7.286795570953724e-20, -1.360818331753439e-19], \"momentum_error\": [-6.925883477837402e-16, -7.286795570953724e-20, -1.360818331753439e-19], \"gauss_L2\": 6.599091713786986e-15, \"gauss_relative\": 6.785748223119934e-14, \"magnetic_gauss_L2\": 2.951803126083503e-18, \"longitudinal_W_kinetic\": 1.2591625127250662e-35, \"uniform_E\": [-1.0458684841043797e-05, -2.4266544590020685e-22, 5.033823064813986e-22], \"causal_partner_crossing_time\": 20.0, \"cross_image_time\": 44.0}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "guided_uniform",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-guided-uniform",
+        "--memory-gib",
+        "12",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_guided_uniform",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_guided_uniform_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+        "software/stage1_solver/tools/charge_light_stage2_guided_uniform_config.json": "fd2c0ec1836eb007e1ebb23ec1b2587343ff277c909c2e03ab8b082ccc81b001",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "start_utc": "2026-11-29T14:29:58.813428+00:00",
+      "elapsed_wall_seconds": 2207.5258121918887,
+      "end_utc_from_start_plus_duration": "2026-11-29T15:06:46.339240+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 928817152,
+      "memory_cap_bytes": 12884901888,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "12884901888",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-031c7da324a2.service",
+        "nice": 0,
+        "affinity": [
+          6
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          12884901888,
+          12884901888
+        ],
+        "systemd.CPUAffinity": "6",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+        "sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+        "bytes": 187457
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_guided_uniform/stdout",
+        "sha256": "55b91dcc62a7a78891a9e9a0ece59c30eee3a39c061b4ef102568f9bb4df57aa",
+        "bytes": 149454,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"Nx\": 1536, \"Nw\": 241, \"L\": 435738.0100025913, \"dx\": 283.6836002621037, \"dw\": 4.0, \"W\": 31124.143571613666, \"wavelength\": 3890.517946451708, \"omega\": 0.00078125, \"omega0\": 0.015625, \"omega_ratio\": 0.05, \"analytic_cg\": 0.4825467979472303, \"dt\": 59.99975923100107, \"steps\": 9675, \"thin_fraction\": 0.0, \"live_fields\": [\"U\", \"U_dot\", \"theta_x\", \"theta_x_dot\", \"theta_w\", \"theta_w_dot\"], \"time\": \"substrate t\", \"outer_boundary\": \"free traction; diagnose flux on internal far-bulk planes, not the boundary condition\", \"geometry\": \"finite-volume bulk fraction, refined independently\", \"solver\": \"implicit midpoint of full positive quadratic Hamiltonian\"}",
+          "{\"test\": \"initial_eigenmode\", \"grid_cg\": 0.4698489638423754, \"analytic_cg\": 0.4825467979472303, \"max_eigen_residual\": 1.1672638430644515e-11, \"spectral_modes\": 131, \"packet_width\": 5835.776919677563}",
+          "{\"test\": \"completed\", \"max_relative_energy_error\": 2.289578739217694e-12}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"centroid\": -155691.66492792283, \"total_energy\": 0.0032126701270487634, \"relative_energy_error\": 0.0, \"bulk_energy_fraction\": 0.26670416716260337, \"far_bulk_energy_fraction\": 3.521425303150855e-08, \"detector_power\": 6.763662825635372e-24, \"reference_power\": 1.9458028355706288e-23, \"outward_internal_bulk_power\": [3.5922849413948622e-25, 4.474823433986867e-26], \"integrated_flux\": [0.0, 0.0, 0.0, 0.0], \"energy_left\": 0.999999999999999, \"energy_right\": 1.3049312118892825e-15}",
+          "{\"test\": \"sample\", \"t\": 580497.6705599354, \"centroid\": 116676.4012260444, \"total_energy\": 0.0032126701270557387, \"relative_energy_error\": 2.1711918189716046e-12, \"bulk_energy_fraction\": 0.26670416716269707, \"far_bulk_energy_fraction\": 3.5214253031303636e-08, \"detector_power\": 2.7761777295629605e-14, \"reference_power\": 2.418873895118929e-24, \"outward_internal_bulk_power\": [-2.8713838264913003e-22, -9.835860791099951e-23], \"integrated_flux\": [0.003214449628745795, 0.0032144496895187406, -1.0107972785438033e-21, 1.1516034429825712e-21], \"energy_left\": 9.66071040222296e-16, \"energy_right\": 0.9999999999999982}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "guided_thin",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-guided-thin",
+        "--memory-gib",
+        "12",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_guided_thin",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_guided_thin_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+        "software/stage1_solver/tools/charge_light_stage2_guided_thin_config.json": "74bb268e8e58a6bd2c5ac9d0e191f9068dc6886f12c39e33ada7d98656f32c25",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "start_utc": "2026-11-29T14:32:02.851093+00:00",
+      "elapsed_wall_seconds": 2163.6067423177883,
+      "end_utc_from_start_plus_duration": "2026-11-29T15:08:06.457835+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 925384704,
+      "memory_cap_bytes": 12884901888,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "12884901888",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-7de17160ba53.service",
+        "nice": 0,
+        "affinity": [
+          4
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          12884901888,
+          12884901888
+        ],
+        "systemd.CPUAffinity": "4",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+        "sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+        "bytes": 187711
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_guided_thin/stdout",
+        "sha256": "1578ca6bd4739047b8a677ca49387892e76cd3e1e815c992d144d1b30e133cd6",
+        "bytes": 149707,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"Nx\": 1536, \"Nw\": 241, \"L\": 435738.0100025913, \"dx\": 283.6836002621037, \"dw\": 4.0, \"W\": 31124.143571613666, \"wavelength\": 3890.517946451708, \"omega\": 0.00078125, \"omega0\": 0.015625, \"omega_ratio\": 0.05, \"analytic_cg\": 0.4825467979472303, \"dt\": 59.99975923100107, \"steps\": 9675, \"thin_fraction\": 0.05, \"live_fields\": [\"U\", \"U_dot\", \"theta_x\", \"theta_x_dot\", \"theta_w\", \"theta_w_dot\"], \"time\": \"substrate t\", \"outer_boundary\": \"free traction; diagnose flux on internal far-bulk planes, not the boundary condition\", \"geometry\": \"finite-volume bulk fraction, refined independently\", \"solver\": \"implicit midpoint of full positive quadratic Hamiltonian\"}",
+          "{\"test\": \"initial_eigenmode\", \"grid_cg\": 0.4698489638423754, \"analytic_cg\": 0.4825467979472303, \"max_eigen_residual\": 1.1672638430644515e-11, \"spectral_modes\": 131, \"packet_width\": 5835.776919677563}",
+          "{\"test\": \"completed\", \"max_relative_energy_error\": 2.264605703224393e-12}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"centroid\": -155691.66523140404, \"total_energy\": 0.003212669758752183, \"relative_energy_error\": 0.0, \"bulk_energy_fraction\": 0.26670425313178914, \"far_bulk_energy_fraction\": 3.521425706842798e-08, \"detector_power\": 6.759879233358712e-24, \"reference_power\": 1.94468776906706e-23, \"outward_internal_bulk_power\": [3.5922849413948622e-25, 4.474823433986867e-26], \"integrated_flux\": [0.0, 0.0, 0.0, 0.0], \"energy_left\": 0.9999999999999992, \"energy_right\": 1.303569447728132e-15}",
+          "{\"test\": \"sample\", \"t\": 580497.6705599354, \"centroid\": 114509.99609573974, \"total_energy\": 0.0032126697587593575, \"relative_energy_error\": 2.2331528462351655e-12, \"bulk_energy_fraction\": 0.26671907654723864, \"far_bulk_energy_fraction\": 3.521415901446836e-08, \"detector_power\": 1.3547303652092476e-12, \"reference_power\": 2.6175775648812915e-24, \"outward_internal_bulk_power\": [6.933012099220087e-21, 8.30445501957223e-21], \"integrated_flux\": [0.003214448096785867, 0.003214449320206636, -1.3315431964291668e-16, -1.573515353579548e-16], \"energy_left\": 1.247691259957132e-10, \"energy_right\": 0.9999999998752251}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "guided_thick_queued",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-guided-thick",
+        "--memory-gib",
+        "12",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_guided_thick_queued",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_guided_thick_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+        "software/stage1_solver/tools/charge_light_stage2_guided_thick_config.json": "a85379832702a16cbb56e38665cbe0ff5339979dcacd099e03b1e1f8e7a58eb8",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "start_utc": "2026-11-29T16:09:00.170646+00:00",
+      "elapsed_wall_seconds": 1186.5461624530144,
+      "end_utc_from_start_plus_duration": "2026-11-29T16:28:46.716808+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 925331456,
+      "memory_cap_bytes": 12884901888,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "12884901888",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-50368a1aa168.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          12884901888,
+          12884901888
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+        "sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+        "bytes": 188022
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_guided_thick_queued/stdout",
+        "sha256": "549d18666b5ce71512aebc94481f0359dfcdc2d86e70af4322871d99272aba9a",
+        "bytes": 150017,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"Nx\": 1536, \"Nw\": 241, \"L\": 435738.0100025913, \"dx\": 283.6836002621037, \"dw\": 4.0, \"W\": 31124.143571613666, \"wavelength\": 3890.517946451708, \"omega\": 0.00078125, \"omega0\": 0.015625, \"omega_ratio\": 0.05, \"analytic_cg\": 0.4825467979472303, \"dt\": 59.99975923100107, \"steps\": 9675, \"thin_fraction\": -0.05, \"live_fields\": [\"U\", \"U_dot\", \"theta_x\", \"theta_x_dot\", \"theta_w\", \"theta_w_dot\"], \"time\": \"substrate t\", \"outer_boundary\": \"free traction; diagnose flux on internal far-bulk planes, not the boundary condition\", \"geometry\": \"finite-volume bulk fraction, refined independently\", \"solver\": \"implicit midpoint of full positive quadratic Hamiltonian\"}",
+          "{\"test\": \"initial_eigenmode\", \"grid_cg\": 0.4698489638423754, \"analytic_cg\": 0.4825467979472303, \"max_eigen_residual\": 1.1672638430644515e-11, \"spectral_modes\": 131, \"packet_width\": 5835.776919677563}",
+          "{\"test\": \"completed\", \"max_relative_energy_error\": 1.0796347077239585e-12}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"centroid\": -155691.60972483282, \"total_energy\": 0.003212734423412473, \"relative_energy_error\": 0.0, \"bulk_energy_fraction\": 0.2666987246268061, \"far_bulk_energy_fraction\": 3.521354828965246e-08, \"detector_power\": 6.76744641791203e-24, \"reference_power\": 1.9469179020741972e-23, \"outward_internal_bulk_power\": [3.5922849413948622e-25, 4.474823433986867e-26], \"integrated_flux\": [0.0, 0.0, 0.0, 0.0], \"energy_left\": 0.9999999999999974, \"energy_right\": 1.4898572330956356e-15}",
+          "{\"test\": \"sample\", \"t\": 580497.6705599354, \"centroid\": 126121.25133592819, \"total_energy\": 0.0032127344234114015, \"relative_energy_error\": -3.335555592380472e-13, \"bulk_energy_fraction\": 0.3073504961791652, \"far_bulk_energy_fraction\": 3.0402391727456875e-08, \"detector_power\": 7.671266712546613e-15, \"reference_power\": 9.11144778281529e-12, \"outward_internal_bulk_power\": [-1.9762389579094405e-17, 2.936825426443561e-17], \"integrated_flux\": [0.00031321871933791967, 0.0003132477014211646, -5.631966466891846e-12, -6.874372373188505e-12], \"energy_left\": 0.08750676094615892, \"energy_right\": 0.9124932390037539}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "guided_uniform_refine",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-guided-uniform-refine",
+        "--memory-gib",
+        "24",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_guided_uniform_refine",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_guided_uniform_refine_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+        "software/stage1_solver/tools/charge_light_stage2_guided_uniform_refine_config.json": "1ad08d7cd2b892db0c5100d1f48f73f11394acee7e3749a7b92bbdca3926d2e4",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "start_utc": "2026-11-29T16:29:00.222954+00:00",
+      "elapsed_wall_seconds": 11934.996741195675,
+      "end_utc_from_start_plus_duration": "2026-11-29T19:47:55.219695+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 4297666560,
+      "memory_cap_bytes": 25769803776,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "25769803776",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-ebce8809d274.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          25769803776,
+          25769803776
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+        "sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+        "bytes": 187485
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_guided_uniform_refine/stdout",
+        "sha256": "ecbac9898501c2b035e15da039e6f480daa0b3fe09af6c080312314534c9e5a9",
+        "bytes": 149482,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"Nx\": 3072, \"Nw\": 481, \"L\": 435738.0100025913, \"dx\": 141.84180013105185, \"dw\": 2.0, \"W\": 31124.143571613666, \"wavelength\": 3890.517946451708, \"omega\": 0.00078125, \"omega0\": 0.015625, \"omega_ratio\": 0.05, \"analytic_cg\": 0.4825467979472303, \"dt\": 29.999879615500536, \"steps\": 19350, \"thin_fraction\": 0.0, \"live_fields\": [\"U\", \"U_dot\", \"theta_x\", \"theta_x_dot\", \"theta_w\", \"theta_w_dot\"], \"time\": \"substrate t\", \"outer_boundary\": \"free traction; diagnose flux on internal far-bulk planes, not the boundary condition\", \"geometry\": \"finite-volume bulk fraction, refined independently\", \"solver\": \"implicit midpoint of full positive quadratic Hamiltonian\"}",
+          "{\"test\": \"initial_eigenmode\", \"grid_cg\": 0.47936146099289584, \"analytic_cg\": 0.4825467979472303, \"max_eigen_residual\": 2.9921745131807655e-11, \"spectral_modes\": 131, \"packet_width\": 5835.776919677563}",
+          "{\"test\": \"completed\", \"max_relative_energy_error\": 2.634609225348671e-12}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"centroid\": -155656.1914317955, \"total_energy\": 0.0008141158609752514, \"relative_energy_error\": 0.0, \"bulk_energy_fraction\": 0.2666307163121511, \"far_bulk_energy_fraction\": 3.353659837318604e-08, \"detector_power\": 1.6617981013299792e-24, \"reference_power\": 2.9109126926808398e-24, \"outward_internal_bulk_power\": [7.658869140941768e-27, 4.466907469098106e-25], \"integrated_flux\": [0.0, 0.0, 0.0, 0.0], \"energy_left\": 1.0000000000000009, \"energy_right\": 1.3283688539152095e-15}",
+          "{\"test\": \"sample\", \"t\": 580497.6705599354, \"centroid\": 122493.08538793589, \"total_energy\": 0.0008141158609773172, \"relative_energy_error\": 2.537524348167294e-12, \"bulk_energy_fraction\": 0.26663071631271207, \"far_bulk_energy_fraction\": 3.353659837412155e-08, \"detector_power\": 1.1565403841655377e-18, \"reference_power\": 2.096561935296812e-24, \"outward_internal_bulk_power\": [2.460865292088543e-23, -8.307946887392796e-23], \"integrated_flux\": [0.0008142302403171596, 0.0008142302403169742, -1.346383028920477e-22, 9.157247307033177e-22], \"energy_left\": 1.0135747542396349e-15, \"energy_right\": 0.9999999999999992}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "guided_thin_refine",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-guided-thin-refine",
+        "--memory-gib",
+        "24",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_guided_thin_refine",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_guided_thin_refine_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_guided_packet.py": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+        "software/stage1_solver/tools/charge_light_stage2_guided_thin_refine_config.json": "2455d14d549036ded1026cfbb35ff00efad0e22bdd2fe96cf60c8dbbde1a28ba",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "start_utc": "2026-11-29T19:48:00.828279+00:00",
+      "elapsed_wall_seconds": 11881.793575622141,
+      "end_utc_from_start_plus_duration": "2026-11-29T23:06:02.621855+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 4298407936,
+      "memory_cap_bytes": 25769803776,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "25769803776",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-2a4b1461c544.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          25769803776,
+          25769803776
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+        "sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+        "bytes": 188016
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_guided_thin_refine/stdout",
+        "sha256": "364773e91fd4c2d0a72138fc5737d888eb4a98102859492ce7a9ffee113f573b",
+        "bytes": 150012,
+        "literal_evidence_lines": [
+          "{\"test\": \"setup\", \"Nx\": 3072, \"Nw\": 481, \"L\": 435738.0100025913, \"dx\": 141.84180013105185, \"dw\": 2.0, \"W\": 31124.143571613666, \"wavelength\": 3890.517946451708, \"omega\": 0.00078125, \"omega0\": 0.015625, \"omega_ratio\": 0.05, \"analytic_cg\": 0.4825467979472303, \"dt\": 29.999879615500536, \"steps\": 19350, \"thin_fraction\": 0.05, \"live_fields\": [\"U\", \"U_dot\", \"theta_x\", \"theta_x_dot\", \"theta_w\", \"theta_w_dot\"], \"time\": \"substrate t\", \"outer_boundary\": \"free traction; diagnose flux on internal far-bulk planes, not the boundary condition\", \"geometry\": \"finite-volume bulk fraction, refined independently\", \"solver\": \"implicit midpoint of full positive quadratic Hamiltonian\"}",
+          "{\"test\": \"initial_eigenmode\", \"grid_cg\": 0.47936146099289584, \"analytic_cg\": 0.4825467979472303, \"max_eigen_residual\": 2.9921745131807655e-11, \"spectral_modes\": 131, \"packet_width\": 5835.776919677563}",
+          "{\"test\": \"completed\", \"max_relative_energy_error\": 3.824665167881665e-12}",
+          "{\"test\": \"sample\", \"t\": 0.0, \"centroid\": -155656.19173927422, \"total_energy\": 0.00081411576765181, \"relative_energy_error\": 0.0, \"bulk_energy_fraction\": 0.2666308016899915, \"far_bulk_energy_fraction\": 3.3536602217541966e-08, \"detector_power\": 1.6608613519088854e-24, \"reference_power\": 2.9092541796689754e-24, \"outward_internal_bulk_power\": [7.658869140941768e-27, 4.466907469098106e-25], \"integrated_flux\": [0.0, 0.0, 0.0, 0.0], \"energy_left\": 1.0000000000000009, \"energy_right\": 1.327016290760438e-15}",
+          "{\"test\": \"sample\", \"t\": 580497.6705599354, \"centroid\": 90528.98946164858, \"total_energy\": 0.0008141157676547886, \"relative_energy_error\": 3.65872858237449e-12, \"bulk_energy_fraction\": 0.3087296044025856, \"far_bulk_energy_fraction\": 2.9248687554551834e-08, \"detector_power\": 3.370707056685003e-12, \"reference_power\": -1.474658783436631e-13, \"outward_internal_bulk_power\": [-4.2866875372089095e-17, -4.693072145637891e-17], \"integrated_flux\": [0.0006104841563449241, 0.0008033293588415123, -1.5976727386651961e-12, -1.7456846301061521e-12], \"energy_left\": 0.03471317452380049, \"energy_right\": 0.8049740619523802}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {}
+    },
+    {
+      "name": "summary",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-summary",
+        "--memory-gib",
+        "2",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_summary",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_summary.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_summary.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_summary.py": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+        "software/stage1_solver/tools/charge_light_stage2_summary_config.json": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+      "start_utc": "2026-11-29T23:09:04.844180+00:00",
+      "elapsed_wall_seconds": 1.741014082916081,
+      "end_utc_from_start_plus_duration": "2026-11-29T23:09:06.585194+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 114442240,
+      "memory_cap_bytes": 2147483648,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c28666eba9d3.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_summary.json",
+        "sha256": "c962c8c8bd34196169286208fba32eab5b748937f97815c6f2c46bfae6f509f5",
+        "bytes": 39663
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_summary/stdout",
+        "sha256": "ca29b97c811a6e7e8555bfe2bc4fb6693c69a0eba3f955b852b25ec440d7da0d",
+        "bytes": 28258,
+        "literal_evidence_lines": [
+          "{\"test\": \"lattice_summary\", \"name\": \"monopole\", \"protocol\": \"M1_symmetric\", \"actual_dt\": 0.0399982993253744, \"post_E_zero\": 2.7976124912972678e-36, \"post_E_transverse\": 4.217590461329399e-10, \"post_E_gapped\": 1.9707193868680266e-16, \"post_E_corner_zero\": 5.161964601944213e-40, \"post_E_longitudinal_zero\": 2.797096262852654e-36, \"post_E_harmonic_zero\": 3.198441930171867e-44, \"drift_quadratic_coefficient\": -9.096781272057439e-36, \"twice_Ezero\": 5.5952249825945356e-36, \"max_energy_work_error\": 6.07255173166885e-13, \"max_Gauss\": 2.371692252312041e-19, \"max_continuity\": 0.0, \"max_Ampere\": 0.0, \"delta_static\": 3.078919906697736e-08, \"final_work\": 3.121096059869137e-08, \"post_transverse_over_zero\": 1.5075677830469223e+26, \"scope\": \"ratio denominator is roundoff-level zero energy, not a resolved leakage measurement\"}",
+          "{\"test\": \"lattice_summary\", \"name\": \"monopole\", \"protocol\": \"M2_single_spring\", \"actual_dt\": 0.0399982993253744, \"post_E_zero\": 2.7981923960830916e-36, \"post_E_transverse\": 4.2285177097730425e-10, \"post_E_gapped\": 3.1477008862016904e-14, \"post_E_corner_zero\": 8.01329973905461e-40, \"post_E_longitudinal_zero\": 2.7973910056611172e-36, \"post_E_harmonic_zero\": 6.044806818078384e-44, \"drift_quadratic_coefficient\": -9.101839982078235e-36, \"twice_Ezero\": 5.596384792166183e-36, \"max_energy_work_error\": 6.073156434048548e-13, \"max_Gauss\": 2.710505431213761e-19, \"max_continuity\": 0.0, \"max_Ampere\": 0.0, \"delta_static\": 3.078919906697752e-08, \"final_work\": 3.121208466947587e-08, \"post_transverse_over_zero\": 1.5111604604787432e+26, \"scope\": \"ratio denominator is roundoff-level zero energy, not a resolved leakage measurement\"}",
+          "{\"test\": \"lattice_summary\", \"name\": \"monopole\", \"protocol\": \"M3_gaussian\", \"actual_dt\": 0.0399982993253744, \"post_E_zero\": 8.7377738773687e-36, \"post_E_transverse\": 1.0516874460071447e-09, \"post_E_gapped\": 7.548993453961995e-20, \"post_E_corner_zero\": 4.271511995201522e-40, \"post_E_longitudinal_zero\": 8.737346171352096e-36, \"post_E_harmonic_zero\": 5.548170814532603e-43, \"drift_quadratic_coefficient\": -3.2549865277837976e-35, \"twice_Ezero\": 1.74755477547374e-35, \"max_energy_work_error\": 6.6290190251744566e-15, \"max_Gauss\": 6.776263578034403e-21, \"max_continuity\": 2.9778502051908996e-22, \"max_Ampere\": 0.0, \"delta_static\": 1.2207031249681336e-10, \"final_work\": 1.1737612572091773e-09, \"post_transverse_over_zero\": 1.2036102796515154e+26, \"scope\": \"ratio denominator is roundoff-level zero energy, not a resolved leakage measurement\"}",
+          "{\"test\": \"lattice_summary\", \"name\": \"monopole_refine\", \"protocol\": \"M1_symmetric\", \"actual_dt\": 0.0199991496626872, \"post_E_zero\": 2.802320482041115e-36, \"post_E_transverse\": 4.217660976021675e-10, \"post_E_gapped\": 1.9831153295763853e-16, \"post_E_corner_zero\": 1.3681797591006538e-39, \"post_E_longitudinal_zero\": 2.8009522878489173e-36, \"post_E_harmonic_zero\": 1.443309667186299e-44, \"drift_quadratic_coefficient\": -9.134920971872676e-36, \"twice_Ezero\": 5.60464096408223e-36, \"max_energy_work_error\": 1.5181636093644323e-13, \"max_Gauss\": 2.168404344971009e-19, \"max_continuity\": 0.0, \"max_Ampere\": 0.0, \"delta_static\": 3.078919906697736e-08, \"final_work\": 3.121096593524156e-08, \"post_transverse_over_zero\": 1.5050601824633826e+26, \"scope\": \"ratio denominator is roundoff-level zero energy, not a resolved leakage measurement\"}",
+          "{\"test\": \"em_summary\", \"name\": \"em_e1\", \"time_end\": 30.0, \"max_absolute_energy_error\": 1.124100812432971e-14, \"max_relative_energy_error\": 5.128501817397696e-13, \"max_momentum_norm_error\": 2.620494967459897e-14, \"max_relative_Gauss\": 8.78397776182714e-13, \"max_magnetic_Gauss\": 1.885272069972074e-18, \"max_longitudinal_W_kinetic\": 3.758813188000196e-36, \"initial_acceleration\": [[0.00552622508513787, -4.517509052022936e-18, 1.807003620809174e-18], [-0.002763112542568935, 4.517509052022935e-19, -1.807003620809174e-18]], \"initial_over_open_dressed\": [1.6651374893524684, 1.249426558507176], \"pre_window\": [8, 14], \"pre_frozen_ratio_mean\": [1.005970097820576, 0.9984373716383058], \"pre_frozen_ratio_min\": [1.0004245200960027, 0.9915495599415524], \"pre_frozen_ratio_max\": [1.0180008833363567, 1.0014379421737378], \"pre_apparent_mass_over_4thirds_mean\": [0.9852743546705656, 1.0080176669277454], \"post_instantaneous_ratio_mean\": [0.9523404985892996, 0.9164656943032438], \"post_instantaneous_ratio_min\": [0.951655961999913, 0.9141091907178777], \"post_instantaneous_ratio_max\": [0.9530256304789874, 0.9186792638253068], \"final_velocity\": [[0.11358486709283491, 1.5518475157850443e-18, -1.755103766605964e-17], [-0.07324855698844793, -1.3097174010206232e-18, 1.2092750764630926e-18]], \"scope\": \"apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator\"}",
+          "{\"test\": \"em_summary\", \"name\": \"em_e2\", \"time_end\": 30.0, \"max_absolute_energy_error\": 1.1650402864660236e-14, \"max_relative_energy_error\": 4.288965890142363e-13, \"max_momentum_norm_error\": 0.0, \"max_relative_Gauss\": 6.994342022273624e-13, \"max_magnetic_Gauss\": 2.3972975660812845e-18, \"max_longitudinal_W_kinetic\": 8.98338798281964e-36, \"initial_acceleration\": [[-0.005526225085138411, 2.710505431213761e-18, -1.807003620809174e-18], [0.005526225085138411, -2.710505431213761e-18, 1.807003620809174e-18]], \"initial_over_open_dressed\": [1.6651374893524689, 1.6651374893524689], \"pre_window\": [8, 14], \"pre_frozen_ratio_mean\": [0.9950707854575407, 0.9950707854575407], \"pre_frozen_ratio_min\": [0.9882444632574423, 0.9882444632574423], \"pre_frozen_ratio_max\": [1.0105718075382601, 1.0105718075382601], \"pre_apparent_mass_over_4thirds_mean\": [1.0125690715539055, 1.0125690715539055], \"post_instantaneous_ratio_mean\": [1.0733959839996878, 1.0733959839996878], \"post_instantaneous_ratio_min\": [1.071298919811322, 1.071298919811322], \"post_instantaneous_ratio_max\": [1.075860061966649, 1.075860061966649], \"final_velocity\": [[-0.0935384888593913, -7.193511211532192e-19, 9.682920442266288e-18], [0.0935384888593913, 7.193511211532192e-19, -9.682920442266288e-18]], \"scope\": \"apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator\"}",
+          "{\"test\": \"em_summary\", \"name\": \"em_e3_parallel\", \"time_end\": 30.0, \"max_absolute_energy_error\": 7.28583859910259e-17, \"max_relative_energy_error\": 2.702987412120858e-15, \"max_momentum_norm_error\": 7.771561222592367e-16, \"max_relative_Gauss\": 1.3370162828847171e-14, \"max_magnetic_Gauss\": 2.5183179727380965e-18, \"max_longitudinal_W_kinetic\": 1.0240308628146428e-35, \"initial_acceleration\": [[0.00033112760170333133, -5.421010862427522e-20, -1.094366567852556e-19], [-0.00033112760170333133, 5.421010862427522e-20, 1.094366567852556e-19]], \"initial_over_open_dressed\": [1.0385097702242265, 1.0385097702242265], \"pre_window\": [8, 14], \"pre_frozen_ratio_mean\": [0.9998215022247333, 0.999821502224733], \"pre_frozen_ratio_min\": [0.99915657577693, 0.9991565757769301], \"pre_frozen_ratio_max\": [1.0005345867659134, 1.0005345867659143], \"pre_apparent_mass_over_4thirds_mean\": [1.0045972895432445, 1.0045972895432451], \"post_instantaneous_ratio_mean\": [0.9886679470249753, 0.9886679470249753], \"post_instantaneous_ratio_min\": [0.9882159326935098, 0.9882159326935088], \"post_instantaneous_ratio_max\": [0.9890971100267267, 0.9890971100267274], \"final_velocity\": [[0.009660478403026774, 0.05000236474117894, -9.252762064740314e-19], [-0.009660478403026774, 0.05000236474117893, 1.0878952536719985e-18]], \"scope\": \"apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator\"}",
+          "{\"test\": \"em_summary\", \"name\": \"em_e3_antiparallel\", \"time_end\": 30.0, \"max_absolute_energy_error\": 3.8163916471489756e-17, \"max_relative_energy_error\": 1.4159119933381693e-15, \"max_momentum_norm_error\": 0.0, \"max_relative_Gauss\": 1.6279892385581322e-14, \"max_magnetic_Gauss\": 2.446881381535142e-18, \"max_longitudinal_W_kinetic\": 8.348697403246266e-36, \"initial_acceleration\": [[0.00033278738918054106, -5.421010862427522e-20, -1.0740377771184528e-19], [-0.00033278738918054106, 5.421010862427522e-20, 1.0740377771184528e-19]], \"initial_over_open_dressed\": [1.0437153329822428, 1.0437153329822428], \"pre_window\": [8, 14], \"pre_frozen_ratio_mean\": [1.0025844145423635, 1.0025844145423635], \"pre_frozen_ratio_min\": [1.002030620610023, 1.002030620610023], \"pre_frozen_ratio_max\": [1.0030095157871208, 1.0030095157871208], \"pre_apparent_mass_over_4thirds_mean\": [0.9869474273254031, 0.9869474273254031], \"post_instantaneous_ratio_mean\": [1.0021349510224185, 1.0021349510224185], \"post_instantaneous_ratio_min\": [1.001077236267962, 1.001077236267962], \"post_instantaneous_ratio_max\": [1.0032404443673923, 1.0032404443673923], \"final_velocity\": [[0.009583500772218435, 0.04885849114462674, 1.1195721015100121e-18], [-0.009583500772218435, -0.04885849114462674, -1.1195721015100121e-18]], \"scope\": \"apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator\"}",
+          "{\"test\": \"em_summary\", \"name\": \"em_e3_turnon\", \"time_end\": 30.0, \"max_absolute_energy_error\": 1.0875675360288994e-12, \"max_relative_energy_error\": 4.0414851395992725e-11, \"max_momentum_norm_error\": 3.1953606427867716e-14, \"max_relative_Gauss\": 3.9544257106949203e-14, \"max_magnetic_Gauss\": 2.8832382450075366e-18, \"max_longitudinal_W_kinetic\": 1.2225671762350348e-35, \"initial_acceleration\": [[0.00033157350510830457, -1.6263032587282567e-19, 1.0842021724855044e-19], [-0.00033157350510830457, 1.6263032587282567e-19, -1.0842021724855044e-19]], \"initial_over_open_dressed\": [1.039908249361148, 1.039908249361148], \"pre_window\": [8, 14], \"pre_frozen_ratio_mean\": [0.9997965793141584, 0.999796579314158], \"pre_frozen_ratio_min\": [0.9996887172723071, 0.9996887172723056], \"pre_frozen_ratio_max\": [0.999843006460952, 0.9998430064609527], \"pre_apparent_mass_over_4thirds_mean\": [1.0050089454042348, 1.0050089454042346], \"post_instantaneous_ratio_mean\": [0.9889576234204746, 0.9889576234204743], \"post_instantaneous_ratio_min\": [0.9885502982009211, 0.9885502982009216], \"post_instantaneous_ratio_max\": [0.9894100673347627, 0.9894100673347629], \"final_velocity\": [[0.00966102647834584, 0.04824229565929545, -6.326896917654067e-19], [-0.00966102647834584, 0.048242295659295456, 9.419776575106726e-19]], \"scope\": \"apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator\"}",
+          "{\"test\": \"em_summary\", \"name\": \"em_e4_grid\", \"time_end\": 30.0, \"max_absolute_energy_error\": 1.1244477571281664e-14, \"max_relative_energy_error\": 5.130084688328991e-13, \"max_momentum_norm_error\": 2.62183948209876e-14, \"max_relative_Gauss\": 8.775992687594201e-13, \"max_magnetic_Gauss\": 1.9838699613333583e-18, \"max_longitudinal_W_kinetic\": 4.017796293118423e-36, \"initial_acceleration\": [[0.005526225085137873, -9.03501810404587e-19, -8.131516293641283e-18], [-0.002763112542568937, 1.5811281682080274e-18, 4.065758146820642e-18]], \"initial_over_open_dressed\": [1.6651374893524686, 1.249426558507176], \"pre_window\": [8, 14], \"pre_frozen_ratio_mean\": [1.0059700978205754, 0.9984373716383056], \"pre_frozen_ratio_min\": [1.0004245200960031, 0.9915495599415522], \"pre_frozen_ratio_max\": [1.018000883336356, 1.0014379421737385], \"pre_apparent_mass_over_4thirds_mean\": [0.9852743546705657, 1.0080176669277456], \"post_instantaneous_ratio_mean\": [0.9523404985892795, 0.9164656943032444], \"post_instantaneous_ratio_min\": [0.9516559619998863, 0.9141091907178787], \"post_instantaneous_ratio_max\": [0.9530256304789534, 0.9186792638253063], \"final_velocity\": [[0.11358486709283457, -1.4331625142303725e-17, -1.954574423872156e-16], [-0.07324855698844791, 1.7704220805060286e-18, -1.3410776705491306e-17]], \"scope\": \"apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator\"}",
+          "{\"test\": \"em_summary\", \"name\": \"em_e4_dt\", \"time_end\": 30.0, \"max_absolute_energy_error\": 4.718447854656915e-16, \"max_relative_energy_error\": 2.1527044665619958e-14, \"max_momentum_norm_error\": 6.9258836498588065e-16, \"max_relative_Gauss\": 6.785748223119934e-14, \"max_magnetic_Gauss\": 2.951803126083503e-18, \"max_longitudinal_W_kinetic\": 1.2591625127250662e-35, \"initial_acceleration\": [[0.00552622508513787, -4.517509052022936e-18, 1.807003620809174e-18], [-0.002763112542568935, 4.517509052022935e-19, -1.807003620809174e-18]], \"initial_over_open_dressed\": [1.6651374893524684, 1.249426558507176], \"pre_window\": [8, 14], \"pre_frozen_ratio_mean\": [1.0059700972650794, 0.9984373714817897], \"pre_frozen_ratio_min\": [1.0004245212825427, 0.99154955997872], \"pre_frozen_ratio_max\": [1.0180008761942672, 1.0014379421765713], \"pre_apparent_mass_over_4thirds_mean\": [0.9852743559782968, 1.0080176677665549], \"post_instantaneous_ratio_mean\": [0.952340498690012, 0.9164656942897788], \"post_instantaneous_ratio_min\": [0.9516559621326057, 0.9141091907292987], \"post_instantaneous_ratio_max\": [0.953025630491591, 0.918679263710484], \"final_velocity\": [[0.11358486709541606, 2.2194908785077818e-18, -6.71260258913498e-18], [-0.07324855698854998, -2.0983359151450316e-18, 1.0882707416450918e-18]], \"scope\": \"apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator\"}",
+          "{\"test\": \"guided_summary\", \"name\": \"guided_uniform\", \"max_relative_energy_error\": 2.289578739217694e-12, \"centroid_fit_speed\": 0.46919751786643116, \"discrete_center_group_speed\": 0.4698489638423754, \"continuum_center_group_speed\": 0.4825467979472303, \"centroid_fit_over_continuum\": 0.9723357814463024, \"centroid_fit_over_discrete\": 0.9986134991751034, \"final_centroid\": 116676.4012260444, \"final_bulk_energy_fraction\": 0.26670416716269707, \"initial_bulk_energy_fraction\": 0.26670416716260337, \"final_energy_right\": 0.9999999999999982, \"final_energy_left\": 9.66071040222296e-16, \"final_energy_middle\": 8.102857991779544e-16, \"final_transmitted_flux_over_E0\": 1.0005539011559417, \"final_reference_net_flux_over_E0\": 1.0005539200725884, \"conditional_flux_arrival\": 530906.4049391568, \"half_input_flux_time\": 530633.6840057621, \"net_far_bulk_flux_over_E0\": [-3.1462840521144516e-19, 3.584567968204261e-19], \"maximum_far_bulk_energy_fraction\": 3.5214253036967686e-08, \"maximum_absolute_internal_bulk_power\": 2.8713838264913003e-22, \"alpha_phase\": 0.26617020537064945, \"alpha_group\": 0.26769247782643857, \"geometric_optics_delay_prediction\": 0.0, \"scope\": \"finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work\"}",
+          "{\"test\": \"guided_summary\", \"name\": \"guided_thin\", \"max_relative_energy_error\": 2.264605703224393e-12, \"centroid_fit_speed\": 0.4640496059043173, \"discrete_center_group_speed\": 0.4698489638423754, \"continuum_center_group_speed\": 0.4825467979472303, \"centroid_fit_over_continuum\": 0.9616675685724149, \"centroid_fit_over_discrete\": 0.9876569740824125, \"final_centroid\": 114509.99609573974, \"final_bulk_energy_fraction\": 0.26671907654723864, \"initial_bulk_energy_fraction\": 0.26670425313178914, \"final_energy_right\": 0.9999999998752251, \"final_energy_left\": 1.247691259957132e-10, \"final_energy_middle\": 5.731117439180309e-15, \"final_transmitted_flux_over_E0\": 1.0005535390087448, \"final_reference_net_flux_over_E0\": 1.000553919819989, \"conditional_flux_arrival\": 535518.6163924523, \"half_input_flux_time\": 534982.9417999631, \"net_far_bulk_flux_over_E0\": [-4.144662528109782e-14, -4.8978434502733e-14], \"maximum_far_bulk_energy_fraction\": 3.521485077922238e-08, \"maximum_absolute_internal_bulk_power\": 3.371987162499016e-17, \"alpha_phase\": 0.26617020537064945, \"alpha_group\": 0.26769247782643857, \"geometric_optics_delay_prediction\": 2230.1754412579844, \"scope\": \"finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work\"}",
+          "{\"test\": \"guided_summary\", \"name\": \"guided_thick\", \"max_relative_energy_error\": 1.0796347077239585e-12, \"centroid_fit_speed\": 0.4681871856803221, \"discrete_center_group_speed\": 0.4698489638423754, \"continuum_center_group_speed\": 0.4825467979472303, \"centroid_fit_over_continuum\": 0.970242031802937, \"centroid_fit_over_discrete\": 0.9964631652085311, \"final_centroid\": 126121.25133592819, \"final_bulk_energy_fraction\": 0.3073504961791652, \"initial_bulk_energy_fraction\": 0.2666987246268061, \"final_energy_right\": 0.9124932390037539, \"final_energy_left\": 0.08750676094615892, \"final_energy_middle\": 5.008718440002724e-11, \"final_transmitted_flux_over_E0\": 0.0974928761790487, \"final_reference_net_flux_over_E0\": 0.0975018971809198, \"conditional_flux_arrival\": 537095.5420206485, \"half_input_flux_time\": null, \"net_far_bulk_flux_over_E0\": [-1.7530133912873306e-09, -2.1397263101152154e-09], \"maximum_far_bulk_energy_fraction\": 3.53063553857169e-08, \"maximum_absolute_internal_bulk_power\": 2.039829782847749e-14, \"alpha_phase\": 0.26617020537064945, \"alpha_group\": 0.26769247782643857, \"geometric_optics_delay_prediction\": -2096.80155795614, \"scope\": \"finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work\"}",
+          "{\"test\": \"guided_summary\", \"name\": \"guided_uniform_refine\", \"max_relative_energy_error\": 2.634609225348671e-12, \"centroid_fit_speed\": 0.4791565770650546, \"discrete_center_group_speed\": 0.47936146099289584, \"continuum_center_group_speed\": 0.4825467979472303, \"centroid_fit_over_continuum\": 0.9929743169023236, \"centroid_fit_over_discrete\": 0.9995725899044599, \"final_centroid\": 122493.08538793589, \"final_bulk_energy_fraction\": 0.26663071631271207, \"initial_bulk_energy_fraction\": 0.2666307163121511, \"final_energy_right\": 0.9999999999999992, \"final_energy_left\": 1.0135747542396349e-15, \"final_energy_middle\": -2.364186370020253e-16, \"final_transmitted_flux_over_E0\": 1.000140495164621, \"final_reference_net_flux_over_E0\": 1.000140495164393, \"conditional_flux_arrival\": 519713.55666066677, \"half_input_flux_time\": 520000.00333716586, \"net_far_bulk_flux_over_E0\": [-1.6537978111710147e-19, 1.124808856575213e-18], \"maximum_far_bulk_energy_fraction\": 3.3536598391675045e-08, \"maximum_absolute_internal_bulk_power\": 1.8217645557165827e-22, \"alpha_phase\": 0.26617020537064945, \"alpha_group\": 0.26769247782643857, \"geometric_optics_delay_prediction\": 0.0, \"scope\": \"finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work\"}",
+          "{\"test\": \"guided_summary\", \"name\": \"guided_thin_refine\", \"max_relative_energy_error\": 3.824665167881665e-12, \"centroid_fit_speed\": 0.4252636295171651, \"discrete_center_group_speed\": 0.47936146099289584, \"continuum_center_group_speed\": 0.4825467979472303, \"centroid_fit_over_continuum\": 0.8812899211563529, \"centroid_fit_over_discrete\": 0.8871460559977464, \"final_centroid\": 90528.98946164858, \"final_bulk_energy_fraction\": 0.3087296044025856, \"initial_bulk_energy_fraction\": 0.2666308016899915, \"final_energy_right\": 0.8049740619523802, \"final_energy_left\": 0.03471317452380049, \"final_energy_middle\": 0.16031276352381932, \"final_transmitted_flux_over_E0\": 0.7498738884590953, \"final_reference_net_flux_over_E0\": 0.9867507678405377, \"conditional_flux_arrival\": 523917.17433223705, \"half_input_flux_time\": 527598.695304472, \"net_far_bulk_flux_over_E0\": [-1.9624638192101773e-09, -2.144270752968349e-09], \"maximum_far_bulk_energy_fraction\": 3.3537830655040473e-08, \"maximum_absolute_internal_bulk_power\": 1.4262382451391699e-15, \"alpha_phase\": 0.26617020537064945, \"alpha_group\": 0.26769247782643857, \"geometric_optics_delay_prediction\": 2230.1754412579844, \"scope\": \"finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work\"}",
+          "{\"test\": \"em_refinement\", \"name\": \"em_e4_grid\", \"max_position_difference\": 3.552713678800501e-15, \"max_acceleration_difference\": 1.465841337200402e-16, \"max_acceleration_difference_over_primary_peak\": 2.6525183368708763e-14}",
+          "{\"test\": \"em_refinement\", \"name\": \"em_e4_dt\", \"max_position_difference\": 6.220091108843917e-11, \"max_acceleration_difference\": 6.508736952182126e-11, \"max_acceleration_difference_over_primary_peak\": 1.177790779765125e-08}",
+          "{\"test\": \"magnetic_comparison\", \"t\": 0, \"parallel_partner_magnetic_x\": [-4.1494686930242074e-07, 4.1494686930242074e-07], \"antiparallel_partner_magnetic_x\": [4.1494686930242074e-07, -4.1494686930242074e-07], \"magnetic_difference\": [-8.298937386048415e-07, 8.298937386048415e-07], \"instantaneous_Darwin_difference\": [-8.289337627707619e-07, 8.289337627707619e-07], \"difference_ratio\": [1.0011580850933985, 1.0011580850933985], \"electric_difference\": [0.0, 0.0], \"turnon_partner_magnetic_x\": [0.0, -0.0], \"turnon_over_instantaneous_Darwin\": [-0.0, -0.0], \"scope\": \"t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields\"}",
+          "{\"test\": \"magnetic_comparison\", \"t\": 5, \"parallel_partner_magnetic_x\": [-4.1517661845257574e-07, 4.151766184525764e-07], \"antiparallel_partner_magnetic_x\": [4.14461639223119e-07, -4.14461639223119e-07], \"magnetic_difference\": [-8.296382576756947e-07, 8.296382576756954e-07], \"instantaneous_Darwin_difference\": [-8.292485592803104e-07, 8.292485592803106e-07], \"difference_ratio\": [1.0004699416007699, 1.0004699416007705], \"electric_difference\": [1.7808093206314536e-07, -1.7808093206319957e-07], \"turnon_partner_magnetic_x\": [-2.5611713574155763e-17, 2.561163200260365e-17], \"turnon_over_instantaneous_Darwin\": [6.655668911600144e-11, 6.655647713750897e-11], \"scope\": \"t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields\"}",
+          "{\"test\": \"magnetic_comparison\", \"t\": 10, \"parallel_partner_magnetic_x\": [-4.158572372859434e-07, 4.158572372859436e-07], \"antiparallel_partner_magnetic_x\": [4.130112038513209e-07, -4.130112038513209e-07], \"magnetic_difference\": [-8.288684411372642e-07, 8.288684411372644e-07], \"instantaneous_Darwin_difference\": [-8.301644721540754e-07, 8.301644721540753e-07], \"difference_ratio\": [0.9984388262081991, 0.9984388262081995], \"electric_difference\": [7.121881121843743e-07, -7.121881121845098e-07], \"turnon_partner_magnetic_x\": [-2.8073508868784778e-11, 2.8073508868703417e-11], \"turnon_over_instantaneous_Darwin\": [7.309179387633102e-05, 7.309179387611922e-05], \"scope\": \"t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields\"}",
+          "{\"test\": \"magnetic_comparison\", \"t\": 15, \"parallel_partner_magnetic_x\": [-4.170001788251238e-07, 4.170001788251238e-07], \"antiparallel_partner_magnetic_x\": [4.1066278096329825e-07, -4.1066278096329825e-07], \"magnetic_difference\": [-8.27662959788422e-07, 8.27662959788422e-07], \"instantaneous_Darwin_difference\": [-8.316836089988929e-07, 8.316836089988928e-07], \"difference_ratio\": [0.99516565053469, 0.9951656505346901], \"electric_difference\": [1.6019064127074782e-06, -1.6019064127073697e-06], \"turnon_partner_magnetic_x\": [-1.1883737563630291e-07, 1.1883737563630283e-07], \"turnon_over_instantaneous_Darwin\": [0.3084672357059358, 0.30846723570593604], \"scope\": \"t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields\"}",
+          "{\"test\": \"magnetic_comparison\", \"t\": 20, \"parallel_partner_magnetic_x\": [-4.190396006396098e-07, 4.190396006396095e-07], \"antiparallel_partner_magnetic_x\": [4.107940312345276e-07, -4.107940312345276e-07], \"magnetic_difference\": [-8.298336318741374e-07, 8.298336318741372e-07], \"instantaneous_Darwin_difference\": [-8.338147923037375e-07, 8.338147923037378e-07], \"difference_ratio\": [0.9952253660329045, 0.9952253660329039], \"electric_difference\": [2.852648439932384e-06, -2.8526484399323297e-06], \"turnon_partner_magnetic_x\": [-2.0107708278604394e-06, 2.0107708278604385e-06], \"turnon_over_instantaneous_Darwin\": [5.152924207864874, 5.152924207864876], \"scope\": \"t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields\"}",
+          "{\"test\": \"magnetic_comparison\", \"t\": 25, \"parallel_partner_magnetic_x\": [-4.2259070586765803e-07, 4.225907058676576e-07], \"antiparallel_partner_magnetic_x\": [4.1173572297552647e-07, -4.1173572297552647e-07], \"magnetic_difference\": [-8.343264288431845e-07, 8.343264288431841e-07], \"instantaneous_Darwin_difference\": [-8.365630797230093e-07, 8.365630797230093e-07], \"difference_ratio\": [0.9973263810774851, 0.9973263810774846], \"electric_difference\": [4.480519860898806e-06, -4.4805198608988605e-06], \"turnon_partner_magnetic_x\": [-5.358728819049323e-07, 5.358728819049325e-07], \"turnon_over_instantaneous_Darwin\": [1.3512345963984658, 1.3512345963984667], \"scope\": \"t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields\"}",
+          "{\"test\": \"magnetic_comparison\", \"t\": 30, \"parallel_partner_magnetic_x\": [-4.274035188189077e-07, 4.274035188189085e-07], \"antiparallel_partner_magnetic_x\": [4.095290301197536e-07, -4.095290301197536e-07], \"magnetic_difference\": [-8.369325489386613e-07, 8.369325489386621e-07], \"instantaneous_Darwin_difference\": [-8.399630131766183e-07, 8.399630131766186e-07], \"difference_ratio\": [0.9963921456178215, 0.9963921456178222], \"electric_difference\": [6.492519452005069e-06, -6.492519452005015e-06], \"turnon_partner_magnetic_x\": [-4.6963724511380213e-07, 4.696372451138018e-07], \"turnon_over_instantaneous_Darwin\": [1.170583872543583, 1.1705838725435809], \"scope\": \"t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields\"}",
+          "{\"test\": \"guided_comparison\", \"name\": \"guided_thin\", \"reference\": \"guided_uniform\", \"half_input_flux_delay\": 4349.257794201025, \"conditional_mean_flux_delay\": 4612.211453295429, \"centroid_lag_distance\": 2166.405130304658, \"centroid_equivalent_delay\": 4617.256161447512, \"geometric_optics_delay_prediction\": 2230.1754412579844, \"half_input_delay_over_prediction\": 1.9501863906041943, \"scope\": \"different distortions/reflections and an unfinished arrival invalidate a single pure delay interpretation\"}",
+          "{\"test\": \"guided_comparison\", \"name\": \"guided_thick\", \"reference\": \"guided_uniform\", \"half_input_flux_delay\": null, \"conditional_mean_flux_delay\": 6189.1370814916445, \"centroid_lag_distance\": -9444.850109883788, \"centroid_equivalent_delay\": -20129.79555568003, \"geometric_optics_delay_prediction\": -2096.80155795614, \"half_input_delay_over_prediction\": null, \"scope\": \"different distortions/reflections and an unfinished arrival invalidate a single pure delay interpretation\"}",
+          "{\"test\": \"guided_comparison\", \"name\": \"guided_thin_refine\", \"reference\": \"guided_uniform_refine\", \"half_input_flux_delay\": 7598.691967306135, \"conditional_mean_flux_delay\": 4203.617671570275, \"centroid_lag_distance\": 31964.095926287308, \"centroid_equivalent_delay\": 66709.0831186641, \"geometric_optics_delay_prediction\": 2230.1754412579844, \"half_input_delay_over_prediction\": 3.4072171304244607, \"scope\": \"different distortions/reflections and an unfinished arrival invalidate a single pure delay interpretation\"}",
+          "{\"test\": \"null_forcing_identity\", \"identity\": \"z^T S^T offset=(S z)^T offset=0 for every z in ker S; symmetric sharing is unnecessary for an additive rest-angle offset\", \"distinction\": \"time-dependent rank-one attachment changes stiffness/nullspace; this calculation changes spring rest offsets at fixed S\"}",
+          "{\"test\": \"completed\", \"figures\": [\"software/stage1_solver/reports/figures/charge_light_stage2_em.png\", \"software/stage1_solver/reports/figures/charge_light_stage2_guided.png\"]}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530"
+      }
+    },
+    {
+      "name": "optical_audit",
+      "guard_command": [
+        "python3",
+        "scripts/s11c_guarded_run.py",
+        "--pool",
+        "charge-light-stage2-optical-audit",
+        "--memory-gib",
+        "2",
+        "--log-directory",
+        "_scratch/s11c/charge_light_stage2_optical_audit",
+        "--",
+        "python3",
+        "software/stage1_solver/tools/charge_light_stage2_optical_audit.py",
+        "--input",
+        "software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_optical_audit.json"
+      ],
+      "input_source_sha256": {
+        "software/stage1_solver/tools/charge_light_stage2_optical_audit.py": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a",
+        "software/stage1_solver/tools/charge_light_stage2_summary_config.json": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac",
+        "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+      },
+      "source_hash_recorded_by_workload": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a",
+      "start_utc": "2026-11-29T23:11:36.359334+00:00",
+      "elapsed_wall_seconds": 0.1924083442427218,
+      "end_utc_from_start_plus_duration": "2026-11-29T23:11:36.551742+00:00",
+      "exit_code": 0,
+      "peak_cgroup_memory_bytes": 28041216,
+      "memory_cap_bytes": 2147483648,
+      "swap_cap_bytes": 0,
+      "limits_verified": true,
+      "duration_verification": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c61e8bd99b1f.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "scientific_output": {
+        "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_optical_audit.json",
+        "sha256": "5849ba564bd3f6d9a436a5d7b0f6ff9c5f5ea529abce87b05af93910f0c4deb9",
+        "bytes": 7969
+      },
+      "stdout": {
+        "path": "_scratch/s11c/charge_light_stage2_optical_audit/stdout",
+        "sha256": "72efe6368673284c6d77945f5d69c527972026ebb820554d2e966b7aa9c5652e",
+        "bytes": 4661,
+        "literal_evidence_lines": [
+          "{\"test\": \"periodic_centroid_flux_audit\", \"name\": \"guided_uniform\", \"L\": 435738.0100025913, \"coordinate_interval\": [-217869.00500129565, 217869.00500129565], \"largest_centroid_secant\": 0.4691975178666303, \"secant_time_interval\": [203999.18138540364, 206399.1717546437], \"centroid_endpoints\": [-59975.755375107474, -58849.68585095622], \"reference_cumulative_max\": 1.0005539200725884, \"reference_cumulative_final\": 1.0005539200725884, \"reference_return_flux_over_E0\": 0.0, \"detector_net_flux_over_E0\": 1.0005539011559417, \"final_spatial_right_fraction\": 0.9999999999999982, \"final_spatial_left_fraction\": 9.66071040222296e-16, \"scope\": \"ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient\"}",
+          "{\"test\": \"periodic_centroid_flux_audit\", \"name\": \"guided_thin\", \"L\": 435738.0100025913, \"coordinate_interval\": [-217869.00500129565, 217869.00500129565], \"largest_centroid_secant\": 0.4691974513038771, \"secant_time_interval\": [0.0, 2399.990369240043], \"centroid_endpoints\": [-155691.66523140404, -154565.59586700276], \"reference_cumulative_max\": 1.000553919819989, \"reference_cumulative_final\": 1.000553919819989, \"reference_return_flux_over_E0\": 0.0, \"detector_net_flux_over_E0\": 1.0005535390087448, \"final_spatial_right_fraction\": 0.9999999998752251, \"final_spatial_left_fraction\": 1.247691259957132e-10, \"scope\": \"ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient\"}",
+          "{\"test\": \"periodic_centroid_flux_audit\", \"name\": \"guided_thick\", \"L\": 435738.0100025913, \"coordinate_interval\": [-217869.00500129565, 217869.00500129565], \"largest_centroid_secant\": 15.819401602592645, \"secant_time_interval\": [446398.208678648, 448798.199047888], \"centroid_endpoints\": [22623.576368028924, 60589.98786139104], \"reference_cumulative_max\": 0.0975018971809198, \"reference_cumulative_final\": 0.0975018971809198, \"reference_return_flux_over_E0\": 0.0, \"detector_net_flux_over_E0\": 0.0974928761790487, \"final_spatial_right_fraction\": 0.9124932390037539, \"final_spatial_left_fraction\": 0.08750676094615892, \"scope\": \"ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient\"}",
+          "{\"test\": \"periodic_centroid_flux_audit\", \"name\": \"guided_uniform_refine\", \"L\": 435738.0100025913, \"coordinate_interval\": [-217869.00500129565, 217869.00500129565], \"largest_centroid_secant\": 0.4791565770653839, \"secant_time_interval\": [155999.37400060278, 158399.36436984284], \"centroid_endpoints\": [-80908.0653613823, -79758.09419106734], \"reference_cumulative_max\": 1.000140495164393, \"reference_cumulative_final\": 1.000140495164393, \"reference_return_flux_over_E0\": 0.0, \"detector_net_flux_over_E0\": 1.000140495164621, \"final_spatial_right_fraction\": 0.9999999999999992, \"final_spatial_left_fraction\": 1.0135747542396349e-15, \"scope\": \"ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient\"}",
+          "{\"test\": \"periodic_centroid_flux_audit\", \"name\": \"guided_thin_refine\", \"L\": 435738.0100025913, \"coordinate_interval\": [-217869.00500129565, 217869.00500129565], \"largest_centroid_secant\": 0.4791565124328257, \"secant_time_interval\": [0.0, 2399.990369240043], \"centroid_endpoints\": [-155656.19173927422, -154506.2207240768], \"reference_cumulative_max\": 1.0001404949986217, \"reference_cumulative_final\": 0.9867507678405377, \"reference_return_flux_over_E0\": 0.013389727158083953, \"detector_net_flux_over_E0\": 0.7498738884590953, \"final_spatial_right_fraction\": 0.8049740619523802, \"final_spatial_left_fraction\": 0.03471317452380049, \"scope\": \"ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient\"}",
+          "{\"test\": \"interface_discretization_obligation\", \"energy\": \"C/2 [(1-f)|grad U|^2+f|grad U-theta|^2] + I_b f |theta_dot|^2/2\", \"dynamic_edge_modulus\": \"C [(1-f)-(omega/omega0)^2]/[1-(omega/omega0)^2]\", \"note\": \"A fractional interface edge retains a parallel ordered elastic contribution and an independent reference oscillator. This is not automatically an interface-fitted sharp slab. No causal attribution of the observed reflection to this term has been established; do not silently repair it.\"}"
+        ]
+      },
+      "input_measurement_hashes_recorded_by_workload": {
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+        "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530"
+      }
+    }
+  ],
+  "issues": [],
+  "remaining_physics": [
+    "physical charged-throat and compact-string realization",
+    "exact retarded post-crossing comparator beyond the instantaneous/open-mass diagnostic",
+    "converged interface-fitted variable-thickness optical scattering and local flux accounting",
+    "shared-medium gravity gates G1-G3"
+  ],
+  "scope": "Substrate t only. Paper 1 unchanged; R4 paused step10; R3 blind. No production state loaded; no committed changes.",
+  "scheduling_history": "Initial stale reservation and later reservation-headroom refusals occurred before workloads started. The user authorized reconciliation and scheduling correction. All listed final workloads completed; no completed evolution was replayed. Process records remain under ignored _scratch/."
+}

@@ -1,0 +1,40 @@
+{
+  "renderer_sha256": "f1e3f2e0c14c44c3474178a7f14f1b8e6d235d640747eac7a72ec173ce77b0ae",
+  "inputs": {
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json": "dcccb6c726d848b06638ee8a85743ee005b266e0321cf6ceea40674c909a17e6",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json": "371a9f5a7eb2ef293bda37747717f7205240ec961014a6bc0a6d1fcf1c8bacc3",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+    "calculations/b1_results.json": "12743946202e410a5210c8c35595b4440044c5c05d3b462277e17f417789cf09",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json": "6b60eb0e3a83e9e3ce65cf8f23e584e8d4decc0ec045b329ebd400826f3ba539",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json": "d3a9b800dee703a7b4980711fd031c56ccd18c58ddd8ecff59fdb0974da4803e"
+  },
+  "outputs": [
+    {
+      "path": "transport.pdf",
+      "sha256": "7739536a261cb14e9b8a4a5ac0885906ad28a141fe551fdd8dd712b993ddf04f",
+      "selection_rule": "Exact named post-drive/post-hop summaries. Different preparations have independent energy budgets; heights across panels are not efficiency comparisons. No fit is recomputed."
+    },
+    {
+      "path": "causal_em.pdf",
+      "sha256": "17879f1c37c3450d0bd4052f5a82b62781ba897e696169c25764f5d2faf8aaf6",
+      "selection_rule": "All saved one-unit samples for acceleration; all magnetic_comparison rows for turn-on. Shading marks the declared 8\u201314 window, vertical lines the initial partner crossing time. No smoothing."
+    },
+    {
+      "path": "retardation.pdf",
+      "sha256": "093c131004dbbb4d0f7ea8e5da3362776563d4ed5219969c27cf8c6979ca33a8",
+      "selection_rule": "All original LW_window alternatives retained; measured uniform-field-restored means selected from calculations/b1_results.json accompany raw box and source-frozen-image points. E2 uniform E is zero. No new retarded solve, fit or analytic self-image correction is plotted."
+    },
+    {
+      "path": "guided_interface.pdf",
+      "sha256": "7de98052b0cfa7ea931680f1e1bb85ffb3d320c9b6bdd4c1f05b6c3590b3b38c",
+      "selection_rule": "All three sharp-delay rows; both failed thinning controls and the missing thickening arrival are retained. Uniform-guide speeds use the two prescribed resolutions. Connecting lines do not extrapolate a continuum limit."
+    },
+    {
+      "path": "bulk_response.pdf",
+      "sha256": "e79c5b04bdfac6511877f5977b976b4b020f829d9d60d47e50b6f01fc9f16300",
+      "selection_rule": "All six guided frequency samples and all eighteen existing loss controls. No additional root evaluation; curves connect saved points only."
+    }
+  ],
+  "data_sha256": "0abaf3eff2924ad081ee515566b97b9ea7befe47e968c5b39f065d15ba51e5e2"
+}

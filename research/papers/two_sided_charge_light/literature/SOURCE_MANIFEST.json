@@ -1,0 +1,22 @@
+{
+  "purpose": "Local primary-text inspection only; not a manuscript build dependency or assigned redistribution license",
+  "files": [
+    {
+      "path": "kelvin_collection.pdf",
+      "source_url": "https://sciencemadness.org/scipics/NineteenthCenturyAetherTheoriesPart2.pdf",
+      "sha256": "9d0ebdca90460eac296ee09088b2dbf6d5b4f7d26bcb09a050bfeec88b763399",
+      "inspected": "PDF page 36, printed pp.194\u2013195; title, dates and gyrostatic construction",
+      "accessed": "2026-11-30",
+      "local_status": "PDF and Kelvin PNGs deleted as requested in Pass 2; original retrieval hash retained as history only"
+    },
+    {
+      "path": "wiechert1901.pdf",
+      "source_url": "https://zenodo.org/records/2502302/files/article.pdf?download=1",
+      "sha256": "03c34f41138ab8735688a2228c13259014e2320c5d151e53c9a763589971faaf",
+      "inspected": "pp.667,678\u2013681 and689; retarded potentials and electron limit",
+      "accessed": "2026-11-30",
+      "release_status": "not redistributed",
+      "local_status": "PDF and extracted TXT deleted in Pass 2b at author request; original retrieval hash and verification record retained"
+    }
+  ]
+}

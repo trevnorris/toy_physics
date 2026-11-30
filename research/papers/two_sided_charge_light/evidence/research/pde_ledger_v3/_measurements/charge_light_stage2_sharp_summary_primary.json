@@ -1,0 +1,301 @@
+{
+  "config": {
+    "sharp_runs": {
+      "sharp_uniform": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "sharp_thin": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "sharp_thick": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json"
+    },
+    "graded_runs": {
+      "uniform": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "thin": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "thick": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "thin_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json"
+    },
+    "figure_output": "software/stage1_solver/reports/figures/charge_light_stage2_guided.png"
+  },
+  "source_sha256": "9f1477bd065e36a22741344508b9cc838be4bacb557390277471ac0ef95ca126",
+  "inputs_sha256": {
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530"
+  },
+  "rows": [
+    {
+      "test": "sharp_run",
+      "name": "sharp_uniform",
+      "terminal_record": "completed",
+      "time_end": 515997.9293866092,
+      "half_input_arrival": 454509.5403473668,
+      "mean_arrival": 455111.6760031024,
+      "predicted_delay": 0.0,
+      "centroid_fit_speed": 0.4787167953176924,
+      "discrete_group_speed": 0.4791212559388201,
+      "analytic_group_speed": 0.4825467979472303,
+      "max_relative_energy_error": 1.2694649850649924e-11,
+      "max_strip_flux_closure": 9.907309698599855e-12,
+      "max_far_flux_closure": 3.879937600552207e-19,
+      "max_boundary_energy_fraction": 4.4289039410237175e-16,
+      "transmitted": 0.9999999999865006,
+      "reflected": 0.0,
+      "energy_middle": 6.059850404294443e-16,
+      "energy_left": 1.1482784041041795e-15,
+      "energy_right": 0.9999999999877952,
+      "net_far_flux_over_E0": -2.31149411114729e-18,
+      "max_checkerboard_kinetic_over_E0": 6.627058732018047e-28,
+      "bulk_energy_initial": 0.2622815794896393,
+      "bulk_energy_final": 0.2622815794898185
+    },
+    {
+      "test": "sharp_run",
+      "name": "sharp_thin",
+      "terminal_record": "completed",
+      "time_end": 515997.9293866092,
+      "half_input_arrival": 456681.0112776494,
+      "mean_arrival": 457276.82474802155,
+      "predicted_delay": 2230.107524907699,
+      "centroid_fit_speed": 0.47590702243537253,
+      "discrete_group_speed": 0.4791212559388201,
+      "analytic_group_speed": 0.4825467979472303,
+      "max_relative_energy_error": 6.726623553385055e-12,
+      "max_strip_flux_closure": 7.24912740549702e-12,
+      "max_far_flux_closure": 8.558132345818349e-20,
+      "max_boundary_energy_fraction": 8.253375384807641e-12,
+      "transmitted": 0.9999999999929943,
+      "reflected": 1.3921564616867195e-19,
+      "energy_middle": 2.310058858276312e-14,
+      "energy_left": 6.72472088619816e-13,
+      "energy_right": 1.000000000005678,
+      "net_far_flux_over_E0": 1.215964655623699e-13,
+      "max_checkerboard_kinetic_over_E0": 1.0996025962203262e-27,
+      "bulk_energy_initial": 0.262285276997667,
+      "bulk_energy_final": 0.26228462243747724
+    },
+    {
+      "test": "sharp_run",
+      "name": "sharp_thick",
+      "terminal_record": "completed",
+      "time_end": 515997.9293866092,
+      "half_input_arrival": 452466.41455170035,
+      "mean_arrival": 453073.7085718151,
+      "predicted_delay": -2096.733642698712,
+      "centroid_fit_speed": 0.4813632249408621,
+      "discrete_group_speed": 0.4791212559388201,
+      "analytic_group_speed": 0.4825467979472303,
+      "max_relative_energy_error": 7.010339116643338e-12,
+      "max_strip_flux_closure": 5.322990022203945e-12,
+      "max_far_flux_closure": 7.383996107165e-20,
+      "max_boundary_energy_fraction": 8.252707118472535e-12,
+      "transmitted": 0.9999999999947795,
+      "reflected": 1.266001581932573e-19,
+      "energy_middle": 2.5833951422484067e-14,
+      "energy_left": 6.721647440790268e-13,
+      "energy_right": 1.0000000000063127,
+      "net_far_flux_over_E0": 3.93251535914301e-12,
+      "max_checkerboard_kinetic_over_E0": 2.6372256060267747e-27,
+      "bulk_energy_initial": 0.26227788208671765,
+      "bulk_energy_final": 0.26227856446770004
+    },
+    {
+      "test": "sharp_delay",
+      "name": "sharp_thin",
+      "reference": "sharp_uniform",
+      "half_input_delay": 2171.4709302825504,
+      "mean_delay": 2165.1487449191627,
+      "continuum_delay": 2230.107524907699,
+      "half_input_residual": -58.63659462514852,
+      "half_input_ratio": 0.9737068307378697,
+      "mean_ratio": 0.9708719067295982
+    },
+    {
+      "test": "sharp_delay",
+      "name": "sharp_thick",
+      "reference": "sharp_uniform",
+      "half_input_delay": -2043.1257956664776,
+      "mean_delay": -2037.9674312872812,
+      "continuum_delay": -2096.733642698712,
+      "half_input_residual": 53.60784703223453,
+      "half_input_ratio": 0.9744326861836224,
+      "mean_ratio": 0.9719724955928151
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "uniform",
+      "channel": "fx",
+      "dw": 4.0,
+      "f_star": 0.9975,
+      "varying_layers": [],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "uniform",
+      "channel": "fw",
+      "dw": 4.0,
+      "f_star": 0.9975,
+      "varying_layers": [],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "thin",
+      "channel": "fx",
+      "dw": 4.0,
+      "f_star": 0.9975,
+      "varying_layers": [
+        {
+          "xi": -40.0,
+          "min": 0.5000000000118199,
+          "max": 0.9999948078001264,
+          "fstar_straddled": true,
+          "closest_sample_distance": 0.0002154630278270453
+        },
+        {
+          "xi": 40.0,
+          "min": 0.5000000000118199,
+          "max": 0.9999948078001264,
+          "fstar_straddled": true,
+          "closest_sample_distance": 0.0002154630278270453
+        }
+      ],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "thin",
+      "channel": "fw",
+      "dw": 4.0,
+      "f_star": 0.9975,
+      "varying_layers": [
+        {
+          "xi": -38.0,
+          "min": 1.1448619829934614e-11,
+          "max": 0.5,
+          "fstar_straddled": false,
+          "closest_sample_distance": 0.49750000000000005
+        },
+        {
+          "xi": 38.0,
+          "min": 1.1448619829934614e-11,
+          "max": 0.5,
+          "fstar_straddled": false,
+          "closest_sample_distance": 0.49750000000000005
+        }
+      ],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "thick",
+      "channel": "fx",
+      "dw": 4.0,
+      "f_star": 0.9975,
+      "varying_layers": [
+        {
+          "xi": -40.0,
+          "min": 5.1921998736048636e-06,
+          "max": 0.4999999999881801,
+          "fstar_straddled": false,
+          "closest_sample_distance": 0.49750000001181993
+        },
+        {
+          "xi": 40.0,
+          "min": 5.1921998736048636e-06,
+          "max": 0.4999999999881801,
+          "fstar_straddled": false,
+          "closest_sample_distance": 0.49750000001181993
+        }
+      ],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "thick",
+      "channel": "fw",
+      "dw": 4.0,
+      "f_star": 0.9975,
+      "varying_layers": [
+        {
+          "xi": -42.0,
+          "min": 0.5,
+          "max": 0.9999999999885514,
+          "fstar_straddled": true,
+          "closest_sample_distance": 1.0934906563786484e-05
+        },
+        {
+          "xi": 42.0,
+          "min": 0.5,
+          "max": 0.9999999999885514,
+          "fstar_straddled": true,
+          "closest_sample_distance": 1.0934906563786484e-05
+        }
+      ],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "thin_refine",
+      "channel": "fx",
+      "dw": 2.0,
+      "f_star": 0.9975,
+      "varying_layers": [
+        {
+          "xi": -40.0,
+          "min": 0.5000000000232667,
+          "max": 1.0,
+          "fstar_straddled": true,
+          "closest_sample_distance": 0.0005628432667967864
+        },
+        {
+          "xi": -38.0,
+          "min": 0.0,
+          "max": 0.49999740388995306,
+          "fstar_straddled": false,
+          "closest_sample_distance": 0.497502596110047
+        },
+        {
+          "xi": 38.0,
+          "min": 0.0,
+          "max": 0.49999740388995306,
+          "fstar_straddled": false,
+          "closest_sample_distance": 0.497502596110047
+        },
+        {
+          "xi": 40.0,
+          "min": 0.5000000000232667,
+          "max": 1.0,
+          "fstar_straddled": true,
+          "closest_sample_distance": 0.0005628432667967864
+        }
+      ],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    },
+    {
+      "test": "graded_resonance_geometry",
+      "name": "thin_refine",
+      "channel": "fw",
+      "dw": 2.0,
+      "f_star": 0.9975,
+      "varying_layers": [
+        {
+          "xi": -39.0,
+          "min": 2.289723965986923e-11,
+          "max": 1.0,
+          "fstar_straddled": true,
+          "closest_sample_distance": 0.00015488966925536474
+        },
+        {
+          "xi": 39.0,
+          "min": 2.289723965986923e-11,
+          "max": 1.0,
+          "fstar_straddled": true,
+          "closest_sample_distance": 0.00015488966925536474
+        }
+      ],
+      "scope": "Crossing is of the smooth parallel-mixture law along x; a finite grid need not place a sample exactly at its zero modulus."
+    }
+  ]
+}

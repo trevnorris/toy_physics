@@ -1,0 +1,55 @@
+{
+  "scope": "Mechanical packaging, source identity, selection and formatting only; not independent scientific review.",
+  "frozen_files": 172,
+  "frozen_bytes": 9344275,
+  "active_source_pins": 34,
+  "embedded_sources": [
+    {
+      "measurement": "charge_light_stage1_checks.json",
+      "selector": "/recovered_A_source_snapshot",
+      "sha256": "4d4d4d5db9b65af7855f04625f18d89bc210c25e4c72a18af1d76a6cd305a7d3",
+      "recorded_sha256": "4d4d4d5db9b65af7855f04625f18d89bc210c25e4c72a18af1d76a6cd305a7d3"
+    }
+  ],
+  "inline_math_newline_violations": [],
+  "number_selections": 854,
+  "manuscript_number_macro_occurrences": 97,
+  "explicit_global_extrema": 12,
+  "plotted_selections": 235,
+  "vector_figures": 5,
+  "claim_groups": 18,
+  "claim_selectors": 718,
+  "dimensional_record_counts": {
+    "total": 101,
+    "compatible": 98,
+    "incompatible": 3
+  },
+  "em_run_names": [
+    "em_e1",
+    "em_e2",
+    "em_e3_parallel",
+    "em_e3_antiparallel",
+    "em_e3_turnon",
+    "em_e4_grid",
+    "em_e4_dt"
+  ],
+  "sharp_run_names": [
+    "sharp_uniform",
+    "sharp_thin",
+    "sharp_thick",
+    "sharp_uniform_refine",
+    "sharp_thin_refine"
+  ],
+  "B1_frozen_inputs": [
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json"
+  ],
+  "paired_author_symbolic_identities": 90,
+  "bibliography_entries": 24,
+  "typesetting_issues": [],
+  "pdf_pages": 18,
+  "pdf_sha256": "1e06d342fc2eaf4843bfc32f758c0b1f42157f6280fa33aa5421ab1e0dc0320c",
+  "files_checked_are_local": true,
+  "errors": []
+}

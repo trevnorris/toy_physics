@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "E1": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+    "E2": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+    "summary": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json"
+  },
+  "late_window": [24,30],
+  "pre_window": [8,14],
+  "scope": "Author-written saved-data diagnostics only. No evolution, interpolation, fit or root solve. Retain source-frozen and fully frozen initial-image conventions separately."
+}

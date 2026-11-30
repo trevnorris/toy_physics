@@ -1,0 +1,183 @@
+{
+  "config": {
+    "base_commit": "a1dc79f9",
+    "t_final": 2.3,
+    "test_charge": 0.1,
+    "sigma": 0.4,
+    "variation_steps": [
+      0.01,
+      0.001,
+      0.0001
+    ],
+    "gauge_amplitudes": [
+      0.01,
+      0.1,
+      1
+    ],
+    "widths": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "compact_charge": 6.283185307179586,
+    "spring_K": 8
+  },
+  "source_sha256": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7",
+  "rows": [
+    {
+      "test": "field_variation",
+      "EL": [
+        "(b*epsilon*Derivative(W0(x, y, z, t), (t, 2)) - Derivative(S1(x, y, z, t), z) + Derivative(S2(x, y, z, t), y) - Derivative(W0(x, y, z, t), (y, 2)) - Derivative(W0(x, y, z, t), (z, 2)) + Derivative(W1(x, y, z, t), x, y) + Derivative(W2(x, y, z, t), x, z))/epsilon",
+        "(b*epsilon*Derivative(W1(x, y, z, t), (t, 2)) + Derivative(S0(x, y, z, t), z) - Derivative(S2(x, y, z, t), x) - Derivative(W1(x, y, z, t), (x, 2)) - Derivative(W1(x, y, z, t), (z, 2)) + Derivative(W0(x, y, z, t), x, y) + Derivative(W2(x, y, z, t), y, z))/epsilon",
+        "(b*epsilon*Derivative(W2(x, y, z, t), (t, 2)) - Derivative(S0(x, y, z, t), y) + Derivative(S1(x, y, z, t), x) - Derivative(W2(x, y, z, t), (x, 2)) - Derivative(W2(x, y, z, t), (y, 2)) + Derivative(W0(x, y, z, t), x, z) + Derivative(W1(x, y, z, t), y, z))/epsilon"
+      ],
+      "Faraday_EL_difference": [
+        "0",
+        "0",
+        "0"
+      ],
+      "Ampere_identity": [
+        "0",
+        "0",
+        "0"
+      ],
+      "Gauss_identity": "0",
+      "magnetic_Gauss": "div B is conserved by Faraday; initial div B=0 remains a separate condition",
+      "c_gamma_squared": "1/(epsilon*b)"
+    },
+    {
+      "test": "sheet_relabeling",
+      "delta_L": "Ld0**2*b/2 - Ld0*Wd0*b + Ld1**2*b/2 - Ld1*Wd1*b + Ld2**2*b/2 - Ld2*Wd2*b",
+      "D_EM_change": "0",
+      "B_change": [
+        "-b*Lambda_dot_0",
+        "-b*Lambda_dot_1",
+        "-b*Lambda_dot_2"
+      ],
+      "current_change": "-curl Lambda_dot",
+      "residual_same_field_same_current_symmetry": "time-independent Lambda (up to separately constrained longitudinal components); arbitrary time-dependent Lambda is not a symmetry of the written temporal-gauge action",
+      "scope": "No extra temporal sheet field or scalar potential has been inserted"
+    },
+    {
+      "test": "worldline_current_variation",
+      "identity": "delta j = partial_t(q delta X f) + curl(q delta X cross v f)",
+      "residual": [
+        "0",
+        "0",
+        "0"
+      ],
+      "history_variation": "delta D_string=-q delta X f-curl Lambda_history; Lambda_history(t)=integral_0^t q delta X cross v f ds, delta X(0)=0",
+      "fixed_W_endpoint_force": "q[E+v cross (B(t)-B(tf))]",
+      "physical_D_endpoint": "delta D_EM(tf)=0 implies delta W(tf)=Lambda_history(tf) modulo curl-free directions, when delta X(tf)=0",
+      "field_endpoint_term": "integral B(tf).delta W(tf) = integral q delta X.[v cross B(tf)] dt",
+      "result_with_physical_endpoint": "q(E+v cross B)",
+      "obligation": "endpoint variational ensemble must be stated; fixed W endpoints give a different, future-boundary-dependent force"
+    },
+    {
+      "test": "worldline_FD",
+      "h": 0.01,
+      "raw_action_derivative": -0.010768869332724999,
+      "fixed_W_force_integral": -0.010768985476195914,
+      "endpoint_term": -0.004182964848145092,
+      "with_endpoint": -0.01495183418087009,
+      "Lorentz_work_integral": -0.014951950324341006,
+      "raw_difference": 1.1614347091536137e-07,
+      "completed_difference": 1.1614347091536137e-07,
+      "scope": "vacuum-wave finite-Gaussian test-charge variation at linear order in q; not a self-consistent two-body run"
+    },
+    {
+      "test": "worldline_FD",
+      "h": 0.001,
+      "raw_action_derivative": -0.010768984314756522,
+      "fixed_W_force_integral": -0.010768985476195914,
+      "endpoint_term": -0.004182964848145092,
+      "with_endpoint": -0.014951949162901615,
+      "Lorentz_work_integral": -0.014951950324341006,
+      "raw_difference": 1.1614393925774014e-09,
+      "completed_difference": 1.1614393908426779e-09,
+      "scope": "vacuum-wave finite-Gaussian test-charge variation at linear order in q; not a self-consistent two-body run"
+    },
+    {
+      "test": "worldline_FD",
+      "h": 0.0001,
+      "raw_action_derivative": -0.010768985464581875,
+      "fixed_W_force_integral": -0.010768985476195914,
+      "endpoint_term": -0.004182964848145092,
+      "with_endpoint": -0.014951950312726968,
+      "Lorentz_work_integral": -0.014951950324341006,
+      "raw_difference": 1.161403959115681e-11,
+      "completed_difference": 1.1614037856433335e-11,
+      "scope": "vacuum-wave finite-Gaussian test-charge variation at linear order in q; not a self-consistent two-body run"
+    },
+    {
+      "test": "time_dependent_sheet_control",
+      "Lambda_amplitude": 0.01,
+      "action_change_per_unit_spatial_norm": 0.00010727830870749305,
+      "physical_D_change": 0.0,
+      "scope": "W initially zero; Lambda vanishes at both temporal endpoints but changes B and generally j, so not an admissible same-current gauge relabeling"
+    },
+    {
+      "test": "time_dependent_sheet_control",
+      "Lambda_amplitude": 0.1,
+      "action_change_per_unit_spatial_norm": 0.010727830870749303,
+      "physical_D_change": 0.0,
+      "scope": "W initially zero; Lambda vanishes at both temporal endpoints but changes B and generally j, so not an admissible same-current gauge relabeling"
+    },
+    {
+      "test": "time_dependent_sheet_control",
+      "Lambda_amplitude": 1,
+      "action_change_per_unit_spatial_norm": 1.0727830870749304,
+      "physical_D_change": 0.0,
+      "scope": "W initially zero; Lambda vanishes at both temporal endpoints but changes B and generally j, so not an admissible same-current gauge relabeling"
+    },
+    {
+      "test": "Peierls_sheet_shift",
+      "sigma": 1,
+      "q_flux": 6.283185307179586,
+      "maximum_cell_integrated_history_flux_shift": 0.3527936567736993,
+      "shift_over_pi": 0.11229770873399954,
+      "principal_branch_energy": 0.12438270221407421,
+      "cut_energy_at_pi": 9.372583002030478,
+      "small_angle_energy": 0.12446336425975874,
+      "definition": "one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source",
+      "scope": "increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility"
+    },
+    {
+      "test": "Peierls_sheet_shift",
+      "sigma": 2,
+      "q_flux": 6.283185307179586,
+      "maximum_cell_integrated_history_flux_shift": 0.04833979590916984,
+      "shift_over_pi": 0.015387034933995522,
+      "principal_branch_energy": 0.0023367074294355916,
+      "cut_energy_at_pi": 9.372583002030478,
+      "small_angle_energy": 0.0023367358685401933,
+      "definition": "one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source",
+      "scope": "increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility"
+    },
+    {
+      "test": "Peierls_sheet_shift",
+      "sigma": 4,
+      "q_flux": 6.283185307179586,
+      "maximum_cell_integrated_history_flux_shift": 0.006185014167094631,
+      "shift_over_pi": 0.001968751155573025,
+      "principal_branch_energy": 3.825439262428176e-05,
+      "cut_energy_at_pi": 9.372583002030478,
+      "small_angle_energy": 3.8254400247161284e-05,
+      "definition": "one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source",
+      "scope": "increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility"
+    },
+    {
+      "test": "Peierls_sheet_shift",
+      "sigma": 8,
+      "q_flux": 6.283185307179586,
+      "maximum_cell_integrated_history_flux_shift": 0.0007776641780828699,
+      "shift_over_pi": 0.00024753819601476947,
+      "principal_branch_energy": 6.047615705995213e-07,
+      "cut_energy_at_pi": 9.372583002030478,
+      "small_angle_energy": 6.047615738733056e-07,
+      "definition": "one-cell translation through a face; exact Gaussian face/time integral; maximum attained with face and displacement centered on source",
+      "scope": "increment of history flux, not full relaxed barrier or proof of permanent compact-string invisibility"
+    }
+  ]
+}

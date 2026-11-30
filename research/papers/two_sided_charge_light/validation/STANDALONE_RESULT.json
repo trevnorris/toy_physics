@@ -1,0 +1,56 @@
+{
+  "copied_input": "/var/projects/toy_physics/research/papers/two_sided_charge_light",
+  "copy": "/var/projects/toy_physics/research/papers/two_sided_charge_light/_scratch/pass2b/standalone",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "calculations/b1_saved_data.py",
+      "--input",
+      "calculations/b1_config.json",
+      "--output",
+      "calculations/b1_results.json"
+    ],
+    [
+      "/usr/bin/python3",
+      "render_figures.py",
+      "--input",
+      ".",
+      "--output",
+      "figures"
+    ],
+    [
+      "/usr/bin/python3",
+      "prepare_numbers.py",
+      "--input",
+      "number_selection.json",
+      "--output",
+      "NUMBER_PROVENANCE.json",
+      "--tex-output",
+      "numbers.tex"
+    ],
+    [
+      "bash",
+      "build.sh"
+    ],
+    [
+      "/usr/bin/python3",
+      "validate_package.py",
+      "--input",
+      ".",
+      "--output",
+      "validation"
+    ]
+  ],
+  "same_saved_data_outputs": {
+    "transport.pdf": true,
+    "causal_em.pdf": true,
+    "retardation.pdf": true,
+    "guided_interface.pdf": true,
+    "bulk_response.pdf": true,
+    "B1_saved_data": true,
+    "number_registry": true
+  },
+  "git_required": false,
+  "archived_solver_executed": false,
+  "note": "PDF metadata timestamps may differ; the typesetting and local validation are rerun. No result is a scientific review."
+}

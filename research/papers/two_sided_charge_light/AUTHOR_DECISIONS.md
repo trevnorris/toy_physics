@@ -1,0 +1,12 @@
+# Pass 2b author decisions
+
+The fixed scientific baseline and its literal review scope remain resolved; see [REVIEW_STATUS.md](REVIEW_STATUS.md). The author reports a clean full Pass 2 audit subject to the five Pass 2b corrections. This author-supplied disposition is recorded in REVIEW_STATUS.md without expanding the frozen scientific review scope.
+
+1. Inspect and accept the final 18-page Pass 2b manuscript and local archive after the typo, float placement, bibliography and scan-file corrections. The author has reported completion of the Pass 2 scientific audit; no new formal independent review was launched in Pass 2b.
+2. **Closed:** full-precision B1 restoration is reproduced from the three frozen JSON inputs; exact selectors, denominators and windows are in [calculations/README.md](calculations/README.md) and the number registry. The author confirmed the E2 image mean 0.9600153246568331, displayed 0.960015. No review artifact or physics replay is needed for this reduction.
+3. **Closed:** V. N. Popov, *Sov. Phys. JETP* **37**, 341–345 (1973), Russian original **64**, 672–680, is the intended two-dimensional vortex/electrodynamics citation. The requested scholarly metadata upgrades, MacCullagh publication/reading-date distinction and added primary citations are incorporated. Literature access limits are recorded in [LITERATURE.md](LITERATURE.md); no inaccessible text is claimed to have been read.
+4. Supply authorship/order, affiliations, contact author, acknowledgments, funding, disclosures, and licensing choices for manuscript, new code and archived evidence. None has been invented or assigned. Third-party scans are excluded from the release archive.
+5. Select a venue and any deposit/version policy. Paper 1 is cited as an unpublished companion manuscript. Neither paper has been assigned a DOI here; no submission, deposit, publication or Git operation was performed in Pass 2 or Pass 2b.
+6. Decide the scope of any later independent manuscript review. The baseline review scope remains the literal one in REVIEW_STATUS.md; the paired CAS checks are author-written algebra verification.
+
+Physics obligations remain open: a compact permanent string; physical charge spacing, attachment and autonomous throat; material origin of zero static shear and low loss; physical phase interfaces; common calibration; operational clock response; and G1–G3. They require separate research and are not closed by this revision.

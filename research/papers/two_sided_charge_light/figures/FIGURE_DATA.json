@@ -1,0 +1,2625 @@
+{
+  "source_root": "..",
+  "numbers": [
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/lattice_summaries/0/post_E_zero",
+      "original_literal": "1.6592714524036785e-09",
+      "units": "lattice energy",
+      "preparation": {
+        "protocol": "A_open_transfer"
+      },
+      "statistic_window": "post-drive time mean"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/lattice_summaries/5/post_E_zero",
+      "original_literal": "7.406121061885595e-39",
+      "units": "lattice energy",
+      "preparation": {
+        "protocol": "B_closed_loop_refined"
+      },
+      "statistic_window": "post-drive time mean"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/lattice_summaries/6/post_E_zero",
+      "original_literal": "1.591715800676104e-14",
+      "units": "lattice energy",
+      "preparation": {
+        "protocol": "C_mismatch_01_refined"
+      },
+      "statistic_window": "post-drive time mean"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/comparisons/2/epsilon/0",
+      "original_literal": "0.001",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "mismatch_scaling"
+      },
+      "statistic_window": "prescribed mismatch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/comparisons/2/Ezero_over_Etransverse/0",
+      "original_literal": "2.1138413044153417e-06",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "mismatch_scaling"
+      },
+      "statistic_window": "post-drive mean energy ratio"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/comparisons/2/epsilon/1",
+      "original_literal": "0.01",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "mismatch_scaling"
+      },
+      "statistic_window": "prescribed mismatch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/comparisons/2/Ezero_over_Etransverse/1",
+      "original_literal": "0.00021187027541513418",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "mismatch_scaling"
+      },
+      "statistic_window": "post-drive mean energy ratio"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/comparisons/2/epsilon/2",
+      "original_literal": "0.03",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "mismatch_scaling"
+      },
+      "statistic_window": "prescribed mismatch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selector": "/comparisons/2/Ezero_over_Etransverse/2",
+      "original_literal": "0.0019163745293691785",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "mismatch_scaling"
+      },
+      "statistic_window": "post-drive mean energy ratio"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/0/post_E_zero",
+      "original_literal": "2.7976124912972678e-36",
+      "units": "lattice energy",
+      "preparation": {
+        "test": "lattice_summary",
+        "name": "monopole",
+        "protocol": "M1_symmetric"
+      },
+      "statistic_window": "post-hop time mean"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/0/post_E_gapped",
+      "original_literal": "1.9707193868680266e-16",
+      "units": "lattice energy",
+      "preparation": {
+        "test": "lattice_summary",
+        "name": "monopole",
+        "protocol": "M1_symmetric"
+      },
+      "statistic_window": "post-hop time mean"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/1/post_E_zero",
+      "original_literal": "2.7981923960830916e-36",
+      "units": "lattice energy",
+      "preparation": {
+        "test": "lattice_summary",
+        "name": "monopole",
+        "protocol": "M2_single_spring"
+      },
+      "statistic_window": "post-hop time mean"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/1/post_E_gapped",
+      "original_literal": "3.1477008862016904e-14",
+      "units": "lattice energy",
+      "preparation": {
+        "test": "lattice_summary",
+        "name": "monopole",
+        "protocol": "M2_single_spring"
+      },
+      "statistic_window": "post-hop time mean"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/1/radial_over_frozen/0",
+      "original_literal": "1.6651374893524684",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "0.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/2/radial_over_frozen/0",
+      "original_literal": "1.550110756239359",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "1.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/3/radial_over_frozen/0",
+      "original_literal": "1.2879739785581306",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "2.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/4/radial_over_frozen/0",
+      "original_literal": "1.045688304369186",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "3.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/5/radial_over_frozen/0",
+      "original_literal": "0.9285421096187936",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "4.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/6/radial_over_frozen/0",
+      "original_literal": "0.9267267480234602",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "5.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/7/radial_over_frozen/0",
+      "original_literal": "0.9713623930218102",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "6.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/8/radial_over_frozen/0",
+      "original_literal": "1.0071738949272933",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "7.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/9/radial_over_frozen/0",
+      "original_literal": "1.0180008833363567",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "8.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/10/radial_over_frozen/0",
+      "original_literal": "1.0128494028862336",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "9.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/11/radial_over_frozen/0",
+      "original_literal": "1.004825721900459",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "10.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/12/radial_over_frozen/0",
+      "original_literal": "1.0006145637514159",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "11.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/13/radial_over_frozen/0",
+      "original_literal": "1.0004245200960027",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "12.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/14/radial_over_frozen/0",
+      "original_literal": "1.0019008984471316",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "13.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/15/radial_over_frozen/0",
+      "original_literal": "1.0031746943264312",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "14.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/16/radial_over_frozen/0",
+      "original_literal": "1.0037628491847246",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "15.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/17/radial_over_frozen/0",
+      "original_literal": "1.0041350300565162",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "16.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/18/radial_over_frozen/0",
+      "original_literal": "1.005040594655312",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "17.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/19/radial_over_frozen/0",
+      "original_literal": "1.007105775140275",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "18.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/20/radial_over_frozen/0",
+      "original_literal": "1.0106849479190472",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "19.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/21/radial_over_frozen/0",
+      "original_literal": "1.0158168279618913",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "20.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/22/radial_over_frozen/0",
+      "original_literal": "1.0222464194692154",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "21.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/23/radial_over_frozen/0",
+      "original_literal": "1.0295473431612474",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "22.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/24/radial_over_frozen/0",
+      "original_literal": "1.0373159046646951",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "23.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/25/radial_over_frozen/0",
+      "original_literal": "1.0453255353302782",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "24.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/26/radial_over_frozen/0",
+      "original_literal": "1.053555466042565",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "25.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/27/radial_over_frozen/0",
+      "original_literal": "1.0621114433468968",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "26.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/28/radial_over_frozen/0",
+      "original_literal": "1.0711229311080528",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "27.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/29/radial_over_frozen/0",
+      "original_literal": "1.0806831305797782",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "28.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/30/radial_over_frozen/0",
+      "original_literal": "1.0908422674744165",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "29.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/31/radial_over_frozen/0",
+      "original_literal": "1.1016289422589856",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "30.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/1/radial_over_frozen/1",
+      "original_literal": "1.249426558507176",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "0.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/2/radial_over_frozen/1",
+      "original_literal": "1.230584280359317",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "1.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/3/radial_over_frozen/1",
+      "original_literal": "1.181211486441082",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "2.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/4/radial_over_frozen/1",
+      "original_literal": "1.1186659462589135",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "3.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/5/radial_over_frozen/1",
+      "original_literal": "1.06129359431496",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "4.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/6/radial_over_frozen/1",
+      "original_literal": "1.0205231130929677",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "5.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/7/radial_over_frozen/1",
+      "original_literal": "0.9985337699093773",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "6.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/8/radial_over_frozen/1",
+      "original_literal": "0.9910027899207347",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "7.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/9/radial_over_frozen/1",
+      "original_literal": "0.9915495599415524",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "8.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/10/radial_over_frozen/1",
+      "original_literal": "0.9949460857070276",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "9.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/11/radial_over_frozen/1",
+      "original_literal": "0.9982213791689555",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "10.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/12/radial_over_frozen/1",
+      "original_literal": "1.0003129547741128",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "11.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/13/radial_over_frozen/1",
+      "original_literal": "1.0012441572775015",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "12.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/14/radial_over_frozen/1",
+      "original_literal": "1.0014379421737378",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "13.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/15/radial_over_frozen/1",
+      "original_literal": "1.0013495224252527",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "14.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/16/radial_over_frozen/1",
+      "original_literal": "1.0013689927465226",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "15.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/17/radial_over_frozen/1",
+      "original_literal": "1.0018767327630203",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "16.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/18/radial_over_frozen/1",
+      "original_literal": "1.0033285562984429",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "17.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/19/radial_over_frozen/1",
+      "original_literal": "1.006260494360663",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "18.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/20/radial_over_frozen/1",
+      "original_literal": "1.0111570457638293",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "19.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/21/radial_over_frozen/1",
+      "original_literal": "1.018238479537166",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "20.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/22/radial_over_frozen/1",
+      "original_literal": "1.027324646983615",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "21.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/23/radial_over_frozen/1",
+      "original_literal": "1.0379086257595629",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "22.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/24/radial_over_frozen/1",
+      "original_literal": "1.0494113132037328",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "23.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/25/radial_over_frozen/1",
+      "original_literal": "1.0614393621630172",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "24.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/26/radial_over_frozen/1",
+      "original_literal": "1.0738843565094145",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "25.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/27/radial_over_frozen/1",
+      "original_literal": "1.0868491961953883",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "26.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/28/radial_over_frozen/1",
+      "original_literal": "1.1005083323920413",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "27.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/29/radial_over_frozen/1",
+      "original_literal": "1.1150090213142216",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "28.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/30/radial_over_frozen/1",
+      "original_literal": "1.1304464055777326",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "29.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/31/radial_over_frozen/1",
+      "original_literal": "1.1468846014491865",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "30.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/1/radial_over_frozen/0",
+      "original_literal": "1.6651374893524689",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "0.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/2/radial_over_frozen/0",
+      "original_literal": "1.5500407849264457",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "1.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/3/radial_over_frozen/0",
+      "original_literal": "1.287113421301359",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "2.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/4/radial_over_frozen/0",
+      "original_literal": "1.042831690165499",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "3.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/5/radial_over_frozen/0",
+      "original_literal": "0.923365865564723",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "4.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/6/radial_over_frozen/0",
+      "original_literal": "0.9201374903555783",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "5.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/7/radial_over_frozen/0",
+      "original_literal": "0.9644415521391966",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "6.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/8/radial_over_frozen/0",
+      "original_literal": "1.0002249957602507",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "7.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/9/radial_over_frozen/0",
+      "original_literal": "1.0105718075382601",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "8.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/10/radial_over_frozen/0",
+      "original_literal": "1.0043392511193767",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "9.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/11/radial_over_frozen/0",
+      "original_literal": "0.9949580364644642",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "10.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/12/radial_over_frozen/0",
+      "original_literal": "0.9894790358508138",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "11.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/13/radial_over_frozen/0",
+      "original_literal": "0.9882444632574423",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "12.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/14/radial_over_frozen/0",
+      "original_literal": "0.9888044085768255",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "13.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/15/radial_over_frozen/0",
+      "original_literal": "0.9890984953956019",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "14.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/16/radial_over_frozen/0",
+      "original_literal": "0.9884298213300202",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "15.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/17/radial_over_frozen/0",
+      "original_literal": "0.9869716770104598",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "16.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/18/radial_over_frozen/0",
+      "original_literal": "0.984959802231424",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "17.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/19/radial_over_frozen/0",
+      "original_literal": "0.9822238852234891",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "18.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/20/radial_over_frozen/0",
+      "original_literal": "0.9781869677042162",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "19.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/21/radial_over_frozen/0",
+      "original_literal": "0.9722053601750292",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "20.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/22/radial_over_frozen/0",
+      "original_literal": "0.964010845863746",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "21.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/23/radial_over_frozen/0",
+      "original_literal": "0.9539579742394886",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "22.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/24/radial_over_frozen/0",
+      "original_literal": "0.9428771864802703",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "23.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/25/radial_over_frozen/0",
+      "original_literal": "0.9316268415100053",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "24.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/26/radial_over_frozen/0",
+      "original_literal": "0.9206823158470301",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "25.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/27/radial_over_frozen/0",
+      "original_literal": "0.9100389388590712",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "26.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/28/radial_over_frozen/0",
+      "original_literal": "0.8994151218021273",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "27.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/29/radial_over_frozen/0",
+      "original_literal": "0.8885306738923334",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "28.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/30/radial_over_frozen/0",
+      "original_literal": "0.8772622524722222",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "29.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/31/radial_over_frozen/0",
+      "original_literal": "0.8656373728147493",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "sample",
+        "t": "30.0"
+      },
+      "statistic_window": "acceleration / frozen-partner dressed comparator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/18/turnon_over_instantaneous_Darwin/0",
+      "original_literal": "-0.0",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "magnetic_comparison",
+        "t": "0"
+      },
+      "statistic_window": "causal B(0)=0 startup sample"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/19/turnon_over_instantaneous_Darwin/0",
+      "original_literal": "6.655668911600144e-11",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "magnetic_comparison",
+        "t": "5"
+      },
+      "statistic_window": "causal B(0)=0 startup sample"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/20/turnon_over_instantaneous_Darwin/0",
+      "original_literal": "7.309179387633102e-05",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "magnetic_comparison",
+        "t": "10"
+      },
+      "statistic_window": "causal B(0)=0 startup sample"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/21/turnon_over_instantaneous_Darwin/0",
+      "original_literal": "0.3084672357059358",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "magnetic_comparison",
+        "t": "15"
+      },
+      "statistic_window": "causal B(0)=0 startup sample"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/22/turnon_over_instantaneous_Darwin/0",
+      "original_literal": "5.152924207864874",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "magnetic_comparison",
+        "t": "20"
+      },
+      "statistic_window": "causal B(0)=0 startup sample"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/23/turnon_over_instantaneous_Darwin/0",
+      "original_literal": "1.3512345963984658",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "magnetic_comparison",
+        "t": "25"
+      },
+      "statistic_window": "causal B(0)=0 startup sample"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/24/turnon_over_instantaneous_Darwin/0",
+      "original_literal": "1.170583872543583",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "magnetic_comparison",
+        "t": "30"
+      },
+      "statistic_window": "causal B(0)=0 startup sample"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/14/LW_rescaled_box_mean",
+      "original_literal": "0.9961322546763046",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E1",
+        "body": 1
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/15/LW_rescaled_box_mean",
+      "original_literal": "0.9851191731572099",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E1",
+        "body": 2
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/30/LW_rescaled_box_mean",
+      "original_literal": "1.007290901835447",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E2",
+        "body": 1
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "calculations/b1_results.json",
+      "selector": "/rows/63/restored_box_mean",
+      "original_literal": "1.0370697106048785",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "window",
+        "case": "E1",
+        "body": 1,
+        "window_name": "late"
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30; measured uniform E restored in denominator"
+    },
+    {
+      "source": "calculations/b1_results.json",
+      "selector": "/rows/65/restored_box_mean",
+      "original_literal": "1.0267624098978312",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "window",
+        "case": "E1",
+        "body": 2,
+        "window_name": "late"
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30; measured uniform E restored in denominator"
+    },
+    {
+      "source": "calculations/b1_results.json",
+      "selector": "/rows/129/restored_box_mean",
+      "original_literal": "1.007290901835447",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "window",
+        "case": "E2",
+        "body": 1,
+        "window_name": "late"
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30; measured uniform E restored in denominator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/14/LW_frozen_images_mean",
+      "original_literal": "1.0111289244792838",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E1",
+        "body": 1
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/15/LW_frozen_images_mean",
+      "original_literal": "1.0093975741282935",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E1",
+        "body": 2
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/30/LW_frozen_images_mean",
+      "original_literal": "0.9600153246568331",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E2",
+        "body": 1
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "calculations/b1_results.json",
+      "selector": "/rows/63/restored_source_frozen_images_mean",
+      "original_literal": "1.053339513159036",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "window",
+        "case": "E1",
+        "body": 1,
+        "window_name": "late"
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30; measured uniform E restored in denominator"
+    },
+    {
+      "source": "calculations/b1_results.json",
+      "selector": "/rows/65/restored_source_frozen_images_mean",
+      "original_literal": "1.0531745595849216",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "window",
+        "case": "E1",
+        "body": 2,
+        "window_name": "late"
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30; measured uniform E restored in denominator"
+    },
+    {
+      "source": "calculations/b1_results.json",
+      "selector": "/rows/129/restored_source_frozen_images_mean",
+      "original_literal": "0.9600153246568331",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "window",
+        "case": "E2",
+        "body": 1,
+        "window_name": "late"
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30; measured uniform E restored in denominator"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/14/LW_gamma3_mean",
+      "original_literal": "1.0022882245605609",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E1",
+        "body": 1
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/15/LW_gamma3_mean",
+      "original_literal": "0.986376523445155",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E1",
+        "body": 2
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/closeout_LW_rows/30/LW_gamma3_mean",
+      "original_literal": "1.0118287395974883",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "LW_window",
+        "name": "E2",
+        "body": 1
+      },
+      "statistic_window": "arithmetic mean of t=24,...,30"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/1/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "0.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/2/uniform_E/0",
+      "original_literal": "-1.5671534618360362e-08",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "1.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/3/uniform_E/0",
+      "original_literal": "-6.117740748897825e-08",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "2.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/4/uniform_E/0",
+      "original_literal": "-1.3300079565526788e-07",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "3.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/5/uniform_E/0",
+      "original_literal": "-2.2769943383393558e-07",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "4.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/6/uniform_E/0",
+      "original_literal": "-3.433315141112016e-07",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "5.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/7/uniform_E/0",
+      "original_literal": "-4.794970070149962e-07",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "6.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/8/uniform_E/0",
+      "original_literal": "-6.36568422580827e-07",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "7.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/9/uniform_E/0",
+      "original_literal": "-8.149810625009945e-07",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "8.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/10/uniform_E/0",
+      "original_literal": "-1.014956696536302e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "9.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/11/uniform_E/0",
+      "original_literal": "-1.2365501722169559e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "10.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/12/uniform_E/0",
+      "original_literal": "-1.4797804841642585e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "11.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/13/uniform_E/0",
+      "original_literal": "-1.7447080785421162e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "12.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/14/uniform_E/0",
+      "original_literal": "-2.0314424624600132e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "13.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/15/uniform_E/0",
+      "original_literal": "-2.3401187832365974e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "14.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/16/uniform_E/0",
+      "original_literal": "-2.6708783584189503e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "15.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/17/uniform_E/0",
+      "original_literal": "-3.0238653129097294e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "16.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/18/uniform_E/0",
+      "original_literal": "-3.39923565741448e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "17.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/19/uniform_E/0",
+      "original_literal": "-3.797171364382314e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "18.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/20/uniform_E/0",
+      "original_literal": "-4.217894104658196e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "19.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/21/uniform_E/0",
+      "original_literal": "-4.661675291257576e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "20.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/22/uniform_E/0",
+      "original_literal": "-5.128839869052193e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "21.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/23/uniform_E/0",
+      "original_literal": "-5.619762847687732e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "22.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/24/uniform_E/0",
+      "original_literal": "-6.134860635074982e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "23.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/25/uniform_E/0",
+      "original_literal": "-6.6745817789251304e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "24.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/26/uniform_E/0",
+      "original_literal": "-7.239401460693525e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "25.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/27/uniform_E/0",
+      "original_literal": "-7.829821261521231e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "26.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/28/uniform_E/0",
+      "original_literal": "-8.446372777217594e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "27.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/29/uniform_E/0",
+      "original_literal": "-9.08962258068922e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "28.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/30/uniform_E/0",
+      "original_literal": "-9.760176791369899e-06",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "29.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "selector": "/rows/31/uniform_E/0",
+      "original_literal": "-1.0458684841047255e-05",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "30.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/1/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "0.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/2/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "1.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/3/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "2.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/4/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "3.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/5/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "4.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/6/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "5.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/7/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "6.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/8/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "7.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/9/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "8.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/10/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "9.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/11/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "10.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/12/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "11.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/13/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "12.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/14/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "13.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/15/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "14.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/16/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "15.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/17/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "16.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/18/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "17.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/19/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "18.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/20/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "19.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/21/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "20.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/22/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "21.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/23/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "22.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/24/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "23.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/25/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "24.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/26/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "25.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/27/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "26.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/28/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "27.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/29/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "28.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/30/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "29.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "selector": "/rows/31/uniform_E/0",
+      "original_literal": "0.0",
+      "units": "EM electric-field units",
+      "preparation": {
+        "test": "sample",
+        "t": "30.0"
+      },
+      "statistic_window": "retained k=0 electric field"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/5/half_input_delay",
+      "original_literal": "2171.4709302825504",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "sharp_delay",
+        "name": "sharp_thin"
+      },
+      "statistic_window": "half-input detector time minus uniform reference"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/5/continuum_delay",
+      "original_literal": "2230.107524907699",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "sharp_delay",
+        "name": "sharp_thin"
+      },
+      "statistic_window": "fixed continuum comparison"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/7/half_input_delay",
+      "original_literal": "2211.20821650367",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "sharp_delay",
+        "name": "sharp_thin_refine"
+      },
+      "statistic_window": "half-input detector time minus uniform reference"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/7/continuum_delay",
+      "original_literal": "2230.107524907699",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "sharp_delay",
+        "name": "sharp_thin_refine"
+      },
+      "statistic_window": "fixed continuum comparison"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/6/half_input_delay",
+      "original_literal": "-2043.1257956664776",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "sharp_delay",
+        "name": "sharp_thick"
+      },
+      "statistic_window": "half-input detector time minus uniform reference"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/6/continuum_delay",
+      "original_literal": "-2096.733642698712",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "sharp_delay",
+        "name": "sharp_thick"
+      },
+      "statistic_window": "fixed continuum comparison"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/25/half_input_flux_delay",
+      "original_literal": "4349.257794201025",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "guided_comparison",
+        "name": "guided_thin"
+      },
+      "statistic_window": "graded negative-control half-input delay"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/27/half_input_flux_delay",
+      "original_literal": "7598.691967306135",
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "guided_comparison",
+        "name": "guided_thin_refine"
+      },
+      "statistic_window": "graded negative-control half-input delay"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/26/half_input_flux_delay",
+      "original_literal": null,
+      "units": "substrate-time units",
+      "preparation": {
+        "test": "guided_comparison",
+        "name": "guided_thick"
+      },
+      "statistic_window": "not reached in finite window"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/0/centroid_fit_speed",
+      "original_literal": "0.4787167953176924",
+      "units": "guide speed",
+      "preparation": {
+        "test": "sharp_run",
+        "name": "sharp_uniform"
+      },
+      "statistic_window": "saved uniform-guide statistic"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/3/centroid_fit_speed",
+      "original_literal": "0.4815507726790284",
+      "units": "guide speed",
+      "preparation": {
+        "test": "sharp_run",
+        "name": "sharp_uniform_refine"
+      },
+      "statistic_window": "saved uniform-guide statistic"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/0/discrete_group_speed",
+      "original_literal": "0.4791212559388201",
+      "units": "guide speed",
+      "preparation": {
+        "test": "sharp_run",
+        "name": "sharp_uniform"
+      },
+      "statistic_window": "saved uniform-guide statistic"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/3/discrete_group_speed",
+      "original_literal": "0.48169100296047757",
+      "units": "guide speed",
+      "preparation": {
+        "test": "sharp_run",
+        "name": "sharp_uniform_refine"
+      },
+      "statistic_window": "saved uniform-guide statistic"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/0/analytic_group_speed",
+      "original_literal": "0.4825467979472303",
+      "units": "guide speed",
+      "preparation": {
+        "test": "sharp_run",
+        "name": "sharp_uniform"
+      },
+      "statistic_window": "saved uniform-guide statistic"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "selector": "/rows/3/analytic_group_speed",
+      "original_literal": "0.4825467979472303",
+      "units": "guide speed",
+      "preparation": {
+        "test": "sharp_run",
+        "name": "sharp_uniform_refine"
+      },
+      "statistic_window": "saved uniform-guide statistic"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/1/c_ph",
+      "original_literal": "0.4843457453860605",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.0001"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/5/c_ph",
+      "original_literal": "0.48434550863429776",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.001"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/9/c_ph",
+      "original_literal": "0.48432183082068103",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.01"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/13/c_ph",
+      "original_literal": "0.4819273619781167",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.1"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/17/c_ph",
+      "original_literal": "0.46040716983963603",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.3"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/21/c_ph",
+      "original_literal": "0.335026025526962",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.6"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/1/c_g",
+      "original_literal": "0.48434574060320196",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.0001"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/5/c_g",
+      "original_literal": "0.48434503034785314",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.001"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/9/c_g",
+      "original_literal": "0.48427399630284323",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.01"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/13/c_g",
+      "original_literal": "0.47708518043334347",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.1"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/17/c_g",
+      "original_literal": "0.4126437312291742",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.3"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/21/c_g",
+      "original_literal": "0.12717399096908533",
+      "units": "guide speed",
+      "preparation": {
+        "test": "guided",
+        "ratio": "0.6"
+      },
+      "statistic_window": "continuum guided branch"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/2/power_log_loss_per_wavelength",
+      "original_literal": "0.0001667615242166031",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.0001",
+        "D_over_Iomega0": "1e-08"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/6/power_log_loss_per_wavelength",
+      "original_literal": "1.667623276642242e-05",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.001",
+        "D_over_Iomega0": "1e-08"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/10/power_log_loss_per_wavelength",
+      "original_literal": "1.6684265665252754e-06",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.01",
+        "D_over_Iomega0": "1e-08"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/14/power_log_loss_per_wavelength",
+      "original_literal": "1.7506661079342424e-07",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.1",
+        "D_over_Iomega0": "1e-08"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/18/power_log_loss_per_wavelength",
+      "original_literal": "8.614870030782078e-08",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.3",
+        "D_over_Iomega0": "1e-08"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/22/power_log_loss_per_wavelength",
+      "original_literal": "2.1637166891818995e-07",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.6",
+        "D_over_Iomega0": "1e-08"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/3/power_log_loss_per_wavelength",
+      "original_literal": "0.016675804003444303",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.0001",
+        "D_over_Iomega0": "1e-06"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/7/power_log_loss_per_wavelength",
+      "original_literal": "0.001667622928208093",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.001",
+        "D_over_Iomega0": "1e-06"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/11/power_log_loss_per_wavelength",
+      "original_literal": "0.00016684265630413178",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.01",
+        "D_over_Iomega0": "1e-06"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/15/power_log_loss_per_wavelength",
+      "original_literal": "1.7506661078997836e-05",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.1",
+        "D_over_Iomega0": "1e-06"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/19/power_log_loss_per_wavelength",
+      "original_literal": "8.61487003076983e-06",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.3",
+        "D_over_Iomega0": "1e-06"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/23/power_log_loss_per_wavelength",
+      "original_literal": "2.1637166891729277e-05",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.6",
+        "D_over_Iomega0": "1e-06"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/4/power_log_loss_per_wavelength",
+      "original_literal": "1.4237640251724906",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.0001",
+        "D_over_Iomega0": "0.0001"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/8/power_log_loss_per_wavelength",
+      "original_literal": "0.16641549696609337",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.001",
+        "D_over_Iomega0": "0.0001"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/12/power_log_loss_per_wavelength",
+      "original_literal": "0.016683917251127143",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.01",
+        "D_over_Iomega0": "0.0001"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/16/power_log_loss_per_wavelength",
+      "original_literal": "0.001750665763312284",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.1",
+        "D_over_Iomega0": "0.0001"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/20/power_log_loss_per_wavelength",
+      "original_literal": "0.0008614869908285763",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.3",
+        "D_over_Iomega0": "0.0001"
+      },
+      "statistic_window": "saved dissipative branch control"
+    },
+    {
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "selector": "/rows/24/power_log_loss_per_wavelength",
+      "original_literal": "0.00216371659945486",
+      "units": "dimensionless",
+      "preparation": {
+        "test": "loss_control",
+        "ratio": "0.6",
+        "D_over_Iomega0": "0.0001"
+      },
+      "statistic_window": "saved dissipative branch control"
+    }
+  ],
+  "note": "Original JSON numeric tokens are preserved as strings; null means no finite-window arrival. All plotted ordinates are direct selections, including author-written B1 saved-data reductions with their own frozen-input hashes. Plot abscissa category positions and reference lines are labels, not new data."
+}

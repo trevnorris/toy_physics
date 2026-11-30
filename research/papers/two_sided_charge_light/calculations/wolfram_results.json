@@ -1,0 +1,659 @@
+{
+	"engine":"Wolfram Language",
+	"version":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+	"authorship":"Author-written verification; not independent review",
+	"config":{
+		"purpose":"Author-written paired symbolic verification of the manuscript's stipulated equations; not independent review or microscopic derivation",
+		"domains":[
+			"positive inertias, permittivity, modulus, lengths and speeds",
+			"smooth commuting derivatives; decaying or periodic spatial boundary terms",
+			"endpoint worldline variations vanish; terminal physical D fixed",
+			"sub-light collinear point-charge LW law is a supplied classical premise",
+			"bulk mixture r != 1; tension and bending Green functions at r > 0 with explicit distributional flux normalization",
+			"equal speeds and prescribed sector stresses for virial closure; area term retained until explicitly set to zero",
+			"homogeneous bulk k along brane z; 15 coordinates of added block only"
+		],
+		"exclusions":[
+			"PDE\/ODE replay",
+			"production states",
+			"parameter sweep",
+			"independent scientific review",
+			"microscopic contact or stress-law derivation"
+		],
+		"comparison":"Both engines emit computed expressions, comparison expressions and raw residuals. Identity status is algebraic verification within assumptions, never a physical-target acceptance test."
+	},
+	"source_sha256":"eba0069931ac3a79602f6f51c258a4334a4439121b690e3234c345892c474cdc",
+	"rows":[
+		{
+			"name":"dual_EL_0",
+			"computed":"(b*ep*Derivative[0, 0, 0, 2][w1][x, y, z, t] - Derivative[0, 0, 1, 0][ds2][x, y, z, t] - Derivative[0, 0, 2, 0][w1][x, y, z, t] + Derivative[0, 1, 0, 0][ds3][x, y, z, t] - Derivative[0, 2, 0, 0][w1][x, y, z, t] + Derivative[1, 0, 1, 0][w3][x, y, z, t] + Derivative[1, 1, 0, 0][w2][x, y, z, t])\/ep",
+			"comparison":"b*Derivative[0, 0, 0, 2][w1][x, y, z, t] - (Derivative[0, 0, 1, 0][ds2][x, y, z, t] + Derivative[0, 0, 2, 0][w1][x, y, z, t] - Derivative[1, 0, 1, 0][w3][x, y, z, t])\/ep + (Derivative[0, 1, 0, 0][ds3][x, y, z, t] - Derivative[0, 2, 0, 0][w1][x, y, z, t] + Derivative[1, 1, 0, 0][w2][x, y, z, t])\/ep",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"dual_EL_1",
+			"computed":"(b*ep*Derivative[0, 0, 0, 2][w2][x, y, z, t] + Derivative[0, 0, 1, 0][ds1][x, y, z, t] - Derivative[0, 0, 2, 0][w2][x, y, z, t] + Derivative[0, 1, 1, 0][w3][x, y, z, t] - Derivative[1, 0, 0, 0][ds3][x, y, z, t] + Derivative[1, 1, 0, 0][w1][x, y, z, t] - Derivative[2, 0, 0, 0][w2][x, y, z, t])\/ep",
+			"comparison":"b*Derivative[0, 0, 0, 2][w2][x, y, z, t] + (Derivative[0, 0, 1, 0][ds1][x, y, z, t] - Derivative[0, 0, 2, 0][w2][x, y, z, t] + Derivative[0, 1, 1, 0][w3][x, y, z, t])\/ep - (Derivative[1, 0, 0, 0][ds3][x, y, z, t] - Derivative[1, 1, 0, 0][w1][x, y, z, t] + Derivative[2, 0, 0, 0][w2][x, y, z, t])\/ep",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"dual_EL_2",
+			"computed":"(b*ep*Derivative[0, 0, 0, 2][w3][x, y, z, t] - Derivative[0, 1, 0, 0][ds1][x, y, z, t] + Derivative[0, 1, 1, 0][w2][x, y, z, t] - Derivative[0, 2, 0, 0][w3][x, y, z, t] + Derivative[1, 0, 0, 0][ds2][x, y, z, t] + Derivative[1, 0, 1, 0][w1][x, y, z, t] - Derivative[2, 0, 0, 0][w3][x, y, z, t])\/ep",
+			"comparison":"b*Derivative[0, 0, 0, 2][w3][x, y, z, t] - (Derivative[0, 1, 0, 0][ds1][x, y, z, t] - Derivative[0, 1, 1, 0][w2][x, y, z, t] + Derivative[0, 2, 0, 0][w3][x, y, z, t])\/ep + (Derivative[1, 0, 0, 0][ds2][x, y, z, t] + Derivative[1, 0, 1, 0][w1][x, y, z, t] - Derivative[2, 0, 0, 0][w3][x, y, z, t])\/ep",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Ampere_identity_0",
+			"computed":"-Derivative[0, 0, 1, 1][w2][x, y, z, t] + Derivative[0, 1, 0, 1][w3][x, y, z, t]",
+			"comparison":"-Derivative[0, 0, 1, 1][w2][x, y, z, t] + Derivative[0, 1, 0, 1][w3][x, y, z, t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Ampere_identity_1",
+			"computed":"Derivative[0, 0, 1, 1][w1][x, y, z, t] - Derivative[1, 0, 0, 1][w3][x, y, z, t]",
+			"comparison":"Derivative[0, 0, 1, 1][w1][x, y, z, t] - Derivative[1, 0, 0, 1][w3][x, y, z, t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Ampere_identity_2",
+			"computed":"-Derivative[0, 1, 0, 1][w1][x, y, z, t] + Derivative[1, 0, 0, 1][w2][x, y, z, t]",
+			"comparison":"-Derivative[0, 1, 0, 1][w1][x, y, z, t] + Derivative[1, 0, 0, 1][w2][x, y, z, t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"electric_Gauss",
+			"computed":"Derivative[0, 0, 1, 0][ds3][x, y, z, t] + Derivative[0, 1, 0, 0][ds2][x, y, z, t] + Derivative[1, 0, 0, 0][ds1][x, y, z, t]",
+			"comparison":"Derivative[0, 0, 1, 0][ds3][x, y, z, t] + Derivative[0, 1, 0, 0][ds2][x, y, z, t] + Derivative[1, 0, 0, 0][ds1][x, y, z, t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"continuity",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"magnetic_constraint_preservation",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"worldline_current_0",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"worldline_current_1",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"worldline_current_2",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"history_FTC",
+			"computed":"Derivative[1][primitive][t]",
+			"comparison":"Derivative[1][primitive][t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"endpoint_triple_product",
+			"computed":"-(bt3*eta2*v1) + bt2*eta3*v1 + bt3*eta1*v2 - bt1*eta3*v2 - bt2*eta1*v3 + bt1*eta2*v3",
+			"comparison":"eta3*(bt2*v1 - bt1*v2) + eta2*(-(bt3*v1) + bt1*v3) + eta1*(bt3*v2 - bt2*v3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"endpoint_completed_force_0",
+			"computed":"q*(e1 + b3*v2 - b2*v3)",
+			"comparison":"q*(e1 + b3*v2 - b2*v3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"endpoint_completed_force_1",
+			"computed":"q*(e2 - b3*v1 + b1*v3)",
+			"comparison":"q*(e2 - b3*v1 + b1*v3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"endpoint_completed_force_2",
+			"computed":"q*(e3 + b2*v1 - b1*v2)",
+			"comparison":"q*(e3 + b2*v1 - b1*v2)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_D_invariant",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_B_change_0",
+			"computed":"-(b*Derivative[0, 0, 0, 1][ll1][x, y, z, t])",
+			"comparison":"-(b*Derivative[0, 0, 0, 1][ll1][x, y, z, t])",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_B_change_1",
+			"computed":"-(b*Derivative[0, 0, 0, 1][ll2][x, y, z, t])",
+			"comparison":"-(b*Derivative[0, 0, 0, 1][ll2][x, y, z, t])",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_B_change_2",
+			"computed":"-(b*Derivative[0, 0, 0, 1][ll3][x, y, z, t])",
+			"comparison":"-(b*Derivative[0, 0, 0, 1][ll3][x, y, z, t])",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_current_change_0",
+			"computed":"Derivative[0, 0, 1, 1][ll2][x, y, z, t] - Derivative[0, 1, 0, 1][ll3][x, y, z, t]",
+			"comparison":"Derivative[0, 0, 1, 1][ll2][x, y, z, t] - Derivative[0, 1, 0, 1][ll3][x, y, z, t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_current_change_1",
+			"computed":"-Derivative[0, 0, 1, 1][ll1][x, y, z, t] + Derivative[1, 0, 0, 1][ll3][x, y, z, t]",
+			"comparison":"-Derivative[0, 0, 1, 1][ll1][x, y, z, t] + Derivative[1, 0, 0, 1][ll3][x, y, z, t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_current_change_2",
+			"computed":"Derivative[0, 1, 0, 1][ll1][x, y, z, t] - Derivative[1, 0, 0, 1][ll2][x, y, z, t]",
+			"comparison":"Derivative[0, 1, 0, 1][ll1][x, y, z, t] - Derivative[1, 0, 0, 1][ll2][x, y, z, t]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"relabel_delta_L",
+			"computed":"(b*(ld1^2 + ld2^2 - 2*ld1*wd1 - 2*ld2*wd2 + ld3*(ld3 - 2*wd3)))\/2",
+			"comparison":"(b*(ld1^2 + ld2^2 + ld3^2))\/2 - b*(ld1*wd1 + ld2*wd2 + ld3*wd3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"time_independent_residual",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"null_orthogonality_pairing",
+			"computed":"o1*(s1*z1 + s2*z2 + s3*z3) + o2*(s4*z1 + s5*z2 + s6*z3)",
+			"comparison":"o1*(s1*z1 + s2*z2 + s3*z3) + o2*(s4*z1 + s5*z2 + s6*z3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"null_forcing",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"rest_offset_energy_work",
+			"computed":"kk*(o1*od1 + o2*od2 - a1*od1*s1 - a2*od1*s2 - a3*od1*s3 - a1*od2*s4 - a2*od2*s5 - a3*od2*s6)",
+			"comparison":"-(kk*(od1*(-o1 + a1*s1 + a2*s2 + a3*s3) + od2*(-o2 + a1*s4 + a2*s5 + a3*s6)))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Poynting_energy_identity",
+			"computed":"-(j1*e1f[x, y, z]) - j2*e2f[x, y, z] - j3*e3f[x, y, z]",
+			"comparison":"-(j1*e1f[x, y, z]) - j2*e2f[x, y, z] - j3*e3f[x, y, z]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Poynting_momentum_0",
+			"computed":"b*ep*(-(e3f[x, y, z]*h2f[x, y, z]) + e2f[x, y, z]*h3f[x, y, z])",
+			"comparison":"-(b*ep*e3f[x, y, z]*h2f[x, y, z]) + b*ep*e2f[x, y, z]*h3f[x, y, z]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Poynting_momentum_1",
+			"computed":"b*ep*(e3f[x, y, z]*h1f[x, y, z] - e1f[x, y, z]*h3f[x, y, z])",
+			"comparison":"b*ep*e3f[x, y, z]*h1f[x, y, z] - b*ep*e1f[x, y, z]*h3f[x, y, z]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Poynting_momentum_2",
+			"computed":"b*ep*(-(e2f[x, y, z]*h1f[x, y, z]) + e1f[x, y, z]*h2f[x, y, z])",
+			"comparison":"-(b*ep*e2f[x, y, z]*h1f[x, y, z]) + b*ep*e1f[x, y, z]*h2f[x, y, z]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"isotropic_stress_fraction",
+			"computed":"1\/3",
+			"comparison":"1\/3",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"EM_stress_inertia",
+			"computed":"(4*energy)\/(3*c^2)",
+			"comparison":"(4*energy)\/(3*c^2)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"collinear_LW_factor",
+			"computed":"-(((1 + beta)*distance^2)\/((-1 + beta)*retR^2))",
+			"comparison":"((1 - beta^2)*distance^2)\/((1 - beta)^2*retR^2)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"collinear_acceleration_term_0",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"collinear_acceleration_term_1",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"collinear_acceleration_term_2",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"retarded_time_relation",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_reference_response",
+			"computed":"cc\/(cc - omega*(I*gamma + ib*omega))",
+			"comparison":"cc\/(cc - I*gamma*omega - ib*omega^2)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_dynamic_modulus",
+			"computed":"cc + cc^2\/(-cc + omega*(I*gamma + ib*omega))",
+			"comparison":"cc*(1 - cc\/(cc - I*gamma*omega - ib*omega^2))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_static_relaxation",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_low_frequency",
+			"computed":"-ib",
+			"comparison":"-ib",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_weak_loss_tangent",
+			"computed":"cc\/(cc*ib*omega - ib^2*omega^3)",
+			"comparison":"cc\/(ib*omega*(cc - ib*omega^2))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_low_frequency_loss",
+			"computed":"ib^(-1)",
+			"comparison":"ib^(-1)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"parallel_mixture",
+			"computed":"(-1 + f + r^2)\/(-1 + r^2)",
+			"comparison":"(1 - f - r^2)\/(1 - r^2)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"mixture_zero",
+			"computed":"1 - r^2",
+			"comparison":"1 - r^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"mixture_zero_test_frequency",
+			"computed":"399\/400",
+			"comparison":"399\/400",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"mixture_slope",
+			"computed":"(-1 + r^2)^(-1)",
+			"comparison":"-(1 - r^2)^(-1)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"mixture_frequency_denominator",
+			"computed":"399\/400",
+			"comparison":"399\/400",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"hemisphere_advection",
+			"computed":"(4*qq^2*rho4)\/(3*Pi^3*rad^3)",
+			"comparison":"(4*qq^2*rho4)\/(3*Pi^3*rad^3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"plane_traction",
+			"computed":"(2*qq^2*(-outer^(-3) + r0^(-3))*rho4)\/(3*Pi^3)",
+			"comparison":"(2*qq^2*(-outer^(-3) + r0^(-3))*rho4)\/(3*Pi^3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"closed_4D_CV",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"reservoir_pressure",
+			"computed":"(4*dp*Pi*(outer^3 - r0^3))\/3",
+			"comparison":"(4*dp*Pi*(outer^3 - r0^3))\/3",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"tension_bending_off_origin",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"tension_bending_fourier",
+			"computed":"(bend*k^4 + k^2*tension)^(-1)",
+			"comparison":"(k^(-2) - (k^2 + tension\/bend)^(-1))\/tension",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"tension_flux_at_infinity",
+			"computed":"1",
+			"comparison":"1",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bending_off_origin",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bending_delta_normalization",
+			"computed":"1",
+			"comparison":"1",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"single_face_electric_energy",
+			"computed":"(fp^2*kk)\/8",
+			"comparison":"(fp^2*kk)\/8",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"single_face_kinetic_energy",
+			"computed":"((inertia + 2*jcorner)*udot^2)\/2",
+			"comparison":"((inertia + 2*jcorner)*udot^2)\/2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"lattice_speed",
+			"computed":"(alat^2*kk)\/(4*inertia + 8*jcorner)",
+			"comparison":"(alat^2*kk)\/(4*(inertia + 2*jcorner))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"two_face_speed",
+			"computed":"(alat^2*kk)\/(4*inertia + 8*jcorner)",
+			"comparison":"(alat^2*kk)\/(4*(inertia + 2*jcorner))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"two_face_curl_modulus",
+			"computed":"kk\/(2*alat)",
+			"comparison":"kk\/(2*alat)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"uniform_projection",
+			"computed":"rho4*thickness",
+			"comparison":"rho4*thickness",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"virial_stress",
+			"computed":"(el - le*(bc - bn + rr^2*(aa + 2*rr*sa + aa*zet)))\/(3*le*rr)",
+			"comparison":"-1\/3*(rr*(aa + bc\/rr^2 - bn\/rr^2 - el\/(le*rr^2) + 2*rr*sa + aa*zet))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"equal_speed_mass_energy",
+			"computed":"(el - le*(bc - bn + rr^2*(aa + 2*rr*sa + aa*zet)))\/(3*c^2*le*rr)",
+			"comparison":"-1\/3*(rr*(aa + bc\/rr^2 - bn\/rr^2 - el\/(le*rr^2) + 2*rr*sa + aa*zet))\/c^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"stationary_mass_energy",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"stress_assignment_sensitivity",
+			"computed":"el\/(c^2*le*rr)",
+			"comparison":"el\/(c^2*le*rr)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"area_assignment_sensitivity",
+			"computed":"(rr^2*sa)\/c^2",
+			"comparison":"(rr^2*sa)\/c^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"negative_collar_hierarchy",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"hierarchy_bound_gap",
+			"computed":"((ec0 + en0)*le*(1 + zet))\/(ec0 + ee0 + en0)",
+			"comparison":"((ec0 + en0)*le*(1 + zet))\/(ec0 + ee0 + en0)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"isolated_D_over_M",
+			"computed":"(2*c^2*drop*Pi*rho3)\/(aa + aa*zet)",
+			"comparison":"(2*c^2*drop*Pi*rho3)\/(aa*(1 + zet))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Coulomb_binding_no_radius_source",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"scalar_source_weight",
+			"computed":"Sqrt[1 - speed^2\/c^2]",
+			"comparison":"Sqrt[1 - speed^2\/c^2]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"scalar_kappa",
+			"computed":"-1",
+			"comparison":"-1",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"scalar_composition_independence",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_coupled_characteristic",
+			"computed":"lambda*(lambda - (cc*(ib*k^2 + rhob))\/(ib*rhob))",
+			"comparison":"lambda*(-(cc\/ib) + lambda - (cc*k^2)\/rhob)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_total_characteristic",
+			"computed":"(cc\/ib - lambda)^9*lambda^3*(lambda - (cc*(ib*k^2 + rhob))\/(ib*rhob))^3",
+			"comparison":"-(lambda^3*(-(cc\/ib) + lambda)^9*(-(cc\/ib) + lambda - (cc*k^2)\/rhob)^3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"internal_helicity_characteristic",
+			"computed":"lambda^3*(-4 + lambda^2)*(-1 + lambda^2)^2",
+			"comparison":"(-2 + lambda)*(-1 + lambda)^2*lambda^3*(1 + lambda)^2*(2 + lambda)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"vector_helicity_characteristic",
+			"computed":"lambda*(-1 + lambda^2)",
+			"comparison":"(-1 + lambda)*lambda*(1 + lambda)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_coordinate_count",
+			"computed":"15",
+			"comparison":"15",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"guide_slab_ODE",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"guide_bulk_ODE",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"guide_interface_continuity",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"guide_traction_condition",
+			"computed":"-(betaguide*mb*Cos[(hguide*pguide)\/2]) + cc*pguide*Sin[(hguide*pguide)\/2]",
+			"comparison":"Cos[(hguide*pguide)\/2]*(-(betaguide*mb) + cc*pguide*Tan[(hguide*pguide)\/2])",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"uniform_field_current_identity_0",
+			"computed":"-((q1*Derivative[1][x11][t] + q2*Derivative[1][x21][t])\/(ep*volume))",
+			"comparison":"(-(q1*Derivative[1][x11][t]) - q2*Derivative[1][x21][t])\/(ep*volume)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"uniform_field_current_identity_1",
+			"computed":"-((q1*Derivative[1][x12][t] + q2*Derivative[1][x22][t])\/(ep*volume))",
+			"comparison":"(-(q1*Derivative[1][x12][t]) - q2*Derivative[1][x22][t])\/(ep*volume)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"uniform_field_current_identity_2",
+			"computed":"-((q1*Derivative[1][x13][t] + q2*Derivative[1][x23][t])\/(ep*volume))",
+			"comparison":"(-(q1*Derivative[1][x13][t]) - q2*Derivative[1][x23][t])\/(ep*volume)",
+			"residual":"0",
+			"identity_holds":true
+		}
+	],
+	"all_algebraic_identities_hold":true
+}

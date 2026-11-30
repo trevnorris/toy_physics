@@ -1,0 +1,16 @@
+{
+  "sharp_runs": {
+    "sharp_uniform": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+    "sharp_thin": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+    "sharp_thick": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+    "sharp_uniform_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+    "sharp_thin_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json"
+  },
+  "graded_runs": {
+    "uniform": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+    "thin": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+    "thick": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+    "thin_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json"
+  },
+  "figure_output": "software/stage1_solver/reports/figures/charge_light_stage2_guided.png"
+}

@@ -1,0 +1,54 @@
+{
+  "base_commit": "a1dc79f9",
+  "name": "e4_dt",
+  "N": 95,
+  "L": 64,
+  "epsilon": 1,
+  "mu": 1,
+  "c_s": 1,
+  "c_w": 1,
+  "c": 1,
+  "charges": [
+    1,
+    -1
+  ],
+  "body_masses": [
+    0.03,
+    0.06
+  ],
+  "sigmas": [
+    1.5,
+    2
+  ],
+  "positions": [
+    [
+      -10,
+      0,
+      0
+    ],
+    [
+      10,
+      0,
+      0
+    ]
+  ],
+  "velocities": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "start": "static",
+  "time_end": 30,
+  "dt": 0.025,
+  "observe_every": 40,
+  "energy_relative_stop": 1e-06,
+  "momentum_relative_stop": 1e-07,
+  "gauss_relative_stop": 1e-06
+}

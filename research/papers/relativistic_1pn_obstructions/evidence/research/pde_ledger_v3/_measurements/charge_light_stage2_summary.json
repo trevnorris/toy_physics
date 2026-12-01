@@ -1,0 +1,1104 @@
+{
+  "config": {
+    "base_commit": "a1dc79f9",
+    "runs": {
+      "monopole": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "monopole_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "em_e1": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "em_e2": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "em_e3_parallel": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "em_e3_antiparallel": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "em_e3_turnon": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "em_e4_grid": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "em_e4_dt": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "guided_uniform": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "guided_thin": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "guided_thick": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "guided_uniform_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "guided_thin_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json"
+    },
+    "figure_directory": "software/stage1_solver/reports/figures"
+  },
+  "source_sha256": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+  "inputs_sha256": {
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530"
+  },
+  "rows": [
+    {
+      "test": "lattice_summary",
+      "name": "monopole",
+      "protocol": "M1_symmetric",
+      "actual_dt": 0.0399982993253744,
+      "post_E_zero": 2.7976124912972678e-36,
+      "post_E_transverse": 4.217590461329399e-10,
+      "post_E_gapped": 1.9707193868680266e-16,
+      "post_E_corner_zero": 5.161964601944213e-40,
+      "post_E_longitudinal_zero": 2.797096262852654e-36,
+      "post_E_harmonic_zero": 3.198441930171867e-44,
+      "drift_quadratic_coefficient": -9.096781272057439e-36,
+      "twice_Ezero": 5.5952249825945356e-36,
+      "max_energy_work_error": 6.07255173166885e-13,
+      "max_Gauss": 2.371692252312041e-19,
+      "max_continuity": 0.0,
+      "max_Ampere": 0.0,
+      "delta_static": 3.078919906697736e-08,
+      "final_work": 3.121096059869137e-08,
+      "post_transverse_over_zero": 1.5075677830469223e+26,
+      "scope": "ratio denominator is roundoff-level zero energy, not a resolved leakage measurement"
+    },
+    {
+      "test": "lattice_summary",
+      "name": "monopole",
+      "protocol": "M2_single_spring",
+      "actual_dt": 0.0399982993253744,
+      "post_E_zero": 2.7981923960830916e-36,
+      "post_E_transverse": 4.2285177097730425e-10,
+      "post_E_gapped": 3.1477008862016904e-14,
+      "post_E_corner_zero": 8.01329973905461e-40,
+      "post_E_longitudinal_zero": 2.7973910056611172e-36,
+      "post_E_harmonic_zero": 6.044806818078384e-44,
+      "drift_quadratic_coefficient": -9.101839982078235e-36,
+      "twice_Ezero": 5.596384792166183e-36,
+      "max_energy_work_error": 6.073156434048548e-13,
+      "max_Gauss": 2.710505431213761e-19,
+      "max_continuity": 0.0,
+      "max_Ampere": 0.0,
+      "delta_static": 3.078919906697752e-08,
+      "final_work": 3.121208466947587e-08,
+      "post_transverse_over_zero": 1.5111604604787432e+26,
+      "scope": "ratio denominator is roundoff-level zero energy, not a resolved leakage measurement"
+    },
+    {
+      "test": "lattice_summary",
+      "name": "monopole",
+      "protocol": "M3_gaussian",
+      "actual_dt": 0.0399982993253744,
+      "post_E_zero": 8.7377738773687e-36,
+      "post_E_transverse": 1.0516874460071447e-09,
+      "post_E_gapped": 7.548993453961995e-20,
+      "post_E_corner_zero": 4.271511995201522e-40,
+      "post_E_longitudinal_zero": 8.737346171352096e-36,
+      "post_E_harmonic_zero": 5.548170814532603e-43,
+      "drift_quadratic_coefficient": -3.2549865277837976e-35,
+      "twice_Ezero": 1.74755477547374e-35,
+      "max_energy_work_error": 6.6290190251744566e-15,
+      "max_Gauss": 6.776263578034403e-21,
+      "max_continuity": 2.9778502051908996e-22,
+      "max_Ampere": 0.0,
+      "delta_static": 1.2207031249681336e-10,
+      "final_work": 1.1737612572091773e-09,
+      "post_transverse_over_zero": 1.2036102796515154e+26,
+      "scope": "ratio denominator is roundoff-level zero energy, not a resolved leakage measurement"
+    },
+    {
+      "test": "lattice_summary",
+      "name": "monopole_refine",
+      "protocol": "M1_symmetric",
+      "actual_dt": 0.0199991496626872,
+      "post_E_zero": 2.802320482041115e-36,
+      "post_E_transverse": 4.217660976021675e-10,
+      "post_E_gapped": 1.9831153295763853e-16,
+      "post_E_corner_zero": 1.3681797591006538e-39,
+      "post_E_longitudinal_zero": 2.8009522878489173e-36,
+      "post_E_harmonic_zero": 1.443309667186299e-44,
+      "drift_quadratic_coefficient": -9.134920971872676e-36,
+      "twice_Ezero": 5.60464096408223e-36,
+      "max_energy_work_error": 1.5181636093644323e-13,
+      "max_Gauss": 2.168404344971009e-19,
+      "max_continuity": 0.0,
+      "max_Ampere": 0.0,
+      "delta_static": 3.078919906697736e-08,
+      "final_work": 3.121096593524156e-08,
+      "post_transverse_over_zero": 1.5050601824633826e+26,
+      "scope": "ratio denominator is roundoff-level zero energy, not a resolved leakage measurement"
+    },
+    {
+      "test": "em_summary",
+      "name": "em_e1",
+      "time_end": 30.0,
+      "max_absolute_energy_error": 1.124100812432971e-14,
+      "max_relative_energy_error": 5.128501817397696e-13,
+      "max_momentum_norm_error": 2.620494967459897e-14,
+      "max_relative_Gauss": 8.78397776182714e-13,
+      "max_magnetic_Gauss": 1.885272069972074e-18,
+      "max_longitudinal_W_kinetic": 3.758813188000196e-36,
+      "initial_acceleration": [
+        [
+          0.00552622508513787,
+          -4.517509052022936e-18,
+          1.807003620809174e-18
+        ],
+        [
+          -0.002763112542568935,
+          4.517509052022935e-19,
+          -1.807003620809174e-18
+        ]
+      ],
+      "initial_over_open_dressed": [
+        1.6651374893524684,
+        1.249426558507176
+      ],
+      "pre_window": [
+        8,
+        14
+      ],
+      "pre_frozen_ratio_mean": [
+        1.005970097820576,
+        0.9984373716383058
+      ],
+      "pre_frozen_ratio_min": [
+        1.0004245200960027,
+        0.9915495599415524
+      ],
+      "pre_frozen_ratio_max": [
+        1.0180008833363567,
+        1.0014379421737378
+      ],
+      "pre_apparent_mass_over_4thirds_mean": [
+        0.9852743546705656,
+        1.0080176669277454
+      ],
+      "post_instantaneous_ratio_mean": [
+        0.9523404985892996,
+        0.9164656943032438
+      ],
+      "post_instantaneous_ratio_min": [
+        0.951655961999913,
+        0.9141091907178777
+      ],
+      "post_instantaneous_ratio_max": [
+        0.9530256304789874,
+        0.9186792638253068
+      ],
+      "final_velocity": [
+        [
+          0.11358486709283491,
+          1.5518475157850443e-18,
+          -1.755103766605964e-17
+        ],
+        [
+          -0.07324855698844793,
+          -1.3097174010206232e-18,
+          1.2092750764630926e-18
+        ]
+      ],
+      "scope": "apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator"
+    },
+    {
+      "test": "em_summary",
+      "name": "em_e2",
+      "time_end": 30.0,
+      "max_absolute_energy_error": 1.1650402864660236e-14,
+      "max_relative_energy_error": 4.288965890142363e-13,
+      "max_momentum_norm_error": 0.0,
+      "max_relative_Gauss": 6.994342022273624e-13,
+      "max_magnetic_Gauss": 2.3972975660812845e-18,
+      "max_longitudinal_W_kinetic": 8.98338798281964e-36,
+      "initial_acceleration": [
+        [
+          -0.005526225085138411,
+          2.710505431213761e-18,
+          -1.807003620809174e-18
+        ],
+        [
+          0.005526225085138411,
+          -2.710505431213761e-18,
+          1.807003620809174e-18
+        ]
+      ],
+      "initial_over_open_dressed": [
+        1.6651374893524689,
+        1.6651374893524689
+      ],
+      "pre_window": [
+        8,
+        14
+      ],
+      "pre_frozen_ratio_mean": [
+        0.9950707854575407,
+        0.9950707854575407
+      ],
+      "pre_frozen_ratio_min": [
+        0.9882444632574423,
+        0.9882444632574423
+      ],
+      "pre_frozen_ratio_max": [
+        1.0105718075382601,
+        1.0105718075382601
+      ],
+      "pre_apparent_mass_over_4thirds_mean": [
+        1.0125690715539055,
+        1.0125690715539055
+      ],
+      "post_instantaneous_ratio_mean": [
+        1.0733959839996878,
+        1.0733959839996878
+      ],
+      "post_instantaneous_ratio_min": [
+        1.071298919811322,
+        1.071298919811322
+      ],
+      "post_instantaneous_ratio_max": [
+        1.075860061966649,
+        1.075860061966649
+      ],
+      "final_velocity": [
+        [
+          -0.0935384888593913,
+          -7.193511211532192e-19,
+          9.682920442266288e-18
+        ],
+        [
+          0.0935384888593913,
+          7.193511211532192e-19,
+          -9.682920442266288e-18
+        ]
+      ],
+      "scope": "apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator"
+    },
+    {
+      "test": "em_summary",
+      "name": "em_e3_parallel",
+      "time_end": 30.0,
+      "max_absolute_energy_error": 7.28583859910259e-17,
+      "max_relative_energy_error": 2.702987412120858e-15,
+      "max_momentum_norm_error": 7.771561222592367e-16,
+      "max_relative_Gauss": 1.3370162828847171e-14,
+      "max_magnetic_Gauss": 2.5183179727380965e-18,
+      "max_longitudinal_W_kinetic": 1.0240308628146428e-35,
+      "initial_acceleration": [
+        [
+          0.00033112760170333133,
+          -5.421010862427522e-20,
+          -1.094366567852556e-19
+        ],
+        [
+          -0.00033112760170333133,
+          5.421010862427522e-20,
+          1.094366567852556e-19
+        ]
+      ],
+      "initial_over_open_dressed": [
+        1.0385097702242265,
+        1.0385097702242265
+      ],
+      "pre_window": [
+        8,
+        14
+      ],
+      "pre_frozen_ratio_mean": [
+        0.9998215022247333,
+        0.999821502224733
+      ],
+      "pre_frozen_ratio_min": [
+        0.99915657577693,
+        0.9991565757769301
+      ],
+      "pre_frozen_ratio_max": [
+        1.0005345867659134,
+        1.0005345867659143
+      ],
+      "pre_apparent_mass_over_4thirds_mean": [
+        1.0045972895432445,
+        1.0045972895432451
+      ],
+      "post_instantaneous_ratio_mean": [
+        0.9886679470249753,
+        0.9886679470249753
+      ],
+      "post_instantaneous_ratio_min": [
+        0.9882159326935098,
+        0.9882159326935088
+      ],
+      "post_instantaneous_ratio_max": [
+        0.9890971100267267,
+        0.9890971100267274
+      ],
+      "final_velocity": [
+        [
+          0.009660478403026774,
+          0.05000236474117894,
+          -9.252762064740314e-19
+        ],
+        [
+          -0.009660478403026774,
+          0.05000236474117893,
+          1.0878952536719985e-18
+        ]
+      ],
+      "scope": "apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator"
+    },
+    {
+      "test": "em_summary",
+      "name": "em_e3_antiparallel",
+      "time_end": 30.0,
+      "max_absolute_energy_error": 3.8163916471489756e-17,
+      "max_relative_energy_error": 1.4159119933381693e-15,
+      "max_momentum_norm_error": 0.0,
+      "max_relative_Gauss": 1.6279892385581322e-14,
+      "max_magnetic_Gauss": 2.446881381535142e-18,
+      "max_longitudinal_W_kinetic": 8.348697403246266e-36,
+      "initial_acceleration": [
+        [
+          0.00033278738918054106,
+          -5.421010862427522e-20,
+          -1.0740377771184528e-19
+        ],
+        [
+          -0.00033278738918054106,
+          5.421010862427522e-20,
+          1.0740377771184528e-19
+        ]
+      ],
+      "initial_over_open_dressed": [
+        1.0437153329822428,
+        1.0437153329822428
+      ],
+      "pre_window": [
+        8,
+        14
+      ],
+      "pre_frozen_ratio_mean": [
+        1.0025844145423635,
+        1.0025844145423635
+      ],
+      "pre_frozen_ratio_min": [
+        1.002030620610023,
+        1.002030620610023
+      ],
+      "pre_frozen_ratio_max": [
+        1.0030095157871208,
+        1.0030095157871208
+      ],
+      "pre_apparent_mass_over_4thirds_mean": [
+        0.9869474273254031,
+        0.9869474273254031
+      ],
+      "post_instantaneous_ratio_mean": [
+        1.0021349510224185,
+        1.0021349510224185
+      ],
+      "post_instantaneous_ratio_min": [
+        1.001077236267962,
+        1.001077236267962
+      ],
+      "post_instantaneous_ratio_max": [
+        1.0032404443673923,
+        1.0032404443673923
+      ],
+      "final_velocity": [
+        [
+          0.009583500772218435,
+          0.04885849114462674,
+          1.1195721015100121e-18
+        ],
+        [
+          -0.009583500772218435,
+          -0.04885849114462674,
+          -1.1195721015100121e-18
+        ]
+      ],
+      "scope": "apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator"
+    },
+    {
+      "test": "em_summary",
+      "name": "em_e3_turnon",
+      "time_end": 30.0,
+      "max_absolute_energy_error": 1.0875675360288994e-12,
+      "max_relative_energy_error": 4.0414851395992725e-11,
+      "max_momentum_norm_error": 3.1953606427867716e-14,
+      "max_relative_Gauss": 3.9544257106949203e-14,
+      "max_magnetic_Gauss": 2.8832382450075366e-18,
+      "max_longitudinal_W_kinetic": 1.2225671762350348e-35,
+      "initial_acceleration": [
+        [
+          0.00033157350510830457,
+          -1.6263032587282567e-19,
+          1.0842021724855044e-19
+        ],
+        [
+          -0.00033157350510830457,
+          1.6263032587282567e-19,
+          -1.0842021724855044e-19
+        ]
+      ],
+      "initial_over_open_dressed": [
+        1.039908249361148,
+        1.039908249361148
+      ],
+      "pre_window": [
+        8,
+        14
+      ],
+      "pre_frozen_ratio_mean": [
+        0.9997965793141584,
+        0.999796579314158
+      ],
+      "pre_frozen_ratio_min": [
+        0.9996887172723071,
+        0.9996887172723056
+      ],
+      "pre_frozen_ratio_max": [
+        0.999843006460952,
+        0.9998430064609527
+      ],
+      "pre_apparent_mass_over_4thirds_mean": [
+        1.0050089454042348,
+        1.0050089454042346
+      ],
+      "post_instantaneous_ratio_mean": [
+        0.9889576234204746,
+        0.9889576234204743
+      ],
+      "post_instantaneous_ratio_min": [
+        0.9885502982009211,
+        0.9885502982009216
+      ],
+      "post_instantaneous_ratio_max": [
+        0.9894100673347627,
+        0.9894100673347629
+      ],
+      "final_velocity": [
+        [
+          0.00966102647834584,
+          0.04824229565929545,
+          -6.326896917654067e-19
+        ],
+        [
+          -0.00966102647834584,
+          0.048242295659295456,
+          9.419776575106726e-19
+        ]
+      ],
+      "scope": "apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator"
+    },
+    {
+      "test": "em_summary",
+      "name": "em_e4_grid",
+      "time_end": 30.0,
+      "max_absolute_energy_error": 1.1244477571281664e-14,
+      "max_relative_energy_error": 5.130084688328991e-13,
+      "max_momentum_norm_error": 2.62183948209876e-14,
+      "max_relative_Gauss": 8.775992687594201e-13,
+      "max_magnetic_Gauss": 1.9838699613333583e-18,
+      "max_longitudinal_W_kinetic": 4.017796293118423e-36,
+      "initial_acceleration": [
+        [
+          0.005526225085137873,
+          -9.03501810404587e-19,
+          -8.131516293641283e-18
+        ],
+        [
+          -0.002763112542568937,
+          1.5811281682080274e-18,
+          4.065758146820642e-18
+        ]
+      ],
+      "initial_over_open_dressed": [
+        1.6651374893524686,
+        1.249426558507176
+      ],
+      "pre_window": [
+        8,
+        14
+      ],
+      "pre_frozen_ratio_mean": [
+        1.0059700978205754,
+        0.9984373716383056
+      ],
+      "pre_frozen_ratio_min": [
+        1.0004245200960031,
+        0.9915495599415522
+      ],
+      "pre_frozen_ratio_max": [
+        1.018000883336356,
+        1.0014379421737385
+      ],
+      "pre_apparent_mass_over_4thirds_mean": [
+        0.9852743546705657,
+        1.0080176669277456
+      ],
+      "post_instantaneous_ratio_mean": [
+        0.9523404985892795,
+        0.9164656943032444
+      ],
+      "post_instantaneous_ratio_min": [
+        0.9516559619998863,
+        0.9141091907178787
+      ],
+      "post_instantaneous_ratio_max": [
+        0.9530256304789534,
+        0.9186792638253063
+      ],
+      "final_velocity": [
+        [
+          0.11358486709283457,
+          -1.4331625142303725e-17,
+          -1.954574423872156e-16
+        ],
+        [
+          -0.07324855698844791,
+          1.7704220805060286e-18,
+          -1.3410776705491306e-17
+        ]
+      ],
+      "scope": "apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator"
+    },
+    {
+      "test": "em_summary",
+      "name": "em_e4_dt",
+      "time_end": 30.0,
+      "max_absolute_energy_error": 4.718447854656915e-16,
+      "max_relative_energy_error": 2.1527044665619958e-14,
+      "max_momentum_norm_error": 6.9258836498588065e-16,
+      "max_relative_Gauss": 6.785748223119934e-14,
+      "max_magnetic_Gauss": 2.951803126083503e-18,
+      "max_longitudinal_W_kinetic": 1.2591625127250662e-35,
+      "initial_acceleration": [
+        [
+          0.00552622508513787,
+          -4.517509052022936e-18,
+          1.807003620809174e-18
+        ],
+        [
+          -0.002763112542568935,
+          4.517509052022935e-19,
+          -1.807003620809174e-18
+        ]
+      ],
+      "initial_over_open_dressed": [
+        1.6651374893524684,
+        1.249426558507176
+      ],
+      "pre_window": [
+        8,
+        14
+      ],
+      "pre_frozen_ratio_mean": [
+        1.0059700972650794,
+        0.9984373714817897
+      ],
+      "pre_frozen_ratio_min": [
+        1.0004245212825427,
+        0.99154955997872
+      ],
+      "pre_frozen_ratio_max": [
+        1.0180008761942672,
+        1.0014379421765713
+      ],
+      "pre_apparent_mass_over_4thirds_mean": [
+        0.9852743559782968,
+        1.0080176677665549
+      ],
+      "post_instantaneous_ratio_mean": [
+        0.952340498690012,
+        0.9164656942897788
+      ],
+      "post_instantaneous_ratio_min": [
+        0.9516559621326057,
+        0.9141091907292987
+      ],
+      "post_instantaneous_ratio_max": [
+        0.953025630491591,
+        0.918679263710484
+      ],
+      "final_velocity": [
+        [
+          0.11358486709541606,
+          2.2194908785077818e-18,
+          -6.71260258913498e-18
+        ],
+        [
+          -0.07324855698854998,
+          -2.0983359151450316e-18,
+          1.0882707416450918e-18
+        ]
+      ],
+      "scope": "apparent partner-force/acceleration includes radiation, finite-box and evolving-field effects; it is not an independent mass fit or an exact causal comparator"
+    },
+    {
+      "test": "guided_summary",
+      "name": "guided_uniform",
+      "max_relative_energy_error": 2.289578739217694e-12,
+      "centroid_fit_speed": 0.46919751786643116,
+      "discrete_center_group_speed": 0.4698489638423754,
+      "continuum_center_group_speed": 0.4825467979472303,
+      "centroid_fit_over_continuum": 0.9723357814463024,
+      "centroid_fit_over_discrete": 0.9986134991751034,
+      "final_centroid": 116676.4012260444,
+      "final_bulk_energy_fraction": 0.26670416716269707,
+      "initial_bulk_energy_fraction": 0.26670416716260337,
+      "final_energy_right": 0.9999999999999982,
+      "final_energy_left": 9.66071040222296e-16,
+      "final_energy_middle": 8.102857991779544e-16,
+      "final_transmitted_flux_over_E0": 1.0005539011559417,
+      "final_reference_net_flux_over_E0": 1.0005539200725884,
+      "conditional_flux_arrival": 530906.4049391568,
+      "half_input_flux_time": 530633.6840057621,
+      "net_far_bulk_flux_over_E0": [
+        -3.1462840521144516e-19,
+        3.584567968204261e-19
+      ],
+      "maximum_far_bulk_energy_fraction": 3.5214253036967686e-08,
+      "maximum_absolute_internal_bulk_power": 2.8713838264913003e-22,
+      "alpha_phase": 0.26617020537064945,
+      "alpha_group": 0.26769247782643857,
+      "geometric_optics_delay_prediction": 0.0,
+      "scope": "finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work"
+    },
+    {
+      "test": "guided_summary",
+      "name": "guided_thin",
+      "max_relative_energy_error": 2.264605703224393e-12,
+      "centroid_fit_speed": 0.4640496059043173,
+      "discrete_center_group_speed": 0.4698489638423754,
+      "continuum_center_group_speed": 0.4825467979472303,
+      "centroid_fit_over_continuum": 0.9616675685724149,
+      "centroid_fit_over_discrete": 0.9876569740824125,
+      "final_centroid": 114509.99609573974,
+      "final_bulk_energy_fraction": 0.26671907654723864,
+      "initial_bulk_energy_fraction": 0.26670425313178914,
+      "final_energy_right": 0.9999999998752251,
+      "final_energy_left": 1.247691259957132e-10,
+      "final_energy_middle": 5.731117439180309e-15,
+      "final_transmitted_flux_over_E0": 1.0005535390087448,
+      "final_reference_net_flux_over_E0": 1.000553919819989,
+      "conditional_flux_arrival": 535518.6163924523,
+      "half_input_flux_time": 534982.9417999631,
+      "net_far_bulk_flux_over_E0": [
+        -4.144662528109782e-14,
+        -4.8978434502733e-14
+      ],
+      "maximum_far_bulk_energy_fraction": 3.521485077922238e-08,
+      "maximum_absolute_internal_bulk_power": 3.371987162499016e-17,
+      "alpha_phase": 0.26617020537064945,
+      "alpha_group": 0.26769247782643857,
+      "geometric_optics_delay_prediction": 2230.1754412579844,
+      "scope": "finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work"
+    },
+    {
+      "test": "guided_summary",
+      "name": "guided_thick",
+      "max_relative_energy_error": 1.0796347077239585e-12,
+      "centroid_fit_speed": 0.4681871856803221,
+      "discrete_center_group_speed": 0.4698489638423754,
+      "continuum_center_group_speed": 0.4825467979472303,
+      "centroid_fit_over_continuum": 0.970242031802937,
+      "centroid_fit_over_discrete": 0.9964631652085311,
+      "final_centroid": 126121.25133592819,
+      "final_bulk_energy_fraction": 0.3073504961791652,
+      "initial_bulk_energy_fraction": 0.2666987246268061,
+      "final_energy_right": 0.9124932390037539,
+      "final_energy_left": 0.08750676094615892,
+      "final_energy_middle": 5.008718440002724e-11,
+      "final_transmitted_flux_over_E0": 0.0974928761790487,
+      "final_reference_net_flux_over_E0": 0.0975018971809198,
+      "conditional_flux_arrival": 537095.5420206485,
+      "half_input_flux_time": null,
+      "net_far_bulk_flux_over_E0": [
+        -1.7530133912873306e-09,
+        -2.1397263101152154e-09
+      ],
+      "maximum_far_bulk_energy_fraction": 3.53063553857169e-08,
+      "maximum_absolute_internal_bulk_power": 2.039829782847749e-14,
+      "alpha_phase": 0.26617020537064945,
+      "alpha_group": 0.26769247782643857,
+      "geometric_optics_delay_prediction": -2096.80155795614,
+      "scope": "finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work"
+    },
+    {
+      "test": "guided_summary",
+      "name": "guided_uniform_refine",
+      "max_relative_energy_error": 2.634609225348671e-12,
+      "centroid_fit_speed": 0.4791565770650546,
+      "discrete_center_group_speed": 0.47936146099289584,
+      "continuum_center_group_speed": 0.4825467979472303,
+      "centroid_fit_over_continuum": 0.9929743169023236,
+      "centroid_fit_over_discrete": 0.9995725899044599,
+      "final_centroid": 122493.08538793589,
+      "final_bulk_energy_fraction": 0.26663071631271207,
+      "initial_bulk_energy_fraction": 0.2666307163121511,
+      "final_energy_right": 0.9999999999999992,
+      "final_energy_left": 1.0135747542396349e-15,
+      "final_energy_middle": -2.364186370020253e-16,
+      "final_transmitted_flux_over_E0": 1.000140495164621,
+      "final_reference_net_flux_over_E0": 1.000140495164393,
+      "conditional_flux_arrival": 519713.55666066677,
+      "half_input_flux_time": 520000.00333716586,
+      "net_far_bulk_flux_over_E0": [
+        -1.6537978111710147e-19,
+        1.124808856575213e-18
+      ],
+      "maximum_far_bulk_energy_fraction": 3.3536598391675045e-08,
+      "maximum_absolute_internal_bulk_power": 1.8217645557165827e-22,
+      "alpha_phase": 0.26617020537064945,
+      "alpha_group": 0.26769247782643857,
+      "geometric_optics_delay_prediction": 0.0,
+      "scope": "finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work"
+    },
+    {
+      "test": "guided_summary",
+      "name": "guided_thin_refine",
+      "max_relative_energy_error": 3.824665167881665e-12,
+      "centroid_fit_speed": 0.4252636295171651,
+      "discrete_center_group_speed": 0.47936146099289584,
+      "continuum_center_group_speed": 0.4825467979472303,
+      "centroid_fit_over_continuum": 0.8812899211563529,
+      "centroid_fit_over_discrete": 0.8871460559977464,
+      "final_centroid": 90528.98946164858,
+      "final_bulk_energy_fraction": 0.3087296044025856,
+      "initial_bulk_energy_fraction": 0.2666308016899915,
+      "final_energy_right": 0.8049740619523802,
+      "final_energy_left": 0.03471317452380049,
+      "final_energy_middle": 0.16031276352381932,
+      "final_transmitted_flux_over_E0": 0.7498738884590953,
+      "final_reference_net_flux_over_E0": 0.9867507678405377,
+      "conditional_flux_arrival": 523917.17433223705,
+      "half_input_flux_time": 527598.695304472,
+      "net_far_bulk_flux_over_E0": [
+        -1.9624638192101773e-09,
+        -2.144270752968349e-09
+      ],
+      "maximum_far_bulk_energy_fraction": 3.3537830655040473e-08,
+      "maximum_absolute_internal_bulk_power": 1.4262382451391699e-15,
+      "alpha_phase": 0.26617020537064945,
+      "alpha_group": 0.26769247782643857,
+      "geometric_optics_delay_prediction": 2230.1754412579844,
+      "scope": "finite observation window; final spatial partitions are not asymptotic scattering coefficients; cumulative flux uses full-time-step trapezoidal quadrature, not exact midpoint work"
+    },
+    {
+      "test": "em_refinement",
+      "name": "em_e4_grid",
+      "max_position_difference": 3.552713678800501e-15,
+      "max_acceleration_difference": 1.465841337200402e-16,
+      "max_acceleration_difference_over_primary_peak": 2.6525183368708763e-14
+    },
+    {
+      "test": "em_refinement",
+      "name": "em_e4_dt",
+      "max_position_difference": 6.220091108843917e-11,
+      "max_acceleration_difference": 6.508736952182126e-11,
+      "max_acceleration_difference_over_primary_peak": 1.177790779765125e-08
+    },
+    {
+      "test": "magnetic_comparison",
+      "t": 0,
+      "parallel_partner_magnetic_x": [
+        -4.1494686930242074e-07,
+        4.1494686930242074e-07
+      ],
+      "antiparallel_partner_magnetic_x": [
+        4.1494686930242074e-07,
+        -4.1494686930242074e-07
+      ],
+      "magnetic_difference": [
+        -8.298937386048415e-07,
+        8.298937386048415e-07
+      ],
+      "instantaneous_Darwin_difference": [
+        -8.289337627707619e-07,
+        8.289337627707619e-07
+      ],
+      "difference_ratio": [
+        1.0011580850933985,
+        1.0011580850933985
+      ],
+      "electric_difference": [
+        0.0,
+        0.0
+      ],
+      "turnon_partner_magnetic_x": [
+        0.0,
+        -0.0
+      ],
+      "turnon_over_instantaneous_Darwin": [
+        -0.0,
+        -0.0
+      ],
+      "scope": "t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields"
+    },
+    {
+      "test": "magnetic_comparison",
+      "t": 5,
+      "parallel_partner_magnetic_x": [
+        -4.1517661845257574e-07,
+        4.151766184525764e-07
+      ],
+      "antiparallel_partner_magnetic_x": [
+        4.14461639223119e-07,
+        -4.14461639223119e-07
+      ],
+      "magnetic_difference": [
+        -8.296382576756947e-07,
+        8.296382576756954e-07
+      ],
+      "instantaneous_Darwin_difference": [
+        -8.292485592803104e-07,
+        8.292485592803106e-07
+      ],
+      "difference_ratio": [
+        1.0004699416007699,
+        1.0004699416007705
+      ],
+      "electric_difference": [
+        1.7808093206314536e-07,
+        -1.7808093206319957e-07
+      ],
+      "turnon_partner_magnetic_x": [
+        -2.5611713574155763e-17,
+        2.561163200260365e-17
+      ],
+      "turnon_over_instantaneous_Darwin": [
+        6.655668911600144e-11,
+        6.655647713750897e-11
+      ],
+      "scope": "t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields"
+    },
+    {
+      "test": "magnetic_comparison",
+      "t": 10,
+      "parallel_partner_magnetic_x": [
+        -4.158572372859434e-07,
+        4.158572372859436e-07
+      ],
+      "antiparallel_partner_magnetic_x": [
+        4.130112038513209e-07,
+        -4.130112038513209e-07
+      ],
+      "magnetic_difference": [
+        -8.288684411372642e-07,
+        8.288684411372644e-07
+      ],
+      "instantaneous_Darwin_difference": [
+        -8.301644721540754e-07,
+        8.301644721540753e-07
+      ],
+      "difference_ratio": [
+        0.9984388262081991,
+        0.9984388262081995
+      ],
+      "electric_difference": [
+        7.121881121843743e-07,
+        -7.121881121845098e-07
+      ],
+      "turnon_partner_magnetic_x": [
+        -2.8073508868784778e-11,
+        2.8073508868703417e-11
+      ],
+      "turnon_over_instantaneous_Darwin": [
+        7.309179387633102e-05,
+        7.309179387611922e-05
+      ],
+      "scope": "t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields"
+    },
+    {
+      "test": "magnetic_comparison",
+      "t": 15,
+      "parallel_partner_magnetic_x": [
+        -4.170001788251238e-07,
+        4.170001788251238e-07
+      ],
+      "antiparallel_partner_magnetic_x": [
+        4.1066278096329825e-07,
+        -4.1066278096329825e-07
+      ],
+      "magnetic_difference": [
+        -8.27662959788422e-07,
+        8.27662959788422e-07
+      ],
+      "instantaneous_Darwin_difference": [
+        -8.316836089988929e-07,
+        8.316836089988928e-07
+      ],
+      "difference_ratio": [
+        0.99516565053469,
+        0.9951656505346901
+      ],
+      "electric_difference": [
+        1.6019064127074782e-06,
+        -1.6019064127073697e-06
+      ],
+      "turnon_partner_magnetic_x": [
+        -1.1883737563630291e-07,
+        1.1883737563630283e-07
+      ],
+      "turnon_over_instantaneous_Darwin": [
+        0.3084672357059358,
+        0.30846723570593604
+      ],
+      "scope": "t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields"
+    },
+    {
+      "test": "magnetic_comparison",
+      "t": 20,
+      "parallel_partner_magnetic_x": [
+        -4.190396006396098e-07,
+        4.190396006396095e-07
+      ],
+      "antiparallel_partner_magnetic_x": [
+        4.107940312345276e-07,
+        -4.107940312345276e-07
+      ],
+      "magnetic_difference": [
+        -8.298336318741374e-07,
+        8.298336318741372e-07
+      ],
+      "instantaneous_Darwin_difference": [
+        -8.338147923037375e-07,
+        8.338147923037378e-07
+      ],
+      "difference_ratio": [
+        0.9952253660329045,
+        0.9952253660329039
+      ],
+      "electric_difference": [
+        2.852648439932384e-06,
+        -2.8526484399323297e-06
+      ],
+      "turnon_partner_magnetic_x": [
+        -2.0107708278604394e-06,
+        2.0107708278604385e-06
+      ],
+      "turnon_over_instantaneous_Darwin": [
+        5.152924207864874,
+        5.152924207864876
+      ],
+      "scope": "t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields"
+    },
+    {
+      "test": "magnetic_comparison",
+      "t": 25,
+      "parallel_partner_magnetic_x": [
+        -4.2259070586765803e-07,
+        4.225907058676576e-07
+      ],
+      "antiparallel_partner_magnetic_x": [
+        4.1173572297552647e-07,
+        -4.1173572297552647e-07
+      ],
+      "magnetic_difference": [
+        -8.343264288431845e-07,
+        8.343264288431841e-07
+      ],
+      "instantaneous_Darwin_difference": [
+        -8.365630797230093e-07,
+        8.365630797230093e-07
+      ],
+      "difference_ratio": [
+        0.9973263810774851,
+        0.9973263810774846
+      ],
+      "electric_difference": [
+        4.480519860898806e-06,
+        -4.4805198608988605e-06
+      ],
+      "turnon_partner_magnetic_x": [
+        -5.358728819049323e-07,
+        5.358728819049325e-07
+      ],
+      "turnon_over_instantaneous_Darwin": [
+        1.3512345963984658,
+        1.3512345963984667
+      ],
+      "scope": "t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields"
+    },
+    {
+      "test": "magnetic_comparison",
+      "t": 30,
+      "parallel_partner_magnetic_x": [
+        -4.274035188189077e-07,
+        4.274035188189085e-07
+      ],
+      "antiparallel_partner_magnetic_x": [
+        4.095290301197536e-07,
+        -4.095290301197536e-07
+      ],
+      "magnetic_difference": [
+        -8.369325489386613e-07,
+        8.369325489386621e-07
+      ],
+      "instantaneous_Darwin_difference": [
+        -8.399630131766183e-07,
+        8.399630131766186e-07
+      ],
+      "difference_ratio": [
+        0.9963921456178215,
+        0.9963921456178222
+      ],
+      "electric_difference": [
+        6.492519452005069e-06,
+        -6.492519452005015e-06
+      ],
+      "turnon_partner_magnetic_x": [
+        -4.6963724511380213e-07,
+        4.696372451138018e-07
+      ],
+      "turnon_over_instantaneous_Darwin": [
+        1.170583872543583,
+        1.1705838725435809
+      ],
+      "scope": "t=0 boosted comparison isolates magnetic sign reversal at common geometry; later freely moving configurations differ and have retarded acceleration fields"
+    },
+    {
+      "test": "guided_comparison",
+      "name": "guided_thin",
+      "reference": "guided_uniform",
+      "half_input_flux_delay": 4349.257794201025,
+      "conditional_mean_flux_delay": 4612.211453295429,
+      "centroid_lag_distance": 2166.405130304658,
+      "centroid_equivalent_delay": 4617.256161447512,
+      "geometric_optics_delay_prediction": 2230.1754412579844,
+      "half_input_delay_over_prediction": 1.9501863906041943,
+      "scope": "different distortions/reflections and an unfinished arrival invalidate a single pure delay interpretation"
+    },
+    {
+      "test": "guided_comparison",
+      "name": "guided_thick",
+      "reference": "guided_uniform",
+      "half_input_flux_delay": null,
+      "conditional_mean_flux_delay": 6189.1370814916445,
+      "centroid_lag_distance": -9444.850109883788,
+      "centroid_equivalent_delay": -20129.79555568003,
+      "geometric_optics_delay_prediction": -2096.80155795614,
+      "half_input_delay_over_prediction": null,
+      "scope": "different distortions/reflections and an unfinished arrival invalidate a single pure delay interpretation"
+    },
+    {
+      "test": "guided_comparison",
+      "name": "guided_thin_refine",
+      "reference": "guided_uniform_refine",
+      "half_input_flux_delay": 7598.691967306135,
+      "conditional_mean_flux_delay": 4203.617671570275,
+      "centroid_lag_distance": 31964.095926287308,
+      "centroid_equivalent_delay": 66709.0831186641,
+      "geometric_optics_delay_prediction": 2230.1754412579844,
+      "half_input_delay_over_prediction": 3.4072171304244607,
+      "scope": "different distortions/reflections and an unfinished arrival invalidate a single pure delay interpretation"
+    },
+    {
+      "test": "null_forcing_identity",
+      "identity": "z^T S^T offset=(S z)^T offset=0 for every z in ker S; symmetric sharing is unnecessary for an additive rest-angle offset",
+      "distinction": "time-dependent rank-one attachment changes stiffness/nullspace; this calculation changes spring rest offsets at fixed S"
+    },
+    {
+      "test": "completed",
+      "figures": [
+        "software/stage1_solver/reports/figures/charge_light_stage2_em.png",
+        "software/stage1_solver/reports/figures/charge_light_stage2_guided.png"
+      ]
+    }
+  ]
+}

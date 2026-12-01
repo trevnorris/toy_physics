@@ -1,0 +1,2657 @@
+{
+  "baseline": "e3c81cde406460a86b25678e42a64454a8d12e36",
+  "numbers": {
+    "orbit-S1": {
+      "key": "orbit-S1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "ratio"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "-0.1663544243665755",
+      "display_tex": "-0.166354"
+    },
+    "orbit-S2zero": {
+      "key": "orbit-S2zero",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        4,
+        "ratio"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "0.060195192766078646",
+      "display_tex": "0.060195"
+    },
+    "orbit-S2one": {
+      "key": "orbit-S2one",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        6,
+        "ratio"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "0.2884072290129528",
+      "display_tex": "0.288407"
+    },
+    "orbit-S2two": {
+      "key": "orbit-S2two",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        8,
+        "ratio"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "0.5182950122667102",
+      "display_tex": "0.518295"
+    },
+    "orbit-EH": {
+      "key": "orbit-EH",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        10,
+        "ratio"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "1.0120735112021422",
+      "display_tex": "1.012074"
+    },
+    "orbit-linear": {
+      "key": "orbit-linear",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        11,
+        "ratio"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "1.357092189898292",
+      "display_tex": "1.357092"
+    },
+    "S1-ratio_primary": {
+      "key": "S1-ratio_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "ratio_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "-0.1663544243665755",
+      "display_tex": "-0.166354"
+    },
+    "S1-ratio_weak": {
+      "key": "S1-ratio_weak",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "ratio_weak"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "-0.16658852260386978",
+      "display_tex": "-0.166589"
+    },
+    "S1-offset_weak_over_primary": {
+      "key": "S1-offset_weak_over_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "offset_weak_over_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "0.25026738137038296",
+      "display_tex": "0.250267"
+    },
+    "S1-a_primary": {
+      "key": "S1-a_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "a_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "400.0",
+      "display_tex": "400"
+    },
+    "S1-a_weak": {
+      "key": "S1-a_weak",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "a_weak"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "1600.0",
+      "display_tex": "1600"
+    },
+    "EH-ratio_primary": {
+      "key": "EH-ratio_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "ratio_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "1.0120735112021422",
+      "display_tex": "1.01207"
+    },
+    "EH-ratio_weak": {
+      "key": "EH-ratio_weak",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "ratio_weak"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "1.002975712714162",
+      "display_tex": "1.00298"
+    },
+    "EH-offset_weak_over_primary": {
+      "key": "EH-offset_weak_over_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "offset_weak_over_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "0.2464662238135091",
+      "display_tex": "0.246466"
+    },
+    "EH-a_primary": {
+      "key": "EH-a_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "a_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "400.0",
+      "display_tex": "400"
+    },
+    "EH-a_weak": {
+      "key": "EH-a_weak",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "a_weak"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "1600.0",
+      "display_tex": "1600"
+    },
+    "linear-ratio_primary": {
+      "key": "linear-ratio_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        2,
+        "ratio_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "1.357092189898292",
+      "display_tex": "1.35709"
+    },
+    "linear-ratio_weak": {
+      "key": "linear-ratio_weak",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        2,
+        "ratio_weak"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "1.3391477298045509",
+      "display_tex": "1.33915"
+    },
+    "linear-offset_weak_over_primary": {
+      "key": "linear-offset_weak_over_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        2,
+        "offset_weak_over_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "0.24472543345343986",
+      "display_tex": "0.244725"
+    },
+    "linear-a_primary": {
+      "key": "linear-a_primary",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        2,
+        "a_primary"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "400.0",
+      "display_tex": "400"
+    },
+    "linear-a_weak": {
+      "key": "linear-a_weak",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "pointer": [
+        "rows",
+        2,
+        "a_weak"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "full_literal": "1600.0",
+      "display_tex": "1600"
+    },
+    "S2-unequal": {
+      "key": "S2-unequal",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        6,
+        "ratio_eta016"
+      ],
+      "format": ".4f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "0.6266666666666667",
+      "display_tex": "0.6267"
+    },
+    "S2-kappa": {
+      "key": "S2-kappa",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        6,
+        "kappa"
+      ],
+      "format": ".1f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "2.5",
+      "display_tex": "2.5"
+    },
+    "ring-impulsive": {
+      "key": "ring-impulsive",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+      "pointer": [
+        "rows",
+        48,
+        "ring_energy"
+      ],
+      "format": ".3e",
+      "units": "solver energy",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "afa375a75b3a6ea5247eacf442ec13f65723b918e89f9fee1056e1807b1a83a4",
+      "full_literal": "4.959309031066526E-7",
+      "display_tex": "4.96\\times10^{-7}"
+    },
+    "ring-duration-impulsive": {
+      "key": "ring-duration-impulsive",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+      "pointer": [
+        "rows",
+        48,
+        "T_over_crossing"
+      ],
+      "format": ".3g",
+      "units": "crossing times",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "afa375a75b3a6ea5247eacf442ec13f65723b918e89f9fee1056e1807b1a83a4",
+      "full_literal": "0.5",
+      "display_tex": "0.5"
+    },
+    "ring-adiabatic": {
+      "key": "ring-adiabatic",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+      "pointer": [
+        "rows",
+        49,
+        "ring_energy"
+      ],
+      "format": ".3e",
+      "units": "solver energy",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "afa375a75b3a6ea5247eacf442ec13f65723b918e89f9fee1056e1807b1a83a4",
+      "full_literal": "1.774428264062909E-11",
+      "display_tex": "1.77\\times10^{-11}"
+    },
+    "ring-duration-adiabatic": {
+      "key": "ring-duration-adiabatic",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+      "pointer": [
+        "rows",
+        49,
+        "T_over_crossing"
+      ],
+      "format": ".3g",
+      "units": "crossing times",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "afa375a75b3a6ea5247eacf442ec13f65723b918e89f9fee1056e1807b1a83a4",
+      "full_literal": "20.0",
+      "display_tex": "20"
+    },
+    "alpha_H": {
+      "key": "alpha_H",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        8,
+        "alpha_H"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "0.2654091996458332",
+      "display_tex": "0.265409"
+    },
+    "beta1": {
+      "key": "beta1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        8,
+        "beta1"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "7.535533819735096",
+      "display_tex": "7.53553"
+    },
+    "beta2": {
+      "key": "beta2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        8,
+        "beta2"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "42.65514403636809",
+      "display_tex": "42.6551"
+    },
+    "p": {
+      "key": "p",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        8,
+        "p"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "1.9906132605262044",
+      "display_tex": "1.99061"
+    },
+    "c1": {
+      "key": "c1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        8,
+        "c1"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "3.7855338197350954",
+      "display_tex": "3.78553"
+    },
+    "linear-index": {
+      "key": "linear-index",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
+      "pointer": [
+        "rows",
+        5,
+        "numeric",
+        "linear_index_u2"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b694c75d45076c01dfbed1b3aa1181f9216a52138ab8b5ff29a8eb970fd7dd61",
+      "full_literal": "13.071067639470192",
+      "display_tex": "13.0711"
+    },
+    "unmatched_alpha_em_slope_per_Phi_over_c2": {
+      "key": "unmatched_alpha_em_slope_per_Phi_over_c2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        9,
+        "unmatched_alpha_em_slope_per_Phi_over_c2"
+      ],
+      "format": ".4g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "-2",
+      "display_tex": "-2"
+    },
+    "coscaled_alpha_em_slope": {
+      "key": "coscaled_alpha_em_slope",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        9,
+        "coscaled_alpha_em_slope"
+      ],
+      "format": ".4g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "0",
+      "display_tex": "0"
+    },
+    "annual_potential_interval": {
+      "key": "annual_potential_interval",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        9,
+        "annual_potential_interval"
+      ],
+      "format": ".4g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "3.3E-10",
+      "display_tex": "3.3\\times10^{-10}"
+    },
+    "unmatched_annual_alpha_drift": {
+      "key": "unmatched_annual_alpha_drift",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        9,
+        "unmatched_annual_alpha_drift"
+      ],
+      "format": ".4g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "-6.6E-10",
+      "display_tex": "-6.6\\times10^{-10}"
+    },
+    "clock-literature-mean": {
+      "key": "clock-literature-mean",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        9,
+        "literature_LPI_slope",
+        "mean"
+      ],
+      "format": ".2g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "1.4E-8",
+      "display_tex": "1.4\\times10^{-8}"
+    },
+    "clock-literature-sigma": {
+      "key": "clock-literature-sigma",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        9,
+        "literature_LPI_slope",
+        "sigma"
+      ],
+      "format": ".2g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "1.1E-8",
+      "display_tex": "1.1\\times10^{-8}"
+    },
+    "error-orbit_energy": {
+      "key": "error-orbit_energy",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        48,
+        "orbit_energy"
+      ],
+      "format": ".4e",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "2.574141375148776E-14",
+      "display_tex": "2.574\\times10^{-14}"
+    },
+    "error-orbit_angular": {
+      "key": "error-orbit_angular",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        48,
+        "orbit_angular"
+      ],
+      "format": ".4e",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "1.3451451308408944E-14",
+      "display_tex": "1.345\\times10^{-14}"
+    },
+    "error-ray_H": {
+      "key": "error-ray_H",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "pointer": [
+        "rows",
+        48,
+        "ray_H"
+      ],
+      "format": ".4e",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "full_literal": "5.551115123125783E-15",
+      "display_tex": "5.551\\times10^{-15}"
+    },
+    "wave-TT_work_over_quad": {
+      "key": "wave-TT_work_over_quad",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "TT_work_over_quad"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "0.9973983211839779",
+      "display_tex": "0.997398"
+    },
+    "wave-TT_detector_over_quad": {
+      "key": "wave-TT_detector_over_quad",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "TT_detector_over_quad"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "1.0179977625891432",
+      "display_tex": "1.01800"
+    },
+    "wave-T1_vector_power_over_TT": {
+      "key": "wave-T1_vector_power_over_TT",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "T1_vector_power_over_TT"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "1.1329528752818887",
+      "display_tex": "1.13295"
+    },
+    "wave-T1_scalar_power_over_TT": {
+      "key": "wave-T1_scalar_power_over_TT",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "T1_scalar_power_over_TT"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "0.5831850836732108",
+      "display_tex": "0.583185"
+    },
+    "wave-max_energy_work_error": {
+      "key": "wave-max_energy_work_error",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "max_energy_work_error"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "2.1046395888794648E-15",
+      "display_tex": "2.10464\\times10^{-15}"
+    },
+    "wave-radius_amplitude_exponent": {
+      "key": "wave-radius_amplitude_exponent",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "radius_amplitude_exponent"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "-1.0664824949944463",
+      "display_tex": "-1.06648"
+    },
+    "wave-primary_min_fit_cycles": {
+      "key": "wave-primary_min_fit_cycles",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "primary_min_fit_cycles"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "1.5915494309189535",
+      "display_tex": "1.59155"
+    },
+    "wave-ordinary_quadrupole_formula": {
+      "key": "wave-ordinary_quadrupole_formula",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "rows",
+        112,
+        "ordinary_quadrupole_formula"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "1.9790013553484734E-12",
+      "display_tex": "1.979\\times10^{-12}"
+    },
+    "wave-config-N": {
+      "key": "wave-config-N",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "N"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "95",
+      "display_tex": "95"
+    },
+    "wave-config-L": {
+      "key": "wave-config-L",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "L"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "512.0",
+      "display_tex": "512"
+    },
+    "wave-config-sigma": {
+      "key": "wave-config-sigma",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "sigma"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "8.0",
+      "display_tex": "8"
+    },
+    "wave-config-I0": {
+      "key": "wave-config-I0",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "I0"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "0.001",
+      "display_tex": "0.001"
+    },
+    "wave-config-omega": {
+      "key": "wave-config-omega",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "omega"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "0.2",
+      "display_tex": "0.2"
+    },
+    "wave-config-ramp_time": {
+      "key": "wave-config-ramp_time",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "ramp_time"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "16.0",
+      "display_tex": "16"
+    },
+    "wave-config-dt": {
+      "key": "wave-config-dt",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "dt"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "0.5",
+      "display_tex": "0.5"
+    },
+    "wave-config-time_end": {
+      "key": "wave-config-time_end",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "time_end"
+      ],
+      "format": ".5g",
+      "units": "declared solver units",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "188.0",
+      "display_tex": "188"
+    },
+    "TT-continuum_exponent": {
+      "key": "TT-continuum_exponent",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        13,
+        "continuum_exponent"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "-1.063863884953941",
+      "display_tex": "-1.063864"
+    },
+    "TT-continuum_angular_power_over_quad": {
+      "key": "TT-continuum_angular_power_over_quad",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        13,
+        "continuum_angular_power_over_quad"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "1.021076163800444",
+      "display_tex": "1.021076"
+    },
+    "TT-saved_detector_over_continuum": {
+      "key": "TT-saved_detector_over_continuum",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        13,
+        "saved_detector_over_continuum"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.9969851404621543",
+      "display_tex": "0.9969851"
+    },
+    "TT-midpoint_k": {
+      "key": "TT-midpoint_k",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "midpoint_k"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.20016683350215517",
+      "display_tex": "0.200167"
+    },
+    "TT-fractional_k_shift": {
+      "key": "TT-fractional_k_shift",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "fractional_k_shift"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.0008341675107756963",
+      "display_tex": "8.34168\\times10^{-4}"
+    },
+    "TT-form_factor_power_ratio": {
+      "key": "TT-form_factor_power_ratio",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "form_factor_power_ratio"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.995736396083237",
+      "display_tex": "0.995736"
+    },
+    "TT-point_extra_total": {
+      "key": "TT-point_extra_total",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "point_extra_total"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "1.1912366334522904",
+      "display_tex": "1.19124"
+    },
+    "T1-point_channel_ratios-vector": {
+      "key": "T1-point_channel_ratios-vector",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "point_channel_ratios",
+        "1"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.810873746295925",
+      "display_tex": "0.810874"
+    },
+    "T1-finite_channel_ratios-vector": {
+      "key": "T1-finite_channel_ratios-vector",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "finite_channel_ratios",
+        "1"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "1.1323217036561943",
+      "display_tex": "1.132322"
+    },
+    "T1-point_channel_ratios-scalar": {
+      "key": "T1-point_channel_ratios-scalar",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "point_channel_ratios",
+        "2"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.3803628871563654",
+      "display_tex": "0.380363"
+    },
+    "T1-finite_channel_ratios-scalar": {
+      "key": "T1-finite_channel_ratios-scalar",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        14,
+        "finite_channel_ratios",
+        "2"
+      ],
+      "format": ".6f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.5827699024073967",
+      "display_tex": "0.582770"
+    },
+    "TT-radius-0": {
+      "key": "TT-radius-0",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        15,
+        "r"
+      ],
+      "format": ".0f",
+      "units": "solver length",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "64.0",
+      "display_tex": "64"
+    },
+    "TT-center-0": {
+      "key": "TT-center-0",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        15,
+        "fraction_of_fitted_amplitude"
+      ],
+      "format": ".2f",
+      "units": "percent of fitted amplitude",
+      "scale": "100",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.26008194057314743",
+      "display_tex": "26.01"
+    },
+    "TT-early-0": {
+      "key": "TT-early-0",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        15,
+        "before_center_minus_3sigma_fraction"
+      ],
+      "format": ".2f",
+      "units": "percent of fitted amplitude",
+      "scale": "100",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.03288790955507001",
+      "display_tex": "3.29"
+    },
+    "TT-radius-1": {
+      "key": "TT-radius-1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        16,
+        "r"
+      ],
+      "format": ".0f",
+      "units": "solver length",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "88.0",
+      "display_tex": "88"
+    },
+    "TT-center-1": {
+      "key": "TT-center-1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        16,
+        "fraction_of_fitted_amplitude"
+      ],
+      "format": ".2f",
+      "units": "percent of fitted amplitude",
+      "scale": "100",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.22417839528601358",
+      "display_tex": "22.42"
+    },
+    "TT-early-1": {
+      "key": "TT-early-1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        16,
+        "before_center_minus_3sigma_fraction"
+      ],
+      "format": ".2f",
+      "units": "percent of fitted amplitude",
+      "scale": "100",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.018101300727926747",
+      "display_tex": "1.81"
+    },
+    "TT-radius-2": {
+      "key": "TT-radius-2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        17,
+        "r"
+      ],
+      "format": ".0f",
+      "units": "solver length",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "112.0",
+      "display_tex": "112"
+    },
+    "TT-center-2": {
+      "key": "TT-center-2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        17,
+        "fraction_of_fitted_amplitude"
+      ],
+      "format": ".2f",
+      "units": "percent of fitted amplitude",
+      "scale": "100",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.21084703048829662",
+      "display_tex": "21.08"
+    },
+    "TT-early-2": {
+      "key": "TT-early-2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointer": [
+        "rows",
+        17,
+        "before_center_minus_3sigma_fraction"
+      ],
+      "format": ".2f",
+      "units": "percent of fitted amplitude",
+      "scale": "100",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "full_literal": "0.011654803861648171",
+      "display_tex": "1.17"
+    },
+    "MICROSCOPE_eta_abs_budget": {
+      "key": "MICROSCOPE_eta_abs_budget",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        0,
+        "MICROSCOPE_eta_abs_budget"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "6.881975845356424E-15",
+      "display_tex": "6.882\\times10^{-15}"
+    },
+    "Cassini_gamma_abs_budget": {
+      "key": "Cassini_gamma_abs_budget",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        0,
+        "Cassini_gamma_abs_budget"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.00006608",
+      "display_tex": "6.608\\times10^{-5}"
+    },
+    "EM_composition_difference": {
+      "key": "EM_composition_difference",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        0,
+        "EM_composition_difference"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.002",
+      "display_tex": "0.002"
+    },
+    "obs-MICROSCOPE_mean": {
+      "key": "obs-MICROSCOPE_mean",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "MICROSCOPE_mean"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "-1.5E-15",
+      "display_tex": "-1.5\\times10^{-15}"
+    },
+    "obs-Cassini_mean": {
+      "key": "obs-Cassini_mean",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "Cassini_mean"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.000021",
+      "display_tex": "2.1\\times10^{-5}"
+    },
+    "obs-Cassini_sigma": {
+      "key": "obs-Cassini_sigma",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "Cassini_sigma"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.000023",
+      "display_tex": "2.3\\times10^{-5}"
+    },
+    "obs-z_confidence": {
+      "key": "obs-z_confidence",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "z_confidence"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "1.96",
+      "display_tex": "1.96"
+    },
+    "obs-w_over_c": {
+      "key": "obs-w_over_c",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "w_over_c"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.00123",
+      "display_tex": "0.00123"
+    },
+    "obs-binary_ratio": {
+      "key": "obs-binary_ratio",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "binary_ratio"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.9983",
+      "display_tex": "0.9983"
+    },
+    "obs-binary_sigma": {
+      "key": "obs-binary_sigma",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "binary_sigma"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.0016",
+      "display_tex": "0.0016"
+    },
+    "obs-altitude_m": {
+      "key": "obs-altitude_m",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "altitude_m"
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "710000.0",
+      "display_tex": "7.1\\times10^{5}"
+    },
+    "obs-MICROSCOPE-sigma0": {
+      "key": "obs-MICROSCOPE-sigma0",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "MICROSCOPE_sigma",
+        0
+      ],
+      "format": ".2g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "2.3E-15",
+      "display_tex": "2.3\\times10^{-15}"
+    },
+    "obs-MICROSCOPE-sigma1": {
+      "key": "obs-MICROSCOPE-sigma1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "MICROSCOPE_sigma",
+        1
+      ],
+      "format": ".2g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "1.5E-15",
+      "display_tex": "1.5\\times10^{-15}"
+    },
+    "T3a-bound": {
+      "key": "T3a-bound",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        2,
+        "T3a_MICROSCOPE_f_upper",
+        240
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Largest saved range; declared single-observable envelope, no joint fit",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "3.4409879226782117E-12",
+      "display_tex": "3.441\\times10^{-12}"
+    },
+    "Cassini-bound": {
+      "key": "Cassini-bound",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        2,
+        "T3a_T3b_Cassini_template_f_upper",
+        240
+      ],
+      "format": ".5g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Largest saved range; declared single-observable envelope, no joint fit",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.000033040000000000375",
+      "display_tex": "3.304\\times10^{-5}"
+    },
+    "EotWash-published_alpha1_lambda_m": {
+      "key": "EotWash-published_alpha1_lambda_m",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        3,
+        "published_alpha1_lambda_m"
+      ],
+      "format": ".3g",
+      "units": "micrometre",
+      "scale": "1000000",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.0000386",
+      "display_tex": "38.6"
+    },
+    "EotWash-vector_plot_alpha1_lambda_m": {
+      "key": "EotWash-vector_plot_alpha1_lambda_m",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        3,
+        "vector_plot_alpha1_lambda_m"
+      ],
+      "format": ".4f",
+      "units": "micrometre",
+      "scale": "1000000",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "0.00003843953159739407",
+      "display_tex": "38.4395"
+    },
+    "B1913-monopole_over_GR_per_f_bmon2": {
+      "key": "B1913-monopole_over_GR_per_f_bmon2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "monopole_over_GR_per_f_bmon2"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.014716471705158534",
+      "display_tex": "0.01471647"
+    },
+    "B1913-dipole_over_GR_per_f_delta_charge2": {
+      "key": "B1913-dipole_over_GR_per_f_delta_charge2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "dipole_over_GR_per_f_delta_charge2"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "8090.423763531879",
+      "display_tex": "8090.424"
+    },
+    "B1913-scalar_quadrupole_over_GR_per_f": {
+      "key": "B1913-scalar_quadrupole_over_GR_per_f",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "scalar_quadrupole_over_GR_per_f"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.16666666666666471",
+      "display_tex": "0.1666667"
+    },
+    "B1913-six_scalar_quadrupole_over_PM": {
+      "key": "B1913-six_scalar_quadrupole_over_PM",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "six_scalar_quadrupole_over_PM"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.9999999999999882",
+      "display_tex": "1.000000"
+    },
+    "B1913-GR_direct_over_PM": {
+      "key": "B1913-GR_direct_over_PM",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "GR_direct_over_PM"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.9999999999999961",
+      "display_tex": "1.000000"
+    },
+    "B1913-e": {
+      "key": "B1913-e",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "inputs",
+        "e"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.6171334",
+      "display_tex": "0.6171334"
+    },
+    "B1913-m1_Msun": {
+      "key": "B1913-m1_Msun",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "inputs",
+        "m1_Msun"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "1.4398",
+      "display_tex": "1.4398"
+    },
+    "B1913-m2_Msun": {
+      "key": "B1913-m2_Msun",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "inputs",
+        "m2_Msun"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "1.3886",
+      "display_tex": "1.3886"
+    },
+    "B1913-period_days": {
+      "key": "B1913-period_days",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        9,
+        "inputs",
+        "period_days"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.32299745",
+      "display_tex": "0.32299745"
+    },
+    "J1738-monopole_over_GR_per_f_bmon2": {
+      "key": "J1738-monopole_over_GR_per_f_bmon2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "monopole_over_GR_per_f_bmon2"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "9.03124999999704E-15",
+      "display_tex": "9.03125\\times10^{-15}"
+    },
+    "J1738-dipole_over_GR_per_f_delta_charge2": {
+      "key": "J1738-dipole_over_GR_per_f_delta_charge2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "dipole_over_GR_per_f_delta_charge2"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "37198.15858524392",
+      "display_tex": "37198.16"
+    },
+    "J1738-scalar_quadrupole_over_GR_per_f": {
+      "key": "J1738-scalar_quadrupole_over_GR_per_f",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "scalar_quadrupole_over_GR_per_f"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.16666666666666483",
+      "display_tex": "0.1666667"
+    },
+    "J1738-six_scalar_quadrupole_over_PM": {
+      "key": "J1738-six_scalar_quadrupole_over_PM",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "six_scalar_quadrupole_over_PM"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.999999999999989",
+      "display_tex": "1.000000"
+    },
+    "J1738-GR_direct_over_PM": {
+      "key": "J1738-GR_direct_over_PM",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "GR_direct_over_PM"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.999999999999996",
+      "display_tex": "1.000000"
+    },
+    "J1738-e": {
+      "key": "J1738-e",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "inputs",
+        "e"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "3.4E-7",
+      "display_tex": "3.4\\times10^{-7}"
+    },
+    "J1738-m1_Msun": {
+      "key": "J1738-m1_Msun",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "inputs",
+        "m1_Msun"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "1.46",
+      "display_tex": "1.46"
+    },
+    "J1738-m2_Msun": {
+      "key": "J1738-m2_Msun",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "inputs",
+        "m2_Msun"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.181",
+      "display_tex": "0.181"
+    },
+    "J1738-period_days": {
+      "key": "J1738-period_days",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        66,
+        "inputs",
+        "period_days"
+      ],
+      "format": ".8g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.35479",
+      "display_tex": "0.35479"
+    },
+    "B1913-positive_power_budget": {
+      "key": "B1913-positive_power_budget",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "positive_power_budget"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "full_literal": "0.002",
+      "display_tex": "0.002"
+    },
+    "B1913-f_delta_charge_squared_upper": {
+      "key": "B1913-f_delta_charge_squared_upper",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "f_delta_charge_squared_upper"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "full_literal": "2.472058397008983E-7",
+      "display_tex": "2.47206\\times10^{-7}"
+    },
+    "B1913-f_Delta_s_squared_upper_T3b": {
+      "key": "B1913-f_Delta_s_squared_upper_T3b",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        0,
+        "f_Delta_s_squared_upper_T3b"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "full_literal": "6.180145992522458E-8",
+      "display_tex": "6.18015\\times10^{-8}"
+    },
+    "J1738-positive_power_budget": {
+      "key": "J1738-positive_power_budget",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "positive_power_budget"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "full_literal": "0.34",
+      "display_tex": "0.34"
+    },
+    "J1738-f_delta_charge_squared_upper": {
+      "key": "J1738-f_delta_charge_squared_upper",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "f_delta_charge_squared_upper"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "full_literal": "0.000009140237391613093",
+      "display_tex": "9.14024\\times10^{-6}"
+    },
+    "J1738-f_Delta_s_squared_upper_T3b": {
+      "key": "J1738-f_Delta_s_squared_upper_T3b",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "f_Delta_s_squared_upper_T3b"
+      ],
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "full_literal": "0.0000022850593479032734",
+      "display_tex": "2.28506\\times10^{-6}"
+    },
+    "aether-generic-alpha1": {
+      "key": "aether-generic-alpha1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        1,
+        "alpha1"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "-0.142857142857142857142857142857142857142857142857142857142857",
+      "display_tex": "-0.1428571"
+    },
+    "aether-generic-alpha2": {
+      "key": "aether-generic-alpha2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        1,
+        "alpha2"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "-0.209836875926841324765200197726149283242708848245180425111221",
+      "display_tex": "-0.2098369"
+    },
+    "aether-generic-GW_speed_minus_metric": {
+      "key": "aether-generic-GW_speed_minus_metric",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        1,
+        "GW_speed_minus_metric"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.066003581778052171492188662169196881951870080320849353092205",
+      "display_tex": "0.06600358"
+    },
+    "aether-cancellation-alpha1": {
+      "key": "aether-cancellation-alpha1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        2,
+        "alpha1"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "-0.00000000399999200000000400003199999998400007199999996399991199698891",
+      "display_tex": "-3.999992\\times10^{-9}"
+    },
+    "aether-cancellation-alpha2": {
+      "key": "aether-cancellation-alpha2",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        2,
+        "alpha2"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "-0.000000000499998949250203474446100717207069894609534909354723265990512",
+      "display_tex": "-4.999989\\times10^{-10}"
+    },
+    "aether-cancellation-GW_speed_minus_metric": {
+      "key": "aether-cancellation-GW_speed_minus_metric",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        2,
+        "GW_speed_minus_metric"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.000000000000000500000000000000375000000000000312500000000000287205082372765",
+      "display_tex": "5\\times10^{-16}"
+    },
+    "lock-fixed_tensor_optical_thickness_fraction_for_1e15": {
+      "key": "lock-fixed_tensor_optical_thickness_fraction_for_1e15",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        8,
+        "fixed_tensor_optical_thickness_fraction_for_1e15"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.00000000000000376776690986754773238334543122644514459969794656105478898282",
+      "display_tex": "3.767767\\times10^{-15}"
+    },
+    "lock-unlocked_tensor_bare_over_loaded_minus1": {
+      "key": "lock-unlocked_tensor_bare_over_loaded_minus1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        8,
+        "unlocked_tensor_bare_over_loaded_minus1"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.459920761576533148618641141053810786679018589373039183947715",
+      "display_tex": "0.4599208"
+    },
+    "lock-bare_speed": {
+      "key": "lock-bare_speed",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        8,
+        "bare_speed"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.70710678118654752440084436210484903928483593768847403658834",
+      "display_tex": "0.7071068"
+    },
+    "lock-loaded_speed": {
+      "key": "lock-loaded_speed",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "rows",
+        8,
+        "loaded_speed"
+      ],
+      "format": ".7g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "0.484346",
+      "display_tex": "0.484346"
+    },
+    "binary-N_harm": {
+      "key": "binary-N_harm",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "config",
+        "N_harm"
+      ],
+      "format": ".0f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "128",
+      "display_tex": "128"
+    },
+    "binary-quadrature_nodes": {
+      "key": "binary-quadrature_nodes",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "pointer": [
+        "config",
+        "quadrature_nodes"
+      ],
+      "format": ".0f",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "full_literal": "16384",
+      "display_tex": "16384"
+    },
+    "J1738-excess": {
+      "key": "J1738-excess",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "J1738-excess"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "1.9",
+      "display_tex": "1.9"
+    },
+    "J1738-plus": {
+      "key": "J1738-plus",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "J1738-plus"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "3.8",
+      "display_tex": "3.8"
+    },
+    "J1738-minus": {
+      "key": "J1738-minus",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "J1738-minus"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "3.7",
+      "display_tex": "3.7"
+    },
+    "J1738-GR": {
+      "key": "J1738-GR",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "J1738-GR"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "27.7",
+      "display_tex": "27.7"
+    },
+    "GW-lower": {
+      "key": "GW-lower",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "GW-lower"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "-3e-15",
+      "display_tex": "-3\\times10^{-15}"
+    },
+    "GW-upper": {
+      "key": "GW-upper",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "GW-upper"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "7e-16",
+      "display_tex": "7\\times10^{-16}"
+    },
+    "Cherenkov-published": {
+      "key": "Cherenkov-published",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Cherenkov-published"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "2e-15",
+      "display_tex": "2\\times10^{-15}"
+    },
+    "Cherenkov-chosen": {
+      "key": "Cherenkov-chosen",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Cherenkov-chosen"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "1e-15",
+      "display_tex": "1\\times10^{-15}"
+    },
+    "alpha1-benchmark": {
+      "key": "alpha1-benchmark",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "alpha1-benchmark"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "1e-4",
+      "display_tex": "1\\times10^{-4}"
+    },
+    "alpha2-pulsar": {
+      "key": "alpha2-pulsar",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "alpha2-pulsar"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "1.6e-9",
+      "display_tex": "1.6\\times10^{-9}"
+    },
+    "B1913-published-mass1": {
+      "key": "B1913-published-mass1",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "B1913-published-mass1"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "1.438",
+      "display_tex": "1.438"
+    },
+    "B1913-published-mass2": {
+      "key": "B1913-published-mass2",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "B1913-published-mass2"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "1.390",
+      "display_tex": "1.39"
+    },
+    "B1913-budget-percent": {
+      "key": "B1913-budget-percent",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "B1913-budget-percent"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "full_literal": "0.2",
+      "display_tex": "0.2"
+    },
+    "FP-heavy": {
+      "key": "FP-heavy",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        108,
+        "sympy"
+      ],
+      "record_id": "fp.pole_low1",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "full_literal": "14",
+      "display_tex": "14"
+    },
+    "FP-tachyon": {
+      "key": "FP-tachyon",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        105,
+        "sympy"
+      ],
+      "record_id": "fp.pole_high0",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "full_literal": "-16",
+      "display_tex": "-16"
+    },
+    "c13-chosen-lower": {
+      "key": "c13-chosen-lower",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2508,
+        "sympy"
+      ],
+      "record_id": "display.c13_chosen_lower",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "full_literal": "-1/500000000000000",
+      "display_tex": "-2\\times10^{-15}"
+    },
+    "c13-upper": {
+      "key": "c13-upper",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2510,
+        "sympy"
+      ],
+      "record_id": "display.c13_upper",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "full_literal": "7/5000000000000000",
+      "display_tex": "1.4\\times10^{-15}"
+    },
+    "c13-published-lower": {
+      "key": "c13-published-lower",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2509,
+        "sympy"
+      ],
+      "record_id": "display.c13_published_lower",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "full_literal": "-1/250000000000000",
+      "display_tex": "-4\\times10^{-15}"
+    },
+    "J1738-symmetric-envelope": {
+      "key": "J1738-symmetric-envelope",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2503,
+        "sympy"
+      ],
+      "record_id": "display.J1738_symmetric",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "full_literal": "2337/6925",
+      "display_tex": "0.337473"
+    },
+    "J1738-loss-envelope": {
+      "key": "J1738-loss-envelope",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2502,
+        "sympy"
+      ],
+      "record_id": "display.J1738_loss",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "full_literal": "1338/6925",
+      "display_tex": "0.193213"
+    },
+    "FP-low": {
+      "key": "FP-low",
+      "source": "calculations/verification_config.json",
+      "pointer": [
+        "fp_mass_squared_pairs",
+        0,
+        1
+      ],
+      "format": ".2g",
+      "units": "declared natural tensor units",
+      "scale": "1",
+      "scope": "Ablation preparation, not observational input",
+      "source_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "full_literal": "9/10",
+      "display_tex": "0.9"
+    },
+    "FP-high": {
+      "key": "FP-high",
+      "source": "calculations/verification_config.json",
+      "pointer": [
+        "fp_mass_squared_pairs",
+        2,
+        1
+      ],
+      "format": ".2g",
+      "units": "declared natural tensor units",
+      "scale": "1",
+      "scope": "Ablation preparation, not observational input",
+      "source_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "full_literal": "11/10",
+      "display_tex": "1.1"
+    },
+    "J1738-budget": {
+      "key": "J1738-budget",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "positive_power_budget"
+      ],
+      "format": ".2g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Frozen rounded illustrative symmetric envelope; not a likelihood",
+      "source_sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "full_literal": "0.34",
+      "display_tex": "0.34"
+    },
+    "TT-absolute-precursor-exponent": {
+      "key": "TT-absolute-precursor-exponent",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "pointers": [
+        [
+          "rows",
+          15,
+          "r"
+        ],
+        [
+          "rows",
+          15,
+          "max_abs_before_center_arrival"
+        ],
+        [
+          "rows",
+          15,
+          "fraction_of_fitted_amplitude"
+        ],
+        [
+          "rows",
+          15,
+          "before_center_minus_3sigma_fraction"
+        ],
+        [
+          "rows",
+          16,
+          "r"
+        ],
+        [
+          "rows",
+          16,
+          "max_abs_before_center_arrival"
+        ],
+        [
+          "rows",
+          16,
+          "fraction_of_fitted_amplitude"
+        ],
+        [
+          "rows",
+          16,
+          "before_center_minus_3sigma_fraction"
+        ],
+        [
+          "rows",
+          17,
+          "r"
+        ],
+        [
+          "rows",
+          17,
+          "max_abs_before_center_arrival"
+        ],
+        [
+          "rows",
+          17,
+          "fraction_of_fitted_amplitude"
+        ],
+        [
+          "rows",
+          17,
+          "before_center_minus_3sigma_fraction"
+        ]
+      ],
+      "format": ".3g",
+      "units": "dimensionless log-log slope",
+      "scale": "1",
+      "scope": "Three-radius plus-polarization peak before t=r-3 sigma; unweighted log-log fit, no asymptotic or uncertainty claim",
+      "operation": "Afit_i=center_peak_i/center_fraction_i; E_i=Afit_i*early_fraction_i; x_i=ln(r_i/r_0); y_i=ln(E_i/E_0); slope=sum((x-xmean)*(y-ymean))/sum((x-xmean)^2)",
+      "precision_decimal_digits": 50,
+      "source_sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "operands": [
+        {
+          "r": "64.0",
+          "max_abs_before_center_arrival": "9.243081033277152E-8",
+          "fraction_of_fitted_amplitude": "0.26008194057314743",
+          "before_center_minus_3sigma_fraction": "0.03288790955507001"
+        },
+        {
+          "r": "88.0",
+          "max_abs_before_center_arrival": "5.6702189350520826E-8",
+          "fraction_of_fitted_amplitude": "0.22417839528601358",
+          "before_center_minus_3sigma_fraction": "0.018101300727926747"
+        },
+        {
+          "r": "112.0",
+          "max_abs_before_center_arrival": "4.125701754921513E-8",
+          "fraction_of_fitted_amplitude": "0.21084703048829662",
+          "before_center_minus_3sigma_fraction": "0.011654803861648171"
+        }
+      ],
+      "fitted_plus_amplitudes": [
+        "3.5539111300492459005953236838965241514138767062573E-7",
+        "2.5293333587377346111073560089823880822076321300207E-7",
+        "1.9567274651043834600295845252534445294981788118550E-7"
+      ],
+      "absolute_early_plus_peaks": [
+        "1.1688070781181625119294827367743897488168229814315E-8",
+        "4.5784223767688759420580764938080628781917548448114E-9",
+        "2.2805274816491605115761514230820533137262753203005E-9"
+      ],
+      "component_slopes": {
+        "fractional": "-1.8548578833645359018516831807118754551919643309169",
+        "fitted_amplitude": "-1.0664824949944456899524535857348532085224597820595",
+        "absolute": "-2.9213403783589815918041367664467286637144241129764"
+      },
+      "full_literal": "-2.9213403783589815918041367664467286637144241129764",
+      "display_tex": "-2.92"
+    },
+    "paired-derived-algebra": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "214",
+      "display_tex": "214",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-dimensional-component": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "2060",
+      "display_tex": "2060",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-numerical-quadrature": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "132",
+      "display_tex": "132",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-shared-formula-evaluation": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "83",
+      "display_tex": "83",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-structural-or-convention": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "47",
+      "display_tex": "47",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-layer-core": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "405",
+      "display_tex": "405",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-layer-supplement": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "2097",
+      "display_tex": "2097",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-layer-display": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "34",
+      "display_tex": "34",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-derived-and-numerical": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "346",
+      "display_tex": "346",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-count": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "2536",
+      "display_tex": "2536",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "paired-agree": {
+      "source": "calculations/results/verification_summary.json",
+      "full_literal": "2536",
+      "display_tex": "2536",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "source-files": {
+      "source": "SOURCE_MANIFEST.json",
+      "full_literal": "339",
+      "display_tex": "339",
+      "units": "metadata count",
+      "scope": "Serialization/coverage count, not independent proofs"
+    }
+  },
+  "formatting": "Decimal rounding of original literals; scale changes explicitly declared. Exact integers in equations are algebra, not empirical numbers."
+}

@@ -1,0 +1,2383 @@
+{
+  "baseline_commit": "e3c81cde406460a86b25678e42a64454a8d12e36",
+  "paper_checkpoints": {
+    "Paper1": "356445e1",
+    "Paper2": "ba1431e7"
+  },
+  "policy": "Immutable Git blobs; old producers are provenance only. No production states, radius-three data or run replay.",
+  "files": [
+    {
+      "path": "docs/notes/cross_sector_units_and_notation_todo_2026-11-29.md",
+      "git_blob": "092089c8c4e50ad9f943a40e7489b25987a6744b",
+      "bytes": 9127,
+      "sha256": "aa676dfe63901deb5cad768ed2a2492a982f2b09a8caf502ebd2deea488ecaaa",
+      "selection": "primary selection"
+    },
+    {
+      "path": "docs/notes/paper4_microscopic_emergent_spin2_notes_2026-11-30.md",
+      "git_blob": "6c0fb0c5989e565300c5bec059a1122075491239",
+      "bytes": 8294,
+      "sha256": "b85a1ea91118b5f7a8c4fbcfdde71aaf86fd4f017fc0cc196a4d4f4cf6a3de97",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/gliding_mouth_0pn/CLAIM_EVIDENCE.md",
+      "git_blob": "8c31310b9ed7820e0df94d06863df5a38d474813",
+      "bytes": 42451,
+      "sha256": "86202652a418def57c7baed6ad47d2151c8cd62ce9764239b230673bac15dd3f",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/gliding_mouth_0pn/LITERATURE.md",
+      "git_blob": "38a76023350f5eb1c5dae60452c5d4564eab2fe1",
+      "bytes": 21524,
+      "sha256": "bb62cd1421188a27274c768928ca47fe9d826e2e28c31859f2dfaca932491dd5",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/gliding_mouth_0pn/NUMBER_PROVENANCE.json",
+      "git_blob": "ee5584da077c1a11cc5dea06d9534748730ab7cf",
+      "bytes": 96089,
+      "sha256": "d467855d485da0499082becfd455f1369e2179957c17fe13233e946935507fbe",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/gliding_mouth_0pn/manuscript.tex",
+      "git_blob": "04745682effc1f4b0322ca8b94f535cb64ae9c6d",
+      "bytes": 85454,
+      "sha256": "bac26763fb2b69609c525d2926d2c561db5bf63bdb6eda5d3a50e610308ae8b4",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/gliding_mouth_0pn/references.bib",
+      "git_blob": "1c48f6421acffaf1572a107a791268a7af9d1661",
+      "bytes": 7552,
+      "sha256": "c8ab7171dbc2939d40f913c54eccb86f64f08dc140d72e1a84fd4d5e1a57aad7",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/CLAIM_EVIDENCE.json",
+      "git_blob": "0490acb9762498b2e874ade57e06ffa65636c58e",
+      "bytes": 493694,
+      "sha256": "cd54af20ea0683cbc278a2588c5919c3d6279c6767452902f04e175500228409",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/CLAIM_EVIDENCE.md",
+      "git_blob": "fed1c168d2599b2d859787c2d143e528e928ed89",
+      "bytes": 138509,
+      "sha256": "0bb42016890b2d606794aab60d53c227092d84bce759544c1c700ea989742c93",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/LITERATURE.md",
+      "git_blob": "7e940ec02b9d33b7985ca868ecacecaaf30959f9",
+      "bytes": 27794,
+      "sha256": "515ec2bcb50d5db8ba3b7a5967c91f1a8b46fba3d876f19c46e3d265132e9830",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/NUMBER_PROVENANCE.json",
+      "git_blob": "279cd1f091c195b66a7a55af14baee1d12ca821e",
+      "bytes": 20434699,
+      "sha256": "713f9f28aa619721f8a9710855dfd17e1ef569d79aedb6929489b47a2c2d4aab",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/appendices.tex",
+      "git_blob": "7df7402ccbfdf76988ef0cb50d3c2c9b6d131e7c",
+      "bytes": 27760,
+      "sha256": "40b95857bfd1e3badcee653b0cc98df42e271d8715ca8392948c565b666ee695",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/manuscript.tex",
+      "git_blob": "a77bf7189e10bf72ac4b88c70b3281a9f72054dc",
+      "bytes": 68530,
+      "sha256": "7fdc800339a15063f3f0c73cfe684d0902dede67895f513790c4770930cff22b",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/numbers.tex",
+      "git_blob": "6d7f5ebd28ef71801e4c7a3f473c0c75eada2a13",
+      "bytes": 321660,
+      "sha256": "83a6dd0fe23c4af09d85dc0daf9e89df7720a3301094c172184df0d2bbd64a86",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/papers/two_sided_charge_light/references.bib",
+      "git_blob": "e53aaf111c8fb2f82d1e2420d9d18dc9c434f6d3",
+      "bytes": 11802,
+      "sha256": "7df62fa5bf5a0a787d3db4f13c9c5f2924728295704892a2298e61adf5a0e00a",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_balance.json",
+      "git_blob": "b1fd33cdababe57daf203dc6c5667c8e5f717527",
+      "bytes": 24900,
+      "sha256": "557953b06d8c544345e042f38dbd749605615cedc02116dfe8d5e31705ed819e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "git_blob": "dfc45412f2d3bac6873e8b5fdf915c33169d0140",
+      "bytes": 21635,
+      "sha256": "d3a9b800dee703a7b4980711fd031c56ccd18c58ddd8ecff59fdb0974da4803e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_checks.json",
+      "git_blob": "beb03b9f7b5afd225bc4b7ab3af1134eb5952e2e",
+      "bytes": 86404,
+      "sha256": "4698565e8e1aaedb08a0b1d45decd5a4087ddcdbe5888bdaebf509bbfa3265c0",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "git_blob": "e13fa9c07e32d4f27b1581189d10fe455027a819",
+      "bytes": 552960,
+      "sha256": "dcccb6c726d848b06638ee8a85743ee005b266e0321cf6ceea40674c909a17e6",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_em.json",
+      "git_blob": "131077fb0ee102ecc2441a32a0b3a993f025bf1e",
+      "bytes": 37661,
+      "sha256": "2eba7b9bfa8168a45bc0797d5a18654ab55941a7b8dec0651caeead762569a6f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_refined.json",
+      "git_blob": "c6296cf4976488927c479013aaf2234ea3ead493",
+      "bytes": 143434,
+      "sha256": "b82115b5ec5db96985f956fcf650386b1799a21cfe7fde9f50ac3bca40eb1b02",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_remaining.json",
+      "git_blob": "ba7469dedd90143b5faace30e05c35bf23f115a1",
+      "bytes": 283015,
+      "sha256": "bfd9baa180286f0a0d06b5be86faa61e2446d0b61cbb9fb81cf3ddf94d19dae4",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage1_validation.json",
+      "git_blob": "a19840abcd48460bc93437e2dc3d7e22d61e0f2d",
+      "bytes": 14717,
+      "sha256": "a1b5f24eeedce64bfbdcb4a5b68efc14a59e3f93087b78adf22ab62b0d6b22ed",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_dual_action.json",
+      "git_blob": "4e81bcc8f8fdf0b28f0165646793adcb9796a9c1",
+      "bytes": 8424,
+      "sha256": "1e510a1653af1f40917ac4c711c5f2a0fd9f153114d849affa5607de49807747",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics.json",
+      "git_blob": "4e820d08df2d20eb53200b91577ff3df4a81e1a9",
+      "bytes": 323807,
+      "sha256": "57e50be90f9f18a02e722092038503501831aeff05d2bc984b713c60b1306267",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics_pre_sharp.json",
+      "git_blob": "0861bdd44fed650dd23b8c49c7628e677133a888",
+      "bytes": 158280,
+      "sha256": "a92b8fb1a9878604c76b1f2e7195bf2b9f45cc7d7274da403cc7da6df95b65ae",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "git_blob": "1eb1c2ac8653b5781289a065d9d67432844e2936",
+      "bytes": 141158,
+      "sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "git_blob": "19d0bb0dd8fc5af4112de6e2abf01e7ab104064c",
+      "bytes": 132452,
+      "sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "git_blob": "ca860a2bb01427a3942f9155f9e12b57d104f5cc",
+      "bytes": 134790,
+      "sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "git_blob": "87bb28b160b908a2fdbd8df18fac8eebed7a4be4",
+      "bytes": 140070,
+      "sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "git_blob": "edf2f3bcbf1c975442bee207a0aa1244ccec8dd6",
+      "bytes": 139612,
+      "sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "git_blob": "a87724c55b56670435be19c14fe061e89e2a0a1d",
+      "bytes": 140791,
+      "sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "git_blob": "fd284eb6f88614c89f0f47e6ef5601c32dfe4111",
+      "bytes": 142147,
+      "sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "git_blob": "70ef1f59eff5ad6242c7c18af1fbf78349a1eedc",
+      "bytes": 188022,
+      "sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "git_blob": "6ed07b09240e6e3d716a0dead87ebbc7fc3d2c27",
+      "bytes": 187711,
+      "sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "git_blob": "c966168ae43244bdbe1f2129d57fc1634766f21f",
+      "bytes": 188016,
+      "sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "git_blob": "1efc8071413e45a472ba4b57ae9be759941bf176",
+      "bytes": 187457,
+      "sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "git_blob": "51808662c63bbc6986a1024d174f34140db03fc6",
+      "bytes": 187485,
+      "sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "git_blob": "c5dee6f977abcc7f3116c7e45a7f9cb6cdbf6506",
+      "bytes": 255061,
+      "sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "git_blob": "53574394813e3743894cb2765d38933462a9969a",
+      "bytes": 81228,
+      "sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_optical_audit.json",
+      "git_blob": "dbf18c43cfccc72d121c00c4438a76f44422347c",
+      "bytes": 7969,
+      "sha256": "5849ba564bd3f6d9a436a5d7b0f6ff9c5f5ea529abce87b05af93910f0c4deb9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "git_blob": "7db78e23c98e8d147e2f3c7b91186ccc0e3cde74",
+      "bytes": 14798,
+      "sha256": "6b60eb0e3a83e9e3ce65cf8f23e584e8d4decc0ec045b329ebd400826f3ba539",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary_primary.json",
+      "git_blob": "134387a666579ea95a21f40ceb8a3b88c8a04da5",
+      "bytes": 11355,
+      "sha256": "08f12e86761408c9049e40f7be773ab0b489767c467de8436ce2b08df5baa30c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+      "git_blob": "1aea2ff1e26f841932d2a2c4fa1c9a1df5a2a8e7",
+      "bytes": 263817,
+      "sha256": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "git_blob": "be05a4a7a06ab239e574c66d3b75ba921109a026",
+      "bytes": 263653,
+      "sha256": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json",
+      "git_blob": "317d8e2cc22c960a2c8f579470257c3a6f86ecc8",
+      "bytes": 263907,
+      "sha256": "ff6ff54727d9dc381ffcfcf05277c8b9be77af9e69667f6ad8cd05cd9097a421",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "git_blob": "94478e60d6629c0928a5e7c13b9953be772c0723",
+      "bytes": 262162,
+      "sha256": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+      "git_blob": "681bf574afc861f9f9a844f9a27b06e43c84a289",
+      "bytes": 262828,
+      "sha256": "3b5b2f367dfdd173d2e4e656686113344c7f9f7cec52efc5abe1c164d4fe6d7f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_summary.json",
+      "git_blob": "7feadbf93ad7622da467c005b2a65a96133cddca",
+      "bytes": 39663,
+      "sha256": "c962c8c8bd34196169286208fba32eab5b748937f97815c6f2c46bfae6f509f5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "git_blob": "1de009ad8062fb33110b516fddefbb92eeca6a8a",
+      "bytes": 72823,
+      "sha256": "371a9f5a7eb2ef293bda37747717f7205240ec961014a6bc0a6d1fcf1c8bacc3",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json",
+      "git_blob": "19c93456f4d642c63f8e35424af992f5b30cb1ab",
+      "bytes": 72913,
+      "sha256": "cc35868b2a236df0618fa93ad13219fcd362644bcabf0b3860a11fb30ab6d43c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/cross_sector_trilogy_dimensional_audit.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/cross_sector_trilogy_dimensional_audit.json",
+      "git_blob": "ecfdf8d2b8830f241f14d278a9e696193e065206",
+      "bytes": 215111,
+      "sha256": "a331745d88a4d5e0d0635b29ec96b2ec8fd540293a882b797be274aa361b0a0b",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/force_live_band_cleanup.json",
+      "git_blob": "22624b381c4c278065844405b5ec08e088cbee2f",
+      "bytes": 1007409,
+      "sha256": "4ec00b27a226951fe3308e382c19e4bd33879e650186de5bd68b0c22bc3c9272",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/force_response_experiments.json",
+      "git_blob": "2265557ff0fef1d9242d4dbc31bba591400697c5",
+      "bytes": 108986,
+      "sha256": "58a3e10dbfcf05b212726c1c49b43c55e13ea8dd006f7e6233043e1bf89342fb",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/force_response_followup.json",
+      "git_blob": "e46ba4fd7d282f7ce9f572b22796f2dea502738a",
+      "bytes": 1717402,
+      "sha256": "2c07a3d6d4378e5eb8c2da12686d73b84a14caea2191f14aaa01fa3767fb8c43",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/force_response_review_a.json",
+      "git_blob": "82f5c4328f9135512c69dc4e0a9eba258eedfef8",
+      "bytes": 6288,
+      "sha256": "b58096cebe22134b01b76c75deed52fb84ec0d8074043897e635d90d396c3032",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/force_response_review_b.json",
+      "git_blob": "769d67f0d5a10a8ccd2485d47515ff959e9990ea",
+      "bytes": 16190,
+      "sha256": "024a89d612f0364aba406d12eb80eb468c786f6da188d0faa26840ed34bb52f2",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/gliding_virial_0pn.json",
+      "git_blob": "0751229749e8213cd2ee4f67a20c84596fda5b98",
+      "bytes": 1954946,
+      "sha256": "0e34dd5009200f25a884bb213e257ae658f68eee51c252966ac6e0b8c78bcbf3",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json",
+      "git_blob": "7c6601f511d940ef9d803ebd3f112f26a8b70476",
+      "bytes": 254866,
+      "sha256": "deaab25f18026c01425cf7c58b961a6f03be4eb78300b54f2c709b40777df651",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_curved_phase.json",
+      "git_blob": "9e5eced36884f005bf4f73bf2978ba73c1f04799",
+      "bytes": 48278,
+      "sha256": "5d024fce3089929bccfd20b1c51148a6330532fcbc03eba0ad40dd0f1a36a8e1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_order_and_flare.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_free_flux.json",
+      "git_blob": "bf0457ca8cf88171fdf659e61b42d405bada2718",
+      "bytes": 28499,
+      "sha256": "c78678c0bf9e4db541fbe00a05bcc9cf734c0fca0fa4b54defd6a808f6846a00",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_order_and_flare.json",
+      "git_blob": "857ea1a5cc0d05d26a2854f6b39dea5a63b669c8",
+      "bytes": 44366,
+      "sha256": "8a184161b076b0d0ff5564cee5cd621befecfaeec78fc76314dc28db8682b966",
+      "selection": "dependency of software/stage1_solver/tools/mouth_free_contact.py"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_radius_pivot.json",
+      "git_blob": "6632ddd3a7ecc67e7cebc6ec11fbdcb48b66ac75",
+      "bytes": 46232,
+      "sha256": "6c5f6dc46531b84a6cca099452ccaa1bcbe838f1e17ddc6d1b03c3ce5fa691c2",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/mouth_torsional_light.json",
+      "git_blob": "450a739cd1dbf6c789c20e09f6013f8a85535eb1",
+      "bytes": 19935,
+      "sha256": "9d9a7a6c59401a8347d2e8ebe219527d2335c369250082bac95952aa3319d8b0",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/moving_mirror_mouths.json",
+      "git_blob": "0856a5fb15f7f8af5ac5aab15cbe1be4356db4c3",
+      "bytes": 27127,
+      "sha256": "47dd42cbc1fd437528501781390098d63e9feac16d121c78721a779980b03143",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/optical_matter_and_bulk.json",
+      "git_blob": "7e0f7386df13e2036f08b7ffc8d77c7f1aea8cca",
+      "bytes": 21862,
+      "sha256": "3fc222c301d5a5dbc2e4ec51a674bee51dd94d16e7ddfe204ecfac12b060f155",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/rim_pair_binding_0pn.json",
+      "git_blob": "6a8a591a35480a0939a3c9a070a9324c15293fa3",
+      "bytes": 3097350,
+      "sha256": "20b11cdd7806f516cf5530a0b298847c8eb03c556d5cfd22496f8b301312fadd",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "git_blob": "96b0310bd9fe744296b462edb88f806dde04ea28",
+      "bytes": 9215,
+      "sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "git_blob": "e71e7cfbdd77ec5cf4a585e27de65f83453aedda",
+      "bytes": 80005,
+      "sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_discriminators.json",
+      "git_blob": "a5511eb1ccff3798bc80c2d1bfbd4dbcfb7c4fb6",
+      "bytes": 1680792,
+      "sha256": "03650edfd2d5f07f4e9d7aeb6d05d9188adf7ad8a3a4d81e3dd9de3cc88fe8d8",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+      "git_blob": "bcda575a4b2e4f569b7449b9f72d47ea172cd33b",
+      "bytes": 1961280,
+      "sha256": "afa375a75b3a6ea5247eacf442ec13f65723b918e89f9fee1056e1807b1a83a4",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
+      "git_blob": "db1f134681688ac3332a1332bacc6e9b729f8875",
+      "bytes": 8110,
+      "sha256": "b694c75d45076c01dfbed1b3aa1181f9216a52138ab8b5ff29a8eb970fd7dd61",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "git_blob": "bcc3f8d259ac4c797cba6c7652a6c26c3fef4ab4",
+      "bytes": 1010058,
+      "sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole_summary.json",
+      "git_blob": "7491292802fbd9ceae76ca8e75384f6659948704",
+      "bytes": 71724,
+      "sha256": "04b80a9efd9f11cea29b25a703647e77abdac2deb03feaad9f4e2d224fd8e1cc",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_rays.json",
+      "git_blob": "fc4ab171c18ea64b19be1ae7f3f4261c394d46f6",
+      "bytes": 20705,
+      "sha256": "4628de506d7dabbc6a0b63ac831a8c3d8725674c2afc84b1b857c2d21ed2e2fc",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_response.json",
+      "git_blob": "3439a375323b703ed8fbbe6ea5139be80aa64890",
+      "bytes": 4370,
+      "sha256": "0b9fdfddeda70a40a7a5e2c2d25c20ff6d24d344942760b6806a82487506db42",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength.json",
+      "git_blob": "4d282e6c10ecf09705f5e931984630bc58a04185",
+      "bytes": 418438,
+      "sha256": "4353622c27800c88d9b10e57f56d458021851dbfa8c06a290d9113ea7182baef",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "git_blob": "32da3bbc207c9e2a385787ee31042b898d7cfd3f",
+      "bytes": 1894,
+      "sha256": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "git_blob": "2daf378abc695d62f04d07e14426b7cac62986ed",
+      "bytes": 21032,
+      "sha256": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_tensor.json",
+      "git_blob": "6f99ae910e3bb06ae1f1ff8849c863a1be392c61",
+      "bytes": 6972,
+      "sha256": "c14977e0d1e2648f92ee19c7baf1eaa26490d3ccc05e6f295031c624bf6eddda",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_waves.json",
+      "git_blob": "5fbb00366e52c2383111d4ace3e8467a08395964",
+      "bytes": 118503,
+      "sha256": "c8bd69cb9fabfb911f6a36e322755edc92b4d7ab6505e55fb4cc436b85f601eb",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json",
+      "git_blob": "18d824e12254a65f33bb5d925a03fb2a78a88e60",
+      "bytes": 552819,
+      "sha256": "4aa4486bdbc40b43ec2fd33de2e23da348336bf3741ebaccd8c3949480e51d90",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "git_blob": "59033fd075305907144727d883874e970df5ac4b",
+      "bytes": 123891,
+      "sha256": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "git_blob": "4f10d4fb9027415b370449a4fa21828aa918ad09",
+      "bytes": 19673,
+      "sha256": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "git_blob": "c968c063a7d0601ae875471635680fc101582153",
+      "bytes": 2521,
+      "sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_yukawa_2020.json",
+      "git_blob": "405798f6a8557583d415b523672db57d609b0ea0",
+      "bytes": 6793,
+      "sha256": "7f97f28ff23439c73d56c7977ffde3f37817c0443cb1c8fe5b0b7f35f943a608",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/unified_1pn_yukawa_digitization.json",
+      "git_blob": "31f58a82d6b50117ba0bd7bc66e96eadaadfb7c3",
+      "bytes": 28006,
+      "sha256": "15e0f9121b8975f49e2cade24fffe5844faef398db20d7b7ed4e9e72b9bae042",
+      "selection": "primary selection"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+      "git_blob": "c1d68561218712fab643c8679272a40d9774fe50",
+      "bytes": 371848,
+      "sha256": "7a7d6f68720fc5703c815f070bd595bef50a32a24506febbacf01d9fc2ae6b55",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3.json",
+      "git_blob": "b753aae980dfd367f8d85536380d8d8a26cd10e6",
+      "bytes": 4020807,
+      "sha256": "c0884a395b7c55248d871ffbab1d52fda69c3ac062828571b4eaa757790db3ee",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3_build.json",
+      "git_blob": "63f909bc523eb4b610864e37e6183d9b9d0ffb14",
+      "bytes": 64456,
+      "sha256": "c02faebdc8fb2f4c308d92529ca9bdd71bb7cb06e2ab1c2eaa276d6d97982bb7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_m3_instantaneous.json",
+      "git_blob": "4d5b3ad6198baf96a3417d897077fe805f81b40c",
+      "bytes": 2363034,
+      "sha256": "2025e0cf1cb43eb6bded1538af2ad176d7e4c50a78538aacea696c96ea75b535",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_initial.json",
+      "git_blob": "75d4a4a95e55391080c5b4f7a7f17e832959800d",
+      "bytes": 7565,
+      "sha256": "420e24a00b2929848b4146fb291917ad83ce96c4a8deeb5f287081a0cb12a203",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_live.json",
+      "git_blob": "e867739a4ddd361378266adfaf3531ea4fef84ac",
+      "bytes": 3408466,
+      "sha256": "4d109f9ea7fc2708f71c79ef71a5b5cf2c8f88b9337e9b35c2dadbbb323260ff",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_ode_summary.json",
+      "git_blob": "a4a6aafaa299177e8f6068b0abd2ac5cd2da1f22",
+      "bytes": 25857,
+      "sha256": "61e63dff522d765eaa7c783e47fba89e87bc9c3626936d3f89b5a26878b3deba",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+      "git_blob": "eab0428f8fee1284efc40112db720932613d5e3d",
+      "bytes": 17466,
+      "sha256": "5b8e14dd183bf58653fe0768da10eb321f355cb5e9d9749b4a56b53c14dd1af1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_reserved.json",
+      "git_blob": "f29f6b9106fe03cd6e4044a14dfe126031bfdbc5",
+      "bytes": 6123,
+      "sha256": "ca6d8ca9d634f4b9fb18e24e43dbccf1d9a46ffd4ac609eeb9f28fe11eec5251",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_resume.json",
+      "git_blob": "7219e02d0db835fad5704c6761fdb8e335c18d4c",
+      "bytes": 60121,
+      "sha256": "c1a7eebe2d5ab74086d17ffec098ef7c5b4434ca4984dc051f38d0c6b7f09824",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_causal_existing.json",
+      "git_blob": "f4ba6af404ae3f66424e8f3f73f5a7b3d82c9948",
+      "bytes": 551777,
+      "sha256": "8a6c55d459b7a12ad2e06857094aa63566ac7726e6f34efcd3401d8c3e656eef",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_crossing_check.json",
+      "git_blob": "731263cf662f800cc4fdaa7882622f1c586494b3",
+      "bytes": 667236,
+      "sha256": "7aba3f8f82c805c2eb24803a7080ed107181250d4282fef6076fcb8c9bc5e13c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
+      "git_blob": "3e443d4d03092f745bded0d6b896fc767fae1366",
+      "bytes": 769796,
+      "sha256": "6e0d4a94d9cf9c09c067d6e7d6763bad45950bb810db92e350e95a000e6cf94b",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary_instantaneous.json",
+      "git_blob": "bd97777d8ade57c36ad8e2d18cf94a9f58300269",
+      "bytes": 58981,
+      "sha256": "bd63e8e94f9cb1aad9b73edf33926be074585d82e0efb50e4303463343cb0ad7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json",
+      "git_blob": "45df1e5a86f3192989dd10443a9370a2a333aaed",
+      "bytes": 75383,
+      "sha256": "a5b7468c6154a8f63b6a4f78aad40083889614bce0f956bc060014f8faac3fa7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json",
+      "git_blob": "80a49d301db44b0aab2a931d75d4e91ec9c25ec9",
+      "bytes": 75210,
+      "sha256": "99878fd359b157cbf66d87a0628efd28ed802d5d78131ea4b5ad8d6466a30c9a",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json",
+      "git_blob": "ebbda21d36628c0fd0795b7a466bf9aca045ce6b",
+      "bytes": 75322,
+      "sha256": "641c63824fb4191dd6f6bd640d18a5c105bf9600cb4fcba3da183e0e71487771",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_causal.json",
+      "git_blob": "3c5f1eebe9f8b946a6a01604cee2425685666a6d",
+      "bytes": 179490,
+      "sha256": "a1fc22180a33742491ad033d9df07c3225d2a95fb1b2ae59b027a239a5128a15",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json",
+      "git_blob": "2c4d7d2ffcc00d630aecf3041609604c7125b8b1",
+      "bytes": 76111,
+      "sha256": "cbc5b2b3700bbae48b4495c0943d15268f96ecdf5441766a889126d400512b58",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json",
+      "git_blob": "add293173c0c0b721630022f6af3abc89224e29e",
+      "bytes": 75403,
+      "sha256": "2cf6a8fa53035cd3d9f5f8aebc7d7e34f449b5752f26202594699c3e349c1bd8",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json",
+      "git_blob": "fe0226304f03e4452710ee43beb45735dc5ca2a9",
+      "bytes": 75515,
+      "sha256": "94ce7dd3505108714f76f6d83d1cbdaee2fe7b4169cd46742d23928a24294a89",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json",
+      "git_blob": "1fc1da2193e0e959f0757ab4eac85f350ada278e",
+      "bytes": 75430,
+      "sha256": "f4e9e505d72eea82c71a65f01d9e9017d2b6c4c8f8399de1261c9fb9380ec07f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json",
+      "git_blob": "5c8539129aca9ec8345522980d767f719b6fdeb5",
+      "bytes": 75479,
+      "sha256": "0091e61ab71eb7b20820cce001f37c7b8acd20f1bb081486365c01500eef8209",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json",
+      "git_blob": "d42b323f67af1d994886dd61533b6f0d93ce2fe0",
+      "bytes": 75386,
+      "sha256": "ce367bf4daeaa2cdbb8d33e165afe1923aefd7a7ab06b26eb066f39b158eae07",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json",
+      "git_blob": "0067b0b1f02f80362b3d91919949f4eef5c0343e",
+      "bytes": 75340,
+      "sha256": "8800445ad8179682df3630903c00b33986388bb53961cd420f8bbd9a51f7f12c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json",
+      "git_blob": "1ff99e5c949a3f06b21d09cf6d94904563bfed3d",
+      "bytes": 75487,
+      "sha256": "accfff72f3801711f3c260b18152154f806fd55e5a17e1a4cf374ee33092d552",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json",
+      "git_blob": "b5c41c3856ee0235602fec7ed1f9f354cb2da69c",
+      "bytes": 75407,
+      "sha256": "1735dd17c7a0e5e3699a1a8027eef7fe496504b098eaaa5451a842a79117ae54",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json",
+      "git_blob": "9b60c5745e1efa3ee3a66d45d6a79a9d2816fd27",
+      "bytes": 75399,
+      "sha256": "d3747989a1787607a4770722cf0082810563913974fa280185b5a11b13c12fb5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "scripts/s11c_guarded_run.py",
+      "git_blob": "a16a36b0dce893ceb18dac3f2883831cd8ccfdc8",
+      "bytes": 27888,
+      "sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/reports/unified_1pn_stage1_discriminators.md",
+      "git_blob": "cc54ec2cb86bcaf8e624e2f745e1fb554a6afc13",
+      "bytes": 5210,
+      "sha256": "3ef5e977dcf1373e00b330c260686eff1cd82dbe23273612a312de776112f4a1",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/reports/unified_1pn_stage1_methods.md",
+      "git_blob": "a2954ce6a31c915f1f633df7102e6237ffc781bb",
+      "bytes": 39378,
+      "sha256": "b1d90cdb77935a850be4a04b5da5b7e4db78b670fc0bf647f10bf6c6d765007a",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/reports/unified_1pn_stage2_closeout.md",
+      "git_blob": "6a256a5150f2c9ff0a59633c92d20dd0ea7c3518",
+      "bytes": 6019,
+      "sha256": "2495a80ba17925c5c15cb29461d967514748d7b1fecd7f7ae8dc8ac7033b2b57",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/reports/unified_1pn_stage2_methods.md",
+      "git_blob": "8f3007bbf246f9d00081771227265b2ea865206b",
+      "bytes": 24577,
+      "sha256": "c6a62d3e9fdaf3058c18df0bb9565b02d566240e80e9101207b017c1a689039c",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "git_blob": "8b8d712b33c9bcb83ff541d3249bace3948d982b",
+      "bytes": 6228,
+      "sha256": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_balance_config.json",
+      "git_blob": "cccffd4485435e12477eb4b583225196677d12e0",
+      "bytes": 279,
+      "sha256": "ec42cca5607ab972f890fca580d6aa8f02f698402ff35db53ebe3b3f25d24e19",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "git_blob": "16a71d87480a59eb86c78a0c0114d7a33115e4d3",
+      "bytes": 9056,
+      "sha256": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_bulk_config.json",
+      "git_blob": "6ac9e05071d759ed2a7bf655d7a22be3b1660a75",
+      "bytes": 285,
+      "sha256": "7253fdf4268a03956d1d44a201ae0cb8adb642206ae41fa267bcf2e166b6b431",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "git_blob": "f96983ae436827d23898fadd46a89a80ecf97e02",
+      "bytes": 3976,
+      "sha256": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_checks_config.json",
+      "git_blob": "117f16828e7856505ae83d3d17ada6e737b247d4",
+      "bytes": 341,
+      "sha256": "64638e5bcc9d3a465fc50152fa02f45faedb39eeaaeee45bbd31f74ad2dcd473",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_em.py",
+      "git_blob": "3695af2953e8f0561b2d397967aeeee744ea5967",
+      "bytes": 8660,
+      "sha256": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_em_config.json",
+      "git_blob": "145b546e279a0d9a34209fb077a988d0e6315751",
+      "bytes": 1480,
+      "sha256": "503fc1592335a42c7b4b99f1d45be3564afa12e542e8fda43881ae83d6cbeca6",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "git_blob": "25fe2073d965167414bdb724b6ac2f7580c7eee7",
+      "bytes": 6446,
+      "sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_lattice_config.json",
+      "git_blob": "8bf22a776af116429cb85c86f8803f0f90bf3182",
+      "bytes": 405,
+      "sha256": "1da0fa18e456b646dec5c94072b6bb1289b00964c1da0661cf510d077f73d204",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_lattice_refine_config.json",
+      "git_blob": "2003e702daf5a7664f399d17624f63cc1cc0b65f",
+      "bytes": 260,
+      "sha256": "8eff0c7742e604fb41fad496353599bddc95c1f9c388ee8c9dd69fbbcd55abf5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_lattice_remaining_config.json",
+      "git_blob": "4c5ad673fac38dbb1247778ef9385af4e01fc399",
+      "bytes": 364,
+      "sha256": "7bf597aa0fae0efb63e3b944ee154dcb517544d96e42d4b14b5c97ce40344e73",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "git_blob": "19947d752a75db19bd70a370005a06cf5d1c6e4e",
+      "bytes": 8991,
+      "sha256": "e00bf23a6e15664eed2f278343803fb5206288c73b71b4624d068f4bdc07d1a5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_summary_config.json",
+      "git_blob": "2f95dbae5a2d959d6b5ac527312307f7185bab7d",
+      "bytes": 2040,
+      "sha256": "0552b7bdc4110b5b5999025b3abd267e40e364fa8175bfb9cfae81fff16ccea3",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_validate.py",
+      "git_blob": "cda304b77b7274ddb460c738d430f9b73a0b0b6a",
+      "bytes": 3039,
+      "sha256": "5697e338999f00ae8453bf8059a0e2e845ea15a2f7176a62a1f1dcf8805c5ebb",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage1_validate_config.json",
+      "git_blob": "e2cfc21ef24676e7b4c8ec0513a9a396d9efa320",
+      "bytes": 817,
+      "sha256": "cd33eeb45306777a0cb20361ec772e047bb9847394360a1d0dcf3541a5f06d3d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_dual_action.py",
+      "git_blob": "bed8081eba854527c249011c3a2c0d51ecca8b43",
+      "bytes": 6262,
+      "sha256": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_dual_action_config.json",
+      "git_blob": "0e2d111aca2861b48714c11ca4bce04de763a6b9",
+      "bytes": 208,
+      "sha256": "ff1acc42f7a4b0ebf715511294ebef604ec827811459b2af9d3f7e2b3eba5963",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_e1_config.json",
+      "git_blob": "7761834d2973a2a33748eeeed6d87be60c8133c1",
+      "bytes": 372,
+      "sha256": "1fba31fb38a2960e6617e18042aa9bed32646ee5747d3838e45ba177fc214463",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_e2_config.json",
+      "git_blob": "e56e172c3f2e5d9fc9a1b724821008e0d6f04d72",
+      "bytes": 621,
+      "sha256": "8f022bb47ce773495d52f7bea5d80c9793c4d6c83d32fed178539b31f8101847",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_e3_antiparallel_config.json",
+      "git_blob": "6de423a95e915a1a28f9990614b47a28ea6ae63a",
+      "bytes": 641,
+      "sha256": "bdf5009a9caedbd5c6e0bbcd25f3a4406eb414234e9b6d2645868c4ad2a43391",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_e3_parallel_config.json",
+      "git_blob": "bcadfabb00c0dfcd20a69000550800ff64944413",
+      "bytes": 636,
+      "sha256": "bc5305a7dc7eba46b0c6a0ba7f0cd9df0c556f9045a246b5cad9535b29a495d5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+      "git_blob": "ac79e2207952c6d9b1eb23098b9b9f07e04400af",
+      "bytes": 633,
+      "sha256": "1f490b5482b86e511c9c9727d4d855424698c6ab2df227f01f5cf09dffe5335e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_e4_dt_config.json",
+      "git_blob": "aff951b5ee3471cfafe96a7242363789b9d9b028",
+      "bytes": 624,
+      "sha256": "eee53b85dcb90652efcdae43ece4736a836cf91f4f0255ce5073364b0c1b8aa7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_e4_grid_config.json",
+      "git_blob": "20c5f581ffa185c62fb6271e9caa61be8efed542",
+      "bytes": 626,
+      "sha256": "deff21ae18532de84fdcb60f1f86f4f0ff9e24c5899759df70a8f6f69244fd5e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "git_blob": "98643457f8640f95828cef670456b2aba9fd0825",
+      "bytes": 7897,
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "git_blob": "b7830d953474f81c15df9b0dc300bd743aeab46a",
+      "bytes": 7924,
+      "sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "git_blob": "3c87e119c963a3912f011c558162d94916806b75",
+      "bytes": 10288,
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_guided_thick_config.json",
+      "git_blob": "67b253a3d27f3f391bf9e2cc6ac555214f685f43",
+      "bytes": 408,
+      "sha256": "a85379832702a16cbb56e38665cbe0ff5339979dcacd099e03b1e1f8e7a58eb8",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_guided_thin_config.json",
+      "git_blob": "0567e8298ac25cc7f80a63747e62d73a8d080a16",
+      "bytes": 407,
+      "sha256": "74bb268e8e58a6bd2c5ac9d0e191f9068dc6886f12c39e33ada7d98656f32c25",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_guided_thin_refine_config.json",
+      "git_blob": "eed334167e7ce8495c3f852c0045a2c424ad5f71",
+      "bytes": 407,
+      "sha256": "2455d14d549036ded1026cfbb35ff00efad0e22bdd2fe96cf60c8dbbde1a28ba",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_guided_uniform_config.json",
+      "git_blob": "8fc0b682aad9899b7805262f085d6afb398006e2",
+      "bytes": 328,
+      "sha256": "fd2c0ec1836eb007e1ebb23ec1b2587343ff277c909c2e03ab8b082ccc81b001",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_guided_uniform_refine_config.json",
+      "git_blob": "15fc7f814f7dc55fc0ff13476e87e2ff86a3f24e",
+      "bytes": 406,
+      "sha256": "1ad08d7cd2b892db0c5100d1f48f73f11394acee7e3749a7b92bbdca3926d2e4",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_manifest.py",
+      "git_blob": "1349b7cf3ce65de05914247bc43661dcf553ab9f",
+      "bytes": 4563,
+      "sha256": "9a69d8c2c68220e090bbf5e8325131cd820f140007df2519299d21983b593288",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_manifest_closeout.py",
+      "git_blob": "6c4c424c212ee5a8504b318f62b828dee325a15d",
+      "bytes": 6346,
+      "sha256": "d7aab1efe8432c08d08911ac0ed3bf563e56695939d54bacf2e98f5afe5752cf",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_manifest_closeout_config.json",
+      "git_blob": "4d928fd3b7952813e8b479603858caf1a81e3a9b",
+      "bytes": 1635,
+      "sha256": "416dfa98e2d560ae0f37b85df2c218b8ee2a9f58258a3b4d9a4839ec51d9e542",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_manifest_config.json",
+      "git_blob": "60b8c9f4d30b6eb8d50b56f61c3e95ea6a6515c2",
+      "bytes": 1246,
+      "sha256": "f15138595ad6ebd063f0a618d9c134852c0972a7c0e4d823fdd6270df8f8a8ba",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_monopole.py",
+      "git_blob": "149027f4a9f89be07a222a49b415168ef7e168d8",
+      "bytes": 8203,
+      "sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_monopole_config.json",
+      "git_blob": "0a50af59a42df70ee5e4d3ab0be111b48598862d",
+      "bytes": 185,
+      "sha256": "9a398d71fe39214ebadee041b002187108bd41cb66e52f0475b2e1b6ee0234a0",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_monopole_refine_config.json",
+      "git_blob": "16ddfda3b43cb20ed8942f7caf6532a0cbdf7e3d",
+      "bytes": 193,
+      "sha256": "09db978864c7e1718132dd8569edcbbee2e960843a877c92f61b5bd0672614a1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_optical_audit.py",
+      "git_blob": "ff4cd243a4dbab9bde67eb8cd80a947c6d0e77ad",
+      "bytes": 2440,
+      "sha256": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_summary.py",
+      "git_blob": "b41b43b24b6b12721c16e0e0d0a21d8085ab6f09",
+      "bytes": 7037,
+      "sha256": "9f1477bd065e36a22741344508b9cc838be4bacb557390277471ac0ef95ca126",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_summary_config.json",
+      "git_blob": "7314d771162183fd8030498434a24bdbba60c472",
+      "bytes": 1030,
+      "sha256": "869d7ee274dabd3d92950c01a4c404d7819aaa2b726de9d910868e104abfcd7f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_summary_primary_config.json",
+      "git_blob": "d5fe8589dc44ccdfd176edd33fc74b6c6ebef9fc",
+      "bytes": 808,
+      "sha256": "56b6d4093603a443aae3fa3525b477dcfd8a0e266fe4ec46535ae682af6542d8",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_thick_config.json",
+      "git_blob": "2904ca93d51956e46019d9bb98ffbe9ba749be19",
+      "bytes": 460,
+      "sha256": "62063cd22a0a4d9eb6ee1ab887ef90ca0a3591512daceb32c6fb89024d043eb6",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_thin_config.json",
+      "git_blob": "2964f34d699fa8aad3ec806d134ae11f7112d2f7",
+      "bytes": 458,
+      "sha256": "71584570d50f1f37b1e2da47e484362a26ee9b0942f5211ab2de25ffa235d5e8",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_thin_refine_config.json",
+      "git_blob": "48c6a587c27666a4c3e9c7ba38d9639361b9cadd",
+      "bytes": 465,
+      "sha256": "6bc12fb83996173a641082fd7aa323904c62c01bc5c7a25a8ed5d09e484d2c8d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_uniform_config.json",
+      "git_blob": "eebc280e1268c349ee7d238bf3b8784682cfc712",
+      "bytes": 458,
+      "sha256": "b113be01100dfaf123679975647c0ce019aa7b51a1a0458a028c4edf9bb61296",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_sharp_uniform_refine_config.json",
+      "git_blob": "e168628a72ac4fd8fa9341990a563a19f2fd91e3",
+      "bytes": 465,
+      "sha256": "0eb182cfd90c1e8bdc510b578d93a2f525b54df1501f12dbb1f81ca8c18ade2c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_summary.py",
+      "git_blob": "61fddc2c8a41f6594b0d35bad009df05ec83c4dc",
+      "bytes": 12581,
+      "sha256": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_summary_closeout.py",
+      "git_blob": "4b319cb80800c6fa116365b420fb704b8f9f4db3",
+      "bytes": 5642,
+      "sha256": "7ecde3f5be78cdab6aeac00598e94ebe54746fb3d69e9f72fed9ab0ceb9e60a9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_summary_closeout_config.json",
+      "git_blob": "555e09a6661698d0923c4e467915d061f73ae7b7",
+      "bytes": 334,
+      "sha256": "57aa55f93a64e6dd23dba6db6ebdd7694c724c50617b46ef95d10fd8896369b1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+      "git_blob": "757eb0b5932eb94dfbf1bbc1973f12e016d666c4",
+      "bytes": 1490,
+      "sha256": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/cross_sector_dimensional_audit.py",
+      "git_blob": "46bac8674dcc8f7790bcc5d6514acb4e993054d2",
+      "bytes": 16255,
+      "sha256": "63bb2403168b020c0545f021b07d89c8f11863aaebd0a43369b11829c8d6c4a7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/cross_sector_dimensional_audit_config.json",
+      "git_blob": "46eb2350bd24e418c52a59250dc4a3440796b257",
+      "bytes": 322,
+      "sha256": "426378a064fda620ef7cbff7bdcdc923ed9838699af6f839fa838dd3c1c645f7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/cross_sector_trilogy_dimensional_audit.py",
+      "git_blob": "63d1c8678c0d1c8ec7f89b5ad4ad07fd06d48efe",
+      "bytes": 18910,
+      "sha256": "62e3d91b9d8a6dafd638945e79d7c8a17ce9c00ea07dbe91bd669653643ded36",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/cross_sector_trilogy_dimensional_audit_config.json",
+      "git_blob": "80675b94186f459220e644332cf39c186bd2d383",
+      "bytes": 499,
+      "sha256": "e7e9401486b28f4ea566bc99a1fba6db263fa872984d00f653891803219036d2",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_followup_crossover.py",
+      "git_blob": "de03e1d70e9501c3580f026d6f9603a4059bd34a",
+      "bytes": 1254,
+      "sha256": "7de7a9e2934b832a2d1d188793805830b61dd7f5943f443175f1e73932c4972f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_followup_summary.py",
+      "git_blob": "2476fd03ab2b35fdb42579c9daaa88e2b9272216",
+      "bytes": 3382,
+      "sha256": "6b327ea75b8c67038aeae875beb2cd9c8b774202819a59d178751ff946b57c51",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_live_band_cleanup.py",
+      "git_blob": "40e9a7dbaca60794f3d3c541e75676d7543ca2a1",
+      "bytes": 4815,
+      "sha256": "a6d6466d40cf1dbffb82b1e42e2e2ee1a0f1c4fcc9f3b3fe127e227638bf6eee",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_live_band_summary.py",
+      "git_blob": "86c948d8d14efca39b26cb60c2346419e1be76d6",
+      "bytes": 3442,
+      "sha256": "db965d49318cd34117e7832d719b44baed3816f1ffa996cb5362fcb833692525",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_response_experiments.py",
+      "git_blob": "273d6de2c2676c27df723eeea09df450fafa31c8",
+      "bytes": 9379,
+      "sha256": "7c0a3eb0282f0b5ef6e66865a4cafeb93374eb9bcc74ff8b07d5e7c9617930d5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_response_followup.py",
+      "git_blob": "4b5d8bd9f34cdc2e307a5bdf4a5a5ecfe8665398",
+      "bytes": 8487,
+      "sha256": "6317f0be9d80b8fafd1e171ecc21f02441799bb71f342c32213ed5245c7a7335",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_response_review_a.py",
+      "git_blob": "e2530a69d285a0fa5700d91ca59fc44b564a65f2",
+      "bytes": 2516,
+      "sha256": "00dd9da2a28f2e687fe1364c3febcf48dfcca190a4dd514658caa4fbdf44c441",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/force_response_review_b.py",
+      "git_blob": "15beb0d7a013a3d1ccb89762a97eb217dc240bc0",
+      "bytes": 5102,
+      "sha256": "16c7f9c0092755d9cdba80ecd771b08530b68ef300d2d741b365ad96a912b7c2",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/gliding_sink_0pn.py",
+      "git_blob": "2ba6226d64552ee8f139f253d76dc2668315a9a4",
+      "bytes": 6296,
+      "sha256": "b39f1d571b267db3a874d50987ba3a539ed9312118d1c687fa8867385e184dd0",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/gliding_sink_controls.py",
+      "git_blob": "2797b248eab64376e3a2db409ded45edc25af32e",
+      "bytes": 1552,
+      "sha256": "511e6b16824876afcb6aa879c48bd5972f06018abf15a3232bee3f71571eb22f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/gliding_virial_0pn_summary.py",
+      "git_blob": "d58e844cad3d31cbc5e1e1bacb412bc89fd48921",
+      "bytes": 7214,
+      "sha256": "219f260b01936ae5f6b59f2059d1936af7cd1ede907cb00dded884803de9dc4d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_attachment_load.py",
+      "git_blob": "ca09e18bf252f078ebd2cdfc2b11fd05581eb93f",
+      "bytes": 4231,
+      "sha256": "c4678de2b532011d109ee8dbf0f77af737d9620b8f2aa2e7c515b2f63cde0981",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_attachment_tension.py",
+      "git_blob": "d2e0d8af4faad0ba1fac46dd37fd73ef5926c0a1",
+      "bytes": 3027,
+      "sha256": "3ad065608f0abaa864eb68fa9da05fdc67899874eecb9da1a706a28b203c8f24",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_depth_requirement.py",
+      "git_blob": "5728487eafc95cd9ebf0fc8a3d58a05d7af9a751",
+      "bytes": 2964,
+      "sha256": "057e513328107b03f3fde1ce55f67425a333b2646f72da8e235eb2ce47c66016",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_depth_selection.py",
+      "git_blob": "c6a436b118de690fbf14c310829c23185ab2f60a",
+      "bytes": 4372,
+      "sha256": "f59a8f9b6541dba28553acedc5824097c2e70708326174345b9799c148aaf85d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_depth_work.py",
+      "git_blob": "456cde0710668d3ee89d3e2127dfd11cb4e16cae",
+      "bytes": 4845,
+      "sha256": "0c68069b2bdba8f87c6caa53c744739ec1a26f77f946775c68f7ecb9786e7d0b",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_free_center.py",
+      "git_blob": "ed9a41b0527cc9f7c3b3f6f06e944fefe1f176e6",
+      "bytes": 8329,
+      "sha256": "40fc4bd97662f18220a36758c0d29b20eb141f1c05d52f5adf6d26efed83af28",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_gravity_summary.py",
+      "git_blob": "1350cf4154c205bf88411f4098b0baf8a12af4dc",
+      "bytes": 4879,
+      "sha256": "e74e7444416aa97da6e5837a0718ad4204b4dfc02e31c16e84eaabcf73538798",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_lateral_inertia.py",
+      "git_blob": "b257133a354ef12e03ac343880ec8ccbb92be5dc",
+      "bytes": 5783,
+      "sha256": "8e7719fea244aa40e4855d3d89b573005b2fbb7d562829fe118e12f62a30c493",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_lateral_response.py",
+      "git_blob": "3a985d7b9fbe88ab87df37ae725a8f50a7390cd9",
+      "bytes": 9409,
+      "sha256": "155b4930d034cda599c176c6ce80b516c46a94de9b6fe32efa65c9743a5404e8",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_matched_bias.py",
+      "git_blob": "42829e2d58ee327c7ab43fae32e0c7e0af9397b6",
+      "bytes": 4277,
+      "sha256": "499e0d460657446ccde41a373317063706d01900834eeb59377b32907105f8d9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_pair_energy.py",
+      "git_blob": "bb094042fdb4d4da622547c1b165fc0d854fadc2",
+      "bytes": 4843,
+      "sha256": "806ec67d7e3e173cc8ef0358f648a3bb1c28db0b1822d870eff6b2ea567448d6",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_radius_family.py",
+      "git_blob": "70495b255f4b22b516f364651a1d85c17c6ca112",
+      "bytes": 6429,
+      "sha256": "57eff082861fcc4261a80f64f1c50cc41b18dc0ab39c3ec22f474afe3f5da794",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_carrier_weak_radius.py",
+      "git_blob": "01bf2c2c8e421f05eea78984ea1f20ea36134575",
+      "bytes": 4649,
+      "sha256": "243b8d0381bd0ca807e209d2d47344c1f431c707c798ff07b6ec807bd4d884a5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_confocal_phase.py",
+      "git_blob": "017e0e8d68572c8de3ef05eb78510a3ae32e8b4d",
+      "bytes": 3074,
+      "sha256": "49c9d066e2548fdc3afe08dedc001b7bf70cdc8b8584922d9135913a7dc85fc9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_curved_phase.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_curved_compressibility.py",
+      "git_blob": "4215195c72e074c35e5ba308e62ea28bb1199643",
+      "bytes": 4337,
+      "sha256": "d4c21bd27aea22f4e55aa562e9c88236315acb94562cc1a6092905ed2666bfb5",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_curved_phase.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_curved_phase.py",
+      "git_blob": "ab32a7ed4918bfe503fdddd7a210698e09703608",
+      "bytes": 13005,
+      "sha256": "a4fcce44db09af35bb2ad5348a04f4119df1ab52e725691fc251d7a00264d42c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_curved_phase_balance.py",
+      "git_blob": "b04f5f53971b82098520a0b3c585f77949d72645",
+      "bytes": 2566,
+      "sha256": "a58d1fc7cf56de5514132f8f2f7f8c7ab92a8dc233ef519b800b3c578836befd",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_curved_phase.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_curved_phase_figure.py",
+      "git_blob": "1be88d62c69470934e658d3a328775df1e3cf0e1",
+      "bytes": 3447,
+      "sha256": "8d180e86e84a660aba07fb2f08802bced7729d13dda63b2eb14b7fbd63b4f2d1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_curved_phase.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_curved_phase_stability.py",
+      "git_blob": "a2c16acdb0832b74b2aaf94f214568163451bd66",
+      "bytes": 5995,
+      "sha256": "8b595f66561f4944d2bd66494fa72932f4640b317448c22313055cafcc0b70d9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flare_figure.py",
+      "git_blob": "e006e3dc3a40c62a179d7e241370cb90b832d66a",
+      "bytes": 3771,
+      "sha256": "37dcd96129c8339f4a102f3a80bc1fae59cf8f6ed17f4c13010f5d7c351b236b",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_order_and_flare.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flared_receiver.py",
+      "git_blob": "6d27faf1ae2aaa9eb878bcefebdb5f7c41d955c6",
+      "bytes": 11932,
+      "sha256": "eccab02a48db65b1760c577702d5173d8a2de84a9da739f615cdc33bced9c171",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flux_free_certificate.py",
+      "git_blob": "5325dff798e68de12795a05c4ba302088c3a1194",
+      "bytes": 5422,
+      "sha256": "288479bf72ee9eb333ecb3c08fa44332e5d7615a740f342d1d84f7b919c69e8c",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flux_handed_probe.py",
+      "git_blob": "2a62d76c46d5e9b247dd4387acc13f1c4dcd4933",
+      "bytes": 4834,
+      "sha256": "d68ec6920d4528ffd0301a8027782efbe85d889da93cc0324af7951311a37e1d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flux_patch_trials.py",
+      "git_blob": "93d8e43354aaac1dee90b47d48cb9f1bfa95f07d",
+      "bytes": 7424,
+      "sha256": "6c1c3848c8c3ad406a137ff7eb237c3321f23f743a98515c4e6e9fced7ca3cd1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flux_relaxation.wl",
+      "git_blob": "e220c90b330a3d111e8d3275968ef451cba704b5",
+      "bytes": 6937,
+      "sha256": "1425af1b3a0d33c0cd9c51dff764e75eee11f5a3379159935e175afba80f0f5d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flux_relaxation_bound.py",
+      "git_blob": "55ee2e170e035a2b4a3b6031931c5e1603b726c1",
+      "bytes": 5322,
+      "sha256": "bf5fe9750736d7a67f679c81b014f048696b8c2cc28f32b66cb693d19774f1d9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flux_ritz.py",
+      "git_blob": "34e88b6a86c785d4ce690c2c3369b781520203b2",
+      "bytes": 13864,
+      "sha256": "e87791869afd949dd524c48b146c159f5cce43bf605d3977c050f41f2f2f716b",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_flux_ritz_stability.py",
+      "git_blob": "616599260c7e3912259690eb7bab84027d70ee51",
+      "bytes": 5110,
+      "sha256": "66ac1ac6bf6d94240b0a7a13531b06d704a78eecb487a274d91b09c086e82862",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_formation_spin_match.py",
+      "git_blob": "daa3055221e88c6d0ffb8cbc343cd54ed945b77e",
+      "bytes": 4048,
+      "sha256": "827de49e3f7c3d7350297609ffd519e36f7f63311074ec67b513898c9bd4b050",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_formation_spin_match.wl",
+      "git_blob": "921332fc1a3f095fd4f5def28fbcbe956eff8e2f",
+      "bytes": 2939,
+      "sha256": "251cb1a0dd9a6eef0624efaa7b88fbc721538e9726095be02ef42252dbb6d6b4",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_free_contact.py",
+      "git_blob": "5111508b0569706604882a2c87416880e1c07c80",
+      "bytes": 6118,
+      "sha256": "26e8c7c2d70d67e6a50a3ee794ea8b57e96f77dcac665b57a1e74effd5e4c206",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_handed_pair_force.py",
+      "git_blob": "99015d37ff915ba421257978dd891576dc96745d",
+      "bytes": 4258,
+      "sha256": "a2df0926b3ef2f0aed6fe822cf4f1b78c0aa041c8b2f26c4ec833d7c59d39d34",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_handed_pair_force.wl",
+      "git_blob": "9d21c32e93b43122f64a9ec75a9311ad8be056e9",
+      "bytes": 3557,
+      "sha256": "c6f3781ef55645fb720edcb41a872e5bfc0d73a2e3e2330bfa83cd524099bf36",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_held_contact_prediction.py",
+      "git_blob": "46cbfb65b90d188b545958d8f89c64d0a73d17fd",
+      "bytes": 3196,
+      "sha256": "ded43a0437490035320a74fb92658bc5bcda936e042ed7281623f6dba6074b12",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_material_pair_hop.wl",
+      "git_blob": "361b6cc0f0f4ae5d22aa048e4ec285748a2bfd97",
+      "bytes": 3064,
+      "sha256": "c979d255db67e0f011d609a34cdd3ee54e71760b0d0fa49661579926d9c95af1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_order_jump_check.py",
+      "git_blob": "936fba2b00b322a65c7e6928b495107a1b5fff20",
+      "bytes": 3645,
+      "sha256": "8005754b60344c5856da3e7f842b97d51742c241231ea33812dba47a6829d3ff",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_order_and_flare.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_order_phase_work.py",
+      "git_blob": "128be3f25e8155127e46ce56981807a755f2ce2b",
+      "bytes": 4283,
+      "sha256": "51502d45b83e7ec22de6c20b8273d1213ea3d299bed1df28ed102910268ca2a7",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/mouth_order_and_flare.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_contact_motion.py",
+      "git_blob": "2a8cce5b76957a7867680c3226daefdfd8ddce9e",
+      "bytes": 4140,
+      "sha256": "fa2cc5f539ac1ce3de19829389eea3faf137190a993376dfa20d09ea05b6311e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_optical_loop.py",
+      "git_blob": "882bc97fe2c7fcaf1473ebcbaebf300508c4a05a",
+      "bytes": 3040,
+      "sha256": "39799393449704644ebf040b349a35e190e2d4ea746bcf486377455fe2a04aaa",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_optical_polarization.py",
+      "git_blob": "627c01313ff8e843536d297e8b243f5c6cad4129",
+      "bytes": 3040,
+      "sha256": "65fedeaae7e917350421ca2747d7d6118d236e27b5aaa79fb6ed031b64b0935f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_optical_transition.py",
+      "git_blob": "9e72a1d5f2187a15e34316eb1e14b87e46c0aec8",
+      "bytes": 4507,
+      "sha256": "1a8c3feb2d7b6f24a7e08982e3ec04890e803bc4dd7f10463924e7f8c4b1a59d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_outgoing_work.wl",
+      "git_blob": "057748b2db6db6132c2c7e01c024c815b7fa046d",
+      "bytes": 6389,
+      "sha256": "1ed5936450b037613a8de0c46c17a6d1bcf16c7e7fc8781a0f95af1511913b9e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_remote_current.py",
+      "git_blob": "f01597b11bca11898a44d148431c29061da442bd",
+      "bytes": 4649,
+      "sha256": "43a02198a706b454ad5773db783f7928136e35edc022430c98b79da38ffb6eaf",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_spacetime_flux.py",
+      "git_blob": "802efc381fbcf32c31b040c5ce6ac5f99dc83be2",
+      "bytes": 9809,
+      "sha256": "e47cc1e19ed854bffbb6f066775f3cf3be207bdccacc8f42caff91b16b9ff9c1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_pair_translating_cuts.py",
+      "git_blob": "0f4c170c230ab7f96e02810c9b2081220da857ba",
+      "bytes": 7570,
+      "sha256": "fadad190e1dbf4848f3b0c8902f3acd1efaa9448192d2fd602b62bbe7b61b427",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_radius_pivot.py",
+      "git_blob": "312452d4ba514d273604662c927439cf8788af4a",
+      "bytes": 6100,
+      "sha256": "2c4f0585d6de477fdaf7e683e8ae870213838db5f5bada6103833adf4e2aba04",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_radius_pivot_summary.py",
+      "git_blob": "1f3547e9ece3ae2a54aaf8a214732d8c7486a310",
+      "bytes": 8092,
+      "sha256": "62235b98cf5a3a9dc309c1c441791fc4f1565b99e10892b22c3768c3f2d09ca0",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_bulk_power.py",
+      "git_blob": "878a3217c05a8125a5b237842768c826c13a388f",
+      "bytes": 6181,
+      "sha256": "7aa48aed59fe70c06409053a00c981610cf5acb31fb657098ddb61625c8a0af1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_contact.py",
+      "git_blob": "1e2ee74fdf8e161c25059892679166ab48c17017",
+      "bytes": 3561,
+      "sha256": "b6d8082b847b895efeee0bb6e1cd3099afee260554ecd16943a0304b7a4e8b6a",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_exterior.py",
+      "git_blob": "55ddf432f5ffb2d2850cdbc33f06b7a087e75180",
+      "bytes": 4251,
+      "sha256": "da1b69a61d79dd22bea04d85fda58d0650305fcc9d7bab95538ef2423a1067eb",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_flux.py",
+      "git_blob": "756115c81a4547a91968428f4201a8a2715745ba",
+      "bytes": 6955,
+      "sha256": "e1c6d5dfa00c6d83664085923704c5fcdbe187394a63d7a49f2ff3495c0ca4e4",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_guidance.wl",
+      "git_blob": "d8a3f0c455375d6b1cf3708bf7e213db3c340cdd",
+      "bytes": 4415,
+      "sha256": "271e641273892c697981f0cf646c20dce8d2ddc12f9c6e12844ddaba039bb559",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_guided_power.py",
+      "git_blob": "8170a42a07c64fd17550f0f51a4f205c42892e75",
+      "bytes": 5862,
+      "sha256": "774bc2d0eb3201da3b936d701585bd48312cf586a3cf0a31ea323f28f89b333a",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_loop.wl",
+      "git_blob": "321806a749db013394efafd01c7c6362e6f8163b",
+      "bytes": 7907,
+      "sha256": "56cdda1a3fcd8df7e2a7aed5da1bcb186c86aa17bb1dd5bae23fa4f90b43a2ad",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_optical_ports.py",
+      "git_blob": "48794897d8194bbf77ad149de25013adf3559731",
+      "bytes": 5488,
+      "sha256": "2a93365c9a7ee6f116eadd7c40ad38da5938015638526f76b7cf51fa98e53567",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_power.py",
+      "git_blob": "e21379845da0d31198891bd613bd84101ef31689",
+      "bytes": 3496,
+      "sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_probes.py",
+      "git_blob": "d5722c1b879b75958b0d3810fff2cef98ee8bd32",
+      "bytes": 2599,
+      "sha256": "0edbdba326aec3f95be74804eaaa203664f7eb90368f0d3d6733d2032cbeae5e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_torsion_wave_overlap.py",
+      "git_blob": "293e798a66fc7779bdeca886a0b94d9c0919e6d0",
+      "bytes": 1641,
+      "sha256": "a0d33613ca0cd60ee3acfc9fcb4ffffdd01153aef5a70ef1fa4eee467932fcba",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/mouth_translation_load.py",
+      "git_blob": "14fdcaf680a6cc4dac534f6cbf5f336dfe6a5b70",
+      "bytes": 4734,
+      "sha256": "d297bc29313dec016ccb85a6f0560c0f59d65785d3770cdf3627df24fe5da623",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/plot_force_response_experiments.py",
+      "git_blob": "182c2c21992463ea4acd6c5cb969548520d4a393",
+      "bytes": 2308,
+      "sha256": "80589aa5cd449b316d5a77ca61263a834f2deb5a96eecc858eb72055e4d41f3d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/plot_gliding_virial_0pn.py",
+      "git_blob": "07f82ce04bb054aabd6d19ccbfff1dea82f1ceb0",
+      "bytes": 3581,
+      "sha256": "837cb47a8b2148003e7b217c4e8b441e0c70948d776bfe35fb64274fcdfa4ed0",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/rim_pair_binding_0pn.py",
+      "git_blob": "e1a6faba223c933e34b8e6eb52d22d6473ed83a2",
+      "bytes": 9282,
+      "sha256": "f3fe39689760b23f9696eb8058181bf7f0a37e6e4077469620f2e2db2e9d6e4e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/rim_pair_binding_0pn_config.json",
+      "git_blob": "91bf459d32ee997b67f8e373b7c466e7c6d82a80",
+      "bytes": 543,
+      "sha256": "b63af55f8ece8bf381f58e7fdc4c6041e6c34e05a23f53175b559225f754ffe6",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/rim_pair_binding_summary.py",
+      "git_blob": "c1d70ef9a49264cfe64430ee88349151c293f632",
+      "bytes": 3969,
+      "sha256": "5cab7ab02ef2f250a1829b28630afe93d9ebe27d43c9f356e1761f0ec91e7232",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/two_drain_energy.py",
+      "git_blob": "1b41a7777408d6ec1619f0efbc34c7a7012d00ee",
+      "bytes": 5101,
+      "sha256": "03073fd1cf0974c2e606a1bf0f91481acf8259619af2ee80b54ab4a5cda99241",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/two_drain_energy.wl",
+      "git_blob": "c50512024a589028eaa6919fccd4086b90e741c2",
+      "bytes": 4751,
+      "sha256": "d329a4810782f8b52a5dd1cd638c762c5effe5b056e818ca2a0b556ba0473a00",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_literature_extract.py",
+      "git_blob": "a1c4bb3117ae69e8e98be9f121f289d75cf82111",
+      "bytes": 1033,
+      "sha256": "39058803c8562364411226a4e7b40d28c722a5a03de861ed553beb20ec9f8341",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_literature_poppler.py",
+      "git_blob": "7b7168fb4358e3114c1689e333d8bfd6a847c964",
+      "bytes": 841,
+      "sha256": "1c7fa7782ff6fd0c9287d08b2501578c220cd1345be1e7d11560dddf67e0e13c",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_literature_vector.py",
+      "git_blob": "64b6c7734e65d887426be315416e89615a0c581d",
+      "bytes": 881,
+      "sha256": "05377c994a42974e40e371b4c1f0934658ae6bf13805a11283f73888cfe35ac1",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_models.py",
+      "git_blob": "57f9ce998141d2f56e869cb61143c1b671a20c88",
+      "bytes": 1519,
+      "sha256": "b7fb49f7f5fd0fb636b02e55abdf4da96d7384552a5b4c559275d3d6715d07a3",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_algebra.py",
+      "git_blob": "205182e7402a3919b12a41e29b2da626e87c7b81",
+      "bytes": 6539,
+      "sha256": "d1a184583c94862a286a93b99e7f4f4ffba561c456976d158a71397a6413d063",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_algebra_config.json",
+      "git_blob": "5033cde0fdf02e474e663f2b527748e663be4335",
+      "bytes": 122,
+      "sha256": "993300eab7974d4e081834c0954dc29b22daa6fa7447918a99791bbde8d55fc0",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_bounds.py",
+      "git_blob": "442c237ce239af9e2fa22a7a595b933fac3c36b7",
+      "bytes": 5612,
+      "sha256": "f9619ebb14c877bdab0ecab09eb124485de3eaf2f5988fec4a0144b93e292111",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_bounds_config.json",
+      "git_blob": "a0872bbdcffe49a68bb2084b126bb61fd9f20852",
+      "bytes": 783,
+      "sha256": "2932590acaeabe8fc37fc02ee59cb596dbb5a361f88f68907ddeeac74935287a",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_manifest.py",
+      "git_blob": "0e508afe2ec5de56c2871f0c317c77821928b6a5",
+      "bytes": 2508,
+      "sha256": "b41ada2939667aefa628711570178229b06fa6ad3c3f44f918fce083d172abc1",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_manifest_config.json",
+      "git_blob": "cf2182ef21d9d6dc99b31234b25e3d2693ecdffd",
+      "bytes": 355,
+      "sha256": "817fc9b3ca9685fda1a6445bbcaea91ccefe7c79a8ba7ea895a0f0475789c284",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_orbits.py",
+      "git_blob": "718cbbd226484004c3bca5435e8b52268534d69a",
+      "bytes": 6295,
+      "sha256": "9290cb07ccafcd227e31561c0911db11e80266a58650076b101bbe88cfd7c48a",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_orbits_config.json",
+      "git_blob": "229aa4b20565d821160466e69be359495d17cf34",
+      "bytes": 2345,
+      "sha256": "60ef6228d8e897a4bc129ae1dbd7c59125ab7ba9bb719b380aa7136179d51937",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_package.py",
+      "git_blob": "3c525bd7a76681741cf02ae7d1344247ba5f6614",
+      "bytes": 4817,
+      "sha256": "7ec81296d7fdd62c6900522fe2091a1c14c59e6dac814d385e304d5396045c6c",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_package_config.json",
+      "git_blob": "4a64eb77f7eb0d69fc38ce462ac49a470fd8ed35",
+      "bytes": 1562,
+      "sha256": "debf3438d24a781fb00083c454dd243abd0c2fe53dbad53d17918b6f04ae7336",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_preflight.py",
+      "git_blob": "5fc9e66e7ab00496bed81d7947093b862daef71c",
+      "bytes": 8469,
+      "sha256": "68bdfa9278ead96e5267c7c03daec81ced9c3e1385884f5c1c9fa135005615c4",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_preflight_config.json",
+      "git_blob": "341c3d44d06cf0a98d73561553ad4f35fedb7140",
+      "bytes": 982,
+      "sha256": "cc03b973cbc48690bf6755edc9ba807168636bf2cbaa1826767ddc0b16b50051",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_quadrupole.py",
+      "git_blob": "dc70719de200bfd59b1767bd92804ee73f8f98bb",
+      "bytes": 17210,
+      "sha256": "c4292a5e9cda7894060249aeb26d08c57583ad9e4542e28b8db8ce9be566384e",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_config.json",
+      "git_blob": "408fdae05a5f49846ca15bcee4fa5621aa3ac338",
+      "bytes": 407,
+      "sha256": "ed697af0a37d28cd235d1317e96322218152379d253812242f4c377a3d62dd9c",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_package.py",
+      "git_blob": "29c04b848797f87042e04df848b5381c7f169bdc",
+      "bytes": 5803,
+      "sha256": "615211e1080f110c4909c16ba643448f7dd7b65c43238bd93946df9196481f97",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_package_config.json",
+      "git_blob": "d6cb470a5a864935cd9c96b325b1baa18a7aba53",
+      "bytes": 1350,
+      "sha256": "5ef6cef0581002552d04638a4b38b2eff5b1dca51eeaa5b281c3f6107d7b8531",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_summary.py",
+      "git_blob": "bb877924e9f6271680cedc7dff9cef4b82d07335",
+      "bytes": 6539,
+      "sha256": "b6691fb36f37ab19b841dcae16d2c919048b5ac4a99de319c75637ba9d94fa74",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_summary_config.json",
+      "git_blob": "c57ab93c1a68f88756f8dc84d8e9f982b688a87b",
+      "bytes": 183,
+      "sha256": "cb27e9ff8f165366905ed57e4576c8d6f74c0c9146329906d4841afd0042956d",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_rays.py",
+      "git_blob": "8ce47d4ee869652f2c9085acb349fae41dad2811",
+      "bytes": 3670,
+      "sha256": "712b25c8c3204452fe6d7f2d1ff989fc0e5700e6dd2da0886966a191111994f7",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_rays_config.json",
+      "git_blob": "85a4375814b878bebe921bfdf51d4ee9b664549f",
+      "bytes": 178,
+      "sha256": "372aced3a7cb9de5837fb3e2672e51ea594ff59d504eeef7b319b8d2dcba8882",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_response.py",
+      "git_blob": "7959932bc22c87794f5e063c0013c0f0de98a6ad",
+      "bytes": 3646,
+      "sha256": "23b1699b8ab314a5466313e136ceba92facdff6add14259341a7949f0a998ec7",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_response_config.json",
+      "git_blob": "f642e0e6e06962e19e0747630d249aa301bead74",
+      "bytes": 115,
+      "sha256": "399c752825a8512b269fdd81950c72358a10e0d9b9472881ab2c6d0d081a9242",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_strength_config.json",
+      "git_blob": "5d1bbaf601d18027848258c92071ffc69554133e",
+      "bytes": 489,
+      "sha256": "391fd0137245e4843c0f7aaeda379d54391b30dfd749631aded19fb4e7a34651",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_strength_summary.py",
+      "git_blob": "436f3040dca8a10a866aa6076994979a67937c4d",
+      "bytes": 1875,
+      "sha256": "8058dff494f13998279c017b762be68164071c764fc02ab5cf9fc58ce7a91fe5",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_strength_summary_config.json",
+      "git_blob": "d7020b36837ab00a530620ea17e24a4c8cff1078",
+      "bytes": 243,
+      "sha256": "e046f135e5d4cbb9f2eab86a5c1b6e202da92395850a4a3a94d4c6e4811c2789",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_summary.py",
+      "git_blob": "9196fa9ee461555d19dbfb8fd9d76bdeff8cb580",
+      "bytes": 9083,
+      "sha256": "d6ef12c80df3b2dcbdecc8341ff5783dd0065c1976938d2387fac9c628baed88",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_summary_config.json",
+      "git_blob": "6366e0da0b7553542711e3f20fcb7742e211d92a",
+      "bytes": 730,
+      "sha256": "0c49d1625edba21aab626eeeb665face0128e736ebf8f884c3e7dcbfb10575a3",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_tensor.py",
+      "git_blob": "69bfb438732ebf51416349c6c303362038784cc5",
+      "bytes": 6050,
+      "sha256": "2aad864eb9387d454d3dcbe82da1a5a218699fab11edf4d2d108ee8ce6bf47f3",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_tensor_config.json",
+      "git_blob": "b7ffe209c6873ba98ff19ea9e42cacaf3037655b",
+      "bytes": 254,
+      "sha256": "c65ccebf167a749798d3832e06488249f0884ceed72e6e07cb4552834477b443",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_waves.py",
+      "git_blob": "4ddd2a2e6edf72001c6e50e3038813ea3dfcd7d6",
+      "bytes": 8124,
+      "sha256": "c96d25b6fa17bd55ec85f2c25bffb60a84a31c5407eaaaa9a28ae2044d8ec1c9",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage1_waves_config.json",
+      "git_blob": "bd526e4d1eedfce3da8cb0f248189ec4bf051e43",
+      "bytes": 283,
+      "sha256": "91892295bed063c8d3bfabaa1fbc049c5bee67391fc6a40d34d88f05dccdd7c8",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_corridor2_pf_and_binary.py",
+      "git_blob": "dab708d84ccff9140fb6e3eb17d2e4a405b1be75",
+      "bytes": 8631,
+      "sha256": "18914946e8c2166f4e4ec17bf46dae46d091c900c761b3d2ad8ae53c0ac46a5f",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_corridor2_pf_and_binary_config.json",
+      "git_blob": "6713c2817ea2a39b7433baa367ee9510a04369fa",
+      "bytes": 1679,
+      "sha256": "7cfca05b4103042344b2ac3d381c1001db933c503b0035b27de058f0a626c6d8",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_derivations.py",
+      "git_blob": "e111147f35bbbb9540a88f5dc2c0c729f7c943db",
+      "bytes": 15852,
+      "sha256": "a301c62b9cb48dcef2a34a2a64cb70fbc5cefef9e59ad2438367a6b1b483d72f",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_derivations_config.json",
+      "git_blob": "47c7d21dd3fb7c2de5d10e8d0aa123762d1a6505",
+      "bytes": 121,
+      "sha256": "b53658b1b064140e9ecbd8b9cf7d05ffe2142053e8e2a98fd0534a0337843263",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_package.py",
+      "git_blob": "d59ddc59e058adf15a753a07bbd7baf260cf9b80",
+      "bytes": 13189,
+      "sha256": "9dee1dcc6dae3c951e1d51818cbd7903fc4afc761c458e3ed46ca48e4cb45dfc",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_package_config.json",
+      "git_blob": "ca97b0012861c25a4ab3b2d90f03eb12e31895f2",
+      "bytes": 2121,
+      "sha256": "8151f6b47a05e43476fdf1bf7c1ab8e8606364500a9001453e4c297f9859d2b6",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_package_review_config.json",
+      "git_blob": "e2f046849b53ae14f7f72d56af41106c579c8c6a",
+      "bytes": 3116,
+      "sha256": "14864d91560024f910bf93b5a0d48fd00fc8e100877c390fb9af9bc1f8ffa66a",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_summary.py",
+      "git_blob": "af48308e1a97c854db2fc3c037633f3d22639211",
+      "bytes": 4148,
+      "sha256": "a94ba7216c696b0f1be052c9709eb685dcf988893df251276056aedb9a32db1f",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_stage2_summary_config.json",
+      "git_blob": "84e1d1ad76980256727ccb5f9a324af85b48ef4b",
+      "bytes": 797,
+      "sha256": "613c4c2820c474ce8638c9a14a1862e2db2e21dc28ca4e05e95d313f040d56ce",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_yukawa_2020_config.json",
+      "git_blob": "4868e9f13ae18d153691948920e0be913ca324ac",
+      "bytes": 313,
+      "sha256": "e223eb2f32f9f5ba115eb647931bba499d96256e0c39da1f1ca9d8ec8d3ea6ec",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_yukawa_extract.py",
+      "git_blob": "fe00f199a5d9c10ef9562f93712babc953796a64",
+      "bytes": 1955,
+      "sha256": "345bf83d5da872fd6d44fa8764fe9040fc5c0a86ffcd0ef903b57a5c6fb5f097",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/unified_1pn_yukawa_extract_config.json",
+      "git_blob": "13038c641e612460becaa2daa7b956b77a81dd36",
+      "bytes": 321,
+      "sha256": "afd324e5bdff30fbffe58654827a138895ed25e7c5bfcb3ad02497b472ef7901",
+      "selection": "primary selection"
+    },
+    {
+      "path": "software/stage1_solver/tools/virial_sink_0pn.py",
+      "git_blob": "6d2cdda56986ced11e5afeb2792ddf5b4a58db59",
+      "bytes": 6917,
+      "sha256": "7b2c862d8687726989399eb803dd745496fec1524b3a2e7b6855f8761fe63a3e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_causal_comparator.py",
+      "git_blob": "5d4b7d8de88d42105f2ff8c6edb9ad32474df865",
+      "bytes": 4697,
+      "sha256": "95e1fec0a8e8102a55c497e8563ec0bfb100d3ae5ab0a694c586e601f768a82f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_config.json",
+      "git_blob": "b0157118bc0f15230b34b98d24e150168252ec64",
+      "bytes": 512,
+      "sha256": "0c70c10902c901e42c0e0901dd5aa3887a2f9af9f95b7e7dcb450285f83b1691",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest.py",
+      "git_blob": "dd84ca6f82cfc8425262c431b7bbab051f53c190",
+      "bytes": 8581,
+      "sha256": "c32cdb79678031cf6f77f41f1bae3086bdf5f010f0bbd6c57fdead2313e12537",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_final_manifest_config.json",
+      "git_blob": "2e417921430284f84165f75d4d069c5d6252c6c5",
+      "bytes": 6223,
+      "sha256": "034a06df417856356ce48adc5677d6bcf87d01754ba5729af80b1fedff71e3bd",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m1.py",
+      "git_blob": "3126a029a3b41c1f9f820e58fcdef8740cf3d597",
+      "bytes": 7674,
+      "sha256": "796c4a712b8be940646c2c12e9507472fe156b75c54be1736627da20dcc8177e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m2.py",
+      "git_blob": "0efe1c6ce70bd00883e14afd3ce2bd0be4dd7b7c",
+      "bytes": 8544,
+      "sha256": "2a7c0631db368c85d4bb30987320d67af446e783968e1515b79e887b7b378065",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m2_config.json",
+      "git_blob": "45bf4fb422aa053b4d849a04c11b9837e30479c9",
+      "bytes": 657,
+      "sha256": "772ee8a32ec16197786d954371c79692562e6681af257f7e4aebf4de2e635e72",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_m3_config.json",
+      "git_blob": "29a4c5a8e591eaf85fd92a779237feab487a2320",
+      "bytes": 680,
+      "sha256": "a9173b2689e32418dbced8469d207b1b360c642b932cc92dd5af2cd93b3ba393",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode.py",
+      "git_blob": "b1e51c377b53a8bf5be92c9442dea864b4e65356",
+      "bytes": 4975,
+      "sha256": "45b5a7491525196253cc05036cf2ce49d4aa9034797c52bee3a065f7dd3486ef",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode_live_config.json",
+      "git_blob": "619d628e8093c416d469dd022f6c4f11373fa35b",
+      "bytes": 687,
+      "sha256": "d27edf02feb08d66ad0410e273424218f77241d9532e4b31593b356c641e93e1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_ode_summary.py",
+      "git_blob": "2908e718ba75780b89f1e7301b57497ba8efa92b",
+      "bytes": 3637,
+      "sha256": "850b8227533b836694aeb941c8298becb4d96aa032a8506415eb2ee34a617f30",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_package.py",
+      "git_blob": "913d887d090101d9943f33d59dd4fb77dbe5a45d",
+      "bytes": 5280,
+      "sha256": "6b5a75602681cef32090d800f45692de35e7d030f3c7330c2b2ae1f175530267",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_package_config.json",
+      "git_blob": "8ba185f96e111547738e8420874e8678849cdda7",
+      "bytes": 1761,
+      "sha256": "8bacff777c97cbbe4a4f22882cde23991e8b04d8c1be02a56c29131d1a236ad9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_prepare.py",
+      "git_blob": "1d9d9bb6e13823c081b94f3d9295b00b891ff02a",
+      "bytes": 5548,
+      "sha256": "ec6aff8fc04d7d4abe657846b829dec486cc924fa5a8eb457ad0503739e3a10e",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_resume_package.py",
+      "git_blob": "d336989ec55b0e2a6916b61ad34388e81c421902",
+      "bytes": 4047,
+      "sha256": "37cf3acf1d12e81311a44a9994403e64313947868919cfe17bc6716b92a29b5f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_resume_package_config.json",
+      "git_blob": "7e1954ac08cbbd515222be7b449c51824cffcac8",
+      "bytes": 2632,
+      "sha256": "f5b007c319494f07d893ec5aa74cb9690cbb9dc2d9b4cb433111bfbe0610defb",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave.py",
+      "git_blob": "7cf6a3f73e09598ae3d9f61c84b13c9a9ec82ee1",
+      "bytes": 10728,
+      "sha256": "f613d0db4086a6bb03b50603827eb94d845d4bbf50ee6c16e9b339a322c9e4de",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_causal_existing_config.json",
+      "git_blob": "3c1fe2b77f429e291e8a79c9beb8bc8a58b4d02c",
+      "bytes": 2487,
+      "sha256": "f965d096f4f6967214637c5b2a42369f22dd2df8eccdf02b7bfb2ac2fa756b07",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40.json",
+      "git_blob": "cd96dfb7674f1cdc35296fba964fe861282eab7b",
+      "bytes": 446,
+      "sha256": "ef37c5d294c85b480fe5dd27a4f47e56ffb3e686bd97864b614ac3a47a995199",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box.json",
+      "git_blob": "9b7efd92707f095fe6b630a362a217a444679f5a",
+      "bytes": 446,
+      "sha256": "2f631ac1897f78359a5159c79da09813581107f450934e686a0843ea237887d1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box384.json",
+      "git_blob": "9a58fd885b66a93f84bc1665d3ce7ad4da172814",
+      "bytes": 446,
+      "sha256": "88612b029c32e48194d58d1293c67146b4674561b68ea77df9fcd97c3308e16f",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_causal.json",
+      "git_blob": "6b5a245988eb3a1bb5f85024991a17ffbf441bdf",
+      "bytes": 446,
+      "sha256": "6a566e9bb7dbe08478d72aa30729205072b2c87b3e8c101d539b29b78a957de9",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_curved.json",
+      "git_blob": "c748a0d1ba1caa5cec537860f11011fb99b7d917",
+      "bytes": 449,
+      "sha256": "ae51a7f3c072d718b094da73624d5085882bc5138df3e6e59e8481e662696f01",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_dt.json",
+      "git_blob": "d5527138f8acbc96f14f644d79fd4ffca7c84cb4",
+      "bytes": 448,
+      "sha256": "075d208b5c591428b3708f63a95a10e85c563ffac9502f6de98b61b33079dced",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_grid.json",
+      "git_blob": "ad1a787a5aa96d6acccea6104dfd70db756d229a",
+      "bytes": 446,
+      "sha256": "e461507aaca3b88bb65eec23c6d83fce5e2d42dbb99b5ad42c1b49b5821f3d93",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80.json",
+      "git_blob": "9aa2d1279691e3bc24ddddcd7f2665fe7a1960a0",
+      "bytes": 446,
+      "sha256": "49a568736c46587bb18e698e3d3d31b7e0c388c8c43c154e8f74581c635df7ef",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box.json",
+      "git_blob": "2e387da06ef0c901fe5a311e65f5161ff7d0fb0a",
+      "bytes": 446,
+      "sha256": "a1b9dadc7027f15573e4f2aad5c2216dba170023ac068195ee67a47d08c406c1",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box384.json",
+      "git_blob": "dece07c5eb7b990b98a5caeb6fd4ddccb2ca3d35",
+      "bytes": 446,
+      "sha256": "44f9a80807003efef9036094108159a6062e22e781d64779340c2d9236bc8edd",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_dt.json",
+      "git_blob": "57f42ea48bd9a3339e3b2562f8bc346489754dcc",
+      "bytes": 448,
+      "sha256": "bcb58c8c25e9f3b5b46486c31654d67b7379b53c6a15ea142297bbf8b46660a4",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_grid.json",
+      "git_blob": "1e3ea7fd2ed9e0874831471185ff5914816c83b7",
+      "bytes": 446,
+      "sha256": "dd493ec4096b3f3846d19abd66f7eaf297401a7b5b2d09b1fb699a212c5d9854",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d40.json",
+      "git_blob": "cd1863264b65b7d309d5fba9a41b8f568789b0ed",
+      "bytes": 444,
+      "sha256": "4b8ff91b6ae61497d33d298043611de80e107acab81a1f5ce0c4f70c1ffd1136",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d80.json",
+      "git_blob": "1ccca0f86d3b36b1f5c5814b79ee078b8fa74296",
+      "bytes": 444,
+      "sha256": "046e3c00738f25b4aa2150e64113f56c0d4cdec51ed1e6f445d9840de3b9579d",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_crossing_check_config.json",
+      "git_blob": "b0652a6a8a70aa5af76d96d6f73861cefc4c632a",
+      "bytes": 2766,
+      "sha256": "77997130212841bc379c5421fea52e638c6f2473a1e9ba956cf6a294d3ea4968",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary.py",
+      "git_blob": "c21403891c89e7d39032562000af80faa2264aa3",
+      "bytes": 13860,
+      "sha256": "7c6b3e8baf306004997876cc6bce4fac7f2a5d8c95e3cf834f6d1933e67285ee",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_causal_stage1.py",
+      "git_blob": "29f2ea75d68e5bbeac52cdecee529559c272ee51",
+      "bytes": 12708,
+      "sha256": "c973cbee965ac5c028c90b5205f11e804f392f4a19de471617ce40dbf70ae844",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_config.json",
+      "git_blob": "29aba7ebc1f8e17a6c306da607b660465ef42438",
+      "bytes": 3161,
+      "sha256": "c0374f038a33d5a8a60dd9340a8275b39109ef29d35f86fe8816f265dbbce4a4",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    },
+    {
+      "path": "software/stage1_solver/tools/zero_pn_effective_wave_summary_instantaneous.py",
+      "git_blob": "8c1ddeac851a8160ab4b1520be8751afbaf96216",
+      "bytes": 7404,
+      "sha256": "47b13d4594ba0336d89256f7424b06b1d43214bf9aae53811cce8b92d008c0b2",
+      "selection": "dependency of research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"
+    }
+  ]
+}

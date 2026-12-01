@@ -1,0 +1,47 @@
+{
+  "baseline": "e3c81cde406460a86b25678e42a64454a8d12e36",
+  "time": "substrate t only",
+  "fp_wavevector_direction": [
+    2,
+    3,
+    6
+  ],
+  "fp_direction_norm": 7,
+  "fp_mass_squared_pairs": [
+    [
+      1,
+      "9/10"
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      "11/10"
+    ]
+  ],
+  "bessel_eccentricities": [
+    "1/5",
+    "3085667/5000000"
+  ],
+  "bessel_harmonics": [
+    1,
+    2,
+    3,
+    6
+  ],
+  "numeric_digits": 40,
+  "policy": "Compute and emit operands, results and residuals; no target-answer acceptance tests. No historical producer import or execution.",
+  "observation_audit_inputs": {
+    "J1738_mean": "19/10",
+    "J1738_plus": "38/10",
+    "J1738_minus": "37/10",
+    "J1738_GR": "277/10",
+    "z": "49/25",
+    "GW_upper": "7/10000000000000000",
+    "Cherenkov_chosen": "1/1000000000000000",
+    "Cherenkov_published": "2/1000000000000000"
+  },
+  "observation_audit_provenance": "J1738: Freire et al. 1205.1450 Eqs. 13\u201314 and Table 1; GW upper: Abbott et al. 1710.05834 abstract; Cherenkov published: Moore\u2013Nelson hep-ph/0106220 abstract; chosen and z are declared envelope choices. See OBSERVATIONAL_INPUTS.json and LITERATURE.md."
+}

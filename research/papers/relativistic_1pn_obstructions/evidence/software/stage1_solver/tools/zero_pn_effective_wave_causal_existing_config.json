@@ -1,0 +1,117 @@
+{
+  "late_start": 18,
+  "runs": [
+    {
+      "name": "z0_d40",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json"
+    },
+    {
+      "name": "z0_d80",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json"
+    },
+    {
+      "name": "z05_d40",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json"
+    },
+    {
+      "name": "z05_d80",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json"
+    },
+    {
+      "name": "z05_d40_dt",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json"
+    },
+    {
+      "name": "z05_d80_dt",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json"
+    },
+    {
+      "name": "z05_d40_grid",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json"
+    },
+    {
+      "name": "z05_d80_grid",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json"
+    },
+    {
+      "name": "z05_d40_box",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json"
+    },
+    {
+      "name": "z05_d80_box",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json"
+    },
+    {
+      "name": "z05_d40_curved",
+      "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json"
+    }
+  ],
+  "comparisons": [
+    {
+      "kind": "time_step",
+      "runs": [
+        "z05_d40",
+        "z05_d40_dt"
+      ]
+    },
+    {
+      "kind": "grid",
+      "runs": [
+        "z05_d40",
+        "z05_d40_grid"
+      ]
+    },
+    {
+      "kind": "box",
+      "runs": [
+        "z05_d40",
+        "z05_d40_box"
+      ]
+    },
+    {
+      "kind": "time_step",
+      "runs": [
+        "z05_d80",
+        "z05_d80_dt"
+      ]
+    },
+    {
+      "kind": "grid",
+      "runs": [
+        "z05_d80",
+        "z05_d80_grid"
+      ]
+    },
+    {
+      "kind": "box",
+      "runs": [
+        "z05_d80",
+        "z05_d80_box"
+      ]
+    }
+  ],
+  "causal_comparator": true,
+  "separation_pairs": [
+    {
+      "rim_label": "z0",
+      "runs": [
+        "z0_d40",
+        "z0_d80"
+      ]
+    },
+    {
+      "rim_label": "z05",
+      "runs": [
+        "z05_d40",
+        "z05_d80"
+      ]
+    },
+    {
+      "rim_label": "z05",
+      "runs": [
+        "z05_d40_box",
+        "z05_d80_box"
+      ]
+    }
+  ]
+}

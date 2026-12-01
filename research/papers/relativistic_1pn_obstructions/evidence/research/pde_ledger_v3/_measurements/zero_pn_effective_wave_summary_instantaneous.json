@@ -1,0 +1,1919 @@
+{
+  "config": {
+    "late_start": 18,
+    "runs": [
+      {
+        "name": "z0_d40",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json"
+      },
+      {
+        "name": "z0_d80",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json"
+      },
+      {
+        "name": "z05_d40",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json"
+      },
+      {
+        "name": "z05_d80",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json"
+      },
+      {
+        "name": "z05_d40_dt",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json"
+      },
+      {
+        "name": "z05_d80_dt",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json"
+      },
+      {
+        "name": "z05_d40_grid",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json"
+      },
+      {
+        "name": "z05_d80_grid",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json"
+      },
+      {
+        "name": "z05_d40_box",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json"
+      },
+      {
+        "name": "z05_d80_box",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json"
+      },
+      {
+        "name": "z05_d40_curved",
+        "path": "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json"
+      }
+    ],
+    "comparisons": [
+      {
+        "kind": "time_step",
+        "runs": [
+          "z05_d40",
+          "z05_d40_dt"
+        ]
+      },
+      {
+        "kind": "grid",
+        "runs": [
+          "z05_d40",
+          "z05_d40_grid"
+        ]
+      },
+      {
+        "kind": "box",
+        "runs": [
+          "z05_d40",
+          "z05_d40_box"
+        ]
+      },
+      {
+        "kind": "time_step",
+        "runs": [
+          "z05_d80",
+          "z05_d80_dt"
+        ]
+      },
+      {
+        "kind": "grid",
+        "runs": [
+          "z05_d80",
+          "z05_d80_grid"
+        ]
+      },
+      {
+        "kind": "box",
+        "runs": [
+          "z05_d80",
+          "z05_d80_box"
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "test": "wave_run_summary",
+      "name": "z0_d40",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07838725088842674,
+            0.00085398285637878
+          ],
+          [
+            0.00085398285637878,
+            0.018719124115061363
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0019894367886486917
+          ],
+          [
+            0.0019894367886486917,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.24362474422042213,
+          1.0573116842107766
+        ],
+        "D_static_infinite": [
+          0.22676157499595495,
+          0.9826334916491382
+        ],
+        "static_force_box": [
+          [
+            1.2262583380157172e-05,
+            -4.891453276944574e-22,
+            -5.86974393233349e-20
+          ],
+          [
+            -1.2262583380157172e-05,
+            -2.4412788310518082e-20,
+            1.9105660416927192e-20
+          ]
+        ],
+        "static_force_infinite": 1.1082332612584261e-05,
+        "box_force_ratio_to_open": 1.1064984068636152,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.0033510321638291125,
+          0.01340412865531645
+        ],
+        "M_isolated": [
+          0.005026548245743666,
+          0.02010619298297467
+        ],
+        "uniform_return_mass_rate": -1.3009364284311986,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 255,
+        "L": 192,
+        "dx": 0.7529411764705882,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.0797774340206825,
+        "conservative_initial_cross_image_path_time": 152.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0,
+        "separation": 40,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 255,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.9903938573039986,
+          0.9171017050487055
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.014707290007223,
+          0.9396159450574753
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9883374773888932,
+          0.9521231775511234
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.8927913688156052,
+          0.8267235202952277
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9280926621999218,
+          0.8505792949078849
+        ],
+        "raw_transverse_fraction": 1.0076137177819334e-14
+      },
+      "kinetic_transfer": 7.825674830476563e-06,
+      "field_energy_change": -7.825709554700952e-06,
+      "maximum_energy_error": 3.4724223496596096e-11,
+      "maximum_energy_error_over_transfer": 4.437217779783662e-06,
+      "maximum_momentum_error": 3.6678124802222214e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 9.006975742162488e-16,
+      "maximum_drop_residual": 2.6843111067265113e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z0_d80",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07838725088842674,
+            1.1243237951878364e-05
+          ],
+          [
+            1.1243237951878364e-05,
+            0.018719124115061367
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0009947183943243459
+          ],
+          [
+            0.0009947183943243459,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.25499030680371915,
+          1.06827290424425
+        ],
+        "D_static_infinite": [
+          0.23891036064822938,
+          0.9933641311163222
+        ],
+        "static_force_box": [
+          [
+            1.7692776200642647e-06,
+            -9.215368153311253e-21,
+            3.0717893844370843e-21
+          ],
+          [
+            -1.7692776200642585e-06,
+            8.177274539228e-21,
+            -2.6810736194190165e-20
+          ]
+        ],
+        "static_force_infinite": 2.950894073047235e-06,
+        "box_force_ratio_to_open": 0.5995734093691895,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.0033510321638291125,
+          0.01340412865531645
+        ],
+        "M_isolated": [
+          0.005026548245743666,
+          0.02010619298297467
+        ],
+        "uniform_return_mass_rate": -1.3232632110479692,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 255,
+        "L": 192,
+        "dx": 0.7529411764705882,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.0797774340206825,
+        "conservative_initial_cross_image_path_time": 112.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0,
+        "separation": 80,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 255,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.5595903434702093,
+          0.5395990632230295
+        ],
+        "acceleration_over_static_isolated_mass": [
+          0.9892573684250406,
+          0.9539163479166303
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9938387222061812,
+          0.9737770440349077
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.9291342153231975,
+          0.8959410832055602
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.964456826768373,
+          0.9218626633749727
+        ],
+        "raw_transverse_fraction": 2.6779361035148378e-14
+      },
+      "kinetic_transfer": 1.5217595118379604e-07,
+      "field_energy_change": -1.52176525859693e-07,
+      "maximum_energy_error": 6.114136974488815e-13,
+      "maximum_energy_error_over_transfer": 4.017807627897948e-06,
+      "maximum_momentum_error": 1.6371862796824583e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 2.8569251701212023e-15,
+      "maximum_drop_residual": 2.6003504904892338e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d40",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07838725088842674,
+            0.0008539828563787806
+          ],
+          [
+            0.0008539828563787798,
+            0.018719124115061363
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0019894367886486917
+          ],
+          [
+            0.0019894367886486917,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.24362474422042213,
+          1.0573116842107766
+        ],
+        "D_static_infinite": [
+          0.22676157499595495,
+          0.9826334916491382
+        ],
+        "static_force_box": [
+          [
+            1.2262583380157188e-05,
+            -1.9810385771625526e-20,
+            -1.9565813107778296e-20
+          ],
+          [
+            -1.2262583380157178e-05,
+            -1.167568136589995e-20,
+            4.457987430616345e-20
+          ]
+        ],
+        "static_force_infinite": 1.1082332612584261e-05,
+        "box_force_ratio_to_open": 1.1064984068636166,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3009364284311986,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 255,
+        "L": 192,
+        "dx": 0.7529411764705882,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.0797774340206825,
+        "conservative_initial_cross_image_path_time": 152.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 40,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 255,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.985495664309337,
+          0.9365298631436549
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.009740863080377,
+          0.9595704662958248
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9925269630330957,
+          0.9681495741567615
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.889149219483019,
+          0.844971270876597
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9120951461407302,
+          0.8611513177481536
+        ],
+        "raw_transverse_fraction": 9.538859914311797e-15
+      },
+      "kinetic_transfer": 5.911951675362685e-06,
+      "field_energy_change": -5.911960544250847e-06,
+      "maximum_energy_error": 9.85103665307463e-12,
+      "maximum_energy_error_over_transfer": 1.6662918092053401e-06,
+      "maximum_momentum_error": 3.1063209853328076e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 6.619303900874274e-16,
+      "maximum_drop_residual": 2.683964162031316e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d80",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07838725088842674,
+            1.1243237951875135e-05
+          ],
+          [
+            1.1243237951874863e-05,
+            0.018719124115061367
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0009947183943243459
+          ],
+          [
+            0.0009947183943243459,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.25499030680371915,
+          1.06827290424425
+        ],
+        "D_static_infinite": [
+          0.23891036064822938,
+          0.9933641311163222
+        ],
+        "static_force_box": [
+          [
+            1.769277620064262e-06,
+            6.91152611498344e-21,
+            3.0717893844370843e-21
+          ],
+          [
+            -1.769277620064263e-06,
+            -5.362147238838033e-22,
+            -1.8231300612049314e-20
+          ]
+        ],
+        "static_force_infinite": 2.950894073047235e-06,
+        "box_force_ratio_to_open": 0.5995734093691885,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3232632110479692,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 255,
+        "L": 192,
+        "dx": 0.7529411764705882,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.0797774340206825,
+        "conservative_initial_cross_image_path_time": 112.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 80,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 255,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.5607537315613411,
+          0.547330814395614
+        ],
+        "acceleration_over_static_isolated_mass": [
+          0.9928003418213112,
+          0.9690356485085676
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9958709117038568,
+          0.9824872862608424
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.932487192745518,
+          0.9101662213284314
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9558581138874912,
+          0.927674517538056
+        ],
+        "raw_transverse_fraction": 2.575549985458255e-14
+      },
+      "kinetic_transfer": 1.1768490887625153e-07,
+      "field_energy_change": -1.1768514193190305e-07,
+      "maximum_energy_error": 2.535402443548662e-13,
+      "maximum_energy_error_over_transfer": 2.154398952048047e-06,
+      "maximum_momentum_error": 7.098147076920849e-20,
+      "maximum_momentum_error_over_individual_body_momenta": 1.0656168121498413e-15,
+      "maximum_drop_residual": 2.6020852139652106e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d40_dt",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07838725088842674,
+            0.0008539828563787806
+          ],
+          [
+            0.0008539828563787798,
+            0.018719124115061363
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0019894367886486917
+          ],
+          [
+            0.0019894367886486917,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.24362474422042213,
+          1.0573116842107766
+        ],
+        "D_static_infinite": [
+          0.22676157499595495,
+          0.9826334916491382
+        ],
+        "static_force_box": [
+          [
+            1.2262583380157188e-05,
+            -1.9810385771625526e-20,
+            -1.9565813107778296e-20
+          ],
+          [
+            -1.2262583380157178e-05,
+            -1.167568136589995e-20,
+            4.457987430616345e-20
+          ]
+        ],
+        "static_force_infinite": 1.1082332612584261e-05,
+        "box_force_ratio_to_open": 1.1064984068636166,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3009364284311986,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 255,
+        "L": 192,
+        "dx": 0.7529411764705882,
+        "dt": 0.075,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 0.5398887170103412,
+        "conservative_initial_cross_image_path_time": 152.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 40,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 255,
+        "dt": 0.075,
+        "time_end": 24,
+        "observe_every": 16,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.9854933978514557,
+          0.9365295619404455
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.0097385408974997,
+          0.9595701576991713
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9925246805885025,
+          0.9681492628191922
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.8891471750247094,
+          0.8449709993307817
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9120930489335278,
+          0.8611510410048289
+        ],
+        "raw_transverse_fraction": 6.5440959386259005e-15
+      },
+      "kinetic_transfer": 5.9119415309746255e-06,
+      "field_energy_change": -5.911943765627217e-06,
+      "maximum_energy_error": 2.4880167370788797e-12,
+      "maximum_energy_error_over_transfer": 4.2084596473820545e-07,
+      "maximum_momentum_error": 2.4025396458092016e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 5.119609001108028e-16,
+      "maximum_drop_residual": 2.683964162031316e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d80_dt",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07838725088842674,
+            1.1243237951875135e-05
+          ],
+          [
+            1.1243237951874863e-05,
+            0.018719124115061367
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0009947183943243459
+          ],
+          [
+            0.0009947183943243459,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.25499030680371915,
+          1.06827290424425
+        ],
+        "D_static_infinite": [
+          0.23891036064822938,
+          0.9933641311163222
+        ],
+        "static_force_box": [
+          [
+            1.769277620064262e-06,
+            6.91152611498344e-21,
+            3.0717893844370843e-21
+          ],
+          [
+            -1.769277620064263e-06,
+            -5.362147238838033e-22,
+            -1.8231300612049314e-20
+          ]
+        ],
+        "static_force_infinite": 2.950894073047235e-06,
+        "box_force_ratio_to_open": 0.5995734093691885,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3232632110479692,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 255,
+        "L": 192,
+        "dx": 0.7529411764705882,
+        "dt": 0.075,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 0.5398887170103412,
+        "conservative_initial_cross_image_path_time": 112.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 80,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 255,
+        "dt": 0.075,
+        "time_end": 24,
+        "observe_every": 16,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.5607537171077601,
+          0.5473306277522222
+        ],
+        "acceleration_over_static_isolated_mass": [
+          0.9928003158766071,
+          0.9690353179022563
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9958708856776228,
+          0.9824869510650857
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.9324871683709315,
+          0.9101659108039263
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9558580889028475,
+          0.9276742010402681
+        ],
+        "raw_transverse_fraction": 1.8249672491257045e-14
+      },
+      "kinetic_transfer": 1.1768489757776585e-07,
+      "field_energy_change": -1.1768497520762977e-07,
+      "maximum_energy_error": 9.117706589734098e-14,
+      "maximum_energy_error_over_transfer": 7.747558758513719e-07,
+      "maximum_momentum_error": 1.521829551224441e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 2.284662740171323e-15,
+      "maximum_drop_residual": 2.6020852139652106e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d40_grid",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07840154842535586,
+            0.0008539828563787813
+          ],
+          [
+            0.00085398285637878,
+            0.018719124115061356
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0019894367886486917
+          ],
+          [
+            0.0019894367886486917,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.2435802940073454,
+          1.0573137120684748
+        ],
+        "D_static_infinite": [
+          0.22676157499595495,
+          0.9826334916491382
+        ],
+        "static_force_box": [
+          [
+            1.2260369542178894e-05,
+            -1.5405266563016273e-20,
+            -6.357729057752746e-20
+          ],
+          [
+            -1.2260369542178902e-05,
+            -2.388212132548653e-21,
+            4.1395676964176654e-20
+          ]
+        ],
+        "static_force_infinite": 1.1082332612584261e-05,
+        "box_force_ratio_to_open": 1.106298644046917,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3008940060758203,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 383,
+        "L": 192,
+        "dx": 0.5013054830287206,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.623917243290948,
+        "conservative_initial_cross_image_path_time": 152.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 40,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 383,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.9853567242416824,
+          0.9363624555340805
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.0097807808895263,
+          0.95957215302109
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9925284596516991,
+          0.9681521671450373
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.889184580818362,
+          0.8449729563648657
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9120966695178475,
+          0.8611538140031357
+        ],
+        "raw_transverse_fraction": 8.472112025357218e-15
+      },
+      "kinetic_transfer": 5.910146728241985e-06,
+      "field_energy_change": -5.910155609356593e-06,
+      "maximum_energy_error": 9.86655895873767e-12,
+      "maximum_energy_error_over_transfer": 1.6694270738812178e-06,
+      "maximum_momentum_error": 5.478057064762238e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 1.167517984415799e-15,
+      "maximum_drop_residual": 3.1578906156681796e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d80_grid",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07840154842535586,
+            1.1243237951872413e-05
+          ],
+          [
+            1.124323795187246e-05,
+            0.01871912411506136
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0009947183943243459
+          ],
+          [
+            0.0009947183943243459,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.25494380601750594,
+          1.0682729321739444
+        ],
+        "D_static_infinite": [
+          0.23891036064822938,
+          0.9933641311163222
+        ],
+        "static_force_box": [
+          [
+            1.7689550156152198e-06,
+            5.374651106725891e-21,
+            -4.606843805765049e-21
+          ],
+          [
+            -1.7689550156152255e-06,
+            1.2332938971768685e-20,
+            5.3621473790298625e-22
+          ]
+        ],
+        "static_force_infinite": 2.950894073047235e-06,
+        "box_force_ratio_to_open": 0.5994640850623661,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3232167381914504,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 383,
+        "L": 192,
+        "dx": 0.5013054830287206,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.623917243290948,
+        "conservative_initial_cross_image_path_time": 112.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 80,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 383,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.5606747403315845,
+          0.5472310474755933
+        ],
+        "acceleration_over_static_isolated_mass": [
+          0.9928419648857624,
+          0.9690361376469099
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9958718701021935,
+          0.9824877950074447
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.932526294741765,
+          0.9101666881298037
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.955859038922115,
+          0.9276750048261925
+        ],
+        "raw_transverse_fraction": 2.709654647749644e-14
+      },
+      "kinetic_transfer": 1.1764926417748649e-07,
+      "field_energy_change": -1.1764950344668457e-07,
+      "maximum_energy_error": 2.780067842600431e-13,
+      "maximum_energy_error_over_transfer": 2.363013370322828e-06,
+      "maximum_momentum_error": 1.2482278802150791e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 1.874220916939672e-15,
+      "maximum_drop_residual": 1.0844797282416607e-13
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d40_box",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07869312064336939,
+            0.001124098981952673
+          ],
+          [
+            0.0011240989819526752,
+            0.019012698952583534
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0019894367886486917
+          ],
+          [
+            0.0019894367886486917,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.23932758006927057,
+          1.037778600507941
+        ],
+        "D_static_infinite": [
+          0.22676157499595495,
+          0.9826334916491382
+        ],
+        "static_force_box": [
+          [
+            1.2141058589328662e-05,
+            1.1149509002792259e-20,
+            5.270676983138159e-21
+          ],
+          [
+            -1.2141058589328645e-05,
+            -2.417339833110632e-21,
+            -1.4152425932029519e-19
+          ]
+        ],
+        "static_force_infinite": 1.1082332612584261e-05,
+        "box_force_ratio_to_open": 1.0955327739885907,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.2771061805772117,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 383,
+        "L": 256,
+        "dx": 0.6684073107049608,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.217937932468211,
+        "conservative_initial_cross_image_path_time": 216.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 40,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 256,
+        "N": 383,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.9820749635701543,
+          0.9350645036916231
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.0173890932048981,
+          0.9686877411067917
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9935243744747368,
+          0.9725352270831854
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.8958885783326708,
+          0.8530039946242702
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9130148996280637,
+          0.8650563358970563
+        ],
+        "raw_transverse_fraction": 1.1811381690658803e-14
+      },
+      "kinetic_transfer": 5.875609934662288e-06,
+      "field_energy_change": -5.875618445547182e-06,
+      "maximum_energy_error": 9.389350408284258e-12,
+      "maximum_energy_error_over_transfer": 1.598021399087979e-06,
+      "maximum_momentum_error": 9.50241703496219e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 2.0306457048788258e-15,
+      "maximum_drop_residual": 4.644548634580303e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d80_box",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07869312064336939,
+            0.00018596149397839514
+          ],
+          [
+            0.00018596149397839536,
+            0.019012698952583534
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0009947183943243459
+          ],
+          [
+            0.0009947183943243459,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.25167180308185516,
+          1.0494669265667476
+        ],
+        "D_static_infinite": [
+          0.23891036064822938,
+          0.9933641311163222
+        ],
+        "static_force_box": [
+          [
+            2.7367376008149673e-06,
+            -8.100623745998652e-21,
+            6.224689825872649e-20
+          ],
+          [
+            -2.7367376008149643e-06,
+            -5.77806491506234e-21,
+            3.333498989459042e-20
+          ]
+        ],
+        "static_force_infinite": 2.950894073047235e-06,
+        "box_force_ratio_to_open": 0.9274265809171796,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3011387296486028,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 383,
+        "L": 256,
+        "dx": 0.6684073107049608,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.217937932468211,
+        "conservative_initial_cross_image_path_time": 176.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 80,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 256,
+        "N": 383,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.8708221251810956,
+          0.852661246239216
+        ],
+        "acceleration_over_static_isolated_mass": [
+          0.9988106892034261,
+          0.977980683775788
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9969208995826313,
+          0.9869896581499548
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.9381050344420651,
+          0.9185410391383345
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.956847370240815,
+          0.9319006661862302
+        ],
+        "raw_transverse_fraction": 3.7611029573985325e-14
+      },
+      "kinetic_transfer": 2.8478281086908187e-07,
+      "field_energy_change": -2.8478334290413243e-07,
+      "maximum_energy_error": 5.63209201498438e-13,
+      "maximum_energy_error_over_transfer": 1.977679761568728e-06,
+      "maximum_momentum_error": 1.3627904254691962e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 1.3143891504611977e-15,
+      "maximum_drop_residual": 4.814204590530835e-14
+    },
+    {
+      "test": "wave_run_summary",
+      "name": "z05_d40_curved",
+      "preparation": {
+        "test": "preparation",
+        "J_box": [
+          [
+            0.07838725088842674,
+            0.0008539828563787806
+          ],
+          [
+            0.0008539828563787798,
+            0.018719124115061363
+          ]
+        ],
+        "J_infinite_far_gaussian": [
+          [
+            0.07957747154594769,
+            0.0019894367886486917
+          ],
+          [
+            0.0019894367886486917,
+            0.01989436788648692
+          ]
+        ],
+        "D_static_box": [
+          0.24362474422042213,
+          1.0573116842107766
+        ],
+        "D_static_infinite": [
+          0.22676157499595495,
+          0.9826334916491382
+        ],
+        "static_force_box": [
+          [
+            1.2262583380157188e-05,
+            -1.9810385771625526e-20,
+            -1.9565813107778296e-20
+          ],
+          [
+            -1.2262583380157178e-05,
+            -1.167568136589995e-20,
+            4.457987430616345e-20
+          ]
+        ],
+        "static_force_infinite": 1.1082332612584261e-05,
+        "box_force_ratio_to_open": 1.1064984068636166,
+        "held_widths": [
+          0.9999999999999999,
+          3.9999999999999996
+        ],
+        "M_body": [
+          0.005864306286700946,
+          0.023457225146803783
+        ],
+        "M_isolated": [
+          0.007539822368615499,
+          0.030159289474461996
+        ],
+        "uniform_return_mass_rate": -1.3009364284311986,
+        "zero_mode": "Removed: PDE source is sum q_i*(f_i-1/V), with a uniform compensating return. Mean-zero phase gauge. No production return closure is inferred.",
+        "N": 255,
+        "L": 192,
+        "dx": 0.7529411764705882,
+        "dt": 0.15,
+        "time_end": 24,
+        "maximum_mode_omega_dt": 1.0797774340206825,
+        "conservative_initial_cross_image_path_time": 152.0,
+        "method": "Odd-grid rFFT Galerkin modes, velocity-Verlet RATTLE source/body constraints; no assigned carrier mass."
+      },
+      "config": {
+        "rho_3": 1,
+        "delta_phi": 0.02,
+        "c_s": 1,
+        "c_gamma": 1,
+        "c_w": 1,
+        "c": 1,
+        "rim_ratio": 0.5,
+        "separation": 40,
+        "radius_preparation": "isolated_held",
+        "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+        "L": 192,
+        "N": 255,
+        "dt": 0.15,
+        "time_end": 24,
+        "observe_every": 8,
+        "initial_relative_tangent_speed": 0.02,
+        "constraint_tolerance": 1e-13,
+        "newton_iterations": 12
+      },
+      "late_start": 18,
+      "late_means": {
+        "raw_G_over_isolated": [
+          0.985446958135692,
+          0.9365692673551486
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.0096894757000525,
+          0.9596094313490298
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9924780791863842,
+          0.9681892592375835
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.8891081503268695,
+          0.8450095535866149
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9120531595970961,
+          0.8611903824782127
+        ],
+        "raw_transverse_fraction": 0.006776371978573756
+      },
+      "kinetic_transfer": 5.53567404399747e-06,
+      "field_energy_change": -5.534752741625723e-06,
+      "maximum_energy_error": 9.32886323745663e-10,
+      "maximum_energy_error_over_transfer": 0.0001685226254889818,
+      "maximum_momentum_error": 2.0942907206639478e-19,
+      "maximum_momentum_error_over_individual_body_momenta": 4.2661822680479625e-16,
+      "maximum_drop_residual": 2.683964162031316e-14
+    },
+    {
+      "test": "wave_control_comparison",
+      "kind": "time_step",
+      "runs": [
+        "z05_d40",
+        "z05_d40_dt"
+      ],
+      "late_records": [
+        {
+          "t": 18.0,
+          "fractional_acceleration_difference": [
+            1.3815727143290451e-06,
+            3.764339904883023e-07
+          ],
+          "position_difference": 3.739394213531918e-08
+        },
+        {
+          "t": 19.2,
+          "fractional_acceleration_difference": [
+            2.1611584792629038e-06,
+            6.671135789556813e-07
+          ],
+          "position_difference": 5.352203793732335e-08
+        },
+        {
+          "t": 20.4,
+          "fractional_acceleration_difference": [
+            2.151907757841224e-06,
+            5.46400130415144e-07
+          ],
+          "position_difference": 7.368437309850972e-08
+        },
+        {
+          "t": 21.599999999999998,
+          "fractional_acceleration_difference": [
+            2.2567952952638475e-06,
+            2.980725988216292e-07
+          ],
+          "position_difference": 9.833542824896461e-08
+        },
+        {
+          "t": 22.8,
+          "fractional_acceleration_difference": [
+            2.832234871160914e-06,
+            8.939784879233833e-08
+          ],
+          "position_difference": 1.280395373958203e-07
+        },
+        {
+          "t": 24.0,
+          "fractional_acceleration_difference": [
+            3.0446535393067703e-06,
+            -2.467778656992937e-08
+          ],
+          "position_difference": 1.635269509974872e-07
+        }
+      ],
+      "maximum_abs_fractional_acceleration_difference": 3.0446535393067703e-06
+    },
+    {
+      "test": "wave_control_comparison",
+      "kind": "grid",
+      "runs": [
+        "z05_d40",
+        "z05_d40_grid"
+      ],
+      "late_records": [
+        {
+          "t": 18.0,
+          "fractional_acceleration_difference": [
+            0.00014430601415491137,
+            0.00018222848844817968
+          ],
+          "position_difference": 4.280684654963572e-05
+        },
+        {
+          "t": 19.2,
+          "fractional_acceleration_difference": [
+            0.00014439604697176584,
+            0.00018232315493328855
+          ],
+          "position_difference": 4.8520819521850504e-05
+        },
+        {
+          "t": 20.4,
+          "fractional_acceleration_difference": [
+            0.0001443089699623365,
+            0.00018242209965007713
+          ],
+          "position_difference": 5.459779648951766e-05
+        },
+        {
+          "t": 21.599999999999998,
+          "fractional_acceleration_difference": [
+            0.00014474579463521304,
+            0.0001825263562023588
+          ],
+          "position_difference": 6.103920016511634e-05
+        },
+        {
+          "t": 22.8,
+          "fractional_acceleration_difference": [
+            0.00014522567544690665,
+            0.0001826364675616918
+          ],
+          "position_difference": 6.784667074262294e-05
+        },
+        {
+          "t": 24.0,
+          "fractional_acceleration_difference": [
+            0.00014523411147047863,
+            0.00018275258079290395
+          ],
+          "position_difference": 7.502194646756909e-05
+        }
+      ],
+      "maximum_abs_fractional_acceleration_difference": 0.00018275258079290395
+    },
+    {
+      "test": "wave_control_comparison",
+      "kind": "box",
+      "runs": [
+        "z05_d40",
+        "z05_d40_box"
+      ],
+      "late_records": [
+        {
+          "t": 18.0,
+          "fractional_acceleration_difference": [
+            0.003300869995729009,
+            0.001509628040225318
+          ],
+          "position_difference": 0.000947504948827112
+        },
+        {
+          "t": 19.2,
+          "fractional_acceleration_difference": [
+            0.0033976963283512316,
+            0.0015528247128048704
+          ],
+          "position_difference": 0.001067084452857497
+        },
+        {
+          "t": 20.4,
+          "fractional_acceleration_difference": [
+            0.0035002304472306245,
+            0.001610220913003971
+          ],
+          "position_difference": 0.0011948473924352663
+        },
+        {
+          "t": 21.599999999999998,
+          "fractional_acceleration_difference": [
+            0.003609196009904678,
+            0.0016728495816594627
+          ],
+          "position_difference": 0.0013310653116705069
+        },
+        {
+          "t": 22.8,
+          "fractional_acceleration_difference": [
+            0.0037241228544351444,
+            0.001736105323878712
+          ],
+          "position_difference": 0.0014760260232333268
+        },
+        {
+          "t": 24.0,
+          "fractional_acceleration_difference": [
+            0.003844488216107297,
+            0.0017988982854431792
+          ],
+          "position_difference": 0.0016300330717097145
+        }
+      ],
+      "maximum_abs_fractional_acceleration_difference": 0.003844488216107297
+    },
+    {
+      "test": "wave_control_comparison",
+      "kind": "time_step",
+      "runs": [
+        "z05_d80",
+        "z05_d80_dt"
+      ],
+      "late_records": [
+        {
+          "t": 18.0,
+          "fractional_acceleration_difference": [
+            -4.939715266529455e-07,
+            4.2400192909863947e-07
+          ],
+          "position_difference": 6.809162172385692e-10
+        },
+        {
+          "t": 19.2,
+          "fractional_acceleration_difference": [
+            1.5387991113373214e-06,
+            7.150053857932449e-07
+          ],
+          "position_difference": 7.651109166409877e-10
+        },
+        {
+          "t": 20.4,
+          "fractional_acceleration_difference": [
+            1.4938610439405257e-06,
+            5.734794608994122e-07
+          ],
+          "position_difference": 8.25357075193626e-10
+        },
+        {
+          "t": 21.599999999999998,
+          "fractional_acceleration_difference": [
+            -3.078355662673832e-07,
+            3.016778622284567e-07
+          ],
+          "position_difference": 8.540419001892352e-10
+        },
+        {
+          "t": 22.8,
+          "fractional_acceleration_difference": [
+            -1.4553292451506443e-06,
+            7.661765973375208e-08
+          ],
+          "position_difference": 8.804811186776291e-10
+        },
+        {
+          "t": 24.0,
+          "fractional_acceleration_difference": [
+            -6.196055559268331e-07,
+            -4.489729082035268e-08
+          ],
+          "position_difference": 9.218147209182312e-10
+        }
+      ],
+      "maximum_abs_fractional_acceleration_difference": 1.5387991113373214e-06
+    },
+    {
+      "test": "wave_control_comparison",
+      "kind": "grid",
+      "runs": [
+        "z05_d80",
+        "z05_d80_grid"
+      ],
+      "late_records": [
+        {
+          "t": 18.0,
+          "fractional_acceleration_difference": [
+            0.0001423284023795967,
+            0.00018252270704913765
+          ],
+          "position_difference": 6.030826528393492e-06
+        },
+        {
+          "t": 19.2,
+          "fractional_acceleration_difference": [
+            0.0001423973398548156,
+            0.00018254042247497132
+          ],
+          "position_difference": 6.830233287961881e-06
+        },
+        {
+          "t": 20.4,
+          "fractional_acceleration_difference": [
+            0.0001407439393679525,
+            0.00018255912589329573
+          ],
+          "position_difference": 7.679398393789564e-06
+        },
+        {
+          "t": 21.599999999999998,
+          "fractional_acceleration_difference": [
+            0.00013960440857329554,
+            0.000182578848280501
+          ],
+          "position_difference": 8.578332018294226e-06
+        },
+        {
+          "t": 22.8,
+          "fractional_acceleration_difference": [
+            0.00014019542969116963,
+            0.00018259959788868507
+          ],
+          "position_difference": 9.52706083851996e-06
+        },
+        {
+          "t": 24.0,
+          "fractional_acceleration_difference": [
+            0.00014159654313818372,
+            0.00018262139393370732
+          ],
+          "position_difference": 1.0525640709478336e-05
+        }
+      ],
+      "maximum_abs_fractional_acceleration_difference": 0.00018262139393370732
+    },
+    {
+      "test": "wave_control_comparison",
+      "kind": "box",
+      "runs": [
+        "z05_d80",
+        "z05_d80_box"
+      ],
+      "late_records": [
+        {
+          "t": 18.0,
+          "fractional_acceleration_difference": [
+            -0.3568266141627121,
+            -0.3587756474681356
+          ],
+          "position_difference": 0.02221713124181728
+        },
+        {
+          "t": 19.2,
+          "fractional_acceleration_difference": [
+            -0.356765257274872,
+            -0.35874746045925315
+          ],
+          "position_difference": 0.02523802878824514
+        },
+        {
+          "t": 20.4,
+          "fractional_acceleration_difference": [
+            -0.35670125923751334,
+            -0.35871021423782035
+          ],
+          "position_difference": 0.028451303479328685
+        },
+        {
+          "t": 21.599999999999998,
+          "fractional_acceleration_difference": [
+            -0.3566331855620978,
+            -0.35866975473222074
+          ],
+          "position_difference": 0.03185697679298315
+        },
+        {
+          "t": 22.8,
+          "fractional_acceleration_difference": [
+            -0.3565602480133721,
+            -0.3586290211900034
+          ],
+          "position_difference": 0.035455071936546796
+        },
+        {
+          "t": 24.0,
+          "fractional_acceleration_difference": [
+            -0.35648303081776966,
+            -0.3585886469817844
+          ],
+          "position_difference": 0.03924561342225552
+        }
+      ],
+      "maximum_abs_fractional_acceleration_difference": 0.3587756474681356
+    },
+    {
+      "test": "wave_separation_comparison",
+      "rim_label": "z0",
+      "final_acceleration_ratio": [
+        7.3768924342233575,
+        7.045794183721862
+      ],
+      "current_inverse_square_ratio": 4.179061545221719,
+      "d40_late": {
+        "raw_G_over_isolated": [
+          0.9903938573039986,
+          0.9171017050487055
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.014707290007223,
+          0.9396159450574753
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9883374773888932,
+          0.9521231775511234
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.8927913688156052,
+          0.8267235202952277
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9280926621999218,
+          0.8505792949078849
+        ],
+        "raw_transverse_fraction": 1.0076137177819334e-14
+      },
+      "d80_late": {
+        "raw_G_over_isolated": [
+          0.5595903434702093,
+          0.5395990632230295
+        ],
+        "acceleration_over_static_isolated_mass": [
+          0.9892573684250406,
+          0.9539163479166303
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9938387222061812,
+          0.9737770440349077
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.9291342153231975,
+          0.8959410832055602
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.964456826768373,
+          0.9218626633749727
+        ],
+        "raw_transverse_fraction": 2.6779361035148378e-14
+      },
+      "scope": "Raw periodic measurements plus explicitly model-dependent static image/local-self-mass corrections; neither correction is a replacement trajectory."
+    },
+    {
+      "test": "wave_separation_comparison",
+      "rim_label": "z05",
+      "final_acceleration_ratio": [
+        7.22054023347528,
+        7.005390517406287
+      ],
+      "current_inverse_square_ratio": 4.115600715947184,
+      "d40_late": {
+        "raw_G_over_isolated": [
+          0.985495664309337,
+          0.9365298631436549
+        ],
+        "acceleration_over_static_isolated_mass": [
+          1.009740863080377,
+          0.9595704662958248
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9925269630330957,
+          0.9681495741567615
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.889149219483019,
+          0.844971270876597
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9120951461407302,
+          0.8611513177481536
+        ],
+        "raw_transverse_fraction": 9.538859914311797e-15
+      },
+      "d80_late": {
+        "raw_G_over_isolated": [
+          0.5607537315613411,
+          0.547330814395614
+        ],
+        "acceleration_over_static_isolated_mass": [
+          0.9928003418213112,
+          0.9690356485085676
+        ],
+        "acceleration_over_local_self_dressed_benchmark": [
+          0.9958709117038568,
+          0.9824872862608424
+        ],
+        "force_image_corrected_G_over_isolated": [
+          0.932487192745518,
+          0.9101662213284314
+        ],
+        "force_and_local_mass_corrected_G_over_isolated": [
+          0.9558581138874912,
+          0.927674517538056
+        ],
+        "raw_transverse_fraction": 2.575549985458255e-14
+      },
+      "scope": "Raw periodic measurements plus explicitly model-dependent static image/local-self-mass corrections; neither correction is a replacement trajectory."
+    }
+  ],
+  "source_sha256": "47b13d4594ba0336d89256f7424b06b1d43214bf9aae53811cce8b92d008c0b2",
+  "input_sha256": {
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json": "1735dd17c7a0e5e3699a1a8027eef7fe496504b098eaaa5451a842a79117ae54",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json": "d3747989a1787607a4770722cf0082810563913974fa280185b5a11b13c12fb5",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json": "a5b7468c6154a8f63b6a4f78aad40083889614bce0f956bc060014f8faac3fa7",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json": "f4e9e505d72eea82c71a65f01d9e9017d2b6c4c8f8399de1261c9fb9380ec07f",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json": "2cf6a8fa53035cd3d9f5f8aebc7d7e34f449b5752f26202594699c3e349c1bd8",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json": "8800445ad8179682df3630903c00b33986388bb53961cd420f8bbd9a51f7f12c",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json": "94ce7dd3505108714f76f6d83d1cbdaee2fe7b4169cd46742d23928a24294a89",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json": "accfff72f3801711f3c260b18152154f806fd55e5a17e1a4cf374ee33092d552",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json": "99878fd359b157cbf66d87a0628efd28ed802d5d78131ea4b5ad8d6466a30c9a",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json": "0091e61ab71eb7b20820cce001f37c7b8acd20f1bb081486365c01500eef8209",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json": "cbc5b2b3700bbae48b4495c0943d15268f96ecdf5441766a889126d400512b58"
+  }
+}

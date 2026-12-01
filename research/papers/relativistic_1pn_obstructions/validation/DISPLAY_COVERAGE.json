@@ -1,0 +1,1207 @@
+[
+  {
+    "equation": "conventions",
+    "status": "definitions; not dynamical predictions",
+    "paired_records": {
+      "s1.A": [
+        "s1.A"
+      ],
+      "display.metric_B": [
+        "display.metric_B",
+        "display.metric_B_residual"
+      ]
+    },
+    "dimension_checks": [
+      "conventions.1",
+      "conventions.2",
+      "conventions.3",
+      "conventions.4",
+      "conventions.5"
+    ]
+  },
+  {
+    "equation": "scalarparent",
+    "status": "declared S1 parent, with c_s=c; varied/expanded, not derived from medium",
+    "paired_records": {
+      "s1.parent": [
+        "s1.parent"
+      ],
+      "display.scalar_field_cubic": [
+        "display.scalar_field_cubic"
+      ]
+    },
+    "dimension_checks": [
+      "scalar_action.1",
+      "scalar_action.2",
+      "scalar_action.3",
+      "scalar_action.4",
+      "scalar_action.5"
+    ]
+  },
+  {
+    "equation": "sourceweight",
+    "status": "derived within declared action",
+    "paired_records": {
+      "s1.charge": [
+        "s1.charge"
+      ],
+      "s1.free4": [
+        "s1.free4"
+      ],
+      "s1.quadratic": [
+        "s1.quadratic"
+      ]
+    },
+    "dimension_checks": [
+      "scalar_action.1",
+      "scalar_action.2",
+      "scalar_action.3",
+      "scalar_action.4",
+      "scalar_action.5",
+      "pair.1",
+      "pair.2",
+      "pair.3",
+      "pair.4",
+      "pair.5"
+    ]
+  },
+  {
+    "equation": "scalarpair",
+    "status": "derived within declared action",
+    "paired_records": {
+      "s2.pair": [
+        "s2.pair"
+      ],
+      "s1.s2_difference": [
+        "s1.s2_difference"
+      ],
+      "kernel.inverse": [
+        "kernel.inverse"
+      ],
+      "kernel.exchange": [
+        "kernel.exchange"
+      ],
+      "kernel.mixed_time": [
+        "kernel.mixed_time"
+      ],
+      "kernel.mixed_hessian_residual": [
+        "kernel.mixed_hessian_residual"
+      ],
+      "kernel.control_": [
+        "kernel.control_boost_delta",
+        "kernel.control_inverse",
+        "kernel.control_s1_C_delta",
+        "kernel.control_s1_pair_delta",
+        "kernel.control_s1_ratio_delta",
+        "kernel.control_s2_C_delta",
+        "kernel.control_s2_pair_delta",
+        "kernel.control_s2_ratio_delta"
+      ],
+      "kernel.bih_laplacian": [
+        "kernel.bih_laplacian"
+      ]
+    },
+    "dimension_checks": [
+      "kernel.1",
+      "kernel.2",
+      "kernel.3",
+      "kernel.4",
+      "pair.1",
+      "pair.2",
+      "pair.3",
+      "pair.4",
+      "pair.5"
+    ]
+  },
+  {
+    "equation": "relative",
+    "status": "declared general conservative 1PN form; averaged below",
+    "paired_records": {
+      "delaunay.H": [
+        "delaunay.H"
+      ],
+      "s1.A": [
+        "s1.A"
+      ],
+      "s1.B": [
+        "s1.B"
+      ],
+      "s1.C": [
+        "s1.C"
+      ],
+      "s1.D": [
+        "s1.D"
+      ]
+    },
+    "dimension_checks": [
+      "relative.1",
+      "relative.2",
+      "relative.3",
+      "relative.4"
+    ]
+  },
+  {
+    "equation": "delaunay",
+    "status": "derived within declared action",
+    "paired_records": {
+      "delaunay.ratio": [
+        "delaunay.ratio"
+      ],
+      "delaunay.average": [
+        "delaunay.average1",
+        "delaunay.average2",
+        "delaunay.average3"
+      ]
+    },
+    "dimension_checks": [
+      "delaunay.1",
+      "delaunay.2",
+      "delaunay.3",
+      "delaunay.4"
+    ]
+  },
+  {
+    "equation": "s1coeff",
+    "status": "derived within declared action",
+    "paired_records": {
+      "s1.A": [
+        "s1.A"
+      ],
+      "s1.B": [
+        "s1.B"
+      ],
+      "s1.C": [
+        "s1.C"
+      ],
+      "s1.D": [
+        "s1.D"
+      ],
+      "s1.ratio": [
+        "s1.ratio"
+      ],
+      "s1.s2_difference": [
+        "s1.s2_difference"
+      ]
+    },
+    "dimension_checks": [
+      "relative.1",
+      "relative.2",
+      "relative.3",
+      "relative.4",
+      "delaunay.1",
+      "delaunay.2",
+      "delaunay.3",
+      "delaunay.4"
+    ]
+  },
+  {
+    "equation": "s2ratio",
+    "status": "derived within declared action",
+    "paired_records": {
+      "s2.ratio": [
+        "s2.ratio"
+      ],
+      "s2.B": [
+        "s2.B"
+      ],
+      "s2.C": [
+        "s2.C"
+      ],
+      "s2.nu_independent_chi": [
+        "s2.nu_independent_chi"
+      ],
+      "s2.testmass_fit": [
+        "s2.testmass_fit"
+      ]
+    },
+    "dimension_checks": [
+      "delaunay.1",
+      "delaunay.2",
+      "delaunay.3",
+      "delaunay.4",
+      "boost.1",
+      "boost.2",
+      "boost.3"
+    ]
+  },
+  {
+    "equation": "boost",
+    "status": "derived within declared action",
+    "paired_records": {
+      "s2.boost": [
+        "s2.boost",
+        "s2.boost_residual"
+      ],
+      "s2.boost_residual": [
+        "s2.boost_residual"
+      ]
+    },
+    "dimension_checks": [
+      "boost.1",
+      "boost.2",
+      "boost.3"
+    ]
+  },
+  {
+    "equation": "laue",
+    "status": "product rule plus stationary closed-stress boundary assumption; mass identification conditional",
+    "paired_records": {
+      "display.laue_product": [
+        "display.laue_product0",
+        "display.laue_product1",
+        "display.laue_product2"
+      ],
+      "laue.": [
+        "laue.energy_boost",
+        "laue.trace_boost",
+        "laue.virial_trace_shift"
+      ]
+    },
+    "dimension_checks": [
+      "laue.1",
+      "laue.2",
+      "laue.3"
+    ]
+  },
+  {
+    "equation": "clocks",
+    "status": "declared Maxwell and matter laws; logarithmic consequences checked",
+    "paired_records": {
+      "clock.": [
+        "clock.bohr",
+        "clock.coordinate_mass",
+        "clock.coscaled0",
+        "clock.coscaled1",
+        "clock.coscaled2",
+        "clock.fine",
+        "clock.metric_index",
+        "clock.ne",
+        "clock.nlen",
+        "clock.nm",
+        "clock.nmass",
+        "clock.nrad",
+        "clock.rest",
+        "clock.unmatched0",
+        "clock.unmatched1",
+        "clock.unmatched2",
+        "clock.unmatched_fine"
+      ],
+      "display.ray_speed2": [
+        "display.ray_speed2"
+      ]
+    },
+    "dimension_checks": [
+      "clocks.1",
+      "clocks.2",
+      "clocks.3",
+      "clocks.4",
+      "clocks.5",
+      "clocks.6",
+      "clocks.7"
+    ]
+  },
+  {
+    "equation": "clockexponents",
+    "status": "derived within declared action",
+    "paired_records": {
+      "clock.ne": [
+        "clock.ne"
+      ],
+      "clock.nm": [
+        "clock.nm",
+        "clock.nmass"
+      ],
+      "clock.nmass": [
+        "clock.nmass"
+      ],
+      "clock.nlen": [
+        "clock.nlen"
+      ],
+      "clock.nrad": [
+        "clock.nrad"
+      ]
+    },
+    "dimension_checks": [
+      "clock_exponents.1",
+      "clock_exponents.2",
+      "clock_exponents.3"
+    ]
+  },
+  {
+    "equation": "coordmass",
+    "status": "first-order metric expansion and declared clock normalization only",
+    "paired_records": {
+      "display.coord_mass": [
+        "display.coord_mass"
+      ],
+      "display.clock_tau": [
+        "display.clock_tau"
+      ],
+      "clock.rest": [
+        "clock.rest"
+      ]
+    },
+    "dimension_checks": [
+      "conventions.1",
+      "conventions.2",
+      "conventions.3",
+      "conventions.4",
+      "conventions.5",
+      "metric.1",
+      "metric.2",
+      "metric.3"
+    ]
+  },
+  {
+    "equation": "slabfunctional",
+    "status": "declared local functional, symbolically varied",
+    "paired_records": {
+      "slab.variation": [
+        "slab.variation"
+      ]
+    },
+    "dimension_checks": [
+      "slab_functional.1",
+      "slab_functional.2",
+      "slab_functional.3",
+      "slab_functional.4"
+    ]
+  },
+  {
+    "equation": "slabEL",
+    "status": "far from screening scale; point-source linearization",
+    "paired_records": {
+      "slab.variation": [
+        "slab.variation"
+      ],
+      "slab.flux": [
+        "slab.flux"
+      ],
+      "slab.amplitude": [
+        "slab.amplitude"
+      ],
+      "display.slab_linear": [
+        "display.slab_linear"
+      ],
+      "display.screening_length2": [
+        "display.screening_length2"
+      ]
+    },
+    "dimension_checks": [
+      "slab_el.1",
+      "slab_el.2",
+      "slab_el.3",
+      "slab_el.4",
+      "slab_matching.1",
+      "slab_matching.2",
+      "slab_matching.3",
+      "slab_matching.4",
+      "slab_matching.5"
+    ]
+  },
+  {
+    "equation": "slabmatch",
+    "status": "derived within declared action",
+    "paired_records": {
+      "slab.lambda": [
+        "slab.lambda"
+      ],
+      "slab.pair": [
+        "slab.pair"
+      ],
+      "slab.force": [
+        "slab.force"
+      ],
+      "slab.fraction": [
+        "slab.fraction"
+      ]
+    },
+    "dimension_checks": [
+      "slab_matching.1",
+      "slab_matching.2",
+      "slab_matching.3",
+      "slab_matching.4",
+      "slab_matching.5"
+    ]
+  },
+  {
+    "equation": "optics",
+    "status": "constitutive optical index imposed; coefficients matched to isotropic GR",
+    "paired_records": {
+      "optics.index": [
+        "optics.index"
+      ],
+      "optics.beta1": [
+        "optics.beta1"
+      ],
+      "optics.beta2": [
+        "optics.beta2"
+      ]
+    },
+    "dimension_checks": [
+      "optics.1",
+      "optics.2",
+      "optics.3"
+    ]
+  },
+  {
+    "equation": "nonlinear",
+    "status": "one smooth nonlinear completion; not unique or independently predicted",
+    "paired_records": {
+      "optics.p": [
+        "optics.p"
+      ],
+      "optics.cglobal": [
+        "optics.cglobal"
+      ],
+      "optics.superposition_cross": [
+        "optics.superposition_cross"
+      ]
+    },
+    "dimension_checks": [
+      "optics.1",
+      "optics.2",
+      "optics.3"
+    ]
+  },
+  {
+    "equation": "densityfloor",
+    "status": "conditional dimensional/gravitational response estimate, order-one factors unspecified",
+    "paired_records": {
+      "density.": [
+        "density.Lmed",
+        "density.floor"
+      ]
+    },
+    "dimension_checks": [
+      "density_floor.1",
+      "density_floor.2"
+    ]
+  },
+  {
+    "equation": "t1",
+    "status": "declared STF material action; g_Q is dimensionless",
+    "paired_records": {
+      "t1.divergence": [
+        "t1.divergence0",
+        "t1.divergence1",
+        "t1.divergence2",
+        "t1.divergence3",
+        "t1.divergence4"
+      ],
+      "t1.moving_dust": [
+        "t1.moving_dust0",
+        "t1.moving_dust1",
+        "t1.moving_dust2",
+        "t1.moving_dust3",
+        "t1.moving_dust4"
+      ],
+      "t1.dust": [
+        "t1.dust0",
+        "t1.dust1",
+        "t1.dust2",
+        "t1.dust3",
+        "t1.dust4"
+      ]
+    },
+    "dimension_checks": [
+      "t1.1",
+      "t1.2",
+      "t1.3",
+      "t1.4",
+      "t1.5"
+    ]
+  },
+  {
+    "equation": "fpaction",
+    "status": "declared unreduced quadratic action; overall dimensional prefactor suppressed",
+    "paired_records": {
+      "fp.hessian": [
+        "fp.hessian.0.0",
+        "fp.hessian.0.1",
+        "fp.hessian.0.2",
+        "fp.hessian.0.3",
+        "fp.hessian.0.4",
+        "fp.hessian.0.5",
+        "fp.hessian.0.6",
+        "fp.hessian.0.7",
+        "fp.hessian.0.8",
+        "fp.hessian.0.9",
+        "fp.hessian.1.1",
+        "fp.hessian.1.2",
+        "fp.hessian.1.3",
+        "fp.hessian.1.4",
+        "fp.hessian.1.5",
+        "fp.hessian.1.6",
+        "fp.hessian.1.7",
+        "fp.hessian.1.8",
+        "fp.hessian.1.9",
+        "fp.hessian.2.2",
+        "fp.hessian.2.3",
+        "fp.hessian.2.4",
+        "fp.hessian.2.5",
+        "fp.hessian.2.6",
+        "fp.hessian.2.7",
+        "fp.hessian.2.8",
+        "fp.hessian.2.9",
+        "fp.hessian.3.3",
+        "fp.hessian.3.4",
+        "fp.hessian.3.5",
+        "fp.hessian.3.6",
+        "fp.hessian.3.7",
+        "fp.hessian.3.8",
+        "fp.hessian.3.9",
+        "fp.hessian.4.4",
+        "fp.hessian.4.5",
+        "fp.hessian.4.6",
+        "fp.hessian.4.7",
+        "fp.hessian.4.8",
+        "fp.hessian.4.9",
+        "fp.hessian.5.5",
+        "fp.hessian.5.6",
+        "fp.hessian.5.7",
+        "fp.hessian.5.8",
+        "fp.hessian.5.9",
+        "fp.hessian.6.6",
+        "fp.hessian.6.7",
+        "fp.hessian.6.8",
+        "fp.hessian.6.9",
+        "fp.hessian.7.7",
+        "fp.hessian.7.8",
+        "fp.hessian.7.9",
+        "fp.hessian.8.8",
+        "fp.hessian.8.9",
+        "fp.hessian.9.9"
+      ],
+      "fp.determinant": [
+        "fp.determinant"
+      ]
+    },
+    "dimension_checks": [
+      "fp_action.1",
+      "fp_action.2",
+      "fp_action.3",
+      "fp_action.4",
+      "fp_action.5"
+    ]
+  },
+  {
+    "equation": "fppoles",
+    "status": "tensor units c_gw=1; restore omega/c_gw",
+    "paired_records": {
+      "fp.determinant": [
+        "fp.determinant"
+      ],
+      "fp.pole_": [
+        "fp.pole_high0",
+        "fp.pole_high1",
+        "fp.pole_low0",
+        "fp.pole_low1",
+        "fp.pole_tuned0"
+      ],
+      "fp.multiplicity_": [
+        "fp.multiplicity_high0",
+        "fp.multiplicity_high1",
+        "fp.multiplicity_low0",
+        "fp.multiplicity_low1",
+        "fp.multiplicity_tuned0"
+      ],
+      "fp.residue_": [
+        "fp.residue_high0",
+        "fp.residue_high1",
+        "fp.residue_low0",
+        "fp.residue_low1",
+        "fp.residue_tuned0"
+      ]
+    },
+    "dimension_checks": [
+      "fp_poles.1",
+      "fp_poles.2",
+      "fp_poles.3",
+      "fp_determinants.1",
+      "fp_determinants.2"
+    ]
+  },
+  {
+    "equation": "fpdetunings",
+    "status": "specified trace/vector ablations and conserved-source normalization",
+    "paired_records": {
+      "fp.massless_residue": [
+        "fp.massless_residue"
+      ],
+      "fp.vector_kinetic": [
+        "fp.vector_kinetic0",
+        "fp.vector_kinetic1"
+      ],
+      "fp.exchange_": [
+        "fp.exchange_massive",
+        "fp.exchange_massless"
+      ],
+      "fp.gamma": [
+        "fp.gamma"
+      ],
+      "fp.light_ratio": [
+        "fp.light_ratio"
+      ]
+    },
+    "dimension_checks": [
+      "fp_poles.1",
+      "fp_poles.2",
+      "fp_poles.3"
+    ]
+  },
+  {
+    "equation": "metriccoeff",
+    "status": "declared metric action coefficients; EIH/GR reference by construction",
+    "paired_records": {
+      "ppn.ratio": [
+        "ppn.ratio"
+      ],
+      "ppn.eh": [
+        "ppn.eh"
+      ],
+      "ppn.linear": [
+        "ppn.linear"
+      ],
+      "display.metric_B_residual": [
+        "display.metric_B_residual"
+      ],
+      "display.metric_C_residual": [
+        "display.metric_C_residual"
+      ]
+    },
+    "dimension_checks": [
+      "delaunay.1",
+      "delaunay.2",
+      "delaunay.3",
+      "delaunay.4",
+      "eh.1",
+      "eh.2"
+    ]
+  },
+  {
+    "equation": "t3b",
+    "status": "declared linear Einstein-frame conformal matter law, not generic scalar tensor theory",
+    "paired_records": {
+      "t3b.": [
+        "t3b.beta",
+        "t3b.beta0",
+        "t3b.gamma",
+        "t3b.ratio"
+      ]
+    },
+    "dimension_checks": [
+      "t3b.1",
+      "t3b.2",
+      "t3b.3",
+      "t3b.4"
+    ]
+  },
+  {
+    "equation": "quadsource",
+    "status": "prescribed conserved signed perturbation, not positive binary matter",
+    "paired_records": {
+      "source.": [
+        "source.continuity",
+        "source.moment_dipole",
+        "source.moment_monopole",
+        "source.moment_quadrupole",
+        "source.momentum0",
+        "source.momentum1",
+        "source.momentum2",
+        "source.ramp00",
+        "source.ramp01",
+        "source.ramp10",
+        "source.ramp11",
+        "source.ramp20",
+        "source.ramp21",
+        "source.ramp30",
+        "source.ramp31",
+        "source.third_norm"
+      ]
+    },
+    "dimension_checks": [
+      "quadrupole_source.1",
+      "quadrupole_source.2",
+      "quadrupole_source.3",
+      "quadrupole_source.4",
+      "quadrupole_source.5",
+      "quadrupole_source.6",
+      "quadrupole_source.7"
+    ]
+  },
+  {
+    "equation": "wave",
+    "status": "imposed TT wave equation and reference radiation normalization",
+    "paired_records": {
+      "kepler.quad_norm": [
+        "kepler.quad_norm"
+      ],
+      "kepler.pm": [
+        "kepler.pm0",
+        "kepler.pm1"
+      ]
+    },
+    "dimension_checks": [
+      "wave.1",
+      "wave.2",
+      "wave.3",
+      "wave.4",
+      "quadrupole_power.1",
+      "quadrupole_power.2",
+      "quadrupole_power.3"
+    ]
+  },
+  {
+    "equation": "ttkernels",
+    "status": "derived within declared action",
+    "paired_records": {
+      "tt.": [
+        "tt.biharmonic_residual",
+        "tt.ffour_residual",
+        "tt.ftwo_residual",
+        "tt.helmholtz_residual",
+        "tt.poisson_residual",
+        "tt.polar_kernel"
+      ]
+    },
+    "dimension_checks": [
+      "tt_kernel.1",
+      "tt_kernel.2",
+      "tt_kernel.3",
+      "tt_kernel.4",
+      "tt_kernel.5",
+      "tt_kernel.6",
+      "tt_kernel.7"
+    ]
+  },
+  {
+    "equation": "ttpolar",
+    "status": "derived within declared action",
+    "paired_records": {
+      "display.tt_polar": [
+        "display.tt_polar"
+      ],
+      "tt.": [
+        "tt.biharmonic_residual",
+        "tt.ffour_residual",
+        "tt.ftwo_residual",
+        "tt.helmholtz_residual",
+        "tt.poisson_residual",
+        "tt.polar_kernel"
+      ]
+    },
+    "dimension_checks": [
+      "tt_kernel.1",
+      "tt_kernel.2",
+      "tt_kernel.3",
+      "tt_kernel.4",
+      "tt_kernel.5",
+      "tt_kernel.6",
+      "tt_kernel.7"
+    ]
+  },
+  {
+    "equation": "t1power",
+    "status": "on-shell radial phase space and Gaussian form factor; source normalization fixed",
+    "paired_records": {
+      "t1.angular": [
+        "t1.angular0",
+        "t1.angular1",
+        "t1.angular2"
+      ],
+      "display.phase_space": [
+        "display.phase_space"
+      ],
+      "display.gaussian_power": [
+        "display.gaussian_power"
+      ]
+    },
+    "dimension_checks": [
+      "t1_power.1",
+      "t1_power.2"
+    ]
+  },
+  {
+    "equation": "aether",
+    "status": "published Einstein-aether comparator, universal metric matter coupling assumed",
+    "paired_records": {
+      "aether.": [
+        "aether.alpha1",
+        "aether.alpha2",
+        "aether.s2",
+        "aether.speed_inverse",
+        "aether.zero2",
+        "aether.zero4",
+        "aether.zero_alpha1",
+        "aether.zero_alpha2"
+      ],
+      "display.aether_form_difference": [
+        "display.aether_form_difference"
+      ]
+    },
+    "dimension_checks": [
+      "aether.1",
+      "aether.2",
+      "aether.3",
+      "aether.4",
+      "aether.5"
+    ]
+  },
+  {
+    "equation": "aetherzero",
+    "status": "nondegenerate zero-PPN surfaces and exact speed inversion",
+    "paired_records": {
+      "aether.zero": [
+        "aether.zero2",
+        "aether.zero4",
+        "aether.zero_alpha1",
+        "aether.zero_alpha2"
+      ],
+      "aether.speed_inverse": [
+        "aether.speed_inverse"
+      ]
+    },
+    "dimension_checks": [
+      "aether.1",
+      "aether.2",
+      "aether.3",
+      "aether.4",
+      "aether.5"
+    ]
+  },
+  {
+    "equation": "yukawa",
+    "status": "uniform spherical source and attractive residual scalar",
+    "paired_records": {
+      "bounds.sphere": [
+        "bounds.sphere"
+      ],
+      "bounds.effective": [
+        "bounds.effective"
+      ],
+      "bounds.alphaY": [
+        "bounds.alphaY"
+      ]
+    },
+    "dimension_checks": [
+      "yukawa.1",
+      "yukawa.2",
+      "yukawa.3"
+    ]
+  },
+  {
+    "equation": "bounds",
+    "status": "declared missing-binding charge and one-radius solar calibration template; not a likelihood",
+    "paired_records": {
+      "bounds.gamma": [
+        "bounds.gamma"
+      ],
+      "display.wep_inversion": [
+        "display.wep_inversion"
+      ],
+      "display.cassini_inversion": [
+        "display.cassini_inversion"
+      ]
+    },
+    "dimension_checks": [
+      "bounds.1",
+      "bounds.2"
+    ]
+  },
+  {
+    "equation": "kepler",
+    "status": "derived within declared action",
+    "paired_records": {
+      "kepler.": [
+        "kepler.0.1.0.bessel.im",
+        "kepler.0.1.0.bessel.re",
+        "kepler.0.1.0.quadrature.im",
+        "kepler.0.1.0.quadrature.re",
+        "kepler.0.1.0.residual.im",
+        "kepler.0.1.0.residual.re",
+        "kepler.0.1.1.bessel.im",
+        "kepler.0.1.1.bessel.re",
+        "kepler.0.1.1.quadrature.im",
+        "kepler.0.1.1.quadrature.re",
+        "kepler.0.1.1.residual.im",
+        "kepler.0.1.1.residual.re",
+        "kepler.0.1.2.bessel.im",
+        "kepler.0.1.2.bessel.re",
+        "kepler.0.1.2.quadrature.im",
+        "kepler.0.1.2.quadrature.re",
+        "kepler.0.1.2.residual.im",
+        "kepler.0.1.2.residual.re",
+        "kepler.0.1.3.bessel.im",
+        "kepler.0.1.3.bessel.re",
+        "kepler.0.1.3.quadrature.im",
+        "kepler.0.1.3.quadrature.re",
+        "kepler.0.1.3.residual.im",
+        "kepler.0.1.3.residual.re",
+        "kepler.0.2.0.bessel.im",
+        "kepler.0.2.0.bessel.re",
+        "kepler.0.2.0.quadrature.im",
+        "kepler.0.2.0.quadrature.re",
+        "kepler.0.2.0.residual.im",
+        "kepler.0.2.0.residual.re",
+        "kepler.0.2.1.bessel.im",
+        "kepler.0.2.1.bessel.re",
+        "kepler.0.2.1.quadrature.im",
+        "kepler.0.2.1.quadrature.re",
+        "kepler.0.2.1.residual.im",
+        "kepler.0.2.1.residual.re",
+        "kepler.0.2.2.bessel.im",
+        "kepler.0.2.2.bessel.re",
+        "kepler.0.2.2.quadrature.im",
+        "kepler.0.2.2.quadrature.re",
+        "kepler.0.2.2.residual.im",
+        "kepler.0.2.2.residual.re",
+        "kepler.0.2.3.bessel.im",
+        "kepler.0.2.3.bessel.re",
+        "kepler.0.2.3.quadrature.im",
+        "kepler.0.2.3.quadrature.re",
+        "kepler.0.2.3.residual.im",
+        "kepler.0.2.3.residual.re",
+        "kepler.0.3.0.bessel.im",
+        "kepler.0.3.0.bessel.re",
+        "kepler.0.3.0.quadrature.im",
+        "kepler.0.3.0.quadrature.re",
+        "kepler.0.3.0.residual.im",
+        "kepler.0.3.0.residual.re",
+        "kepler.0.3.1.bessel.im",
+        "kepler.0.3.1.bessel.re",
+        "kepler.0.3.1.quadrature.im",
+        "kepler.0.3.1.quadrature.re",
+        "kepler.0.3.1.residual.im",
+        "kepler.0.3.1.residual.re",
+        "kepler.0.3.2.bessel.im",
+        "kepler.0.3.2.bessel.re",
+        "kepler.0.3.2.quadrature.im",
+        "kepler.0.3.2.quadrature.re",
+        "kepler.0.3.2.residual.im",
+        "kepler.0.3.2.residual.re",
+        "kepler.0.3.3.bessel.im",
+        "kepler.0.3.3.bessel.re",
+        "kepler.0.3.3.quadrature.im",
+        "kepler.0.3.3.quadrature.re",
+        "kepler.0.3.3.residual.im",
+        "kepler.0.3.3.residual.re",
+        "kepler.0.6.0.bessel.im",
+        "kepler.0.6.0.bessel.re",
+        "kepler.0.6.0.quadrature.im",
+        "kepler.0.6.0.quadrature.re",
+        "kepler.0.6.0.residual.im",
+        "kepler.0.6.0.residual.re",
+        "kepler.0.6.1.bessel.im",
+        "kepler.0.6.1.bessel.re",
+        "kepler.0.6.1.quadrature.im",
+        "kepler.0.6.1.quadrature.re",
+        "kepler.0.6.1.residual.im",
+        "kepler.0.6.1.residual.re",
+        "kepler.0.6.2.bessel.im",
+        "kepler.0.6.2.bessel.re",
+        "kepler.0.6.2.quadrature.im",
+        "kepler.0.6.2.quadrature.re",
+        "kepler.0.6.2.residual.im",
+        "kepler.0.6.2.residual.re",
+        "kepler.0.6.3.bessel.im",
+        "kepler.0.6.3.bessel.re",
+        "kepler.0.6.3.quadrature.im",
+        "kepler.0.6.3.quadrature.re",
+        "kepler.0.6.3.residual.im",
+        "kepler.0.6.3.residual.re",
+        "kepler.1.1.0.bessel.im",
+        "kepler.1.1.0.bessel.re",
+        "kepler.1.1.0.quadrature.im",
+        "kepler.1.1.0.quadrature.re",
+        "kepler.1.1.0.residual.im",
+        "kepler.1.1.0.residual.re",
+        "kepler.1.1.1.bessel.im",
+        "kepler.1.1.1.bessel.re",
+        "kepler.1.1.1.quadrature.im",
+        "kepler.1.1.1.quadrature.re",
+        "kepler.1.1.1.residual.im",
+        "kepler.1.1.1.residual.re",
+        "kepler.1.1.2.bessel.im",
+        "kepler.1.1.2.bessel.re",
+        "kepler.1.1.2.quadrature.im",
+        "kepler.1.1.2.quadrature.re",
+        "kepler.1.1.2.residual.im",
+        "kepler.1.1.2.residual.re",
+        "kepler.1.1.3.bessel.im",
+        "kepler.1.1.3.bessel.re",
+        "kepler.1.1.3.quadrature.im",
+        "kepler.1.1.3.quadrature.re",
+        "kepler.1.1.3.residual.im",
+        "kepler.1.1.3.residual.re",
+        "kepler.1.2.0.bessel.im",
+        "kepler.1.2.0.bessel.re",
+        "kepler.1.2.0.quadrature.im",
+        "kepler.1.2.0.quadrature.re",
+        "kepler.1.2.0.residual.im",
+        "kepler.1.2.0.residual.re",
+        "kepler.1.2.1.bessel.im",
+        "kepler.1.2.1.bessel.re",
+        "kepler.1.2.1.quadrature.im",
+        "kepler.1.2.1.quadrature.re",
+        "kepler.1.2.1.residual.im",
+        "kepler.1.2.1.residual.re",
+        "kepler.1.2.2.bessel.im",
+        "kepler.1.2.2.bessel.re",
+        "kepler.1.2.2.quadrature.im",
+        "kepler.1.2.2.quadrature.re",
+        "kepler.1.2.2.residual.im",
+        "kepler.1.2.2.residual.re",
+        "kepler.1.2.3.bessel.im",
+        "kepler.1.2.3.bessel.re",
+        "kepler.1.2.3.quadrature.im",
+        "kepler.1.2.3.quadrature.re",
+        "kepler.1.2.3.residual.im",
+        "kepler.1.2.3.residual.re",
+        "kepler.1.3.0.bessel.im",
+        "kepler.1.3.0.bessel.re",
+        "kepler.1.3.0.quadrature.im",
+        "kepler.1.3.0.quadrature.re",
+        "kepler.1.3.0.residual.im",
+        "kepler.1.3.0.residual.re",
+        "kepler.1.3.1.bessel.im",
+        "kepler.1.3.1.bessel.re",
+        "kepler.1.3.1.quadrature.im",
+        "kepler.1.3.1.quadrature.re",
+        "kepler.1.3.1.residual.im",
+        "kepler.1.3.1.residual.re",
+        "kepler.1.3.2.bessel.im",
+        "kepler.1.3.2.bessel.re",
+        "kepler.1.3.2.quadrature.im",
+        "kepler.1.3.2.quadrature.re",
+        "kepler.1.3.2.residual.im",
+        "kepler.1.3.2.residual.re",
+        "kepler.1.3.3.bessel.im",
+        "kepler.1.3.3.bessel.re",
+        "kepler.1.3.3.quadrature.im",
+        "kepler.1.3.3.quadrature.re",
+        "kepler.1.3.3.residual.im",
+        "kepler.1.3.3.residual.re",
+        "kepler.1.6.0.bessel.im",
+        "kepler.1.6.0.bessel.re",
+        "kepler.1.6.0.quadrature.im",
+        "kepler.1.6.0.quadrature.re",
+        "kepler.1.6.0.residual.im",
+        "kepler.1.6.0.residual.re",
+        "kepler.1.6.1.bessel.im",
+        "kepler.1.6.1.bessel.re",
+        "kepler.1.6.1.quadrature.im",
+        "kepler.1.6.1.quadrature.re",
+        "kepler.1.6.1.residual.im",
+        "kepler.1.6.1.residual.re",
+        "kepler.1.6.2.bessel.im",
+        "kepler.1.6.2.bessel.re",
+        "kepler.1.6.2.quadrature.im",
+        "kepler.1.6.2.quadrature.re",
+        "kepler.1.6.2.residual.im",
+        "kepler.1.6.2.residual.re",
+        "kepler.1.6.3.bessel.im",
+        "kepler.1.6.3.bessel.re",
+        "kepler.1.6.3.quadrature.im",
+        "kepler.1.6.3.quadrature.re",
+        "kepler.1.6.3.residual.im",
+        "kepler.1.6.3.residual.re",
+        "kepler.pm0",
+        "kepler.pm1",
+        "kepler.quad_norm",
+        "kepler.scalar_quad0",
+        "kepler.scalar_quad1",
+        "kepler.threshold0",
+        "kepler.threshold1",
+        "kepler.threshold2"
+      ]
+    },
+    "dimension_checks": [
+      "kepler.1",
+      "kepler.2",
+      "kepler.3",
+      "kepler.4",
+      "kepler.5"
+    ]
+  },
+  {
+    "equation": "moments",
+    "status": "declared radiative moments and sensitivity convention; no neutron-star solution",
+    "paired_records": {
+      "t3b.beta0": [
+        "t3b.beta0"
+      ],
+      "display.charge_difference": [
+        "display.charge_difference"
+      ]
+    },
+    "dimension_checks": [
+      "scalar_moments.1",
+      "scalar_moments.2",
+      "scalar_moments.3"
+    ]
+  },
+  {
+    "equation": "powers",
+    "status": "fixed-orbit weak-field radiation diagnostic; separately normalized channels",
+    "paired_records": {
+      "kepler.scalar_quad": [
+        "kepler.scalar_quad0",
+        "kepler.scalar_quad1"
+      ],
+      "kepler.pm": [
+        "kepler.pm0",
+        "kepler.pm1"
+      ]
+    },
+    "dimension_checks": [
+      "scalar_power.1",
+      "scalar_power.2",
+      "scalar_power.3",
+      "scalar_power.4"
+    ]
+  },
+  {
+    "equation": "threshold",
+    "status": "massive multipole phase space, prescribed source charges",
+    "paired_records": {
+      "kepler.threshold": [
+        "kepler.threshold0",
+        "kepler.threshold1",
+        "kepler.threshold2"
+      ],
+      "radiation.phase": [
+        "radiation.phase0",
+        "radiation.phase1",
+        "radiation.phase2"
+      ]
+    },
+    "dimension_checks": [
+      "threshold.1",
+      "threshold.2",
+      "threshold.3"
+    ]
+  },
+  {
+    "equation": "trilogyunits",
+    "status": "uniform projection and equal opposite-face inertias are separate premises",
+    "paired_records": {
+      "trilogy.": [
+        "trilogy.projection",
+        "trilogy.two_faces"
+      ],
+      "display.face_energy": [
+        "display.face_energy"
+      ]
+    },
+    "dimension_checks": [
+      "faces.1",
+      "trilogy_units.1",
+      "trilogy_units.2",
+      "trilogy_units.3",
+      "trilogy_units.4",
+      "trilogy_units.5",
+      "trilogy_units.6"
+    ]
+  }
+]

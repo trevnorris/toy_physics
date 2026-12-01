@@ -1,0 +1,105 @@
+{
+  "base_commit": "ba1431e7",
+  "source_sha256": "23b1699b8ab314a5466313e136ceba92facdff6add14259341a7949f0a998ec7",
+  "input_sha256": "399c752825a8512b269fdd81950c72358a10e0d9b9472881ab2c6d0d081a9242",
+  "config": {
+    "base_commit": "ba1431e7",
+    "alpha_H": "0.2654091996458332",
+    "kappa_scan": [
+      -1,
+      0,
+      1,
+      2,
+      2.5
+    ],
+    "w": 0.00123,
+    "cs_control": 1.2
+  },
+  "rows": [
+    {
+      "test": "preferred_frame_action_difference",
+      "Delta_L_over_Gm1m2_over_rc2": "-chi*delta*n_dot_v*n_dot_w/2 + chi*delta*w_dot_v/2 - chi*n_dot_w**2/2 + chi*w2/2 + delta*kappa*w_dot_v + delta*n_dot_v*n_dot_w/2 + delta*w_dot_v/2 + kappa*w2 + n_dot_w**2/2 + w2/2",
+      "isotropic_w2": "chi/2 + kappa + 1/2",
+      "anisotropic_nw2": "1/2 - chi/2",
+      "w_dot_v": "delta*(chi - 1)/2 + delta*(kappa + 1)",
+      "scope": "S2 minus Lorentz-covariant S1, after v1=w+(m2/M)v, v2=w-(m1/M)v; rest-only terms removed. These are action coefficients, not fitted metric alpha1/alpha2. chi=c^2/c_s^2."
+    },
+    {
+      "test": "preferred_frame_action_scan",
+      "kappa": -1,
+      "cs_over_c": 1.0,
+      "isotropic_w2_coefficient": 0,
+      "anisotropic_nw2_coefficient": 0.0,
+      "boost_potential_fraction": 0.0
+    },
+    {
+      "test": "preferred_frame_action_scan",
+      "kappa": 0,
+      "cs_over_c": 1.0,
+      "isotropic_w2_coefficient": 1,
+      "anisotropic_nw2_coefficient": 0.0,
+      "boost_potential_fraction": 1.5129e-06
+    },
+    {
+      "test": "preferred_frame_action_scan",
+      "kappa": 1,
+      "cs_over_c": 1.0,
+      "isotropic_w2_coefficient": 2,
+      "anisotropic_nw2_coefficient": 0.0,
+      "boost_potential_fraction": 3.0258e-06
+    },
+    {
+      "test": "preferred_frame_action_scan",
+      "kappa": 2,
+      "cs_over_c": 1.0,
+      "isotropic_w2_coefficient": 3,
+      "anisotropic_nw2_coefficient": 0.0,
+      "boost_potential_fraction": 4.538699999999999e-06
+    },
+    {
+      "test": "preferred_frame_action_scan",
+      "kappa": 2.5,
+      "cs_over_c": 1.0,
+      "isotropic_w2_coefficient": 3.5,
+      "anisotropic_nw2_coefficient": 0.0,
+      "boost_potential_fraction": 5.29515e-06
+    },
+    {
+      "test": "speed_mismatch",
+      "cs_over_c": 1.2,
+      "chi": 0.6944444444444444,
+      "kappa": -1,
+      "isotropic_w2_coefficient": -0.1527777777777778,
+      "anisotropic_nw2_coefficient": 0.1527777777777778
+    },
+    {
+      "test": "S1_particle_expansion",
+      "L": "v**2*(m/2 + m*phi/(2*c**2)) + v**4*(m/(8*c**2) + m*phi/(8*c**4)) - m*phi - c**2*m + O(v**5)",
+      "scope": "Keep phi=O(v^2) in PN counting: the phi*v^4 term is 2PN. Comparing the retained phi*v^2 term to -m(1+kappa*v^2/2c^2)phi gives kappa=-1."
+    },
+    {
+      "test": "closed_composite_trace",
+      "total_energy_shift": "K_int + U_E",
+      "stress_virial": "2*K_int + U_E",
+      "trace_energy_shift": "-K_int",
+      "on_shell_trace_shift": "-K_int",
+      "on_shell_energy_shift": "-K_int",
+      "scope": "Coulomb-bound nonrelativistic example, 2K+U_E=0, including fields and supports. A container with external applied loads needs their stresses/boundary flux too. Exact stationary generalization follows from the integrated conserved stress identity, not this two-term toy alone."
+    },
+    {
+      "test": "S2_composition_scope",
+      "kinetic_source_difference": "(kappa_sub-1) K_internal/c^2 before supporting-stress closure",
+      "stationary_mass_parameter": "m_a is supplied total isolated mass in the point action",
+      "EM_WEP": "No internal EM/support action specified for kappa != -1; treating m_a as total binding-inclusive mass imposes static universality but does not derive composition-independent kinetic coupling.",
+      "t_conv": "Delta(phi) has L^2/T. Ram pressure/rho has L^2/T^2. Relating them requires a conversion-response time t_conv and an independently measured coefficient; kappa_sub is not fixed by Bernoulli pressure alone."
+    },
+    {
+      "test": "optical_series",
+      "index_series": "1 + 2*u + 7*u**2/4 + O(u**3)",
+      "linear_thickness_index_coefficient": "8672954001770834/663522999114583",
+      "matched_beta1": "5000000000000000/663522999114583",
+      "matched_beta2": "18779471883300784375000000000000/440262770354010912601963263889",
+      "scope": "Low-frequency local guide law. Matching this index does not set A or a physical clock law."
+    }
+  ]
+}

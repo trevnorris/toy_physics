@@ -1,0 +1,2069 @@
+[
+  {
+    "key": "orbit-S1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "ratio"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "orbit-S2zero",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      4,
+      "ratio"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "orbit-S2one",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      6,
+      "ratio"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "orbit-S2two",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      8,
+      "ratio"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "orbit-EH",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      10,
+      "ratio"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "orbit-linear",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      11,
+      "ratio"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "S1-ratio_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "ratio_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "S1-ratio_weak",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "ratio_weak"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "S1-offset_weak_over_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "offset_weak_over_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "S1-a_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "a_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "S1-a_weak",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "a_weak"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "EH-ratio_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "ratio_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "EH-ratio_weak",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "ratio_weak"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "EH-offset_weak_over_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "offset_weak_over_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "EH-a_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "a_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "EH-a_weak",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "a_weak"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "linear-ratio_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      2,
+      "ratio_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "linear-ratio_weak",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      2,
+      "ratio_weak"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "linear-offset_weak_over_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      2,
+      "offset_weak_over_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "linear-a_primary",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      2,
+      "a_primary"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "linear-a_weak",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+    "pointer": [
+      "rows",
+      2,
+      "a_weak"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "S2-unequal",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      6,
+      "ratio_eta016"
+    ],
+    "format": ".4f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "S2-kappa",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      6,
+      "kappa"
+    ],
+    "format": ".1f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "ring-impulsive",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+    "pointer": [
+      "rows",
+      48,
+      "ring_energy"
+    ],
+    "format": ".3e",
+    "units": "solver energy",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "ring-duration-impulsive",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+    "pointer": [
+      "rows",
+      48,
+      "T_over_crossing"
+    ],
+    "format": ".3g",
+    "units": "crossing times",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "ring-adiabatic",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+    "pointer": [
+      "rows",
+      49,
+      "ring_energy"
+    ],
+    "format": ".3e",
+    "units": "solver energy",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "ring-duration-adiabatic",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+    "pointer": [
+      "rows",
+      49,
+      "T_over_crossing"
+    ],
+    "format": ".3g",
+    "units": "crossing times",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "alpha_H",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      8,
+      "alpha_H"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "beta1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      8,
+      "beta1"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "beta2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      8,
+      "beta2"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "p",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      8,
+      "p"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "c1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      8,
+      "c1"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "linear-index",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
+    "pointer": [
+      "rows",
+      5,
+      "numeric",
+      "linear_index_u2"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "unmatched_alpha_em_slope_per_Phi_over_c2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      9,
+      "unmatched_alpha_em_slope_per_Phi_over_c2"
+    ],
+    "format": ".4g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "coscaled_alpha_em_slope",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      9,
+      "coscaled_alpha_em_slope"
+    ],
+    "format": ".4g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "annual_potential_interval",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      9,
+      "annual_potential_interval"
+    ],
+    "format": ".4g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "unmatched_annual_alpha_drift",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      9,
+      "unmatched_annual_alpha_drift"
+    ],
+    "format": ".4g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "clock-literature-mean",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      9,
+      "literature_LPI_slope",
+      "mean"
+    ],
+    "format": ".2g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "clock-literature-sigma",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      9,
+      "literature_LPI_slope",
+      "sigma"
+    ],
+    "format": ".2g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "error-orbit_energy",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      48,
+      "orbit_energy"
+    ],
+    "format": ".4e",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "error-orbit_angular",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      48,
+      "orbit_angular"
+    ],
+    "format": ".4e",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "error-ray_H",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+    "pointer": [
+      "rows",
+      48,
+      "ray_H"
+    ],
+    "format": ".4e",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-TT_work_over_quad",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "TT_work_over_quad"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-TT_detector_over_quad",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "TT_detector_over_quad"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-T1_vector_power_over_TT",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "T1_vector_power_over_TT"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-T1_scalar_power_over_TT",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "T1_scalar_power_over_TT"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-max_energy_work_error",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "max_energy_work_error"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-radius_amplitude_exponent",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "radius_amplitude_exponent"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-primary_min_fit_cycles",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "primary_min_fit_cycles"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-ordinary_quadrupole_formula",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "rows",
+      112,
+      "ordinary_quadrupole_formula"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-N",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "N"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-L",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "L"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-sigma",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "sigma"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-I0",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "I0"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-omega",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "omega"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-ramp_time",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "ramp_time"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-dt",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "dt"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "wave-config-time_end",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "time_end"
+    ],
+    "format": ".5g",
+    "units": "declared solver units",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-continuum_exponent",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      13,
+      "continuum_exponent"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-continuum_angular_power_over_quad",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      13,
+      "continuum_angular_power_over_quad"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-saved_detector_over_continuum",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      13,
+      "saved_detector_over_continuum"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-midpoint_k",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "midpoint_k"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-fractional_k_shift",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "fractional_k_shift"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-form_factor_power_ratio",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "form_factor_power_ratio"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-point_extra_total",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "point_extra_total"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "T1-point_channel_ratios-vector",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "point_channel_ratios",
+      "1"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "T1-finite_channel_ratios-vector",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "finite_channel_ratios",
+      "1"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "T1-point_channel_ratios-scalar",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "point_channel_ratios",
+      "2"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "T1-finite_channel_ratios-scalar",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      14,
+      "finite_channel_ratios",
+      "2"
+    ],
+    "format": ".6f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-radius-0",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      15,
+      "r"
+    ],
+    "format": ".0f",
+    "units": "solver length",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-center-0",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      15,
+      "fraction_of_fitted_amplitude"
+    ],
+    "format": ".2f",
+    "units": "percent of fitted amplitude",
+    "scale": "100",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-early-0",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      15,
+      "before_center_minus_3sigma_fraction"
+    ],
+    "format": ".2f",
+    "units": "percent of fitted amplitude",
+    "scale": "100",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-radius-1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      16,
+      "r"
+    ],
+    "format": ".0f",
+    "units": "solver length",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-center-1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      16,
+      "fraction_of_fitted_amplitude"
+    ],
+    "format": ".2f",
+    "units": "percent of fitted amplitude",
+    "scale": "100",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-early-1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      16,
+      "before_center_minus_3sigma_fraction"
+    ],
+    "format": ".2f",
+    "units": "percent of fitted amplitude",
+    "scale": "100",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-radius-2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      17,
+      "r"
+    ],
+    "format": ".0f",
+    "units": "solver length",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-center-2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      17,
+      "fraction_of_fitted_amplitude"
+    ],
+    "format": ".2f",
+    "units": "percent of fitted amplitude",
+    "scale": "100",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "TT-early-2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointer": [
+      "rows",
+      17,
+      "before_center_minus_3sigma_fraction"
+    ],
+    "format": ".2f",
+    "units": "percent of fitted amplitude",
+    "scale": "100",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "MICROSCOPE_eta_abs_budget",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "rows",
+      0,
+      "MICROSCOPE_eta_abs_budget"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "Cassini_gamma_abs_budget",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "rows",
+      0,
+      "Cassini_gamma_abs_budget"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "EM_composition_difference",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "rows",
+      0,
+      "EM_composition_difference"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-MICROSCOPE_mean",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "MICROSCOPE_mean"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-Cassini_mean",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "Cassini_mean"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-Cassini_sigma",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "Cassini_sigma"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-z_confidence",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "z_confidence"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-w_over_c",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "w_over_c"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-binary_ratio",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "binary_ratio"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-binary_sigma",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "binary_sigma"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-altitude_m",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "altitude_m"
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-MICROSCOPE-sigma0",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "MICROSCOPE_sigma",
+      0
+    ],
+    "format": ".2g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "obs-MICROSCOPE-sigma1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "MICROSCOPE_sigma",
+      1
+    ],
+    "format": ".2g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "T3a-bound",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "rows",
+      2,
+      "T3a_MICROSCOPE_f_upper",
+      240
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Largest saved range; declared single-observable envelope, no joint fit"
+  },
+  {
+    "key": "Cassini-bound",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "rows",
+      2,
+      "T3a_T3b_Cassini_template_f_upper",
+      240
+    ],
+    "format": ".5g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Largest saved range; declared single-observable envelope, no joint fit"
+  },
+  {
+    "key": "EotWash-published_alpha1_lambda_m",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "rows",
+      3,
+      "published_alpha1_lambda_m"
+    ],
+    "format": ".3g",
+    "units": "micrometre",
+    "scale": "1000000",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "EotWash-vector_plot_alpha1_lambda_m",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "rows",
+      3,
+      "vector_plot_alpha1_lambda_m"
+    ],
+    "format": ".4f",
+    "units": "micrometre",
+    "scale": "1000000",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-monopole_over_GR_per_f_bmon2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "monopole_over_GR_per_f_bmon2"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-dipole_over_GR_per_f_delta_charge2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "dipole_over_GR_per_f_delta_charge2"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-scalar_quadrupole_over_GR_per_f",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "scalar_quadrupole_over_GR_per_f"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-six_scalar_quadrupole_over_PM",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "six_scalar_quadrupole_over_PM"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-GR_direct_over_PM",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "GR_direct_over_PM"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-e",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "inputs",
+      "e"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-m1_Msun",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "inputs",
+      "m1_Msun"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-m2_Msun",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "inputs",
+      "m2_Msun"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-period_days",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      9,
+      "inputs",
+      "period_days"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-monopole_over_GR_per_f_bmon2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "monopole_over_GR_per_f_bmon2"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-dipole_over_GR_per_f_delta_charge2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "dipole_over_GR_per_f_delta_charge2"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-scalar_quadrupole_over_GR_per_f",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "scalar_quadrupole_over_GR_per_f"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-six_scalar_quadrupole_over_PM",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "six_scalar_quadrupole_over_PM"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-GR_direct_over_PM",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "GR_direct_over_PM"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-e",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "inputs",
+      "e"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-m1_Msun",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "inputs",
+      "m1_Msun"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-m2_Msun",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "inputs",
+      "m2_Msun"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-period_days",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      66,
+      "inputs",
+      "period_days"
+    ],
+    "format": ".8g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-positive_power_budget",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "positive_power_budget"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-f_delta_charge_squared_upper",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "f_delta_charge_squared_upper"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "B1913-f_Delta_s_squared_upper_T3b",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+    "pointer": [
+      "rows",
+      0,
+      "f_Delta_s_squared_upper_T3b"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-positive_power_budget",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "positive_power_budget"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-f_delta_charge_squared_upper",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "f_delta_charge_squared_upper"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-f_Delta_s_squared_upper_T3b",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "f_Delta_s_squared_upper_T3b"
+    ],
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "aether-generic-alpha1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      1,
+      "alpha1"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "aether-generic-alpha2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      1,
+      "alpha2"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "aether-generic-GW_speed_minus_metric",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      1,
+      "GW_speed_minus_metric"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "aether-cancellation-alpha1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      2,
+      "alpha1"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "aether-cancellation-alpha2",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      2,
+      "alpha2"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "aether-cancellation-GW_speed_minus_metric",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      2,
+      "GW_speed_minus_metric"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "lock-fixed_tensor_optical_thickness_fraction_for_1e15",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      8,
+      "fixed_tensor_optical_thickness_fraction_for_1e15"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "lock-unlocked_tensor_bare_over_loaded_minus1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      8,
+      "unlocked_tensor_bare_over_loaded_minus1"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "lock-bare_speed",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      8,
+      "bare_speed"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "lock-loaded_speed",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "rows",
+      8,
+      "loaded_speed"
+    ],
+    "format": ".7g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "binary-N_harm",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "config",
+      "N_harm"
+    ],
+    "format": ".0f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "binary-quadrature_nodes",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+    "pointer": [
+      "config",
+      "quadrature_nodes"
+    ],
+    "format": ".0f",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "J1738-excess",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "J1738-excess"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "J1738-plus",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "J1738-plus"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "J1738-minus",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "J1738-minus"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "J1738-GR",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "J1738-GR"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "GW-lower",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "GW-lower"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "GW-upper",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "GW-upper"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Cherenkov-published",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Cherenkov-published"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Cherenkov-chosen",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Cherenkov-chosen"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "alpha1-benchmark",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "alpha1-benchmark"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "alpha2-pulsar",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "alpha2-pulsar"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "B1913-published-mass1",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "B1913-published-mass1"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "B1913-published-mass2",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "B1913-published-mass2"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "B1913-budget-percent",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "B1913-budget-percent"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "FP-heavy",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      108,
+      "sympy"
+    ],
+    "record_id": "fp.pole_low1",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "FP-tachyon",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      105,
+      "sympy"
+    ],
+    "record_id": "fp.pole_high0",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "c13-chosen-lower",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2508,
+      "sympy"
+    ],
+    "record_id": "display.c13_chosen_lower",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "c13-upper",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2510,
+      "sympy"
+    ],
+    "record_id": "display.c13_upper",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "c13-published-lower",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2509,
+      "sympy"
+    ],
+    "record_id": "display.c13_published_lower",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "J1738-symmetric-envelope",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2503,
+      "sympy"
+    ],
+    "record_id": "display.J1738_symmetric",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "J1738-loss-envelope",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2502,
+      "sympy"
+    ],
+    "record_id": "display.J1738_loss",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "FP-low",
+    "source": "calculations/verification_config.json",
+    "pointer": [
+      "fp_mass_squared_pairs",
+      0,
+      1
+    ],
+    "format": ".2g",
+    "units": "declared natural tensor units",
+    "scale": "1",
+    "scope": "Ablation preparation, not observational input"
+  },
+  {
+    "key": "FP-high",
+    "source": "calculations/verification_config.json",
+    "pointer": [
+      "fp_mass_squared_pairs",
+      2,
+      1
+    ],
+    "format": ".2g",
+    "units": "declared natural tensor units",
+    "scale": "1",
+    "scope": "Ablation preparation, not observational input"
+  },
+  {
+    "key": "J1738-budget",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+    "pointer": [
+      "rows",
+      1,
+      "positive_power_budget"
+    ],
+    "format": ".2g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Frozen rounded illustrative symmetric envelope; not a likelihood"
+  },
+  {
+    "key": "TT-absolute-precursor-exponent",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+    "pointers": [
+      [
+        "rows",
+        15,
+        "r"
+      ],
+      [
+        "rows",
+        15,
+        "max_abs_before_center_arrival"
+      ],
+      [
+        "rows",
+        15,
+        "fraction_of_fitted_amplitude"
+      ],
+      [
+        "rows",
+        15,
+        "before_center_minus_3sigma_fraction"
+      ],
+      [
+        "rows",
+        16,
+        "r"
+      ],
+      [
+        "rows",
+        16,
+        "max_abs_before_center_arrival"
+      ],
+      [
+        "rows",
+        16,
+        "fraction_of_fitted_amplitude"
+      ],
+      [
+        "rows",
+        16,
+        "before_center_minus_3sigma_fraction"
+      ],
+      [
+        "rows",
+        17,
+        "r"
+      ],
+      [
+        "rows",
+        17,
+        "max_abs_before_center_arrival"
+      ],
+      [
+        "rows",
+        17,
+        "fraction_of_fitted_amplitude"
+      ],
+      [
+        "rows",
+        17,
+        "before_center_minus_3sigma_fraction"
+      ]
+    ],
+    "format": ".3g",
+    "units": "dimensionless log-log slope",
+    "scale": "1",
+    "scope": "Three-radius plus-polarization peak before t=r-3 sigma; unweighted log-log fit, no asymptotic or uncertainty claim",
+    "operation": "Afit_i=center_peak_i/center_fraction_i; E_i=Afit_i*early_fraction_i; x_i=ln(r_i/r_0); y_i=ln(E_i/E_0); slope=sum((x-xmean)*(y-ymean))/sum((x-xmean)^2)",
+    "precision_decimal_digits": 50
+  }
+]

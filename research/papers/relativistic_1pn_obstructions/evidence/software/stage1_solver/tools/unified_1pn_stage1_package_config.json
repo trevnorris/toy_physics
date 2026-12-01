@@ -1,0 +1,9 @@
+{
+ "base_commit":"ba1431e7","log_root":"_scratch/s11c",
+ "preflight_script":"software/stage1_solver/tools/unified_1pn_stage1_preflight.py",
+ "preflight_measurement":"research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
+ "runs":["unified_1pn_stage1_preflight","unified_1pn_stage1_algebra","unified_1pn_stage1_orbits","unified_1pn_stage1_rays","unified_1pn_stage1_tensor","unified_1pn_stage1_response","unified_1pn_yukawa_extract","unified_1pn_yukawa_2020","unified_1pn_stage1_bounds","unified_1pn_stage1_waves","unified_1pn_stage1_summary","unified_1pn_stage1_strength","unified_1pn_stage1_strength_summary"],
+ "literature_logs":["unified_1pn_literature_extract","unified_1pn_literature_poppler","unified_1pn_literature_vector"],
+ "literature_files":["_scratch/s11c/unified_1pn_literature/lee2020.pdf","_scratch/s11c/unified_1pn_literature/lee2020_page4.svg","software/stage1_solver/tools/unified_1pn_literature_extract.py","software/stage1_solver/tools/unified_1pn_literature_poppler.py","software/stage1_solver/tools/unified_1pn_literature_vector.py"],
+ "artifacts":["software/stage1_solver/reports/unified_1pn_stage1_discriminators.md","software/stage1_solver/reports/unified_1pn_stage1_methods.md","software/stage1_solver/reports/figures/unified_1pn_stage1_comparison.png","software/stage1_solver/reports/figures/unified_1pn_stage1_bounds.png","software/stage1_solver/reports/figures/unified_1pn_stage1_waves.png","software/stage1_solver/reports/figures/unified_1pn_stage1_strength.png","STATUS.md","docs/throat_model_force_targets.md"]
+}

@@ -1,0 +1,5657 @@
+{
+  "config": {
+    "base_commit": "a1dc79f9",
+    "C": 2.0,
+    "rho": 4.0,
+    "I_b": 8192.0,
+    "H0": 80.0,
+    "omega_ratio": 0.05,
+    "width_wavelengths": 8,
+    "domain_widths": 14,
+    "start_widths": 5,
+    "end_widths": 4,
+    "detector_widths": 3,
+    "packet_wavelengths": 1.5,
+    "Nx": 1536,
+    "Nw": 241,
+    "w_max": 480,
+    "flux_w": 400,
+    "thin_fraction": -0.05,
+    "dt": 60,
+    "observe_every": 40,
+    "energy_relative_stop": 1e-06
+  },
+  "source_sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1",
+  "rows": [
+    {
+      "test": "setup",
+      "Nx": 1536,
+      "Nw": 241,
+      "L": 435738.0100025913,
+      "dx": 283.6836002621037,
+      "dw": 4.0,
+      "W": 31124.143571613666,
+      "wavelength": 3890.517946451708,
+      "omega": 0.00078125,
+      "omega0": 0.015625,
+      "omega_ratio": 0.05,
+      "analytic_cg": 0.4825467979472303,
+      "dt": 59.99975923100107,
+      "steps": 9675,
+      "thin_fraction": -0.05,
+      "live_fields": [
+        "U",
+        "U_dot",
+        "theta_x",
+        "theta_x_dot",
+        "theta_w",
+        "theta_w_dot"
+      ],
+      "time": "substrate t",
+      "outer_boundary": "free traction; diagnose flux on internal far-bulk planes, not the boundary condition",
+      "geometry": "finite-volume bulk fraction, refined independently",
+      "solver": "implicit midpoint of full positive quadratic Hamiltonian"
+    },
+    {
+      "test": "initial_eigenmode",
+      "grid_cg": 0.4698489638423754,
+      "analytic_cg": 0.4825467979472303,
+      "max_eigen_residual": 1.1672638430644515e-11,
+      "spectral_modes": 131,
+      "packet_width": 5835.776919677563
+    },
+    {
+      "test": "sample",
+      "t": 0.0,
+      "centroid": -155691.60972483282,
+      "total_energy": 0.003212734423412473,
+      "relative_energy_error": 0.0,
+      "bulk_energy_fraction": 0.2666987246268061,
+      "far_bulk_energy_fraction": 3.521354828965246e-08,
+      "detector_power": 6.76744641791203e-24,
+      "reference_power": 1.9469179020741972e-23,
+      "outward_internal_bulk_power": [
+        3.5922849413948622e-25,
+        4.474823433986867e-26
+      ],
+      "integrated_flux": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.4898572330956356e-15
+    },
+    {
+      "test": "sample",
+      "t": 2399.990369240043,
+      "centroid": -154565.56111748458,
+      "total_energy": 0.0032127344234124783,
+      "relative_energy_error": 1.6198570258423983e-15,
+      "bulk_energy_fraction": 0.26670984716104545,
+      "far_bulk_energy_fraction": 3.5185610307052795e-08,
+      "detector_power": 1.7616261746395133e-23,
+      "reference_power": 4.677139447075261e-23,
+      "outward_internal_bulk_power": [
+        -2.9965438657966407e-15,
+        -4.628395526227703e-15
+      ],
+      "integrated_flux": [
+        1.5589432026590752e-20,
+        8.441137788959986e-20,
+        -3.4616602735315565e-14,
+        -4.332233092341841e-14
+      ],
+      "energy_left": 0.9999999999999973,
+      "energy_right": 1.4702544329033875e-15
+    },
+    {
+      "test": "sample",
+      "t": 4799.980738480086,
+      "centroid": -153439.52186656074,
+      "total_energy": 0.0032127344234121175,
+      "relative_energy_error": -1.1069023009923055e-13,
+      "bulk_energy_fraction": 0.2667012997450307,
+      "far_bulk_energy_fraction": 3.5277688400787595e-08,
+      "detector_power": 5.8017225846582306e-24,
+      "reference_power": 1.3962374721274373e-23,
+      "outward_internal_bulk_power": [
+        -3.66113936054579e-15,
+        -1.893937724670699e-15
+      ],
+      "integrated_flux": [
+        3.049497627871832e-20,
+        1.2129234533930514e-19,
+        1.4299581255729824e-13,
+        1.379502061023521e-13
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.4647585852977027e-15
+    },
+    {
+      "test": "sample",
+      "t": 7199.971107720128,
+      "centroid": -152313.4854096832,
+      "total_energy": 0.0032127344234127732,
+      "relative_energy_error": 9.341175515691164e-14,
+      "bulk_energy_fraction": 0.2667037063571162,
+      "far_bulk_energy_fraction": 3.53063553857169e-08,
+      "detector_power": 3.782752158517828e-24,
+      "reference_power": 4.338367981108267e-23,
+      "outward_internal_bulk_power": [
+        -2.327279520173828e-15,
+        1.094867015583971e-15
+      ],
+      "integrated_flux": [
+        3.6916338090618156e-20,
+        1.81835993687121e-19,
+        1.4674790727237995e-13,
+        1.5893238035291298e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.4367103956359291e-15
+    },
+    {
+      "test": "sample",
+      "t": 9599.961476960172,
+      "centroid": -151187.4541292451,
+      "total_energy": 0.0032127344234123864,
+      "relative_energy_error": -2.6997617097373306e-14,
+      "bulk_energy_fraction": 0.26670815509803564,
+      "far_bulk_energy_fraction": 3.507882223883241e-08,
+      "detector_power": 4.585785562914312e-24,
+      "reference_power": 2.0686174521784083e-23,
+      "outward_internal_bulk_power": [
+        1.0964771358545718e-14,
+        1.4689555613496813e-14
+      ],
+      "integrated_flux": [
+        4.191824770760357e-20,
+        2.1819794090509327e-19,
+        -1.7523236833783596e-13,
+        -1.430429665318416e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.425516329156242e-15
+    },
+    {
+      "test": "sample",
+      "t": 11999.951846200214,
+      "centroid": -150061.43278932458,
+      "total_energy": 0.003212734423412543,
+      "relative_energy_error": 2.173308176338551e-14,
+      "bulk_energy_fraction": 0.2666994553574852,
+      "far_bulk_energy_fraction": 3.518331220705909e-08,
+      "detector_power": 5.1067245845558137e-26,
+      "reference_power": 1.0721358206985071e-23,
+      "outward_internal_bulk_power": [
+        -2.1236178615173846e-17,
+        -2.177807150461217e-16
+      ],
+      "integrated_flux": [
+        4.5842092887251167e-20,
+        2.3984541857023784e-19,
+        8.004201590546688e-14,
+        8.688711214406457e-14
+      ],
+      "energy_left": 0.9999999999999979,
+      "energy_right": 1.4188005318553932e-15
+    },
+    {
+      "test": "sample",
+      "t": 14399.942215440256,
+      "centroid": -148935.41669387897,
+      "total_energy": 0.003212734423412794,
+      "relative_energy_error": 9.989118326028123e-14,
+      "bulk_energy_fraction": 0.26670771393743425,
+      "far_bulk_energy_fraction": 3.5168272344049254e-08,
+      "detector_power": 3.498785188581486e-25,
+      "reference_power": 5.215208926652087e-23,
+      "outward_internal_bulk_power": [
+        1.8354475374686202e-14,
+        8.649802203818116e-15
+      ],
+      "integrated_flux": [
+        4.901908159653889e-20,
+        3.009918840399421e-19,
+        5.928573150006477e-14,
+        1.0781542354872962e-14
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.3981878051055858e-15
+    },
+    {
+      "test": "sample",
+      "t": 16799.9325846803,
+      "centroid": -147809.41486423402,
+      "total_energy": 0.0032127344234124345,
+      "relative_energy_error": -1.2013939608331122e-14,
+      "bulk_energy_fraction": 0.26670247144332515,
+      "far_bulk_energy_fraction": 3.5259406892169535e-08,
+      "detector_power": 6.396505907685568e-26,
+      "reference_power": 2.4784899698407885e-23,
+      "outward_internal_bulk_power": [
+        2.551228245306914e-15,
+        5.449788313623129e-15
+      ],
+      "integrated_flux": [
+        5.0569218304189835e-20,
+        3.4456443839891014e-19,
+        8.819601316948751e-14,
+        1.5012085008618812e-13
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.3882225999988004e-15
+    },
+    {
+      "test": "sample",
+      "t": 19199.922953920344,
+      "centroid": -146683.42076629997,
+      "total_energy": 0.003212734423412963,
+      "relative_energy_error": 1.5253653660015918e-13,
+      "bulk_energy_fraction": 0.2667042933762465,
+      "far_bulk_energy_fraction": 3.5164762071656825e-08,
+      "detector_power": 2.1694289466671105e-24,
+      "reference_power": 6.866655351008094e-23,
+      "outward_internal_bulk_power": [
+        -4.648712092103983e-15,
+        -1.7648597400651182e-15
+      ],
+      "integrated_flux": [
+        5.363256848649473e-20,
+        4.0830928515061136e-19,
+        1.3807259854106618e-13,
+        8.170193389369059e-14
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.3804389935645974e-15
+    },
+    {
+      "test": "sample",
+      "t": 21599.913323160385,
+      "centroid": -145557.4421109421,
+      "total_energy": 0.0032127344234125026,
+      "relative_energy_error": 9.179189813106925e-15,
+      "bulk_energy_fraction": 0.26670471366592,
+      "far_bulk_energy_fraction": 3.5174955341636225e-08,
+      "detector_power": 1.2575428473004226e-26,
+      "reference_power": 8.663344713912754e-23,
+      "outward_internal_bulk_power": [
+        6.869452642830967e-15,
+        1.117527501110314e-14
+      ],
+      "integrated_flux": [
+        6.619296300430057e-20,
+        4.923107755846975e-19,
+        2.1476062642379366e-13,
+        2.0622662704252564e-13
+      ],
+      "energy_left": 0.999999999999998,
+      "energy_right": 1.3675711863735522e-15
+    },
+    {
+      "test": "sample",
+      "t": 23999.90369240043,
+      "centroid": -144431.4824348966,
+      "total_energy": 0.003212734423412889,
+      "relative_energy_error": 1.2945357398190501e-13,
+      "bulk_energy_fraction": 0.2667038105519569,
+      "far_bulk_energy_fraction": 3.5172799913729234e-08,
+      "detector_power": 2.8782813833090648e-24,
+      "reference_power": 2.85914279507135e-23,
+      "outward_internal_bulk_power": [
+        -1.4791468703086516e-15,
+        5.865330448522176e-16
+      ],
+      "integrated_flux": [
+        6.818980339270802e-20,
+        5.860406827611897e-19,
+        2.005725221671774e-13,
+        1.9550600527747744e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.3549694721515212e-15
+    },
+    {
+      "test": "sample",
+      "t": 26399.894061640473,
+      "centroid": -143305.53968657603,
+      "total_energy": 0.003212734423412777,
+      "relative_energy_error": 9.462664792629344e-14,
+      "bulk_energy_fraction": 0.2667047203162877,
+      "far_bulk_energy_fraction": 3.5285762170502034e-08,
+      "detector_power": 5.864293435907698e-25,
+      "reference_power": 5.898283324981806e-23,
+      "outward_internal_bulk_power": [
+        -9.678935002536744e-15,
+        -1.5445399595348624e-15
+      ],
+      "integrated_flux": [
+        7.198473653428251e-20,
+        6.408707249227382e-19,
+        3.445357910625663e-13,
+        3.0649511282289605e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.349007162526796e-15
+    },
+    {
+      "test": "sample",
+      "t": 28799.884430880513,
+      "centroid": -142179.61943127928,
+      "total_energy": 0.0032127344234126635,
+      "relative_energy_error": 5.92597695287344e-14,
+      "bulk_energy_fraction": 0.26670451350207786,
+      "far_bulk_energy_fraction": 3.513408869891283e-08,
+      "detector_power": 3.4854485872099455e-25,
+      "reference_power": 1.4103149928276427e-23,
+      "outward_internal_bulk_power": [
+        -9.206234403173595e-16,
+        5.769868793000602e-16
+      ],
+      "integrated_flux": [
+        7.231784839160485e-20,
+        7.4731016307189545e-19,
+        5.0021119665054126e-14,
+        5.383732959115827e-14
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.3331651976368273e-15
+    },
+    {
+      "test": "sample",
+      "t": 31199.874800120557,
+      "centroid": -141053.72855997202,
+      "total_energy": 0.003212734423413067,
+      "relative_energy_error": 1.847986890315203e-13,
+      "bulk_energy_fraction": 0.2667050316477062,
+      "far_bulk_energy_fraction": 3.5175493298632064e-08,
+      "detector_power": -5.150541089012808e-27,
+      "reference_power": 9.197208693159632e-24,
+      "outward_internal_bulk_power": [
+        3.364920985002824e-16,
+        5.780626996839554e-15
+      ],
+      "integrated_flux": [
+        7.769517570421104e-20,
+        8.066045547543317e-19,
+        1.192238019377535e-13,
+        1.6993174688552927e-13
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.3222326522592693e-15
+    },
+    {
+      "test": "sample",
+      "t": 33599.8651693606,
+      "centroid": -139927.8693406003,
+      "total_energy": 0.0032127344234127034,
+      "relative_energy_error": 7.167867339352612e-14,
+      "bulk_energy_fraction": 0.26670511751840664,
+      "far_bulk_energy_fraction": 3.516529931768235e-08,
+      "detector_power": 4.845224877626489e-24,
+      "reference_power": 2.5804146146972674e-23,
+      "outward_internal_bulk_power": [
+        -9.243813683155161e-15,
+        -8.449075818968883e-15
+      ],
+      "integrated_flux": [
+        8.013941069682051e-20,
+        8.5411009601386505e-19,
+        3.375218409627514e-13,
+        2.9405887376222334e-13
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.3183154755656144e-15
+    },
+    {
+      "test": "sample",
+      "t": 35999.85553860064,
+      "centroid": -138802.04614279594,
+      "total_energy": 0.0032127344234130386,
+      "relative_energy_error": 1.7602446347487395e-13,
+      "bulk_energy_fraction": 0.2667055931573459,
+      "far_bulk_energy_fraction": 3.514800249984856e-08,
+      "detector_power": 9.508010170604523e-25,
+      "reference_power": -3.787226254274453e-25,
+      "outward_internal_bulk_power": [
+        -8.174251444327383e-16,
+        -2.8128864061764947e-16
+      ],
+      "integrated_flux": [
+        8.486987501629001e-20,
+        1.00745082964507e-18,
+        3.8044107697855065e-13,
+        3.619786496729771e-13
+      ],
+      "energy_left": 0.999999999999998,
+      "energy_right": 1.2979088743628473e-15
+    },
+    {
+      "test": "sample",
+      "t": 38399.84590784069,
+      "centroid": -137676.26836729955,
+      "total_energy": 0.003212734423413146,
+      "relative_energy_error": 2.0950150867561685e-13,
+      "bulk_energy_fraction": 0.26670623185971193,
+      "far_bulk_energy_fraction": 3.514960843498785e-08,
+      "detector_power": 6.4048795689471435e-25,
+      "reference_power": -5.623679463468414e-25,
+      "outward_internal_bulk_power": [
+        -4.522152691774552e-15,
+        -1.797235377857724e-15
+      ],
+      "integrated_flux": [
+        8.534943268725528e-20,
+        1.0689632845885717e-18,
+        4.074539719040835e-13,
+        4.0589436883861157e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2916108437302153e-15
+    },
+    {
+      "test": "sample",
+      "t": 40799.83627708073,
+      "centroid": -136550.5436020947,
+      "total_energy": 0.0032127344234129593,
+      "relative_energy_error": 1.5132164383077738e-13,
+      "bulk_energy_fraction": 0.2667070725960707,
+      "far_bulk_energy_fraction": 3.5126096055805095e-08,
+      "detector_power": -5.83427174840523e-26,
+      "reference_power": 7.894004249551788e-24,
+      "outward_internal_bulk_power": [
+        1.332498693819052e-15,
+        -4.044833529448343e-16
+      ],
+      "integrated_flux": [
+        8.701930671429813e-20,
+        1.1821621861691936e-18,
+        3.190561267831882e-13,
+        3.2263681958149535e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2867170700086726e-15
+    },
+    {
+      "test": "sample",
+      "t": 43199.82664632077,
+      "centroid": -135424.880024301,
+      "total_energy": 0.0032127344234133544,
+      "relative_energy_error": 2.7429578970931277e-13,
+      "bulk_energy_fraction": 0.266708191600435,
+      "far_bulk_energy_fraction": 3.5056138083467114e-08,
+      "detector_power": 1.2328900971836931e-24,
+      "reference_power": 4.4122713379757975e-23,
+      "outward_internal_bulk_power": [
+        1.95279312880618e-15,
+        4.314271701167873e-17
+      ],
+      "integrated_flux": [
+        9.355086397442307e-20,
+        1.317453123055466e-18,
+        1.3533747266207388e-13,
+        1.2659223023951068e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2707374368859545e-15
+    },
+    {
+      "test": "sample",
+      "t": 45599.81701556082,
+      "centroid": -134299.28968322105,
+      "total_energy": 0.0032127344234132394,
+      "relative_energy_error": 2.3852394705529315e-13,
+      "bulk_energy_fraction": 0.26670985596283525,
+      "far_bulk_energy_fraction": 3.509600487271576e-08,
+      "detector_power": 1.3205327296464188e-24,
+      "reference_power": 1.2676822452965556e-23,
+      "outward_internal_bulk_power": [
+        -2.370838290349308e-15,
+        4.3998662213861495e-17
+      ],
+      "integrated_flux": [
+        9.481173120388804e-20,
+        1.369333049788486e-18,
+        1.3573512906304394e-13,
+        1.286734399524497e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2662424074823005e-15
+    },
+    {
+      "test": "sample",
+      "t": 47999.80738480086,
+      "centroid": -133173.7862749802,
+      "total_energy": 0.003212734423413255,
+      "relative_energy_error": 2.4338351813282035e-13,
+      "bulk_energy_fraction": 0.26671206300920575,
+      "far_bulk_energy_fraction": 3.5067529945535665e-08,
+      "detector_power": 2.028005093432825e-24,
+      "reference_power": 7.668059260326289e-23,
+      "outward_internal_bulk_power": [
+        -4.8550424566973744e-17,
+        1.191015977749055e-16
+      ],
+      "integrated_flux": [
+        9.777654832052246e-20,
+        1.5041386334906857e-18,
+        9.362357192491295e-14,
+        9.185249847773298e-14
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2597815591478593e-15
+    },
+    {
+      "test": "sample",
+      "t": 50399.7977540409,
+      "centroid": -132048.38583679116,
+      "total_energy": 0.003212734423413608,
+      "relative_energy_error": 3.532638197191297e-13,
+      "bulk_energy_fraction": 0.2667151951749002,
+      "far_bulk_energy_fraction": 3.503366514800064e-08,
+      "detector_power": 1.2333687597365766e-24,
+      "reference_power": 8.331158407579521e-23,
+      "outward_internal_bulk_power": [
+        -7.451163171362559e-17,
+        3.271863006020512e-15
+      ],
+      "integrated_flux": [
+        9.898743582172029e-20,
+        1.610019276116552e-18,
+        8.952437513595998e-14,
+        1.2382765444908808e-13
+      ],
+      "energy_left": 0.9999999999999979,
+      "energy_right": 1.2502227499978156e-15
+    },
+    {
+      "test": "sample",
+      "t": 52799.788123280945,
+      "centroid": -130923.10806001819,
+      "total_energy": 0.00321273442341323,
+      "relative_energy_error": 2.3555420917458207e-13,
+      "bulk_energy_fraction": 0.2667193552608304,
+      "far_bulk_energy_fraction": 3.500812921687533e-08,
+      "detector_power": 8.521732198926739e-25,
+      "reference_power": 6.814850117428421e-23,
+      "outward_internal_bulk_power": [
+        -3.492854994138507e-19,
+        4.463789802706211e-16
+      ],
+      "integrated_flux": [
+        1.003022210085255e-19,
+        1.6996556627637252e-18,
+        1.7169959059573642e-13,
+        1.6856141897031305e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.244856310401295e-15
+    },
+    {
+      "test": "sample",
+      "t": 55199.778492520985,
+      "centroid": -129797.97665059761,
+      "total_energy": 0.0032127344234136523,
+      "relative_energy_error": 3.670326044387901e-13,
+      "bulk_energy_fraction": 0.26672514596738667,
+      "far_bulk_energy_fraction": 3.497633058340759e-08,
+      "detector_power": 1.1587374175029234e-24,
+      "reference_power": 1.7037624909034006e-22,
+      "outward_internal_bulk_power": [
+        2.1199273579650984e-16,
+        -2.158185640258088e-16
+      ],
+      "integrated_flux": [
+        1.0469494844142048e-19,
+        1.837641632079062e-18,
+        2.7004798642285524e-13,
+        2.2702825683919177e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2397460869996636e-15
+    },
+    {
+      "test": "sample",
+      "t": 57599.768861761026,
+      "centroid": -128673.02083696121,
+      "total_energy": 0.0032127344234134632,
+      "relative_energy_error": 3.0817779916651627e-13,
+      "bulk_energy_fraction": 0.26673311671168876,
+      "far_bulk_energy_fraction": 3.493591540070831e-08,
+      "detector_power": 1.9650044183008123e-26,
+      "reference_power": 8.818155686275739e-23,
+      "outward_internal_bulk_power": [
+        2.8593751859426754e-16,
+        2.4213495269624695e-16
+      ],
+      "integrated_flux": [
+        1.0582748027220928e-19,
+        2.0101418085439445e-18,
+        3.1289134480647177e-13,
+        2.5558480108321427e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2289450147222664e-15
+    },
+    {
+      "test": "sample",
+      "t": 59999.75923100107,
+      "centroid": -127548.27665043331,
+      "total_energy": 0.0032127344234134194,
+      "relative_energy_error": 2.945440025323428e-13,
+      "bulk_energy_fraction": 0.26674406634015824,
+      "far_bulk_energy_fraction": 3.488675525495981e-08,
+      "detector_power": 3.338725786085988e-25,
+      "reference_power": 4.951360247787201e-25,
+      "outward_internal_bulk_power": [
+        -8.919393913120232e-17,
+        -2.249104241729981e-16
+      ],
+      "integrated_flux": [
+        1.0788846764393951e-19,
+        2.2137161324409078e-18,
+        2.736341488129249e-13,
+        1.905089509544374e-13
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.2238891491739147e-15
+    },
+    {
+      "test": "sample",
+      "t": 62399.74960024111,
+      "centroid": -126423.78862069243,
+      "total_energy": 0.003212734423413629,
+      "relative_energy_error": 3.597432478224993e-13,
+      "bulk_energy_fraction": 0.26675913048327576,
+      "far_bulk_energy_fraction": 3.4830166890577285e-08,
+      "detector_power": 9.37659518996259e-25,
+      "reference_power": 6.518521211131446e-22,
+      "outward_internal_bulk_power": [
+        -3.81054443939624e-16,
+        -4.872273870682789e-16
+      ],
+      "integrated_flux": [
+        1.159922306857511e-19,
+        2.545406589087674e-18,
+        2.563825504519695e-13,
+        1.5608755827726335e-13
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.2209872898737166e-15
+    },
+    {
+      "test": "sample",
+      "t": 64799.739969481154,
+      "centroid": -125299.61277051619,
+      "total_energy": 0.0032127344234133457,
+      "relative_energy_error": 2.7159602799957546e-13,
+      "bulk_energy_fraction": 0.2667799271511791,
+      "far_bulk_energy_fraction": 3.476077662182176e-08,
+      "detector_power": 3.95380335428846e-26,
+      "reference_power": 9.486668877780706e-22,
+      "outward_internal_bulk_power": [
+        -4.271391958897566e-18,
+        -8.432712704780063e-17
+      ],
+      "integrated_flux": [
+        1.1617700085718745e-19,
+        7.469646206855345e-18,
+        8.739659658368832e-14,
+        3.237910115891642e-15
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.2065066031815955e-15
+    },
+    {
+      "test": "sample",
+      "t": 67199.7303387212,
+      "centroid": -124175.82018967748,
+      "total_energy": 0.003212734423413657,
+      "relative_energy_error": 3.6851747337914563e-13,
+      "bulk_energy_fraction": 0.2668087249068196,
+      "far_bulk_energy_fraction": 3.4680552345138584e-08,
+      "detector_power": 2.60802606744439e-25,
+      "reference_power": 1.0078758092899821e-19,
+      "outward_internal_bulk_power": [
+        -6.280988512615864e-17,
+        3.669465298863978e-17
+      ],
+      "integrated_flux": [
+        1.1687332458690634e-19,
+        7.217603401754745e-17,
+        -8.364580994534272e-14,
+        -2.141007827068054e-13
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.2035368810452857e-15
+    },
+    {
+      "test": "sample",
+      "t": 69599.72070796124,
+      "centroid": -123052.50198900844,
+      "total_energy": 0.0032127344234135643,
+      "relative_energy_error": 3.3963002308495617e-13,
+      "bulk_energy_fraction": 0.2668487755804506,
+      "far_bulk_energy_fraction": 3.4588446907010015e-08,
+      "detector_power": 7.427381099228484e-26,
+      "reference_power": 6.800319168470703e-20,
+      "outward_internal_bulk_power": [
+        -1.55648405703681e-16,
+        1.973834301187298e-16
+      ],
+      "integrated_flux": [
+        1.1945586261503638e-19,
+        2.532170062478331e-16,
+        -2.1525940413594988e-13,
+        -3.5503498288838216e-13
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.2001028330689555e-15
+    },
+    {
+      "test": "sample",
+      "t": 71999.71107720128,
+      "centroid": -121929.77654425184,
+      "total_energy": 0.0032127344234136697,
+      "relative_energy_error": 3.7243212785826477e-13,
+      "bulk_energy_fraction": 0.26690476161424426,
+      "far_bulk_energy_fraction": 3.447290958618822e-08,
+      "detector_power": -6.474866864690704e-26,
+      "reference_power": 3.033162302860364e-18,
+      "outward_internal_bulk_power": [
+        3.934356521797141e-17,
+        1.4877546223070183e-17
+      ],
+      "integrated_flux": [
+        1.2354324439719988e-19,
+        4.194039712096593e-15,
+        -4.473574236541621e-13,
+        -5.885243459803378e-13
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.1882334414649241e-15
+    },
+    {
+      "test": "sample",
+      "t": 74399.70144644132,
+      "centroid": -120807.79970474074,
+      "total_energy": 0.003212734423413922,
+      "relative_energy_error": 4.5099519361162107e-13,
+      "bulk_energy_fraction": 0.26698350979461727,
+      "far_bulk_energy_fraction": 3.4339423576806375e-08,
+      "detector_power": 1.3076450791003378e-24,
+      "reference_power": 1.602946509332846e-17,
+      "outward_internal_bulk_power": [
+        -1.4496971791994048e-16,
+        -9.004092130843923e-17
+      ],
+      "integrated_flux": [
+        1.259612737786849e-19,
+        1.1646452146740123e-14,
+        -5.847931053548097e-13,
+        -7.81334519068221e-13
+      ],
+      "energy_left": 0.9999999999999979,
+      "energy_right": 1.1868588241757306e-15
+    },
+    {
+      "test": "sample",
+      "t": 76799.69181568138,
+      "centroid": -119686.77950596808,
+      "total_energy": 0.003212734423413772,
+      "relative_energy_error": 4.0428931603316526e-13,
+      "bulk_energy_fraction": 0.26709503389634404,
+      "far_bulk_energy_fraction": 3.417944059538499e-08,
+      "detector_power": 6.462599330616523e-25,
+      "reference_power": 2.3784101999740907e-17,
+      "outward_internal_bulk_power": [
+        -1.169073323374935e-16,
+        -8.208223577996825e-17
+      ],
+      "integrated_flux": [
+        1.2715057865273226e-19,
+        1.212383703584941e-13,
+        -8.175974508093958e-13,
+        -1.0265518127901622e-12
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.181802534017293e-15
+    },
+    {
+      "test": "sample",
+      "t": 79199.68218492142,
+      "centroid": -118566.99755788589,
+      "total_energy": 0.0032127344234142105,
+      "relative_energy_error": 5.407622704603873e-13,
+      "bulk_energy_fraction": 0.26725414293225774,
+      "far_bulk_energy_fraction": 3.398597701380606e-08,
+      "detector_power": 2.5111621871477025e-26,
+      "reference_power": 7.699728351893415e-16,
+      "outward_internal_bulk_power": [
+        -1.5187119566199866e-16,
+        -1.3997169846940203e-16
+      ],
+      "integrated_flux": [
+        1.3384771977713168e-19,
+        6.027149488721262e-13,
+        -1.0515008624250919e-12,
+        -1.2970084299928665e-12
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.1750440558048676e-15
+    },
+    {
+      "test": "sample",
+      "t": 81599.67255416146,
+      "centroid": -117448.84018641085,
+      "total_energy": 0.0032127344234139216,
+      "relative_energy_error": 4.508602055261342e-13,
+      "bulk_energy_fraction": 0.2674828324816183,
+      "far_bulk_energy_fraction": 3.375329461887072e-08,
+      "detector_power": 4.830993777608184e-25,
+      "reference_power": 7.809985031718276e-17,
+      "outward_internal_bulk_power": [
+        -1.1171186152014744e-16,
+        -1.5835455796283176e-16
+      ],
+      "integrated_flux": [
+        1.351133996946682e-19,
+        2.1424651090046823e-12,
+        -1.2935123295308022e-12,
+        -1.630323948103437e-12
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.1738891571380014e-15
+    },
+    {
+      "test": "sample",
+      "t": 83999.6629234015,
+      "centroid": -116332.84373199478,
+      "total_energy": 0.0032127344234143384,
+      "relative_energy_error": 5.805837556790129e-13,
+      "bulk_energy_fraction": 0.26781381160370543,
+      "far_bulk_energy_fraction": 3.346921566977699e-08,
+      "detector_power": 6.818716645273749e-25,
+      "reference_power": 1.4088840624272521e-14,
+      "outward_internal_bulk_power": [
+        -7.479817619609272e-17,
+        -1.5567400146565563e-16
+      ],
+      "integrated_flux": [
+        1.3745803908377893e-19,
+        1.8293736674100908e-11,
+        -1.6412786013946841e-12,
+        -2.0385609615902713e-12
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.1696116395030156e-15
+    },
+    {
+      "test": "sample",
+      "t": 86399.65329264154,
+      "centroid": -115219.75989765483,
+      "total_energy": 0.0032127344234141957,
+      "relative_energy_error": 5.361726755538338e-13,
+      "bulk_energy_fraction": 0.2682955507322488,
+      "far_bulk_energy_fraction": 3.312287522695793e-08,
+      "detector_power": 2.505135031305547e-24,
+      "reference_power": 2.916485019876441e-14,
+      "outward_internal_bulk_power": [
+        -2.237029023488193e-16,
+        -1.6791378364393456e-16
+      ],
+      "integrated_flux": [
+        1.3876936093270672e-19,
+        3.7664738290087165e-11,
+        -2.034092133864964e-12,
+        -2.5484133202750304e-12
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.162804219223754e-15
+    },
+    {
+      "test": "sample",
+      "t": 88799.6436618816,
+      "centroid": -114110.64854056426,
+      "total_energy": 0.00321273442341429,
+      "relative_energy_error": 5.654650901044839e-13,
+      "bulk_energy_fraction": 0.2689991979507743,
+      "far_bulk_energy_fraction": 3.269550363184321e-08,
+      "detector_power": 4.006010067081164e-25,
+      "reference_power": 8.536400947609569e-14,
+      "outward_internal_bulk_power": [
+        -2.9928211308296833e-16,
+        -4.102443146722928e-16
+      ],
+      "integrated_flux": [
+        1.4081244070838532e-19,
+        3.010858838539604e-10,
+        -2.572402002505259e-12,
+        -3.2179613639332404e-12
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.1613925366302072e-15
+    },
+    {
+      "test": "sample",
+      "t": 91199.63403112163,
+      "centroid": -113007.00613348285,
+      "total_energy": 0.003212734423414552,
+      "relative_energy_error": 6.471328818240381e-13,
+      "bulk_energy_fraction": 0.27002754384846234,
+      "far_bulk_energy_fraction": 3.217382222462849e-08,
+      "detector_power": 2.100208035358742e-24,
+      "reference_power": 8.759669830273511e-13,
+      "outward_internal_bulk_power": [
+        -3.1912473146809503e-16,
+        -3.8733913595930886e-16
+      ],
+      "integrated_flux": [
+        1.429385281348739e-19,
+        8.091191742472007e-10,
+        -3.218984444842461e-12,
+        -4.0026706407832534e-12
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.1596405895291247e-15
+    },
+    {
+      "test": "sample",
+      "t": 93599.62440036167,
+      "centroid": -111910.93712860794,
+      "total_energy": 0.003212734423414147,
+      "relative_energy_error": 5.210540099793048e-13,
+      "bulk_energy_fraction": 0.2715255599588975,
+      "far_bulk_energy_fraction": 3.1530741326992854e-08,
+      "detector_power": 5.860790332278849e-26,
+      "reference_power": 5.22703808750381e-15,
+      "outward_internal_bulk_power": [
+        -4.455424662366753e-16,
+        -4.4063313853442113e-16
+      ],
+      "integrated_flux": [
+        1.4733683076401878e-19,
+        2.95227331052607e-09,
+        -4.0874956310227125e-12,
+        -5.0442637854884994e-12
+      ],
+      "energy_left": 0.9999999999999976,
+      "energy_right": 1.1503103220257296e-15
+    },
+    {
+      "test": "sample",
+      "t": 95999.61476960171,
+      "centroid": -110825.3707634154,
+      "total_energy": 0.003212734423414731,
+      "relative_energy_error": 7.027479730446272e-13,
+      "bulk_energy_fraction": 0.27369109264147273,
+      "far_bulk_energy_fraction": 3.0738714738874665e-08,
+      "detector_power": -1.6428836559618476e-26,
+      "reference_power": 9.436039390055373e-12,
+      "outward_internal_bulk_power": [
+        -5.155477986193051e-16,
+        -5.325698031393347e-16
+      ],
+      "integrated_flux": [
+        1.4831052575546687e-19,
+        1.2508193046318161e-08,
+        -5.158827975715518e-12,
+        -6.320548951728492e-12
+      ],
+      "energy_left": 0.9999999999999977,
+      "energy_right": 1.1513644683915367e-15
+    },
+    {
+      "test": "sample",
+      "t": 98399.60513884175,
+      "centroid": -109754.31525773261,
+      "total_energy": 0.0032127344234143206,
+      "relative_energy_error": 5.750492441740515e-13,
+      "bulk_energy_fraction": 0.2767825267938547,
+      "far_bulk_energy_fraction": 2.9778480390659772e-08,
+      "detector_power": 4.860447876628113e-25,
+      "reference_power": 6.669865738710509e-12,
+      "outward_internal_bulk_power": [
+        -5.895195700388436e-16,
+        -7.338048340191637e-16
+      ],
+      "integrated_flux": [
+        1.504954035388322e-19,
+        2.3062871634238675e-08,
+        -6.459351287973387e-12,
+        -7.866516169935023e-12
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.1567789433821522e-15
+    },
+    {
+      "test": "sample",
+      "t": 100799.5955080818,
+      "centroid": -108703.12288058805,
+      "total_energy": 0.0032127344234146233,
+      "relative_energy_error": 6.692709278438843e-13,
+      "bulk_energy_fraction": 0.2811184795032624,
+      "far_bulk_energy_fraction": 2.8622144906703228e-08,
+      "detector_power": 3.7514675056896235e-24,
+      "reference_power": 3.818647087147518e-11,
+      "outward_internal_bulk_power": [
+        -7.493574243862796e-16,
+        -9.213386141201828e-16
+      ],
+      "integrated_flux": [
+        1.5697751603555247e-19,
+        1.1315618012001748e-07,
+        -8.04897022839352e-12,
+        -9.721886416664938e-12
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.1791559598973417e-15
+    },
+    {
+      "test": "sample",
+      "t": 103199.58587732185,
+      "centroid": -107678.71307902812,
+      "total_energy": 0.0032127344234146853,
+      "relative_energy_error": 6.885742240685062e-13,
+      "bulk_energy_fraction": 0.28706200789837155,
+      "far_bulk_energy_fraction": 2.7251733730662865e-08,
+      "detector_power": 1.0166849922662924e-24,
+      "reference_power": 1.4100556804091611e-10,
+      "outward_internal_bulk_power": [
+        -8.18187392346419e-16,
+        -8.395402788361869e-16
+      ],
+      "integrated_flux": [
+        1.5865004104719566e-19,
+        1.9568671102390397e-07,
+        -9.921291641609345e-12,
+        -1.198995693037286e-11
+      ],
+      "energy_left": 0.9999999999999974,
+      "energy_right": 1.380925822596442e-15
+    },
+    {
+      "test": "sample",
+      "t": 105599.57624656189,
+      "centroid": -106689.6709638583,
+      "total_energy": 0.0032127344234145682,
+      "relative_energy_error": 6.521274409870522e-13,
+      "bulk_energy_fraction": 0.2949853881244116,
+      "far_bulk_energy_fraction": 2.5659862479098205e-08,
+      "detector_power": 4.414663371330598e-25,
+      "reference_power": 2.4144654948784607e-11,
+      "outward_internal_bulk_power": [
+        -1.0393908434081376e-15,
+        -1.1433657833700087e-15
+      ],
+      "integrated_flux": [
+        1.596733205310886e-19,
+        6.240892409039721e-07,
+        -1.2028984707200765e-11,
+        -1.4492344425354746e-11
+      ],
+      "energy_left": 0.9999999999999973,
+      "energy_right": 1.6100379607290386e-15
+    },
+    {
+      "test": "sample",
+      "t": 107999.56661580193,
+      "centroid": -105746.11526928568,
+      "total_energy": 0.0032127344234149503,
+      "relative_energy_error": 7.710519443009816e-13,
+      "bulk_energy_fraction": 0.30519941948664614,
+      "far_bulk_energy_fraction": 2.385229886062574e-08,
+      "detector_power": 3.4546296376976427e-25,
+      "reference_power": 9.03133351970743e-10,
+      "outward_internal_bulk_power": [
+        -9.793988021378558e-16,
+        -1.0864947746222573e-15
+      ],
+      "integrated_flux": [
+        1.6086919099389412e-19,
+        1.4301387215478379e-06,
+        -1.4509664202633273e-11,
+        -1.747065595266781e-11
+      ],
+      "energy_left": 0.9999999999999941,
+      "energy_right": 4.50535782197244e-15
+    },
+    {
+      "test": "sample",
+      "t": 110399.55698504197,
+      "centroid": -104859.2297773101,
+      "total_energy": 0.003212734423414962,
+      "relative_energy_error": 7.74696622609127e-13,
+      "bulk_energy_fraction": 0.31789608477657194,
+      "far_bulk_energy_fraction": 2.1854943073354156e-08,
+      "detector_power": 1.0192034980958168e-24,
+      "reference_power": 1.6456129438458044e-10,
+      "outward_internal_bulk_power": [
+        -1.2901790708089044e-15,
+        -1.3811815773946082e-15
+      ],
+      "integrated_flux": [
+        1.627244659286395e-19,
+        2.508703404666259e-06,
+        -1.718938892440365e-11,
+        -2.0640896692489504e-11
+      ],
+      "energy_left": 0.9999999999999915,
+      "energy_right": 7.328421655834599e-15
+    },
+    {
+      "test": "sample",
+      "t": 112799.54735428201,
+      "centroid": -104040.39292480507,
+      "total_energy": 0.0032127344234149993,
+      "relative_energy_error": 7.863055979609976e-13,
+      "bulk_energy_fraction": 0.33295930136624424,
+      "far_bulk_energy_fraction": 1.971688274901848e-08,
+      "detector_power": 3.901168361412206e-24,
+      "reference_power": 2.265044039622305e-09,
+      "outward_internal_bulk_power": [
+        -1.2710052669789493e-15,
+        -1.1842712110030234e-15
+      ],
+      "integrated_flux": [
+        1.6552146066722615e-19,
+        6.886280369556406e-06,
+        -2.0092319022943408e-11,
+        -2.4012615471126353e-11
+      ],
+      "energy_left": 0.9999999999999696,
+      "energy_right": 2.932161484532367e-14
+    },
+    {
+      "test": "sample",
+      "t": 115199.53772352205,
+      "centroid": -103299.93174196535,
+      "total_energy": 0.0032127344234153346,
+      "relative_energy_error": 8.906513880423454e-13,
+      "bulk_energy_fraction": 0.35019583865998194,
+      "far_bulk_energy_fraction": 1.750165347949389e-08,
+      "detector_power": 3.2606784093997815e-25,
+      "reference_power": 3.1694612003284684e-09,
+      "outward_internal_bulk_power": [
+        -1.2494304349360717e-15,
+        -1.5143994833849067e-15
+      ],
+      "integrated_flux": [
+        1.6700784173896582e-19,
+        9.330225522897673e-06,
+        -2.3028853450416817e-11,
+        -2.7606178586423555e-11
+      ],
+      "energy_left": 0.9999999999999287,
+      "energy_right": 7.05443275544964e-14
+    },
+    {
+      "test": "sample",
+      "t": 117599.5280927621,
+      "centroid": -102645.65760391466,
+      "total_energy": 0.003212734423415216,
+      "relative_energy_error": 8.537996407044308e-13,
+      "bulk_energy_fraction": 0.3684116125859569,
+      "far_bulk_energy_fraction": 1.5286581938517477e-08,
+      "detector_power": 3.298485950507531e-27,
+      "reference_power": 1.550841631709533e-09,
+      "outward_internal_bulk_power": [
+        -1.1441869948824115e-15,
+        -1.3561270616078868e-15
+      ],
+      "integrated_flux": [
+        1.677714673694802e-19,
+        2.1430651378226734e-05,
+        -2.599671967935657e-11,
+        -3.1090072758906316e-11
+      ],
+      "energy_left": 0.999999999999835,
+      "energy_right": 1.6368620311704312e-13
+    },
+    {
+      "test": "sample",
+      "t": 119999.51846200215,
+      "centroid": -102081.47518115168,
+      "total_energy": 0.0032127344234154534,
+      "relative_energy_error": 9.276381234657468e-13,
+      "bulk_energy_fraction": 0.38790159706197314,
+      "far_bulk_energy_fraction": 1.3162656938575637e-08,
+      "detector_power": 7.593909908345207e-25,
+      "reference_power": 1.2398816179465799e-08,
+      "outward_internal_bulk_power": [
+        -1.1192473785555449e-15,
+        -1.1490762202254995e-15
+      ],
+      "integrated_flux": [
+        1.6924071487530548e-19,
+        3.1338858833460184e-05,
+        -2.8876762579049305e-11,
+        -3.45336025045134e-11
+      ],
+      "energy_left": 0.9999999999994696,
+      "energy_right": 5.296152980104587e-13
+    },
+    {
+      "test": "sample",
+      "t": 122399.50883124219,
+      "centroid": -101606.43024230828,
+      "total_energy": 0.0032127344234155293,
+      "relative_energy_error": 9.512610384259484e-13,
+      "bulk_energy_fraction": 0.4046291540659179,
+      "far_bulk_energy_fraction": 1.1201998278461254e-08,
+      "detector_power": 1.3508476751033308e-25,
+      "reference_power": 2.2848930812401936e-10,
+      "outward_internal_bulk_power": [
+        -1.094491149067137e-15,
+        -1.0052675595241584e-15
+      ],
+      "integrated_flux": [
+        1.7308498469581821e-19,
+        4.855429222214953e-05,
+        -3.139866150703731e-11,
+        -3.7581876019100394e-11
+      ],
+      "energy_left": 0.9999999999992063,
+      "energy_right": 7.927680224592506e-13
+    },
+    {
+      "test": "sample",
+      "t": 124799.49920048223,
+      "centroid": -101214.52320550005,
+      "total_energy": 0.0032127344234154855,
+      "relative_energy_error": 9.376272417917748e-13,
+      "bulk_energy_fraction": 0.4233592003590098,
+      "far_bulk_energy_fraction": 9.48871736007893e-09,
+      "detector_power": 2.828108660801803e-25,
+      "reference_power": 1.8612090122938055e-08,
+      "outward_internal_bulk_power": [
+        -8.945750236843843e-16,
+        -1.265693255413488e-15
+      ],
+      "integrated_flux": [
+        1.7419571566746056e-19,
+        7.898099010330813e-05,
+        -3.3732215378199295e-11,
+        -4.0413825647877463e-11
+      ],
+      "energy_left": 0.9999999999974636,
+      "energy_right": 2.5351718228285223e-12
+    },
+    {
+      "test": "sample",
+      "t": 127199.48956972227,
+      "centroid": -100895.43869563147,
+      "total_energy": 0.0032127344234157374,
+      "relative_energy_error": 1.0160553194596444e-12,
+      "bulk_energy_fraction": 0.4339375736005585,
+      "far_bulk_energy_fraction": 8.038777500640094e-09,
+      "detector_power": 8.174979403878977e-26,
+      "reference_power": 9.77849731600893e-09,
+      "outward_internal_bulk_power": [
+        -6.801114882902756e-16,
+        -4.4180541900079615e-16
+      ],
+      "integrated_flux": [
+        1.7476596212973585e-19,
+        9.405163889719018e-05,
+        -3.560931501274714e-11,
+        -4.264432448794962e-11
+      ],
+      "energy_left": 0.999999999996358,
+      "energy_right": 3.64076855813533e-12
+    },
+    {
+      "test": "sample",
+      "t": 129599.47993896231,
+      "centroid": -100636.06624535445,
+      "total_energy": 0.003212734423415582,
+      "relative_energy_error": 9.677295848553462e-13,
+      "bulk_energy_fraction": 0.4456878739003561,
+      "far_bulk_energy_fraction": 6.910938433566708e-09,
+      "detector_power": -1.4004375703706817e-25,
+      "reference_power": 9.542582208073972e-09,
+      "outward_internal_bulk_power": [
+        -6.858943028493981e-16,
+        -7.391492643100909e-16
+      ],
+      "integrated_flux": [
+        1.774310641275759e-19,
+        0.000142903487736474,
+        -3.710429376718462e-11,
+        -4.4489299075838396e-11
+      ],
+      "energy_left": 0.9999999999918737,
+      "energy_right": 8.125241415817784e-12
+    },
+    {
+      "test": "sample",
+      "t": 131999.47030820235,
+      "centroid": -100422.46708109611,
+      "total_energy": 0.0032127344234157695,
+      "relative_energy_error": 1.0260444377856724e-12,
+      "bulk_energy_fraction": 0.46303419441436194,
+      "far_bulk_energy_fraction": 6.0985248265055225e-09,
+      "detector_power": 9.481013776662941e-26,
+      "reference_power": 2.4770468049579326e-08,
+      "outward_internal_bulk_power": [
+        -2.70551875415741e-16,
+        -3.2104468740885174e-16
+      ],
+      "integrated_flux": [
+        1.7952064129071405e-19,
+        0.0001620933490648675,
+        -3.8179808276514546e-11,
+        -4.574504266804594e-11
+      ],
+      "energy_left": 0.9999999999864447,
+      "energy_right": 1.3553868839007093e-11
+    },
+    {
+      "test": "sample",
+      "t": 134399.4606774424,
+      "centroid": -100241.68317131979,
+      "total_energy": 0.0032127344234157192,
+      "relative_energy_error": 1.010385819869196e-12,
+      "bulk_energy_fraction": 0.4308542961375581,
+      "far_bulk_energy_fraction": 5.443697471817234e-09,
+      "detector_power": -3.804559002478998e-26,
+      "reference_power": 1.3611776860188732e-10,
+      "outward_internal_bulk_power": [
+        -3.8624549330296617e-16,
+        -5.401707525192086e-16
+      ],
+      "integrated_flux": [
+        1.838572487530632e-19,
+        0.00020234306594115766,
+        -3.90225485716158e-11,
+        -4.6796189255624445e-11
+      ],
+      "energy_left": 0.9999999999801726,
+      "energy_right": 1.9825906363842614e-11
+    },
+    {
+      "test": "sample",
+      "t": 136799.45104668246,
+      "centroid": -100083.18302321642,
+      "total_energy": 0.0032127344234157487,
+      "relative_energy_error": 1.019565009682303e-12,
+      "bulk_energy_fraction": 0.5262263554613481,
+      "far_bulk_energy_fraction": 5.3654976497985826e-09,
+      "detector_power": 7.146024341927845e-26,
+      "reference_power": 2.2069135166905212e-08,
+      "outward_internal_bulk_power": [
+        1.0608450317296969e-16,
+        1.8830577232596554e-16
+      ],
+      "integrated_flux": [
+        1.86821650792107e-19,
+        0.00023333822363198886,
+        -3.911504750105603e-11,
+        -4.688881525229446e-11
+      ],
+      "energy_left": 0.9999999999643796,
+      "energy_right": 3.561892582465041e-11
+    },
+    {
+      "test": "sample",
+      "t": 139199.44141592248,
+      "centroid": -99939.16617612423,
+      "total_energy": 0.0032127344234157496,
+      "relative_energy_error": 1.0198349858532766e-12,
+      "bulk_energy_fraction": 0.3564542877369777,
+      "far_bulk_energy_fraction": 4.726100088661924e-09,
+      "detector_power": -2.8715651931464467e-26,
+      "reference_power": 4.071974661841423e-09,
+      "outward_internal_bulk_power": [
+        -1.6746029742085113e-16,
+        -1.7665704904139576e-16
+      ],
+      "integrated_flux": [
+        1.8763857370948222e-19,
+        0.00025098754167358596,
+        -3.99803027184595e-11,
+        -4.791296986319734e-11
+      ],
+      "energy_left": 0.999999999957962,
+      "energy_right": 4.20365744632912e-11
+    },
+    {
+      "test": "sample",
+      "t": 141599.43178516254,
+      "centroid": -99804.85883579814,
+      "total_energy": 0.003212734423415804,
+      "relative_energy_error": 1.036708496539135e-12,
+      "bulk_energy_fraction": 0.6103084604987707,
+      "far_bulk_energy_fraction": 5.407292675104617e-09,
+      "detector_power": 4.800629983672781e-25,
+      "reference_power": 7.348018884091803e-09,
+      "outward_internal_bulk_power": [
+        -2.406083376435376e-16,
+        -3.242266064062372e-16
+      ],
+      "integrated_flux": [
+        1.9143084441637635e-19,
+        0.000280010600828559,
+        -3.912794554699404e-11,
+        -4.690119170895654e-11
+      ],
+      "energy_left": 0.9999999999336071,
+      "energy_right": 6.639173380147162e-11
+    },
+    {
+      "test": "sample",
+      "t": 143999.42215440256,
+      "centroid": -99677.17469569723,
+      "total_energy": 0.003212734423415735,
+      "relative_energy_error": 1.0152453909467232e-12,
+      "bulk_energy_fraction": 0.33384056898351416,
+      "far_bulk_energy_fraction": 4.612595327408901e-09,
+      "detector_power": 2.809146988250482e-25,
+      "reference_power": 7.443575935310213e-09,
+      "outward_internal_bulk_power": [
+        9.466456711081763e-16,
+        1.166347970406304e-15
+      ],
+      "integrated_flux": [
+        1.9304512783054856e-19,
+        0.00028690059921129097,
+        -4.0176316671878354e-11,
+        -4.8158829852840706e-11
+      ],
+      "energy_left": 0.9999999999227837,
+      "energy_right": 7.721472820720149e-11
+    },
+    {
+      "test": "sample",
+      "t": 146399.41252364262,
+      "centroid": -99554.95064404915,
+      "total_energy": 0.0032127344234157747,
+      "relative_energy_error": 1.0276642948115148e-12,
+      "bulk_energy_fraction": 0.5117813328096402,
+      "far_bulk_energy_fraction": 5.238892094325168e-09,
+      "detector_power": 3.810081853361182e-26,
+      "reference_power": 3.6961440040962313e-10,
+      "outward_internal_bulk_power": [
+        -1.4816403307868516e-15,
+        -1.815476625677585e-15
+      ],
+      "integrated_flux": [
+        1.9326233213239497e-19,
+        0.0003007956575872254,
+        -3.9329424973430706e-11,
+        -4.7148156596353196e-11
+      ],
+      "energy_left": 0.9999999999031883,
+      "energy_right": 9.681041295954285e-11
+    },
+    {
+      "test": "sample",
+      "t": 148799.40289288264,
+      "centroid": -99437.21343273082,
+      "total_energy": 0.0032127344234158316,
+      "relative_energy_error": 1.0453477340102943e-12,
+      "bulk_energy_fraction": 0.5932881848160172,
+      "far_bulk_energy_fraction": 5.42932305429935e-09,
+      "detector_power": 1.2947770928490865e-24,
+      "reference_power": 3.935920464942219e-09,
+      "outward_internal_bulk_power": [
+        1.9302841162807487e-15,
+        2.3128204476761892e-15
+      ],
+      "integrated_flux": [
+        1.958684121563009e-19,
+        0.00030569519347982,
+        -3.9087773461272846e-11,
+        -4.686445272271381e-11
+      ],
+      "energy_left": 0.9999999998852639,
+      "energy_right": 1.1473505578347002e-10
+    },
+    {
+      "test": "sample",
+      "t": 151199.3932621227,
+      "centroid": -99323.68225469587,
+      "total_energy": 0.003212734423415645,
+      "relative_energy_error": 9.873028572509417e-13,
+      "bulk_energy_fraction": 0.15729807810180224,
+      "far_bulk_energy_fraction": 4.325390211574895e-09,
+      "detector_power": -2.4062659211480496e-26,
+      "reference_power": 2.329255858081679e-10,
+      "outward_internal_bulk_power": [
+        -1.4475616519315379e-15,
+        -1.84418089465188e-15
+      ],
+      "integrated_flux": [
+        1.9925250279147141e-19,
+        0.00030905789954345503,
+        -4.0610413363416763e-11,
+        -4.866174853820698e-11
+      ],
+      "energy_left": 0.9999999998767525,
+      "energy_right": 1.2324596846350315e-10
+    },
+    {
+      "test": "sample",
+      "t": 153599.38363136275,
+      "centroid": -99214.34892874943,
+      "total_energy": 0.0032127344234159283,
+      "relative_energy_error": 1.0754500770738657e-12,
+      "bulk_energy_fraction": 0.8829704254863903,
+      "far_bulk_energy_fraction": 6.3538008863675e-09,
+      "detector_power": 7.160388158926741e-26,
+      "reference_power": 7.78933204289552e-10,
+      "outward_internal_bulk_power": [
+        1.773270338977102e-16,
+        3.837027279861253e-16
+      ],
+      "integrated_flux": [
+        1.9967679347195663e-19,
+        0.00031170594076725865,
+        -3.7915039059950466e-11,
+        -4.541291705666311e-11
+      ],
+      "energy_left": 0.9999999998605843,
+      "energy_right": 1.3941431341067275e-10
+    },
+    {
+      "test": "sample",
+      "t": 155999.37400060278,
+      "centroid": -99108.60491045436,
+      "total_energy": 0.0032127344234156685,
+      "relative_energy_error": 9.945922138672326e-13,
+      "bulk_energy_fraction": 0.11781563814434445,
+      "far_bulk_energy_fraction": 4.167467469057085e-09,
+      "detector_power": 1.0916068296425322e-24,
+      "reference_power": 3.562620378494251e-10,
+      "outward_internal_bulk_power": [
+        1.2900659282543145e-15,
+        1.4594504369221405e-15
+      ],
+      "integrated_flux": [
+        2.0045985903245823e-19,
+        0.00031221053852454087,
+        -4.088460687428603e-11,
+        -4.896674272789555e-11
+      ],
+      "energy_left": 0.9999999998568596,
+      "energy_right": 1.4313939206462418e-10
+    },
+    {
+      "test": "sample",
+      "t": 158399.36436984284,
+      "centroid": -99007.31067005091,
+      "total_energy": 0.003212734423415836,
+      "relative_energy_error": 1.046697614865163e-12,
+      "bulk_energy_fraction": 0.606124494134617,
+      "far_bulk_energy_fraction": 5.612707234285252e-09,
+      "detector_power": 2.6826715929402585e-24,
+      "reference_power": 3.3987158713250524e-11,
+      "outward_internal_bulk_power": [
+        -2.3069907827934633e-15,
+        -2.751319675837034e-15
+      ],
+      "integrated_flux": [
+        2.0373110979934734e-19,
+        0.00031293836584019377,
+        -3.897482754498015e-11,
+        -4.6632020454668084e-11
+      ],
+      "energy_left": 0.9999999998495469,
+      "energy_right": 1.5045163676905406e-10
+    },
+    {
+      "test": "sample",
+      "t": 160799.35473908286,
+      "centroid": -98909.97814492705,
+      "total_energy": 0.003212734423415863,
+      "relative_energy_error": 1.0552018642508357e-12,
+      "bulk_energy_fraction": 0.579143118835802,
+      "far_bulk_energy_fraction": 5.39844314054648e-09,
+      "detector_power": 1.8350416493681183e-24,
+      "reference_power": 1.0978348211238302e-10,
+      "outward_internal_bulk_power": [
+        1.891447254748455e-15,
+        2.467819568180717e-15
+      ],
+      "integrated_flux": [
+        2.0568236373623132e-19,
+        0.0003130691331929967,
+        -3.925476031048517e-11,
+        -4.692126403916124e-11
+      ],
+      "energy_left": 0.999999999846692,
+      "energy_right": 1.5330673593170124e-10
+    },
+    {
+      "test": "sample",
+      "t": 163199.34510832292,
+      "centroid": -98817.73024044483,
+      "total_energy": 0.0032127344234157266,
+      "relative_energy_error": 1.0126806173224727e-12,
+      "bulk_energy_fraction": 0.21363646430454636,
+      "far_bulk_energy_fraction": 4.384764826871204e-09,
+      "detector_power": 6.965466513530288e-25,
+      "reference_power": 2.152827215238682e-12,
+      "outward_internal_bulk_power": [
+        -9.777234022009296e-16,
+        -1.1227190824785294e-15
+      ],
+      "integrated_flux": [
+        2.0862822206058704e-19,
+        0.0003131661915773897,
+        -4.066014855328347e-11,
+        -4.870308770804564e-11
+      ],
+      "energy_left": 0.9999999998450796,
+      "energy_right": 1.54919081295626e-10
+    },
+    {
+      "test": "sample",
+      "t": 165599.33547756297,
+      "centroid": -98731.33427584544,
+      "total_energy": 0.003212734423415904,
+      "relative_energy_error": 1.0678907442866011e-12,
+      "bulk_energy_fraction": 0.699326659589626,
+      "far_bulk_energy_fraction": 5.6800789902794505e-09,
+      "detector_power": 1.4391092094222162e-24,
+      "reference_power": 1.1857260168031531e-11,
+      "outward_internal_bulk_power": [
+        -3.223760136748249e-16,
+        -4.80155900727804e-16
+      ],
+      "integrated_flux": [
+        2.0919856815066817e-19,
+        0.0003132053159906762,
+        -3.89398981973734e-11,
+        -4.661669832008367e-11
+      ],
+      "energy_left": 0.9999999998436339,
+      "energy_right": 1.5636472346913508e-10
+    },
+    {
+      "test": "sample",
+      "t": 167999.325846803,
+      "centroid": -98651.93615736949,
+      "total_energy": 0.003212734423415847,
+      "relative_energy_error": 1.0502073050878216e-12,
+      "bulk_energy_fraction": 0.3586557414419539,
+      "far_bulk_energy_fraction": 4.646310156671942e-09,
+      "detector_power": 1.5173129945641408e-24,
+      "reference_power": 2.9555109710004912e-12,
+      "outward_internal_bulk_power": [
+        7.022244569791964e-16,
+        1.0312444664267085e-15
+      ],
+      "integrated_flux": [
+        2.1106096600352148e-19,
+        0.0003132119548603418,
+        -4.034868882952928e-11,
+        -4.820405567063099e-11
+      ],
+      "energy_left": 0.9999999998433979,
+      "energy_right": 1.5660117827502944e-10
+    },
+    {
+      "test": "sample",
+      "t": 170399.31621604305,
+      "centroid": -98581.80575816297,
+      "total_energy": 0.003212734423415842,
+      "relative_energy_error": 1.0485874480619793e-12,
+      "bulk_energy_fraction": 0.44608652428840306,
+      "far_bulk_energy_fraction": 4.894691230225737e-09,
+      "detector_power": 2.7374916914039552e-24,
+      "reference_power": 2.9279173696880747e-13,
+      "outward_internal_bulk_power": [
+        -8.156710194436543e-16,
+        -9.865508844154149e-16
+      ],
+      "integrated_flux": [
+        2.144939568518957e-19,
+        0.00031321791953821355,
+        -3.9961262283722797e-11,
+        -4.7872639034324205e-11
+      ],
+      "energy_left": 0.9999999998430491,
+      "energy_right": 1.569496247335971e-10
+    },
+    {
+      "test": "sample",
+      "t": 172799.30658528308,
+      "centroid": -98523.21549901528,
+      "total_energy": 0.003212734423415896,
+      "relative_energy_error": 1.0654609587478376e-12,
+      "bulk_energy_fraction": 0.5265276682279472,
+      "far_bulk_energy_fraction": 5.1143562194757026e-09,
+      "detector_power": 4.78761929668783e-26,
+      "reference_power": 4.913842818246313e-13,
+      "outward_internal_bulk_power": [
+        2.593490195924556e-16,
+        4.084479910504049e-16
+      ],
+      "integrated_flux": [
+        2.1583610539197637e-19,
+        0.0003132185433903713,
+        -3.9642642335060666e-11,
+        -4.747514920264398e-11
+      ],
+      "energy_left": 0.9999999998429778,
+      "energy_right": 1.5702088989229193e-10
+    },
+    {
+      "test": "sample",
+      "t": 175199.29695452313,
+      "centroid": -98479.76642464183,
+      "total_energy": 0.0032127344234158762,
+      "relative_energy_error": 1.0592515068154416e-12,
+      "bulk_energy_fraction": 0.4062545770307114,
+      "far_bulk_energy_fraction": 4.879955927149933e-09,
+      "detector_power": 1.1825699521728938e-25,
+      "reference_power": 5.086033854464976e-15,
+      "outward_internal_bulk_power": [
+        8.70055003733549e-17,
+        2.0406782917971675e-16
+      ],
+      "integrated_flux": [
+        2.1608266992393511e-19,
+        0.00031321895853073095,
+        -3.9961895231594447e-11,
+        -4.781794658363993e-11
+      ],
+      "energy_left": 0.9999999998429396,
+      "energy_right": 1.570587179133396e-10
+    },
+    {
+      "test": "sample",
+      "t": 177599.2873237632,
+      "centroid": -98455.90964162808,
+      "total_energy": 0.003212734423415829,
+      "relative_energy_error": 1.0445378054973731e-12,
+      "bulk_energy_fraction": 0.4664705267829937,
+      "far_bulk_energy_fraction": 5.274029694942062e-09,
+      "detector_power": 1.2895406185018828e-24,
+      "reference_power": 2.6627222342372093e-14,
+      "outward_internal_bulk_power": [
+        -3.7701604589745885e-18,
+        -4.158823025261603e-17
+      ],
+      "integrated_flux": [
+        2.177334692237238e-19,
+        0.0003132190570037398,
+        -3.9437609645762673e-11,
+        -4.7234874764565086e-11
+      ],
+      "energy_left": 0.9999999998429209,
+      "energy_right": 1.5707779042804215e-10
+    },
+    {
+      "test": "sample",
+      "t": 179999.2776930032,
+      "centroid": -98457.17103358488,
+      "total_energy": 0.0032127344234159417,
+      "relative_energy_error": 1.0796347077239585e-12,
+      "bulk_energy_fraction": 0.4522706694957479,
+      "far_bulk_energy_fraction": 5.641563884258641e-09,
+      "detector_power": 3.1619972064665426e-26,
+      "reference_power": 4.794501260376894e-15,
+      "outward_internal_bulk_power": [
+        3.452815183354037e-16,
+        4.07209529122999e-16
+      ],
+      "integrated_flux": [
+        2.203099988623516e-19,
+        0.00031321907071935013,
+        -3.891224006791201e-11,
+        -4.65814916490001e-11
+      ],
+      "energy_left": 0.9999999998429185,
+      "energy_right": 1.5707999847168356e-10
+    },
+    {
+      "test": "sample",
+      "t": 182399.26806224327,
+      "centroid": -98490.3513012128,
+      "total_energy": 0.003212734423415757,
+      "relative_energy_error": 1.0221297833065534e-12,
+      "bulk_energy_fraction": 0.43026837811947966,
+      "far_bulk_energy_fraction": 6.248773254238564e-09,
+      "detector_power": 2.1610277852272905e-26,
+      "reference_power": 2.341712344537496e-16,
+      "outward_internal_bulk_power": [
+        4.507197781906674e-16,
+        3.58782320097734e-16
+      ],
+      "integrated_flux": [
+        2.2119055174239393e-19,
+        0.0003132190789861734,
+        -3.8087564185153676e-11,
+        -4.5551268466026076e-11
+      ],
+      "energy_left": 0.9999999998429162,
+      "energy_right": 1.570822248157934e-10
+    },
+    {
+      "test": "sample",
+      "t": 184799.2584314833,
+      "centroid": -98563.21337966679,
+      "total_energy": 0.0032127344234158476,
+      "relative_energy_error": 1.0503422931733086e-12,
+      "bulk_energy_fraction": 0.4331254114024476,
+      "far_bulk_energy_fraction": 7.238784486599025e-09,
+      "detector_power": 3.974599460274779e-27,
+      "reference_power": 3.5731807557036173e-16,
+      "outward_internal_bulk_power": [
+        6.249950956730501e-16,
+        6.086805276576069e-16
+      ],
+      "integrated_flux": [
+        2.222857229304121e-19,
+        0.0003132190795995337,
+        -3.671479698203501e-11,
+        -4.393682929082925e-11
+      ],
+      "energy_left": 0.999999999842916,
+      "energy_right": 1.5708252516644977e-10
+    },
+    {
+      "test": "sample",
+      "t": 187199.24880072335,
+      "centroid": -98684.25624437987,
+      "total_energy": 0.003212734423415742,
+      "relative_energy_error": 1.0175401884e-12,
+      "bulk_energy_fraction": 0.41923717012608147,
+      "far_bulk_energy_fraction": 8.55603307493151e-09,
+      "detector_power": -1.2851921161218299e-25,
+      "reference_power": 4.5875413642760485e-18,
+      "outward_internal_bulk_power": [
+        5.511544048458657e-16,
+        1.0466351190952208e-15
+      ],
+      "integrated_flux": [
+        2.240588510460846e-19,
+        0.00031321907981569897,
+        -3.490228975010909e-11,
+        -4.178540603488773e-11
+      ],
+      "energy_left": 0.999999999842916,
+      "energy_right": 1.5708263637924076e-10
+    },
+    {
+      "test": "sample",
+      "t": 189599.23916996337,
+      "centroid": -98862.12737322706,
+      "total_energy": 0.003212734423415603,
+      "relative_energy_error": 9.742090129587157e-13,
+      "bulk_energy_fraction": 0.4060705072860343,
+      "far_bulk_energy_fraction": 1.0276948597113148e-08,
+      "detector_power": 9.425556271158612e-25,
+      "reference_power": -1.86422150384053e-18,
+      "outward_internal_bulk_power": [
+        9.541339329134778e-16,
+        1.3162234144735266e-15
+      ],
+      "integrated_flux": [
+        2.254979573082787e-19,
+        0.0003132190798345681,
+        -3.269158351895689e-11,
+        -3.9132809148130184e-11
+      ],
+      "energy_left": 0.9999999998429159,
+      "energy_right": 1.570826850061537e-10
+    },
+    {
+      "test": "sample",
+      "t": 191999.22953920343,
+      "centroid": -99104.80525202927,
+      "total_energy": 0.0032127344234156173,
+      "relative_energy_error": 9.786636197797824e-13,
+      "bulk_energy_fraction": 0.39347847155817406,
+      "far_bulk_energy_fraction": 1.2393316048719367e-08,
+      "detector_power": 8.64074154528557e-25,
+      "reference_power": -1.512948905470858e-18,
+      "outward_internal_bulk_power": [
+        1.0816086004889388e-15,
+        1.6762178273431069e-15
+      ],
+      "integrated_flux": [
+        2.2875066693478783e-19,
+        0.00031321907983104786,
+        -2.9733937721676377e-11,
+        -3.5623977692658805e-11
+      ],
+      "energy_left": 0.9999999998429159,
+      "energy_right": 1.5708268833906747e-10
+    },
+    {
+      "test": "sample",
+      "t": 194399.21990844348,
+      "centroid": -99418.65738123446,
+      "total_energy": 0.003212734423415407,
+      "relative_energy_error": 9.13194398318652e-13,
+      "bulk_energy_fraction": 0.3784994695489501,
+      "far_bulk_energy_fraction": 1.4831279177646414e-08,
+      "detector_power": -1.0688231134792188e-25,
+      "reference_power": 3.4767025040749085e-18,
+      "outward_internal_bulk_power": [
+        1.448431586025845e-15,
+        1.7646450986051703e-15
+      ],
+      "integrated_flux": [
+        2.2960484678927736e-19,
+        0.00031321907982903157,
+        -2.6418216261697552e-11,
+        -3.161975954271374e-11
+      ],
+      "energy_left": 0.9999999998429159,
+      "energy_right": 1.5708269118328171e-10
+    },
+    {
+      "test": "sample",
+      "t": 196799.2102776835,
+      "centroid": -99807.47665408414,
+      "total_energy": 0.00321273442341531,
+      "relative_energy_error": 8.82957067169594e-13,
+      "bulk_energy_fraction": 0.363384634528436,
+      "far_bulk_energy_fraction": 1.7472589235400764e-08,
+      "detector_power": 7.492105785858019e-25,
+      "reference_power": 3.3990826371139353e-18,
+      "outward_internal_bulk_power": [
+        1.4620692325171615e-15,
+        1.8087729391116526e-15
+      ],
+      "integrated_flux": [
+        2.3001733200323927e-19,
+        0.0003132190798264296,
+        -2.290849209337446e-11,
+        -2.7497829143306042e-11
+      ],
+      "energy_left": 0.999999999842916,
+      "energy_right": 1.5708269926827714e-10
+    },
+    {
+      "test": "sample",
+      "t": 199199.20064692356,
+      "centroid": -100271.72423351598,
+      "total_energy": 0.003212734423415274,
+      "relative_energy_error": 8.717530560741841e-13,
+      "bulk_energy_fraction": 0.34865339921775745,
+      "far_bulk_energy_fraction": 2.0168710137835104e-08,
+      "detector_power": 3.2662590009134842e-24,
+      "reference_power": 4.714946572865088e-19,
+      "outward_internal_bulk_power": [
+        1.5747081521344279e-15,
+        1.8766584389087236e-15
+      ],
+      "integrated_flux": [
+        2.347083911965748e-19,
+        0.00031321907982432136,
+        -1.9274846968765623e-11,
+        -2.3076018526766497e-11
+      ],
+      "energy_left": 0.9999999998429137,
+      "energy_right": 1.57082698489073e-10
+    },
+    {
+      "test": "sample",
+      "t": 201599.1910161636,
+      "centroid": -100808.18235974558,
+      "total_energy": 0.0032127344234149672,
+      "relative_energy_error": 7.763164796349694e-13,
+      "bulk_energy_fraction": 0.3348334216144786,
+      "far_bulk_energy_fraction": 2.274466607026884e-08,
+      "detector_power": 6.51881991830029e-26,
+      "reference_power": -2.5630755546437203e-18,
+      "outward_internal_bulk_power": [
+        1.4198028531422771e-15,
+        1.656122999825813e-15
+      ],
+      "integrated_flux": [
+        2.360223746808833e-19,
+        0.0003132190798224662,
+        -1.5810233491752654e-11,
+        -1.897134222546298e-11
+      ],
+      "energy_left": 0.9999999998429077,
+      "energy_right": 1.5708270200386625e-10
+    },
+    {
+      "test": "sample",
+      "t": 203999.18138540364,
+      "centroid": -101410.15747681857,
+      "total_energy": 0.003212734423415064,
+      "relative_energy_error": 8.064188226985406e-13,
+      "bulk_energy_fraction": 0.32262525767899436,
+      "far_bulk_energy_fraction": 2.504327916004625e-08,
+      "detector_power": -4.8444863393344875e-27,
+      "reference_power": -4.527262244043081e-18,
+      "outward_internal_bulk_power": [
+        1.3591112310115294e-15,
+        1.4008370075715943e-15
+      ],
+      "integrated_flux": [
+        2.365584766303547e-19,
+        0.00031321907982118926,
+        -1.2615334096402773e-11,
+        -1.5241870169391704e-11
+      ],
+      "energy_left": 0.9999999998428487,
+      "energy_right": 1.5708270358493196e-10
+    },
+    {
+      "test": "sample",
+      "t": 206399.1717546437,
+      "centroid": -102068.2507164569,
+      "total_energy": 0.003212734423414828,
+      "relative_energy_error": 7.329853041936852e-13,
+      "bulk_energy_fraction": 0.3124488273757862,
+      "far_bulk_energy_fraction": 2.6952355191302384e-08,
+      "detector_power": 2.91774414157017e-24,
+      "reference_power": -4.441666738568597e-18,
+      "outward_internal_bulk_power": [
+        1.0459931534144885e-15,
+        1.048522956027638e-15
+      ],
+      "integrated_flux": [
+        2.387973894029241e-19,
+        0.0003132190798198461,
+        -1.0098385011710734e-11,
+        -1.21777837391072e-11
+      ],
+      "energy_left": 0.999999999842368,
+      "energy_right": 1.5708271155053474e-10
+    },
+    {
+      "test": "sample",
+      "t": 208799.16212388373,
+      "centroid": -102771.55592260028,
+      "total_energy": 0.0032127344234147135,
+      "relative_energy_error": 6.973484496251524e-13,
+      "bulk_energy_fraction": 0.3044742624125324,
+      "far_bulk_energy_fraction": 2.843442028162845e-08,
+      "detector_power": -5.0723655571082366e-27,
+      "reference_power": -2.3443346714660033e-18,
+      "outward_internal_bulk_power": [
+        7.114370349574856e-16,
+        8.998326786249434e-16
+      ],
+      "integrated_flux": [
+        2.414926191286893e-19,
+        0.0003132190798180635,
+        -8.071269888192991e-12,
+        -9.769536725280113e-12
+      ],
+      "energy_left": 0.9999999998410719,
+      "energy_right": 1.57082713472488e-10
+    },
+    {
+      "test": "sample",
+      "t": 211199.15249312378,
+      "centroid": -103509.0197234044,
+      "total_energy": 0.0032127344234149364,
+      "relative_energy_error": 7.667323255654019e-13,
+      "bulk_energy_fraction": 0.298626131702339,
+      "far_bulk_energy_fraction": 2.9504138188049823e-08,
+      "detector_power": 8.458666510791351e-25,
+      "reference_power": 3.3630486004094315e-19,
+      "outward_internal_bulk_power": [
+        5.839419620115421e-16,
+        6.119713747144416e-16
+      ],
+      "integrated_flux": [
+        2.426171221476994e-19,
+        0.0003132190798151969,
+        -6.636595884041345e-12,
+        -8.101754519018523e-12
+      ],
+      "energy_left": 0.9999999998199361,
+      "energy_right": 1.5708271769486775e-10
+    },
+    {
+      "test": "sample",
+      "t": 213599.1428623638,
+      "centroid": -104270.65359412725,
+      "total_energy": 0.00321273442341446,
+      "relative_energy_error": 6.183804196153356e-13,
+      "bulk_energy_fraction": 0.29462105409862427,
+      "far_bulk_energy_fraction": 3.024504025129548e-08,
+      "detector_power": 2.3354261414326836e-25,
+      "reference_power": 2.109532841240156e-18,
+      "outward_internal_bulk_power": [
+        3.6307551366157426e-16,
+        4.1078111110351655e-16
+      ],
+      "integrated_flux": [
+        2.439430069425855e-19,
+        0.0003132190798113991,
+        -5.660761422189669e-12,
+        -6.891793922253667e-12
+      ],
+      "energy_left": 0.9999999997938084,
+      "energy_right": 1.5708272908507527e-10
+    },
+    {
+      "test": "sample",
+      "t": 215999.13323160386,
+      "centroid": -105048.34685724865,
+      "total_energy": 0.0032127344234148193,
+      "relative_energy_error": 7.302855424839479e-13,
+      "bulk_energy_fraction": 0.29205685317809643,
+      "far_bulk_energy_fraction": 3.074837901983764e-08,
+      "detector_power": 2.1583261971099843e-25,
+      "reference_power": 1.8960774072045396e-18,
+      "outward_internal_bulk_power": [
+        2.264630353998977e-16,
+        3.1542800798893337e-16
+      ],
+      "integrated_flux": [
+        2.459519762851699e-19,
+        0.00031321907980725114,
+        -4.9792204176021224e-12,
+        -6.095937835168652e-12
+      ],
+      "energy_left": 0.999999999243972,
+      "energy_right": 1.5708272910131146e-10
+    },
+    {
+      "test": "sample",
+      "t": 218399.1236008439,
+      "centroid": -105836.16962446182,
+      "total_energy": 0.0032127344234145114,
+      "relative_energy_error": 6.344440017882727e-13,
+      "bulk_energy_fraction": 0.29050877006564635,
+      "far_bulk_energy_fraction": 3.1111802643545224e-08,
+      "detector_power": 1.8403051621064315e-24,
+      "reference_power": -2.0243521066833166e-19,
+      "outward_internal_bulk_power": [
+        1.8204330429349917e-16,
+        1.9430548009672438e-16
+      ],
+      "integrated_flux": [
+        2.4696271148877636e-19,
+        0.000313219079803506,
+        -4.425544820780368e-12,
+        -5.464992227452324e-12
+      ],
+      "energy_left": 0.9999999983658411,
+      "energy_right": 1.570827408442871e-10
+    },
+    {
+      "test": "sample",
+      "t": 220799.11397008394,
+      "centroid": -106630.2165551606,
+      "total_energy": 0.0032127344234145353,
+      "relative_energy_error": 6.418683464900503e-13,
+      "bulk_energy_fraction": 0.2896060047974623,
+      "far_bulk_energy_fraction": 3.13978981279574e-08,
+      "detector_power": 6.481838177754604e-25,
+      "reference_power": -2.767381976148514e-18,
+      "outward_internal_bulk_power": [
+        7.335199122929454e-17,
+        1.7598832912636377e-16
+      ],
+      "integrated_flux": [
+        2.50961911917403e-19,
+        0.00031321907980044923,
+        -3.989905165093903e-12,
+        -4.971578346176557e-12
+      ],
+      "energy_left": 0.9999999898713572,
+      "energy_right": 1.5708274391305693e-10
+    },
+    {
+      "test": "sample",
+      "t": 223199.104339324,
+      "centroid": -107428.16026332029,
+      "total_energy": 0.0032127344234145925,
+      "relative_energy_error": 6.596867737743167e-13,
+      "bulk_energy_fraction": 0.2890730769695024,
+      "far_bulk_energy_fraction": 3.1652078462315165e-08,
+      "detector_power": 2.999758861520579e-25,
+      "reference_power": -4.347735069226153e-18,
+      "outward_internal_bulk_power": [
+        -2.7025873377166164e-16,
+        3.3199739990009347e-16
+      ],
+      "integrated_flux": [
+        2.512182492650419e-19,
+        0.0003132190797983379,
+        -3.7428596594769585e-12,
+        -4.527773720743359e-12
+      ],
+      "energy_left": 0.9999999629329666,
+      "energy_right": 1.5708274648960537e-10
+    },
+    {
+      "test": "sample",
+      "t": 225599.09470856402,
+      "centroid": -108228.71820873949,
+      "total_energy": 0.003212734423414304,
+      "relative_energy_error": 5.699196969255505e-13,
+      "bulk_energy_fraction": 0.28873486781563323,
+      "far_bulk_energy_fraction": 3.187462147192607e-08,
+      "detector_power": 8.976539783597409e-25,
+      "reference_power": -4.100227931178646e-18,
+      "outward_internal_bulk_power": [
+        1.520670571554365e-16,
+        7.951086331728353e-17
+      ],
+      "integrated_flux": [
+        2.517557922487535e-19,
+        0.00031321907979616533,
+        -3.4542655871575346e-12,
+        -4.276622787180304e-12
+      ],
+      "energy_left": 0.9999998853349693,
+      "energy_right": 1.5708275466375334e-10
+    },
+    {
+      "test": "sample",
+      "t": 227999.08507780408,
+      "centroid": -109031.1931844897,
+      "total_energy": 0.003212734423414496,
+      "relative_energy_error": 6.295844307107455e-13,
+      "bulk_energy_fraction": 0.28849672273950044,
+      "far_bulk_energy_fraction": 3.207971177384716e-08,
+      "detector_power": 1.406290874671421e-24,
+      "reference_power": -2.013355559638616e-18,
+      "outward_internal_bulk_power": [
+        9.636403855404059e-17,
+        1.1206725610769964e-16
+      ],
+      "integrated_flux": [
+        2.5593128623675553e-19,
+        0.0003132190797937984,
+        -3.1476320803147004e-12,
+        -3.916640810420092e-12
+      ],
+      "energy_left": 0.9999993861476447,
+      "energy_right": 1.570827587363339e-10
+    },
+    {
+      "test": "sample",
+      "t": 230399.0754470441,
+      "centroid": -109835.16342528946,
+      "total_energy": 0.0032127344234141866,
+      "relative_energy_error": 5.333379257586097e-13,
+      "bulk_energy_fraction": 0.28831541814269157,
+      "far_bulk_energy_fraction": 3.2259601560288446e-08,
+      "detector_power": -2.5144807078024137e-26,
+      "reference_power": 1.1775720691911953e-19,
+      "outward_internal_bulk_power": [
+        1.6168316021449406e-16,
+        -5.892131493149331e-17
+      ],
+      "integrated_flux": [
+        2.5729858628589955e-19,
+        0.0003132190797905175,
+        -2.8670342793539114e-12,
+        -3.563378420261876e-12
+      ],
+      "energy_left": 0.9999988867274633,
+      "energy_right": 1.5708276299346265e-10
+    },
+    {
+      "test": "sample",
+      "t": 232799.06581628416,
+      "centroid": -110640.32002625952,
+      "total_energy": 0.0032127344234143245,
+      "relative_energy_error": 5.762641369434332e-13,
+      "bulk_energy_fraction": 0.28817355423928287,
+      "far_bulk_energy_fraction": 3.241382706379081e-08,
+      "detector_power": 6.498680088757482e-26,
+      "reference_power": 1.5659420154247101e-18,
+      "outward_internal_bulk_power": [
+        3.153493904195012e-16,
+        -5.155126504789681e-17
+      ],
+      "integrated_flux": [
+        2.5766323246634873e-19,
+        0.00031321907978665943,
+        -2.640035483166974e-12,
+        -3.2765652069242983e-12
+      ],
+      "energy_left": 0.9999935084845742,
+      "energy_right": 1.5708276614907206e-10
+    },
+    {
+      "test": "sample",
+      "t": 235199.0561855242,
+      "centroid": -111446.40571014691,
+      "total_energy": 0.003212734423414106,
+      "relative_energy_error": 5.082301418580525e-13,
+      "bulk_energy_fraction": 0.28806316941393917,
+      "far_bulk_energy_fraction": 3.253502210023564e-08,
+      "detector_power": 1.0238511072879361e-25,
+      "reference_power": 9.870427592978087e-19,
+      "outward_internal_bulk_power": [
+        7.978898353713352e-17,
+        6.313664722889927e-17
+      ],
+      "integrated_flux": [
+        2.5923313651043514e-19,
+        0.00031321907978287773,
+        -2.5323722061811444e-12,
+        -3.134769631639058e-12
+      ],
+      "energy_left": 0.9999889293384672,
+      "energy_right": 1.5708278187748367e-10
+    },
+    {
+      "test": "sample",
+      "t": 237599.04655476424,
+      "centroid": -112253.20283123401,
+      "total_energy": 0.003212734423414053,
+      "relative_energy_error": 4.917615954286547e-13,
+      "bulk_energy_fraction": 0.28797828127239744,
+      "far_bulk_energy_fraction": 3.263565589645096e-08,
+      "detector_power": 4.217831515457667e-25,
+      "reference_power": -7.20712812521591e-19,
+      "outward_internal_bulk_power": [
+        1.482059107643028e-16,
+        5.884362939568091e-17
+      ],
+      "integrated_flux": [
+        2.617540102238942e-19,
+        0.00031321907977948906,
+        -2.3767664782033972e-12,
+        -2.99912698735152e-12
+      ],
+      "energy_left": 0.9999553500255056,
+      "energy_right": 1.5708278353203603e-10
+    },
+    {
+      "test": "sample",
+      "t": 239999.0369240043,
+      "centroid": -113060.53465891539,
+      "total_energy": 0.003212734423414089,
+      "relative_energy_error": 5.029656065240647e-13,
+      "bulk_energy_fraction": 0.2879129808676644,
+      "far_bulk_energy_fraction": 3.272239881588935e-08,
+      "detector_power": 2.5934489870902385e-24,
+      "reference_power": -2.600735947078723e-18,
+      "outward_internal_bulk_power": [
+        -2.756421643002792e-17,
+        8.516765980856907e-17
+      ],
+      "integrated_flux": [
+        2.641404346151692e-19,
+        0.0003132190797770136,
+        -2.1933793229252845e-12,
+        -2.786639061945223e-12
+      ],
+      "energy_left": 0.9999027975118876,
+      "energy_right": 1.5708279314315965e-10
+    },
+    {
+      "test": "sample",
+      "t": 242399.02729324432,
+      "centroid": -113868.26420743688,
+      "total_energy": 0.0032127344234138774,
+      "relative_energy_error": 4.370914208064738e-13,
+      "bulk_energy_fraction": 0.2878618154222437,
+      "far_bulk_energy_fraction": 3.278422585638746e-08,
+      "detector_power": -6.779252781198686e-26,
+      "reference_power": -3.363867493901936e-18,
+      "outward_internal_bulk_power": [
+        2.332712992703716e-16,
+        -1.3320672358896627e-16
+      ],
+      "integrated_flux": [
+        2.6512361616431236e-19,
+        0.0003132190797751631,
+        -2.11848823696973e-12,
+        -2.7132170569194057e-12
+      ],
+      "energy_left": 0.9997826270082038,
+      "energy_right": 1.570828070129197e-10
+    },
+    {
+      "test": "sample",
+      "t": 244799.01766248437,
+      "centroid": -114676.28834409035,
+      "total_energy": 0.0032127344234140244,
+      "relative_energy_error": 4.828523817865216e-13,
+      "bulk_energy_fraction": 0.28782036590542737,
+      "far_bulk_energy_fraction": 3.284192632001895e-08,
+      "detector_power": 9.443151853504394e-25,
+      "reference_power": -2.746565964425974e-18,
+      "outward_internal_bulk_power": [
+        7.574844722638008e-17,
+        -4.4305346649431035e-17
+      ],
+      "integrated_flux": [
+        2.662388437783126e-19,
+        0.00031321907977326243,
+        -2.0284222191652518e-12,
+        -2.62115052432427e-12
+      ],
+      "energy_left": 0.9993932622235827,
+      "energy_right": 1.5708280922852428e-10
+    },
+    {
+      "test": "sample",
+      "t": 247199.00803172443,
+      "centroid": -115484.52995239779,
+      "total_energy": 0.0032127344234138297,
+      "relative_energy_error": 4.222427314029185e-13,
+      "bulk_energy_fraction": 0.28778539301375683,
+      "far_bulk_energy_fraction": 3.2889996450825065e-08,
+      "detector_power": 3.307405275962112e-24,
+      "reference_power": -8.866197550935631e-19,
+      "outward_internal_bulk_power": [
+        5.208574204098857e-17,
+        3.0287952745590937e-16
+      ],
+      "integrated_flux": [
+        2.6932742499645496e-19,
+        0.0003132190797712021,
+        -2.0200978779127225e-12,
+        -2.598153841924085e-12
+      ],
+      "energy_left": 0.9991112952353582,
+      "energy_right": 1.570828204450919e-10
+    },
+    {
+      "test": "sample",
+      "t": 249598.99840096445,
+      "centroid": -116292.93082268507,
+      "total_energy": 0.003212734423413854,
+      "relative_energy_error": 4.29802064190183e-13,
+      "bulk_energy_fraction": 0.28775472138352337,
+      "far_bulk_energy_fraction": 3.2927065990989597e-08,
+      "detector_power": -1.7862861821762415e-25,
+      "reference_power": 3.4589951513140654e-19,
+      "outward_internal_bulk_power": [
+        -1.0272839525164885e-16,
+        2.471512312623493e-16
+      ],
+      "integrated_flux": [
+        2.728278531299692e-19,
+        0.000313219079768584,
+        -1.827334748285536e-12,
+        -2.3901506818629377e-12
+      ],
+      "energy_left": 0.9974836601108282,
+      "energy_right": 1.5708282686594605e-10
+    },
+    {
+      "test": "sample",
+      "t": 251998.9887702045,
+      "centroid": -117101.44629184193,
+      "total_energy": 0.003212734423413902,
+      "relative_energy_error": 4.447857416792252e-13,
+      "bulk_energy_fraction": 0.28772692917346504,
+      "far_bulk_energy_fraction": 3.2958564372123085e-08,
+      "detector_power": 7.122106236883063e-26,
+      "reference_power": 1.0972814625318387e-18,
+      "outward_internal_bulk_power": [
+        4.526065831570183e-16,
+        -5.680654992445943e-16
+      ],
+      "integrated_flux": [
+        2.729266073443422e-19,
+        0.0003132190797656567,
+        -1.844812696822444e-12,
+        -2.3736541808780513e-12
+      ],
+      "energy_left": 0.9965863270658156,
+      "energy_right": 1.570828337922082e-10
+    },
+    {
+      "test": "sample",
+      "t": 254398.97913944453,
+      "centroid": -117910.04153560278,
+      "total_energy": 0.003212734423413653,
+      "relative_energy_error": 3.673025806097638e-13,
+      "bulk_energy_fraction": 0.2877010069365906,
+      "far_bulk_energy_fraction": 3.29780314376077e-08,
+      "detector_power": 2.8767187874781954e-25,
+      "reference_power": 1.325827696943542e-19,
+      "outward_internal_bulk_power": [
+        7.025711009492267e-16,
+        -2.7629132002388563e-16
+      ],
+      "integrated_flux": [
+        2.737396821694283e-19,
+        0.00031321907976337147,
+        -1.8068820951121486e-12,
+        -2.3566074981061754e-12
+      ],
+      "energy_left": 0.9928135808010982,
+      "energy_right": 1.5708283697028448e-10
+    },
+    {
+      "test": "sample",
+      "t": 256798.9695086846,
+      "centroid": -118718.68904958265,
+      "total_energy": 0.003212734423413902,
+      "relative_energy_error": 4.447857416792252e-13,
+      "bulk_energy_fraction": 0.2876762671526943,
+      "far_bulk_energy_fraction": 3.29913555238953e-08,
+      "detector_power": 1.6687170311181112e-25,
+      "reference_power": -1.0761320884119906e-18,
+      "outward_internal_bulk_power": [
+        8.528166367679826e-16,
+        1.527494603839801e-15
+      ],
+      "integrated_flux": [
+        2.7852950549845723e-19,
+        0.0003132190797610849,
+        -1.8015473012947396e-12,
+        -2.3449685249547824e-12
+      ],
+      "energy_left": 0.9889611979374284,
+      "energy_right": 1.5708285299336154e-10
+    },
+    {
+      "test": "sample",
+      "t": 259198.95987792462,
+      "centroid": -119527.36690715876,
+      "total_energy": 0.003212734423413637,
+      "relative_energy_error": 3.6230802144674977e-13,
+      "bulk_energy_fraction": 0.28765233277374896,
+      "far_bulk_energy_fraction": 3.3031163005376815e-08,
+      "detector_power": 7.229608468352278e-25,
+      "reference_power": -1.921138148210192e-18,
+      "outward_internal_bulk_power": [
+        1.6341926045861702e-16,
+        2.036033194692454e-15
+      ],
+      "integrated_flux": [
+        2.798367555421217e-19,
+        0.0003132190797600408,
+        -1.6430232215074525e-12,
+        -2.1881725398761537e-12
+      ],
+      "energy_left": 0.9841688436240417,
+      "energy_right": 1.5708285832388112e-10
+    },
+    {
+      "test": "sample",
+      "t": 261598.95024716467,
+      "centroid": -120336.057551186,
+      "total_energy": 0.0032127344234137148,
+      "relative_energy_error": 3.8647088874889886e-13,
+      "bulk_energy_fraction": 0.2876289555646924,
+      "far_bulk_energy_fraction": 3.3034783627618536e-08,
+      "detector_power": 8.888647914496203e-25,
+      "reference_power": -2.0838521192720592e-18,
+      "outward_internal_bulk_power": [
+        -2.1092531674158867e-16,
+        -8.79560668612016e-16
+      ],
+      "integrated_flux": [
+        2.81972705536452e-19,
+        0.00031321907975871406,
+        -1.6628061083494085e-12,
+        -2.1738381827833807e-12
+      ],
+      "energy_left": 0.9736923735187603,
+      "energy_right": 1.5708286344711689e-10
+    },
+    {
+      "test": "sample",
+      "t": 263998.9406164047,
+      "centroid": -121144.74685349266,
+      "total_energy": 0.0032127344234137126,
+      "relative_energy_error": 3.8579594832146456e-13,
+      "bulk_energy_fraction": 0.28760585964961866,
+      "far_bulk_energy_fraction": 3.304851033696787e-08,
+      "detector_power": 2.272284386888979e-24,
+      "reference_power": -9.455975362195145e-19,
+      "outward_internal_bulk_power": [
+        8.948563250688942e-16,
+        -9.249320439152256e-16
+      ],
+      "integrated_flux": [
+        2.8367392916440624e-19,
+        0.0003132190797576353,
+        -1.670033743995755e-12,
+        -2.1982114869736302e-12
+      ],
+      "energy_left": 0.9694236397007757,
+      "energy_right": 1.5708288478993034e-10
+    },
+    {
+      "test": "sample",
+      "t": 266398.93098564475,
+      "centroid": -121953.42335310263,
+      "total_energy": 0.003212734423413533,
+      "relative_energy_error": 3.299108809299018e-13,
+      "bulk_energy_fraction": 0.28758310279061294,
+      "far_bulk_energy_fraction": 3.306759936335079e-08,
+      "detector_power": 1.1257846015976039e-24,
+      "reference_power": -5.552578282250371e-20,
+      "outward_internal_bulk_power": [
+        1.2942498012534823e-16,
+        1.6243830868201757e-15
+      ],
+      "integrated_flux": [
+        2.8629501716778623e-19,
+        0.0003132190797561854,
+        -1.752127869638231e-12,
+        -2.2011548386667315e-12
+      ],
+      "energy_left": 0.9542163107515071,
+      "energy_right": 1.5708288610854035e-10
+    },
+    {
+      "test": "sample",
+      "t": 268798.9213548848,
+      "centroid": -122762.07779498136,
+      "total_energy": 0.0032127344234136644,
+      "relative_energy_error": 3.7081227083242235e-13,
+      "bulk_energy_fraction": 0.2875603468224732,
+      "far_bulk_energy_fraction": 3.304618390347113e-08,
+      "detector_power": 2.085334572203092e-24,
+      "reference_power": 5.848704095043782e-19,
+      "outward_internal_bulk_power": [
+        5.577320694089602e-15,
+        2.4690350635632966e-16
+      ],
+      "integrated_flux": [
+        2.903846069925259e-19,
+        0.0003132190797544752,
+        -1.6524557397499458e-12,
+        -2.183836399959362e-12
+      ],
+      "energy_left": 0.9477415950772248,
+      "energy_right": 1.57082893309867e-10
+    },
+    {
+      "test": "sample",
+      "t": 271198.91172412486,
+      "centroid": -123570.7027623174,
+      "total_energy": 0.003212734423413601,
+      "relative_energy_error": 3.5110401035133983e-13,
+      "bulk_energy_fraction": 0.28753778652483564,
+      "far_bulk_energy_fraction": 3.3115287816483696e-08,
+      "detector_power": 9.015947180303074e-25,
+      "reference_power": 3.6448219296461764e-19,
+      "outward_internal_bulk_power": [
+        -6.206174153612659e-15,
+        6.401521554579182e-16
+      ],
+      "integrated_flux": [
+        2.9220720489374936e-19,
+        0.00031321907975290534,
+        -1.5729147818788624e-12,
+        -2.0634444317324917e-12
+      ],
+      "energy_left": 0.9363413205977453,
+      "energy_right": 1.57082902280212e-10
+    },
+    {
+      "test": "sample",
+      "t": 273598.9020933649,
+      "centroid": -124379.2923407758,
+      "total_energy": 0.0032127344234134415,
+      "relative_energy_error": 3.0142839489217294e-13,
+      "bulk_energy_fraction": 0.2875152972339038,
+      "far_bulk_energy_fraction": 3.309506532964951e-08,
+      "detector_power": 2.290538798275211e-27,
+      "reference_power": -4.170328719149434e-19,
+      "outward_internal_bulk_power": [
+        -1.2392569724990776e-16,
+        -3.690390440363546e-15
+      ],
+      "integrated_flux": [
+        2.9312333504204346e-19,
+        0.00031321907975184515,
+        -1.61570564848723e-12,
+        -2.1473234322819877e-12
+      ],
+      "energy_left": 0.9259247527587793,
+      "energy_right": 1.5708290995287451e-10
+    },
+    {
+      "test": "sample",
+      "t": 275998.8924626049,
+      "centroid": -125187.84182440792,
+      "total_energy": 0.0032127344234137187,
+      "relative_energy_error": 3.876857815182807e-13,
+      "bulk_energy_fraction": 0.28749304669203524,
+      "far_bulk_energy_fraction": 3.2989906911256636e-08,
+      "detector_power": 8.0853085305215765e-25,
+      "reference_power": -1.1262092025830972e-18,
+      "outward_internal_bulk_power": [
+        -5.8064134870694486e-15,
+        8.810827735523415e-15
+      ],
+      "integrated_flux": [
+        2.9451618773737823e-19,
+        0.00031321907975077337,
+        -1.8216790423950394e-12,
+        -2.3348353915170354e-12
+      ],
+      "energy_left": 0.9213264834300547,
+      "energy_right": 1.5708291200005332e-10
+    },
+    {
+      "test": "sample",
+      "t": 278398.88283184497,
+      "centroid": -125996.34749624369,
+      "total_energy": 0.003212734423413357,
+      "relative_energy_error": 2.75105718222234e-13,
+      "bulk_energy_fraction": 0.28747103131175106,
+      "far_bulk_energy_fraction": 3.3078624997026475e-08,
+      "detector_power": 6.710073292466377e-25,
+      "reference_power": -9.504001013672637e-19,
+      "outward_internal_bulk_power": [
+        4.0027979668897185e-15,
+        3.293512884149835e-16
+      ],
+      "integrated_flux": [
+        3.005526110048582e-19,
+        0.0003132190797505886,
+        -1.6616928771375191e-12,
+        -2.090802327366973e-12
+      ],
+      "energy_left": 0.9123311941520238,
+      "energy_right": 1.5708292674671376e-10
+    },
+    {
+      "test": "sample",
+      "t": 280798.873201085,
+      "centroid": -126804.80663112534,
+      "total_energy": 0.0032127344234136124,
+      "relative_energy_error": 3.5461370057399837e-13,
+      "bulk_energy_fraction": 0.2874488069875762,
+      "far_bulk_energy_fraction": 3.3030746615911304e-08,
+      "detector_power": 4.80037022207932e-25,
+      "reference_power": -9.443760986610268e-19,
+      "outward_internal_bulk_power": [
+        2.466091278621071e-15,
+        4.342104466014927e-15
+      ],
+      "integrated_flux": [
+        3.011088356817516e-19,
+        0.00031321907974980187,
+        -1.6090728066877423e-12,
+        -2.223235499169763e-12
+      ],
+      "energy_left": 0.9101374258783783,
+      "energy_right": 1.5708293028743339e-10
+    },
+    {
+      "test": "sample",
+      "t": 283198.8635703251,
+      "centroid": -127613.21734751428,
+      "total_energy": 0.003212734423413555,
+      "relative_energy_error": 3.36795273289732e-13,
+      "bulk_energy_fraction": 0.2874277246201821,
+      "far_bulk_energy_fraction": 3.307055512470692e-08,
+      "detector_power": 1.2618106711673948e-25,
+      "reference_power": 3.782484424299619e-19,
+      "outward_internal_bulk_power": [
+        -2.0866335035442482e-15,
+        3.3632881978137846e-15
+      ],
+      "integrated_flux": [
+        3.011351486946074e-19,
+        0.0003132190797492191,
+        -1.8632311660819386e-12,
+        -2.297624829478639e-12
+      ],
+      "energy_left": 0.9063869103766321,
+      "energy_right": 1.5708292823506113e-10
+    },
+    {
+      "test": "sample",
+      "t": 285598.8539395651,
+      "centroid": -128421.57830046215,
+      "total_energy": 0.0032127344234133175,
+      "relative_energy_error": 2.628218024429291e-13,
+      "bulk_energy_fraction": 0.28740684368413527,
+      "far_bulk_energy_fraction": 3.3053995479985124e-08,
+      "detector_power": 3.717408837736849e-24,
+      "reference_power": 1.0740596300567061e-19,
+      "outward_internal_bulk_power": [
+        -9.770760796413361e-15,
+        4.124858386677267e-15
+      ],
+      "integrated_flux": [
+        3.058322173807856e-19,
+        0.0003132190797486696,
+        -1.8925556380858524e-12,
+        -2.4036247201059404e-12
+      ],
+      "energy_left": 0.904575901908335,
+      "energy_right": 1.5708293715212368e-10
+    },
+    {
+      "test": "sample",
+      "t": 287998.8443088051,
+      "centroid": -129229.88870910152,
+      "total_energy": 0.003212734423413622,
+      "relative_energy_error": 3.5758343845470945e-13,
+      "bulk_energy_fraction": 0.2873862662955876,
+      "far_bulk_energy_fraction": 3.3012121258182134e-08,
+      "detector_power": 3.571291453642212e-25,
+      "reference_power": 5.107275459750795e-19,
+      "outward_internal_bulk_power": [
+        1.8832422462010433e-15,
+        5.731628159797048e-15
+      ],
+      "integrated_flux": [
+        3.082910661376828e-19,
+        0.00031321907974748465,
+        -1.997622392522534e-12,
+        -2.495143062658146e-12
+      ],
+      "energy_left": 0.9038323485105366,
+      "energy_right": 1.5708294099320288e-10
+    },
+    {
+      "test": "sample",
+      "t": 290398.8346780452,
+      "centroid": -130038.14844642048,
+      "total_energy": 0.003212734423413255,
+      "relative_energy_error": 2.4338351813282035e-13,
+      "bulk_energy_fraction": 0.28736626239015794,
+      "far_bulk_energy_fraction": 3.307258089144647e-08,
+      "detector_power": -3.086946960246067e-26,
+      "reference_power": -1.7893894707128728e-19,
+      "outward_internal_bulk_power": [
+        -4.667863177870416e-15,
+        -2.1806447186059023e-15
+      ],
+      "integrated_flux": [
+        3.100441780622121e-19,
+        0.000313219079747605,
+        -1.6320597300228245e-12,
+        -2.2070772937429445e-12
+      ],
+      "energy_left": 0.9029734220619647,
+      "energy_right": 1.5708294056551803e-10
+    },
+    {
+      "test": "sample",
+      "t": 292798.82504728524,
+      "centroid": -130846.357894354,
+      "total_energy": 0.003212734423413428,
+      "relative_energy_error": 2.972437642420801e-13,
+      "bulk_energy_fraction": 0.28734685469104543,
+      "far_bulk_energy_fraction": 3.3141701515979994e-08,
+      "detector_power": 9.5511193872401e-25,
+      "reference_power": -6.755771436172464e-19,
+      "outward_internal_bulk_power": [
+        -1.230718254742663e-14,
+        -1.818263208474891e-14
+      ],
+      "integrated_flux": [
+        3.1111514149133093e-19,
+        0.0003132190797467101,
+        -1.7509259056438393e-12,
+        -2.1866069309501524e-12
+      ],
+      "energy_left": 0.9028311074961834,
+      "energy_right": 1.570829432126837e-10
+    },
+    {
+      "test": "sample",
+      "t": 295198.8154165253,
+      "centroid": -131654.51772518974,
+      "total_energy": 0.0032127344234133826,
+      "relative_energy_error": 2.830700152659591e-13,
+      "bulk_energy_fraction": 0.28732815244905263,
+      "far_bulk_energy_fraction": 3.304740524124145e-08,
+      "detector_power": 8.409307006746834e-26,
+      "reference_power": -4.33891042607257e-19,
+      "outward_internal_bulk_power": [
+        1.6512146278682811e-15,
+        -1.5530913500575047e-15
+      ],
+      "integrated_flux": [
+        3.1275212422633498e-19,
+        0.0003132190797469816,
+        -1.9903603429585893e-12,
+        -2.446021031465123e-12
+      ],
+      "energy_left": 0.9026514940373825,
+      "energy_right": 1.5708294738126628e-10
+    },
+    {
+      "test": "sample",
+      "t": 297598.8057857653,
+      "centroid": -132462.62890042932,
+      "total_energy": 0.0032127344234131553,
+      "relative_energy_error": 2.1233625847084105e-13,
+      "bulk_energy_fraction": 0.28731042042485155,
+      "far_bulk_energy_fraction": 3.298578131473739e-08,
+      "detector_power": 2.2231497581441188e-24,
+      "reference_power": -5.641234299650774e-19,
+      "outward_internal_bulk_power": [
+        -1.645606985580622e-14,
+        -1.3944497659860704e-14
+      ],
+      "integrated_flux": [
+        3.1563453371372587e-19,
+        0.0003132190797465496,
+        -2.084906477829707e-12,
+        -2.6201891575555536e-12
+      ],
+      "energy_left": 0.9025923822367866,
+      "energy_right": 1.5708295474482367e-10
+    },
+    {
+      "test": "sample",
+      "t": 299998.79615500534,
+      "centroid": -133270.6929698525,
+      "total_energy": 0.0032127344234134624,
+      "relative_energy_error": 3.0790782299554256e-13,
+      "bulk_energy_fraction": 0.287292601227362,
+      "far_bulk_energy_fraction": 3.3023143656403504e-08,
+      "detector_power": -2.0450559142785296e-25,
+      "reference_power": 1.4879065446357986e-19,
+      "outward_internal_bulk_power": [
+        -1.4902601292215884e-14,
+        -2.039829782847749e-14
+      ],
+      "integrated_flux": [
+        3.185495041115379e-19,
+        0.00031321907974615016,
+        -2.0353561988711054e-12,
+        -2.625427905396214e-12
+      ],
+      "energy_left": 0.9025763263825869,
+      "energy_right": 1.57082956042591e-10
+    },
+    {
+      "test": "sample",
+      "t": 302398.7865242454,
+      "centroid": -134078.7117406944,
+      "total_energy": 0.0032127344234130334,
+      "relative_energy_error": 1.7440460644903155e-13,
+      "bulk_energy_fraction": 0.28727679727996336,
+      "far_bulk_energy_fraction": 3.306942298914058e-08,
+      "detector_power": -2.5555180092935894e-26,
+      "reference_power": 2.209333328842758e-19,
+      "outward_internal_bulk_power": [
+        7.267520138006225e-16,
+        5.581559388384327e-15
+      ],
+      "integrated_flux": [
+        3.1851568608454576e-19,
+        0.0003132190797457299,
+        -1.9442454205635865e-12,
+        -2.499552602302412e-12
+      ],
+      "energy_left": 0.9025626576928555,
+      "energy_right": 1.5708295680749577e-10
+    },
+    {
+      "test": "sample",
+      "t": 304798.77689348545,
+      "centroid": -134886.6870972019,
+      "total_energy": 0.003212734423413328,
+      "relative_energy_error": 2.6606151649461395e-13,
+      "bulk_energy_fraction": 0.28726144182818913,
+      "far_bulk_energy_fraction": 3.296114704076892e-08,
+      "detector_power": 3.3174708590231906e-24,
+      "reference_power": 1.0333695302147279e-19,
+      "outward_internal_bulk_power": [
+        1.5894888139086663e-14,
+        2.7864949377439607e-15
+      ],
+      "integrated_flux": [
+        3.1993785077470534e-19,
+        0.0003132190797452469,
+        -2.099026367560557e-12,
+        -2.6706969410262493e-12
+      ],
+      "energy_left": 0.9025610082456195,
+      "energy_right": 1.5708296002145323e-10
+    },
+    {
+      "test": "sample",
+      "t": 307198.7672627255,
+      "centroid": -135694.62127404445,
+      "total_energy": 0.0032127344234131675,
+      "relative_energy_error": 2.161159248644733e-13,
+      "bulk_energy_fraction": 0.2872469630226369,
+      "far_bulk_energy_fraction": 3.30497395516965e-08,
+      "detector_power": 7.789657681277523e-25,
+      "reference_power": -9.997432378794484e-20,
+      "outward_internal_bulk_power": [
+        -1.2449200324602289e-16,
+        -8.969892429926493e-17
+      ],
+      "integrated_flux": [
+        3.25303496059499e-19,
+        0.00031321907974467955,
+        -2.0507195139132454e-12,
+        -2.589715519496849e-12
+      ],
+      "energy_left": 0.9025597891888841,
+      "energy_right": 1.570829655720688e-10
+    },
+    {
+      "test": "sample",
+      "t": 309598.7576319655,
+      "centroid": -136502.5169324373,
+      "total_energy": 0.003212734423413018,
+      "relative_energy_error": 1.6954503537150437e-13,
+      "bulk_energy_fraction": 0.2872337499792548,
+      "far_bulk_energy_fraction": 3.295260509846073e-08,
+      "detector_power": 8.098503157777861e-26,
+      "reference_power": -2.1227478582224477e-19,
+      "outward_internal_bulk_power": [
+        1.6036089739620256e-14,
+        -2.656094627534224e-15
+      ],
+      "integrated_flux": [
+        3.258230017310006e-19,
+        0.0003132190797449976,
+        -2.2636317468229305e-12,
+        -2.7963969077231813e-12
+      ],
+      "energy_left": 0.9025594268799659,
+      "energy_right": 1.570829670777338e-10
+    },
+    {
+      "test": "sample",
+      "t": 311998.74800120556,
+      "centroid": -137310.3766809219,
+      "total_energy": 0.0032127344234134532,
+      "relative_energy_error": 3.0507307320031837e-13,
+      "bulk_energy_fraction": 0.2872217253740861,
+      "far_bulk_energy_fraction": 3.3039821532477306e-08,
+      "detector_power": -1.0374139723266116e-25,
+      "reference_power": -6.039970666606096e-19,
+      "outward_internal_bulk_power": [
+        9.93682782102489e-15,
+        2.8741002212816006e-15
+      ],
+      "integrated_flux": [
+        3.2645688189844544e-19,
+        0.00031321907974445545,
+        -2.231331425563656e-12,
+        -2.751399624435372e-12
+      ],
+      "energy_left": 0.9025593825319277,
+      "energy_right": 1.5708296996331023e-10
+    },
+    {
+      "test": "sample",
+      "t": 314398.7383704456,
+      "centroid": -138118.20334350987,
+      "total_energy": 0.0032127344234129363,
+      "relative_energy_error": 1.4416727529997346e-13,
+      "bulk_energy_fraction": 0.28721035354146407,
+      "far_bulk_energy_fraction": 3.3116993083963245e-08,
+      "detector_power": 5.393929543521279e-25,
+      "reference_power": 4.543518385810567e-19,
+      "outward_internal_bulk_power": [
+        -4.805765218245573e-15,
+        -3.3181497412026714e-15
+      ],
+      "integrated_flux": [
+        3.2985963806059174e-19,
+        0.0003132190797450362,
+        -2.1305350718952817e-12,
+        -2.619537459732141e-12
+      ],
+      "energy_left": 0.9025593488908343,
+      "energy_right": 1.570829749953873e-10
+    },
+    {
+      "test": "sample",
+      "t": 316798.72873968567,
+      "centroid": -138926.00008414526,
+      "total_energy": 0.0032127344234133093,
+      "relative_energy_error": 2.602570288186787e-13,
+      "bulk_energy_fraction": 0.287200968594793,
+      "far_bulk_energy_fraction": 3.31346690506964e-08,
+      "detector_power": 1.0626695747595567e-24,
+      "reference_power": -3.615177063326213e-19,
+      "outward_internal_bulk_power": [
+        3.126094147153915e-15,
+        3.5561154649078704e-15
+      ],
+      "integrated_flux": [
+        3.315111708942731e-19,
+        0.0003132190797450889,
+        -2.160435103360857e-12,
+        -2.641159255167196e-12
+      ],
+      "energy_left": 0.9025593449823903,
+      "energy_right": 1.5708297659723032e-10
+    },
+    {
+      "test": "sample",
+      "t": 319198.7191089257,
+      "centroid": -139733.7700627005,
+      "total_energy": 0.00321273442341332,
+      "relative_energy_error": 2.6363173095585035e-13,
+      "bulk_energy_fraction": 0.28719213704752333,
+      "far_bulk_energy_fraction": 3.304226404444935e-08,
+      "detector_power": 2.2252402996774894e-24,
+      "reference_power": 9.592966432479219e-19,
+      "outward_internal_bulk_power": [
+        6.189046015589329e-16,
+        -7.643062691477966e-16
+      ],
+      "integrated_flux": [
+        3.3619600061912795e-19,
+        0.00031321907974496486,
+        -2.207666620696104e-12,
+        -2.7428194548570918e-12
+      ],
+      "energy_left": 0.9025593439855684,
+      "energy_right": 1.5708298023603196e-10
+    },
+    {
+      "test": "sample",
+      "t": 321598.7094781657,
+      "centroid": -140541.51652536853,
+      "total_energy": 0.0032127344234129216,
+      "relative_energy_error": 1.3957768039342e-13,
+      "bulk_energy_fraction": 0.2871849165431901,
+      "far_bulk_energy_fraction": 3.3023002142221005e-08,
+      "detector_power": 8.439141384804073e-25,
+      "reference_power": -1.2061050445285149e-20,
+      "outward_internal_bulk_power": [
+        2.3792039622832437e-15,
+        2.2325670918793503e-15
+      ],
+      "integrated_flux": [
+        3.3678134210780905e-19,
+        0.00031321907974622134,
+        -2.134133585404662e-12,
+        -2.7335121278462345e-12
+      ],
+      "energy_left": 0.9025593436202929,
+      "energy_right": 1.570829825001524e-10
+    },
+    {
+      "test": "sample",
+      "t": 323998.6998474058,
+      "centroid": -141349.2430083182,
+      "total_energy": 0.0032127344234134663,
+      "relative_energy_error": 3.0912271576492434e-13,
+      "bulk_energy_fraction": 0.2871790345055746,
+      "far_bulk_energy_fraction": 3.2979256884029675e-08,
+      "detector_power": 2.6124556480157677e-25,
+      "reference_power": 2.5160032926050406e-19,
+      "outward_internal_bulk_power": [
+        -2.868002092065245e-15,
+        1.6998919633584342e-15
+      ],
+      "integrated_flux": [
+        3.376636498439952e-19,
+        0.00031321907974553184,
+        -2.458378855711527e-12,
+        -3.0097929236627247e-12
+      ],
+      "energy_left": 0.9025593435977137,
+      "energy_right": 1.570829843274697e-10
+    },
+    {
+      "test": "sample",
+      "t": 326398.69021664583,
+      "centroid": -142156.9529681915,
+      "total_energy": 0.0032127344234131436,
+      "relative_energy_error": 2.0869158016269564e-13,
+      "bulk_energy_fraction": 0.28717462037713176,
+      "far_bulk_energy_fraction": 3.304182876769265e-08,
+      "detector_power": 3.650653346842103e-24,
+      "reference_power": 3.323791987689337e-19,
+      "outward_internal_bulk_power": [
+        2.1934080789932036e-16,
+        -1.100571019808523e-15
+      ],
+      "integrated_flux": [
+        3.4212160298427257e-19,
+        0.0003132190797473978,
+        -2.3594731182718818e-12,
+        -2.8912739122661727e-12
+      ],
+      "energy_left": 0.9025593435878264,
+      "energy_right": 1.5708305199111008e-10
+    },
+    {
+      "test": "sample",
+      "t": 328798.6805858859,
+      "centroid": -142964.6499809788,
+      "total_energy": 0.0032127344234130664,
+      "relative_energy_error": 1.846637009460334e-13,
+      "bulk_energy_fraction": 0.2871713609786579,
+      "far_bulk_energy_fraction": 3.298049700843588e-08,
+      "detector_power": -2.7935433774605505e-25,
+      "reference_power": -4.356525777530759e-19,
+      "outward_internal_bulk_power": [
+        -4.1330059122652776e-16,
+        -4.286687537531594e-15
+      ],
+      "integrated_flux": [
+        3.4717512193328925e-19,
+        0.0003132190797469883,
+        -2.463407180627754e-12,
+        -3.034343070305731e-12
+      ],
+      "energy_left": 0.9025593435860529,
+      "energy_right": 1.5708315797803131e-10
+    },
+    {
+      "test": "sample",
+      "t": 331198.67095512594,
+      "centroid": -143772.337763667,
+      "total_energy": 0.0032127344234135426,
+      "relative_energy_error": 3.328806188106129e-13,
+      "bulk_energy_fraction": 0.28716958320604763,
+      "far_bulk_energy_fraction": 3.2996307342873876e-08,
+      "detector_power": 2.227366706463131e-25,
+      "reference_power": 7.136946814044272e-19,
+      "outward_internal_bulk_power": [
+        -1.9759170722907567e-15,
+        1.411411870125803e-15
+      ],
+      "integrated_flux": [
+        3.4666244559101913e-19,
+        0.00031321907974797894,
+        -2.4618923532311184e-12,
+        -2.990372439678109e-12
+      ],
+      "energy_left": 0.9025593435859751,
+      "energy_right": 1.5708550747099555e-10
+    },
+    {
+      "test": "sample",
+      "t": 333598.66132436594,
+      "centroid": -144580.01994586852,
+      "total_energy": 0.0032127344234129094,
+      "relative_energy_error": 1.3579801399978773e-13,
+      "bulk_energy_fraction": 0.2871690917003557,
+      "far_bulk_energy_fraction": 3.298873000544253e-08,
+      "detector_power": 9.104791586960689e-25,
+      "reference_power": -2.9415022437133694e-19,
+      "outward_internal_bulk_power": [
+        1.8414730333320816e-15,
+        1.867623658486832e-15
+      ],
+      "integrated_flux": [
+        3.466178132108878e-19,
+        0.0003132190797482371,
+        -2.424969064700498e-12,
+        -2.990901547739861e-12
+      ],
+      "energy_left": 0.9025593435859226,
+      "energy_right": 1.5708914762795892e-10
+    },
+    {
+      "test": "sample",
+      "t": 335998.651693606,
+      "centroid": -145387.70022137146,
+      "total_energy": 0.0032127344234132837,
+      "relative_energy_error": 2.522927317749535e-13,
+      "bulk_energy_fraction": 0.28717020020413064,
+      "far_bulk_energy_fraction": 3.2987810766715877e-08,
+      "detector_power": 2.143571316533917e-24,
+      "reference_power": 4.679459893071143e-19,
+      "outward_internal_bulk_power": [
+        -1.304012114332694e-15,
+        -1.7554323551939428e-15
+      ],
+      "integrated_flux": [
+        3.54621224473105e-19,
+        0.00031321907974802524,
+        -2.4118804495247333e-12,
+        -2.967299716810838e-12
+      ],
+      "energy_left": 0.9025593435859174,
+      "energy_right": 1.5720792205172373e-10
+    },
+    {
+      "test": "sample",
+      "t": 338398.64206284605,
+      "centroid": -146195.38238414293,
+      "total_energy": 0.003212734423413346,
+      "relative_energy_error": 2.7173101608506234e-13,
+      "bulk_energy_fraction": 0.28717249177779897,
+      "far_bulk_energy_fraction": 3.3006528394116034e-08,
+      "detector_power": 3.7779944690802376e-25,
+      "reference_power": -6.350044472926948e-20,
+      "outward_internal_bulk_power": [
+        -2.8660312131574874e-16,
+        -2.893174161213478e-16
+      ],
+      "integrated_flux": [
+        3.560205983585371e-19,
+        0.0003132190797484639,
+        -2.4932670581755505e-12,
+        -3.0255671886424063e-12
+      ],
+      "energy_left": 0.9025593435859277,
+      "energy_right": 1.573803076436206e-10
+    },
+    {
+      "test": "sample",
+      "t": 340798.6324320861,
+      "centroid": -147003.0700815901,
+      "total_energy": 0.003212734423412856,
+      "relative_energy_error": 1.1919447948490316e-13,
+      "bulk_energy_fraction": 0.28717632977598045,
+      "far_bulk_energy_fraction": 3.300107410126224e-08,
+      "detector_power": -4.977297432406087e-26,
+      "reference_power": -6.965053302386854e-20,
+      "outward_internal_bulk_power": [
+        -7.148885068910558e-16,
+        2.602354906253106e-16
+      ],
+      "integrated_flux": [
+        3.5795633973405495e-19,
+        0.00031321907974820196,
+        -2.4174702481472386e-12,
+        -2.977693351630811e-12
+      ],
+      "energy_left": 0.9025593435858998,
+      "energy_right": 1.614342691112298e-10
+    },
+    {
+      "test": "sample",
+      "t": 343198.62280132616,
+      "centroid": -147810.7669948391,
+      "total_energy": 0.003212734423413542,
+      "relative_energy_error": 3.32745630725126e-13,
+      "bulk_energy_fraction": 0.28718140466368935,
+      "far_bulk_energy_fraction": 3.296247163090725e-08,
+      "detector_power": 3.0533279146488387e-24,
+      "reference_power": -1.5090217909158582e-19,
+      "outward_internal_bulk_power": [
+        3.878248106541261e-16,
+        -5.516315393347796e-16
+      ],
+      "integrated_flux": [
+        3.600875760762547e-19,
+        0.00031321907974811143,
+        -2.525158871124426e-12,
+        -3.087478948419265e-12
+      ],
+      "energy_left": 0.9025593435859254,
+      "energy_right": 1.7026326510075864e-10
+    },
+    {
+      "test": "sample",
+      "t": 345598.61317056615,
+      "centroid": -148618.47681049095,
+      "total_energy": 0.0032127344234130378,
+      "relative_energy_error": 1.7575448730390023e-13,
+      "bulk_energy_fraction": 0.2871879266133714,
+      "far_bulk_energy_fraction": 3.298353680840207e-08,
+      "detector_power": 3.2801735645833663e-25,
+      "reference_power": 2.4198551062001475e-19,
+      "outward_internal_bulk_power": [
+        -2.48864561209152e-16,
+        -1.4292538118592515e-16
+      ],
+      "integrated_flux": [
+        3.622503549519332e-19,
+        0.00031321907974857964,
+        -2.542589749771307e-12,
+        -3.0918687288853444e-12
+      ],
+      "energy_left": 0.9025593435859013,
+      "energy_right": 2.6210814079610196e-10
+    },
+    {
+      "test": "sample",
+      "t": 347998.6035398062,
+      "centroid": -149426.20309835617,
+      "total_energy": 0.003212734423413216,
+      "relative_energy_error": 2.312345904390024e-13,
+      "bulk_energy_fraction": 0.28719579454408745,
+      "far_bulk_energy_fraction": 3.2970553937846577e-08,
+      "detector_power": 2.7487952351132496e-24,
+      "reference_power": -3.3567274515828833e-19,
+      "outward_internal_bulk_power": [
+        2.989746373442308e-17,
+        -4.830622418735776e-16
+      ],
+      "integrated_flux": [
+        3.664510652271244e-19,
+        0.0003132190797483628,
+        -2.5382430987839953e-12,
+        -3.104923011801358e-12
+      ],
+      "energy_left": 0.9025593435858799,
+      "energy_right": 6.055869390989319e-10
+    },
+    {
+      "test": "sample",
+      "t": 350398.59390904626,
+      "centroid": -150233.9493766513,
+      "total_energy": 0.003212734423413409,
+      "relative_energy_error": 2.91304288480658e-13,
+      "bulk_energy_fraction": 0.28720492680932214,
+      "far_bulk_energy_fraction": 3.2974015080553504e-08,
+      "detector_power": -7.880578798584989e-25,
+      "reference_power": 1.0591398354434425e-18,
+      "outward_internal_bulk_power": [
+        -1.3439693374405032e-16,
+        -6.291569321872631e-17
+      ],
+      "integrated_flux": [
+        3.6926970752306895e-19,
+        0.0003132190797490034,
+        -2.526148414888772e-12,
+        -3.031893454201415e-12
+      ],
+      "energy_left": 0.9025593435858574,
+      "energy_right": 1.9700906971670292e-09
+    },
+    {
+      "test": "sample",
+      "t": 352798.5842782863,
+      "centroid": -151041.7191182921,
+      "total_energy": 0.0032127344234131427,
+      "relative_energy_error": 2.0842160399172193e-13,
+      "bulk_energy_fraction": 0.2872153044271385,
+      "far_bulk_energy_fraction": 3.29632854318789e-08,
+      "detector_power": -4.874701559292307e-25,
+      "reference_power": -2.4247645539233196e-19,
+      "outward_internal_bulk_power": [
+        2.2169739078519998e-16,
+        1.1376084219102413e-17
+      ],
+      "integrated_flux": [
+        3.695793802942399e-19,
+        0.00031321907975027675,
+        -2.5039409785144773e-12,
+        -3.0269943581640714e-12
+      ],
+      "energy_left": 0.9025593435857187,
+      "energy_right": 1.0885238833614548e-08
+    },
+    {
+      "test": "sample",
+      "t": 355198.5746475264,
+      "centroid": -151849.51566286807,
+      "total_energy": 0.003212734423413234,
+      "relative_energy_error": 2.367691019439639e-13,
+      "bulk_energy_fraction": 0.28722698603617447,
+      "far_bulk_energy_fraction": 3.2959582771113885e-08,
+      "detector_power": 4.2369294100217435e-24,
+      "reference_power": 1.1243292906517295e-18,
+      "outward_internal_bulk_power": [
+        -1.0066240377788897e-16,
+        -2.1838560943592983e-16
+      ],
+      "integrated_flux": [
+        3.7114973385081787e-19,
+        0.0003132190797503167,
+        -2.473244276764959e-12,
+        -3.0136155181943352e-12
+      ],
+      "energy_left": 0.9025593435843284,
+      "energy_right": 2.46575054887197e-08
+    },
+    {
+      "test": "sample",
+      "t": 357598.56501676637,
+      "centroid": -152657.34226375545,
+      "total_energy": 0.003212734423413404,
+      "relative_energy_error": 2.8968443145481557e-13,
+      "bulk_energy_fraction": 0.2872397993594396,
+      "far_bulk_energy_fraction": 3.296309956905241e-08,
+      "detector_power": 7.277753518072644e-25,
+      "reference_power": 6.432061469246887e-19,
+      "outward_internal_bulk_power": [
+        -1.209434757567707e-17,
+        -9.00629611263266e-17
+      ],
+      "integrated_flux": [
+        3.7752374374745175e-19,
+        0.0003132190797538247,
+        -2.5008964755492867e-12,
+        -3.073158063838035e-12
+      ],
+      "energy_left": 0.9025593435831372,
+      "energy_right": 1.7540875683972032e-07
+    },
+    {
+      "test": "sample",
+      "t": 359998.5553860064,
+      "centroid": -153465.20206712457,
+      "total_energy": 0.003212734423413106,
+      "relative_energy_error": 1.9694761672533827e-13,
+      "bulk_energy_fraction": 0.28725375163361583,
+      "far_bulk_energy_fraction": 3.295707670570004e-08,
+      "detector_power": -3.98653530435762e-24,
+      "reference_power": 3.681988594398034e-19,
+      "outward_internal_bulk_power": [
+        3.4989573771356e-17,
+        9.446175177256946e-17
+      ],
+      "integrated_flux": [
+        3.746734187828957e-19,
+        0.00031321907975373145,
+        -2.5175314294558015e-12,
+        -3.0811773143919055e-12
+      ],
+      "energy_left": 0.9025593435740471,
+      "energy_right": 3.022800646034065e-07
+    },
+    {
+      "test": "sample",
+      "t": 362398.5457552465,
+      "centroid": -154273.0980622844,
+      "total_energy": 0.003212734423413306,
+      "relative_energy_error": 2.5917712413478374e-13,
+      "bulk_energy_fraction": 0.2872687931629126,
+      "far_bulk_energy_fraction": 3.2953608342530554e-08,
+      "detector_power": -6.309905528047912e-25,
+      "reference_power": 1.979505387596854e-18,
+      "outward_internal_bulk_power": [
+        2.137180873641537e-16,
+        -5.122171391043466e-17
+      ],
+      "integrated_flux": [
+        3.6428032166779577e-19,
+        0.00031321907975792205,
+        -2.4941274269006487e-12,
+        -3.041303199321046e-12
+      ],
+      "energy_left": 0.9025593435184036,
+      "energy_right": 1.9457463595438947e-06
+    },
+    {
+      "test": "sample",
+      "t": 364798.53612448653,
+      "centroid": -155081.03316505445,
+      "total_energy": 0.0032127344234133873,
+      "relative_energy_error": 2.8455488420631466e-13,
+      "bulk_energy_fraction": 0.28728518082529264,
+      "far_bulk_energy_fraction": 3.295706493380596e-08,
+      "detector_power": -4.266154346803224e-23,
+      "reference_power": -2.6350964241987236e-19,
+      "outward_internal_bulk_power": [
+        -6.148558123493392e-17,
+        1.0666120857688334e-16
+      ],
+      "integrated_flux": [
+        3.3958458417769053e-19,
+        0.0003132190797592003,
+        -2.4000981597981292e-12,
+        -2.9563472007024092e-12
+      ],
+      "energy_left": 0.9025593434954141,
+      "energy_right": 3.55819043315467e-06
+    },
+    {
+      "test": "sample",
+      "t": 367198.52649372653,
+      "centroid": -155889.00987292832,
+      "total_energy": 0.0032127344234130365,
+      "relative_energy_error": 1.7534952304743962e-13,
+      "bulk_energy_fraction": 0.2873020078009031,
+      "far_bulk_energy_fraction": 3.295104081577904e-08,
+      "detector_power": -9.84351882984967e-25,
+      "reference_power": 2.3947862842875226e-18,
+      "outward_internal_bulk_power": [
+        -1.639637854325538e-17,
+        -5.241332430805555e-17
+      ],
+      "integrated_flux": [
+        2.261649797529537e-19,
+        0.0003132190797617843,
+        -2.4165184040415004e-12,
+        -2.961367750215163e-12
+      ],
+      "energy_left": 0.9025593429372684,
+      "energy_right": 1.4885647040413889e-05
+    },
+    {
+      "test": "sample",
+      "t": 369598.5168629666,
+      "centroid": -156697.0307888104,
+      "total_energy": 0.0032127344234134333,
+      "relative_energy_error": 2.988636212679225e-13,
+      "bulk_energy_fraction": 0.2873186570772081,
+      "far_bulk_energy_fraction": 3.2949620539022795e-08,
+      "detector_power": -6.385472101270945e-22,
+      "reference_power": -1.1450219611979114e-19,
+      "outward_internal_bulk_power": [
+        1.9608316019496236e-16,
+        -2.7093026104325035e-17
+      ],
+      "integrated_flux": [
+        -3.1148017485063217e-19,
+        0.00031321907976504016,
+        -2.3441077802287784e-12,
+        -2.8751894780796004e-12
+      ],
+      "energy_left": 0.9025593418837538,
+      "energy_right": 3.467319658084977e-05
+    },
+    {
+      "test": "sample",
+      "t": 371998.50723220664,
+      "centroid": -157505.09812304343,
+      "total_energy": 0.003212734423413225,
+      "relative_energy_error": 2.340693402342266e-13,
+      "bulk_energy_fraction": 0.28734078243855254,
+      "far_bulk_energy_fraction": 3.294544398685459e-08,
+      "detector_power": -7.116104113700443e-23,
+      "reference_power": 1.3682648281078944e-18,
+      "outward_internal_bulk_power": [
+        6.95820091858279e-18,
+        4.9658469444364096e-17
+      ],
+      "integrated_flux": [
+        -1.2492535066469714e-18,
+        0.00031321907976543395,
+        -2.3230805150836988e-12,
+        -2.836258964104655e-12
+      ],
+      "energy_left": 0.9025593398158348,
+      "energy_right": 8.287810127818673e-05
+    },
+    {
+      "test": "sample",
+      "t": 374398.4976014467,
+      "centroid": -158313.2081907735,
+      "total_energy": 0.003212734423413173,
+      "relative_energy_error": 2.1787076997580258e-13,
+      "bulk_energy_fraction": 0.28736298703958857,
+      "far_bulk_energy_fraction": 3.294493349482314e-08,
+      "detector_power": -5.027705475735521e-21,
+      "reference_power": 5.551020525438939e-19,
+      "outward_internal_bulk_power": [
+        -1.9609876183771276e-16,
+        3.41266396891824e-16
+      ],
+      "integrated_flux": [
+        -7.592522188172078e-18,
+        0.0003132190797690852,
+        -2.3466954912405143e-12,
+        -2.8520693381072564e-12
+      ],
+      "energy_left": 0.9025593230495208,
+      "energy_right": 0.00024377848628767546
+    },
+    {
+      "test": "sample",
+      "t": 376798.48797068675,
+      "centroid": -159121.37382903913,
+      "total_energy": 0.003212734423413438,
+      "relative_energy_error": 3.0034849020827804e-13,
+      "bulk_energy_fraction": 0.28736425922043973,
+      "far_bulk_energy_fraction": 3.294039072072883e-08,
+      "detector_power": -3.818063442122726e-21,
+      "reference_power": 5.223095328766116e-20,
+      "outward_internal_bulk_power": [
+        1.3614240059200748e-17,
+        -6.416328409322116e-17
+      ],
+      "integrated_flux": [
+        -1.2794526244757327e-17,
+        0.0003132190797686621,
+        -2.31069415135419e-12,
+        -2.8736446105368957e-12
+      ],
+      "energy_left": 0.9025593162227307,
+      "energy_right": 0.00037915544922854493
+    },
+    {
+      "test": "sample",
+      "t": 379198.47833992675,
+      "centroid": -159929.54083252366,
+      "total_energy": 0.0032127344234131883,
+      "relative_energy_error": 2.225953529678429e-13,
+      "bulk_energy_fraction": 0.2874014814282818,
+      "far_bulk_energy_fraction": 3.293931753051275e-08,
+      "detector_power": -2.1839765090937262e-20,
+      "reference_power": 7.58992076603654e-19,
+      "outward_internal_bulk_power": [
+        -1.8680435647011648e-17,
+        2.0597068561487372e-17
+      ],
+      "integrated_flux": [
+        -5.984411062619339e-17,
+        0.0003132190797705229,
+        -2.296080154356734e-12,
+        -2.8553396183239222e-12
+      ],
+      "energy_left": 0.9025591904827803,
+      "energy_right": 0.0011748386756542314
+    },
+    {
+      "test": "sample",
+      "t": 381598.4687091668,
+      "centroid": -160737.7662113024,
+      "total_energy": 0.0032127344234132863,
+      "relative_energy_error": 2.5310266028787476e-13,
+      "bulk_energy_fraction": 0.2874780608089838,
+      "far_bulk_energy_fraction": 3.2939259338600886e-08,
+      "detector_power": -4.955965268782146e-20,
+      "reference_power": -3.322144168346132e-19,
+      "outward_internal_bulk_power": [
+        -6.952610563760397e-17,
+        -3.954445477758147e-17
+      ],
+      "integrated_flux": [
+        -9.078032691678723e-17,
+        0.00031321907977055913,
+        -2.2740896502799884e-12,
+        -2.8560207830185138e-12
+      ],
+      "energy_left": 0.9025590725422405,
+      "energy_right": 0.0015945296571440463
+    },
+    {
+      "test": "sample",
+      "t": 383998.45907840686,
+      "centroid": -161545.8424516863,
+      "total_energy": 0.0032127344234133574,
+      "relative_energy_error": 2.7524070630772084e-13,
+      "bulk_energy_fraction": 0.28735652727430094,
+      "far_bulk_energy_fraction": 3.2934795816326455e-08,
+      "detector_power": -4.337704569166483e-20,
+      "reference_power": 1.816503396388264e-19,
+      "outward_internal_bulk_power": [
+        -2.3489533143785434e-18,
+        1.9393104349990346e-17
+      ],
+      "integrated_flux": [
+        -3.1268652255926075e-16,
+        0.0003132190797705688,
+        -2.2626994067524697e-12,
+        -2.8116852670256463e-12
+      ],
+      "energy_left": 0.9025584825947975,
+      "energy_right": 0.003925630477805426
+    },
+    {
+      "test": "sample",
+      "t": 386398.4494476469,
+      "centroid": -162353.62594587548,
+      "total_energy": 0.003212734423413146,
+      "relative_energy_error": 2.0950150867561685e-13,
+      "bulk_energy_fraction": 0.2874026506167401,
+      "far_bulk_energy_fraction": 3.293540290892623e-08,
+      "detector_power": -3.098093690281267e-19,
+      "reference_power": 1.0356854003875045e-19,
+      "outward_internal_bulk_power": [
+        2.3671587621254847e-16,
+        -2.346583709528529e-17
+      ],
+      "integrated_flux": [
+        -5.190431050810494e-16,
+        0.00031321907977070556,
+        -2.1531591114019302e-12,
+        -2.6730469233957204e-12
+      ],
+      "energy_left": 0.902557087855589,
+      "energy_right": 0.005853611209933393
+    },
+    {
+      "test": "sample",
+      "t": 388798.43981688697,
+      "centroid": -163161.17342744843,
+      "total_energy": 0.003212734423413185,
+      "relative_energy_error": 2.2151544828394798e-13,
+      "bulk_energy_fraction": 0.287863357959483,
+      "far_bulk_energy_fraction": 3.293992085769367e-08,
+      "detector_power": -1.2469451354163363e-20,
+      "reference_power": -9.579769375084375e-20,
+      "outward_internal_bulk_power": [
+        -1.0143794877460932e-16,
+        -1.8430321416656972e-17
+      ],
+      "integrated_flux": [
+        -1.17176748372563e-15,
+        0.0003132190797710636,
+        -1.9793707758357157e-12,
+        -2.535380498052006e-12
+      ],
+      "energy_left": 0.9025550152407901,
+      "energy_right": 0.009770930511585884
+    },
+    {
+      "test": "sample",
+      "t": 391198.43018612696,
+      "centroid": -163965.30176963806,
+      "total_energy": 0.0032127344234132104,
+      "relative_energy_error": 2.294797453276731e-13,
+      "bulk_energy_fraction": 0.2871309139918273,
+      "far_bulk_energy_fraction": 3.293320593707517e-08,
+      "detector_power": -1.0497990761411085e-18,
+      "reference_power": 2.896847174063768e-19,
+      "outward_internal_bulk_power": [
+        -9.30888452961834e-19,
+        1.446992429789857e-16
+      ],
+      "integrated_flux": [
+        -2.2232603258954495e-15,
+        0.0003132190797705142,
+        -2.0006671349542404e-12,
+        -2.480686909977278e-12
+      ],
+      "energy_left": 0.9025449576442341,
+      "energy_right": 0.016457799399647883
+    },
+    {
+      "test": "sample",
+      "t": 393598.420555367,
+      "centroid": -164770.94181407944,
+      "total_energy": 0.0032127344234129536,
+      "relative_energy_error": 1.495667987194481e-13,
+      "bulk_energy_fraction": 0.28710053734028107,
+      "far_bulk_energy_fraction": 3.2930393315934456e-08,
+      "detector_power": -1.0390725669915074e-19,
+      "reference_power": 9.68514055971455e-19,
+      "outward_internal_bulk_power": [
+        -1.4793686373552203e-16,
+        -1.7154490575808594e-18
+      ],
+      "integrated_flux": [
+        -3.413634915685455e-15,
+        0.0003132190797729977,
+        -1.9324358790560016e-12,
+        -2.4890994436067215e-12
+      ],
+      "energy_left": 0.902538229298216,
+      "energy_right": 0.020445565617963495
+    },
+    {
+      "test": "sample",
+      "t": 395998.4109246071,
+      "centroid": -165556.61963653995,
+      "total_energy": 0.0032127344234131523,
+      "relative_energy_error": 2.1139134187243298e-13,
+      "bulk_energy_fraction": 0.2892185006130886,
+      "far_bulk_energy_fraction": 3.2942275013407946e-08,
+      "detector_power": -1.895252510861939e-18,
+      "reference_power": -1.9080296034673906e-19,
+      "outward_internal_bulk_power": [
+        7.812565676944975e-17,
+        2.6964886368451766e-18
+      ],
+      "integrated_flux": [
+        -6.8041006840753676e-15,
+        0.0003132190797729259,
+        -1.9480913167166263e-12,
+        -2.523153142173256e-12
+      ],
+      "energy_left": 0.9024855448970093,
+      "energy_right": 0.03364062253924866
+    },
+    {
+      "test": "sample",
+      "t": 398398.4012938471,
+      "centroid": -166354.88470970513,
+      "total_energy": 0.003212734423412878,
+      "relative_energy_error": 1.2607887184473335e-13,
+      "bulk_energy_fraction": 0.2860032930519602,
+      "far_bulk_energy_fraction": 3.2917581411550935e-08,
+      "detector_power": -1.229642388309804e-18,
+      "reference_power": 2.8340312009279223e-18,
+      "outward_internal_bulk_power": [
+        -1.6107997790617964e-18,
+        3.1819416445750304e-17
+      ],
+      "integrated_flux": [
+        -8.386334086099103e-15,
+        0.00031321907977676993,
+        -2.0185659445849316e-12,
+        -2.5921551504568607e-12
+      ],
+      "energy_left": 0.9024616053568685,
+      "energy_right": 0.03842314482331367
+    },
+    {
+      "test": "sample",
+      "t": 400798.3916630872,
+      "centroid": -167067.20857138015,
+      "total_energy": 0.0032127344234128903,
+      "relative_energy_error": 1.298585382383656e-13,
+      "bulk_energy_fraction": 0.28645178011440503,
+      "far_bulk_energy_fraction": 3.292144157182726e-08,
+      "detector_power": -1.5445856803094475e-18,
+      "reference_power": -2.0784905717186143e-19,
+      "outward_internal_bulk_power": [
+        -2.862520858139706e-17,
+        -7.810477828093002e-17
+      ],
+      "integrated_flux": [
+        -1.4967076518923155e-14,
+        0.0003132190797801244,
+        -1.914278425680366e-12,
+        -2.4937697794522072e-12
+      ],
+      "energy_left": 0.9022402907308432,
+      "energy_right": 0.05252253910360123
+    },
+    {
+      "test": "sample",
+      "t": 403198.3820323272,
+      "centroid": -167837.10690850706,
+      "total_energy": 0.003212734423412831,
+      "relative_energy_error": 1.1136517052666489e-13,
+      "bulk_energy_fraction": 0.29275431985062017,
+      "far_bulk_energy_fraction": 3.2962904469811726e-08,
+      "detector_power": -3.6274293729383064e-18,
+      "reference_power": 3.760894354656229e-18,
+      "outward_internal_bulk_power": [
+        1.4101969714190074e-16,
+        3.3460795622349006e-17
+      ],
+      "integrated_flux": [
+        -1.7601211318635143e-14,
+        0.0003132190797832058,
+        -1.8655258175403835e-12,
+        -2.3910575926390647e-12
+      ],
+      "energy_left": 0.9021509574600624,
+      "energy_right": 0.06169921252333634
+    },
+    {
+      "test": "sample",
+      "t": 405598.37240156723,
+      "centroid": -168304.64570128222,
+      "total_energy": 0.0032127344234126947,
+      "relative_energy_error": 6.89789116837888e-14,
+      "bulk_energy_fraction": 0.2816249294089994,
+      "far_bulk_energy_fraction": 3.288552567227891e-08,
+      "detector_power": -2.383414377461614e-19,
+      "reference_power": 1.3880206689954953e-18,
+      "outward_internal_bulk_power": [
+        2.9293954533920196e-17,
+        3.433564063349823e-17
+      ],
+      "integrated_flux": [
+        -2.505640214123852e-14,
+        0.0003132190797914857,
+        -1.9998693020668203e-12,
+        -2.441335467549194e-12
+      ],
+      "energy_left": 0.9013675824435737,
+      "energy_right": 0.07007258483647925
+    },
+    {
+      "test": "sample",
+      "t": 407998.3627708073,
+      "centroid": -168978.0389122693,
+      "total_energy": 0.0032127344234126887,
+      "relative_energy_error": 6.708907848697267e-14,
+      "bulk_energy_fraction": 0.2882342549354402,
+      "far_bulk_energy_fraction": 3.293212979181914e-08,
+      "detector_power": -4.7185092848909655e-18,
+      "reference_power": 2.6979344638550503e-18,
+      "outward_internal_bulk_power": [
+        1.0051831244868597e-17,
+        -1.5296685559401039e-16
+      ],
+      "integrated_flux": [
+        -3.011748249162982e-14,
+        0.000313219079793494,
+        -1.7030453193036963e-12,
+        -2.289565932617041e-12
+      ],
+      "energy_left": 0.9010564863313094,
+      "energy_right": 0.08165902724791511
+    },
+    {
+      "test": "sample",
+      "t": 410398.35314004734,
+      "centroid": -168754.64770428961,
+      "total_energy": 0.0032127344234125655,
+      "relative_energy_error": 2.875246220870257e-14,
+      "bulk_energy_fraction": 0.296956508693987,
+      "far_bulk_energy_fraction": 3.298917528015981e-08,
+      "detector_power": -2.714094760128539e-19,
+      "reference_power": 3.844559361418555e-18,
+      "outward_internal_bulk_power": [
+        1.4636954906795883e-16,
+        6.67901615501336e-16
+      ],
+      "integrated_flux": [
+        -3.490918450736516e-14,
+        0.00031321907980432135,
+        -1.6954782987737482e-12,
+        -2.19401629299732e-12
+      ],
+      "energy_left": 0.8986871567545156,
+      "energy_right": 0.0870524650197518
+    },
+    {
+      "test": "sample",
+      "t": 412798.3435092874,
+      "centroid": -169128.00841459964,
+      "total_energy": 0.0032127344234125356,
+      "relative_energy_error": 1.943828431010878e-14,
+      "bulk_energy_fraction": 0.27176711166134376,
+      "far_bulk_energy_fraction": 3.2816302440721014e-08,
+      "detector_power": -2.809037332293987e-18,
+      "reference_power": 7.631228869788866e-19,
+      "outward_internal_bulk_power": [
+        -3.595275604793752e-17,
+        -9.693583765342953e-17
+      ],
+      "integrated_flux": [
+        -4.134115923586072e-14,
+        0.0003132190798075358,
+        -1.7829572233554475e-12,
+        -2.39587823150663e-12
+      ],
+      "energy_left": 0.8976872185373341,
+      "energy_right": 0.09495880652706894
+    },
+    {
+      "test": "sample",
+      "t": 415198.3338785274,
+      "centroid": -167311.76243146538,
+      "total_energy": 0.003212734423412497,
+      "relative_energy_error": 7.424344701777659e-15,
+      "bulk_energy_fraction": 0.3001760850643397,
+      "far_bulk_energy_fraction": 3.301518098774004e-08,
+      "detector_power": -1.3581672391692137e-18,
+      "reference_power": 5.18063762018437e-18,
+      "outward_internal_bulk_power": [
+        -2.1994226370702332e-16,
+        -8.880560709307301e-18
+      ],
+      "integrated_flux": [
+        -4.334907226363383e-14,
+        0.00031321907981623635,
+        -1.372382025309687e-12,
+        -1.9126938813273345e-12
+      ],
+      "energy_left": 0.8916620641735736,
+      "energy_right": 0.10348225771130418
+    },
+    {
+      "test": "sample",
+      "t": 417598.32424776745,
+      "centroid": -166747.48814028545,
+      "total_energy": 0.0032127344234124822,
+      "relative_energy_error": 2.8347497952241972e-15,
+      "bulk_energy_fraction": 0.28954544559159007,
+      "far_bulk_energy_fraction": 3.293750107848831e-08,
+      "detector_power": -5.732807175771652e-19,
+      "reference_power": 8.191581366591336e-20,
+      "outward_internal_bulk_power": [
+        3.2968538458014434e-16,
+        4.0885128773065627e-16
+      ],
+      "integrated_flux": [
+        -4.789809693053691e-14,
+        0.00031321907982249746,
+        -1.5112404776416883e-12,
+        -2.0967840299100405e-12
+      ],
+      "energy_left": 0.8885099971285718,
+      "energy_right": 0.1085887569177575
+    },
+    {
+      "test": "sample",
+      "t": 419998.3146170075,
+      "centroid": -162176.94557896792,
+      "total_energy": 0.0032127344234123864,
+      "relative_energy_error": -2.6997617097373306e-14,
+      "bulk_energy_fraction": 0.2687656876947151,
+      "far_bulk_energy_fraction": 3.2796665037752703e-08,
+      "detector_power": -1.3070208386631998e-18,
+      "reference_power": 4.109286439201538e-18,
+      "outward_internal_bulk_power": [
+        -2.52509880251937e-16,
+        -2.951597209269116e-16
+      ],
+      "integrated_flux": [
+        -4.906369733142818e-14,
+        0.00031321907982629867,
+        -1.829152252899767e-12,
+        -2.371738941005559e-12
+      ],
+      "energy_left": 0.8761635864595477,
+      "energy_right": 0.12267322438331638
+    },
+    {
+      "test": "sample",
+      "t": 422398.30498624756,
+      "centroid": -158737.2005051641,
+      "total_energy": 0.0032127344234125495,
+      "relative_energy_error": 2.375790304568851e-14,
+      "bulk_energy_fraction": 0.31673917317632605,
+      "far_bulk_energy_fraction": 3.312400030213486e-08,
+      "detector_power": 9.490974768510212e-23,
+      "reference_power": 8.896506276515814e-19,
+      "outward_internal_bulk_power": [
+        1.7947043852458088e-16,
+        -1.737913221811619e-16
+      ],
+      "integrated_flux": [
+        -5.076166698948788e-14,
+        0.0003132190798340971,
+        -1.494316315398031e-12,
+        -1.8410726313269145e-12
+      ],
+      "energy_left": 0.8664121333143479,
+      "energy_right": 0.13277106325076138
+    },
+    {
+      "test": "sample",
+      "t": 424798.2953554876,
+      "centroid": -151223.68557785611,
+      "total_energy": 0.003212734423412299,
+      "relative_energy_error": -5.426521036572034e-14,
+      "bulk_energy_fraction": 0.2625705268690651,
+      "far_bulk_energy_fraction": 3.2751744945774164e-08,
+      "detector_power": -4.777779530895497e-19,
+      "reference_power": 1.3929680420631e-18,
+      "outward_internal_bulk_power": [
+        3.3515458982120364e-16,
+        3.0751057579160716e-16
+      ],
+      "integrated_flux": [
+        -5.1612727163067326e-14,
+        0.00031321907983442054,
+        -1.8308499388700344e-12,
+        -2.4296360149389815e-12
+      ],
+      "energy_left": 0.8473114598230651,
+      "energy_right": 0.15240846990217466
+    },
+    {
+      "test": "sample",
+      "t": 427198.2857247276,
+      "centroid": -140478.2625648308,
+      "total_energy": 0.003212734423412568,
+      "relative_energy_error": 2.956239072162377e-14,
+      "bulk_energy_fraction": 0.297643306371063,
+      "far_bulk_energy_fraction": 3.2990740723286414e-08,
+      "detector_power": -8.198753352614947e-20,
+      "reference_power": 1.4812595769018782e-18,
+      "outward_internal_bulk_power": [
+        -4.71496875167151e-16,
+        -2.7310851734401975e-16
+      ],
+      "integrated_flux": [
+        -5.194099703716255e-14,
+        0.00031321907984004684,
+        -1.6011878604785917e-12,
+        -2.1247569718629965e-12
+      ],
+      "energy_left": 0.8207935212143405,
+      "energy_right": 0.17907485847017937
+    },
+    {
+      "test": "sample",
+      "t": 429598.27609396767,
+      "centroid": -132115.46471579105,
+      "total_energy": 0.0032127344234123612,
+      "relative_energy_error": -3.4826926055611563e-14,
+      "bulk_energy_fraction": 0.29785855861344185,
+      "far_bulk_energy_fraction": 3.29921576366028e-08,
+      "detector_power": -5.778409307221509e-20,
+      "reference_power": -4.814323683947299e-19,
+      "outward_internal_bulk_power": [
+        4.467677336113707e-16,
+        5.212605489933469e-16
+      ],
+      "integrated_flux": [
+        -5.2302142985225886e-14,
+        0.00031321907984003166,
+        -1.4594236522165124e-12,
+        -1.9780403720573657e-12
+      ],
+      "energy_left": 0.7997434829377141,
+      "energy_right": 0.2001914450385944
+    },
+    {
+      "test": "sample",
+      "t": 431998.2664632077,
+      "centroid": -108836.69966369878,
+      "total_energy": 0.003212734423412459,
+      "relative_energy_error": -4.454606821066596e-15,
+      "bulk_energy_fraction": 0.2623797808230625,
+      "far_bulk_energy_fraction": 3.275354722218188e-08,
+      "detector_power": -5.595067421056263e-20,
+      "reference_power": 9.458255907011213e-19,
+      "outward_internal_bulk_power": [
+        1.1677151949812497e-17,
+        -2.693225601066875e-16
+      ],
+      "integrated_flux": [
+        -5.2359166527609304e-14,
+        0.00031321907984160387,
+        -1.5883689325852973e-12,
+        -2.190762379334126e-12
+      ],
+      "energy_left": 0.7444618270460839,
+      "energy_right": 0.25552292582166175
+    },
+    {
+      "test": "sample",
+      "t": 434398.2568324478,
+      "centroid": -100758.22849136351,
+      "total_energy": 0.0032127344234124185,
+      "relative_energy_error": -1.7008498771345183e-14,
+      "bulk_energy_fraction": 0.31980870439853554,
+      "far_bulk_energy_fraction": 3.314245523658527e-08,
+      "detector_power": -8.311036077978755e-23,
+      "reference_power": -1.5714147362540975e-19,
+      "outward_internal_bulk_power": [
+        6.074866691123342e-17,
+        8.577190972808178e-17
+      ],
+      "integrated_flux": [
+        -5.243247584278763e-14,
+        0.0003132190798421454,
+        -1.0516438507359966e-12,
+        -1.5899486482688204e-12
+      ],
+      "energy_left": 0.7240640130788776,
+      "energy_right": 0.2759274310257436
+    },
+    {
+      "test": "sample",
+      "t": 436798.2472016878,
+      "centroid": -67431.04398686718,
+      "total_energy": 0.003212734423412511,
+      "relative_energy_error": 1.1743963437357389e-14,
+      "bulk_energy_fraction": 0.25913415546896695,
+      "far_bulk_energy_fraction": 3.2734691459359115e-08,
+      "detector_power": -1.0478300536786377e-20,
+      "reference_power": 7.701752908837532e-20,
+      "outward_internal_bulk_power": [
+        1.627373199474102e-16,
+        1.545256214446744e-16
+      ],
+      "integrated_flux": [
+        -5.245244077866834e-14,
+        0.0003132190798419756,
+        -1.545210630035645e-12,
+        -2.1323796166423755e-12
+      ],
+      "energy_left": 0.6457214201744511,
+      "energy_right": 0.3542761759658164
+    },
+    {
+      "test": "sample",
+      "t": 439198.2375709278,
+      "centroid": -52186.86416670716,
+      "total_energy": 0.003212734423412391,
+      "relative_energy_error": -2.5512748157017775e-14,
+      "bulk_energy_fraction": 0.30751705914894095,
+      "far_bulk_energy_fraction": 3.306209302077392e-08,
+      "detector_power": -1.3096293256939906e-21,
+      "reference_power": 6.203579003728377e-19,
+      "outward_internal_bulk_power": [
+        -5.80710349680012e-16,
+        -2.438677356760208e-16
+      ],
+      "integrated_flux": [
+        -5.245907755410652e-14,
+        0.00031321907984177896,
+        -1.3005741257659476e-12,
+        -1.7459664064471114e-12
+      ],
+      "energy_left": 0.60887835739011,
+      "energy_right": 0.3911210897858806
+    },
+    {
+      "test": "sample",
+      "t": 441598.2279401679,
+      "centroid": -23932.57917020553,
+      "total_energy": 0.0032127344234125655,
+      "relative_energy_error": 2.875246220870257e-14,
+      "bulk_energy_fraction": 0.27965272884902725,
+      "far_bulk_energy_fraction": 3.287297127465675e-08,
+      "detector_power": -4.977206504740125e-22,
+      "reference_power": 4.328804207926455e-19,
+      "outward_internal_bulk_power": [
+        3.372067874245078e-16,
+        3.8343405348609005e-16
+      ],
+      "integrated_flux": [
+        -5.246358099287043e-14,
+        0.0003132190798440834,
+        -1.5596384982048425e-12,
+        -2.0504031453400574e-12
+      ],
+      "energy_left": 0.5421775826138908,
+      "energy_right": 0.45782214735668214
+    },
+    {
+      "test": "sample",
+      "t": 443998.21830940794,
+      "centroid": 8301.306883635292,
+      "total_energy": 0.003212734423412506,
+      "relative_energy_error": 1.0259094497001856e-14,
+      "bulk_energy_fraction": 0.2865558295016462,
+      "far_bulk_energy_fraction": 3.2918079587314884e-08,
+      "detector_power": -4.2164406350062453e-22,
+      "reference_power": 1.0023857259914085e-19,
+      "outward_internal_bulk_power": [
+        -2.7835893540259905e-16,
+        -4.0833989605093585e-16
+      ],
+      "integrated_flux": [
+        -5.2464065241515463e-14,
+        0.0003132190798433435,
+        -1.5218898554991632e-12,
+        -2.1036058532063934e-12
+      ],
+      "energy_left": 0.46634364598377237,
+      "energy_right": 0.5336563093281509
+    },
+    {
+      "test": "sample",
+      "t": 446398.208678648,
+      "centroid": 22623.576368028924,
+      "total_energy": 0.003212734423412422,
+      "relative_energy_error": -1.592859408745025e-14,
+      "bulk_energy_fraction": 0.2961305216244992,
+      "far_bulk_energy_fraction": 3.2984985673467524e-08,
+      "detector_power": 1.609630584909236e-24,
+      "reference_power": 3.094141674689838e-18,
+      "outward_internal_bulk_power": [
+        2.2907381903735505e-16,
+        4.666398769054467e-16
+      ],
+      "integrated_flux": [
+        -5.246449547837293e-14,
+        0.00031321907984937597,
+        -1.4550847125840295e-12,
+        -1.9581905547536217e-12
+      ],
+      "energy_left": 0.4316159803910945,
+      "energy_right": 0.5683840076556562
+    },
+    {
+      "test": "sample",
+      "t": 448798.199047888,
+      "centroid": 60589.98786139104,
+      "total_energy": 0.0032127344234126327,
+      "relative_energy_error": 4.967561545916688e-14,
+      "bulk_energy_fraction": 0.2766247157620434,
+      "far_bulk_energy_fraction": 3.2852050975056086e-08,
+      "detector_power": -3.008101940908423e-23,
+      "reference_power": -4.2744666242881614e-19,
+      "outward_internal_bulk_power": [
+        -1.1650636774769454e-16,
+        -1.608703339985393e-16
+      ],
+      "integrated_flux": [
+        -5.246458377339952e-14,
+        0.0003132190798517934,
+        -1.667387744210046e-12,
+        -2.094756676413955e-12
+      ],
+      "energy_left": 0.34262591797777314,
+      "energy_right": 0.6573740778915048
+    },
+    {
+      "test": "sample",
+      "t": 451198.18941712804,
+      "centroid": 75400.76523095065,
+      "total_energy": 0.003212734423412359,
+      "relative_energy_error": -3.55018664830459e-14,
+      "bulk_energy_fraction": 0.3001543049286046,
+      "far_bulk_energy_fraction": 3.301020588164172e-08,
+      "detector_power": -7.77705080454487e-24,
+      "reference_power": 6.397224528788554e-18,
+      "outward_internal_bulk_power": [
+        8.295665677199207e-17,
+        1.1235393482269054e-16
+      ],
+      "integrated_flux": [
+        -5.2464600051744545e-14,
+        0.00031321907985855797,
+        -1.425396303315698e-12,
+        -1.9680732356492363e-12
+      ],
+      "energy_left": 0.3067768973001178,
+      "energy_right": 0.6932231022436698
+    },
+    {
+      "test": "sample",
+      "t": 453598.1797863681,
+      "centroid": 95850.57274536959,
+      "total_energy": 0.0032127344234124796,
+      "relative_energy_error": 2.024821282302998e-15,
+      "bulk_energy_fraction": 0.27697374136698777,
+      "far_bulk_energy_fraction": 3.2858213958277405e-08,
+      "detector_power": -2.2363470149124868e-26,
+      "reference_power": 1.0415597228925365e-18,
+      "outward_internal_bulk_power": [
+        -2.4711160575401963e-17,
+        -6.748173612999973e-17
+      ],
+      "integrated_flux": [
+        -5.246461260072077e-14,
+        0.0003132190798688108,
+        -1.41194595116717e-12,
+        -1.9981421214097694e-12
+      ],
+      "energy_left": 0.25798645461272457,
+      "energy_right": 0.7420135452544369
+    },
+    {
+      "test": "sample",
+      "t": 455998.17015560815,
+      "centroid": 118751.81384351138,
+      "total_energy": 0.003212734423412526,
+      "relative_energy_error": 1.6468546429397717e-14,
+      "bulk_energy_fraction": 0.2974441210815327,
+      "far_bulk_energy_fraction": 3.299641960012811e-08,
+      "detector_power": 1.3476455013158667e-23,
+      "reference_power": 6.624479562740931e-18,
+      "outward_internal_bulk_power": [
+        -1.5557204310740858e-16,
+        -1.0933742198305475e-17
+      ],
+      "integrated_flux": [
+        -5.2464605224212586e-14,
+        0.00031321907987368996,
+        -1.2997517405701598e-12,
+        -1.8107500446172251e-12
+      ],
+      "energy_left": 0.20356993184583844,
+      "energy_right": 0.7964300681205146
+    },
+    {
+      "test": "sample",
+      "t": 458398.1605248482,
+      "centroid": 125638.93617551024,
+      "total_energy": 0.0032127344234123595,
+      "relative_energy_error": -3.536687839755903e-14,
+      "bulk_energy_fraction": 0.2806905479228669,
+      "far_bulk_energy_fraction": 3.288745593705289e-08,
+      "detector_power": 1.7760724336574373e-23,
+      "reference_power": 4.722406882899806e-18,
+      "outward_internal_bulk_power": [
+        8.727873189520612e-17,
+        1.9491930736959362e-17
+      ],
+      "integrated_flux": [
+        -5.246454870540026e-14,
+        0.00031321907989237033,
+        -1.4521473841788054e-12,
+        -1.9235154034436276e-12
+      ],
+      "energy_left": 0.18590503143009546,
+      "energy_right": 0.8140949685656966
+    },
+    {
+      "test": "sample",
+      "t": 460798.1508940882,
+      "centroid": 140238.1979378295,
+      "total_energy": 0.0032127344234124727,
+      "relative_energy_error": -1.3498808548686654e-16,
+      "bulk_energy_fraction": 0.29381516720714296,
+      "far_bulk_energy_fraction": 3.2978467080415865e-08,
+      "detector_power": 9.731976563959397e-23,
+      "reference_power": 3.491705122567817e-18,
+      "outward_internal_bulk_power": [
+        -1.4169447820766848e-16,
+        -1.2346003170120865e-16
+      ],
+      "integrated_flux": [
+        -5.24645013398475e-14,
+        0.00031321907989739805,
+        -1.317511836092983e-12,
+        -1.7132966633563962e-12
+      ],
+      "energy_left": 0.15054096434106795,
+      "energy_right": 0.8494590356564212
+    },
+    {
+      "test": "sample",
+      "t": 463198.14126332826,
+      "centroid": 148684.17999826695,
+      "total_energy": 0.0032127344234124705,
+      "relative_energy_error": -8.099285129211992e-16,
+      "bulk_energy_fraction": 0.2838917795512339,
+      "far_bulk_energy_fraction": 3.291155790099512e-08,
+      "detector_power": 2.1689572153681777e-22,
+      "reference_power": 9.347598644360479e-18,
+      "outward_internal_bulk_power": [
+        9.44569320613304e-17,
+        -5.991622584290914e-17
+      ],
+      "integrated_flux": [
+        -5.246382662213792e-14,
+        0.00031321907991852416,
+        -1.4649702189619362e-12,
+        -2.0319857147726235e-12
+      ],
+      "energy_left": 0.1292983101033988,
+      "energy_right": 0.8707016898944937
+    },
+    {
+      "test": "sample",
+      "t": 465598.1316325683,
+      "centroid": 151869.95770441974,
+      "total_energy": 0.003212734423412283,
+      "relative_energy_error": -5.912478144324753e-14,
+      "bulk_energy_fraction": 0.29132774898384756,
+      "far_bulk_energy_fraction": 3.296005431063091e-08,
+      "detector_power": 5.627942948708037e-21,
+      "reference_power": 1.1435069329726026e-18,
+      "outward_internal_bulk_power": [
+        -2.794699541891272e-17,
+        -6.763208794112536e-17
+      ],
+      "integrated_flux": [
+        -5.2461004970696474e-14,
+        0.0003132190799285352,
+        -1.4679845892256724e-12,
+        -1.991983264450399e-12
+      ],
+      "energy_left": 0.12012746644881131,
+      "energy_right": 0.8798725335491135
+    },
+    {
+      "test": "sample",
+      "t": 467998.12200180837,
+      "centroid": 157565.9130947445,
+      "total_energy": 0.0032127344234124137,
+      "relative_energy_error": -1.8493367711700714e-14,
+      "bulk_energy_fraction": 0.2858344999282437,
+      "far_bulk_energy_fraction": 3.29272993921832e-08,
+      "detector_power": 4.48065816354729e-21,
+      "reference_power": 1.1599906099304026e-17,
+      "outward_internal_bulk_power": [
+        -4.8569533558803915e-17,
+        -2.9232648516616187e-16
+      ],
+      "integrated_flux": [
+        -5.24344228558974e-14,
+        0.00031321907994385665,
+        -1.6901535289524033e-12,
+        -2.1962789822458136e-12
+      ],
+      "energy_left": 0.10519576515755805,
+      "energy_right": 0.8948042348403156
+    },
+    {
+      "test": "sample",
+      "t": 470398.1123710484,
+      "centroid": 159569.37625892033,
+      "total_energy": 0.003212734423412343,
+      "relative_energy_error": -4.049642564605996e-14,
+      "bulk_energy_fraction": 0.2899557315941463,
+      "far_bulk_energy_fraction": 3.295424156783373e-08,
+      "detector_power": 2.777275945910438e-19,
+      "reference_power": 1.7766920872082603e-18,
+      "outward_internal_bulk_power": [
+        1.1037489923156819e-16,
+        -1.986425291772519e-17
+      ],
+      "integrated_flux": [
+        -5.22721978537954e-14,
+        0.0003132190799610096,
+        -1.7188230734342102e-12,
+        -2.2445253566069643e-12
+      ],
+      "energy_left": 0.0987380441304398,
+      "energy_right": 0.9012619558674149
+    },
+    {
+      "test": "sample",
+      "t": 472798.1027402884,
+      "centroid": 160175.293675143,
+      "total_energy": 0.0032127344234121257,
+      "relative_energy_error": -1.0812545647498009e-13,
+      "bulk_energy_fraction": 0.286896168975465,
+      "far_bulk_energy_fraction": 3.293993869295343e-08,
+      "detector_power": 4.797062629614403e-20,
+      "reference_power": 8.265628917601102e-18,
+      "outward_internal_bulk_power": [
+        -4.1457950370887237e-17,
+        1.5496586164232963e-16
+      ],
+      "integrated_flux": [
+        -5.137495317265366e-14,
+        0.00031321907996773637,
+        -1.501711285440582e-12,
+        -2.0674919359146954e-12
+      ],
+      "energy_left": 0.09548751331272558,
+      "energy_right": 0.9045124866851274
+    },
+    {
+      "test": "sample",
+      "t": 475198.0931095285,
+      "centroid": 161195.25339705104,
+      "total_energy": 0.003212734423412395,
+      "relative_energy_error": -2.4297855387635974e-14,
+      "bulk_energy_fraction": 0.28923388756053575,
+      "far_bulk_energy_fraction": 3.295575979504788e-08,
+      "detector_power": 9.58659439385759e-18,
+      "reference_power": 3.825214651813628e-18,
+      "outward_internal_bulk_power": [
+        -7.384665255624093e-17,
+        1.871291442758281e-18
+      ],
+      "integrated_flux": [
+        -4.477071566782543e-14,
+        0.00031321907998813314,
+        -1.493090524759303e-12,
+        -2.03217798506923e-12
+      ],
+      "energy_left": 0.09128664027473926,
+      "energy_right": 0.9087133597231047
+    },
+    {
+      "test": "sample",
+      "t": 477598.08347876853,
+      "centroid": 161091.94393297078,
+      "total_energy": 0.003212734423412129,
+      "relative_energy_error": -1.0718053987657203e-13,
+      "bulk_energy_fraction": 0.2875006447603413,
+      "far_bulk_energy_fraction": 3.2948132053866955e-08,
+      "detector_power": -1.7472612228741702e-20,
+      "reference_power": 2.0436599265480125e-18,
+      "outward_internal_bulk_power": [
+        1.520229472589188e-17,
+        1.7812658362701145e-17
+      ],
+      "integrated_flux": [
+        -2.34609666232388e-14,
+        0.00031321907999056837,
+        -1.5318465210987904e-12,
+        -2.0527984731533486e-12
+      ],
+      "energy_left": 0.0896634922000436,
+      "energy_right": 0.9103365077977533
+    },
+    {
+      "test": "sample",
+      "t": 479998.0738480086,
+      "centroid": 160593.87770461422,
+      "total_energy": 0.0032127344234122216,
+      "relative_energy_error": -7.829308958238259e-14,
+      "bulk_energy_fraction": 0.2888318416197814,
+      "far_bulk_energy_fraction": 3.2961266763359954e-08,
+      "detector_power": 2.4055340526460516e-16,
+      "reference_power": 5.718003095901523e-18,
+      "outward_internal_bulk_power": [
+        7.122270784554296e-17,
+        -1.5424935655517112e-16
+      ],
+      "integrated_flux": [
+        1.7854241550579125e-13,
+        0.0003132190800062573,
+        -1.5563262430448426e-12,
+        -1.9799550501159333e-12
+      ],
+      "energy_left": 0.08894615353337845,
+      "energy_right": 0.9110538464643024
+    },
+    {
+      "test": "sample",
+      "t": 482398.06421724864,
+      "centroid": 160139.65212634372,
+      "total_energy": 0.0032127344234123495,
+      "relative_energy_error": -3.847160436375696e-14,
+      "bulk_energy_fraction": 0.28788472722086983,
+      "far_bulk_energy_fraction": 3.295935688804295e-08,
+      "detector_power": 4.3424217411347285e-17,
+      "reference_power": -8.459372353307006e-19,
+      "outward_internal_bulk_power": [
+        1.3205463312948278e-16,
+        1.1133762463641614e-17
+      ],
+      "integrated_flux": [
+        5.516038206379979e-13,
+        0.0003132190800095766,
+        -1.4002834024562542e-12,
+        -1.9150227606503947e-12
+      ],
+      "energy_left": 0.08812805765037451,
+      "energy_right": 0.9118719423470936
+    },
+    {
+      "test": "sample",
+      "t": 484798.05458648864,
+      "centroid": 159473.47513002527,
+      "total_energy": 0.0032127344234120394,
+      "relative_energy_error": -1.3498808548686652e-13,
+      "bulk_energy_fraction": 0.28859517069764273,
+      "far_bulk_energy_fraction": 3.296720653491969e-08,
+      "detector_power": 4.306707969227982e-15,
+      "reference_power": 5.668140831136037e-18,
+      "outward_internal_bulk_power": [
+        -6.426755277809699e-16,
+        -3.7267853716665787e-17
+      ],
+      "integrated_flux": [
+        5.157993410249374e-12,
+        0.00031321908001557576,
+        -1.4550976129280175e-12,
+        -1.904774467174343e-12
+      ],
+      "energy_left": 0.087796225704705,
+      "energy_right": 0.9122037742924346
+    },
+    {
+      "test": "sample",
+      "t": 487198.0449557287,
+      "centroid": 158708.07775713457,
+      "total_energy": 0.003212734423412514,
+      "relative_energy_error": 1.2688880035765453e-14,
+      "bulk_energy_fraction": 0.28814674870916224,
+      "far_bulk_energy_fraction": 3.296292737664006e-08,
+      "detector_power": 3.0895624809817863e-15,
+      "reference_power": -1.5421692785761577e-19,
+      "outward_internal_bulk_power": [
+        -2.0722776787586777e-16,
+        9.91383743467834e-18
+      ],
+      "integrated_flux": [
+        1.02923871095975e-11,
+        0.00031321908002050227,
+        -1.7655927022733994e-12,
+        -2.2027140790952407e-12
+      ],
+      "energy_left": 0.08769193547792219,
+      "energy_right": 0.9123080645187648
+    },
+    {
+      "test": "sample",
+      "t": 489598.03532496875,
+      "centroid": 157943.02081005494,
+      "total_energy": 0.00321273442341198,
+      "relative_energy_error": -1.5348145319856725e-13,
+      "bulk_energy_fraction": 0.28846747824502844,
+      "far_bulk_energy_fraction": 3.297071593476693e-08,
+      "detector_power": 5.290432536252494e-14,
+      "reference_power": 2.2288297535857778e-18,
+      "outward_internal_bulk_power": [
+        1.3918457036901226e-16,
+        2.1116432644844908e-16
+      ],
+      "integrated_flux": [
+        8.73366601088865e-11,
+        0.00031321908002017836,
+        -1.797238868630195e-12,
+        -2.35919772493479e-12
+      ],
+      "energy_left": 0.08758668496023747,
+      "energy_right": 0.9124133150358787
+    },
+    {
+      "test": "sample",
+      "t": 491998.0256942088,
+      "centroid": 157154.52645894405,
+      "total_energy": 0.003212734423412448,
+      "relative_energy_error": -7.829308958238259e-15,
+      "bulk_energy_fraction": 0.2883242468928747,
+      "far_bulk_energy_fraction": 3.297227550682677e-08,
+      "detector_power": 9.277896271024962e-14,
+      "reference_power": -1.0632156884094945e-19,
+      "outward_internal_bulk_power": [
+        -1.6337646935042264e-17,
+        -5.660253887253543e-17
+      ],
+      "integrated_flux": [
+        1.5241463461397793e-10,
+        0.00031321908002388454,
+        -1.7779328169360277e-12,
+        -2.3390182714072707e-12
+      ],
+      "energy_left": 0.0875350287399791,
+      "energy_right": 0.9124649712554653
+    },
+    {
+      "test": "sample",
+      "t": 494398.01606344886,
+      "centroid": 156348.8906308496,
+      "total_energy": 0.0032127344234122294,
+      "relative_energy_error": -7.586330404361899e-14,
+      "bulk_energy_fraction": 0.2884265834202009,
+      "far_bulk_energy_fraction": 3.2979086897037056e-08,
+      "detector_power": 4.165252221284593e-13,
+      "reference_power": -5.012855073408746e-19,
+      "outward_internal_bulk_power": [
+        -5.121471463511012e-17,
+        -9.063036307146643e-17
+      ],
+      "integrated_flux": [
+        1.0814861025761946e-09,
+        0.0003132190800247673,
+        -1.7614425411066998e-12,
+        -2.2954095546174025e-12
+      ],
+      "energy_left": 0.08752249838694627,
+      "energy_right": 0.9124775016077581
+    },
+    {
+      "test": "sample",
+      "t": 496798.00643268885,
+      "centroid": 155541.22571862137,
+      "total_energy": 0.0032127344234120347,
+      "relative_energy_error": -1.3647295442722206e-13,
+      "bulk_energy_fraction": 0.2884410109788668,
+      "far_bulk_energy_fraction": 3.2983240833500274e-08,
+      "detector_power": 1.6110771746913187e-12,
+      "reference_power": -8.442539966560336e-19,
+      "outward_internal_bulk_power": [
+        -9.953725313589055e-17,
+        1.0563788528560542e-17
+      ],
+      "integrated_flux": [
+        1.9473556341563513e-09,
+        0.0003132190800253981,
+        -1.7041939275755016e-12,
+        -2.26072416995681e-12
+      ],
+      "energy_left": 0.08751438936862488,
+      "energy_right": 0.9124856106253078
+    },
+    {
+      "test": "sample",
+      "t": 499197.9968019289,
+      "centroid": 154732.20391941254,
+      "total_energy": 0.0032127344234126015,
+      "relative_energy_error": 3.995647330411249e-14,
+      "bulk_energy_fraction": 0.288454506233232,
+      "far_bulk_energy_fraction": 3.298903309857589e-08,
+      "detector_power": 1.7938048424827697e-12,
+      "reference_power": 2.763126937668887e-18,
+      "outward_internal_bulk_power": [
+        -9.20380956233859e-17,
+        -5.159852178695696e-18
+      ],
+      "integrated_flux": [
+        9.852789989084486e-09,
+        0.0003132190800300307,
+        -1.751823825896727e-12,
+        -2.2650203759357547e-12
+      ],
+      "energy_left": 0.0875091315829374,
+      "energy_right": 0.9124908684102402
+    },
+    {
+      "test": "sample",
+      "t": 501597.98717116896,
+      "centroid": 153921.4207650685,
+      "total_energy": 0.003212734423411898,
+      "relative_energy_error": -1.7899420135558502e-13,
+      "bulk_energy_fraction": 0.28852443774567127,
+      "far_bulk_energy_fraction": 3.299812751507181e-08,
+      "detector_power": 1.7580158067119706e-11,
+      "reference_power": -5.81105136321588e-19,
+      "outward_internal_bulk_power": [
+        1.7635611149024867e-17,
+        1.9185185412431252e-16
+      ],
+      "integrated_flux": [
+        2.055843050755324e-08,
+        0.0003132190800310681,
+        -1.6990438436232626e-12,
+        -2.1650453040861103e-12
+      ],
+      "energy_left": 0.08750762002965833,
+      "energy_right": 0.9124923799628247
+    },
+    {
+      "test": "sample",
+      "t": 503997.977540409,
+      "centroid": 153110.0113496049,
+      "total_energy": 0.003212734423412396,
+      "relative_energy_error": -2.4027879216662244e-14,
+      "bulk_energy_fraction": 0.28853143808232284,
+      "far_bulk_energy_fraction": 3.300436438026772e-08,
+      "detector_power": 2.2922040387232028e-12,
+      "reference_power": 7.945963537055828e-18,
+      "outward_internal_bulk_power": [
+        -4.2778851629654304e-17,
+        -1.8645290684718933e-17
+      ],
+      "integrated_flux": [
+        6.67653520989782e-08,
+        0.0003132190800359495,
+        -1.6384097178774243e-12,
+        -2.1032218739516668e-12
+      ],
+      "energy_left": 0.08750720944891165,
+      "energy_right": 0.9124927905429794
+    },
+    {
+      "test": "sample",
+      "t": 506397.9679096491,
+      "centroid": 152298.37687466573,
+      "total_energy": 0.003212734423412227,
+      "relative_energy_error": -7.667323255654018e-14,
+      "bulk_energy_fraction": 0.2886056788209299,
+      "far_bulk_energy_fraction": 3.301049982977592e-08,
+      "detector_power": 1.2239327300321256e-10,
+      "reference_power": 1.6869244225142686e-19,
+      "outward_internal_bulk_power": [
+        -4.982945698904194e-17,
+        -1.3063522786932186e-16
+      ],
+      "integrated_flux": [
+        1.6822022370023324e-07,
+        0.00031321908004515323,
+        -1.8306612042875155e-12,
+        -2.1011321951864987e-12
+      ],
+      "energy_left": 0.08750692940225313,
+      "energy_right": 0.9124930705891766
+    },
+    {
+      "test": "sample",
+      "t": 508797.95827888907,
+      "centroid": 151486.4798733988,
+      "total_energy": 0.0032127344234120754,
+      "relative_energy_error": -1.237840743914566e-13,
+      "bulk_energy_fraction": 0.28864226895614015,
+      "far_bulk_energy_fraction": 3.301539238046733e-08,
+      "detector_power": 3.5793798892663452e-12,
+      "reference_power": 8.178054496009645e-18,
+      "outward_internal_bulk_power": [
+        -9.371655044068643e-18,
+        -9.835820604641891e-17
+      ],
+      "integrated_flux": [
+        3.498358880742376e-07,
+        0.0003132190800480474,
+        -1.9029031538685453e-12,
+        -2.3495800735976718e-12
+      ],
+      "energy_left": 0.08750680477408383,
+      "energy_right": 0.9124931952170273
+    },
+    {
+      "test": "sample",
+      "t": 511197.9486481291,
+      "centroid": 150674.31337533414,
+      "total_energy": 0.0032127344234122676,
+      "relative_energy_error": -6.398435252077474e-14,
+      "bulk_energy_fraction": 0.2887134671241235,
+      "far_bulk_energy_fraction": 3.302617947249633e-08,
+      "detector_power": 5.287028083510297e-10,
+      "reference_power": 2.110685391314775e-18,
+      "outward_internal_bulk_power": [
+        -1.10863901376065e-16,
+        -1.8748932047011161e-16
+      ],
+      "integrated_flux": [
+        1.0179276382930087e-06,
+        0.000313219080069011,
+        -1.9262147632233905e-12,
+        -2.304710103896385e-12
+      ],
+      "energy_left": 0.08750677528808937,
+      "energy_right": 0.9124932247028367
+    },
+    {
+      "test": "sample",
+      "t": 513597.9390173692,
+      "centroid": 149861.86767643533,
+      "total_energy": 0.0032127344234121518,
+      "relative_energy_error": -1.000261713457681e-13,
+      "bulk_energy_fraction": 0.28878598053275895,
+      "far_bulk_energy_fraction": 3.303155672285166e-08,
+      "detector_power": 2.3464526886494507e-10,
+      "reference_power": 5.97247841669586e-18,
+      "outward_internal_bulk_power": [
+        -1.7229543513049274e-17,
+        -9.090483383777891e-17
+      ],
+      "integrated_flux": [
+        1.528387887338773e-06,
+        0.00031321908007231396,
+        -1.9338553985533017e-12,
+        -2.484697025856117e-12
+      ],
+      "energy_left": 0.08750676754272776,
+      "energy_right": 0.9124932324481267
+    },
+    {
+      "test": "sample",
+      "t": 515997.92938660923,
+      "centroid": 149049.09788161295,
+      "total_energy": 0.0032127344234120355,
+      "relative_energy_error": -1.3620297825624832e-13,
+      "bulk_energy_fraction": 0.28887168050490536,
+      "far_bulk_energy_fraction": 3.304130074216464e-08,
+      "detector_power": 1.2937105784523816e-09,
+      "reference_power": 5.925493325604982e-18,
+      "outward_internal_bulk_power": [
+        -3.344913897184151e-17,
+        -4.64798508314894e-19
+      ],
+      "integrated_flux": [
+        4.454846977464077e-06,
+        0.00031321908010399684,
+        -1.863297340212335e-12,
+        -2.3686430550387683e-12
+      ],
+      "energy_left": 0.08750676331541375,
+      "energy_right": 0.9124932366754157
+    },
+    {
+      "test": "sample",
+      "t": 518397.91975584923,
+      "centroid": 148235.9369581007,
+      "total_energy": 0.003212734423412122,
+      "relative_energy_error": -1.093403492443619e-13,
+      "bulk_energy_fraction": 0.2889807708623394,
+      "far_bulk_energy_fraction": 3.3050180423090826e-08,
+      "detector_power": 2.070601387811375e-09,
+      "reference_power": 4.298393836143293e-18,
+      "outward_internal_bulk_power": [
+        1.714651671487917e-16,
+        -3.99460689432274e-17
+      ],
+      "integrated_flux": [
+        5.940929422284416e-06,
+        0.0003132190801077111,
+        -1.8224287539237813e-12,
+        -2.3241270743799e-12
+      ],
+      "energy_left": 0.08750676149519833,
+      "energy_right": 0.9124932384956147
+    },
+    {
+      "test": "sample",
+      "t": 520797.9101250893,
+      "centroid": 147422.2983815446,
+      "total_energy": 0.00321273442341204,
+      "relative_energy_error": -1.3485309740137967e-13,
+      "bulk_energy_fraction": 0.2891062172915791,
+      "far_bulk_energy_fraction": 3.3059566236902655e-08,
+      "detector_power": 1.3475398918257826e-09,
+      "reference_power": 1.8930402723115947e-17,
+      "outward_internal_bulk_power": [
+        4.96260748226601e-18,
+        1.0967161086250718e-18
+      ],
+      "integrated_flux": [
+        1.4168887242028552e-05,
+        0.0003132190801626767,
+        -1.8871987293983697e-12,
+        -2.4047394590702343e-12
+      ],
+      "energy_left": 0.08750676115986233,
+      "energy_right": 0.9124932388307972
+    },
+    {
+      "test": "sample",
+      "t": 523197.90049432934,
+      "centroid": 146608.0700783387,
+      "total_energy": 0.003212734423411865,
+      "relative_energy_error": -1.8925329585258688e-13,
+      "bulk_energy_fraction": 0.2892651175005641,
+      "far_bulk_energy_fraction": 3.306675992153697e-08,
+      "detector_power": 8.093355300580885e-09,
+      "reference_power": -7.149929972136634e-20,
+      "outward_internal_bulk_power": [
+        -3.5791136122465674e-17,
+        2.5122087118073744e-17
+      ],
+      "integrated_flux": [
+        2.002458987860141e-05,
+        0.00031321908016954163,
+        -1.8899330073028116e-12,
+        -2.43565960884478e-12
+      ],
+      "energy_left": 0.08750676107056249,
+      "energy_right": 0.9124932389198321
+    },
+    {
+      "test": "sample",
+      "t": 525597.8908635693,
+      "centroid": 145793.10575719594,
+      "total_energy": 0.0032127344234119774,
+      "relative_energy_error": -1.5429138171148843e-13,
+      "bulk_energy_fraction": 0.2894591848574168,
+      "far_bulk_energy_fraction": 3.307524919137322e-08,
+      "detector_power": 4.955823568578394e-11,
+      "reference_power": 9.398608391128053e-17,
+      "outward_internal_bulk_power": [
+        -1.2369010434659383e-17,
+        2.769724925872779e-16
+      ],
+      "integrated_flux": [
+        3.4229378136578494e-05,
+        0.0003132190802734186,
+        -1.873631697888747e-12,
+        -2.369042299409971e-12
+      ],
+      "energy_left": 0.08750676103157527,
+      "energy_right": 0.9124932389581638
+    },
+    {
+      "test": "sample",
+      "t": 527997.8812328094,
+      "centroid": 144977.21510998128,
+      "total_energy": 0.0032127344234118165,
+      "relative_energy_error": -2.0437196142711594e-13,
+      "bulk_energy_fraction": 0.28970094253875395,
+      "far_bulk_energy_fraction": 3.307976652536769e-08,
+      "detector_power": 1.611422982310142e-08,
+      "reference_power": 4.895629502723934e-17,
+      "outward_internal_bulk_power": [
+        3.8042156127048704e-17,
+        -4.3734822558791756e-17
+      ],
+      "integrated_flux": [
+        5.367114609265742e-05,
+        0.0003132190803514078,
+        -1.850591173519479e-12,
+        -2.362080321816182e-12
+      ],
+      "energy_left": 0.08750676102412026,
+      "energy_right": 0.9124932389646296
+    },
+    {
+      "test": "sample",
+      "t": 530397.8716020494,
+      "centroid": 144160.15168052595,
+      "total_energy": 0.003212734423411701,
+      "relative_energy_error": -2.4027879216662245e-13,
+      "bulk_energy_fraction": 0.29000406073504825,
+      "far_bulk_energy_fraction": 3.3078553280376536e-08,
+      "detector_power": 3.305693351654663e-09,
+      "reference_power": 2.228993473374068e-16,
+      "outward_internal_bulk_power": [
+        7.922666808132731e-17,
+        -2.0349516339426412e-16
+      ],
+      "integrated_flux": [
+        6.861226043606646e-05,
+        0.0003132190804758157,
+        -1.927657482339616e-12,
+        -2.358447351805182e-12
+      ],
+      "energy_left": 0.08750676101479551,
+      "energy_right": 0.9124932389725582
+    },
+    {
+      "test": "sample",
+      "t": 532797.8619712895,
+      "centroid": 143341.59904863968,
+      "total_energy": 0.003212734423411847,
+      "relative_energy_error": -1.9492279544303526e-13,
+      "bulk_energy_fraction": 0.290382203208029,
+      "far_bulk_energy_fraction": 3.306900069516153e-08,
+      "detector_power": 1.4920458547268845e-08,
+      "reference_power": 2.504577861996618e-17,
+      "outward_internal_bulk_power": [
+        2.65588961451771e-17,
+        5.765729074399645e-18
+      ],
+      "integrated_flux": [
+        0.00010850532531351654,
+        0.0003132190809567068,
+        -2.0017061003283193e-12,
+        -2.4511790318094073e-12
+      ],
+      "energy_left": 0.08750676101330462,
+      "energy_right": 0.9124932389717544
+    },
+    {
+      "test": "sample",
+      "t": 535197.8523405296,
+      "centroid": 142521.15675084226,
+      "total_energy": 0.0032127344234115732,
+      "relative_energy_error": -2.8010027738524804e-13,
+      "bulk_energy_fraction": 0.29085473612155627,
+      "far_bulk_energy_fraction": 3.305168711640725e-08,
+      "detector_power": 1.6747535042762484e-08,
+      "reference_power": -7.153568975803316e-18,
+      "outward_internal_bulk_power": [
+        -6.148014946060626e-17,
+        -7.310089872694297e-18
+      ],
+      "integrated_flux": [
+        0.00012284022965891857,
+        0.00031321908154202346,
+        -1.89464371189127e-12,
+        -2.4382924145288316e-12
+      ],
+      "energy_left": 0.08750676101085614,
+      "energy_right": 0.9124932389721396
+    },
+    {
+      "test": "sample",
+      "t": 537597.8427097696,
+      "centroid": 141698.32819468016,
+      "total_energy": 0.003212734423411581,
+      "relative_energy_error": -2.7767049184648444e-13,
+      "bulk_energy_fraction": 0.29144014264648643,
+      "far_bulk_energy_fraction": 3.301382658848274e-08,
+      "detector_power": 3.555596692643451e-09,
+      "reference_power": 8.119421334845554e-16,
+      "outward_internal_bulk_power": [
+        -2.988954394862012e-17,
+        4.7192509166487386e-17
+      ],
+      "integrated_flux": [
+        0.0001690159219520076,
+        0.0003132190835616325,
+        -2.0580792108028083e-12,
+        -2.597931420230805e-12
+      ],
+      "energy_left": 0.08750676100854869,
+      "energy_right": 0.912493238970614
+    },
+    {
+      "test": "sample",
+      "t": 539997.8330790097,
+      "centroid": 140872.51417598745,
+      "total_energy": 0.0032127344234116374,
+      "relative_energy_error": -2.601220407331918e-13,
+      "bulk_energy_fraction": 0.2921572948875248,
+      "far_bulk_energy_fraction": 3.295695443253441e-08,
+      "detector_power": 2.539432060581406e-08,
+      "reference_power": 2.4148246633706378e-15,
+      "outward_internal_bulk_power": [
+        -4.564738572380064e-17,
+        -6.099814521617908e-17
+      ],
+      "integrated_flux": [
+        0.0001929889424138244,
+        0.0003132190859087624,
+        -2.102293052886859e-12,
+        -2.6739449308181475e-12
+      ],
+      "energy_left": 0.08750676100647839,
+      "energy_right": 0.9124932389699855
+    },
+    {
+      "test": "sample",
+      "t": 542397.8234482497,
+      "centroid": 140043.01688429154,
+      "total_energy": 0.00321273442341135,
+      "relative_energy_error": -3.496191414109843e-13,
+      "bulk_energy_fraction": 0.2930225611081216,
+      "far_bulk_energy_fraction": 3.287018206398833e-08,
+      "detector_power": 9.386570738868817e-10,
+      "reference_power": 4.835518174020654e-15,
+      "outward_internal_bulk_power": [
+        -1.1657516803539247e-16,
+        -2.476043111264465e-16
+      ],
+      "integrated_flux": [
+        0.0002212456466256189,
+        0.00031321908947248617,
+        -2.347529510912952e-12,
+        -2.918106394101573e-12
+      ],
+      "energy_left": 0.08750676100435899,
+      "energy_right": 0.9124932389675948
+    },
+    {
+      "test": "sample",
+      "t": 544797.8138174898,
+      "centroid": 139209.0594439969,
+      "total_energy": 0.003212734423411509,
+      "relative_energy_error": -3.000785140373043e-13,
+      "bulk_energy_fraction": 0.2940447349552542,
+      "far_bulk_energy_fraction": 3.275187791501838e-08,
+      "detector_power": 1.459817973389462e-08,
+      "reference_power": 2.4106756039338324e-15,
+      "outward_internal_bulk_power": [
+        -2.090518658739316e-16,
+        -2.626300684012227e-17
+      ],
+      "integrated_flux": [
+        0.0002541999851570124,
+        0.00031321909693107243,
+        -2.5304695475509637e-12,
+        -3.1011327090394884e-12
+      ],
+      "energy_left": 0.08750676100225266,
+      "energy_right": 0.9124932389664716
+    },
+    {
+      "test": "sample",
+      "t": 547197.8041867298,
+      "centroid": 138369.82614126673,
+      "total_energy": 0.003212734423411441,
+      "relative_energy_error": -3.2127164345874235e-13,
+      "bulk_energy_fraction": 0.2952230360592364,
+      "far_bulk_energy_fraction": 3.259543263058085e-08,
+      "detector_power": 8.101471392297147e-09,
+      "reference_power": 2.4946652232075753e-17,
+      "outward_internal_bulk_power": [
+        -1.150225159486459e-16,
+        -9.95738094678667e-17
+      ],
+      "integrated_flux": [
+        0.0002649260877592894,
+        0.0003132191134145506,
+        -2.683753452535509e-12,
+        -3.3627525478660366e-12
+      ],
+      "energy_left": 0.08750676100013101,
+      "energy_right": 0.912493238964866
+    },
+    {
+      "test": "sample",
+      "t": 549597.7945559698,
+      "centroid": 137524.52420882767,
+      "total_energy": 0.0032127344234112207,
+      "relative_energy_error": -3.8984559088607053e-13,
+      "bulk_energy_fraction": 0.29654112110060765,
+      "far_bulk_energy_fraction": 3.240177300508015e-08,
+      "detector_power": 1.7815685012712213e-09,
+      "reference_power": 1.3556713932889963e-14,
+      "outward_internal_bulk_power": [
+        4.623297897941383e-17,
+        -2.945196975425861e-17
+      ],
+      "integrated_flux": [
+        0.0002879445165836808,
+        0.0003132191467663807,
+        -2.9265138368885746e-12,
+        -3.6308345324271776e-12
+      ],
+      "energy_left": 0.08750676099795307,
+      "energy_right": 0.9124932389634508
+    },
+    {
+      "test": "sample",
+      "t": 551997.7849252098,
+      "centroid": 136672.46584272405,
+      "total_energy": 0.0032127344234115277,
+      "relative_energy_error": -2.94274026361369e-13,
+      "bulk_energy_fraction": 0.2979669965758925,
+      "far_bulk_energy_fraction": 3.2171454497961633e-08,
+      "detector_power": 7.4429487323599584e-09,
+      "reference_power": 4.659833429432067e-14,
+      "outward_internal_bulk_power": [
+        -3.3279460956639046e-16,
+        -1.2939275376285379e-17
+      ],
+      "integrated_flux": [
+        0.0002955918677252735,
+        0.0003132191884914382,
+        -3.304002789889641e-12,
+        -4.0162591200831585e-12
+      ],
+      "energy_left": 0.08750676099563318,
+      "energy_right": 0.9124932389635874
+    },
+    {
+      "test": "sample",
+      "t": 554397.7752944499,
+      "centroid": 135813.1585405576,
+      "total_energy": 0.0032127344234112076,
+      "relative_energy_error": -3.9389523345067655e-13,
+      "bulk_energy_fraction": 0.29945036473963954,
+      "far_bulk_energy_fraction": 3.1915615751006614e-08,
+      "detector_power": 3.6757960868729524e-10,
+      "reference_power": 5.823124080664535e-14,
+      "outward_internal_bulk_power": [
+        -1.4443916138734457e-16,
+        -1.3154700618150716e-16
+      ],
+      "integrated_flux": [
+        0.00030283798588024824,
+        0.0003132192425859169,
+        -3.65238679073411e-12,
+        -4.454685620138221e-12
+      ],
+      "energy_left": 0.08750676099319539,
+      "energy_right": 0.9124932389633611
+    },
+    {
+      "test": "sample",
+      "t": 556797.7656636899,
+      "centroid": 134946.39098451697,
+      "total_energy": 0.0032127344234114067,
+      "relative_energy_error": -3.319357022122048e-13,
+      "bulk_energy_fraction": 0.3009294840576529,
+      "far_bulk_energy_fraction": 3.1647194383924884e-08,
+      "detector_power": 1.8042506849037111e-09,
+      "reference_power": 1.1427241716563832e-14,
+      "outward_internal_bulk_power": [
+        3.304916134598891e-17,
+        -1.865997265824562e-16
+      ],
+      "integrated_flux": [
+        0.0003087549824838093,
+        0.0003132193643625585,
+        -3.918099293043506e-12,
+        -4.7548116124511395e-12
+      ],
+      "energy_left": 0.0875067609904976,
+      "energy_right": 0.9124932389647401
+    },
+    {
+      "test": "sample",
+      "t": 559197.75603293,
+      "centroid": 134072.29129399484,
+      "total_energy": 0.003212734423411427,
+      "relative_energy_error": -3.255912621943221e-13,
+      "bulk_energy_fraction": 0.3023359635299134,
+      "far_bulk_energy_fraction": 3.138430464609702e-08,
+      "detector_power": 1.1635532971588952e-09,
+      "reference_power": 3.566073807325605e-14,
+      "outward_internal_bulk_power": [
+        -4.444774912033975e-17,
+        -2.4573763470272754e-16
+      ],
+      "integrated_flux": [
+        0.0003101004505652625,
+        0.0003132196273221511,
+        -4.172348983087195e-12,
+        -5.108636694886742e-12
+      ],
+      "energy_left": 0.08750676098757648,
+      "energy_right": 0.912493238966478
+    },
+    {
+      "test": "sample",
+      "t": 561597.74640217,
+      "centroid": 133191.3411706189,
+      "total_energy": 0.0032127344234112896,
+      "relative_energy_error": -3.6838248529365875e-13,
+      "bulk_energy_fraction": 0.3036039547699899,
+      "far_bulk_energy_fraction": 3.113804077200659e-08,
+      "detector_power": 1.6632603722638798e-11,
+      "reference_power": 2.9185377991682737e-13,
+      "outward_internal_bulk_power": [
+        -1.5207954998366664e-16,
+        -6.131189330052383e-17
+      ],
+      "integrated_flux": [
+        0.0003120629486304296,
+        0.0003132199945405242,
+        -4.510273501786062e-12,
+        -5.52054667845381e-12
+      ],
+      "energy_left": 0.08750676098430235,
+      "energy_right": 0.9124932389691224
+    },
+    {
+      "test": "sample",
+      "t": 563997.7367714101,
+      "centroid": 132304.33709376035,
+      "total_energy": 0.0032127344234115056,
+      "relative_energy_error": -3.0115841872119923e-13,
+      "bulk_energy_fraction": 0.30468852729227747,
+      "far_bulk_energy_fraction": 3.092495091985123e-08,
+      "detector_power": 3.684395873133004e-10,
+      "reference_power": 4.963179378476723e-13,
+      "outward_internal_bulk_power": [
+        -2.336417397452047e-16,
+        -1.3292920232140203e-16
+      ],
+      "integrated_flux": [
+        0.0003126940553114551,
+        0.00031322038343032754,
+        -4.885648084829462e-12,
+        -5.9755145231783226e-12
+      ],
+      "energy_left": 0.08750676098071039,
+      "energy_right": 0.9124932389724527
+    },
+    {
+      "test": "sample",
+      "t": 566397.7271406502,
+      "centroid": 131412.29113052998,
+      "total_energy": 0.00321273442341136,
+      "relative_energy_error": -3.465144154447864e-13,
+      "bulk_energy_fraction": 0.30555268519752393,
+      "far_bulk_energy_fraction": 3.075515908747103e-08,
+      "detector_power": 7.211178426135456e-11,
+      "reference_power": 1.8463084891698814e-13,
+      "outward_internal_bulk_power": [
+        -1.5419987179821632e-16,
+        -1.1601900548676156e-16
+      ],
+      "integrated_flux": [
+        0.0003129356197894129,
+        0.0003132211070755396,
+        -5.181929014557456e-12,
+        -6.330732721852012e-12
+      ],
+      "energy_left": 0.08750676097669863,
+      "energy_right": 0.912493238976325
+    },
+    {
+      "test": "sample",
+      "t": 568797.7175098902,
+      "centroid": 130516.3131215608,
+      "total_energy": 0.0032127344234114718,
+      "relative_energy_error": -3.116874893891748e-13,
+      "bulk_energy_fraction": 0.3062104929992414,
+      "far_bulk_energy_fraction": 3.063112772826986e-08,
+      "detector_power": 1.3610435822736314e-11,
+      "reference_power": 1.0741139306831605e-13,
+      "outward_internal_bulk_power": [
+        1.1528318342789526e-17,
+        -9.552874724439737e-17
+      ],
+      "integrated_flux": [
+        0.00031314674921356373,
+        0.00031322275412121317,
+        -5.3519071877871e-12,
+        -6.505636349726759e-12
+      ],
+      "energy_left": 0.08750676097233435,
+      "energy_right": 0.912493238980674
+    },
+    {
+      "test": "sample",
+      "t": 571197.7078791301,
+      "centroid": 129617.4596947497,
+      "total_energy": 0.0032127344234114037,
+      "relative_energy_error": -3.328806188106129e-13,
+      "bulk_energy_fraction": 0.3066621597218699,
+      "far_bulk_energy_fraction": 3.054621869105622e-08,
+      "detector_power": 2.907140764664042e-11,
+      "reference_power": 1.5767221296778798e-12,
+      "outward_internal_bulk_power": [
+        1.4613425763312781e-16,
+        1.6813090579120836e-17
+      ],
+      "integrated_flux": [
+        0.00031318379702775686,
+        0.0003132250551572417,
+        -5.445245553565063e-12,
+        -6.653667515454571e-12
+      ],
+      "energy_left": 0.08750676096754717,
+      "energy_right": 0.9124932389853825
+    },
+    {
+      "test": "sample",
+      "t": 573597.6982483702,
+      "centroid": 128716.64717452624,
+      "total_energy": 0.0032127344234114054,
+      "relative_energy_error": -3.323406664686654e-13,
+      "bulk_energy_fraction": 0.3069702833348438,
+      "far_bulk_energy_fraction": 3.049007410396754e-08,
+      "detector_power": 2.2405334831410255e-12,
+      "reference_power": 2.794396339850953e-12,
+      "outward_internal_bulk_power": [
+        -6.938348154174605e-17,
+        1.2732791691689988e-18
+      ],
+      "integrated_flux": [
+        0.00031320570666176415,
+        0.0003132272353151316,
+        -5.56393060497163e-12,
+        -6.784294811627968e-12
+      ],
+      "energy_left": 0.08750676096243516,
+      "energy_right": 0.912493238990235
+    },
+    {
+      "test": "sample",
+      "t": 575997.6886176103,
+      "centroid": 127814.56426489922,
+      "total_energy": 0.0032127344234114097,
+      "relative_energy_error": -3.3099078561379676e-13,
+      "bulk_energy_fraction": 0.307154197460648,
+      "far_bulk_energy_fraction": 3.0451601000514535e-08,
+      "detector_power": 1.1665985659322766e-12,
+      "reference_power": 9.202719736220552e-13,
+      "outward_internal_bulk_power": [
+        2.9361807604350926e-17,
+        -1.2484283057747325e-17
+      ],
+      "integrated_flux": [
+        0.00031321643052667,
+        0.0003132311263999763,
+        -5.565840629447681e-12,
+        -6.7771324456775e-12
+      ],
+      "energy_left": 0.08750676095698251,
+      "energy_right": 0.9124932389951236
+    },
+    {
+      "test": "sample",
+      "t": 578397.6789868503,
+      "centroid": 126911.68840381112,
+      "total_energy": 0.0032127344234113226,
+      "relative_energy_error": -3.581233907966569e-13,
+      "bulk_energy_fraction": 0.307271846677263,
+      "far_bulk_energy_fraction": 3.042383590215266e-08,
+      "detector_power": 1.11520634483176e-12,
+      "reference_power": 7.976471676092859e-13,
+      "outward_internal_bulk_power": [
+        -1.9354799325210102e-17,
+        3.8168553473860805e-18
+      ],
+      "integrated_flux": [
+        0.0003132178350359734,
+        0.0003132397943453363,
+        -5.570565961919942e-12,
+        -6.809982747656649e-12
+      ],
+      "energy_left": 0.08750676095129009,
+      "energy_right": 0.9124932389998547
+    },
+    {
+      "test": "sample",
+      "t": 580497.6705599354,
+      "centroid": 126121.25133592819,
+      "total_energy": 0.0032127344234114015,
+      "relative_energy_error": -3.335555592380472e-13,
+      "bulk_energy_fraction": 0.3073504961791652,
+      "far_bulk_energy_fraction": 3.0402391727456875e-08,
+      "detector_power": 7.671266712546613e-15,
+      "reference_power": 9.11144778281529e-12,
+      "outward_internal_bulk_power": [
+        -1.9762389579094405e-17,
+        2.936825426443561e-17
+      ],
+      "integrated_flux": [
+        0.00031321871933791967,
+        0.0003132477014211646,
+        -5.631966466891846e-12,
+        -6.874372373188505e-12
+      ],
+      "energy_left": 0.08750676094615892,
+      "energy_right": 0.9124932390037539
+    },
+    {
+      "test": "completed",
+      "max_relative_energy_error": 1.0796347077239585e-12
+    }
+  ]
+}

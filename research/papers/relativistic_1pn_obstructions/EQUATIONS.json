@@ -1,0 +1,525 @@
+{
+  "qualification": "Explicit author-maintained mapping. A paired consistency check of a declared law is not a derivation of that law; dimensions do not check coefficients. Prefix expansion is recorded by validate_package.py.",
+  "equations": [
+    {
+      "id": "conventions",
+      "tex": "u=-\\Phi/c^2,\\quad M=m_1+m_2,\\quad \\mu=m_1m_2/M,\\quad\\nu=\\mu/M,\\quad\\delta_{\\rm mass}=(m_2-m_1)/M,",
+      "cas_prefixes": [
+        "s1.A",
+        "display.metric_B"
+      ],
+      "dimension_families": [
+        "conventions"
+      ],
+      "status": "definitions; not dynamical predictions"
+    },
+    {
+      "id": "scalarparent",
+      "tex": "S_\\phi=\\int dt\\,d^3x\\,\\frac{\\dot\\phi^2/c_s^2-|\\nabla\\phi|^2}{8\\pi G},\\qquad S_{\\rm pp}=-\\sum_A m_Ac^2\\int dt\\,(1+\\phi/c^2)\\sqrt{1-v_A^2/c^2}.",
+      "cas_prefixes": [
+        "s1.parent",
+        "display.scalar_field_cubic"
+      ],
+      "dimension_families": [
+        "scalar_action"
+      ],
+      "status": "declared S1 parent, with c_s=c; varied/expanded, not derived from medium"
+    },
+    {
+      "id": "sourceweight",
+      "tex": "q_A=m_A\\left(1-\\frac{v_A^2}{2c^2}\\right)+O(c^{-4}),\\qquad L_{{\\rm free},A}=-m_Ac^2+\\frac{m_Av_A^2}{2}+\\frac{m_Av_A^4}{8c^2}+O(c^{-4}).",
+      "cas_prefixes": [
+        "s1.charge",
+        "s1.free4",
+        "s1.quadratic"
+      ],
+      "dimension_families": [
+        "scalar_action",
+        "pair"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "scalarpair",
+      "tex": "L^{\\rm S2}_{12}=\\frac{Gm_1m_2}{r}\\left[1+\\frac{\\kappa_{\\rm sub}}{2c^2}(v_1^2+v_2^2)+\\frac{\\mathbf v_1\\cdot\\mathbf v_2-(\\mathbf n\\cdot\\mathbf v_1)(\\mathbf n\\cdot\\mathbf v_2)}{2c_s^2}\\right].",
+      "cas_prefixes": [
+        "s2.pair",
+        "s1.s2_difference",
+        "kernel.inverse",
+        "kernel.exchange",
+        "kernel.mixed_time",
+        "kernel.mixed_hessian_residual",
+        "kernel.control_",
+        "kernel.bih_laplacian"
+      ],
+      "dimension_families": [
+        "kernel",
+        "pair"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "relative",
+      "tex": "L=\\frac{\\mu v^2}{2}+\\frac{GM\\mu}{r}+\\frac{\\mu}{c^2}\\left[Av^4+\\frac{GM}{r}(Bv^2+C\\dot r^2)+D\\frac{(GM)^2}{r^2}\\right].",
+      "cas_prefixes": [
+        "delaunay.H",
+        "s1.A",
+        "s1.B",
+        "s1.C",
+        "s1.D"
+      ],
+      "dimension_families": [
+        "relative"
+      ],
+      "status": "declared general conservative 1PN form; averaged below"
+    },
+    {
+      "id": "delaunay",
+      "tex": "\\frac{\\Delta\\varpi}{\\Delta\\varpi_{\\rm GR}}=\\frac{4A+2B+C+D}{3},\\qquad\\Delta\\varpi_{\\rm GR}=\\frac{6\\pi GM}{a(1-e^2)c^2}.",
+      "cas_prefixes": [
+        "delaunay.ratio",
+        "delaunay.average"
+      ],
+      "dimension_families": [
+        "delaunay"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "s1coeff",
+      "tex": "A=\\frac{1-3\\nu}{8},\\quad B_{\\rm S1}=-\\frac{1-\\nu}{2},\\quad C_{\\rm S1}=\\frac{\\nu}{2},\\quad D_{\\rm S1}=0,\\quad\\frac{\\Delta\\varpi_{\\rm S1}}{\\Delta\\varpi_{\\rm GR}}=-\\frac16.",
+      "cas_prefixes": [
+        "s1.A",
+        "s1.B",
+        "s1.C",
+        "s1.D",
+        "s1.ratio",
+        "s1.s2_difference"
+      ],
+      "dimension_families": [
+        "relative",
+        "delaunay"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "s2ratio",
+      "tex": "\\mathcal R_{\\rm S2}=\\frac{1}{3}\\left[\\frac{1-3\\nu}{2}+\\kappa_{\\rm sub}(1-2\\nu)-\\frac{\\chi\\nu}{2}\\right],\\qquad \\chi=c^2/c_s^2.",
+      "cas_prefixes": [
+        "s2.ratio",
+        "s2.B",
+        "s2.C",
+        "s2.nu_independent_chi",
+        "s2.testmass_fit"
+      ],
+      "dimension_families": [
+        "delaunay",
+        "boost"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "boost",
+      "tex": "\\begin{split}\\Delta L_{\\mathbf w}=\\frac{Gm_1m_2}{ rc^2}\\bigg\\{&(\\kappa_{\\rm sub}+1)(w^2+\\delta_{\\rm mass}\\mathbf w\\cdot\\mathbf v)\\\\&+\\frac{\\chi-1}{2}\\left[w^2-(\\mathbf n\\cdot\\mathbf w)^2+\\delta_{\\rm mass}\\{\\mathbf w\\cdot\\mathbf v-(\\mathbf n\\cdot\\mathbf w)(\\mathbf n\\cdot\\mathbf v)\\}\\right]\\bigg\\}.\\end{split}",
+      "cas_prefixes": [
+        "s2.boost",
+        "s2.boost_residual"
+      ],
+      "dimension_families": [
+        "boost"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "laue",
+      "tex": "\\partial_k(x^iT^{kj})=T^{ij}+x^i\\partial_kT^{kj},\\qquad\\int T^{ij}\\,d^3x=0,\\qquad M_{\\rm closed}=E_{\\rm closed}/c^2.",
+      "cas_prefixes": [
+        "display.laue_product",
+        "laue."
+      ],
+      "dimension_families": [
+        "laue"
+      ],
+      "status": "product rule plus stationary closed-stress boundary assumption; mass identification conditional"
+    },
+    {
+      "id": "clocks",
+      "tex": "c_\\gamma=(\\varepsilon\\mu_{\\rm EM})^{-1/2},\\quad Z=(\\mu_{\\rm EM}/\\varepsilon)^{1/2},\\quad\\alpha_{\\rm em}=\\frac{q_e^2}{4\\pi\\varepsilon\\hbar c_\\gamma},\\quad\\omega_{\\rm at}\\propto \\frac{m_{\\rm coord}q_e^4}{\\varepsilon^2\\hbar^3},",
+      "cas_prefixes": [
+        "clock.",
+        "display.ray_speed2"
+      ],
+      "dimension_families": [
+        "clocks"
+      ],
+      "status": "declared Maxwell and matter laws; logarithmic consequences checked"
+    },
+    {
+      "id": "clockexponents",
+      "tex": "n_\\varepsilon=n_\\mu=-\\alpha_H,\\qquad n_L=n_R=\\alpha_H/2,\\qquad n_m=-3\\alpha_H/2.",
+      "cas_prefixes": [
+        "clock.ne",
+        "clock.nm",
+        "clock.nmass",
+        "clock.nlen",
+        "clock.nrad"
+      ],
+      "dimension_families": [
+        "clock_exponents"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "coordmass",
+      "tex": "\\frac{m_{\\rm coord}}{ m}=\\frac{(1+u)^2}{1-u}=1+3u+O(u^2),\\qquad \\frac{d\\tau}{ dt}=\\frac{\\omega_{\\rm clock}}{\\omega_{\\rm clock,0}}=1-u+O(u^2).",
+      "cas_prefixes": [
+        "display.coord_mass",
+        "display.clock_tau",
+        "clock.rest"
+      ],
+      "dimension_families": [
+        "metric",
+        "conventions"
+      ],
+      "status": "first-order metric expansion and declared clock normalization only"
+    },
+    {
+      "id": "slabfunctional",
+      "tex": "F[H]=\\int d^3x\\left[\\frac{T_H}{2}|\\nabla H|^2+V(H)+\\lambda_H\\rho_3\\ln(H/H_0)\\right],\\qquad h_{\\rm slab}=H/H_0.",
+      "cas_prefixes": [
+        "slab.variation"
+      ],
+      "dimension_families": [
+        "slab_functional"
+      ],
+      "status": "declared local functional, symbolically varied"
+    },
+    {
+      "id": "slabEL",
+      "tex": "-T_H\\nabla^2H+V^{\\prime}(H)+\\frac{\\lambda_H\\rho_3}{H}=0,\\qquad\\eta=-\\frac{\\lambda_H M}{4\\pi T_HH_0r},\\qquad\\ell_H^2=T_H/V^{\\prime\\prime}(H_0).",
+      "cas_prefixes": [
+        "slab.variation",
+        "slab.flux",
+        "slab.amplitude",
+        "display.slab_linear",
+        "display.screening_length2"
+      ],
+      "dimension_families": [
+        "slab_el",
+        "slab_matching"
+      ],
+      "status": "far from screening scale; point-source linearization"
+    },
+    {
+      "id": "slabmatch",
+      "tex": "\\lambda_H=\\frac{8\\pi GT_HH_0^2}{\\alpha_Hc^2},\\qquad U_{12}=-\\frac{\\lambda_H^2m_1m_2}{4\\pi T_HH_0^2r},\\qquad \\frac{F_H}{ F_N}=\\frac{4\\beta_{\\rm tension}}{\\alpha_H^2},\\quad \\beta_{\\rm tension}=\\frac{4\\pi GT_HH_0^2}{ c^4}.",
+      "cas_prefixes": [
+        "slab.lambda",
+        "slab.pair",
+        "slab.force",
+        "slab.fraction"
+      ],
+      "dimension_families": [
+        "slab_matching"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "optics",
+      "tex": "n_{\\rm opt}^2=1-2\\alpha_H+\\frac{2\\alpha_H}{ h_{\\rm slab}},\\quad h_{\\rm slab}=1-\\beta_1u+\\beta_2u^2+O(u^3),\\quad \\beta_1=\\frac{2}{\\alpha_H},\\quad\\beta_2=\\frac{4}{\\alpha_H^2}-\\frac{15}{4\\alpha_H}.",
+      "cas_prefixes": [
+        "optics.index",
+        "optics.beta1",
+        "optics.beta2"
+      ],
+      "dimension_families": [
+        "optics"
+      ],
+      "status": "constitutive optical index imposed; coefficients matched to isotropic GR"
+    },
+    {
+      "id": "nonlinear",
+      "tex": "h_{\\rm global}=(1+c_1^{(H)}u)^{-p_H},\\quad c_1^{(H)}=\\frac{2\\beta_2}{\\beta_1}-\\beta_1,\\quad p_H=\\frac{\\beta_1^2}{2\\beta_2-\\beta_1^2},\\quad \\Delta h_{12}=2\\beta_2u_1u_2+O(u^3).",
+      "cas_prefixes": [
+        "optics.p",
+        "optics.cglobal",
+        "optics.superposition_cross"
+      ],
+      "dimension_families": [
+        "optics"
+      ],
+      "status": "one smooth nonlinear completion; not unique or independently predicted"
+    },
+    {
+      "id": "densityfloor",
+      "tex": "L_{\\rm med}\\sim \\frac{c}{\\sqrt{G\\rho_3}},\\qquad \\rho_3\\gtrsim \\frac{c^2}{ G L^2 q_{\\rm tol}}.",
+      "cas_prefixes": [
+        "density."
+      ],
+      "dimension_families": [
+        "density_floor"
+      ],
+      "status": "conditional dimensional/gravitational response estimate, order-one factors unspecified"
+    },
+    {
+      "id": "t1",
+      "tex": "\\mathcal L_{T1}=\\frac{\\rho_Q}{2}\\dot Q_{ij}\\dot Q_{ij}-\\frac{K_Q}{2}(\\partial_kQ_{ij})^2-\\frac{K_{\\rm div}}{2}(\\partial_iQ_{ij})^2+g_QQ_{ij}T^{ij}_{\\rm STF},\\quad c_a^2=\\frac{K_Q+\\lambda_aK_{\\rm div}}{\\rho_Q},\\quad\\lambda_a=(0,0,\\tfrac12,\\tfrac12,\\tfrac23).",
+      "cas_prefixes": [
+        "t1.divergence",
+        "t1.moving_dust",
+        "t1.dust"
+      ],
+      "dimension_families": [
+        "t1"
+      ],
+      "status": "declared STF material action; g_Q is dimensionless"
+    },
+    {
+      "id": "fpaction",
+      "tex": "\\begin{split}\\mathcal L_{\\rm FP}=\\frac{a_1}{4}p^2h_{\\mu\\nu}h^{\\mu\\nu}&-\\frac{a_2}{2}(p_\\mu h^{\\mu\\nu})(p^\\rho h_{\\rho\\nu})+\\frac{a_3}{2}h_{\\rm tr}p_\\mu p_\\nu h^{\\mu\\nu}\\\\&-\\frac{a_4}{4}p^2h_{\\rm tr}^2-\\frac{m_{h,1}^2}{4}h_{\\mu\\nu}h^{\\mu\\nu}+\\frac{m_{h,2}^2}{4}h_{\\rm tr}^2,\\quad h_{\\rm tr}=h^\\mu{}_{\\mu}.\\end{split}",
+      "cas_prefixes": [
+        "fp.hessian",
+        "fp.determinant"
+      ],
+      "dimension_families": [
+        "fp_action"
+      ],
+      "status": "declared unreduced quadratic action; overall dimensional prefactor suppressed"
+    },
+    {
+      "id": "fppoles",
+      "tex": "\\omega^2=k^2+m_{h,1}^2\\quad(\\text{five modes}),\\qquad\\omega_{\\rm extra}^2=k^2+\\frac{m_{h,1}^2(4m_{h,2}^2-m_{h,1}^2)}{2(m_{h,1}^2-m_{h,2}^2)}.",
+      "cas_prefixes": [
+        "fp.determinant",
+        "fp.pole_",
+        "fp.multiplicity_",
+        "fp.residue_"
+      ],
+      "dimension_families": [
+        "fp_poles",
+        "fp_determinants"
+      ],
+      "status": "tensor units c_gw=1; restore omega/c_gw"
+    },
+    {
+      "id": "fpdetunings",
+      "tex": "\\operatorname{Res}_{\\rm trace}=-2/\\epsilon_{\\rm det},\\qquad\\operatorname{eig}K_{\\rm vector}=(-1,+1),\\qquad w_{\\rm trace}^{(0,m)}=(-\\tfrac12,-\\tfrac13),\\qquad\\gamma_{\\rm PPN}^{m\\to0}=\\tfrac12.",
+      "cas_prefixes": [
+        "fp.massless_residue",
+        "fp.vector_kinetic",
+        "fp.exchange_",
+        "fp.gamma",
+        "fp.light_ratio"
+      ],
+      "dimension_families": [
+        "fp_poles"
+      ],
+      "status": "specified trace/vector ablations and conserved-source normalization"
+    },
+    {
+      "id": "metriccoeff",
+      "tex": "A=\\frac{1-3\\nu}{8},\\quad B=\\gamma_{\\rm PPN}+\\tfrac12+\\tfrac\\nu2,\\quad C=\\tfrac\\nu2,\\quad D=\\tfrac12-\\beta_{\\rm PPN},\\quad \\mathcal R=\\frac{2+2\\gamma_{\\rm PPN}-\\beta_{\\rm PPN}}{3}.",
+      "cas_prefixes": [
+        "ppn.ratio",
+        "ppn.eh",
+        "ppn.linear",
+        "display.metric_B_residual",
+        "display.metric_C_residual"
+      ],
+      "dimension_families": [
+        "eh",
+        "delaunay"
+      ],
+      "status": "declared metric action coefficients; EIH/GR reference by construction"
+    },
+    {
+      "id": "t3b",
+      "tex": "A_E(\\phi_E)=1+\\alpha_0\\phi_E,\\quad f_{\\rm sc}=\\frac{\\alpha_0^2}{1+\\alpha_0^2},\\quad\\gamma_{\\rm PPN}=1-2f_{\\rm sc},\\quad\\beta_{\\rm PPN}=1-\\tfrac12f_{\\rm sc}^2,\\quad\\mathcal R=1-\\tfrac43f_{\\rm sc}+\\tfrac16f_{\\rm sc}^2.",
+      "cas_prefixes": [
+        "t3b."
+      ],
+      "dimension_families": [
+        "t3b"
+      ],
+      "status": "declared linear Einstein-frame conformal matter law, not generic scalar tensor theory"
+    },
+    {
+      "id": "quadsource",
+      "tex": "\\rho=\\frac{1}{2}I_{ij}\\partial_i\\partial_jg_\\sigma,\\qquad j_i=-\\frac{1}{2}\\dot I_{ij}\\partial_jg_\\sigma,\\qquad T_{ij}=\\frac{1}{2}\\ddot I_{ij}g_\\sigma,\\qquad \\dot\\rho+\\partial_i j_i=0,\\quad\\dot j_i+\\partial_jT_{ij}=0.",
+      "cas_prefixes": [
+        "source."
+      ],
+      "dimension_families": [
+        "quadrupole_source"
+      ],
+      "status": "prescribed conserved signed perturbation, not positive binary matter"
+    },
+    {
+      "id": "wave",
+      "tex": "\\ddot h^{\\rm TT}_{ij}-c_{\\rm gw}^2\\nabla^2h^{\\rm TT}_{ij}=\\frac{16\\pi G}{ c_{\\rm gw}^2}T^{\\rm TT}_{ij},\\qquad P_{\\rm GR}=\\frac{G}{5c_{\\rm gw}^5}\\left\\langle\\dddot I_{ij}\\dddot I_{ij}\\right\\rangle.",
+      "cas_prefixes": [
+        "kepler.quad_norm",
+        "kepler.pm"
+      ],
+      "dimension_families": [
+        "wave",
+        "quadrupole_power"
+      ],
+      "status": "imposed TT wave equation and reference radiation normalization"
+    },
+    {
+      "id": "ttkernels",
+      "tex": "\\begin{gathered}\\mathcal A_G=\\frac{\\operatorname{erf}(r/\\sqrt2\\sigma)}{4\\pi r},\\quad \\mathcal C=\\frac{(r+\\sigma^2/r)\\operatorname{erf}(r/\\sqrt2\\sigma)+\\sqrt{2/\\pi}\\sigma e^{-r^2/(2\\sigma^2)}}{8\\pi},\\\\ F=G_{\\rm out}*g_\\sigma,\\quad F_2=(\\mathcal A_G-F)/k^2,\\quad F_4=\\mathcal C/k^2-F_2/k^2.\\end{gathered}",
+      "cas_prefixes": [
+        "tt."
+      ],
+      "dimension_families": [
+        "tt_kernel"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "ttpolar",
+      "tex": "\\mathcal K_{\\rm polar}=F-\\frac{2F_2^{\\prime}}{ r}+\\frac{F_4^{\\prime\\prime}}{ r^2}-\\frac{F_4^{\\prime}}{ r^3}.",
+      "cas_prefixes": [
+        "display.tt_polar",
+        "tt."
+      ],
+      "dimension_families": [
+        "tt_kernel"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "t1power",
+      "tex": "P_a\\propto \\frac{\\mathcal N_a}{ c_a^3}\\exp[-\\sigma^2\\omega^2/c_a^2],\\qquad(\\mathcal N_{\\rm TT},\\mathcal N_{\\rm V},\\mathcal N_{\\rm S})\\propto(1,1,\\tfrac12).",
+      "cas_prefixes": [
+        "t1.angular",
+        "display.phase_space",
+        "display.gaussian_power"
+      ],
+      "dimension_families": [
+        "t1_power"
+      ],
+      "status": "on-shell radial phase space and Gaussian form factor; source normalization fixed"
+    },
+    {
+      "id": "aether",
+      "tex": "\\begin{gathered}s_2^2=\\frac{1}{1-c_{13}},\\qquad \\alpha_1=-\\frac{8(c_3^2+c_1c_4)}{2c_1-c_1^2+c_3^2},\\\\ \\alpha_2=\\frac{\\alpha_1}{2}-\\frac{(c_1+2c_3-c_4)(2c_1+3c_2+c_3+c_4)}{ c_{123}(2-c_{14})}.\\end{gathered}",
+      "cas_prefixes": [
+        "aether.",
+        "display.aether_form_difference"
+      ],
+      "dimension_families": [
+        "aether"
+      ],
+      "status": "published Einstein-aether comparator, universal metric matter coupling assumed"
+    },
+    {
+      "id": "aetherzero",
+      "tex": "c_4=-c_3^2/c_1,\\qquad c_2=\\frac{-2c_1^2-c_1c_3+c_3^2}{3c_1},\\qquad c_{13}=1-(1+\\Delta_c)^{-2},\\quad\\Delta_c=c_{\\rm gw}/c_\\gamma-1.",
+      "cas_prefixes": [
+        "aether.zero",
+        "aether.speed_inverse"
+      ],
+      "dimension_families": [
+        "aether"
+      ],
+      "status": "nondegenerate zero-PPN surfaces and exact speed inversion"
+    },
+    {
+      "id": "yukawa",
+      "tex": "\\begin{gathered}\\mathcal A_Y=\\frac{3(x\\cosh x-\\sinh x)}{ x^3}(1+y)e^{-y},\\quad x=R/\\ell_{\\rm drain},\\ y=r/\\ell_{\\rm drain},\\\\ f_{\\rm eff}=\\frac{f_{\\rm sc}\\mathcal A_Y}{1-f_{\\rm sc}+f_{\\rm sc}\\mathcal A_Y},\\quad\\alpha_Y=\\frac{f_{\\rm sc}}{1-f_{\\rm sc}}.\\end{gathered}",
+      "cas_prefixes": [
+        "bounds.sphere",
+        "bounds.effective",
+        "bounds.alphaY"
+      ],
+      "dimension_families": [
+        "yukawa"
+      ],
+      "status": "uniform spherical source and attractive residual scalar"
+    },
+    {
+      "id": "bounds",
+      "tex": "|\\mathcal E_{\\rm WEP}|\\simeq f_{\\rm eff}|\\Delta f_{\\rm EM}|\\quad(\\mathrm{T3a}),\\qquad \\gamma_{\\rm apparent}-1=-2f_{\\rm eff}\\quad(\\mathrm{T3a},\\mathrm{T3b}).",
+      "cas_prefixes": [
+        "bounds.gamma",
+        "display.wep_inversion",
+        "display.cassini_inversion"
+      ],
+      "dimension_families": [
+        "bounds"
+      ],
+      "status": "declared missing-binding charge and one-radius solar calibration template; not a likelihood"
+    },
+    {
+      "id": "kepler",
+      "tex": "\\begin{gathered}(1/r)_{n_{\\rm h}}=J_{n_{\\rm h}}(n_{\\rm h}e)/a,\\quad (v^2)_{n_{\\rm h}}=2G_NMJ_{n_{\\rm h}}(n_{\\rm h}e)/a,\\\\ x_{n_{\\rm h}}=\\frac{a}{2n_{\\rm h}}[J_{n_{\\rm h}-1}(n_{\\rm h}e)-J_{n_{\\rm h}+1}(n_{\\rm h}e)],\\quad y_{n_{\\rm h}}=-\\frac{ia\\sqrt{1-e^2}}{2n_{\\rm h}}[J_{n_{\\rm h}-1}(n_{\\rm h}e)+J_{n_{\\rm h}+1}(n_{\\rm h}e)].\\end{gathered}",
+      "cas_prefixes": [
+        "kepler."
+      ],
+      "dimension_families": [
+        "kepler"
+      ],
+      "status": "derived within declared action"
+    },
+    {
+      "id": "moments",
+      "tex": "Q_{\\rm mon}=b_{\\rm mon}\\frac{G_Nm_1m_2}{ c^2r},\\quad \\mathbf D_{\\rm sc}=\\mu\\delta_{\\rm charge}\\mathbf r,\\quad \\alpha_A=\\frac{d\\ln m_A}{ d\\phi_E},\\quad \\frac{\\alpha_A}{\\alpha_0}=1-2s_A,\\quad\\delta_{\\rm charge}=-2\\Delta s.",
+      "cas_prefixes": [
+        "t3b.beta0",
+        "display.charge_difference"
+      ],
+      "dimension_families": [
+        "scalar_moments"
+      ],
+      "status": "declared radiative moments and sensitivity convention; no neutron-star solution"
+    },
+    {
+      "id": "powers",
+      "tex": "P_{\\rm mon}=\\frac{G_{\\rm scalar}}{ c}\\langle\\dot Q_{\\rm mon}^2\\rangle,\\quad P_{\\rm dip}=\\frac{G_{\\rm scalar}}{3c^3}\\langle\\ddot{\\mathbf D}_{\\rm sc}^{\\,2}\\rangle,\\quad \\frac{P_{\\rm scalar\\ quad}}{ P_{\\rm GR}}=\\frac{f_{\\rm sc}}{6},\\quad G_{\\rm scalar}=f_{\\rm sc}G_N.",
+      "cas_prefixes": [
+        "kepler.scalar_quad",
+        "kepler.pm"
+      ],
+      "dimension_families": [
+        "scalar_power"
+      ],
+      "status": "fixed-orbit weak-field radiation diagnostic; separately normalized channels"
+    },
+    {
+      "id": "threshold",
+      "tex": "\\mathcal S_{\\ell n_{\\rm h}}=\\left[1-\\frac{\\mu_\\omega^2}{ n_{\\rm h}^2\\Omega^2}\\right]^{\\ell+1/2}\\!\\mathbf1_{n_{\\rm h}\\Omega>\\mu_\\omega},\\quad \\mu_\\omega=c/\\ell_{\\rm drain},\\qquad\\ell=0,1,2.",
+      "cas_prefixes": [
+        "kepler.threshold",
+        "radiation.phase"
+      ],
+      "dimension_families": [
+        "threshold"
+      ],
+      "status": "massive multipole phase space, prescribed source charges"
+    },
+    {
+      "id": "trilogyunits",
+      "tex": "\\rho_3=\\int_{-H_0/2}^{H_0/2}\\rho_4\\,dw=\\rho_4H_0,\\qquad E_{\\rm faces}=\\tfrac12 B_{\\rm face}\\dot q_{\\rm face}^2+\\tfrac12 B_{\\rm face}(-\\dot q_{\\rm face})^2=B_{\\rm face}\\dot q_{\\rm face}^2.",
+      "cas_prefixes": [
+        "trilogy.",
+        "display.face_energy"
+      ],
+      "dimension_families": [
+        "trilogy_units",
+        "faces"
+      ],
+      "status": "uniform projection and equal opposite-face inertias are separate premises"
+    }
+  ],
+  "presentation_aliases": {
+    "n_opt": "nindex",
+    "n_h": "n",
+    "A_G": "Aker",
+    "D_sc": "Ddip",
+    "dot_q_face": "v"
+  },
+  "alias_scope": "Presentation names disambiguated in Round 1; registry aliases denote the same dimension operands, not a physical identification."
+}

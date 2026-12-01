@@ -1,0 +1,46 @@
+{
+  "status": "Primary-source inputs and explicitly labeled chosen benchmarks only. Computed aliases come from current paired records; frozen illustrative budgets remain measurement selectors.",
+  "values": {
+    "J1738-excess": "1.9",
+    "J1738-plus": "3.8",
+    "J1738-minus": "3.7",
+    "J1738-GR": "27.7",
+    "GW-lower": "-3e-15",
+    "GW-upper": "7e-16",
+    "Cherenkov-published": "2e-15",
+    "Cherenkov-chosen": "1e-15",
+    "alpha1-benchmark": "1e-4",
+    "alpha2-pulsar": "1.6e-9",
+    "B1913-published-mass1": "1.438",
+    "B1913-published-mass2": "1.390",
+    "B1913-budget-percent": "0.2"
+  },
+  "sources": {
+    "J1738": {
+      "url": "https://arxiv.org/pdf/1205.1450",
+      "locator": "Table 1; equations 6, 13 and 14",
+      "units": "fs/s",
+      "qualification": "Dipolar excess after Gdot treatment, not unadjusted equation 7 excess."
+    },
+    "GW": {
+      "url": "https://arxiv.org/abs/1710.05834",
+      "locator": "Abstract",
+      "qualification": "Propagation and emission interpretation."
+    },
+    "Cherenkov": {
+      "url": "https://arxiv.org/abs/hep-ph/0106220",
+      "locator": "Abstract",
+      "qualification": "Galactic bound 2e-15; chosen 1e-15 is a distinct benchmark."
+    },
+    "alpha2": {
+      "url": "https://arxiv.org/abs/1307.2552",
+      "locator": "Abstract",
+      "qualification": "Strong-field hatted alpha2, 95 percent, not directly weak-field alpha2."
+    },
+    "B1913": {
+      "url": "https://arxiv.org/abs/1606.02744",
+      "locator": "Abstract",
+      "qualification": "Published updated masses differ from frozen illustrative masses."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "rho_3": "1",
+  "delta_phi": "0.02",
+  "precision_digits": 45,
+  "image_terms": 90,
+  "speeds": {"c_s": "1", "c_gamma": "1", "c_w": "1", "c_reference": "1"},
+  "flow_mass_coefficients": ["1", "2/3"],
+  "equal_radii": ["1", "1"],
+  "equal_rim_ratios": ["0", "0.25", "0.5", "1", "2"],
+  "equal_separations_over_R0": ["8", "12", "20", "40", "80", "160"],
+  "unequal_radii": [["1", "4"], ["1", "10"]],
+  "unequal_rim_ratios": ["0", "matched_equal_speed_unit_flow_mass", "1"],
+  "unequal_separations_over_sum": ["8", "20", "40", "80", "160"]
+}

@@ -1,0 +1,2728 @@
+{
+  "archive_sha256": "8c88139f629307abc5c09782cb9fccd050ee3dcb8e39ed26b0ce9ff7de961bcd",
+  "scope": "Fresh extraction and allowlisted local build; no Git command or network retrieval; no old producer import/execution. Fresh Paper 3 CAS only when --verify is supplied.",
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "reproduce.py",
+      "--input",
+      ".",
+      "--output",
+      "build"
+    ],
+    [
+      "/usr/bin/python3",
+      "calculations/run_verification.py",
+      "--input",
+      "calculations/verification_config.json",
+      "--output",
+      "_scratch/fresh-verification"
+    ]
+  ],
+  "counts": {
+    "checks": 514,
+    "passed": 514,
+    "fresh_paired": {
+      "compared": 2536,
+      "agree": 2536,
+      "by_layer": {
+        "core": 405,
+        "supplement": 2097,
+        "display": 34
+      },
+      "by_class": {
+        "derived_algebra": 214,
+        "dimensional_component": 2060,
+        "numerical_quadrature": 132,
+        "shared_formula_evaluation": 83,
+        "structural_or_convention": 47
+      },
+      "derived_and_numerical": 346
+    }
+  },
+  "checks": [
+    {
+      "file": "CLAIM_EVIDENCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "CLAIM_EVIDENCE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "EQUATIONS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "LITERATURE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "NOTATION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "NUMBER_PROVENANCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "OBSERVATIONAL_INPUTS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "OUTLINE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "PARAMETER_LEDGER.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "README.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "REPRODUCIBILITY.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "SOURCE_MANIFEST.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "SOURCE_SELECTION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "STAGE2_DISPLAY_INVENTORY.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "appendices.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/BUILD_RESULT.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/manuscript-extracted.txt",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/manuscript.log",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/pdfinfo.txt",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build_claims.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build_paper.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build_tables.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/README.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/compare_engines.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/dimension_spec.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/prepare_dimension_spec.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/VERIFICATION_RUNS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/display_sympy_final.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/display_wolfram_final.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/supplement_sympy_final.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/supplement_wolfram_complete.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/sympy_corrected.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verification_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/wolfram_final.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/run_verification.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verification_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_display_sympy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_display_wolfram.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_supplement_sympy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_supplement_wolfram.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_sympy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_wolfram.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "capture_verification.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equation_catalog.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/aether.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/aetherzero.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/boost.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/bounds.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/clockexponents.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/clocks.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/conventions.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/coordmass.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/delaunay.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/densityfloor.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/fpaction.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/fpdetunings.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/fppoles.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/kepler.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/laue.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/metriccoeff.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/moments.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/nonlinear.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/optics.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/powers.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/quadsource.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/relative.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/s1coeff.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/s2ratio.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/scalarpair.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/scalarparent.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/slabEL.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/slabfunctional.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/slabmatch.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/sourceweight.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/t1.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/t1power.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/t3b.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/threshold.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/trilogyunits.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/ttkernels.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/ttpolar.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/wave.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equations/yukawa.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/docs/notes/cross_sector_units_and_notation_todo_2026-11-29.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/docs/notes/paper4_microscopic_emergent_spin2_notes_2026-11-30.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/CLAIM_EVIDENCE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/LITERATURE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/NUMBER_PROVENANCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/manuscript.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/references.bib",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/CLAIM_EVIDENCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/CLAIM_EVIDENCE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/LITERATURE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/NUMBER_PROVENANCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/appendices.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/manuscript.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/numbers.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/references.bib",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_balance.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_checks.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_em.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_refined.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_remaining.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_validation.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_dual_action.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics_pre_sharp.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_optical_audit.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary_primary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/cross_sector_trilogy_dimensional_audit.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/force_live_band_cleanup.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/force_response_experiments.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/force_response_followup.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/force_response_review_a.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/force_response_review_b.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/gliding_virial_0pn.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/mouth_carrier_0pn.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/mouth_curved_phase.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/mouth_free_flux.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/mouth_order_and_flare.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/mouth_radius_pivot.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/mouth_torsional_light.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/moving_mirror_mouths.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/optical_matter_and_bulk.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/rim_pair_binding_0pn.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_discriminators.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_rays.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_response.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_tensor.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_waves.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_yukawa_2020.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_yukawa_digitization.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_m3.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_m3_build.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_m3_instantaneous.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_ode_initial.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_ode_live.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_ode_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_reserved.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_resume.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_causal_existing.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_crossing_check.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_summary_instantaneous.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_box384.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_causal.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_curved.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_dt.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d40_grid.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_box384.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_dt.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z05_d80_grid.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d40.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/zero_pn_effective_wave_z0_d80.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/scripts/s11c_guarded_run.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/unified_1pn_stage1_discriminators.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/unified_1pn_stage1_methods.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/unified_1pn_stage2_closeout.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/unified_1pn_stage2_methods.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_balance_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_bulk_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_checks_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_em.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_em_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice_refine_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice_remaining_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_validate.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage1_validate_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_dual_action.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_dual_action_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e1_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e2_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_antiparallel_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_parallel_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e4_dt_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e4_grid_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_thick_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_thin_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_thin_refine_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_uniform_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_uniform_refine_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest_closeout.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest_closeout_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_monopole.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_monopole_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_monopole_refine_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_optical_audit.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_summary_primary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_thick_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_thin_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_thin_refine_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_uniform_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_uniform_refine_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_summary_closeout.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_summary_closeout_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/cross_sector_dimensional_audit.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/cross_sector_dimensional_audit_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/cross_sector_trilogy_dimensional_audit.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/cross_sector_trilogy_dimensional_audit_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_followup_crossover.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_followup_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_live_band_cleanup.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_live_band_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_response_experiments.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_response_followup.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_response_review_a.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/force_response_review_b.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/gliding_sink_0pn.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/gliding_sink_controls.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/gliding_virial_0pn_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_attachment_load.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_attachment_tension.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_depth_requirement.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_depth_selection.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_depth_work.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_free_center.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_gravity_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_lateral_inertia.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_lateral_response.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_matched_bias.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_pair_energy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_radius_family.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_carrier_weak_radius.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_confocal_phase.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_curved_compressibility.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_curved_phase.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_curved_phase_balance.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_curved_phase_figure.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_curved_phase_stability.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flare_figure.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flared_receiver.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flux_free_certificate.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flux_handed_probe.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flux_patch_trials.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flux_relaxation.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flux_relaxation_bound.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flux_ritz.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_flux_ritz_stability.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_formation_spin_match.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_formation_spin_match.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_free_contact.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_handed_pair_force.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_handed_pair_force.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_held_contact_prediction.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_material_pair_hop.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_order_jump_check.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_order_phase_work.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_contact_motion.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_optical_loop.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_optical_polarization.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_optical_transition.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_outgoing_work.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_remote_current.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_spacetime_flux.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_pair_translating_cuts.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_radius_pivot.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_radius_pivot_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_bulk_power.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_contact.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_exterior.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_flux.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_guidance.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_guided_power.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_loop.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_optical_ports.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_power.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_probes.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_torsion_wave_overlap.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/mouth_translation_load.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/plot_force_response_experiments.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/plot_gliding_virial_0pn.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/rim_pair_binding_0pn.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/rim_pair_binding_0pn_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/rim_pair_binding_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/two_drain_energy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/two_drain_energy.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_literature_extract.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_literature_poppler.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_literature_vector.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_models.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_algebra.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_algebra_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_bounds.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_bounds_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_manifest.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_manifest_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_orbits.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_orbits_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_preflight.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_preflight_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_quadrupole.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_quadrupole_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_quadrupole_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_quadrupole_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_quadrupole_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_quadrupole_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_rays.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_rays_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_response.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_response_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_strength_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_strength_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_strength_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_tensor.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_tensor_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_waves.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage1_waves_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_corridor2_pf_and_binary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_corridor2_pf_and_binary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_derivations.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_derivations_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_package_review_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_stage2_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_yukawa_2020_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_yukawa_extract.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/unified_1pn_yukawa_extract_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/virial_sink_0pn.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_causal_comparator.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_final_manifest.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_final_manifest_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_m1.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_m2.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_m2_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_m3_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_ode.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_ode_live_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_ode_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_prepare.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_resume_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_resume_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_causal_existing_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_box384.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_causal.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_curved.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_dt.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d40_grid.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_box384.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_dt.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z05_d80_grid.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d40.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_configs/z0_d80.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_crossing_check_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_summary_causal_stage1.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/zero_pn_effective_wave_summary_instantaneous.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/FIGURE_MANIFEST.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/binary_harmonics.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/clocks_optics.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/orbits.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/quadrupole.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/scalar_bounds.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/trilogy_ledger.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "manuscript.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "manuscript.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "number_selection.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "numbers.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "pack_release.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "prepare_numbers.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "record_visual_review.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "references.bib",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "render_figures.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reproduce.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "requirements.txt",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/BOUNDARY_RECORD.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/ROUND1_DISPOSITION.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/ROUND1_NUMERIC_NOTES.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/ROUND2_DISPOSITION.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/round1_opus_report.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/round2_opus_report.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "scripts/s11c_guarded_run.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "snapshot_baseline.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "standalone_check.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "tables/ledger.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "tables/notation.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validate_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validation/DIMENSION_RESULTS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validation/DISPLAY_COVERAGE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validation/VALIDATION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validation/VISUAL_REVIEW.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "manuscript.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "1927c3d98f9127b5c1b2d820408831061dd4b38068334d89ada7e74103773629",
+      "actual": "1927c3d98f9127b5c1b2d820408831061dd4b38068334d89ada7e74103773629"
+    },
+    {
+      "file": "numbers.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "d1e571dfd1ec61e5be618285caabe27a86ca7afea63bde0bae7e2e162ba4094c",
+      "actual": "d1e571dfd1ec61e5be618285caabe27a86ca7afea63bde0bae7e2e162ba4094c"
+    },
+    {
+      "file": "NUMBER_PROVENANCE.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "3c24545f1076267b09c19272f8ad91bf6e082f0589dff0434521e239baf94818",
+      "actual": "3c24545f1076267b09c19272f8ad91bf6e082f0589dff0434521e239baf94818"
+    },
+    {
+      "file": "number_selection.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "8df355357b28adb169a68edd5a37a4e72dae04d5311d926b31b4eb51c52fc08c",
+      "actual": "8df355357b28adb169a68edd5a37a4e72dae04d5311d926b31b4eb51c52fc08c"
+    },
+    {
+      "file": "EQUATIONS.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "4fdd38724c2b7c847c72a7a5cf96a46e8dec26f6bb645cd2171a71bde78e31e3",
+      "actual": "4fdd38724c2b7c847c72a7a5cf96a46e8dec26f6bb645cd2171a71bde78e31e3"
+    },
+    {
+      "file": "STAGE2_DISPLAY_INVENTORY.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "7099c59e38b29943c7b8bfc1e7dea2c21849a76c1b493f16150788023812c058",
+      "actual": "7099c59e38b29943c7b8bfc1e7dea2c21849a76c1b493f16150788023812c058"
+    },
+    {
+      "file": "CLAIM_EVIDENCE.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "0a9d815ac9a1862d25897c5c21d58283e200ba445e3fd7a14250cd0a2c9f8964",
+      "actual": "0a9d815ac9a1862d25897c5c21d58283e200ba445e3fd7a14250cd0a2c9f8964"
+    },
+    {
+      "file": "CLAIM_EVIDENCE.md",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "0bec59585a28c4a84fbd352a4b684490e08944ca568c0e9a9e6d721d3011fd96",
+      "actual": "0bec59585a28c4a84fbd352a4b684490e08944ca568c0e9a9e6d721d3011fd96"
+    },
+    {
+      "file": "tables/notation.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "6c70ddb06c4486aad22f573c225cfd70957a86377b7723c88699407e31a7588b",
+      "actual": "6c70ddb06c4486aad22f573c225cfd70957a86377b7723c88699407e31a7588b"
+    },
+    {
+      "file": "tables/ledger.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "b22654c856aa624c9dc646b7c34d618485dc57226ee86160e895466b8e806253",
+      "actual": "b22654c856aa624c9dc646b7c34d618485dc57226ee86160e895466b8e806253"
+    },
+    {
+      "file": "equations/aether.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "1f8dde89e452f7ffcea205a01c1856a5c0485c362ec11aa9722fc1e254fe99bf",
+      "actual": "1f8dde89e452f7ffcea205a01c1856a5c0485c362ec11aa9722fc1e254fe99bf"
+    },
+    {
+      "file": "equations/aetherzero.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "6804dde4f92b8af9e2bb64278ad0c12305fa3383d6cd4d8c1bbf7d912d8f8959",
+      "actual": "6804dde4f92b8af9e2bb64278ad0c12305fa3383d6cd4d8c1bbf7d912d8f8959"
+    },
+    {
+      "file": "equations/boost.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "fb5e4e31a15c7fb6e3962b836445b1b60f99ad63c9bf0ea7fe9a3c446f32c913",
+      "actual": "fb5e4e31a15c7fb6e3962b836445b1b60f99ad63c9bf0ea7fe9a3c446f32c913"
+    },
+    {
+      "file": "equations/bounds.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "60de821be8a0a921510ebe7b20c89e0230ece2b35b170219f244f0d7b3d3be2c",
+      "actual": "60de821be8a0a921510ebe7b20c89e0230ece2b35b170219f244f0d7b3d3be2c"
+    },
+    {
+      "file": "equations/clockexponents.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "fd1ee8f8f90dabcdc0cda79bc79bbb80533b8d8ba35eb00ca3a06c66ec8994a8",
+      "actual": "fd1ee8f8f90dabcdc0cda79bc79bbb80533b8d8ba35eb00ca3a06c66ec8994a8"
+    },
+    {
+      "file": "equations/clocks.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "8d357884c68644735ba1268cc99e16bdd51a1f18755f040d186e926baaadb82e",
+      "actual": "8d357884c68644735ba1268cc99e16bdd51a1f18755f040d186e926baaadb82e"
+    },
+    {
+      "file": "equations/conventions.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "1537734cb9698b38db79b3609d8ead2c1b5b170d077286a5ae6020b09ea22c72",
+      "actual": "1537734cb9698b38db79b3609d8ead2c1b5b170d077286a5ae6020b09ea22c72"
+    },
+    {
+      "file": "equations/coordmass.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "ae806b8322bb9a25dc54bd199743c18021fc3a47f2e4537be3fba748c1e600dc",
+      "actual": "ae806b8322bb9a25dc54bd199743c18021fc3a47f2e4537be3fba748c1e600dc"
+    },
+    {
+      "file": "equations/delaunay.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "bfb6804f76af23e71f1d1fec862bb76488cb3aa59428d8d9beab945f6485bdd5",
+      "actual": "bfb6804f76af23e71f1d1fec862bb76488cb3aa59428d8d9beab945f6485bdd5"
+    },
+    {
+      "file": "equations/densityfloor.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "8b2fe02955b1b11cb1aaa6054a90abd0e3d1fc35efa5af4c3019fc2c505a9eaf",
+      "actual": "8b2fe02955b1b11cb1aaa6054a90abd0e3d1fc35efa5af4c3019fc2c505a9eaf"
+    },
+    {
+      "file": "equations/fpaction.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "f972669ac9932423dc2149e1b202b6f17d39db097cc50445d44fd4689934d1ee",
+      "actual": "f972669ac9932423dc2149e1b202b6f17d39db097cc50445d44fd4689934d1ee"
+    },
+    {
+      "file": "equations/fpdetunings.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "df132278002680adbb5652e90858b56cf9537733114dc390107bea69c8bce098",
+      "actual": "df132278002680adbb5652e90858b56cf9537733114dc390107bea69c8bce098"
+    },
+    {
+      "file": "equations/fppoles.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "dc7b3f30d8bf5d105d202a895fc998dd67177deac16e94ee2dd9a081cab9c907",
+      "actual": "dc7b3f30d8bf5d105d202a895fc998dd67177deac16e94ee2dd9a081cab9c907"
+    },
+    {
+      "file": "equations/kepler.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "203492d1af95535289a4f5f1a30649c085ec4eadbea32f3ca25c6d93cce7b447",
+      "actual": "203492d1af95535289a4f5f1a30649c085ec4eadbea32f3ca25c6d93cce7b447"
+    },
+    {
+      "file": "equations/laue.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "90802e7c1e8e3ae395575435aee421fd3f067e184e239b60309b93643e40d946",
+      "actual": "90802e7c1e8e3ae395575435aee421fd3f067e184e239b60309b93643e40d946"
+    },
+    {
+      "file": "equations/metriccoeff.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "3be1d0a7382b4bc9cc0f4662805a4d62f37f2f7b6ab4062e12bd16853faeef51",
+      "actual": "3be1d0a7382b4bc9cc0f4662805a4d62f37f2f7b6ab4062e12bd16853faeef51"
+    },
+    {
+      "file": "equations/moments.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "8b47c1851793efa0300c73c019256e1e3fbea193992194203feef5c8ed168b08",
+      "actual": "8b47c1851793efa0300c73c019256e1e3fbea193992194203feef5c8ed168b08"
+    },
+    {
+      "file": "equations/nonlinear.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "ff969353e8b8a9cffaa766e28769008b59dd5305ce5554dd0f53e1ad7908d6d9",
+      "actual": "ff969353e8b8a9cffaa766e28769008b59dd5305ce5554dd0f53e1ad7908d6d9"
+    },
+    {
+      "file": "equations/optics.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "937b1bbf2aa453ddca5a5b23757cf0c651b6a19a1e5dbfe9eb431f94ee6fda6c",
+      "actual": "937b1bbf2aa453ddca5a5b23757cf0c651b6a19a1e5dbfe9eb431f94ee6fda6c"
+    },
+    {
+      "file": "equations/powers.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "bce0181b4ce8070c18f4687982ba8ecdf74c603104e816eb1675c43428341d85",
+      "actual": "bce0181b4ce8070c18f4687982ba8ecdf74c603104e816eb1675c43428341d85"
+    },
+    {
+      "file": "equations/quadsource.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "22e958b63dcd58511e11fade8a789c2368383f6d6eb6b08b50024fa0866dd3c6",
+      "actual": "22e958b63dcd58511e11fade8a789c2368383f6d6eb6b08b50024fa0866dd3c6"
+    },
+    {
+      "file": "equations/relative.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "f9e7ab2065d39d71b126671cbf73c81267f044082689a5dbc84181c1520f95a3",
+      "actual": "f9e7ab2065d39d71b126671cbf73c81267f044082689a5dbc84181c1520f95a3"
+    },
+    {
+      "file": "equations/s1coeff.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "05866341efc108ee969e843c826a6eb0014fa98ae4e6dc4a02fdfc65300bc0df",
+      "actual": "05866341efc108ee969e843c826a6eb0014fa98ae4e6dc4a02fdfc65300bc0df"
+    },
+    {
+      "file": "equations/s2ratio.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "09bc928e01e2a392b88f29b39a664bd7d8fbed1d4ca300f43e2c150362b60f1b",
+      "actual": "09bc928e01e2a392b88f29b39a664bd7d8fbed1d4ca300f43e2c150362b60f1b"
+    },
+    {
+      "file": "equations/scalarpair.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "a6dee18b42ddcf8cda2078678d9f5573dc1101284f608da531274c7b766944cc",
+      "actual": "a6dee18b42ddcf8cda2078678d9f5573dc1101284f608da531274c7b766944cc"
+    },
+    {
+      "file": "equations/scalarparent.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "f58dbd1ddc9308e561382ffaef7bfc48103d3a1e25d88a937eb037cd5e8db25a",
+      "actual": "f58dbd1ddc9308e561382ffaef7bfc48103d3a1e25d88a937eb037cd5e8db25a"
+    },
+    {
+      "file": "equations/slabEL.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "1cdfa1e7ee5669ff60776eb58d0d9e5c90f19d5fd4a7acef1a36a7384ce817dd",
+      "actual": "1cdfa1e7ee5669ff60776eb58d0d9e5c90f19d5fd4a7acef1a36a7384ce817dd"
+    },
+    {
+      "file": "equations/slabfunctional.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "0c6c41b93c87cee37cb7f23e52b87337aaa0a7b68619776ea4dcde5953f3d14c",
+      "actual": "0c6c41b93c87cee37cb7f23e52b87337aaa0a7b68619776ea4dcde5953f3d14c"
+    },
+    {
+      "file": "equations/slabmatch.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "8462caef6b80776904fefcf8515fd503239ed8034392e9c39bdf1b68d917728c",
+      "actual": "8462caef6b80776904fefcf8515fd503239ed8034392e9c39bdf1b68d917728c"
+    },
+    {
+      "file": "equations/sourceweight.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "110ecb331825113ce0ca73789f2d7054c54272013ae08a1227bf5ab8690a32bb",
+      "actual": "110ecb331825113ce0ca73789f2d7054c54272013ae08a1227bf5ab8690a32bb"
+    },
+    {
+      "file": "equations/t1.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "e61b86ea06e0ebd25d1ed827c0838f2fe97ef48da87ea0767887d267f7d93c64",
+      "actual": "e61b86ea06e0ebd25d1ed827c0838f2fe97ef48da87ea0767887d267f7d93c64"
+    },
+    {
+      "file": "equations/t1power.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "82255b4aaec6eb30f27d9e830a9638e8074c868093b6e44cd2a39c5f6d993e94",
+      "actual": "82255b4aaec6eb30f27d9e830a9638e8074c868093b6e44cd2a39c5f6d993e94"
+    },
+    {
+      "file": "equations/t3b.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "fc16a32860184b51b9c2035536b291f61d451b9eb0b6f3f040db63e454b43d5e",
+      "actual": "fc16a32860184b51b9c2035536b291f61d451b9eb0b6f3f040db63e454b43d5e"
+    },
+    {
+      "file": "equations/threshold.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "94d745963ac0a980df2c8f98bfd4587c5a10c8a7ae7c7116adf6dca278527257",
+      "actual": "94d745963ac0a980df2c8f98bfd4587c5a10c8a7ae7c7116adf6dca278527257"
+    },
+    {
+      "file": "equations/trilogyunits.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "4739a19a5057e0a5a5c0165c90268858c0b9d8f93625fc40a714ce3fca2212d3",
+      "actual": "4739a19a5057e0a5a5c0165c90268858c0b9d8f93625fc40a714ce3fca2212d3"
+    },
+    {
+      "file": "equations/ttkernels.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "d373a50402de2bf0dc9ce776720ae4a85d839268ca4ebc8d40285fe945c66386",
+      "actual": "d373a50402de2bf0dc9ce776720ae4a85d839268ca4ebc8d40285fe945c66386"
+    },
+    {
+      "file": "equations/ttpolar.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "c690a9d43cd58c3425cc70fb83042720b9c36af36674fc3e381db1f0c4629593",
+      "actual": "c690a9d43cd58c3425cc70fb83042720b9c36af36674fc3e381db1f0c4629593"
+    },
+    {
+      "file": "equations/wave.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "3305a102b4c06c7cd1c57977bfa7d6692df5d91d44e3784593e6a2d3fb6e1a8d",
+      "actual": "3305a102b4c06c7cd1c57977bfa7d6692df5d91d44e3784593e6a2d3fb6e1a8d"
+    },
+    {
+      "file": "equations/yukawa.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "c7ffa4e6b06e64b596aff19870f03e591fd6993679ca5ab457dc055af52253e3",
+      "actual": "c7ffa4e6b06e64b596aff19870f03e591fd6993679ca5ab457dc055af52253e3"
+    },
+    {
+      "file": "figures/FIGURE_MANIFEST.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "07cbf13399e3772c705f97b6731b8ab81ecaa8f5a68aa39e979c901bbfdb06fa",
+      "actual": "07cbf13399e3772c705f97b6731b8ab81ecaa8f5a68aa39e979c901bbfdb06fa"
+    },
+    {
+      "file": "figures/binary_harmonics.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "5aaeabf436e67cc7c9f45ec8392ffa4076ca4c5751291e0a8b384cc14d1753aa",
+      "actual": "5aaeabf436e67cc7c9f45ec8392ffa4076ca4c5751291e0a8b384cc14d1753aa"
+    },
+    {
+      "file": "figures/clocks_optics.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "ce2b8ab04dec0ffc20fe67c410278b2d9b9af08abd81cca63f54a43fcfb7e03b",
+      "actual": "ce2b8ab04dec0ffc20fe67c410278b2d9b9af08abd81cca63f54a43fcfb7e03b"
+    },
+    {
+      "file": "figures/orbits.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "22bfce466ea3aeac514fa1f3e59435e8a48b6538b400e249839193573f9743ba",
+      "actual": "22bfce466ea3aeac514fa1f3e59435e8a48b6538b400e249839193573f9743ba"
+    },
+    {
+      "file": "figures/quadrupole.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "167cea658e4f7f5822898f4c2cce0690f768b8bdcf460777e606111555dd7d54",
+      "actual": "167cea658e4f7f5822898f4c2cce0690f768b8bdcf460777e606111555dd7d54"
+    },
+    {
+      "file": "figures/scalar_bounds.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "a3677982c1a7ba3630007552108a6962ccb677526f81cabddc34703e48f3757f",
+      "actual": "a3677982c1a7ba3630007552108a6962ccb677526f81cabddc34703e48f3757f"
+    },
+    {
+      "file": "figures/trilogy_ledger.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "b8c2a42fa29a11ef17ff86a44f66ce8a8f65c1f279d1299a5b2949fb0fc55e9e",
+      "actual": "b8c2a42fa29a11ef17ff86a44f66ce8a8f65c1f279d1299a5b2949fb0fc55e9e"
+    },
+    {
+      "file": "paired suite",
+      "phase": "fresh cross-engine comparison",
+      "ok": true
+    },
+    {
+      "file": "paired suite",
+      "phase": "fresh expressions equal release expressions",
+      "ok": true
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,2035 @@
+{
+  "engine": "SymPy",
+  "version": "1.14.0",
+  "python": "3.12.3",
+  "source_sha256": "c62afc93b8f8a18d127b0ae54de4eb4afba734c9368114d5d4c8205761f3e579",
+  "input_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+  "rows": [
+    {
+      "id": "slab.variation",
+      "kind": "exact",
+      "expression": "-laph*th + vp + lam*rho/hh"
+    },
+    {
+      "id": "slab.flux",
+      "kind": "exact",
+      "expression": "4*Pi*amp"
+    },
+    {
+      "id": "slab.amplitude",
+      "kind": "exact",
+      "expression": "(1/4)*lam*ma/(Pi*hzero*th)"
+    },
+    {
+      "id": "slab.lambda",
+      "kind": "exact",
+      "expression": "8*Pi*gg*hzero^2*th/(al*cc^2)"
+    },
+    {
+      "id": "slab.pair",
+      "kind": "exact",
+      "expression": "-1/4*lam^2*ma*mb/(Pi*hzero^2*rr*th)"
+    },
+    {
+      "id": "slab.force",
+      "kind": "exact",
+      "expression": "(1/4)*lam^2*ma*mb/(Pi*hzero^2*rr^2*th)"
+    },
+    {
+      "id": "slab.fraction",
+      "kind": "exact",
+      "expression": "4*bt/al^2"
+    },
+    {
+      "id": "s1.parent",
+      "kind": "exact",
+      "expression": "(1/8)*ma*(-4*cc^2*(2*cc^2 + eps*(2*phi - vv)) + eps^2*(-4*curv*phi^2 + 4*phi*vv + vv^2))/cc^2"
+    },
+    {
+      "id": "s1.charge",
+      "kind": "exact",
+      "expression": "1 - 1/2*eps*vv/cc^2"
+    },
+    {
+      "id": "s1.free4",
+      "kind": "exact",
+      "expression": "(1/8)*ma*vv^2/cc^2"
+    },
+    {
+      "id": "s1.quadratic",
+      "kind": "exact",
+      "expression": "-1/2*curv*eps^2*ma/cc^2"
+    },
+    {
+      "id": "kernel.green_laplacian",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "kernel.bih_laplacian",
+      "kind": "exact",
+      "expression": "-(1/4)/(Pi*(xx^2 + yy^2 + zz^2)^(1/2))"
+    },
+    {
+      "id": "kernel.stationary_field",
+      "kind": "exact",
+      "expression": "-4*Pi*cs^2*gg*(ja0 + jb0)/(cs^2*kval^2 - eps*om^2*retard)"
+    },
+    {
+      "id": "kernel.exchange",
+      "kind": "exact",
+      "expression": "4*Pi*gg*(cs^2*kval^2 + eps*om^2*retard)/(cs^2*kval^4)"
+    },
+    {
+      "id": "kernel.inverse",
+      "kind": "exact",
+      "expression": "kval^(-2) + eps*om^2/(cs^2*kval^4)"
+    },
+    {
+      "id": "kernel.mixed_time",
+      "kind": "exact",
+      "expression": "(1/8)*(vax*vbx + vay*vby)/(Pi*rr)"
+    },
+    {
+      "id": "kernel.mixed_hessian_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "kernel.dynamic_k_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "kernel.dynamic_omega_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "s1.pair",
+      "kind": "exact",
+      "expression": "(1/2)*gg*ma*mb*(2*cc^2 + eps*(-vax^2 + vax*vbx - vay^2 + vay*vby - vaz^2 - vbx^2 - vby^2 - vbz^2))/(cc^2*rr)"
+    },
+    {
+      "id": "s2.pair",
+      "kind": "exact",
+      "expression": "(1/2)*gg*ma*mb*(2*cc^2*cs^2 + cc^2*eps*(vax*vbx + vay*vby) + cs^2*eps*kap*(vax^2 + vay^2 + vaz^2 + vbx^2 + vby^2 + vbz^2))/(cc^2*cs^2*rr)"
+    },
+    {
+      "id": "s1.s2_difference",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "s1.A",
+      "kind": "exact",
+      "expression": "(1/8)*(ma^3 + mb^3)/(ma + mb)^3"
+    },
+    {
+      "id": "s1.B",
+      "kind": "exact",
+      "expression": "(1/2)*(-ma^2 - ma*mb - mb^2)/(ma + mb)^2"
+    },
+    {
+      "id": "s1.C",
+      "kind": "exact",
+      "expression": "(1/2)*ma*mb/(ma + mb)^2"
+    },
+    {
+      "id": "s1.D",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "s1.curvature_D",
+      "kind": "exact",
+      "expression": "-1/2*curv"
+    },
+    {
+      "id": "s2.B",
+      "kind": "exact",
+      "expression": "(1/2)*(-cc^2*ma*mb + cs^2*kap*(ma^2 + mb^2))/(cs^2*(ma + mb)^2)"
+    },
+    {
+      "id": "s2.C",
+      "kind": "exact",
+      "expression": "(1/2)*cc^2*ma*mb/(cs^2*(ma + mb)^2)"
+    },
+    {
+      "id": "s2.boost",
+      "kind": "exact",
+      "expression": "(-1/2*cc^2*ma*vx*wx - 1/2*cc^2*ma*vy*wy + (1/2)*cc^2*ma*wx^2 + (1/2)*cc^2*ma*wy^2 + (1/2)*cc^2*mb*vx*wx + (1/2)*cc^2*mb*vy*wy + (1/2)*cc^2*mb*wx^2 + (1/2)*cc^2*mb*wy^2 - cs^2*kap*ma*vx*wx - cs^2*kap*ma*vy*wy - cs^2*kap*ma*vz*wz + cs^2*kap*ma*wx^2 + cs^2*kap*ma*wy^2 + cs^2*kap*ma*wz^2 + cs^2*kap*mb*vx*wx + cs^2*kap*mb*vy*wy + cs^2*kap*mb*vz*wz + cs^2*kap*mb*wx^2 + cs^2*kap*mb*wy^2 + cs^2*kap*mb*wz^2 - 1/2*cs^2*ma*vx*wx - 1/2*cs^2*ma*vy*wy - cs^2*ma*vz*wz + (1/2)*cs^2*ma*wx^2 + (1/2)*cs^2*ma*wy^2 + cs^2*ma*wz^2 + (1/2)*cs^2*mb*vx*wx + (1/2)*cs^2*mb*vy*wy + cs^2*mb*vz*wz + (1/2)*cs^2*mb*wx^2 + (1/2)*cs^2*mb*wy^2 + cs^2*mb*wz^2)/(cs^2*(ma + mb))"
+    },
+    {
+      "id": "s2.boost_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "delaunay.average1",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "delaunay.average2",
+      "kind": "exact",
+      "expression": "jj^(-1)"
+    },
+    {
+      "id": "delaunay.average3",
+      "kind": "exact",
+      "expression": "jj^(-3)"
+    },
+    {
+      "id": "delaunay.H",
+      "kind": "exact",
+      "expression": "gm^4*ma^5*mb^5*(AA*(3*jd - 4*ld) + BB*(jd - 2*ld) + CC*(jd - ld) - DD*ld)/(cc^2*jd*ld^4*(ma + mb)^5)"
+    },
+    {
+      "id": "delaunay.ratio",
+      "kind": "exact",
+      "expression": "(4/3)*AA + (2/3)*BB + (1/3)*CC + (1/3)*DD"
+    },
+    {
+      "id": "s1.ratio",
+      "kind": "exact",
+      "expression": "-1/6"
+    },
+    {
+      "id": "s2.ratio",
+      "kind": "exact",
+      "expression": "(1/6)*(cs^2*(ma^3 + mb^3) + (ma + mb)*(-cc^2*ma*mb + 2*cs^2*kap*(ma^2 + mb^2)))/(cs^2*(ma + mb)^3)"
+    },
+    {
+      "id": "kernel.control_inverse",
+      "kind": "exact",
+      "expression": "kval^(-2) - 3*eps*om^2/(cs^2*kval^4)"
+    },
+    {
+      "id": "kernel.control_s1_pair_delta",
+      "kind": "exact",
+      "expression": "-2*eps*gg*ma*mb*(vax*vbx + vay*vby)/(cc^2*rr)"
+    },
+    {
+      "id": "kernel.control_s1_C_delta",
+      "kind": "exact",
+      "expression": "-2*ma*mb/(ma + mb)^2"
+    },
+    {
+      "id": "kernel.control_s1_ratio_delta",
+      "kind": "exact",
+      "expression": "(2/3)*ma*mb/(ma + mb)^2"
+    },
+    {
+      "id": "kernel.control_s2_pair_delta",
+      "kind": "exact",
+      "expression": "-2*eps*gg*ma*mb*(vax*vbx + vay*vby)/(cs^2*rr)"
+    },
+    {
+      "id": "kernel.control_s2_C_delta",
+      "kind": "exact",
+      "expression": "-2*cc^2*ma*mb/(cs^2*(ma + mb)^2)"
+    },
+    {
+      "id": "kernel.control_s2_ratio_delta",
+      "kind": "exact",
+      "expression": "(2/3)*cc^2*ma*mb/(cs^2*(ma + mb)^2)"
+    },
+    {
+      "id": "kernel.control_boost_delta",
+      "kind": "exact",
+      "expression": "2*(cc^2*ma*vx*wx + cc^2*ma*vy*wy - cc^2*ma*wx^2 - cc^2*ma*wy^2 - cc^2*mb*vx*wx - cc^2*mb*vy*wy - cc^2*mb*wx^2 - cc^2*mb*wy^2 - cs^2*ma*vx*wx - cs^2*ma*vy*wy + cs^2*ma*wx^2 + cs^2*ma*wy^2 + cs^2*mb*vx*wx + cs^2*mb*vy*wy + cs^2*mb*wx^2 + cs^2*mb*wy^2)/(cs^2*(ma + mb))"
+    },
+    {
+      "id": "s2.nu_form_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "s2.testmass_fit",
+      "kind": "exact",
+      "expression": "5/2"
+    },
+    {
+      "id": "s2.nu_independent_chi",
+      "kind": "exact",
+      "expression": "-13"
+    },
+    {
+      "id": "s2.fitted_boost_coefficient",
+      "kind": "exact",
+      "expression": "7/2"
+    },
+    {
+      "id": "s1.form_control_charge",
+      "kind": "exact",
+      "expression": "(cc^2 - 1/2*eps*vv*(deform + 1))/cc^2"
+    },
+    {
+      "id": "s1.form_control_pair_delta",
+      "kind": "exact",
+      "expression": "(1/2)*deform*eps*gg*ma*mb*(-vax^2 - vay^2 - vaz^2 - vbx^2 - vby^2 - vbz^2)/(cc^2*rr)"
+    },
+    {
+      "id": "s1.form_control_ratio_delta",
+      "kind": "exact",
+      "expression": "(1/3)*deform*(-ma^2 - mb^2)/(ma + mb)^2"
+    },
+    {
+      "id": "s1.curvature_control_ratio_delta",
+      "kind": "exact",
+      "expression": "-1/6*curv"
+    },
+    {
+      "id": "ppn.ratio",
+      "kind": "exact",
+      "expression": "-1/3*beta + (2/3)*gamma + 2/3"
+    },
+    {
+      "id": "ppn.eh",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "ppn.linear",
+      "kind": "exact",
+      "expression": "4/3"
+    },
+    {
+      "id": "t3b.beta0",
+      "kind": "exact",
+      "expression": "-alpha0^2"
+    },
+    {
+      "id": "t3b.gamma",
+      "kind": "exact",
+      "expression": "1 - 2*fsc"
+    },
+    {
+      "id": "t3b.beta",
+      "kind": "exact",
+      "expression": "1 - 1/2*fsc^2"
+    },
+    {
+      "id": "t3b.ratio",
+      "kind": "exact",
+      "expression": "(1/6)*fsc^2 - 4/3*fsc + 1"
+    },
+    {
+      "id": "clock.ne",
+      "kind": "exact",
+      "expression": "-al"
+    },
+    {
+      "id": "clock.nlen",
+      "kind": "exact",
+      "expression": "(1/2)*al"
+    },
+    {
+      "id": "clock.nm",
+      "kind": "exact",
+      "expression": "-al"
+    },
+    {
+      "id": "clock.nmass",
+      "kind": "exact",
+      "expression": "-3/2*al"
+    },
+    {
+      "id": "clock.nrad",
+      "kind": "exact",
+      "expression": "(1/2)*al"
+    },
+    {
+      "id": "clock.bohr",
+      "kind": "exact",
+      "expression": "(1/2)*al"
+    },
+    {
+      "id": "clock.rest",
+      "kind": "exact",
+      "expression": "(1/2)*al"
+    },
+    {
+      "id": "clock.fine",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "clock.unmatched0",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "clock.unmatched1",
+      "kind": "exact",
+      "expression": "2"
+    },
+    {
+      "id": "clock.unmatched2",
+      "kind": "exact",
+      "expression": "2"
+    },
+    {
+      "id": "clock.coscaled0",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "clock.coscaled1",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "clock.coscaled2",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "clock.unmatched_fine",
+      "kind": "exact",
+      "expression": "-2"
+    },
+    {
+      "id": "clock.coordinate_mass",
+      "kind": "exact",
+      "expression": "3*uu + 1"
+    },
+    {
+      "id": "clock.metric_index",
+      "kind": "exact",
+      "expression": "2*uu + 1"
+    },
+    {
+      "id": "optics.index",
+      "kind": "exact",
+      "expression": "al*b1*uu + (1/2)*al*uu^2*(-al*b1^2 + 2*b1^2 - 2*b2) + 1"
+    },
+    {
+      "id": "optics.beta1",
+      "kind": "exact",
+      "expression": "2/al"
+    },
+    {
+      "id": "optics.beta2",
+      "kind": "exact",
+      "expression": "(1/4)*(16 - 15*al)/al^2"
+    },
+    {
+      "id": "optics.linear_coefficient",
+      "kind": "exact",
+      "expression": "-2 + 4/al"
+    },
+    {
+      "id": "optics.p",
+      "kind": "exact",
+      "expression": "-b1^2/(b1^2 - 2*b2)"
+    },
+    {
+      "id": "optics.cglobal",
+      "kind": "exact",
+      "expression": "-b1 + 2*b2/b1"
+    },
+    {
+      "id": "optics.superposition_cross",
+      "kind": "exact",
+      "expression": "2*b2*ua*ub"
+    },
+    {
+      "id": "t1.divergence0",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "t1.moving_dust0",
+      "kind": "exact",
+      "expression": "(1/2)*2^(1/2)*rho*(dustx^2 - dusty^2)"
+    },
+    {
+      "id": "t1.dust0",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "t1.divergence1",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "t1.moving_dust1",
+      "kind": "exact",
+      "expression": "2^(1/2)*dustx*dusty*rho"
+    },
+    {
+      "id": "t1.dust1",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "t1.divergence2",
+      "kind": "exact",
+      "expression": "1/2"
+    },
+    {
+      "id": "t1.moving_dust2",
+      "kind": "exact",
+      "expression": "2^(1/2)*dustx*dustz*rho"
+    },
+    {
+      "id": "t1.dust2",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "t1.divergence3",
+      "kind": "exact",
+      "expression": "1/2"
+    },
+    {
+      "id": "t1.moving_dust3",
+      "kind": "exact",
+      "expression": "2^(1/2)*dusty*dustz*rho"
+    },
+    {
+      "id": "t1.dust3",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "t1.divergence4",
+      "kind": "exact",
+      "expression": "2/3"
+    },
+    {
+      "id": "t1.moving_dust4",
+      "kind": "exact",
+      "expression": "(1/6)*6^(1/2)*rho*(-dustx^2 - dusty^2 + 2*dustz^2)"
+    },
+    {
+      "id": "t1.dust4",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "t1.angular0",
+      "kind": "exact",
+      "expression": "(32/5)*Pi"
+    },
+    {
+      "id": "t1.angular1",
+      "kind": "exact",
+      "expression": "(32/5)*Pi"
+    },
+    {
+      "id": "t1.angular2",
+      "kind": "exact",
+      "expression": "(16/5)*Pi"
+    },
+    {
+      "id": "fp.hessian.0.0",
+      "kind": "exact",
+      "expression": "-1/2*a1*(k^2 - w^2) - a2*w^2 + a3*w^2 + (1/2)*a4*(k^2 - w^2) - 1/2*mh1 + (1/2)*mh2"
+    },
+    {
+      "id": "fp.hessian.0.1",
+      "kind": "exact",
+      "expression": "k*w*(a2 - a3)"
+    },
+    {
+      "id": "fp.hessian.0.2",
+      "kind": "exact",
+      "expression": "(1/2)*a3*k^2 - 1/2*a3*w^2 - 1/2*a4*(k^2 - w^2) - 1/2*mh2"
+    },
+    {
+      "id": "fp.hessian.0.3",
+      "kind": "exact",
+      "expression": "-a3*w^2 - a4*(k^2 - w^2) - mh2"
+    },
+    {
+      "id": "fp.hessian.0.4",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.0.5",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.0.6",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.0.7",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.0.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.0.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.1.1",
+      "kind": "exact",
+      "expression": "a1*k^2 - a1*w^2 - a2*k^2 + a2*w^2 + mh1"
+    },
+    {
+      "id": "fp.hessian.1.2",
+      "kind": "exact",
+      "expression": "k*w*(-a2 + a3)"
+    },
+    {
+      "id": "fp.hessian.1.3",
+      "kind": "exact",
+      "expression": "2*a3*k*w"
+    },
+    {
+      "id": "fp.hessian.1.4",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.1.5",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.1.6",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.1.7",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.1.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.1.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.2.2",
+      "kind": "exact",
+      "expression": "-1/2*a1*(k^2 - w^2) + a2*k^2 - a3*k^2 + (1/2)*a4*(k^2 - w^2) - 1/2*mh1 + (1/2)*mh2"
+    },
+    {
+      "id": "fp.hessian.2.3",
+      "kind": "exact",
+      "expression": "-a3*k^2 + a4*(k^2 - w^2) + mh2"
+    },
+    {
+      "id": "fp.hessian.2.4",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.2.5",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.2.6",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.2.7",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.2.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.2.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.3.3",
+      "kind": "exact",
+      "expression": "-a1*(k^2 - w^2) + 2*a4*(k^2 - w^2) - mh1 + 2*mh2"
+    },
+    {
+      "id": "fp.hessian.3.4",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.3.5",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.3.6",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.3.7",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.3.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.3.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.4.4",
+      "kind": "exact",
+      "expression": "a1*k^2 - a1*w^2 + a2*w^2 + mh1"
+    },
+    {
+      "id": "fp.hessian.4.5",
+      "kind": "exact",
+      "expression": "-a2*k*w"
+    },
+    {
+      "id": "fp.hessian.4.6",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.4.7",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.4.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.4.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.5.5",
+      "kind": "exact",
+      "expression": "-a1*k^2 + a1*w^2 + a2*k^2 - mh1"
+    },
+    {
+      "id": "fp.hessian.5.6",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.5.7",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.5.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.5.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.6.6",
+      "kind": "exact",
+      "expression": "a1*k^2 - a1*w^2 + a2*w^2 + mh1"
+    },
+    {
+      "id": "fp.hessian.6.7",
+      "kind": "exact",
+      "expression": "-a2*k*w"
+    },
+    {
+      "id": "fp.hessian.6.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.6.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.7.7",
+      "kind": "exact",
+      "expression": "-a1*k^2 + a1*w^2 + a2*k^2 - mh1"
+    },
+    {
+      "id": "fp.hessian.7.8",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.7.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.8.8",
+      "kind": "exact",
+      "expression": "-1/2*a1*k^2 + (1/2)*a1*w^2 - 1/2*mh1"
+    },
+    {
+      "id": "fp.hessian.8.9",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.hessian.9.9",
+      "kind": "exact",
+      "expression": "-1/2*a1*k^2 + (1/2)*a1*w^2 - 1/2*mh1"
+    },
+    {
+      "id": "fp.determinant",
+      "kind": "exact",
+      "expression": "(1/16)*mh1^3*(k^2 + mh1 - w^2)^5*(2*k^2*mh1 - 2*k^2*mh2 - mh1^2 + 4*mh1*mh2 - 2*mh1*w^2 + 2*mh2*w^2)"
+    },
+    {
+      "id": "fp.trace_propagator",
+      "kind": "exact",
+      "expression": "4*(-k^2 + 2*mh1 + w^2)/(2*k^2*mh1 - 2*k^2*mh2 - mh1^2 + 4*mh1*mh2 - 2*mh1*w^2 + 2*mh2*w^2)"
+    },
+    {
+      "id": "fp.det_low",
+      "kind": "exact",
+      "expression": "(1/80)*(ww - 14)*(ww - 2)^5"
+    },
+    {
+      "id": "fp.trace_low",
+      "kind": "exact",
+      "expression": "20*(-ww - 1)/(ww - 14)"
+    },
+    {
+      "id": "fp.pole_low0",
+      "kind": "exact",
+      "expression": "2"
+    },
+    {
+      "id": "fp.multiplicity_low0",
+      "kind": "exact",
+      "expression": "5"
+    },
+    {
+      "id": "fp.residue_low0",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.pole_low1",
+      "kind": "exact",
+      "expression": "14"
+    },
+    {
+      "id": "fp.multiplicity_low1",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "fp.residue_low1",
+      "kind": "exact",
+      "expression": "-300"
+    },
+    {
+      "id": "fp.det_tuned",
+      "kind": "exact",
+      "expression": "-3/16*(ww - 2)^5"
+    },
+    {
+      "id": "fp.trace_tuned",
+      "kind": "exact",
+      "expression": "(4/3)*ww + 4/3"
+    },
+    {
+      "id": "fp.pole_tuned0",
+      "kind": "exact",
+      "expression": "2"
+    },
+    {
+      "id": "fp.multiplicity_tuned0",
+      "kind": "exact",
+      "expression": "5"
+    },
+    {
+      "id": "fp.residue_tuned0",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.det_high",
+      "kind": "exact",
+      "expression": "(1/80)*(-ww - 16)*(ww - 2)^5"
+    },
+    {
+      "id": "fp.trace_high",
+      "kind": "exact",
+      "expression": "20*(ww + 1)/(ww + 16)"
+    },
+    {
+      "id": "fp.pole_high0",
+      "kind": "exact",
+      "expression": "-16"
+    },
+    {
+      "id": "fp.multiplicity_high0",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "fp.residue_high0",
+      "kind": "exact",
+      "expression": "-300"
+    },
+    {
+      "id": "fp.pole_high1",
+      "kind": "exact",
+      "expression": "2"
+    },
+    {
+      "id": "fp.multiplicity_high1",
+      "kind": "exact",
+      "expression": "5"
+    },
+    {
+      "id": "fp.residue_high1",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "fp.massless_trace",
+      "kind": "exact",
+      "expression": "2/(ep*(k - w)*(k + w))"
+    },
+    {
+      "id": "fp.massless_residue",
+      "kind": "exact",
+      "expression": "-2/ep"
+    },
+    {
+      "id": "fp.vector_kinetic0",
+      "kind": "exact",
+      "expression": "-1"
+    },
+    {
+      "id": "fp.vector_kinetic1",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "fp.exchange_massless",
+      "kind": "exact",
+      "expression": "-1/2"
+    },
+    {
+      "id": "fp.exchange_massive",
+      "kind": "exact",
+      "expression": "-1/3"
+    },
+    {
+      "id": "fp.light_ratio",
+      "kind": "exact",
+      "expression": "3/4"
+    },
+    {
+      "id": "fp.gamma",
+      "kind": "exact",
+      "expression": "1/2"
+    },
+    {
+      "id": "aether.s2",
+      "kind": "exact",
+      "expression": "-1/(c1 + c3 - 1)"
+    },
+    {
+      "id": "aether.alpha1",
+      "kind": "exact",
+      "expression": "8*(c1*c4 + c3^2)/(c1^2 - 2*c1 - c3^2)"
+    },
+    {
+      "id": "aether.alpha2",
+      "kind": "exact",
+      "expression": "(-4*(c1*c4 + c3^2)*(c1 + c2 + c3)*(c1 + c4 - 2) + (c1 + 2*c3 - c4)*(-c1^2 + 2*c1 + c3^2)*(2*c1 + 3*c2 + c3 + c4))/((c1 + c2 + c3)*(c1 + c4 - 2)*(-c1^2 + 2*c1 + c3^2))"
+    },
+    {
+      "id": "aether.zero4",
+      "kind": "exact",
+      "expression": "-c3^2/c1"
+    },
+    {
+      "id": "aether.zero2",
+      "kind": "exact",
+      "expression": "(1/3)*(-c1*(2*c1 + c3) + c3^2)/c1"
+    },
+    {
+      "id": "aether.zero_alpha1",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "aether.zero_alpha2",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "aether.speed_inverse",
+      "kind": "exact",
+      "expression": "1 - 1/(ds + 1)^2"
+    },
+    {
+      "id": "kepler.0.1.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.099500832639235995397922769327884"
+    },
+    {
+      "id": "kepler.0.1.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.099500832639235995397922769327884"
+    },
+    {
+      "id": "kepler.0.1.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.0.residual.re",
+      "kind": "numeric",
+      "expression": "6.2747452341920146878052235952731e-43"
+    },
+    {
+      "id": "kepler.0.1.0.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.19900166527847199079584553865577"
+    },
+    {
+      "id": "kepler.0.1.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.19900166527847199079584553865577"
+    },
+    {
+      "id": "kepler.0.1.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.1.residual.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.1.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.49252080904339641382789377344385"
+    },
+    {
+      "id": "kepler.0.1.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.0.1.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.49252080904339641382789377344385"
+    },
+    {
+      "id": "kepler.0.1.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.2.residual.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.2.residual.im",
+      "kind": "numeric",
+      "expression": "1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.0.1.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "-8.711858490014710441400132405483e-49"
+    },
+    {
+      "id": "kepler.0.1.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.48745253789638846063962825665093"
+    },
+    {
+      "id": "kepler.0.1.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.1.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.48745253789638846063962825665093"
+    },
+    {
+      "id": "kepler.0.1.3.residual.re",
+      "kind": "numeric",
+      "expression": "-8.711858490014710441400132405483e-49"
+    },
+    {
+      "id": "kepler.0.1.3.residual.im",
+      "kind": "numeric",
+      "expression": "5.7397185098744507225035963731555e-42"
+    },
+    {
+      "id": "kepler.0.2.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.019734663117030270190421991941716"
+    },
+    {
+      "id": "kepler.0.2.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "3.4847433960058841765600529621932e-48"
+    },
+    {
+      "id": "kepler.0.2.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.019734663117030270190421991941716"
+    },
+    {
+      "id": "kepler.0.2.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.2.0.residual.re",
+      "kind": "numeric",
+      "expression": "-1.301560607987974811742418798817e-43"
+    },
+    {
+      "id": "kepler.0.2.0.residual.im",
+      "kind": "numeric",
+      "expression": "3.4847433960058841765600529621932e-48"
+    },
+    {
+      "id": "kepler.0.2.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.039469326234060540380843983883432"
+    },
+    {
+      "id": "kepler.0.2.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "3.4847433960058841765600529621932e-48"
+    },
+    {
+      "id": "kepler.0.2.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.039469326234060540380843983883432"
+    },
+    {
+      "id": "kepler.0.2.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.2.1.residual.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.2.1.residual.im",
+      "kind": "numeric",
+      "expression": "3.4847433960058841765600529621932e-48"
+    },
+    {
+      "id": "kepler.0.2.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.048676631185083696577403750000625"
+    },
+    {
+      "id": "kepler.0.2.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.2.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.048676631185083696577403750000625"
+    },
+    {
+      "id": "kepler.0.2.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.2.2.residual.re",
+      "kind": "numeric",
+      "expression": "-7.1746481373430634031294954664444e-43"
+    },
+    {
+      "id": "kepler.0.2.2.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.2.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "3.4847433960058841765600529621932e-48"
+    },
+    {
+      "id": "kepler.0.2.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.048339854882447148263486909081276"
+    },
+    {
+      "id": "kepler.0.2.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.2.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.048339854882447148263486909081276"
+    },
+    {
+      "id": "kepler.0.2.3.residual.re",
+      "kind": "numeric",
+      "expression": "3.4847433960058841765600529621932e-48"
+    },
+    {
+      "id": "kepler.0.2.3.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.3.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.0043996567083621926833681529795467"
+    },
+    {
+      "id": "kepler.0.3.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "-1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.0.3.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0043996567083621926833681529795467"
+    },
+    {
+      "id": "kepler.0.3.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.3.0.residual.re",
+      "kind": "numeric",
+      "expression": "-2.2810854380862449317027222703471e-43"
+    },
+    {
+      "id": "kepler.0.3.0.residual.im",
+      "kind": "numeric",
+      "expression": "-1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.0.3.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.0087993134167243853667363059590935"
+    },
+    {
+      "id": "kepler.0.3.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.3.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0087993134167243853667363059590935"
+    },
+    {
+      "id": "kepler.0.3.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.3.1.residual.re",
+      "kind": "numeric",
+      "expression": "-3.5873240686715317015647477332222e-43"
+    },
+    {
+      "id": "kepler.0.3.1.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.3.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.0072222710580102421491771453747835"
+    },
+    {
+      "id": "kepler.0.3.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "2.1779646225036776103500331013708e-48"
+    },
+    {
+      "id": "kepler.0.3.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0072222710580102421491771453747835"
+    },
+    {
+      "id": "kepler.0.3.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.3.2.residual.re",
+      "kind": "numeric",
+      "expression": "-8.9683101716788292539118693330555e-44"
+    },
+    {
+      "id": "kepler.0.3.2.residual.im",
+      "kind": "numeric",
+      "expression": "2.1779646225036776103500331013708e-48"
+    },
+    {
+      "id": "kepler.0.3.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "5.662708018509561786910086063564e-48"
+    },
+    {
+      "id": "kepler.0.3.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.0071846093192669275814091797976594"
+    },
+    {
+      "id": "kepler.0.3.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.3.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.0071846093192669275814091797976594"
+    },
+    {
+      "id": "kepler.0.3.3.residual.re",
+      "kind": "numeric",
+      "expression": "5.662708018509561786910086063564e-48"
+    },
+    {
+      "id": "kepler.0.3.3.residual.im",
+      "kind": "numeric",
+      "expression": "8.9683101716788292539118693330555e-44"
+    },
+    {
+      "id": "kepler.0.6.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.000061541420596483405207710930956768"
+    },
+    {
+      "id": "kepler.0.6.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "-3.0927097639552222066970470039465e-47"
+    },
+    {
+      "id": "kepler.0.6.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.000061541420596483405207710930956768"
+    },
+    {
+      "id": "kepler.0.6.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.6.0.residual.re",
+      "kind": "numeric",
+      "expression": "-1.4211702561266983008672271913882e-43"
+    },
+    {
+      "id": "kepler.0.6.0.residual.im",
+      "kind": "numeric",
+      "expression": "-3.0927097639552222066970470039465e-47"
+    },
+    {
+      "id": "kepler.0.6.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.00012308284119296681041542186191354"
+    },
+    {
+      "id": "kepler.0.6.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "-3.1798283488553693111110483280013e-47"
+    },
+    {
+      "id": "kepler.0.6.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.00012308284119296681041542186191354"
+    },
+    {
+      "id": "kepler.0.6.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.6.1.residual.re",
+      "kind": "numeric",
+      "expression": "-1.6815581571897804851084754999479e-43"
+    },
+    {
+      "id": "kepler.0.6.1.residual.im",
+      "kind": "numeric",
+      "expression": "-3.1798283488553693111110483280013e-47"
+    },
+    {
+      "id": "kepler.0.6.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.000050399636794425230449980232883032"
+    },
+    {
+      "id": "kepler.0.6.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "6.0983009430102973089800926838381e-48"
+    },
+    {
+      "id": "kepler.0.6.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.000050399636794425230449980232883032"
+    },
+    {
+      "id": "kepler.0.6.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.6.2.residual.re",
+      "kind": "numeric",
+      "expression": "-8.197596016300179864903818062246e-44"
+    },
+    {
+      "id": "kepler.0.6.2.residual.im",
+      "kind": "numeric",
+      "expression": "6.0983009430102973089800926838381e-48"
+    },
+    {
+      "id": "kepler.0.6.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "-4.5737257072577229817350695128786e-48"
+    },
+    {
+      "id": "kepler.0.6.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.000050248359502463838357543448559159"
+    },
+    {
+      "id": "kepler.0.6.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.0.6.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.000050248359502463838357543448559159"
+    },
+    {
+      "id": "kepler.0.6.3.residual.re",
+      "kind": "numeric",
+      "expression": "-4.5737257072577229817350695128786e-48"
+    },
+    {
+      "id": "kepler.0.6.3.residual.im",
+      "kind": "numeric",
+      "expression": "2.1019476964872256063855943749349e-45"
+    },
+    {
+      "id": "kepler.1.1.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.294108127239025847110183816389"
+    },
+    {
+      "id": "kepler.1.1.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.294108127239025847110183816389"
+    },
+    {
+      "id": "kepler.1.1.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.0.residual.re",
+      "kind": "numeric",
+      "expression": "-3.0473116307920000934889522352659e-42"
+    },
+    {
+      "id": "kepler.1.1.0.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.588216254478051694220367632778"
+    },
+    {
+      "id": "kepler.1.1.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.588216254478051694220367632778"
+    },
+    {
+      "id": "kepler.1.1.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.1.residual.re",
+      "kind": "numeric",
+      "expression": "-1.1479437019748901445007192746311e-41"
+    },
+    {
+      "id": "kepler.1.1.1.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.43045775716119544856608963850212"
+    },
+    {
+      "id": "kepler.1.1.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.43045775716119544856608963850212"
+    },
+    {
+      "id": "kepler.1.1.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.2.residual.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.2.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "-8.711858490014710441400132405483e-49"
+    },
+    {
+      "id": "kepler.1.1.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.37499427590109226572113559892633"
+    },
+    {
+      "id": "kepler.1.1.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.1.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.37499427590109226572113559892633"
+    },
+    {
+      "id": "kepler.1.1.3.residual.re",
+      "kind": "numeric",
+      "expression": "-8.711858490014710441400132405483e-49"
+    },
+    {
+      "id": "kepler.1.1.3.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.16737402709188346476963344633148"
+    },
+    {
+      "id": "kepler.1.2.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.1.2.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.16737402709188346476963344633148"
+    },
+    {
+      "id": "kepler.1.2.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.0.residual.re",
+      "kind": "numeric",
+      "expression": "4.9797427830205764949189315135262e-43"
+    },
+    {
+      "id": "kepler.1.2.0.residual.im",
+      "kind": "numeric",
+      "expression": "1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.1.2.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.33474805418376692953926689266297"
+    },
+    {
+      "id": "kepler.1.2.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.33474805418376692953926689266297"
+    },
+    {
+      "id": "kepler.1.2.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.1.residual.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.1.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.11781492786490359353150641269854"
+    },
+    {
+      "id": "kepler.1.2.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.11781492786490359353150641269854"
+    },
+    {
+      "id": "kepler.1.2.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.2.residual.re",
+      "kind": "numeric",
+      "expression": "1.4349296274686126806258990932889e-42"
+    },
+    {
+      "id": "kepler.1.2.2.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.10670276724954492823183058450435"
+    },
+    {
+      "id": "kepler.1.2.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.10670276724954492823183058450435"
+    },
+    {
+      "id": "kepler.1.2.3.residual.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.2.3.residual.im",
+      "kind": "numeric",
+      "expression": "1.4349296274686126806258990932889e-42"
+    },
+    {
+      "id": "kepler.1.3.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.10620050286893203436015710524113"
+    },
+    {
+      "id": "kepler.1.3.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "-1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.1.3.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.10620050286893203436015710524113"
+    },
+    {
+      "id": "kepler.1.3.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.0.residual.re",
+      "kind": "numeric",
+      "expression": "2.3928820256306441002043455800618e-42"
+    },
+    {
+      "id": "kepler.1.3.0.residual.im",
+      "kind": "numeric",
+      "expression": "-1.7423716980029420882800264810966e-48"
+    },
+    {
+      "id": "kepler.1.3.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.21240100573786406872031421048226"
+    },
+    {
+      "id": "kepler.1.3.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.21240100573786406872031421048226"
+    },
+    {
+      "id": "kepler.1.3.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.1.residual.re",
+      "kind": "numeric",
+      "expression": "5.7397185098744507225035963731555e-42"
+    },
+    {
+      "id": "kepler.1.3.1.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.048791521707965059488753515585814"
+    },
+    {
+      "id": "kepler.1.3.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.048791521707965059488753515585814"
+    },
+    {
+      "id": "kepler.1.3.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.2.residual.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.2.residual.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "5.2271150940088262648400794432898e-48"
+    },
+    {
+      "id": "kepler.1.3.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.045135985697420094697139728874882"
+    },
+    {
+      "id": "kepler.1.3.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.3.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.045135985697420094697139728874882"
+    },
+    {
+      "id": "kepler.1.3.3.residual.re",
+      "kind": "numeric",
+      "expression": "5.2271150940088262648400794432898e-48"
+    },
+    {
+      "id": "kepler.1.3.3.residual.im",
+      "kind": "numeric",
+      "expression": "-7.1746481373430634031294954664444e-43"
+    },
+    {
+      "id": "kepler.1.6.0.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.033727069337241582732840217865208"
+    },
+    {
+      "id": "kepler.1.6.0.quadrature.im",
+      "kind": "numeric",
+      "expression": "8.711858490014710441400132405483e-49"
+    },
+    {
+      "id": "kepler.1.6.0.bessel.re",
+      "kind": "numeric",
+      "expression": "0.033727069337241582732840217865208"
+    },
+    {
+      "id": "kepler.1.6.0.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.6.0.residual.re",
+      "kind": "numeric",
+      "expression": "9.0082946820004066305779259417123e-43"
+    },
+    {
+      "id": "kepler.1.6.0.residual.im",
+      "kind": "numeric",
+      "expression": "8.711858490014710441400132405483e-49"
+    },
+    {
+      "id": "kepler.1.6.1.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.067454138674483165465680435730416"
+    },
+    {
+      "id": "kepler.1.6.1.quadrature.im",
+      "kind": "numeric",
+      "expression": "-5.2271150940088262648400794432898e-48"
+    },
+    {
+      "id": "kepler.1.6.1.bessel.re",
+      "kind": "numeric",
+      "expression": "0.067454138674483165465680435730416"
+    },
+    {
+      "id": "kepler.1.6.1.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.6.1.residual.re",
+      "kind": "numeric",
+      "expression": "1.4349296274686126806258990932889e-42"
+    },
+    {
+      "id": "kepler.1.6.1.residual.im",
+      "kind": "numeric",
+      "expression": "-5.2271150940088262648400794432898e-48"
+    },
+    {
+      "id": "kepler.1.6.2.quadrature.re",
+      "kind": "numeric",
+      "expression": "0.0075194733621506566817049474152261"
+    },
+    {
+      "id": "kepler.1.6.2.quadrature.im",
+      "kind": "numeric",
+      "expression": "-1.1325416037019123573820172127128e-47"
+    },
+    {
+      "id": "kepler.1.6.2.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0075194733621506566817049474152261"
+    },
+    {
+      "id": "kepler.1.6.2.bessel.im",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.6.2.residual.re",
+      "kind": "numeric",
+      "expression": "2.6904930515036487761735607999166e-43"
+    },
+    {
+      "id": "kepler.1.6.2.residual.im",
+      "kind": "numeric",
+      "expression": "-1.1325416037019123573820172127128e-47"
+    },
+    {
+      "id": "kepler.1.6.3.quadrature.re",
+      "kind": "numeric",
+      "expression": "8.9296549522650782024351357156201e-48"
+    },
+    {
+      "id": "kepler.1.6.3.quadrature.im",
+      "kind": "numeric",
+      "expression": "-0.0071671248162562509188343327182779"
+    },
+    {
+      "id": "kepler.1.6.3.bessel.re",
+      "kind": "numeric",
+      "expression": "0.0"
+    },
+    {
+      "id": "kepler.1.6.3.bessel.im",
+      "kind": "numeric",
+      "expression": "-0.0071671248162562509188343327182779"
+    },
+    {
+      "id": "kepler.1.6.3.residual.re",
+      "kind": "numeric",
+      "expression": "8.9296549522650782024351357156201e-48"
+    },
+    {
+      "id": "kepler.1.6.3.residual.im",
+      "kind": "numeric",
+      "expression": "-8.9683101716788292539118693330555e-44"
+    },
+    {
+      "id": "kepler.quad_norm",
+      "kind": "exact",
+      "expression": "(8/3)*(-ct^2*ee^2 - 11*ee^2 + 12)/(ct*ee - 1)^6"
+    },
+    {
+      "id": "kepler.pm0",
+      "kind": "numeric",
+      "expression": "1.0"
+    },
+    {
+      "id": "kepler.scalar_quad0",
+      "kind": "numeric",
+      "expression": "0.16666666666666666666666666666667"
+    },
+    {
+      "id": "kepler.pm1",
+      "kind": "numeric",
+      "expression": "1.0"
+    },
+    {
+      "id": "kepler.scalar_quad1",
+      "kind": "numeric",
+      "expression": "0.16666666666666666666666666666667"
+    },
+    {
+      "id": "kepler.threshold0",
+      "kind": "exact",
+      "expression": "1/2"
+    },
+    {
+      "id": "kepler.threshold1",
+      "kind": "exact",
+      "expression": "3/2"
+    },
+    {
+      "id": "kepler.threshold2",
+      "kind": "exact",
+      "expression": "5/2"
+    },
+    {
+      "id": "bounds.sphere",
+      "kind": "exact",
+      "expression": "3*(y + 1)*(x*Cosh[x] - Sinh[x])*Exp[-y]/x^3"
+    },
+    {
+      "id": "bounds.point_limit",
+      "kind": "exact",
+      "expression": "1"
+    },
+    {
+      "id": "bounds.effective",
+      "kind": "exact",
+      "expression": "ampY*fsc/(ampY*fsc - fsc + 1)"
+    },
+    {
+      "id": "bounds.alphaY",
+      "kind": "exact",
+      "expression": "-fsc/(fsc - 1)"
+    },
+    {
+      "id": "bounds.gamma",
+      "kind": "exact",
+      "expression": "-2*ampY*fsc/(ampY*fsc - fsc + 1)"
+    },
+    {
+      "id": "trilogy.two_faces",
+      "kind": "exact",
+      "expression": "face*uvel^2"
+    },
+    {
+      "id": "trilogy.projection",
+      "kind": "exact",
+      "expression": "hzero*rho4"
+    }
+  ],
+  "complete": true
+}

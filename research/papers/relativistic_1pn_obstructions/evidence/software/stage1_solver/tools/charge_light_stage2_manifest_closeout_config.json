@@ -1,0 +1,27 @@
+{
+  "prior_manifest": "research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics_pre_sharp.json",
+  "preserved_hash_inventory": "_scratch/s11c/charge_light_stage2_closeout/preserved_hashes.json",
+  "legacy_summary": "research/pde_ledger_v3/_measurements/charge_light_stage2_summary.json",
+  "extended_summary": "research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+  "log_directories": {
+    "sharp_uniform": "_scratch/s11c/charge_light_stage2_sharp_uniform",
+    "sharp_thin": "_scratch/s11c/charge_light_stage2_sharp_thin",
+    "sharp_thick": "_scratch/s11c/charge_light_stage2_sharp_thick",
+    "sharp_uniform_refine": "_scratch/s11c/charge_light_stage2_sharp_uniform_refine",
+    "sharp_thin_refine": "_scratch/s11c/charge_light_stage2_sharp_thin_refine",
+    "sharp_summary_primary": "_scratch/s11c/charge_light_stage2_sharp_summary_primary",
+    "sharp_summary_final": "_scratch/s11c/charge_light_stage2_sharp_summary_final",
+    "LW": "_scratch/s11c/charge_light_stage2_LW",
+    "dimensional_audit": "_scratch/s11c/cross_sector_dimensional_audit"
+  },
+  "artifacts": [
+    "STATUS.md",
+    "docs/throat_model_force_targets.md",
+    "software/stage1_solver/reports/charge_light_stage2_dynamics.md",
+    "software/stage1_solver/reports/charge_light_stage2_methods.md",
+    "software/stage1_solver/reports/figures/charge_light_stage2_guided.png",
+    "software/stage1_solver/reports/figures/charge_light_stage2_em.png",
+    "software/stage1_solver/reports/figures/charge_light_stage2_guided_pre_sharp.png",
+    "software/stage1_solver/reports/figures/charge_light_stage2_em_pre_sharp.png"
+  ]
+}

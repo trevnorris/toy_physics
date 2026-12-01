@@ -1,0 +1,4345 @@
+{
+  "config": {
+    "base_commit": "a1dc79f9",
+    "checklist": "docs/notes/cross_sector_units_and_notation_todo_2026-11-29.md",
+    "angle_convention": "independent bookkeeping tag Theta, explicit radian/turn factors",
+    "scope": "Declared load-bearing continuum, lattice, bulk, CV and optical-interface equations; no microscopic unit calibration imposed"
+  },
+  "basis": [
+    "M",
+    "L",
+    "T",
+    "Q",
+    "Theta"
+  ],
+  "source_sha256": "63bb2403168b020c0545f021b07d89c8f11863aaebd0a43369b11829c8d6c4a7",
+  "rows": [
+    {
+      "test": "symbol",
+      "symbol": "mass",
+      "exponents": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "mass"
+    },
+    {
+      "test": "symbol",
+      "symbol": "M_body",
+      "exponents": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "mass"
+    },
+    {
+      "test": "symbol",
+      "symbol": "M_field",
+      "exponents": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "mass"
+    },
+    {
+      "test": "symbol",
+      "symbol": "R_g",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "R_e",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "R",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "H_slab",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "H0",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "a_lat",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "eta",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "z0",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "ell_ret",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "ell_U_length",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "t",
+      "exponents": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "definition": "substrate t evolves equations; tau is a separate measured clock time"
+    },
+    {
+      "test": "symbol",
+      "symbol": "tau",
+      "exponents": [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "definition": "substrate t evolves equations; tau is a separate measured clock time"
+    },
+    {
+      "test": "symbol",
+      "symbol": "c_s",
+      "exponents": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "distinct speeds, equal dimensions do not establish equal values"
+    },
+    {
+      "test": "symbol",
+      "symbol": "c_gamma",
+      "exponents": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "distinct speeds, equal dimensions do not establish equal values"
+    },
+    {
+      "test": "symbol",
+      "symbol": "c_w",
+      "exponents": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "distinct speeds, equal dimensions do not establish equal values"
+    },
+    {
+      "test": "symbol",
+      "symbol": "c",
+      "exponents": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "distinct speeds, equal dimensions do not establish equal values"
+    },
+    {
+      "test": "symbol",
+      "symbol": "velocity",
+      "exponents": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "distinct speeds, equal dimensions do not establish equal values"
+    },
+    {
+      "test": "symbol",
+      "symbol": "omega",
+      "exponents": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "reduced angular frequency, phase in radians"
+    },
+    {
+      "test": "symbol",
+      "symbol": "omega0",
+      "exponents": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "reduced angular frequency, phase in radians"
+    },
+    {
+      "test": "symbol",
+      "symbol": "omega_clock",
+      "exponents": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "reduced angular frequency, phase in radians"
+    },
+    {
+      "test": "symbol",
+      "symbol": "k_dot",
+      "exponents": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "reduced angular frequency, phase in radians"
+    },
+    {
+      "test": "symbol",
+      "symbol": "k",
+      "exponents": [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "wave number"
+    },
+    {
+      "test": "symbol",
+      "symbol": "energy",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "integrated energy"
+    },
+    {
+      "test": "symbol",
+      "symbol": "E_flow",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "integrated energy"
+    },
+    {
+      "test": "symbol",
+      "symbol": "E_rim",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "integrated energy"
+    },
+    {
+      "test": "symbol",
+      "symbol": "E_neut",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "integrated energy"
+    },
+    {
+      "test": "symbol",
+      "symbol": "E_E",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "integrated energy"
+    },
+    {
+      "test": "symbol",
+      "symbol": "E_col",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "integrated energy"
+    },
+    {
+      "test": "symbol",
+      "symbol": "Hamiltonian",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "integrated energy"
+    },
+    {
+      "test": "symbol",
+      "symbol": "rho_3",
+      "exponents": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "physical projected mass density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "rho_4",
+      "exponents": [
+        "1",
+        "-4",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "physical bulk mass density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "phi",
+      "exponents": [
+        "0",
+        "2",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "carrier velocity potential, not a dimensionless phase"
+    },
+    {
+      "test": "symbol",
+      "symbol": "Delta_phi",
+      "exponents": [
+        "0",
+        "2",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "carrier velocity potential, not a dimensionless phase"
+    },
+    {
+      "test": "symbol",
+      "symbol": "D_mass",
+      "exponents": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "mass intake / held-stream push coefficient / historical shear-current coupling are different quantities"
+    },
+    {
+      "test": "symbol",
+      "symbol": "C_push",
+      "exponents": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "mass intake / held-stream push coefficient / historical shear-current coupling are different quantities"
+    },
+    {
+      "test": "symbol",
+      "symbol": "q_T_old",
+      "exponents": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "mass intake / held-stream push coefficient / historical shear-current coupling are different quantities"
+    },
+    {
+      "test": "symbol",
+      "symbol": "Q_d",
+      "exponents": [
+        "0",
+        "3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "3D volume intake"
+    },
+    {
+      "test": "symbol",
+      "symbol": "Q_4",
+      "exponents": [
+        "0",
+        "4",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "4D volume discharge"
+    },
+    {
+      "test": "symbol",
+      "symbol": "a",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "linear energy coefficients"
+    },
+    {
+      "test": "symbol",
+      "symbol": "S_len",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "linear energy coefficients"
+    },
+    {
+      "test": "symbol",
+      "symbol": "B_neut",
+      "exponents": [
+        "1",
+        "3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "inverse-radius energy strengths"
+    },
+    {
+      "test": "symbol",
+      "symbol": "B_col",
+      "exponents": [
+        "1",
+        "3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "inverse-radius energy strengths"
+    },
+    {
+      "test": "symbol",
+      "symbol": "S_area",
+      "exponents": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "area energy coefficient"
+    },
+    {
+      "test": "symbol",
+      "symbol": "G_eff",
+      "exponents": [
+        "-1",
+        "3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "Newton coupling"
+    },
+    {
+      "test": "symbol",
+      "symbol": "f_R",
+      "exponents": [
+        "0",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "normalized spatial kernel"
+    },
+    {
+      "test": "symbol",
+      "symbol": "f_gaussian_3",
+      "exponents": [
+        "0",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "normalized spatial kernel"
+    },
+    {
+      "test": "symbol",
+      "symbol": "f_gaussian_4",
+      "exponents": [
+        "0",
+        "-4",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "normalized bulk kernel"
+    },
+    {
+      "test": "symbol",
+      "symbol": "force",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "mechanical force"
+    },
+    {
+      "test": "symbol",
+      "symbol": "momentum",
+      "exponents": [
+        "1",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "mechanical momentum"
+    },
+    {
+      "test": "symbol",
+      "symbol": "P3",
+      "exponents": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "3D pressure / positional elastic moduli"
+    },
+    {
+      "test": "symbol",
+      "symbol": "mu_el3",
+      "exponents": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "3D pressure / positional elastic moduli"
+    },
+    {
+      "test": "symbol",
+      "symbol": "lambda_el3",
+      "exponents": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "3D pressure / positional elastic moduli"
+    },
+    {
+      "test": "symbol",
+      "symbol": "P4",
+      "exponents": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "4D pressure / positional elastic modulus"
+    },
+    {
+      "test": "symbol",
+      "symbol": "mu_el4",
+      "exponents": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "4D pressure / positional elastic modulus"
+    },
+    {
+      "test": "symbol",
+      "symbol": "delta_rho3",
+      "exponents": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "mass density fluctuation"
+    },
+    {
+      "test": "symbol",
+      "symbol": "chi_compress",
+      "exponents": [
+        "1",
+        "-5",
+        "2",
+        "0",
+        "0"
+      ],
+      "definition": "compressibility in delta_rho^2/(2 chi)"
+    },
+    {
+      "test": "symbol",
+      "symbol": "g_phase_strain",
+      "exponents": [
+        "0",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "coefficient of delta_rho div u"
+    },
+    {
+      "test": "symbol",
+      "symbol": "u_displacement",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "positional displacement"
+    },
+    {
+      "test": "symbol",
+      "symbol": "q_e",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "definition": "electric charge; not mass or volume intake"
+    },
+    {
+      "test": "symbol",
+      "symbol": "q0",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "definition": "electric charge; not mass or volume intake"
+    },
+    {
+      "test": "symbol",
+      "symbol": "W_EM",
+      "exponents": [
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0"
+      ],
+      "definition": "dual electric potential"
+    },
+    {
+      "test": "symbol",
+      "symbol": "D_string",
+      "exponents": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "definition": "electric flux density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "D_EM",
+      "exponents": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "definition": "electric flux density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "H_EM",
+      "exponents": [
+        "0",
+        "-1",
+        "-1",
+        "1",
+        "0"
+      ],
+      "definition": "dual time derivative"
+    },
+    {
+      "test": "symbol",
+      "symbol": "E_EM",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "-1",
+        "0"
+      ],
+      "definition": "electric force per charge"
+    },
+    {
+      "test": "symbol",
+      "symbol": "B_EM",
+      "exponents": [
+        "1",
+        "0",
+        "-1",
+        "-1",
+        "0"
+      ],
+      "definition": "magnetic field"
+    },
+    {
+      "test": "symbol",
+      "symbol": "epsilon_EM",
+      "exponents": [
+        "-1",
+        "-3",
+        "2",
+        "2",
+        "0"
+      ],
+      "definition": "3D permittivity"
+    },
+    {
+      "test": "symbol",
+      "symbol": "mu_EM",
+      "exponents": [
+        "1",
+        "1",
+        "0",
+        "-2",
+        "0"
+      ],
+      "definition": "3D permeability, also EM-normalized dual inertia"
+    },
+    {
+      "test": "symbol",
+      "symbol": "rho_e",
+      "exponents": [
+        "0",
+        "-3",
+        "0",
+        "1",
+        "0"
+      ],
+      "definition": "charge density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "j_e",
+      "exponents": [
+        "0",
+        "-2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "definition": "electric current density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "A_E_old",
+      "exponents": [
+        "1",
+        "3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "historical Coulomb-energy coefficient, signs normalized to units"
+    },
+    {
+      "test": "symbol",
+      "symbol": "Gamma",
+      "exponents": [
+        "0",
+        "2",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "material circulation, independent of electric charge"
+    },
+    {
+      "test": "symbol",
+      "symbol": "U_angle",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "definition": "mechanical angular coordinate, angle tag retained"
+    },
+    {
+      "test": "symbol",
+      "symbol": "a_edge",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "definition": "mechanical angular coordinate, angle tag retained"
+    },
+    {
+      "test": "symbol",
+      "symbol": "F_plaquette",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "definition": "mechanical angular coordinate, angle tag retained"
+    },
+    {
+      "test": "symbol",
+      "symbol": "Theta_unit",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "definition": "mechanical angular coordinate, angle tag retained"
+    },
+    {
+      "test": "symbol",
+      "symbol": "theta_reference",
+      "exponents": [
+        "0",
+        "-1",
+        "0",
+        "0",
+        "1"
+      ],
+      "definition": "reference gradient for angular U; not dimensionless material rotation without amplitude conversion"
+    },
+    {
+      "test": "symbol",
+      "symbol": "ell_U",
+      "exponents": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "-1"
+      ],
+      "definition": "displacement per angular amplitude: u=ell_U U_angle"
+    },
+    {
+      "test": "symbol",
+      "symbol": "K_spring",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "definition": "spring coefficient in K F^2/8"
+    },
+    {
+      "test": "symbol",
+      "symbol": "I_edge",
+      "exponents": [
+        "1",
+        "2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "site rotational inertia"
+    },
+    {
+      "test": "symbol",
+      "symbol": "J_corner",
+      "exponents": [
+        "1",
+        "2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "site rotational inertia"
+    },
+    {
+      "test": "symbol",
+      "symbol": "C_curl3",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "definition": "3D angular gradient modulus"
+    },
+    {
+      "test": "symbol",
+      "symbol": "K_ang3",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "definition": "3D angular gradient modulus"
+    },
+    {
+      "test": "symbol",
+      "symbol": "rho_U3",
+      "exponents": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "3D angular inertia density, not physical rho_3"
+    },
+    {
+      "test": "symbol",
+      "symbol": "C_curl4",
+      "exponents": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "definition": "4D angular gradient modulus"
+    },
+    {
+      "test": "symbol",
+      "symbol": "C_bulk4",
+      "exponents": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "definition": "4D angular gradient modulus"
+    },
+    {
+      "test": "symbol",
+      "symbol": "rho_U4",
+      "exponents": [
+        "1",
+        "-2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "4D angular inertia density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "rho_s_angle",
+      "exponents": [
+        "1",
+        "-2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "4D angular inertia density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "rho_b_angle",
+      "exponents": [
+        "1",
+        "-2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "4D angular inertia density"
+    },
+    {
+      "test": "symbol",
+      "symbol": "I_b4",
+      "exponents": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "bulk reference inertia with theta=grad U"
+    },
+    {
+      "test": "symbol",
+      "symbol": "gamma_b4",
+      "exponents": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "-2"
+      ],
+      "definition": "reference Rayleigh damping"
+    },
+    {
+      "test": "symbol",
+      "symbol": "I_b3",
+      "exponents": [
+        "1",
+        "1",
+        "0",
+        "0",
+        "-2"
+      ],
+      "definition": "projected 3D reference inertia"
+    },
+    {
+      "test": "symbol",
+      "symbol": "turn_charge",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "-1"
+      ],
+      "definition": "q0/(2 pi Theta_unit)"
+    },
+    {
+      "test": "symbol",
+      "symbol": "W_conversion",
+      "exponents": [
+        "0",
+        "-1",
+        "0",
+        "1",
+        "-1"
+      ],
+      "definition": "W_EM=(turn_charge/a_lat) U_angle"
+    },
+    {
+      "test": "symbol",
+      "symbol": "chi_o3",
+      "exponents": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "definition": "angular chiral coefficient; C_curl3 times length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "chi_o_EM",
+      "exponents": [
+        "1",
+        "4",
+        "-2",
+        "-2",
+        "0"
+      ],
+      "definition": "EM-normalized chiral coefficient; epsilon^-1 times length"
+    },
+    {
+      "test": "symbol",
+      "symbol": "T_H",
+      "exponents": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "thickness/midpoint gradient-energy coefficient"
+    },
+    {
+      "test": "symbol",
+      "symbol": "T_z",
+      "exponents": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "thickness/midpoint gradient-energy coefficient"
+    },
+    {
+      "test": "symbol",
+      "symbol": "K_ord",
+      "exponents": [
+        "1",
+        "-3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "thickness/midpoint quadratic restoring coefficient"
+    },
+    {
+      "test": "symbol",
+      "symbol": "K_z",
+      "exponents": [
+        "1",
+        "-3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "thickness/midpoint quadratic restoring coefficient"
+    },
+    {
+      "test": "symbol",
+      "symbol": "B_z",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "midpoint bending coefficient"
+    },
+    {
+      "test": "symbol",
+      "symbol": "I_ord",
+      "exponents": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "interface areal inertance in a 3D brane"
+    },
+    {
+      "test": "symbol",
+      "symbol": "I_bulk_k",
+      "exponents": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "interface areal inertance in a 3D brane"
+    },
+    {
+      "test": "symbol",
+      "symbol": "h_eta",
+      "exponents": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "source conjugate to a length eta"
+    },
+    {
+      "test": "symbol",
+      "symbol": "A_eta",
+      "exponents": [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "eta=A_eta/r monopole coefficient"
+    },
+    {
+      "test": "symbol",
+      "symbol": "load_w",
+      "exponents": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "definition": "normal force per 3D brane volume"
+    },
+    {
+      "test": "symbol",
+      "symbol": "Sigma_mass",
+      "exponents": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "brane mass per 3D volume"
+    },
+    {
+      "test": "symbol",
+      "symbol": "j_mass3",
+      "exponents": [
+        "1",
+        "-2",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "brane mass current"
+    },
+    {
+      "test": "symbol",
+      "symbol": "S_leak",
+      "exponents": [
+        "1",
+        "-3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "definition": "bulk-to-brane projected replenishment source"
+    },
+    {
+      "test": "symbol",
+      "symbol": "area_suppressed",
+      "exponents": [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "two invariant brane directions suppressed by the 2D packet solve"
+    },
+    {
+      "test": "symbol",
+      "symbol": "beta_H",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "alpha_H",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "delta",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "zeta",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "lambda_e",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "r_BA",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "compactness",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "chi_order",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "symbol",
+      "symbol": "source_kappa",
+      "exponents": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "definition": "dimensionless, physically distinct"
+    },
+    {
+      "test": "dimension_check",
+      "name": "carrier time density",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "carrier gradient density",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "carrier source D phi",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "wave PDE source",
+      "lhs": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "carrier canonical momentum",
+      "lhs": [
+        "1",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "a=2pi rho Delta_phi^2",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "fixed-drop intake",
+      "lhs": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Q_d=D/rho3",
+      "lhs": [
+        "0",
+        "3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "D_mass=rho4 Q4",
+      "lhs": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "flow energy",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "rim energy",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "internal energy",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "collar energy",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "area wall",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "sector inertia E/c_a^2",
+      "lhs": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "push C U",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "G_eff ratios",
+      "lhs": [
+        "-1",
+        "3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "-1",
+        "3",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Newton force",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "gravity potential energy",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "compactness",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "C/M and D/M",
+      "lhs": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "C/D",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "supersolid density-phase",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "compression energy",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "phase-strain energy",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "positional shear energy",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "D=curl W",
+      "lhs": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "H=dot W",
+      "lhs": [
+        "0",
+        "-1",
+        "-1",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-1",
+        "-1",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "B=mu H",
+      "lhs": [
+        "1",
+        "0",
+        "-1",
+        "-1",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-1",
+        "-1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "E=D/epsilon",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "-1",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "-1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "dual kinetic density",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "dual potential density",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Faraday",
+      "lhs": [
+        "1",
+        "0",
+        "-2",
+        "-1",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-2",
+        "-1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Ampere",
+      "lhs": [
+        "0",
+        "-2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Ampere displacement",
+      "lhs": [
+        "0",
+        "-2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-2",
+        "-1",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "electric Gauss",
+      "lhs": [
+        "0",
+        "-3",
+        "0",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-3",
+        "0",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "history sheet current",
+      "lhs": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "EM speed squared",
+      "lhs": [
+        "0",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "electric energy q^2/eps R",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Coulomb force",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Lorentz electric",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Lorentz magnetic",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Darwin energy",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Poynting momentum",
+      "lhs": [
+        "1",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "Poynting power/area",
+      "lhs": [
+        "1",
+        "0",
+        "-3",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-3",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "EM hierarchy ratio",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "old r_BA",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "compact spring prefactor K Theta_unit^2",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "compact cosine argument F/Theta_unit",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "rotor energy",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "lattice C3=K/(4 a_lat)",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "lattice rhoU3=(I+2J)/a_lat^3",
+      "lhs": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "-2"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "bare lattice speed^2=K a_lat^2/(4(I+2J))",
+      "lhs": [
+        "0",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "turn charge conversion D",
+      "lhs": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-2",
+        "0",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "W conversion",
+      "lhs": [
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "-1",
+        "0",
+        "1",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "epsilon from K a/(4 turn_charge^2)",
+      "lhs": [
+        "1",
+        "3",
+        "-2",
+        "-2",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "3",
+        "-2",
+        "-2",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "mu from (I+2J)/(a turn_charge^2)",
+      "lhs": [
+        "1",
+        "1",
+        "0",
+        "-2",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "0",
+        "-2",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "angular 3D energy",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "angular 3D inertia",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "bulk angular 4D kinetic",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "bulk angular 4D gradient",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "bulk reference inertia",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "bulk U equation inertia",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "-1"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "-1"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "bulk theta equation inertia",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "-1"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "-1"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "omega0^2=C/I_b",
+      "lhs": [
+        "0",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "reference damping ratio",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "rhoU4=rho4 ell_U^2",
+      "lhs": [
+        "1",
+        "-2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "angular modulus=mu_el4 ell_U^2",
+      "lhs": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "4D to 3D rho3=rho4 H0",
+      "lhs": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "angular C3=C4 H0",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "angular rhoU3=rhoU4 H0",
+      "lhs": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "0",
+        "0",
+        "-2"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "2D computation per invariant area",
+      "lhs": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "chiral dispersion correction",
+      "lhs": [
+        "0",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "chiral ratio chi k/K",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "4D advective normal thrust",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "4D pressure traction",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "4D discharge speed Q4/r^3",
+      "lhs": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "4D Bernoulli pressure",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "brane tension edge traction",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "projected pressure P3=P4 H0",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "thickness gradient density",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "thickness restoring density",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "thickness kinetic density",
+      "lhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "screening length squared T_H/K_ord",
+      "lhs": [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "beta_H",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "optical alpha log derivative",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "optical monopole A",
+      "lhs": [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "2",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "thickness source h eta",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "scalar pair energy h1 h2/(T_H r)",
+      "lhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "order inertance density mismatch ratio",
+      "lhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "halfspace inertance rho4/k",
+      "lhs": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-3",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "thickness normal velocity s=delta eta_dot",
+      "lhs": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "1",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "midpoint tension force density",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "midpoint bending force density",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "midpoint restoring force density",
+      "lhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "brane return continuity",
+      "lhs": [
+        "1",
+        "-3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "brane return divergence",
+      "lhs": [
+        "1",
+        "-3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "throat intake source D f3",
+      "lhs": [
+        "1",
+        "-3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "1",
+        "-3",
+        "-1",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": true,
+      "scope": ""
+    },
+    {
+      "test": "dimension_check",
+      "name": "checklist C_curl stated E/(L^2 Theta^2) used as a 3D modulus",
+      "lhs": [
+        "1",
+        "1",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "0",
+        "-2",
+        "0",
+        "-2"
+      ],
+      "residual": [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": false,
+      "scope": "Mismatch: listed units are the 4D angular modulus, not the 3D lattice modulus."
+    },
+    {
+      "test": "dimension_check",
+      "name": "lattice speed formula without a_lat^2 in physical units",
+      "lhs": [
+        "0",
+        "0",
+        "-2",
+        "0",
+        "0"
+      ],
+      "rhs": [
+        "0",
+        "2",
+        "-2",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "-2",
+        "0",
+        "0",
+        "0"
+      ],
+      "compatible": false,
+      "scope": "Mismatch hidden by a_lat=1; restore a_lat^2."
+    },
+    {
+      "test": "dimension_check",
+      "name": "bulk rho_s number treated directly as mass density",
+      "lhs": [
+        "1",
+        "-2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "rhs": [
+        "1",
+        "-4",
+        "0",
+        "0",
+        "0"
+      ],
+      "residual": [
+        "0",
+        "2",
+        "0",
+        "0",
+        "-2"
+      ],
+      "compatible": false,
+      "scope": "Mismatch under angular-amplitude convention; requires ell_U or displacement convention."
+    },
+    {
+      "test": "dimensional_limits",
+      "angle": "Theta is a bookkeeping tag; SI radians are dimensionless, but angular-to-charge and displacement scales must remain explicit.",
+      "two_face": "Multiplication by 2 never changes dimensions; a dimensional audit alone cannot certify a two-face coefficient.",
+      "density": "rho_3=rho_4 H0 only for uniform mass density and selected projection; a loaded eigenmode has weighted integrals, not automatically H0 times its bulk coefficient.",
+      "clock": "t and tau have the same units but are not the same evolution variable.",
+      "speed": "c_s,c_gamma,c_w,c have identical dimensions; matching their numbers is a separate material assumption."
+    },
+    {
+      "test": "two_face_algebra",
+      "equal_face_energy": "2*E_face",
+      "opposite_face_kinetic": "U_dot**2*b_face",
+      "uniform_slab_integral": "H0*rho",
+      "warning": "Do not multiply the full thickness integral by 2 again. Face registration and eigenmode normalization require separate coefficient bookkeeping."
+    },
+    {
+      "test": "lattice_EM_map",
+      "turn_charge": "q0/(2*pi*Theta_unit)",
+      "D_EM": "turn_charge F_p/a_lat^2",
+      "W_EM": "turn_charge U_angle/a_lat",
+      "epsilon_EM": "q0**2/(pi**2*K*Theta_unit**2*a_lat)",
+      "mu_EM": "4*pi**2*Theta_unit**2*(I + 2*J)/(a_lat*q0**2)",
+      "c_gamma0_squared": "K*a_lat**2/(4*(I + 2*J))",
+      "numerical_speed_exact": "sqrt(2)/2",
+      "numerical_speed": 0.7071067811865476,
+      "scope": "One isotropic continuum lattice polarization normalization. Bulk loading changes projected inertia and mode overlap; q0 is an input unit, not derived quantization."
+    },
+    {
+      "test": "parallel_layer_resonance",
+      "modulus_over_C": "(-f - r**2 + 1)/(1 - r**2)",
+      "f_star": "1 - r**2",
+      "f_star_at_ratio_005": "399/400",
+      "chi_order_star": "1/400",
+      "scope": "Obstruction for a smooth parallel mixture with the stipulated undamped local reference law. Does not prove that every possible nonparallel or dispersive transition law requires a sharp interface."
+    },
+    {
+      "test": "unit_registry",
+      "base_scale_rule": "X_physical=X_box M_*^m L_*^l T_*^t Q_*^q Theta_*^theta; five independent scales remain until material calibration.",
+      "boxes": [
+        {
+          "name": "Paper1 continuum",
+          "numbers": {
+            "rho3": 1,
+            "epsilon_EM": 1,
+            "c_s": 1,
+            "c_w": 1,
+            "c_gamma": 1,
+            "c": 1,
+            "Delta_phi": 0.02
+          },
+          "scale_examples": {
+            "Delta_phi": ".02 L_*^2/T_*",
+            "rho3": "M_*/L_*^3",
+            "epsilon_EM": "Q_*^2 T_*^2/(M_* L_*^3)"
+          },
+          "status": "Equal speeds imposed in selected benchmark, not a substrate prediction."
+        },
+        {
+          "name": "3D angular lattice",
+          "numbers": {
+            "a_lat": 1,
+            "K": 8,
+            "I_edge": 2,
+            "J_corner": 1
+          },
+          "speed": "(1/sqrt(2)) L_*/T_*",
+          "charge_map": "q_e=(q0/(2 pi Theta_*)) times total plaquette flux angle",
+          "spring_unit": "M_* L_*^2/(T_*^2 Theta_*^2)"
+        },
+        {
+          "name": "4D bulk-loaded angular guide",
+          "numbers": {
+            "C_curl4": 2,
+            "rho_U4": 4,
+            "I_b4": 8192,
+            "H0": 80,
+            "omega0": 0.015625
+          },
+          "bare_speed": "(1/sqrt(2)) L_*/T_*",
+          "loaded_low_frequency_speed": "0.484346 L_*/T_* (rounded Stage1 value, frequency-dependent)",
+          "amplitude_conversion": "u_displacement=ell_U U_angle; rho_U4=rho4 ell_U^2",
+          "unit_match": "To set the loaded optical speed equal to a specified c_physical, choose T_*=c_gamma_box L_*/c_physical; this does not fix L_*, M_*, Q_* or ell_U."
+        },
+        {
+          "name": "observational groups",
+          "dimensionless": [
+            "G_eff M/(R c^2)",
+            "q_e^2/(4 pi epsilon_EM G_eff M^2)",
+            "beta_H",
+            "omega/omega0",
+            "gamma_b/(I_b omega0)",
+            "v/c_gamma",
+            "c_s/c_gamma",
+            "c_w/c_gamma"
+          ],
+          "status": "SI/CGS choice fixes electromagnetic convention only after charge and field units are selected; no absolute experimental units follow from these numerical boxes."
+        }
+      ],
+      "obligation": "No unique numerical conversion between independent boxes is determined by the saved simulations. This parameterized registry is pinned; missing calibration scales are explicit, not invented."
+    },
+    {
+      "test": "symbol_disambiguation",
+      "registry": {
+        "C": [
+          "C_push [M/T]",
+          "C_curl3 [E/(L Theta^2)]",
+          "C_curl4 [E/(L^2 Theta^2)]",
+          "compactness [1]"
+        ],
+        "H": [
+          "H_slab [L]",
+          "H_EM [Q/(LT)]",
+          "Hamiltonian [E]",
+          "I_b4 reference inertia"
+        ],
+        "D": [
+          "D_mass [M/T]",
+          "D_EM [Q/L^2]",
+          "gamma_b4 reference damping"
+        ],
+        "Q": [
+          "Q_d [L^3/T]",
+          "Q_4 [L^4/T]",
+          "q_e [Q]"
+        ],
+        "mu": [
+          "mu_EM permeability",
+          "mu_el3 positional 3D shear modulus",
+          "mu_el4 positional 4D shear modulus"
+        ],
+        "rho": [
+          "rho3/rho4 mass densities",
+          "rho_U3/rho_U4 angular inertia densities"
+        ]
+      }
+    }
+  ]
+}

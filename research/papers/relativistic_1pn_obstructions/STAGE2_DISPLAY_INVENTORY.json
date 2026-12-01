@@ -1,0 +1,70 @@
+{
+  "source": "evidence/software/stage1_solver/reports/unified_1pn_stage2_methods.md",
+  "source_sha256": "c6a62d3e9fdaf3058c18df0bb9565b02d566240e80e9101207b017c1a689039c",
+  "displays": [
+    {
+      "ordinal": 1,
+      "literal": "\n\\mathcal L=\\frac{a_1}{4}p^2h_{\\mu\\nu}h^{\\mu\\nu}\n-\\frac{a_2}{2}(p_\\mu h^{\\mu\\nu})(p^\\rho h_{\\rho\\nu})\n+\\frac{a_3}{2}h p_\\mu p_\\nu h^{\\mu\\nu}\n-\\frac{a_4}{4}p^2h^2\n-\\frac{m_1^2}{4}h_{\\mu\\nu}h^{\\mu\\nu}+\\frac{m_2^2}{4}h^2.\n",
+      "sha256": "d0f5970cf1986b466ec65f3be4714d0bc8781cf02669718cbd7b393630c6412a",
+      "paper3_equations": [
+        "fpaction"
+      ]
+    },
+    {
+      "ordinal": 2,
+      "literal": "\nm_1^2(k^2+m_1^2-\\omega^2)\n[2(m_1^2-m_2^2)(k^2-\\omega^2)-m_1^4+4m_1^2m_2^2].\n",
+      "sha256": "dfb4f7013292362063734c0f548e1d34086f05d95e854f737959026789cc26e0",
+      "paper3_equations": [
+        "fppoles"
+      ]
+    },
+    {
+      "ordinal": 3,
+      "literal": "\n\\omega^2=k^2+\\frac{m_1^2(4m_2^2-m_1^2)}{2(m_1^2-m_2^2)}.\n",
+      "sha256": "5f6ee4c940188bf48c9dc15c957092dc35b99c08647e00cd417086cbc9b8ed70",
+      "paper3_equations": [
+        "fppoles"
+      ]
+    },
+    {
+      "ordinal": 4,
+      "literal": "\nC=\\frac{(r+\\sigma^2/r)\\operatorname{erf}(r/\\sqrt2\\sigma)\n+\\sqrt{2/\\pi}\\sigma e^{-r^2/(2\\sigma^2)}}{8\\pi},\\quad\nF_2=(A-F)/k^2,\\quad F_4=C/k^2-F_2/k^2.\n",
+      "sha256": "70d1cbbee678673deb00f63fc6eb9a5c40240ef17f2d4c94725cb094088d8a9c",
+      "paper3_equations": [
+        "ttkernels"
+      ]
+    },
+    {
+      "ordinal": 5,
+      "literal": "\ns_2^2=(1-c_{13})^{-1},\\quad\n\\alpha_1=-\\frac{8(c_3^2+c_1c_4)}{2c_1-c_1^2+c_3^2},\\quad\n\\alpha_2=\\frac{\\alpha_1}{2}-\\frac{(c_1+2c_3-c_4)(2c_1+3c_2+c_3+c_4)}{c_{123}(2-c_{14})}.\n",
+      "sha256": "2f98089f7e02dff6b3c621b5a453d702310bb09c50bd6aabc2d24e7f8455e0fb",
+      "paper3_equations": [
+        "aether"
+      ]
+    },
+    {
+      "ordinal": 6,
+      "literal": "\n(1/r)_n=J_n(ne)/a,\\quad (v^2)_n=2GMJ_n(ne)/a,\n",
+      "sha256": "b2b38d8a040d36480e9df63ee794e7194fa974770361f2ac4930ebd2fdbc35d6",
+      "paper3_equations": [
+        "kepler"
+      ]
+    },
+    {
+      "ordinal": 7,
+      "literal": "\nx_n=\\frac{a}{2n}[J_{n-1}(ne)-J_{n+1}(ne)],\\quad\ny_n=-\\frac{ia\\sqrt{1-e^2}}{2n}[J_{n-1}(ne)+J_{n+1}(ne)].\n",
+      "sha256": "31fc068a0a9424d7c212e154e81b6446d7d13a0d9b5e58b730e93d89e02207eb",
+      "paper3_equations": [
+        "kepler"
+      ]
+    },
+    {
+      "ordinal": 8,
+      "literal": "\nP_{\\rm mon}=G_{\\rm scalar}\\langle\\dot Q^2\\rangle/c,\\qquad\nP_{\\rm dip}=G_{\\rm scalar}\\langle\\ddot D^2\\rangle/(3c^3).\n",
+      "sha256": "e98580300bdb062fd35aca18be18cb541b1c71ff31908581a8bc289e15d761b1",
+      "paper3_equations": [
+        "powers"
+      ]
+    }
+  ]
+}

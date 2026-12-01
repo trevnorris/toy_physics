@@ -1,0 +1,14 @@
+{
+ "base_commit":"356445e1","rho_3":1,"delta_phi":0.02,"epsilon":1,"c":1,"boosts":[0.001,0.01,0.1],"routeB_lambdas":[1,1000,1000000,1000000000000],"routeB_Re":8,"lattice_cutoff":0.0001,
+ "families":[
+ {"name":"neutral","zeta":0.5,"lambda_e":1,"q_e":0,"B_col":0,"S_area":0,"c_s":1,"c_gamma":1,"c_w":1,"B_neut_values":[0.01,0.04,0.16]},
+ {"name":"mixed_plus","zeta":0.5,"lambda_e":1,"q_e":0.5,"B_col":0,"S_area":0,"c_s":1,"c_gamma":1,"c_w":1,"B_neut_values":[0.01,0.04,0.16]},
+ {"name":"mixed_minus","zeta":0.5,"lambda_e":1,"q_e":-0.5,"B_col":0,"S_area":0,"c_s":1,"c_gamma":1,"c_w":1,"B_neut_values":[0.01,0.04,0.16]},
+ {"name":"electric_only","zeta":0.5,"lambda_e":1,"q_e":0.5,"B_col":0,"S_area":0,"c_s":1,"c_gamma":1,"c_w":1,"B_neut_values":[0]},
+ {"name":"negative_collar","zeta":0.5,"lambda_e":1,"q_e":0.5,"B_col":0.008,"S_area":0,"c_s":1,"c_gamma":1,"c_w":1,"B_neut_values":[0,0.01,0.04]},
+ {"name":"area_collar","zeta":0.5,"lambda_e":1,"q_e":0.5,"B_col":0,"S_area":0.0001,"c_s":1,"c_gamma":1,"c_w":1,"B_neut_values":[0,0.01,0.04,0.16]},
+ {"name":"speed_low","zeta":0.5,"lambda_e":1,"q_e":0.5,"B_col":0,"S_area":0,"c_s":0.5,"c_gamma":1,"c_w":1,"B_neut_values":[0,0.01,0.04,0.16]},
+ {"name":"speed_high","zeta":0.5,"lambda_e":1,"q_e":0.5,"B_col":0,"S_area":0,"c_s":2,"c_gamma":1,"c_w":1,"B_neut_values":[0,0.01,0.04,0.16]},
+ {"name":"different_lambda","zeta":0.5,"lambda_e":100,"q_e":0.5,"B_col":0,"S_area":0,"c_s":1,"c_gamma":1,"c_w":1,"B_neut_values":[0,0.01,0.04,0.16]}
+ ]
+}

@@ -1,0 +1,327 @@
+{
+  "scope": "Independent local review B; formal named project review pending.",
+  "command": "python3 scripts/s11c_guarded_run.py --pool force-review-b --memory-gib 2 --log-directory _scratch/s11c/force_response_review_b02_host -- python3 software/stage1_solver/tools/force_response_review_b.py --output _scratch/s11c/force_response_review_b02_host/result.json",
+  "source_sha256": {
+    "software/stage1_solver/tools/force_response_review_b.py": "16c7f9c0092755d9cdba80ecd771b08530b68ef300d2d741b365ad96a912b7c2",
+    "software/stage1_solver/tools/mouth_torsion_contact.py": "b6d8082b847b895efeee0bb6e1cd3099afee260554ecd16943a0304b7a4e8b6a",
+    "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+  },
+  "guard_outcome": {
+    "exitCode": 0,
+    "wallSeconds": 0.388275277800858,
+    "unit": "s11c-guard-408dabe238ad",
+    "stderrBytes": 0,
+    "limitsVerified": true,
+    "childOutcome": {
+      "exitCode": 0,
+      "guardReason": null,
+      "wallSeconds": 0.3164128656499088,
+      "childPid": 152428
+    }
+  },
+  "measurements": {
+    "scope": "independent local review B, not formal named-provider review",
+    "rows": [
+      {
+        "test": "sealed_integral",
+        "outer_length": 30.0,
+        "numerical_mass": 0.05420879392145268,
+        "analytic_mass": 0.05420879392145266,
+        "residual": 2.0816681711721685e-17
+      },
+      {
+        "test": "sealed_integral",
+        "outer_length": 300.0,
+        "numerical_mass": 0.7767108256059803,
+        "analytic_mass": 0.7767108256059801,
+        "residual": 1.1102230246251565e-16
+      },
+      {
+        "test": "sealed_integral",
+        "outer_length": 3000.0,
+        "numerical_mass": 8.032987789018286,
+        "analytic_mass": 8.032987789018287,
+        "residual": -1.7763568394002505e-15
+      },
+      {
+        "test": "sealed_integral",
+        "outer_length": 10000.0,
+        "numerical_mass": 26.8463581176409,
+        "analytic_mass": 26.846358117640893,
+        "residual": 7.105427357601002e-15
+      },
+      {
+        "test": "exchange_integral",
+        "outer_length": 1000.0,
+        "local_mass": 0.03223900197172946,
+        "local_infinite_limit": 0.03266338723075152,
+        "halfspace_mass": 0.2282866772409319
+      },
+      {
+        "test": "exchange_integral",
+        "outer_length": 10000.0,
+        "local_mass": 0.03262094594051892,
+        "local_infinite_limit": 0.03266338723075152,
+        "halfspace_mass": 0.38231202592979335
+      },
+      {
+        "test": "exchange_integral",
+        "outer_length": 100000.0,
+        "local_mass": 0.03265914309896366,
+        "local_infinite_limit": 0.03266338723075152,
+        "halfspace_mass": 0.5376931995565282
+      },
+      {
+        "test": "exchange_integral",
+        "outer_length": 1000000.0,
+        "local_mass": 0.032662962817569974,
+        "local_infinite_limit": 0.03266338723075152,
+        "halfspace_mass": 0.6932116873678961
+      },
+      {
+        "test": "halfspace_log_slope",
+        "measured": 0.0675408210904152,
+        "infrared_coefficient": 0.06754745576155852,
+        "relative_difference": -9.822236927370387e-05
+      },
+      {
+        "test": "potential_halfspace",
+        "k": 0.01,
+        "integrated_inertance": 399.9999999999999,
+        "analytic_inertance": 400.0,
+        "residual": -1.1368683772161603e-13
+      },
+      {
+        "test": "potential_halfspace",
+        "k": 0.1,
+        "integrated_inertance": 39.99999999999999,
+        "analytic_inertance": 40.0,
+        "residual": -7.105427357601002e-15
+      },
+      {
+        "test": "potential_halfspace",
+        "k": 1.0,
+        "integrated_inertance": 4.0,
+        "analytic_inertance": 4.0,
+        "residual": 0.0
+      },
+      {
+        "test": "potential_halfspace",
+        "k": 10.0,
+        "integrated_inertance": 0.4,
+        "analytic_inertance": 0.4,
+        "residual": 0.0
+      },
+      {
+        "test": "positive_width_stiffness",
+        "law": "sealed",
+        "stiffness": 0.01,
+        "mass_1e4": 0.10630861821422108,
+        "mass_1e6": 0.10630863217617639,
+        "fractional_change": 1.3133418108601802e-07
+      },
+      {
+        "test": "positive_width_stiffness",
+        "law": "local",
+        "stiffness": 0.01,
+        "mass_1e4": 0.020691657747127147,
+        "mass_1e6": 0.020691657747140376,
+        "fractional_change": 6.392664175791651e-13
+      },
+      {
+        "test": "positive_width_stiffness",
+        "law": "halfspace",
+        "stiffness": 0.01,
+        "mass_1e4": 0.04577186032337216,
+        "mass_1e6": 0.0457718603496369,
+        "fractional_change": 5.738185482329072e-10
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 0.01,
+        "drag": 0.2,
+        "omega": 0.03,
+        "gradient_fraction": 1.6667582677946082e-05,
+        "torque_norm": 0.2224240705277531,
+        "power": 2.0363453586486272e-07,
+        "heat": 2.036345358648625e-07,
+        "power_residual": 2.117582368135751e-22,
+        "equation_residual": 1.1676924332388708e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 0.01,
+        "drag": 0.2,
+        "omega": 0.3,
+        "gradient_fraction": 0.0015216227664802684,
+        "torque_norm": 0.22259140236778688,
+        "power": 1.9602031182641314e-05,
+        "heat": 1.9602031182641314e-05,
+        "power_residual": 0.0,
+        "equation_residual": 1.3149675919176532e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 0.01,
+        "drag": 0.2,
+        "omega": 1.0,
+        "gradient_fraction": 0.009761641303939424,
+        "torque_norm": 0.2235143570056234,
+        "power": 0.0001786392095841868,
+        "heat": 0.00017863920958418683,
+        "power_residual": -2.710505431213761e-20,
+        "equation_residual": 1.174257350435831e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 0.01,
+        "drag": 0.0,
+        "omega": 0.03,
+        "gradient_fraction": 3.754245753026063e-11,
+        "torque_norm": 0.2224222196772549,
+        "power": -0.0,
+        "heat": 0.0,
+        "power_residual": -0.0,
+        "equation_residual": 1.0569139069526324e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 0.01,
+        "drag": 0.0,
+        "omega": 0.3,
+        "gradient_fraction": 3.788684540392607e-07,
+        "torque_norm": 0.22242228666977204,
+        "power": -0.0,
+        "heat": 0.0,
+        "power_residual": -0.0,
+        "equation_residual": 1.585284304043737e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 0.01,
+        "drag": 0.0,
+        "omega": 1.0,
+        "gradient_fraction": 5.1522077581387934e-05,
+        "torque_norm": 0.22242823597780298,
+        "power": -0.0,
+        "heat": 0.0,
+        "power_residual": -0.0,
+        "equation_residual": 1.21940287239821e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 1.0,
+        "drag": 0.2,
+        "omega": 0.03,
+        "gradient_fraction": 1.7198674779607282e-05,
+        "torque_norm": 0.22242415441744992,
+        "power": 2.045612109100641e-07,
+        "heat": 2.0456121091006408e-07,
+        "power_residual": 2.6469779601696886e-23,
+        "equation_residual": 1.228422489462237e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 1.0,
+        "drag": 0.2,
+        "omega": 0.3,
+        "gradient_fraction": 0.01396388469429147,
+        "torque_norm": 0.22399387544481641,
+        "power": 3.588888009512493e-05,
+        "heat": 3.588888009512492e-05,
+        "power_residual": 1.3552527156068805e-20,
+        "equation_residual": 1.918822182900287e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 1.0,
+        "drag": 0.2,
+        "omega": 1.0,
+        "gradient_fraction": 0.3532403470963287,
+        "torque_norm": 0.2765824084363208,
+        "power": 0.0007685354958082604,
+        "heat": 0.000768535495808261,
+        "power_residual": -5.421010862427522e-19,
+        "equation_residual": 2.860616778924947e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 1.0,
+        "drag": 0.0,
+        "omega": 0.03,
+        "gradient_fraction": 3.788684540392607e-07,
+        "torque_norm": 0.22242228666977204,
+        "power": -0.0,
+        "heat": 0.0,
+        "power_residual": -0.0,
+        "equation_residual": 1.585284304043737e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 1.0,
+        "drag": 0.0,
+        "omega": 0.3,
+        "gradient_fraction": 0.015153787614133246,
+        "torque_norm": 0.22413065059322307,
+        "power": -0.0,
+        "heat": 0.0,
+        "power_residual": -0.0,
+        "equation_residual": 2.104614749068495e-16
+      },
+      {
+        "test": "direct_spinor_angular",
+        "radius": 5,
+        "inertia": 1.0,
+        "drag": 0.0,
+        "omega": 1.0,
+        "gradient_fraction": 0.9994828400718695,
+        "torque_norm": 9.802522603244965,
+        "power": -0.0,
+        "heat": 0.0,
+        "power_residual": -0.0,
+        "equation_residual": 1.3427598865654955e-14
+      }
+    ]
+  },
+  "literal_stdout": [
+    "{\"analytic_mass\": 0.05420879392145266, \"numerical_mass\": 0.05420879392145268, \"outer_length\": 30.0, \"residual\": 2.0816681711721685e-17, \"test\": \"sealed_integral\"}",
+    "{\"analytic_mass\": 0.7767108256059801, \"numerical_mass\": 0.7767108256059803, \"outer_length\": 300.0, \"residual\": 1.1102230246251565e-16, \"test\": \"sealed_integral\"}",
+    "{\"analytic_mass\": 8.032987789018287, \"numerical_mass\": 8.032987789018286, \"outer_length\": 3000.0, \"residual\": -1.7763568394002505e-15, \"test\": \"sealed_integral\"}",
+    "{\"analytic_mass\": 26.846358117640893, \"numerical_mass\": 26.8463581176409, \"outer_length\": 10000.0, \"residual\": 7.105427357601002e-15, \"test\": \"sealed_integral\"}",
+    "{\"halfspace_mass\": 0.2282866772409319, \"local_infinite_limit\": 0.03266338723075152, \"local_mass\": 0.03223900197172946, \"outer_length\": 1000.0, \"test\": \"exchange_integral\"}",
+    "{\"halfspace_mass\": 0.38231202592979335, \"local_infinite_limit\": 0.03266338723075152, \"local_mass\": 0.03262094594051892, \"outer_length\": 10000.0, \"test\": \"exchange_integral\"}",
+    "{\"halfspace_mass\": 0.5376931995565282, \"local_infinite_limit\": 0.03266338723075152, \"local_mass\": 0.03265914309896366, \"outer_length\": 100000.0, \"test\": \"exchange_integral\"}",
+    "{\"halfspace_mass\": 0.6932116873678961, \"local_infinite_limit\": 0.03266338723075152, \"local_mass\": 0.032662962817569974, \"outer_length\": 1000000.0, \"test\": \"exchange_integral\"}",
+    "{\"infrared_coefficient\": 0.06754745576155852, \"measured\": 0.0675408210904152, \"relative_difference\": -9.822236927370387e-05, \"test\": \"halfspace_log_slope\"}",
+    "{\"analytic_inertance\": 400.0, \"integrated_inertance\": 399.9999999999999, \"k\": 0.01, \"residual\": -1.1368683772161603e-13, \"test\": \"potential_halfspace\"}",
+    "{\"analytic_inertance\": 40.0, \"integrated_inertance\": 39.99999999999999, \"k\": 0.1, \"residual\": -7.105427357601002e-15, \"test\": \"potential_halfspace\"}",
+    "{\"analytic_inertance\": 4.0, \"integrated_inertance\": 4.0, \"k\": 1.0, \"residual\": 0.0, \"test\": \"potential_halfspace\"}",
+    "{\"analytic_inertance\": 0.4, \"integrated_inertance\": 0.4, \"k\": 10.0, \"residual\": 0.0, \"test\": \"potential_halfspace\"}",
+    "{\"fractional_change\": 1.3133418108601802e-07, \"law\": \"sealed\", \"mass_1e4\": 0.10630861821422108, \"mass_1e6\": 0.10630863217617639, \"stiffness\": 0.01, \"test\": \"positive_width_stiffness\"}",
+    "{\"fractional_change\": 6.392664175791651e-13, \"law\": \"local\", \"mass_1e4\": 0.020691657747127147, \"mass_1e6\": 0.020691657747140376, \"stiffness\": 0.01, \"test\": \"positive_width_stiffness\"}",
+    "{\"fractional_change\": 5.738185482329072e-10, \"law\": \"halfspace\", \"mass_1e4\": 0.04577186032337216, \"mass_1e6\": 0.0457718603496369, \"stiffness\": 0.01, \"test\": \"positive_width_stiffness\"}",
+    "{\"drag\": 0.2, \"equation_residual\": 1.1676924332388708e-16, \"gradient_fraction\": 1.6667582677946082e-05, \"heat\": 2.036345358648625e-07, \"inertia\": 0.01, \"omega\": 0.03, \"power\": 2.0363453586486272e-07, \"power_residual\": 2.117582368135751e-22, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.2224240705277531}",
+    "{\"drag\": 0.2, \"equation_residual\": 1.3149675919176532e-16, \"gradient_fraction\": 0.0015216227664802684, \"heat\": 1.9602031182641314e-05, \"inertia\": 0.01, \"omega\": 0.3, \"power\": 1.9602031182641314e-05, \"power_residual\": 0.0, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.22259140236778688}",
+    "{\"drag\": 0.2, \"equation_residual\": 1.174257350435831e-16, \"gradient_fraction\": 0.009761641303939424, \"heat\": 0.00017863920958418683, \"inertia\": 0.01, \"omega\": 1.0, \"power\": 0.0001786392095841868, \"power_residual\": -2.710505431213761e-20, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.2235143570056234}",
+    "{\"drag\": 0.0, \"equation_residual\": 1.0569139069526324e-16, \"gradient_fraction\": 3.754245753026063e-11, \"heat\": 0.0, \"inertia\": 0.01, \"omega\": 0.03, \"power\": -0.0, \"power_residual\": -0.0, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.2224222196772549}",
+    "{\"drag\": 0.0, \"equation_residual\": 1.585284304043737e-16, \"gradient_fraction\": 3.788684540392607e-07, \"heat\": 0.0, \"inertia\": 0.01, \"omega\": 0.3, \"power\": -0.0, \"power_residual\": -0.0, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.22242228666977204}",
+    "{\"drag\": 0.0, \"equation_residual\": 1.21940287239821e-16, \"gradient_fraction\": 5.1522077581387934e-05, \"heat\": 0.0, \"inertia\": 0.01, \"omega\": 1.0, \"power\": -0.0, \"power_residual\": -0.0, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.22242823597780298}",
+    "{\"drag\": 0.2, \"equation_residual\": 1.228422489462237e-16, \"gradient_fraction\": 1.7198674779607282e-05, \"heat\": 2.0456121091006408e-07, \"inertia\": 1.0, \"omega\": 0.03, \"power\": 2.045612109100641e-07, \"power_residual\": 2.6469779601696886e-23, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.22242415441744992}",
+    "{\"drag\": 0.2, \"equation_residual\": 1.918822182900287e-16, \"gradient_fraction\": 0.01396388469429147, \"heat\": 3.588888009512492e-05, \"inertia\": 1.0, \"omega\": 0.3, \"power\": 3.588888009512493e-05, \"power_residual\": 1.3552527156068805e-20, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.22399387544481641}",
+    "{\"drag\": 0.2, \"equation_residual\": 2.860616778924947e-16, \"gradient_fraction\": 0.3532403470963287, \"heat\": 0.000768535495808261, \"inertia\": 1.0, \"omega\": 1.0, \"power\": 0.0007685354958082604, \"power_residual\": -5.421010862427522e-19, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.2765824084363208}",
+    "{\"drag\": 0.0, \"equation_residual\": 1.585284304043737e-16, \"gradient_fraction\": 3.788684540392607e-07, \"heat\": 0.0, \"inertia\": 1.0, \"omega\": 0.03, \"power\": -0.0, \"power_residual\": -0.0, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.22242228666977204}",
+    "{\"drag\": 0.0, \"equation_residual\": 2.104614749068495e-16, \"gradient_fraction\": 0.015153787614133246, \"heat\": 0.0, \"inertia\": 1.0, \"omega\": 0.3, \"power\": -0.0, \"power_residual\": -0.0, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 0.22413065059322307}",
+    "{\"drag\": 0.0, \"equation_residual\": 1.3427598865654955e-14, \"gradient_fraction\": 0.9994828400718695, \"heat\": 0.0, \"inertia\": 1.0, \"omega\": 1.0, \"power\": -0.0, \"power_residual\": -0.0, \"radius\": 5, \"test\": \"direct_spinor_angular\", \"torque_norm\": 9.802522603244965}"
+  ]
+}

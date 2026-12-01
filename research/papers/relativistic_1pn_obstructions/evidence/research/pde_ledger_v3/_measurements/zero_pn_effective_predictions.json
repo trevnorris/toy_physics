@@ -1,0 +1,533 @@
+{
+  "stage": "predictions_written_before_reserved_evaluation",
+  "timestamp_utc": "2026-11-27T22:01:43.575098+00:00",
+  "config": {
+    "base_commit": "89ab484edf54cd71b0dec3b3a46cfe54a48b0168",
+    "rho_3": 1.0,
+    "delta_phi": 0.02,
+    "c_s": 1.0,
+    "c_gamma": 1.0,
+    "c_w": 1.0,
+    "c": 1.0,
+    "rim_ratios": [
+      0.0,
+      0.5
+    ],
+    "calibration_radii": [
+      1.0,
+      4.0
+    ],
+    "reserved_radii": [
+      7.0,
+      10.0
+    ],
+    "pair_separations": [
+      40.0,
+      80.0
+    ],
+    "kepler_separations": [
+      40.0,
+      80.0,
+      160.0
+    ],
+    "predecessor_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json",
+    "prediction_manifest": "research/pde_ledger_v3/_measurements/zero_pn_effective_predictions.json",
+    "ode_duration_in_inverse_kepler": 0.15,
+    "ode_steps": [
+      128,
+      256
+    ],
+    "tangential_fraction_of_circular": 0.5,
+    "comparison_energy_endpoint_fraction": 0.99
+  },
+  "source_hashes": {
+    "/var/projects/toy_physics/software/stage1_solver/tools/zero_pn_effective_prepare.py": "ec6aff8fc04d7d4abe657846b829dec486cc924fa5a8eb457ad0503739e3a10e",
+    "software/stage1_solver/tools/zero_pn_effective_m3_config.json": "a9173b2689e32418dbced8469d207b1b360c642b932cc92dd5af2cd93b3ba393",
+    "research/pde_ledger_v3/_measurements/zero_pn_effective_closeout.json": "7a7d6f68720fc5703c815f070bd595bef50a32a24506febbacf01d9fc2ae6b55"
+  },
+  "neutral_mode_fraction_from_m1": 0.33333333333333187,
+  "groups": [
+    {
+      "rim_ratio": 0.0,
+      "isolated": [
+        {
+          "R_input": 1.0,
+          "R": 0.9999999999999999,
+          "B": 0.0025132741228718345,
+          "D": 0.25132741228718347,
+          "C": 0.25132741228718347,
+          "M": 0.005026548245743666,
+          "M_flow": 0.0016755160819145567,
+          "M_rim": 0.0,
+          "M_int": 0.00335103216382911,
+          "M_body": 0.00335103216382911,
+          "E_flow": 0.002513274122871835,
+          "E_rim": 0.0,
+          "E_int": 0.002513274122871835,
+          "C_over_D": 1.0,
+          "D_over_M": 50.00000000000003,
+          "C_over_M": 50.00000000000003,
+          "G_eff": 198.94367886486938
+        },
+        {
+          "R_input": 4.0,
+          "R": 3.9999999999999996,
+          "B": 0.04021238596594935,
+          "D": 1.0053096491487339,
+          "C": 1.0053096491487339,
+          "M": 0.02010619298297467,
+          "M_flow": 0.006702064327658228,
+          "M_rim": 0.0,
+          "M_int": 0.01340412865531644,
+          "M_body": 0.01340412865531644,
+          "E_flow": 0.01005309649148734,
+          "E_rim": 0.0,
+          "E_int": 0.01005309649148734,
+          "C_over_D": 1.0,
+          "D_over_M": 50.00000000000002,
+          "C_over_M": 50.00000000000002,
+          "G_eff": 198.94367886486936
+        }
+      ],
+      "reserved_predictions": [
+        {
+          "R": 6.999999999999999,
+          "D": 1.7592918860102844,
+          "C": 1.7592918860102844,
+          "M": 0.03518583772020567,
+          "R_input": 7.0,
+          "C_over_D": 1.0,
+          "C_over_M": 50.00000000000003,
+          "D_over_M": 50.00000000000003
+        },
+        {
+          "R": 9.999999999999998,
+          "D": 2.5132741228718345,
+          "C": 2.5132741228718345,
+          "M": 0.05026548245743667,
+          "R_input": 10.0,
+          "C_over_D": 1.0,
+          "C_over_M": 50.00000000000003,
+          "D_over_M": 50.00000000000003
+        }
+      ],
+      "pair_predictions": [
+        {
+          "d": 40.0,
+          "a1": 0.002500000000000002,
+          "a2": -0.0006250000000000002,
+          "G_eff": 198.94367886486938,
+          "inverse_square_ratio_d_to_2d": 4.0,
+          "oriented_swap_normalizations": [
+            198.94367886486938,
+            -198.94367886486938
+          ],
+          "potential_coefficient": 0.02010619298297468,
+          "potential_formula": "-potential_coefficient/r",
+          "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+          "energy_endpoint": 39.6,
+          "energy_at_endpoint": 5.077321460347104e-06
+        },
+        {
+          "d": 80.0,
+          "a1": 0.0006250000000000004,
+          "a2": -0.00015625000000000006,
+          "G_eff": 198.94367886486938,
+          "inverse_square_ratio_d_to_2d": 4.0,
+          "oriented_swap_normalizations": [
+            198.94367886486938,
+            -198.94367886486938
+          ],
+          "potential_coefficient": 0.02010619298297468,
+          "potential_formula": "-potential_coefficient/r",
+          "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+          "energy_endpoint": 79.2,
+          "energy_at_endpoint": 2.538660730173552e-06
+        }
+      ]
+    },
+    {
+      "rim_ratio": 0.5,
+      "isolated": [
+        {
+          "R_input": 1.0,
+          "R": 0.9999999999999999,
+          "B": 0.0037699111843077517,
+          "D": 0.25132741228718347,
+          "C": 0.25132741228718347,
+          "M": 0.007539822368615499,
+          "M_flow": 0.0016755160819145567,
+          "M_rim": 0.0008377580409572781,
+          "M_int": 0.005026548245743665,
+          "M_body": 0.005864306286700943,
+          "E_flow": 0.002513274122871835,
+          "E_rim": 0.001256637061435917,
+          "E_int": 0.003769911184307752,
+          "C_over_D": 1.0,
+          "D_over_M": 33.33333333333336,
+          "C_over_M": 33.33333333333336,
+          "G_eff": 88.41941282883087
+        },
+        {
+          "R_input": 4.0,
+          "R": 3.9999999999999996,
+          "B": 0.06031857894892403,
+          "D": 1.0053096491487339,
+          "C": 1.0053096491487339,
+          "M": 0.030159289474461996,
+          "M_flow": 0.006702064327658228,
+          "M_rim": 0.0033510321638291125,
+          "M_int": 0.02010619298297466,
+          "M_body": 0.023457225146803772,
+          "E_flow": 0.01005309649148734,
+          "E_rim": 0.005026548245743668,
+          "E_int": 0.015079644737231009,
+          "C_over_D": 1.0,
+          "D_over_M": 33.33333333333336,
+          "C_over_M": 33.33333333333336,
+          "G_eff": 88.41941282883087
+        }
+      ],
+      "reserved_predictions": [
+        {
+          "R": 6.999999999999999,
+          "D": 1.7592918860102844,
+          "C": 1.7592918860102844,
+          "M": 0.052778756580308485,
+          "R_input": 7.0,
+          "C_over_D": 1.0,
+          "C_over_M": 33.33333333333336,
+          "D_over_M": 33.33333333333336
+        },
+        {
+          "R": 9.999999999999998,
+          "D": 2.5132741228718345,
+          "C": 2.5132741228718345,
+          "M": 0.07539822368615498,
+          "R_input": 10.0,
+          "C_over_D": 1.0,
+          "C_over_M": 33.33333333333336,
+          "D_over_M": 33.33333333333336
+        }
+      ],
+      "pair_predictions": [
+        {
+          "d": 40.0,
+          "a1": 0.0016666666666666679,
+          "a2": -0.00041666666666666696,
+          "G_eff": 88.41941282883087,
+          "inverse_square_ratio_d_to_2d": 4.0,
+          "oriented_swap_normalizations": [
+            88.41941282883087,
+            -88.41941282883087
+          ],
+          "potential_coefficient": 0.02010619298297468,
+          "potential_formula": "-potential_coefficient/r",
+          "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+          "energy_endpoint": 39.6,
+          "energy_at_endpoint": 5.077321460347104e-06
+        },
+        {
+          "d": 80.0,
+          "a1": 0.00041666666666666696,
+          "a2": -0.00010416666666666674,
+          "G_eff": 88.41941282883087,
+          "inverse_square_ratio_d_to_2d": 4.0,
+          "oriented_swap_normalizations": [
+            88.41941282883087,
+            -88.41941282883087
+          ],
+          "potential_coefficient": 0.02010619298297468,
+          "potential_formula": "-potential_coefficient/r",
+          "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+          "energy_endpoint": 79.2,
+          "energy_at_endpoint": 2.538660730173552e-06
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "test": "isolated_calibration",
+      "rim_ratio": 0.0,
+      "R_input": 1.0,
+      "R": 0.9999999999999999,
+      "B": 0.0025132741228718345,
+      "D": 0.25132741228718347,
+      "C": 0.25132741228718347,
+      "M": 0.005026548245743666,
+      "M_flow": 0.0016755160819145567,
+      "M_rim": 0.0,
+      "M_int": 0.00335103216382911,
+      "M_body": 0.00335103216382911,
+      "E_flow": 0.002513274122871835,
+      "E_rim": 0.0,
+      "E_int": 0.002513274122871835,
+      "C_over_D": 1.0,
+      "D_over_M": 50.00000000000003,
+      "C_over_M": 50.00000000000003,
+      "G_eff": 198.94367886486938
+    },
+    {
+      "test": "isolated_calibration",
+      "rim_ratio": 0.0,
+      "R_input": 4.0,
+      "R": 3.9999999999999996,
+      "B": 0.04021238596594935,
+      "D": 1.0053096491487339,
+      "C": 1.0053096491487339,
+      "M": 0.02010619298297467,
+      "M_flow": 0.006702064327658228,
+      "M_rim": 0.0,
+      "M_int": 0.01340412865531644,
+      "M_body": 0.01340412865531644,
+      "E_flow": 0.01005309649148734,
+      "E_rim": 0.0,
+      "E_int": 0.01005309649148734,
+      "C_over_D": 1.0,
+      "D_over_M": 50.00000000000002,
+      "C_over_M": 50.00000000000002,
+      "G_eff": 198.94367886486936
+    },
+    {
+      "test": "reserved_predeclaration",
+      "rim_ratio": 0.0,
+      "R": 6.999999999999999,
+      "D": 1.7592918860102844,
+      "C": 1.7592918860102844,
+      "M": 0.03518583772020567,
+      "R_input": 7.0,
+      "C_over_D": 1.0,
+      "C_over_M": 50.00000000000003,
+      "D_over_M": 50.00000000000003
+    },
+    {
+      "test": "reserved_predeclaration",
+      "rim_ratio": 0.0,
+      "R": 9.999999999999998,
+      "D": 2.5132741228718345,
+      "C": 2.5132741228718345,
+      "M": 0.05026548245743667,
+      "R_input": 10.0,
+      "C_over_D": 1.0,
+      "C_over_M": 50.00000000000003,
+      "D_over_M": 50.00000000000003
+    },
+    {
+      "test": "pair_predeclaration",
+      "rim_ratio": 0.0,
+      "d": 40.0,
+      "a1": 0.002500000000000002,
+      "a2": -0.0006250000000000002,
+      "G_eff": 198.94367886486938,
+      "inverse_square_ratio_d_to_2d": 4.0,
+      "oriented_swap_normalizations": [
+        198.94367886486938,
+        -198.94367886486938
+      ],
+      "potential_coefficient": 0.02010619298297468,
+      "potential_formula": "-potential_coefficient/r",
+      "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+      "energy_endpoint": 39.6,
+      "energy_at_endpoint": 5.077321460347104e-06
+    },
+    {
+      "test": "pair_predeclaration",
+      "rim_ratio": 0.0,
+      "d": 80.0,
+      "a1": 0.0006250000000000004,
+      "a2": -0.00015625000000000006,
+      "G_eff": 198.94367886486938,
+      "inverse_square_ratio_d_to_2d": 4.0,
+      "oriented_swap_normalizations": [
+        198.94367886486938,
+        -198.94367886486938
+      ],
+      "potential_coefficient": 0.02010619298297468,
+      "potential_formula": "-potential_coefficient/r",
+      "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+      "energy_endpoint": 79.2,
+      "energy_at_endpoint": 2.538660730173552e-06
+    },
+    {
+      "test": "kepler_drag",
+      "rim_ratio": 0.0,
+      "d": 40.0,
+      "omega_K": 0.008838834764831847,
+      "mu_reduced": 0.004021238596594933,
+      "raw_gamma": 8.418858142948453e-39,
+      "raw_gamma_over_mu_omega": 2.3686360467214397e-34,
+      "v_over_c": 0.3535533905932739,
+      "leading_ratio_coefficient_of_v_over_c_power5": 0.0,
+      "leading_ratio": 0.0,
+      "scope": "Leading 2.5PN scaling; fixed-ratio unequal pair, quasi-equilibrium radii. Not a full relativistic radiation calculation."
+    },
+    {
+      "test": "kepler_drag",
+      "rim_ratio": 0.0,
+      "d": 80.0,
+      "omega_K": 0.003125000000000001,
+      "mu_reduced": 0.004021238596594933,
+      "raw_gamma": 2.3385717063745704e-40,
+      "raw_gamma_over_mu_omega": 1.860976234221807e-35,
+      "v_over_c": 0.2500000000000001,
+      "leading_ratio_coefficient_of_v_over_c_power5": 0.0,
+      "leading_ratio": 0.0,
+      "scope": "Leading 2.5PN scaling; fixed-ratio unequal pair, quasi-equilibrium radii. Not a full relativistic radiation calculation."
+    },
+    {
+      "test": "kepler_drag",
+      "rim_ratio": 0.0,
+      "d": 160.0,
+      "omega_K": 0.001104854345603981,
+      "mu_reduced": 0.004021238596594933,
+      "raw_gamma": 5.846429265936426e-41,
+      "raw_gamma_over_mu_omega": 1.3159089148452443e-35,
+      "v_over_c": 0.17677669529663695,
+      "leading_ratio_coefficient_of_v_over_c_power5": 0.0,
+      "leading_ratio": 0.0,
+      "scope": "Leading 2.5PN scaling; fixed-ratio unequal pair, quasi-equilibrium radii. Not a full relativistic radiation calculation."
+    },
+    {
+      "test": "isolated_calibration",
+      "rim_ratio": 0.5,
+      "R_input": 1.0,
+      "R": 0.9999999999999999,
+      "B": 0.0037699111843077517,
+      "D": 0.25132741228718347,
+      "C": 0.25132741228718347,
+      "M": 0.007539822368615499,
+      "M_flow": 0.0016755160819145567,
+      "M_rim": 0.0008377580409572781,
+      "M_int": 0.005026548245743665,
+      "M_body": 0.005864306286700943,
+      "E_flow": 0.002513274122871835,
+      "E_rim": 0.001256637061435917,
+      "E_int": 0.003769911184307752,
+      "C_over_D": 1.0,
+      "D_over_M": 33.33333333333336,
+      "C_over_M": 33.33333333333336,
+      "G_eff": 88.41941282883087
+    },
+    {
+      "test": "isolated_calibration",
+      "rim_ratio": 0.5,
+      "R_input": 4.0,
+      "R": 3.9999999999999996,
+      "B": 0.06031857894892403,
+      "D": 1.0053096491487339,
+      "C": 1.0053096491487339,
+      "M": 0.030159289474461996,
+      "M_flow": 0.006702064327658228,
+      "M_rim": 0.0033510321638291125,
+      "M_int": 0.02010619298297466,
+      "M_body": 0.023457225146803772,
+      "E_flow": 0.01005309649148734,
+      "E_rim": 0.005026548245743668,
+      "E_int": 0.015079644737231009,
+      "C_over_D": 1.0,
+      "D_over_M": 33.33333333333336,
+      "C_over_M": 33.33333333333336,
+      "G_eff": 88.41941282883087
+    },
+    {
+      "test": "reserved_predeclaration",
+      "rim_ratio": 0.5,
+      "R": 6.999999999999999,
+      "D": 1.7592918860102844,
+      "C": 1.7592918860102844,
+      "M": 0.052778756580308485,
+      "R_input": 7.0,
+      "C_over_D": 1.0,
+      "C_over_M": 33.33333333333336,
+      "D_over_M": 33.33333333333336
+    },
+    {
+      "test": "reserved_predeclaration",
+      "rim_ratio": 0.5,
+      "R": 9.999999999999998,
+      "D": 2.5132741228718345,
+      "C": 2.5132741228718345,
+      "M": 0.07539822368615498,
+      "R_input": 10.0,
+      "C_over_D": 1.0,
+      "C_over_M": 33.33333333333336,
+      "D_over_M": 33.33333333333336
+    },
+    {
+      "test": "pair_predeclaration",
+      "rim_ratio": 0.5,
+      "d": 40.0,
+      "a1": 0.0016666666666666679,
+      "a2": -0.00041666666666666696,
+      "G_eff": 88.41941282883087,
+      "inverse_square_ratio_d_to_2d": 4.0,
+      "oriented_swap_normalizations": [
+        88.41941282883087,
+        -88.41941282883087
+      ],
+      "potential_coefficient": 0.02010619298297468,
+      "potential_formula": "-potential_coefficient/r",
+      "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+      "energy_endpoint": 39.6,
+      "energy_at_endpoint": 5.077321460347104e-06
+    },
+    {
+      "test": "pair_predeclaration",
+      "rim_ratio": 0.5,
+      "d": 80.0,
+      "a1": 0.00041666666666666696,
+      "a2": -0.00010416666666666674,
+      "G_eff": 88.41941282883087,
+      "inverse_square_ratio_d_to_2d": 4.0,
+      "oriented_swap_normalizations": [
+        88.41941282883087,
+        -88.41941282883087
+      ],
+      "potential_coefficient": 0.02010619298297468,
+      "potential_formula": "-potential_coefficient/r",
+      "energy_transfer_formula": "potential_coefficient*(1/r_final-1/d)",
+      "energy_endpoint": 79.2,
+      "energy_at_endpoint": 2.538660730173552e-06
+    },
+    {
+      "test": "kepler_drag",
+      "rim_ratio": 0.5,
+      "d": 40.0,
+      "omega_K": 0.007216878364870325,
+      "mu_reduced": 0.006031857894892399,
+      "raw_gamma": 1.6471788166653152e-08,
+      "raw_gamma_over_mu_omega": 0.00037839053231427625,
+      "v_over_c": 0.28867513459481303,
+      "leading_ratio_coefficient_of_v_over_c_power5": 0.16,
+      "leading_ratio": 0.0003207501495497929,
+      "scope": "Leading 2.5PN scaling; fixed-ratio unequal pair, quasi-equilibrium radii. Not a full relativistic radiation calculation."
+    },
+    {
+      "test": "kepler_drag",
+      "rim_ratio": 0.5,
+      "d": 80.0,
+      "omega_K": 0.002551551815399145,
+      "mu_reduced": 0.006031857894892399,
+      "raw_gamma": 9.482046815690082e-10,
+      "raw_gamma_over_mu_omega": 6.160934642784603e-05,
+      "v_over_c": 0.2041241452319316,
+      "leading_ratio_coefficient_of_v_over_c_power5": 0.16,
+      "leading_ratio": 5.670115145331442e-05,
+      "scope": "Leading 2.5PN scaling; fixed-ratio unequal pair, quasi-equilibrium radii. Not a full relativistic radiation calculation."
+    },
+    {
+      "test": "kepler_drag",
+      "rim_ratio": 0.5,
+      "d": 160.0,
+      "omega_K": 0.0009021097956087907,
+      "mu_reduced": 0.006031857894892399,
+      "raw_gamma": 5.6857905014609164e-11,
+      "raw_gamma_over_mu_omega": 1.0449135322567216e-05,
+      "v_over_c": 0.14433756729740652,
+      "leading_ratio_coefficient_of_v_over_c_power5": 0.16,
+      "leading_ratio": 1.0023442173431029e-05,
+      "scope": "Leading 2.5PN scaling; fixed-ratio unequal pair, quasi-equilibrium radii. Not a full relativistic radiation calculation."
+    }
+  ]
+}

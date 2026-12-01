@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "calculations/results/verification_summary.json": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+    "PARAMETER_LEDGER.json": "cbfeeb9fd16dcbbfd9107b5c946f21d6a7ffe2432a82265048c73397dcd2936d",
+    "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
+    "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
+    "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+    "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+    "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+    "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+    "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50"
+  },
+  "figures": [
+    {
+      "file": "figures/trilogy_ledger.pdf",
+      "sha256": "b8c2a42fa29a11ef17ff86a44f66ce8a8f65c1f279d1299a5b2949fb0fc55e9e",
+      "scope": "Diagram of stipulated inputs, conditional consequences and unclosed fixed-action handoff; not a derivation across dashed links."
+    },
+    {
+      "file": "figures/orbits.pdf",
+      "sha256": "22bfce466ea3aeac514fa1f3e59435e8a48b6538b400e249839193573f9743ba",
+      "scope": "Saved Hamiltonian-truncated orbits and strength controls; residuals are not physical 2PN predictions."
+    },
+    {
+      "file": "figures/clocks_optics.pdf",
+      "sha256": "ce2b8ab04dec0ffc20fe67c410278b2d9b9af08abd81cca63f54a43fcfb7e03b",
+      "scope": "Algebraic constitutive illustrations, not new ray simulations. Global curve matched only through quadratic order."
+    },
+    {
+      "file": "figures/scalar_bounds.pdf",
+      "sha256": "a3677982c1a7ba3630007552108a6962ccb677526f81cabddc34703e48f3757f",
+      "scope": "Frozen independent one-observable curves. No joined likelihood. Eot-Wash shown only over digitized domain."
+    },
+    {
+      "file": "figures/quadrupole.pdf",
+      "sha256": "167cea658e4f7f5822898f4c2cce0690f768b8bdcf460777e606111555dd7d54",
+      "scope": "Saved 95-cubed quadrupole run compared to pinned continuum values and source-width factors; no PDE replay or convergence claim."
+    },
+    {
+      "file": "figures/binary_harmonics.pdf",
+      "sha256": "5aaeabf436e67cc7c9f45ec8392ffa4076ca4c5751291e0a8b384cc14d1753aa",
+      "scope": "Reweighted saved harmonics at fixed charges/orbits. Universal quadrupole separate; no static Yukawa double suppression and no strong-field inference."
+    }
+  ],
+  "renderer_sha256": "c3a90fcbcf1e2b197fbf696db5c9b803e2072ac77a90fc274a7e719b44ce02f6",
+  "policy": "No raster data or historical simulation replay; analytic plotting is labeled."
+}

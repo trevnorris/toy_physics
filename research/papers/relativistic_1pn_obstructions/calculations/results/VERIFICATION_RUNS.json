@@ -1,0 +1,1126 @@
+{
+  "scope": "Post-Round-2 author polish. Actual six engine and comparator invocations under one outer memory guard. These edits await Round 3 verification.",
+  "runs": [
+    {
+      "name": "round2-polish-sympy_corrected",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verify_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification/sympy_corrected.json"
+      ],
+      "source_sha256": "c62afc93b8f8a18d127b0ae54de4eb4afba734c9368114d5d4c8205761f3e579",
+      "input_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "output": "calculations/results/sympy_corrected.json",
+      "output_sha256": "7a23b9bc548728ac5d3c8fc5b0365fba12d9143d02212fcbadb290b48e161b4b",
+      "result_records": 405,
+      "engine_exit_code": 0,
+      "literal_stdout": "{\"id\": \"slab.variation\", \"kind\": \"exact\", \"expression\": \"-laph*th + vp + lam*rho/hh\"}\n{\"id\": \"slab.flux\", \"kind\": \"exact\", \"expression\": \"4*Pi*amp\"}\n{\"id\": \"slab.amplitude\", \"kind\": \"exact\", \"expression\": \"(1/4)*lam*ma/(Pi*hzero*th)\"}\n{\"id\": \"slab.lambda\", \"kind\": \"exact\", \"expression\": \"8*Pi*gg*hzero^2*th/(al*cc^2)\"}\n{\"id\": \"slab.pair\", \"kind\": \"exact\", \"expression\": \"-1/4*lam^2*ma*mb/(Pi*hzero^2*rr*th)\"}\n{\"id\": \"slab.force\", \"kind\": \"exact\", \"expression\": \"(1/4)*lam^2*ma*mb/(Pi*hzero^2*rr^2*th)\"}\n{\"id\": \"slab.fraction\", \"kind\": \"exact\", \"expression\": \"4*bt/al^2\"}\n{\"id\": \"s1.parent\", \"kind\": \"exact\", \"expression\": \"(1/8)*ma*(-4*cc^2*(2*cc^2 + eps*(2*phi - vv)) + eps^2*(-4*curv*phi^2 + 4*phi*vv + vv^2))/cc^2\"}\n{\"id\": \"s1.charge\", \"kind\": \"exact\", \"expression\": \"1 - 1/2*eps*vv/cc^2\"}\n{\"id\": \"s1.free4\", \"kind\": \"exact\", \"expression\": \"(1/8)*ma*vv^2/cc^2\"}\n{\"id\": \"s1.quadratic\", \"kind\": \"exact\", \"expression\": \"-1/2*curv*eps^2*ma/cc^2\"}\n{\"id\": \"kernel.green_laplacian\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"kernel.bih_laplacian\", \"kind\": \"exact\", \"expression\": \"-(1/4)/(Pi*(xx^2 + yy^2 + zz^2)^(1/2))\"}\n{\"id\": \"kernel.stationary_field\", \"kind\": \"exact\", \"expression\": \"-4*Pi*cs^2*gg*(ja0 + jb0)/(cs^2*kval^2 - eps*om^2*retard)\"}\n{\"id\": \"kernel.exchange\", \"kind\": \"exact\", \"expression\": \"4*Pi*gg*(cs^2*kval^2 + eps*om^2*retard)/(cs^2*kval^4)\"}\n{\"id\": \"kernel.inverse\", \"kind\": \"exact\", \"expression\": \"kval^(-2) + eps*om^2/(cs^2*kval^4)\"}\n{\"id\": \"kernel.mixed_time\", \"kind\": \"exact\", \"expression\": \"(1/8)*(vax*vbx + vay*vby)/(Pi*rr)\"}\n{\"id\": \"kernel.mixed_hessian_residual\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"kernel.dynamic_k_residual\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"kernel.dynamic_omega_residual\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"s1.pair\", \"kind\": \"exact\", \"expression\": \"(1/2)*gg*ma*mb*(2*cc^2 + eps*(-vax^2 + vax*vbx - vay^2 + vay*vby - vaz^2 - vbx^2 - vby^2 - vbz^2))/(cc^2*rr)\"}\n{\"id\": \"s2.pair\", \"kind\": \"exact\", \"expression\": \"(1/2)*gg*ma*mb*(2*cc^2*cs^2 + cc^2*eps*(vax*vbx + vay*vby) + cs^2*eps*kap*(vax^2 + vay^2 + vaz^2 + vbx^2 + vby^2 + vbz^2))/(cc^2*cs^2*rr)\"}\n{\"id\": \"s1.s2_difference\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"s1.A\", \"kind\": \"exact\", \"expression\": \"(1/8)*(ma^3 + mb^3)/(ma + mb)^3\"}\n{\"id\": \"s1.B\", \"kind\": \"exact\", \"expression\": \"(1/2)*(-ma^2 - ma*mb - mb^2)/(ma + mb)^2\"}\n{\"id\": \"s1.C\", \"kind\": \"exact\", \"expression\": \"(1/2)*ma*mb/(ma + mb)^2\"}\n{\"id\": \"s1.D\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"s1.curvature_D\", \"kind\": \"exact\", \"expression\": \"-1/2*curv\"}\n{\"id\": \"s2.B\", \"kind\": \"exact\", \"expression\": \"(1/2)*(-cc^2*ma*mb + cs^2*kap*(ma^2 + mb^2))/(cs^2*(ma + mb)^2)\"}\n{\"id\": \"s2.C\", \"kind\": \"exact\", \"expression\": \"(1/2)*cc^2*ma*mb/(cs^2*(ma + mb)^2)\"}\n{\"id\": \"s2.boost\", \"kind\": \"exact\", \"expression\": \"(-1/2*cc^2*ma*vx*wx - 1/2*cc^2*ma*vy*wy + (1/2)*cc^2*ma*wx^2 + (1/2)*cc^2*ma*wy^2 + (1/2)*cc^2*mb*vx*wx + (1/2)*cc^2*mb*vy*wy + (1/2)*cc^2*mb*wx^2 + (1/2)*cc^2*mb*wy^2 - cs^2*kap*ma*vx*wx - cs^2*kap*ma*vy*wy - cs^2*kap*ma*vz*wz + cs^2*kap*ma*wx^2 + cs^2*kap*ma*wy^2 + cs^2*kap*ma*wz^2 + cs^2*kap*mb*vx*wx + cs^2*kap*mb*vy*wy + cs^2*kap*mb*vz*wz + cs^2*kap*mb*wx^2 + cs^2*kap*mb*wy^2 + cs^2*kap*mb*wz^2 - 1/2*cs^2*ma*vx*wx - 1/2*cs^2*ma*vy*wy - cs^2*ma*vz*wz + (1/2)*cs^2*ma*wx^2 + (1/2)*cs^2*ma*wy^2 + cs^2*ma*wz^2 + (1/2)*cs^2*mb*vx*wx + (1/2)*cs^2*mb*vy*wy + cs^2*mb*vz*wz + (1/2)*cs^2*mb*wx^2 + (1/2)*cs^2*mb*wy^2 + cs^2*mb*wz^2)/(cs^2*(ma + mb))\"}\n{\"id\": \"s2.boost_residual\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"delaunay.average1\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"delaunay.average2\", \"kind\": \"exact\", \"expression\": \"jj^(-1)\"}\n{\"id\": \"delaunay.average3\", \"kind\": \"exact\", \"expression\": \"jj^(-3)\"}\n{\"id\": \"delaunay.H\", \"kind\": \"exact\", \"expression\": \"gm^4*ma^5*mb^5*(AA*(3*jd - 4*ld) + BB*(jd - 2*ld) + CC*(jd - ld) - DD*ld)/(cc^2*jd*ld^4*(ma + mb)^5)\"}\n{\"id\": \"delaunay.ratio\", \"kind\": \"exact\", \"expression\": \"(4/3)*AA + (2/3)*BB + (1/3)*CC + (1/3)*DD\"}\n{\"id\": \"s1.ratio\", \"kind\": \"exact\", \"expression\": \"-1/6\"}\n{\"id\": \"s2.ratio\", \"kind\": \"exact\", \"expression\": \"(1/6)*(cs^2*(ma^3 + mb^3) + (ma + mb)*(-cc^2*ma*mb + 2*cs^2*kap*(ma^2 + mb^2)))/(cs^2*(ma + mb)^3)\"}\n{\"id\": \"kernel.control_inverse\", \"kind\": \"exact\", \"expression\": \"kval^(-2) - 3*eps*om^2/(cs^2*kval^4)\"}\n{\"id\": \"kernel.control_s1_pair_delta\", \"kind\": \"exact\", \"expression\": \"-2*eps*gg*ma*mb*(vax*vbx + vay*vby)/(cc^2*rr)\"}\n{\"id\": \"kernel.control_s1_C_delta\", \"kind\": \"exact\", \"expression\": \"-2*ma*mb/(ma + mb)^2\"}\n{\"id\": \"kernel.control_s1_ratio_delta\", \"kind\": \"exact\", \"expression\": \"(2/3)*ma*mb/(ma + mb)^2\"}\n{\"id\": \"kernel.control_s2_pair_delta\", \"kind\": \"exact\", \"expression\": \"-2*eps*gg*ma*mb*(vax*vbx + vay*vby)/(cs^2*rr)\"}\n{\"id\": \"kernel.control_s2_C_delta\", \"kind\": \"exact\", \"expression\": \"-2*cc^2*ma*mb/(cs^2*(ma + mb)^2)\"}\n{\"id\": \"kernel.control_s2_ratio_delta\", \"kind\": \"exact\", \"expression\": \"(2/3)*cc^2*ma*mb/(cs^2*(ma + mb)^2)\"}\n{\"id\": \"kernel.control_boost_delta\", \"kind\": \"exact\", \"expression\": \"2*(cc^2*ma*vx*wx + cc^2*ma*vy*wy - cc^2*ma*wx^2 - cc^2*ma*wy^2 - cc^2*mb*vx*wx - cc^2*mb*vy*wy - cc^2*mb*wx^2 - cc^2*mb*wy^2 - cs^2*ma*vx*wx - cs^2*ma*vy*wy + cs^2*ma*wx^2 + cs^2*ma*wy^2 + cs^2*mb*vx*wx + cs^2*mb*vy*wy + cs^2*mb*wx^2 + cs^2*mb*wy^2)/(cs^2*(ma + mb))\"}\n{\"id\": \"s2.nu_form_residual\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"s2.testmass_fit\", \"kind\": \"exact\", \"expression\": \"5/2\"}\n{\"id\": \"s2.nu_independent_chi\", \"kind\": \"exact\", \"expression\": \"-13\"}\n{\"id\": \"s2.fitted_boost_coefficient\", \"kind\": \"exact\", \"expression\": \"7/2\"}\n{\"id\": \"s1.form_control_charge\", \"kind\": \"exact\", \"expression\": \"(cc^2 - 1/2*eps*vv*(deform + 1))/cc^2\"}\n{\"id\": \"s1.form_control_pair_delta\", \"kind\": \"exact\", \"expression\": \"(1/2)*deform*eps*gg*ma*mb*(-vax^2 - vay^2 - vaz^2 - vbx^2 - vby^2 - vbz^2)/(cc^2*rr)\"}\n{\"id\": \"s1.form_control_ratio_delta\", \"kind\": \"exact\", \"expression\": \"(1/3)*deform*(-ma^2 - mb^2)/(ma + mb)^2\"}\n{\"id\": \"s1.curvature_control_ratio_delta\", \"kind\": \"exact\", \"expression\": \"-1/6*curv\"}\n{\"id\": \"ppn.ratio\", \"kind\": \"exact\", \"expression\": \"-1/3*beta + (2/3)*gamma + 2/3\"}\n{\"id\": \"ppn.eh\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"ppn.linear\", \"kind\": \"exact\", \"expression\": \"4/3\"}\n{\"id\": \"t3b.beta0\", \"kind\": \"exact\", \"expression\": \"-alpha0^2\"}\n{\"id\": \"t3b.gamma\", \"kind\": \"exact\", \"expression\": \"1 - 2*fsc\"}\n{\"id\": \"t3b.beta\", \"kind\": \"exact\", \"expression\": \"1 - 1/2*fsc^2\"}\n{\"id\": \"t3b.ratio\", \"kind\": \"exact\", \"expression\": \"(1/6)*fsc^2 - 4/3*fsc + 1\"}\n{\"id\": \"clock.ne\", \"kind\": \"exact\", \"expression\": \"-al\"}\n{\"id\": \"clock.nlen\", \"kind\": \"exact\", \"expression\": \"(1/2)*al\"}\n{\"id\": \"clock.nm\", \"kind\": \"exact\", \"expression\": \"-al\"}\n{\"id\": \"clock.nmass\", \"kind\": \"exact\", \"expression\": \"-3/2*al\"}\n{\"id\": \"clock.nrad\", \"kind\": \"exact\", \"expression\": \"(1/2)*al\"}\n{\"id\": \"clock.bohr\", \"kind\": \"exact\", \"expression\": \"(1/2)*al\"}\n{\"id\": \"clock.rest\", \"kind\": \"exact\", \"expression\": \"(1/2)*al\"}\n{\"id\": \"clock.fine\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"clock.unmatched0\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"clock.unmatched1\", \"kind\": \"exact\", \"expression\": \"2\"}\n{\"id\": \"clock.unmatched2\", \"kind\": \"exact\", \"expression\": \"2\"}\n{\"id\": \"clock.coscaled0\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"clock.coscaled1\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"clock.coscaled2\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"clock.unmatched_fine\", \"kind\": \"exact\", \"expression\": \"-2\"}\n{\"id\": \"clock.coordinate_mass\", \"kind\": \"exact\", \"expression\": \"3*uu + 1\"}\n{\"id\": \"clock.metric_index\", \"kind\": \"exact\", \"expression\": \"2*uu + 1\"}\n{\"id\": \"optics.index\", \"kind\": \"exact\", \"expression\": \"al*b1*uu + (1/2)*al*uu^2*(-al*b1^2 + 2*b1^2 - 2*b2) + 1\"}\n{\"id\": \"optics.beta1\", \"kind\": \"exact\", \"expression\": \"2/al\"}\n{\"id\": \"optics.beta2\", \"kind\": \"exact\", \"expression\": \"(1/4)*(16 - 15*al)/al^2\"}\n{\"id\": \"optics.linear_coefficient\", \"kind\": \"exact\", \"expression\": \"-2 + 4/al\"}\n{\"id\": \"optics.p\", \"kind\": \"exact\", \"expression\": \"-b1^2/(b1^2 - 2*b2)\"}\n{\"id\": \"optics.cglobal\", \"kind\": \"exact\", \"expression\": \"-b1 + 2*b2/b1\"}\n{\"id\": \"optics.superposition_cross\", \"kind\": \"exact\", \"expression\": \"2*b2*ua*ub\"}\n{\"id\": \"t1.divergence0\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"t1.moving_dust0\", \"kind\": \"exact\", \"expression\": \"(1/2)*2^(1/2)*rho*(dustx^2 - dusty^2)\"}\n{\"id\": \"t1.dust0\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"t1.divergence1\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"t1.moving_dust1\", \"kind\": \"exact\", \"expression\": \"2^(1/2)*dustx*dusty*rho\"}\n{\"id\": \"t1.dust1\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"t1.divergence2\", \"kind\": \"exact\", \"expression\": \"1/2\"}\n{\"id\": \"t1.moving_dust2\", \"kind\": \"exact\", \"expression\": \"2^(1/2)*dustx*dustz*rho\"}\n{\"id\": \"t1.dust2\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"t1.divergence3\", \"kind\": \"exact\", \"expression\": \"1/2\"}\n{\"id\": \"t1.moving_dust3\", \"kind\": \"exact\", \"expression\": \"2^(1/2)*dusty*dustz*rho\"}\n{\"id\": \"t1.dust3\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"t1.divergence4\", \"kind\": \"exact\", \"expression\": \"2/3\"}\n{\"id\": \"t1.moving_dust4\", \"kind\": \"exact\", \"expression\": \"(1/6)*6^(1/2)*rho*(-dustx^2 - dusty^2 + 2*dustz^2)\"}\n{\"id\": \"t1.dust4\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"t1.angular0\", \"kind\": \"exact\", \"expression\": \"(32/5)*Pi\"}\n{\"id\": \"t1.angular1\", \"kind\": \"exact\", \"expression\": \"(32/5)*Pi\"}\n{\"id\": \"t1.angular2\", \"kind\": \"exact\", \"expression\": \"(16/5)*Pi\"}\n{\"id\": \"fp.hessian.0.0\", \"kind\": \"exact\", \"expression\": \"-1/2*a1*(k^2 - w^2) - a2*w^2 + a3*w^2 + (1/2)*a4*(k^2 - w^2) - 1/2*mh1 + (1/2)*mh2\"}\n{\"id\": \"fp.hessian.0.1\", \"kind\": \"exact\", \"expression\": \"k*w*(a2 - a3)\"}\n{\"id\": \"fp.hessian.0.2\", \"kind\": \"exact\", \"expression\": \"(1/2)*a3*k^2 - 1/2*a3*w^2 - 1/2*a4*(k^2 - w^2) - 1/2*mh2\"}\n{\"id\": \"fp.hessian.0.3\", \"kind\": \"exact\", \"expression\": \"-a3*w^2 - a4*(k^2 - w^2) - mh2\"}\n{\"id\": \"fp.hessian.0.4\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.0.5\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.0.6\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.0.7\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.0.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.0.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.1.1\", \"kind\": \"exact\", \"expression\": \"a1*k^2 - a1*w^2 - a2*k^2 + a2*w^2 + mh1\"}\n{\"id\": \"fp.hessian.1.2\", \"kind\": \"exact\", \"expression\": \"k*w*(-a2 + a3)\"}\n{\"id\": \"fp.hessian.1.3\", \"kind\": \"exact\", \"expression\": \"2*a3*k*w\"}\n{\"id\": \"fp.hessian.1.4\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.1.5\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.1.6\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.1.7\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.1.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.1.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.2.2\", \"kind\": \"exact\", \"expression\": \"-1/2*a1*(k^2 - w^2) + a2*k^2 - a3*k^2 + (1/2)*a4*(k^2 - w^2) - 1/2*mh1 + (1/2)*mh2\"}\n{\"id\": \"fp.hessian.2.3\", \"kind\": \"exact\", \"expression\": \"-a3*k^2 + a4*(k^2 - w^2) + mh2\"}\n{\"id\": \"fp.hessian.2.4\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.2.5\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.2.6\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.2.7\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.2.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.2.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.3.3\", \"kind\": \"exact\", \"expression\": \"-a1*(k^2 - w^2) + 2*a4*(k^2 - w^2) - mh1 + 2*mh2\"}\n{\"id\": \"fp.hessian.3.4\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.3.5\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.3.6\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.3.7\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.3.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.3.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.4.4\", \"kind\": \"exact\", \"expression\": \"a1*k^2 - a1*w^2 + a2*w^2 + mh1\"}\n{\"id\": \"fp.hessian.4.5\", \"kind\": \"exact\", \"expression\": \"-a2*k*w\"}\n{\"id\": \"fp.hessian.4.6\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.4.7\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.4.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.4.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.5.5\", \"kind\": \"exact\", \"expression\": \"-a1*k^2 + a1*w^2 + a2*k^2 - mh1\"}\n{\"id\": \"fp.hessian.5.6\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.5.7\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.5.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.5.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.6.6\", \"kind\": \"exact\", \"expression\": \"a1*k^2 - a1*w^2 + a2*w^2 + mh1\"}\n{\"id\": \"fp.hessian.6.7\", \"kind\": \"exact\", \"expression\": \"-a2*k*w\"}\n{\"id\": \"fp.hessian.6.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.6.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.7.7\", \"kind\": \"exact\", \"expression\": \"-a1*k^2 + a1*w^2 + a2*k^2 - mh1\"}\n{\"id\": \"fp.hessian.7.8\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.7.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.8.8\", \"kind\": \"exact\", \"expression\": \"-1/2*a1*k^2 + (1/2)*a1*w^2 - 1/2*mh1\"}\n{\"id\": \"fp.hessian.8.9\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.hessian.9.9\", \"kind\": \"exact\", \"expression\": \"-1/2*a1*k^2 + (1/2)*a1*w^2 - 1/2*mh1\"}\n{\"id\": \"fp.determinant\", \"kind\": \"exact\", \"expression\": \"(1/16)*mh1^3*(k^2 + mh1 - w^2)^5*(2*k^2*mh1 - 2*k^2*mh2 - mh1^2 + 4*mh1*mh2 - 2*mh1*w^2 + 2*mh2*w^2)\"}\n{\"id\": \"fp.trace_propagator\", \"kind\": \"exact\", \"expression\": \"4*(-k^2 + 2*mh1 + w^2)/(2*k^2*mh1 - 2*k^2*mh2 - mh1^2 + 4*mh1*mh2 - 2*mh1*w^2 + 2*mh2*w^2)\"}\n{\"id\": \"fp.det_low\", \"kind\": \"exact\", \"expression\": \"(1/80)*(ww - 14)*(ww - 2)^5\"}\n{\"id\": \"fp.trace_low\", \"kind\": \"exact\", \"expression\": \"20*(-ww - 1)/(ww - 14)\"}\n{\"id\": \"fp.pole_low0\", \"kind\": \"exact\", \"expression\": \"2\"}\n{\"id\": \"fp.multiplicity_low0\", \"kind\": \"exact\", \"expression\": \"5\"}\n{\"id\": \"fp.residue_low0\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.pole_low1\", \"kind\": \"exact\", \"expression\": \"14\"}\n{\"id\": \"fp.multiplicity_low1\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"fp.residue_low1\", \"kind\": \"exact\", \"expression\": \"-300\"}\n{\"id\": \"fp.det_tuned\", \"kind\": \"exact\", \"expression\": \"-3/16*(ww - 2)^5\"}\n{\"id\": \"fp.trace_tuned\", \"kind\": \"exact\", \"expression\": \"(4/3)*ww + 4/3\"}\n{\"id\": \"fp.pole_tuned0\", \"kind\": \"exact\", \"expression\": \"2\"}\n{\"id\": \"fp.multiplicity_tuned0\", \"kind\": \"exact\", \"expression\": \"5\"}\n{\"id\": \"fp.residue_tuned0\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.det_high\", \"kind\": \"exact\", \"expression\": \"(1/80)*(-ww - 16)*(ww - 2)^5\"}\n{\"id\": \"fp.trace_high\", \"kind\": \"exact\", \"expression\": \"20*(ww + 1)/(ww + 16)\"}\n{\"id\": \"fp.pole_high0\", \"kind\": \"exact\", \"expression\": \"-16\"}\n{\"id\": \"fp.multiplicity_high0\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"fp.residue_high0\", \"kind\": \"exact\", \"expression\": \"-300\"}\n{\"id\": \"fp.pole_high1\", \"kind\": \"exact\", \"expression\": \"2\"}\n{\"id\": \"fp.multiplicity_high1\", \"kind\": \"exact\", \"expression\": \"5\"}\n{\"id\": \"fp.residue_high1\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"fp.massless_trace\", \"kind\": \"exact\", \"expression\": \"2/(ep*(k - w)*(k + w))\"}\n{\"id\": \"fp.massless_residue\", \"kind\": \"exact\", \"expression\": \"-2/ep\"}\n{\"id\": \"fp.vector_kinetic0\", \"kind\": \"exact\", \"expression\": \"-1\"}\n{\"id\": \"fp.vector_kinetic1\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"fp.exchange_massless\", \"kind\": \"exact\", \"expression\": \"-1/2\"}\n{\"id\": \"fp.exchange_massive\", \"kind\": \"exact\", \"expression\": \"-1/3\"}\n{\"id\": \"fp.light_ratio\", \"kind\": \"exact\", \"expression\": \"3/4\"}\n{\"id\": \"fp.gamma\", \"kind\": \"exact\", \"expression\": \"1/2\"}\n{\"id\": \"aether.s2\", \"kind\": \"exact\", \"expression\": \"-1/(c1 + c3 - 1)\"}\n{\"id\": \"aether.alpha1\", \"kind\": \"exact\", \"expression\": \"8*(c1*c4 + c3^2)/(c1^2 - 2*c1 - c3^2)\"}\n{\"id\": \"aether.alpha2\", \"kind\": \"exact\", \"expression\": \"(-4*(c1*c4 + c3^2)*(c1 + c2 + c3)*(c1 + c4 - 2) + (c1 + 2*c3 - c4)*(-c1^2 + 2*c1 + c3^2)*(2*c1 + 3*c2 + c3 + c4))/((c1 + c2 + c3)*(c1 + c4 - 2)*(-c1^2 + 2*c1 + c3^2))\"}\n{\"id\": \"aether.zero4\", \"kind\": \"exact\", \"expression\": \"-c3^2/c1\"}\n{\"id\": \"aether.zero2\", \"kind\": \"exact\", \"expression\": \"(1/3)*(-c1*(2*c1 + c3) + c3^2)/c1\"}\n{\"id\": \"aether.zero_alpha1\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"aether.zero_alpha2\", \"kind\": \"exact\", \"expression\": \"0\"}\n{\"id\": \"aether.speed_inverse\", \"kind\": \"exact\", \"expression\": \"1 - 1/(ds + 1)^2\"}\n{\"id\": \"kepler.0.1.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.099500832639235995397922769327884\"}\n{\"id\": \"kepler.0.1.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.099500832639235995397922769327884\"}\n{\"id\": \"kepler.0.1.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"6.2747452341920146878052235952731e-43\"}\n{\"id\": \"kepler.0.1.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.19900166527847199079584553865577\"}\n{\"id\": \"kepler.0.1.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.19900166527847199079584553865577\"}\n{\"id\": \"kepler.0.1.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.49252080904339641382789377344385\"}\n{\"id\": \"kepler.0.1.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.0.1.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.49252080904339641382789377344385\"}\n{\"id\": \"kepler.0.1.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.0.1.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"-8.711858490014710441400132405483e-49\"}\n{\"id\": \"kepler.0.1.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.48745253789638846063962825665093\"}\n{\"id\": \"kepler.0.1.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.1.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.48745253789638846063962825665093\"}\n{\"id\": \"kepler.0.1.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"-8.711858490014710441400132405483e-49\"}\n{\"id\": \"kepler.0.1.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"5.7397185098744507225035963731555e-42\"}\n{\"id\": \"kepler.0.2.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.019734663117030270190421991941716\"}\n{\"id\": \"kepler.0.2.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"3.4847433960058841765600529621932e-48\"}\n{\"id\": \"kepler.0.2.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.019734663117030270190421991941716\"}\n{\"id\": \"kepler.0.2.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.2.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"-1.301560607987974811742418798817e-43\"}\n{\"id\": \"kepler.0.2.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"3.4847433960058841765600529621932e-48\"}\n{\"id\": \"kepler.0.2.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.039469326234060540380843983883432\"}\n{\"id\": \"kepler.0.2.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"3.4847433960058841765600529621932e-48\"}\n{\"id\": \"kepler.0.2.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.039469326234060540380843983883432\"}\n{\"id\": \"kepler.0.2.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.2.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.2.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"3.4847433960058841765600529621932e-48\"}\n{\"id\": \"kepler.0.2.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.048676631185083696577403750000625\"}\n{\"id\": \"kepler.0.2.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.2.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.048676631185083696577403750000625\"}\n{\"id\": \"kepler.0.2.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.2.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"-7.1746481373430634031294954664444e-43\"}\n{\"id\": \"kepler.0.2.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.2.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"3.4847433960058841765600529621932e-48\"}\n{\"id\": \"kepler.0.2.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.048339854882447148263486909081276\"}\n{\"id\": \"kepler.0.2.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.2.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.048339854882447148263486909081276\"}\n{\"id\": \"kepler.0.2.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"3.4847433960058841765600529621932e-48\"}\n{\"id\": \"kepler.0.2.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.3.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.0043996567083621926833681529795467\"}\n{\"id\": \"kepler.0.3.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.0.3.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0043996567083621926833681529795467\"}\n{\"id\": \"kepler.0.3.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.3.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"-2.2810854380862449317027222703471e-43\"}\n{\"id\": \"kepler.0.3.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"-1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.0.3.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.0087993134167243853667363059590935\"}\n{\"id\": \"kepler.0.3.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.3.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0087993134167243853667363059590935\"}\n{\"id\": \"kepler.0.3.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.3.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"-3.5873240686715317015647477332222e-43\"}\n{\"id\": \"kepler.0.3.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.3.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.0072222710580102421491771453747835\"}\n{\"id\": \"kepler.0.3.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"2.1779646225036776103500331013708e-48\"}\n{\"id\": \"kepler.0.3.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0072222710580102421491771453747835\"}\n{\"id\": \"kepler.0.3.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.3.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"-8.9683101716788292539118693330555e-44\"}\n{\"id\": \"kepler.0.3.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"2.1779646225036776103500331013708e-48\"}\n{\"id\": \"kepler.0.3.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"5.662708018509561786910086063564e-48\"}\n{\"id\": \"kepler.0.3.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.0071846093192669275814091797976594\"}\n{\"id\": \"kepler.0.3.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.3.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.0071846093192669275814091797976594\"}\n{\"id\": \"kepler.0.3.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"5.662708018509561786910086063564e-48\"}\n{\"id\": \"kepler.0.3.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"8.9683101716788292539118693330555e-44\"}\n{\"id\": \"kepler.0.6.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.000061541420596483405207710930956768\"}\n{\"id\": \"kepler.0.6.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-3.0927097639552222066970470039465e-47\"}\n{\"id\": \"kepler.0.6.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.000061541420596483405207710930956768\"}\n{\"id\": \"kepler.0.6.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.6.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"-1.4211702561266983008672271913882e-43\"}\n{\"id\": \"kepler.0.6.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"-3.0927097639552222066970470039465e-47\"}\n{\"id\": \"kepler.0.6.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.00012308284119296681041542186191354\"}\n{\"id\": \"kepler.0.6.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-3.1798283488553693111110483280013e-47\"}\n{\"id\": \"kepler.0.6.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.00012308284119296681041542186191354\"}\n{\"id\": \"kepler.0.6.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.6.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"-1.6815581571897804851084754999479e-43\"}\n{\"id\": \"kepler.0.6.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"-3.1798283488553693111110483280013e-47\"}\n{\"id\": \"kepler.0.6.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.000050399636794425230449980232883032\"}\n{\"id\": \"kepler.0.6.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"6.0983009430102973089800926838381e-48\"}\n{\"id\": \"kepler.0.6.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.000050399636794425230449980232883032\"}\n{\"id\": \"kepler.0.6.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.6.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"-8.197596016300179864903818062246e-44\"}\n{\"id\": \"kepler.0.6.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"6.0983009430102973089800926838381e-48\"}\n{\"id\": \"kepler.0.6.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"-4.5737257072577229817350695128786e-48\"}\n{\"id\": \"kepler.0.6.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.000050248359502463838357543448559159\"}\n{\"id\": \"kepler.0.6.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.0.6.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.000050248359502463838357543448559159\"}\n{\"id\": \"kepler.0.6.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"-4.5737257072577229817350695128786e-48\"}\n{\"id\": \"kepler.0.6.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"2.1019476964872256063855943749349e-45\"}\n{\"id\": \"kepler.1.1.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.294108127239025847110183816389\"}\n{\"id\": \"kepler.1.1.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.294108127239025847110183816389\"}\n{\"id\": \"kepler.1.1.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"-3.0473116307920000934889522352659e-42\"}\n{\"id\": \"kepler.1.1.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.588216254478051694220367632778\"}\n{\"id\": \"kepler.1.1.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.588216254478051694220367632778\"}\n{\"id\": \"kepler.1.1.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"-1.1479437019748901445007192746311e-41\"}\n{\"id\": \"kepler.1.1.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.43045775716119544856608963850212\"}\n{\"id\": \"kepler.1.1.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.43045775716119544856608963850212\"}\n{\"id\": \"kepler.1.1.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"-8.711858490014710441400132405483e-49\"}\n{\"id\": \"kepler.1.1.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.37499427590109226572113559892633\"}\n{\"id\": \"kepler.1.1.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.1.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.37499427590109226572113559892633\"}\n{\"id\": \"kepler.1.1.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"-8.711858490014710441400132405483e-49\"}\n{\"id\": \"kepler.1.1.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.16737402709188346476963344633148\"}\n{\"id\": \"kepler.1.2.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.1.2.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.16737402709188346476963344633148\"}\n{\"id\": \"kepler.1.2.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"4.9797427830205764949189315135262e-43\"}\n{\"id\": \"kepler.1.2.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.1.2.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.33474805418376692953926689266297\"}\n{\"id\": \"kepler.1.2.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.33474805418376692953926689266297\"}\n{\"id\": \"kepler.1.2.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.11781492786490359353150641269854\"}\n{\"id\": \"kepler.1.2.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.11781492786490359353150641269854\"}\n{\"id\": \"kepler.1.2.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"1.4349296274686126806258990932889e-42\"}\n{\"id\": \"kepler.1.2.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.10670276724954492823183058450435\"}\n{\"id\": \"kepler.1.2.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.10670276724954492823183058450435\"}\n{\"id\": \"kepler.1.2.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.2.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"1.4349296274686126806258990932889e-42\"}\n{\"id\": \"kepler.1.3.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.10620050286893203436015710524113\"}\n{\"id\": \"kepler.1.3.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.1.3.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.10620050286893203436015710524113\"}\n{\"id\": \"kepler.1.3.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"2.3928820256306441002043455800618e-42\"}\n{\"id\": \"kepler.1.3.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"-1.7423716980029420882800264810966e-48\"}\n{\"id\": \"kepler.1.3.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.21240100573786406872031421048226\"}\n{\"id\": \"kepler.1.3.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.21240100573786406872031421048226\"}\n{\"id\": \"kepler.1.3.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"5.7397185098744507225035963731555e-42\"}\n{\"id\": \"kepler.1.3.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.048791521707965059488753515585814\"}\n{\"id\": \"kepler.1.3.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.048791521707965059488753515585814\"}\n{\"id\": \"kepler.1.3.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"5.2271150940088262648400794432898e-48\"}\n{\"id\": \"kepler.1.3.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.045135985697420094697139728874882\"}\n{\"id\": \"kepler.1.3.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.3.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.045135985697420094697139728874882\"}\n{\"id\": \"kepler.1.3.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"5.2271150940088262648400794432898e-48\"}\n{\"id\": \"kepler.1.3.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"-7.1746481373430634031294954664444e-43\"}\n{\"id\": \"kepler.1.6.0.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.033727069337241582732840217865208\"}\n{\"id\": \"kepler.1.6.0.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"8.711858490014710441400132405483e-49\"}\n{\"id\": \"kepler.1.6.0.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.033727069337241582732840217865208\"}\n{\"id\": \"kepler.1.6.0.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.6.0.residual.re\", \"kind\": \"numeric\", \"expression\": \"9.0082946820004066305779259417123e-43\"}\n{\"id\": \"kepler.1.6.0.residual.im\", \"kind\": \"numeric\", \"expression\": \"8.711858490014710441400132405483e-49\"}\n{\"id\": \"kepler.1.6.1.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.067454138674483165465680435730416\"}\n{\"id\": \"kepler.1.6.1.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-5.2271150940088262648400794432898e-48\"}\n{\"id\": \"kepler.1.6.1.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.067454138674483165465680435730416\"}\n{\"id\": \"kepler.1.6.1.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.6.1.residual.re\", \"kind\": \"numeric\", \"expression\": \"1.4349296274686126806258990932889e-42\"}\n{\"id\": \"kepler.1.6.1.residual.im\", \"kind\": \"numeric\", \"expression\": \"-5.2271150940088262648400794432898e-48\"}\n{\"id\": \"kepler.1.6.2.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"0.0075194733621506566817049474152261\"}\n{\"id\": \"kepler.1.6.2.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-1.1325416037019123573820172127128e-47\"}\n{\"id\": \"kepler.1.6.2.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0075194733621506566817049474152261\"}\n{\"id\": \"kepler.1.6.2.bessel.im\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.6.2.residual.re\", \"kind\": \"numeric\", \"expression\": \"2.6904930515036487761735607999166e-43\"}\n{\"id\": \"kepler.1.6.2.residual.im\", \"kind\": \"numeric\", \"expression\": \"-1.1325416037019123573820172127128e-47\"}\n{\"id\": \"kepler.1.6.3.quadrature.re\", \"kind\": \"numeric\", \"expression\": \"8.9296549522650782024351357156201e-48\"}\n{\"id\": \"kepler.1.6.3.quadrature.im\", \"kind\": \"numeric\", \"expression\": \"-0.0071671248162562509188343327182779\"}\n{\"id\": \"kepler.1.6.3.bessel.re\", \"kind\": \"numeric\", \"expression\": \"0.0\"}\n{\"id\": \"kepler.1.6.3.bessel.im\", \"kind\": \"numeric\", \"expression\": \"-0.0071671248162562509188343327182779\"}\n{\"id\": \"kepler.1.6.3.residual.re\", \"kind\": \"numeric\", \"expression\": \"8.9296549522650782024351357156201e-48\"}\n{\"id\": \"kepler.1.6.3.residual.im\", \"kind\": \"numeric\", \"expression\": \"-8.9683101716788292539118693330555e-44\"}\n{\"id\": \"kepler.quad_norm\", \"kind\": \"exact\", \"expression\": \"(8/3)*(-ct^2*ee^2 - 11*ee^2 + 12)/(ct*ee - 1)^6\"}\n{\"id\": \"kepler.pm0\", \"kind\": \"numeric\", \"expression\": \"1.0\"}\n{\"id\": \"kepler.scalar_quad0\", \"kind\": \"numeric\", \"expression\": \"0.16666666666666666666666666666667\"}\n{\"id\": \"kepler.pm1\", \"kind\": \"numeric\", \"expression\": \"1.0\"}\n{\"id\": \"kepler.scalar_quad1\", \"kind\": \"numeric\", \"expression\": \"0.16666666666666666666666666666667\"}\n{\"id\": \"kepler.threshold0\", \"kind\": \"exact\", \"expression\": \"1/2\"}\n{\"id\": \"kepler.threshold1\", \"kind\": \"exact\", \"expression\": \"3/2\"}\n{\"id\": \"kepler.threshold2\", \"kind\": \"exact\", \"expression\": \"5/2\"}\n{\"id\": \"bounds.sphere\", \"kind\": \"exact\", \"expression\": \"3*(y + 1)*(x*Cosh[x] - Sinh[x])*Exp[-y]/x^3\"}\n{\"id\": \"bounds.point_limit\", \"kind\": \"exact\", \"expression\": \"1\"}\n{\"id\": \"bounds.effective\", \"kind\": \"exact\", \"expression\": \"ampY*fsc/(ampY*fsc - fsc + 1)\"}\n{\"id\": \"bounds.alphaY\", \"kind\": \"exact\", \"expression\": \"-fsc/(fsc - 1)\"}\n{\"id\": \"bounds.gamma\", \"kind\": \"exact\", \"expression\": \"-2*ampY*fsc/(ampY*fsc - fsc + 1)\"}\n{\"id\": \"trilogy.two_faces\", \"kind\": \"exact\", \"expression\": \"face*uvel^2\"}\n{\"id\": \"trilogy.projection\", \"kind\": \"exact\", \"expression\": \"hzero*rho4\"}\n",
+      "literal_stderr": "",
+      "enclosing_guard_scope": "Successful serial driver, including comparator; no historical producer executed.",
+      "invocation": {
+        "command": [
+          "python3",
+          "calculations/run_verification.py",
+          "--input",
+          "calculations/verification_config.json",
+          "--output",
+          "_scratch/round2-polish-verification"
+        ],
+        "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+        "unit": "s11c-guard-aeb3351683e2",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 4294967296,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T19:16:36.709674+00:00",
+        "pool": "paper3-round2-polish-cas",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round2-polish-verification",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55140646912,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 4141105,
+          "startTicks": "342274586",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 44.34983833413571,
+        "unit": "s11c-guard-aeb3351683e2",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 44.278752552345395,
+          "childPid": 4141116
+        }
+      },
+      "child-outcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 44.278752552345395,
+        "childPid": 4141116
+      },
+      "limit-validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "4294967296",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            4294967296,
+            4294967296
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "effective-limits": {
+        "memory.max": "4294967296",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          4294967296,
+          4294967296
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration-validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      }
+    },
+    {
+      "name": "round2-polish-wolfram_final",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verify_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification/wolfram_final.json"
+      ],
+      "source_sha256": "becea501dfa63f71017dc7e6dc5ed412cc2ae259500a8d579713b790a22dfe80",
+      "input_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "output": "calculations/results/wolfram_final.json",
+      "output_sha256": "8fdfd09de2c12f390dedd4525ff6c780008cf1c1408bdeb4cffa49e73fbe52c0",
+      "result_records": 441,
+      "engine_exit_code": 0,
+      "literal_stdout": "\"{\\\"id\\\":\\\"slab.variation\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(lam*rho)\\\\/hh - laph*th + vp\\\"}\"\n\"{\\\"id\\\":\\\"slab.flux\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"4*amp*Pi\\\"}\"\n\"{\\\"id\\\":\\\"slab.amplitude\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(lam*ma)\\\\/(4*hzero*Pi*th)\\\"}\"\n\"{\\\"id\\\":\\\"slab.lambda\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(8*gg*hzero^2*Pi*th)\\\\/(al*cc^2)\\\"}\"\n\"{\\\"id\\\":\\\"slab.pair\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/4*(lam^2*ma*mb)\\\\/(hzero^2*Pi*rr*th)\\\"}\"\n\"{\\\"id\\\":\\\"slab.force\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(lam^2*ma*mb)\\\\/(4*hzero^2*Pi*rr^2*th)\\\"}\"\n\"{\\\"id\\\":\\\"slab.fraction\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(4*bt)\\\\/al^2\\\"}\"\n\"{\\\"id\\\":\\\"s1.parent\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(ma*(-8*cc^4 + 4*cc^2*eps*(-2*phi + vv) + eps^2*(-4*curv*phi^2 + vv*(4*phi + vv))))\\\\/(8*cc^2)\\\"}\"\n\"{\\\"id\\\":\\\"s1.charge\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 - (eps*vv)\\\\/(2*cc^2)\\\"}\"\n\"{\\\"id\\\":\\\"s1.free4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(ma*vv^2)\\\\/(8*cc^2)\\\"}\"\n\"{\\\"id\\\":\\\"s1.quadratic\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/2*(curv*eps^2*ma)\\\\/cc^2\\\"}\"\n\"{\\\"id\\\":\\\"kernel.green_laplacian\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kernel.bih_laplacian\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/4*1\\\\/(Pi*Sqrt[xx^2 + yy^2 + zz^2])\\\"}\"\n\"{\\\"id\\\":\\\"kernel.stationary_field\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(4*cs^2*gg*(ja0 + jb0)*Pi)\\\\/(-(cs^2*kval^2) + eps*om^2*retard)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.exchange\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(4*gg*Pi*(kval^2 + (eps*om^2*retard)\\\\/cs^2))\\\\/kval^4\\\"}\"\n\"{\\\"id\\\":\\\"kernel.inverse\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"kval^(-2) + (eps*om^2)\\\\/(cs^2*kval^4)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.mixed_time\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(vax*vbx + vay*vby)\\\\/(8*Pi*rr)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.mixed_hessian_residual\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kernel.dynamic_k_residual\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kernel.dynamic_omega_residual\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"s1.pair\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(gg*ma*mb*(2*cc^2 - eps*(vax^2 + vay^2 + vaz^2 - vax*vbx + vbx^2 - vay*vby + vby^2 + vbz^2)))\\\\/(2*cc^2*rr)\\\"}\"\n\"{\\\"id\\\":\\\"s2.pair\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(gg*ma*mb*(cc^2*(2*cs^2 + eps*vax*vbx + eps*vay*vby) + cs^2*eps*kap*(vax^2 + vay^2 + vaz^2 + vbx^2 + vby^2 + vbz^2)))\\\\/(2*cc^2*cs^2*rr)\\\"}\"\n\"{\\\"id\\\":\\\"s1.s2_difference\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"s1.A\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(ma^2 - ma*mb + mb^2)\\\\/(8*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"s1.B\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/2*(ma^2 + ma*mb + mb^2)\\\\/(ma + mb)^2\\\"}\"\n\"{\\\"id\\\":\\\"s1.C\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(ma*mb)\\\\/(2*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"s1.D\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"s1.curvature_D\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/2*curv\\\"}\"\n\"{\\\"id\\\":\\\"s2.B\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-(cc^2*ma*mb) + cs^2*kap*(ma^2 + mb^2))\\\\/(2*cs^2*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"s2.C\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(cc^2*ma*mb)\\\\/(2*cs^2*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"s2.boost\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"((cc^2 + cs^2*(1 + 2*kap))*(mb*wx*(vx + wx) + mb*wy*(vy + wy) + ma*(-(vx*wx) + wx^2 + wy*(-vy + wy))))\\\\/(2*cs^2*(ma + mb)) + ((1 + kap)*(-ma + mb)*vz*wz)\\\\/(ma + mb) + (1 + kap)*wz^2\\\"}\"\n\"{\\\"id\\\":\\\"s2.boost_residual\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"delaunay.average1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"delaunay.average2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"jj^(-1)\\\"}\"\n\"{\\\"id\\\":\\\"delaunay.average3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"jj^(-3)\\\"}\"\n\"{\\\"id\\\":\\\"delaunay.H\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(gm^4*((3*AA + BB + CC)*jd - (4*AA + 2*BB + CC + DD)*ld)*ma^5*mb^5)\\\\/(cc^2*jd*ld^4*(ma + mb)^5)\\\"}\"\n\"{\\\"id\\\":\\\"delaunay.ratio\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(4*AA + 2*BB + CC + DD)\\\\/3\\\"}\"\n\"{\\\"id\\\":\\\"s1.ratio\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/6\\\"}\"\n\"{\\\"id\\\":\\\"s2.ratio\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-(cc^2*ma*mb) + cs^2*((1 + 2*kap)*ma^2 - ma*mb + (1 + 2*kap)*mb^2))\\\\/(6*cs^2*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_inverse\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"kval^(-2) - (3*eps*om^2)\\\\/(cs^2*kval^4)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_s1_pair_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-2*eps*gg*ma*mb*(vax*vbx + vay*vby))\\\\/(cc^2*rr)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_s1_C_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-2*ma*mb)\\\\/(ma + mb)^2\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_s1_ratio_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(2*ma*mb)\\\\/(3*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_s2_pair_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-2*eps*gg*ma*mb*(vax*vbx + vay*vby))\\\\/(cs^2*rr)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_s2_C_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-2*cc^2*ma*mb)\\\\/(cs^2*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_s2_ratio_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(2*cc^2*ma*mb)\\\\/(3*cs^2*(ma + mb)^2)\\\"}\"\n\"{\\\"id\\\":\\\"kernel.control_boost_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(2*(cc - cs)*(cc + cs)*(ma*((vx - wx)*wx + (vy - wy)*wy) - mb*(wx*(vx + wx) + wy*(vy + wy))))\\\\/(cs^2*(ma + mb))\\\"}\"\n\"{\\\"id\\\":\\\"s2.nu_form_residual\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"s2.testmass_fit\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"s2.nu_independent_chi\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-13\\\"}\"\n\"{\\\"id\\\":\\\"s2.fitted_boost_coefficient\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"7\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"s1.form_control_charge\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 - ((1 + deform)*eps*vv)\\\\/(2*cc^2)\\\"}\"\n\"{\\\"id\\\":\\\"s1.form_control_pair_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/2*(deform*eps*gg*ma*mb*(vax^2 + vay^2 + vaz^2 + vbx^2 + vby^2 + vbz^2))\\\\/(cc^2*rr)\\\"}\"\n\"{\\\"id\\\":\\\"s1.form_control_ratio_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/3*(deform*(ma^2 + mb^2))\\\\/(ma + mb)^2\\\"}\"\n\"{\\\"id\\\":\\\"s1.curvature_control_ratio_delta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/6*curv\\\"}\"\n\"{\\\"id\\\":\\\"ppn.ratio\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(2 - beta + 2*gamma)\\\\/3\\\"}\"\n\"{\\\"id\\\":\\\"ppn.eh\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"ppn.linear\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"4\\\\/3\\\"}\"\n\"{\\\"id\\\":\\\"t3b.beta0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-alpha0^2\\\"}\"\n\"{\\\"id\\\":\\\"t3b.gamma\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 - 2*fsc\\\"}\"\n\"{\\\"id\\\":\\\"t3b.beta\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 - fsc^2\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"t3b.ratio\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 + ((-8 + fsc)*fsc)\\\\/6\\\"}\"\n\"{\\\"id\\\":\\\"clock.ne\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-al\\\"}\"\n\"{\\\"id\\\":\\\"clock.nm\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-al\\\"}\"\n\"{\\\"id\\\":\\\"clock.nmass\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-3*al)\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"clock.nlen\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"al\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"clock.nrad\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"al\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"clock.bohr\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"al\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"clock.rest\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"al\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"clock.fine\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"clock.unmatched0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"clock.unmatched1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"clock.unmatched2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"clock.coscaled0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"clock.coscaled1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"clock.coscaled2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"clock.unmatched_fine\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-2\\\"}\"\n\"{\\\"id\\\":\\\"clock.coordinate_mass\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 + 3*uu\\\"}\"\n\"{\\\"id\\\":\\\"clock.metric_index\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 + 2*uu\\\"}\"\n\"{\\\"id\\\":\\\"optics.index\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1 + al*b1*uu - (al*((-2 + al)*b1^2 + 2*b2)*uu^2)\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"optics.beta1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\\/al\\\"}\"\n\"{\\\"id\\\":\\\"optics.beta2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(16 - 15*al)\\\\/(4*al^2)\\\"}\"\n\"{\\\"id\\\":\\\"optics.linear_coefficient\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-2 + 4\\\\/al\\\"}\"\n\"{\\\"id\\\":\\\"optics.p\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-(b1^2\\\\/(b1^2 - 2*b2))\\\"}\"\n\"{\\\"id\\\":\\\"optics.cglobal\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-b1 + (2*b2)\\\\/b1\\\"}\"\n\"{\\\"id\\\":\\\"optics.superposition_cross\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2*b2*ua*ub\\\"}\"\n\"{\\\"id\\\":\\\"t1.divergence0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"t1.moving_dust0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"((dustx - dusty)*(dustx + dusty)*rho)\\\\/Sqrt[2]\\\"}\"\n\"{\\\"id\\\":\\\"t1.dust0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"t1.divergence1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"t1.moving_dust1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"Sqrt[2]*dustx*dusty*rho\\\"}\"\n\"{\\\"id\\\":\\\"t1.dust1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"t1.divergence2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"t1.moving_dust2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"Sqrt[2]*dustx*dustz*rho\\\"}\"\n\"{\\\"id\\\":\\\"t1.dust2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"t1.divergence3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"t1.moving_dust3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"Sqrt[2]*dusty*dustz*rho\\\"}\"\n\"{\\\"id\\\":\\\"t1.dust3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"t1.divergence4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\\/3\\\"}\"\n\"{\\\"id\\\":\\\"t1.moving_dust4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-(((dustx^2 + dusty^2 - 2*dustz^2)*rho)\\\\/Sqrt[6])\\\"}\"\n\"{\\\"id\\\":\\\"t1.dust4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"t1.angular0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(32*Pi)\\\\/5\\\"}\"\n\"{\\\"id\\\":\\\"t1.angular1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(32*Pi)\\\\/5\\\"}\"\n\"{\\\"id\\\":\\\"t1.angular2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(16*Pi)\\\\/5\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"((-a1 + a4)*k^2 - mh1 + mh2 + (a1 - 2*a2 + 2*a3 - a4)*w^2)\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(a2 - a3)*k*w\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-mh2 + (a3 - a4)*(k - w)*(k + w))\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-mh2 - a3*w^2 + a4*(-k^2 + w^2)\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.6\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.0.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"mh1 + (a1 - a2)*(k - w)*(k + w)\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-a2 + a3)*k*w\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2*a3*k*w\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.6\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.1.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"((-a1 + 2*a2 - 2*a3 + a4)*k^2 - mh1 + mh2 + (a1 - a4)*w^2)\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-(a3*k^2) + mh2 + a4*(k - w)*(k + w)\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.6\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.2.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.3.3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-mh1 + 2*mh2 - (a1 - 2*a4)*(k - w)*(k + w)\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.3.4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.3.5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.3.6\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.3.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.3.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.3.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.4.4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"a1*k^2 + mh1 + (-a1 + a2)*w^2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.4.5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-(a2*k*w)\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.4.6\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.4.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.4.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.4.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.5.5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-a1 + a2)*k^2 - mh1 + a1*w^2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.5.6\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.5.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.5.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.5.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.6.6\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"a1*k^2 + mh1 + (-a1 + a2)*w^2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.6.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-(a2*k*w)\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.6.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.6.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.7.7\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-a1 + a2)*k^2 - mh1 + a1*w^2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.7.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.7.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.8.8\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-mh1 + a1*(-k^2 + w^2))\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.8.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.hessian.9.9\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-mh1 + a1*(-k^2 + w^2))\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"fp.determinant\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/16*(mh1^3*(k^2 + mh1 - w^2)^5*(mh1*(mh1 - 4*mh2) + 2*k^2*(-mh1 + mh2) + 2*(mh1 - mh2)*w^2))\\\"}\"\n\"{\\\"id\\\":\\\"fp.trace_propagator\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-4*k^2 + 8*mh1 + 4*w^2)\\\\/(-(mh1*(mh1 - 4*mh2)) + 2*k^2*(mh1 - mh2) + 2*(-mh1 + mh2)*w^2)\\\"}\"\n\"{\\\"id\\\":\\\"fp.det_low\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"((-14 + ww)*(-2 + ww)^5)\\\\/80\\\"}\"\n\"{\\\"id\\\":\\\"fp.trace_low\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-20*(1 + ww))\\\\/(-14 + ww)\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_low0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_low0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_low0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_low1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_low1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_low1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_low2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_low2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_low2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_low3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_low3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_low3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_low4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_low4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_low4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_low5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"14\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_low5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_low5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-300\\\"}\"\n\"{\\\"id\\\":\\\"fp.det_tuned\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-3*(-2 + ww)^5)\\\\/16\\\"}\"\n\"{\\\"id\\\":\\\"fp.trace_tuned\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(4*(1 + ww))\\\\/3\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_tuned0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_tuned0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_tuned0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_tuned1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_tuned1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_tuned1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_tuned2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_tuned2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_tuned2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_tuned3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_tuned3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_tuned3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_tuned4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_tuned4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_tuned4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.det_high\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/80*((-2 + ww)^5*(16 + ww))\\\"}\"\n\"{\\\"id\\\":\\\"fp.trace_high\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(20*(1 + ww))\\\\/(16 + ww)\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_high0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-16\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_high0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_high0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-300\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_high1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_high1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_high1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_high2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_high2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_high2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_high3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_high3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_high3\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_high4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_high4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_high4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.pole_high5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\"}\"\n\"{\\\"id\\\":\\\"fp.multiplicity_high5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\"}\"\n\"{\\\"id\\\":\\\"fp.residue_high5\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"fp.massless_trace\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"2\\\\/(ep*k^2 - ep*w^2)\\\"}\"\n\"{\\\"id\\\":\\\"fp.massless_residue\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-2\\\\/ep\\\"}\"\n\"{\\\"id\\\":\\\"fp.vector_kinetic0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\"}\"\n\"{\\\"id\\\":\\\"fp.vector_kinetic1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"fp.exchange_massless\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"fp.exchange_massive\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/3\\\"}\"\n\"{\\\"id\\\":\\\"fp.light_ratio\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"3\\\\/4\\\"}\"\n\"{\\\"id\\\":\\\"fp.gamma\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"aether.s2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-(-1 + c1 + c3)^(-1)\\\"}\"\n\"{\\\"id\\\":\\\"aether.alpha1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(8*(c3^2 + c1*c4))\\\\/((-2 + c1)*c1 - c3^2)\\\"}\"\n\"{\\\"id\\\":\\\"aether.alpha2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"((c1 + 2*c3 - c4)*(2*c1 + 3*c2 + c3 + c4))\\\\/((c1 + c2 + c3)*(-2 + c1 + c4)) + (4*(c3^2 + c1*c4))\\\\/((-2 + c1)*c1 - c3^2)\\\"}\"\n\"{\\\"id\\\":\\\"aether.zero4\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-(c3^2\\\\/c1)\\\"}\"\n\"{\\\"id\\\":\\\"aether.zero2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"-1\\\\/3*((2*c1 - c3)*(c1 + c3))\\\\/c1\\\"}\"\n\"{\\\"id\\\":\\\"aether.zero_alpha1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"aether.zero_alpha2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"aether.speed_inverse\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(ds*(2 + ds))\\\\/(1 + ds)^2\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.099500832639235995397922769327884\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.099500832639235995397922769327884\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.19900166527847199079584553865577\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.19900166527847199079584553865577\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.49252080904339641382789377344385\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.49252080904339641382789377344385\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-1.3744889149180723030971009089512e-78\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.48745253789638846063962825665093\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.48745253789638846063962825665093\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-1.3744889149180723030971009089512e-78\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.1.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.019734663117030270190421991941716\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.019734663117030270190421991941716\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.039469326234060540380843983883432\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.039469326234060540380843983883432\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.048676631185083696577403750000625\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.048676631185083696577403750000625\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.048339854882447148263486909081276\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.048339854882447148263486909081276\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.2.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0043996567083621926833681529795467\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0043996567083621926833681529795467\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-52\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0087993134167243853667363059590935\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0087993134167243853667363059590935\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0072222710580102421491771453747835\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0072222710580102421491771453747835\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.0071846093192669275814091797976594\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.0071846093192669275814091797976594\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.3.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.000061541420596483405207710930956768\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.000061541420596483405207710930956768\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-53\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.00012308284119296681041542186191354\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.00012308284119296681041542186191354\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-53\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.000050399636794425230449980232883032\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.000050399636794425230449980232883032\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-53\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-2.5002171578690071574607566411242e-63\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.000050248359502463838357543448559159\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.000050248359502463838357543448559159\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-2.5002171578690071574607566411242e-63\\\"}\"\n\"{\\\"id\\\":\\\"kepler.0.6.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-53\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.294108127239025847110183816389\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.294108127239025847110183816389\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.588216254478051694220367632778\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.588216254478051694220367632778\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-49\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.43045775716119544856608963850212\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.43045775716119544856608963850212\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"2.4254337228290752552018781116122e-71\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.37499427590109226572113559892633\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.37499427590109226572113559892633\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"2.4254337228290752552018781116122e-71\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.1.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.16737402709188346476963344633148\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.16737402709188346476963344633148\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.33474805418376692953926689266297\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.33474805418376692953926689266297\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.11781492786490359353150641269854\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.11781492786490359353150641269854\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-3.9483394009844350383584827378715e-71\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.10670276724954492823183058450435\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.10670276724954492823183058450435\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-3.9483394009844350383584827378715e-71\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.2.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.10620050286893203436015710524113\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.10620050286893203436015710524113\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.21240100573786406872031421048226\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.21240100573786406872031421048226\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.048791521707965059488753515585814\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.048791521707965059488753515585814\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-3.9464281741482414588210262190577e-71\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.045135985697420094697139728874882\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.045135985697420094697139728874882\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-3.9464281741482414588210262190577e-71\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.3.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.0.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.033727069337241582732840217865208\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.0.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.0.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.033727069337241582732840217865208\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.0.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.0.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.0.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.1.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.067454138674483165465680435730416\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.1.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.1.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.067454138674483165465680435730416\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.1.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.1.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-50\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.1.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.2.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0075194733621506566817049474152261\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.2.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.2.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.0075194733621506566817049474152261\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.2.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.2.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.2.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.3.quadrature.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-1.3298746889548746295598166591107e-63\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.3.quadrature.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.0071671248162562509188343327182779\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.3.bessel.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.3.bessel.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-0.0071671248162562509188343327182779\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.3.residual.re\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"-1.3298746889548746295598166591107e-63\\\"}\"\n\"{\\\"id\\\":\\\"kepler.1.6.3.residual.im\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.e-51\\\"}\"\n\"{\\\"id\\\":\\\"kepler.quad_norm\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(96 - 8*(11 + ct^2)*ee^2)\\\\/(3*(-1 + ct*ee)^6)\\\"}\"\n\"{\\\"id\\\":\\\"kepler.pm0\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"1.\\\"}\"\n\"{\\\"id\\\":\\\"kepler.scalar_quad0\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.16666666666666666666666666666667\\\"}\"\n\"{\\\"id\\\":\\\"kepler.pm1\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"1.\\\"}\"\n\"{\\\"id\\\":\\\"kepler.scalar_quad1\\\",\\\"kind\\\":\\\"numeric\\\",\\\"expression\\\":\\\"0.16666666666666666666666666666667\\\"}\"\n\"{\\\"id\\\":\\\"kepler.threshold0\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"kepler.threshold1\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"3\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"kepler.threshold2\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"5\\\\/2\\\"}\"\n\"{\\\"id\\\":\\\"bounds.sphere\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(3*(1 + y)*(x*Cosh[x] - Sinh[x]))\\\\/(E^y*x^3)\\\"}\"\n\"{\\\"id\\\":\\\"bounds.point_limit\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"1\\\"}\"\n\"{\\\"id\\\":\\\"bounds.effective\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(ampY*fsc)\\\\/(1 + (-1 + ampY)*fsc)\\\"}\"\n\"{\\\"id\\\":\\\"bounds.alphaY\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"fsc\\\\/(1 - fsc)\\\"}\"\n\"{\\\"id\\\":\\\"bounds.gamma\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"(-2*ampY*fsc)\\\\/(1 + (-1 + ampY)*fsc)\\\"}\"\n\"{\\\"id\\\":\\\"trilogy.two_faces\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"face*uvel^2\\\"}\"\n\"{\\\"id\\\":\\\"trilogy.projection\\\",\\\"kind\\\":\\\"exact\\\",\\\"expression\\\":\\\"hzero*rho4\\\"}\"\n",
+      "literal_stderr": "",
+      "enclosing_guard_scope": "Successful serial driver, including comparator; no historical producer executed.",
+      "invocation": {
+        "command": [
+          "python3",
+          "calculations/run_verification.py",
+          "--input",
+          "calculations/verification_config.json",
+          "--output",
+          "_scratch/round2-polish-verification"
+        ],
+        "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+        "unit": "s11c-guard-aeb3351683e2",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 4294967296,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T19:16:36.709674+00:00",
+        "pool": "paper3-round2-polish-cas",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round2-polish-verification",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55140646912,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 4141105,
+          "startTicks": "342274586",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 44.34983833413571,
+        "unit": "s11c-guard-aeb3351683e2",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 44.278752552345395,
+          "childPid": 4141116
+        }
+      },
+      "child-outcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 44.278752552345395,
+        "childPid": 4141116
+      },
+      "limit-validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "4294967296",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            4294967296,
+            4294967296
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "effective-limits": {
+        "memory.max": "4294967296",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          4294967296,
+          4294967296
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration-validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      }
+    },
+    {
+      "name": "round2-polish-supplement_sympy_final",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verify_supplement_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/dimension_spec.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification/supplement_sympy_final.json"
+      ],
+      "source_sha256": "e3f1778b17781852a24fae3b34166e1db63f0051b36da9052f71765a9bcfb12c",
+      "input_sha256": "53106bccd1b4fbae25d074e0868df5cb2695139a594a8d72df94c553d6e2565b",
+      "output": "calculations/results/supplement_sympy_final.json",
+      "output_sha256": "a877ae48394202008a68125d709f37692da6185b4b10ce91f1ef9420f5d792bc",
+      "result_records": 2097,
+      "engine_exit_code": 0,
+      "literal_stdout": "{\"records\": 2097}\n",
+      "literal_stderr": "",
+      "enclosing_guard_scope": "Successful serial driver, including comparator; no historical producer executed.",
+      "invocation": {
+        "command": [
+          "python3",
+          "calculations/run_verification.py",
+          "--input",
+          "calculations/verification_config.json",
+          "--output",
+          "_scratch/round2-polish-verification"
+        ],
+        "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+        "unit": "s11c-guard-aeb3351683e2",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 4294967296,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T19:16:36.709674+00:00",
+        "pool": "paper3-round2-polish-cas",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round2-polish-verification",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55140646912,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 4141105,
+          "startTicks": "342274586",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 44.34983833413571,
+        "unit": "s11c-guard-aeb3351683e2",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 44.278752552345395,
+          "childPid": 4141116
+        }
+      },
+      "child-outcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 44.278752552345395,
+        "childPid": 4141116
+      },
+      "limit-validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "4294967296",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            4294967296,
+            4294967296
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "effective-limits": {
+        "memory.max": "4294967296",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          4294967296,
+          4294967296
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration-validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      }
+    },
+    {
+      "name": "round2-polish-supplement_wolfram_complete",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verify_supplement_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/dimension_spec.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification/supplement_wolfram_complete.json"
+      ],
+      "source_sha256": "a4ec3b053bd1cbd7b0f4c7b942f150cd80c7699f8cf7c193edbd1b370550b2b8",
+      "input_sha256": "53106bccd1b4fbae25d074e0868df5cb2695139a594a8d72df94c553d6e2565b",
+      "output": "calculations/results/supplement_wolfram_complete.json",
+      "output_sha256": "02f5849c495ad606bc58ef862a108e691c0603397d6e29ceb76b6e829374ce15",
+      "result_records": 2097,
+      "engine_exit_code": 0,
+      "literal_stdout": "2097\n",
+      "literal_stderr": "",
+      "enclosing_guard_scope": "Successful serial driver, including comparator; no historical producer executed.",
+      "invocation": {
+        "command": [
+          "python3",
+          "calculations/run_verification.py",
+          "--input",
+          "calculations/verification_config.json",
+          "--output",
+          "_scratch/round2-polish-verification"
+        ],
+        "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+        "unit": "s11c-guard-aeb3351683e2",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 4294967296,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T19:16:36.709674+00:00",
+        "pool": "paper3-round2-polish-cas",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round2-polish-verification",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55140646912,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 4141105,
+          "startTicks": "342274586",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 44.34983833413571,
+        "unit": "s11c-guard-aeb3351683e2",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 44.278752552345395,
+          "childPid": 4141116
+        }
+      },
+      "child-outcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 44.278752552345395,
+        "childPid": 4141116
+      },
+      "limit-validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "4294967296",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            4294967296,
+            4294967296
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "effective-limits": {
+        "memory.max": "4294967296",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          4294967296,
+          4294967296
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration-validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      }
+    },
+    {
+      "name": "round2-polish-display_sympy_final",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verify_display_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification/display_sympy_final.json"
+      ],
+      "source_sha256": "0f61237a20c04eb060505ea8c745b24e3930e4cbbbb0aeed34bd55a9f4213b33",
+      "input_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "output": "calculations/results/display_sympy_final.json",
+      "output_sha256": "7650c72374fab9eb85abfd2378252fa8adfab911c6eb879b630807a0ed8256d8",
+      "result_records": 34,
+      "engine_exit_code": 0,
+      "literal_stdout": "34\n",
+      "literal_stderr": "",
+      "enclosing_guard_scope": "Successful serial driver, including comparator; no historical producer executed.",
+      "invocation": {
+        "command": [
+          "python3",
+          "calculations/run_verification.py",
+          "--input",
+          "calculations/verification_config.json",
+          "--output",
+          "_scratch/round2-polish-verification"
+        ],
+        "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+        "unit": "s11c-guard-aeb3351683e2",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 4294967296,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T19:16:36.709674+00:00",
+        "pool": "paper3-round2-polish-cas",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round2-polish-verification",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55140646912,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 4141105,
+          "startTicks": "342274586",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 44.34983833413571,
+        "unit": "s11c-guard-aeb3351683e2",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 44.278752552345395,
+          "childPid": 4141116
+        }
+      },
+      "child-outcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 44.278752552345395,
+        "childPid": 4141116
+      },
+      "limit-validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "4294967296",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            4294967296,
+            4294967296
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "effective-limits": {
+        "memory.max": "4294967296",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          4294967296,
+          4294967296
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration-validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      }
+    },
+    {
+      "name": "round2-polish-display_wolfram_final",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verify_display_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification/display_wolfram_final.json"
+      ],
+      "source_sha256": "97b5ca3e444e46e3f4c246bf9d8e9090d06df0acfd4dcf44306bafc0e427e987",
+      "input_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "output": "calculations/results/display_wolfram_final.json",
+      "output_sha256": "baccfe27fe73d0269dfd9dc628f599fccd3b04862d11e57892e790616f943778",
+      "result_records": 34,
+      "engine_exit_code": 0,
+      "literal_stdout": "34\n",
+      "literal_stderr": "",
+      "enclosing_guard_scope": "Successful serial driver, including comparator; no historical producer executed.",
+      "invocation": {
+        "command": [
+          "python3",
+          "calculations/run_verification.py",
+          "--input",
+          "calculations/verification_config.json",
+          "--output",
+          "_scratch/round2-polish-verification"
+        ],
+        "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+        "unit": "s11c-guard-aeb3351683e2",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 4294967296,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T19:16:36.709674+00:00",
+        "pool": "paper3-round2-polish-cas",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round2-polish-verification",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55140646912,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 4141105,
+          "startTicks": "342274586",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 44.34983833413571,
+        "unit": "s11c-guard-aeb3351683e2",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 44.278752552345395,
+          "childPid": 4141116
+        }
+      },
+      "child-outcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 44.278752552345395,
+        "childPid": 4141116
+      },
+      "limit-validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "4294967296",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            4294967296,
+            4294967296
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "effective-limits": {
+        "memory.max": "4294967296",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          4294967296,
+          4294967296
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration-validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      }
+    }
+  ],
+  "comparator_run": {
+    "command": [
+      "/usr/bin/python3",
+      "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/calculations/compare_engines.py",
+      "--input",
+      "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification",
+      "--output",
+      "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/round2-polish-verification/verification_summary.json"
+    ],
+    "exit_code": 0,
+    "source_sha256": "b59d3d2c320fc6d99ef2b5020609cbd12f2797bdc2bce8c023cd3378059d713d",
+    "input_sha256": {
+      "sympy_corrected.json": "7a23b9bc548728ac5d3c8fc5b0365fba12d9143d02212fcbadb290b48e161b4b",
+      "wolfram_final.json": "8fdfd09de2c12f390dedd4525ff6c780008cf1c1408bdeb4cffa49e73fbe52c0",
+      "supplement_sympy_final.json": "a877ae48394202008a68125d709f37692da6185b4b10ce91f1ef9420f5d792bc",
+      "supplement_wolfram_complete.json": "02f5849c495ad606bc58ef862a108e691c0603397d6e29ceb76b6e829374ce15",
+      "display_sympy_final.json": "7650c72374fab9eb85abfd2378252fa8adfab911c6eb879b630807a0ed8256d8",
+      "display_wolfram_final.json": "baccfe27fe73d0269dfd9dc628f599fccd3b04862d11e57892e790616f943778"
+    },
+    "output_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+    "guard_scope": "Runs inside the same outer s11c-guarded serial driver as all six engines.",
+    "name": "round2-polish-comparator",
+    "output": "calculations/results/verification_summary.json",
+    "literal_stdout": "{\"counts\": {\"compared\": 2536, \"agree\": 2536, \"by_layer\": {\"core\": 405, \"supplement\": 2097, \"display\": 34}, \"by_class\": {\"derived_algebra\": 214, \"dimensional_component\": 2060, \"numerical_quadrature\": 132, \"shared_formula_evaluation\": 83, \"structural_or_convention\": 47}, \"derived_and_numerical\": 346}, \"unresolved\": []}\n",
+    "literal_stderr": "",
+    "invocation": {
+      "command": [
+        "python3",
+        "calculations/run_verification.py",
+        "--input",
+        "calculations/verification_config.json",
+        "--output",
+        "_scratch/round2-polish-verification"
+      ],
+      "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+      "unit": "s11c-guard-aeb3351683e2",
+      "seconds": 0,
+      "requestedSecondsArgumentIgnored": 0,
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpu": 7,
+      "memoryMax": 4294967296,
+      "swapMax": 0,
+      "tasksMax": 32,
+      "minimumHostAvailableBytes": 0,
+      "startedUtc": "2026-12-01T19:16:36.709674+00:00",
+      "pool": "paper3-round2-polish-cas",
+      "priorityPolicy": "desktop-managed",
+      "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round2-polish-verification",
+      "affinityEnforcement": "systemd-and-inherited-process",
+      "reservedBeforeBytes": 0,
+      "outstandingHeadroomBytes": 0,
+      "hostAvailableBytes": 55140646912,
+      "poolMemoryMax": 66571993088,
+      "poolMaxJobs": 8,
+      "activeUnits": [],
+      "owner": {
+        "pid": 4141105,
+        "startTicks": "342274586",
+        "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+      }
+    },
+    "outcome": {
+      "exitCode": 0,
+      "wallSeconds": 44.34983833413571,
+      "unit": "s11c-guard-aeb3351683e2",
+      "stderrBytes": 0,
+      "limitsVerified": true,
+      "childOutcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 44.278752552345395,
+        "childPid": 4141116
+      }
+    },
+    "child-outcome": {
+      "exitCode": 0,
+      "guardReason": null,
+      "wallSeconds": 44.278752552345395,
+      "childPid": 4141116
+    },
+    "limit-validation": {
+      "verified": true,
+      "actual": {
+        "memory.max": "4294967296",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          4294967296,
+          4294967296
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      }
+    },
+    "effective-limits": {
+      "memory.max": "4294967296",
+      "memory.swap.max": "0",
+      "pids.max": "32",
+      "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-aeb3351683e2.service",
+      "nice": 0,
+      "affinity": [
+        7
+      ],
+      "threads": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "nativeAddressSpaceBytes": [
+        4294967296,
+        4294967296
+      ],
+      "systemd.CPUAffinity": "7",
+      "affinityEnforcement": "systemd-and-inherited-process"
+    },
+    "duration-validation": {
+      "verified": true,
+      "actual": {
+        "RuntimeMaxUSec": "infinity",
+        "Restart": "no"
+      },
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null
+    }
+  },
+  "historical_comparator_runs": [
+    {
+      "name": "round1-comparator-omitted-from-prior-manifest",
+      "scope": "Historical provenance addition for the exact comparator summary independently audited in Round 2; superseded by current selected outputs.",
+      "source_sha256": "5ac8e93803dc96f13928271285d035352e2837610577d230a8cfb38ff51c2a90",
+      "output_sha256": "c9cc5a767e6381b58844d7401847beac3cc808e5ca77bbae9df520f652c171b7",
+      "literal_stdout": "{\"counts\": {\"compared\": 2531, \"agree\": 2531, \"by_layer\": {\"core\": 400, \"supplement\": 2097, \"display\": 34}, \"by_class\": {\"derived_algebra\": 216, \"dimensional_component\": 2060, \"numerical_quadrature\": 132, \"shared_formula_evaluation\": 83, \"structural_or_convention\": 40}, \"derived_and_numerical\": 348}, \"unresolved\": []}\n",
+      "literal_stderr": "",
+      "invocation": {
+        "command": [
+          "python3",
+          "calculations/compare_engines.py",
+          "--input",
+          "_scratch/round1-verification",
+          "--output",
+          "_scratch/round1-verification/verification_summary.json"
+        ],
+        "cwd": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions",
+        "unit": "s11c-guard-5bf599ba5c18",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 3221225472,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T18:04:23.963109+00:00",
+        "pool": "paper3-r1-compare",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/research/papers/relativistic_1pn_obstructions/_scratch/s11c/round1-compare",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55254093824,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 4095024,
+          "startTicks": "341841314",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 4.232276541180909,
+        "unit": "s11c-guard-5bf599ba5c18",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 4.167246900964528,
+          "childPid": 4095034
+        }
+      },
+      "child-outcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 4.167246900964528,
+        "childPid": 4095034
+      },
+      "limit-validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "3221225472",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-5bf599ba5c18.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            3221225472,
+            3221225472
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "effective-limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-5bf599ba5c18.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration-validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "command": [
+        "python3",
+        "calculations/compare_engines.py",
+        "--input",
+        "_scratch/round1-verification",
+        "--output",
+        "_scratch/round1-verification/verification_summary.json"
+      ]
+    }
+  ],
+  "resolved_history": [
+    {
+      "finding": "Resolved initial Wolfram T1 angular integration bug",
+      "superseded_output_sha256": "c1600688db721df43261cf471f7da1d7341c06a6e318a98e69628cf65138955f",
+      "superseded_values": {
+        "t1.angular0": "16*Pi",
+        "t1.angular1": "16*Pi",
+        "t1.angular2": "16*Pi"
+      },
+      "cause": "Missing parentheses around the mapped list in angular += (Tr[Transpose[#].#]& /@ {tt,ve,ss}); mapping precedence changed accumulation. Corrected before the audited Round 1 release, but intermediate output had remained in calculations/results.",
+      "resolution": "Only the selected complete result files remain in calculations/results; all superseded outputs moved into local scratch. Both engines now integrate each STF projection with the intended accumulation.",
+      "selected_record_ids": [
+        "t1.angular0",
+        "t1.angular1",
+        "t1.angular2"
+      ]
+    },
+    {
+      "finding": "Round 1 display extension syntax error",
+      "source_sha256": "88e84fce9f71954e926d84876ca1de7a627ab4a25298a70c92dafb5ce2625dc9",
+      "outcome": "First five engine jobs completed; missing closing list brace in sixth Wolfram source prevented output. Corrected that delimiter and ran only the affected engine under a new guard. Failed source and transcripts retained in scratch. No historical job replay."
+    }
+  ]
+}

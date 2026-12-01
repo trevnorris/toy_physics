@@ -1,0 +1,21 @@
+{
+  "rho_3": 1.0,
+  "delta_phi": 0.02,
+  "c_gamma": 1.0,
+  "c_w": 1.0,
+  "c_reference": 1.0,
+  "m1_radius": 1.0,
+  "rim_ratios": [0.0, 0.5],
+  "calibration_radii_m3": [1.0, 4.0],
+  "m2": {
+    "c_s": 1.0,
+    "steady_machs": [0.01, 0.1, 0.5, 0.9],
+    "finite_box_controls": [[32,128],[64,256],[128,512],[64,128]],
+    "circular_separation": 40.0,
+    "orbital_retardations": [0.0001,0.0003,0.001,0.003,0.01,0.03,0.1],
+    "return_separations": [1.0,2.0,4.0,8.0,20.0,40.0,80.0],
+    "return_ratios": [0.0,0.001,0.01,0.03,0.1,0.15,0.3,1.0],
+    "radial_separations": [40.0,80.0,160.0],
+    "radial_frequencies": [0.00001,0.000001,0.0000001,0.00000001]
+  }
+}

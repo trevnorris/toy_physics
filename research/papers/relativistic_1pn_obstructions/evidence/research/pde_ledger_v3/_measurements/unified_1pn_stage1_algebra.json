@@ -1,0 +1,220 @@
+{
+  "base_commit": "ba1431e7",
+  "source_sha256": "d1a184583c94862a286a93b99e7f4f4ffba561c456976d158a71397a6413d063",
+  "input_sha256": "993300eab7974d4e081834c0954dc29b22daa6fa7447918a99791bbde8d55fc0",
+  "config": {
+    "base_commit": "ba1431e7",
+    "alpha_H": "0.2654091996458332",
+    "kappa_scan": [
+      -1,
+      0,
+      1,
+      2,
+      2.5
+    ],
+    "annual_potential_interval": 3.3e-10
+  },
+  "rows": [
+    {
+      "test": "retarded_reduction",
+      "inverse_bilaplacian": "-r/(8*pi)",
+      "cross_density_derivative_kernel": "Matrix([[-(x**2/(x**2 + y**2 + z**2) - 1)/(8*pi*sqrt(x**2 + y**2 + z**2)), -x*y/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -x*z/(8*pi*(x**2 + y**2 + z**2)**(3/2))], [-x*y/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -(y**2/(x**2 + y**2 + z**2) - 1)/(8*pi*sqrt(x**2 + y**2 + z**2)), -y*z/(8*pi*(x**2 + y**2 + z**2)**(3/2))], [-x*z/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -y*z/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -(z**2/(x**2 + y**2 + z**2) - 1)/(8*pi*sqrt(x**2 + y**2 + z**2))]])",
+      "near_zone": "1/(k_wave^2-omega^2/c_s^2)=1/k_wave^2+omega^2/(c_s^2*k_wave^4)+...",
+      "L_pair": "G*m1*m2/r * [1+kappa*(v1^2+v2^2)/(2*c^2)+(v1.v2-(n.v1)*(n.v2))/(2*c_s^2)]",
+      "L_free": "sum(m*v^2/2+m*v^4/(8*c^2)); rest constants omitted",
+      "scope": "Conservative 1PN part of retarded scalar action; point self terms renormalized into masses. Dissipative radiation is beyond this truncation. S2 kappa=-1 equals S1 through 1PN, not exactly at all velocities."
+    },
+    {
+      "test": "scalar_secular",
+      "eta": "m1*m2/(m1+m2)^2",
+      "ratio": "(cs_over_c**2*(-3*eta - 2*kappa*(2*eta - 1) + 1) - eta)/(6*cs_over_c**2)",
+      "S1_reduction": "-1/6",
+      "kinetic_charge_defect_before_support": "kappa - 1",
+      "monopole_factor": "(-kappa + 2*zeta)**2",
+      "scan_note": "Numerical kappa controls emitted separately below"
+    },
+    {
+      "test": "scalar_scan",
+      "kappa": -1,
+      "ratio_eta016": -0.16666666666666666,
+      "test_mass_ratio": -0.16666666666666666,
+      "monopole_zeta05": 4.0
+    },
+    {
+      "test": "scalar_scan",
+      "kappa": 0,
+      "ratio_eta016": 0.06,
+      "test_mass_ratio": 0.16666666666666666,
+      "monopole_zeta05": 1.0
+    },
+    {
+      "test": "scalar_scan",
+      "kappa": 1,
+      "ratio_eta016": 0.2866666666666667,
+      "test_mass_ratio": 0.5,
+      "monopole_zeta05": 0.0
+    },
+    {
+      "test": "scalar_scan",
+      "kappa": 2,
+      "ratio_eta016": 0.5133333333333333,
+      "test_mass_ratio": 0.8333333333333334,
+      "monopole_zeta05": 1.0
+    },
+    {
+      "test": "scalar_scan",
+      "kappa": 2.5,
+      "ratio_eta016": 0.6266666666666667,
+      "test_mass_ratio": 1.0,
+      "monopole_zeta05": 2.25
+    },
+    {
+      "test": "hybrid_declared_completion",
+      "Einstein_frame": "S_EH + canonical scalar with A(varphi)=1+alpha0*varphi, physical metric A^2*g_E; alpha0^2=f/(1-f)",
+      "beta0": "d alpha/d varphi=-alpha0^2 at ambient",
+      "beta_PPN": "1 - f_sc**2/2",
+      "gamma_PPN": "1 - 2*f_sc",
+      "perihelion_ratio": "f_sc**2/6 - 4*f_sc/3 + 1",
+      "L_velocity_coefficients": [
+        "3/2-2f",
+        "-7/2+4f",
+        "-1/2"
+      ],
+      "L_G2_coefficient": "-(1-f^2)/2",
+      "scope": "Explicit minimal universal scalar-tensor embedding selected for T3b. Other A curvature changes beta; this is not a unique prediction from f alone. f->1 reproduces scalar Darwin and f=0 EIH."
+    },
+    {
+      "test": "global_thickness",
+      "alpha_H": 0.2654091996458332,
+      "beta1": 7.535533819735096,
+      "beta2": 42.65514403636809,
+      "p": 1.9906132605262044,
+      "c1": 3.7855338197350954,
+      "law": "h=(1+c1*u)^(-p), u>=0",
+      "scope": "Declared global positive ansatz at finite u; tends zero only at infinity. Matched to local optical series, not derived from F[H]. Cross terms destroy additive deltaH superposition."
+    },
+    {
+      "test": "clock_extension",
+      "n_a0": "663522999114583/5000000000000000",
+      "n_Erest": "663522999114583/5000000000000000",
+      "expansion": {
+        "m_coord": "1+3u",
+        "a0": "1-u",
+        "omega": "1-u"
+      },
+      "unmatched_alpha_em_slope_per_Phi_over_c2": -2,
+      "coscaled_alpha_em_slope": 0,
+      "annual_potential_interval": 3.3e-10,
+      "unmatched_annual_alpha_drift": -6.6e-10,
+      "literature_LPI_slope": {
+        "mean": 1.4e-08,
+        "sigma": 1.1e-08,
+        "source": "https://arxiv.org/abs/2010.06620"
+      },
+      "scope": "Bohr input law and fixed q,hbar. Coordinate mass is coefficient of substrate-time kinetic term, not an altitude variation of locally measured invariant rest mass."
+    },
+    {
+      "test": "slab_range",
+      "ell_AU": 1,
+      "K_over_T": 4.4683704995197134e-23,
+      "force_departure_at_AU": 0.26424111765711533
+    },
+    {
+      "test": "slab_range",
+      "ell_AU": 10,
+      "K_over_T": 4.468370499519714e-25,
+      "force_departure_at_AU": 0.004678840160444397
+    },
+    {
+      "test": "slab_range",
+      "ell_AU": 100,
+      "K_over_T": 4.468370499519713e-27,
+      "force_departure_at_AU": 4.9667913340156744e-05
+    },
+    {
+      "test": "slab_range",
+      "ell_AU": 1000,
+      "K_over_T": 4.468370499519714e-29,
+      "force_departure_at_AU": 4.996667917200881e-07
+    },
+    {
+      "test": "slab_laws",
+      "cases": [
+        {
+          "V": "K*(H-H0)^2/2",
+          "K_ord": "K>0",
+          "status": "strict local minimum; Yukawa screening"
+        },
+        {
+          "V": "lambda4*(H-H0)^4/4",
+          "K_ord": 0,
+          "status": "nonlinear minimum; linear massless but cubic restoring force spoils exact global linear superposition"
+        },
+        {
+          "V": "constant",
+          "K_ord": 0,
+          "status": "coexistence neutral direction, no unique selected H0 without boundary/constraint"
+        }
+      ],
+      "source_Euler_Lagrange": "-T_H laplacian H+V_prime(H)+lambda_H*rho_matter/H=0",
+      "source_normalization": "lambda_H=2*T_H*H0^2*G/(alpha_H*c^2) for linear optical amplitude",
+      "force_ratio_per_beta_tension": 56.784269948371396,
+      "scope": "Scalar force cannot be translated to Cassini/perihelion without total metric/source response. If added alongside a GR-normalized force with no extra light response, gamma_eff-1=-2*f_scalar/(1+f_scalar)."
+    },
+    {
+      "test": "inflow_density_floor",
+      "radius_AU": 0.387,
+      "u": 2.5506271835985143e-08,
+      "tolerance_times_u2": 1.0,
+      "rho3_min_kg_m3": 31970.767635756758,
+      "scope": "Conditional C_push/D_mass=1 and D_mass/M=sqrt(4pi rho3 G); L_med=c/sqrt(4pi G rho3). The tolerance is a supplied budget, not an observational exclusion."
+    },
+    {
+      "test": "inflow_density_floor",
+      "radius_AU": 0.387,
+      "u": 2.5506271835985143e-08,
+      "tolerance_times_u2": 0.01,
+      "rho3_min_kg_m3": 3197076.763575676,
+      "scope": "Conditional C_push/D_mass=1 and D_mass/M=sqrt(4pi rho3 G); L_med=c/sqrt(4pi G rho3). The tolerance is a supplied budget, not an observational exclusion."
+    },
+    {
+      "test": "inflow_density_floor",
+      "radius_AU": 1,
+      "u": 9.87092720052625e-09,
+      "tolerance_times_u2": 1.0,
+      "rho3_min_kg_m3": 4788.2298980396545,
+      "scope": "Conditional C_push/D_mass=1 and D_mass/M=sqrt(4pi rho3 G); L_med=c/sqrt(4pi G rho3). The tolerance is a supplied budget, not an observational exclusion."
+    },
+    {
+      "test": "inflow_density_floor",
+      "radius_AU": 1,
+      "u": 9.87092720052625e-09,
+      "tolerance_times_u2": 0.01,
+      "rho3_min_kg_m3": 478822.9898039654,
+      "scope": "Conditional C_push/D_mass=1 and D_mass/M=sqrt(4pi rho3 G); L_med=c/sqrt(4pi G rho3). The tolerance is a supplied budget, not an observational exclusion."
+    },
+    {
+      "test": "inflow_density_floor",
+      "radius_AU": 5.2,
+      "u": 1.8982552308704327e-09,
+      "tolerance_times_u2": 1.0,
+      "rho3_min_kg_m3": 177.07950806359668,
+      "scope": "Conditional C_push/D_mass=1 and D_mass/M=sqrt(4pi rho3 G); L_med=c/sqrt(4pi G rho3). The tolerance is a supplied budget, not an observational exclusion."
+    },
+    {
+      "test": "inflow_density_floor",
+      "radius_AU": 5.2,
+      "u": 1.8982552308704327e-09,
+      "tolerance_times_u2": 0.01,
+      "rho3_min_kg_m3": 17707.95080635967,
+      "scope": "Conditional C_push/D_mass=1 and D_mass/M=sqrt(4pi rho3 G); L_med=c/sqrt(4pi G rho3). The tolerance is a supplied budget, not an observational exclusion."
+    },
+    {
+      "test": "ghost_ablation_definitions",
+      "massless_detune": "Add -epsilon/2*(partial_mu h)*(partial^mu h) with signature +---: trace kinetic becomes negative for epsilon>0; must evaluate full unreduced constraints, not count gauge components as ghosts.",
+      "massive_detune": "L_mass=-m1^2/2*(h_munu h^munu)+m2^2/2*h^2: h00^2 coefficient=(m2^2-m1^2)/2 restores sixth scalar; detuned pole residue negative in Lorentz-invariant completion.",
+      "vDVZ": "Ghost-free massive spin-2 exchange T_munu Tprime^munu-(1/3)T*Tprime versus massless -(1/2)T*Tprime; Newton-normalized photon force ratio 3/4, gamma=1/2.",
+      "scope": "Definitions and analytic diagnostics; not a claim every kinetic detuning is ghostly. Detailed constraint calculation remains separate."
+    }
+  ]
+}

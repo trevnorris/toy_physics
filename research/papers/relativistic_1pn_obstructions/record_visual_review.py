@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+"""Record the author's completed visual inspection; does not automate judgment."""
+import argparse,hashlib,json
+from pathlib import Path
+
+def main():
+ p=argparse.ArgumentParser();p.add_argument('--input',required=True);p.add_argument('--output',required=True);a=p.parse_args();build=Path(a.input);pages=sorted((build/'pages').glob('page-*.png'));reviewed=list(range(1,24))
+ if hashlib.sha256((build/'manuscript.pdf').read_bytes()).hexdigest()!='1927c3d98f9127b5c1b2d820408831061dd4b38068334d89ada7e74103773629':raise ValueError('This declaration applies only to the visually inspected PDF')
+ if len(pages)!=len(reviewed):raise ValueError('Manual review list must be updated after inspecting any changed page count')
+ report={'role':'Author visual inspection, not scientific independent review','pdf_sha256':hashlib.sha256((build/'manuscript.pdf').read_bytes()).hexdigest(),'method':'Inspected all 23 post-Round-2 Poppler-rendered pages at page scale, including all six figures and both tables. After the final float/notation-spacing adjustment, inspected the affected pages again. The review is tied to this exact PDF hash.','findings_resolved':['Figure 1 sits at a paragraph boundary with separated arrowheads','Figure 2 gives S1 a distinct color from S2, matching S1 across panels; linear beta has the PPN subscript','Figure 3 legend clears the data-driven clock bars and the Atomic/Unmatched zero has a visible marker and label','Figure 4 is shorter and shares page 9 with following text, with legible plus-polarization labels and point estimators','Figure 5 annotation and legend clear both bounds curves','Eq. 33 uses two lines with a centered tag; Eq. 34 model labels are upright; published Eot-Wash crossing retains 38.6 precision','Figure 6 uses mathematical legends and harmonic-power axis labels','Ledger class/calibration/test columns readable with no single-row orphan continuation','Notation uses math varphi and disambiguated symbols; no orphan final table row'],'remaining_visual_findings':[],'pages':[{'page':i,'reviewed':True,'rendered_sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'observation':'Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed.'} for i,path in zip(reviewed,pages)]}
+ Path(a.output).write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({'pages_reviewed':len(pages),'pdf_sha256':report['pdf_sha256']}))
+if __name__=='__main__':main()

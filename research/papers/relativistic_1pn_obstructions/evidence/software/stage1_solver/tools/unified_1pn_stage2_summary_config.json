@@ -1,0 +1,8 @@
+{
+ "derivations":"research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json",
+ "binary":"research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json",
+ "units":"research/pde_ledger_v3/_measurements/cross_sector_trilogy_dimensional_audit.json",
+ "figure":"software/stage1_solver/reports/figures/unified_1pn_stage2_closeout.png",
+ "positive_excess_budgets":{"B1913+16":0.002,"J1738+0333":0.34},
+ "budget_scope":"B1913 uses requested approximate 0.2 percent comparison. J1738 uses conservative rounded absolute-mean plus 1.96 max-error envelope from dipole Pdot excess 1.9 (+3.8,-3.7) fs/s and GR magnitude 27.7 fs/s: (1.9+1.96*3.8)/27.7, rounded upward to 0.34. This is an illustrative single-channel envelope, not a fresh timing fit or confidence region."
+}

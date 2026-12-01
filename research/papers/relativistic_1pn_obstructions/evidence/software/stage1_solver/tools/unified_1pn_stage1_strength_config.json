@@ -1,0 +1,5 @@
+{
+ "base_commit":"ba1431e7","masses":[0.2,0.8],"G":1.0,"c":1.0,"semimajor":1600.0,"ecc":0.2,"orbits":8,"steps_per_orbit":256,"samples":2001,"rtol":2e-13,"atol":1e-15,"conservation_limit":1e-10,
+ "cases":[{"name":"S1_weak","kind":"S1","boost":[0,0,0]},{"name":"EH_weak","kind":"T2_EH","boost":[0,0,0]},{"name":"linear_beta0_weak","kind":"T2_lin_beta0","boost":[0,0,0]}],
+ "kappa_scan":[],"w":0.00123,"cs_control":1.2,"throat_length":1.0,"c_w":0.8,"push_delta_v":0.001,"push_durations":[]
+}

@@ -1,0 +1,179 @@
+{
+  "engine": "SymPy",
+  "version": "1.14.0",
+  "source_sha256": "0f61237a20c04eb060505ea8c745b24e3930e4cbbbb0aeed34bd55a9f4213b33",
+  "input_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+  "complete": true,
+  "rows": [
+    {
+      "id": "display.tt_second",
+      "kind": "exact",
+      "expression": "f1/rr"
+    },
+    {
+      "id": "display.tt_fourth",
+      "kind": "exact",
+      "expression": "(-f1 + f2*rr)/rr^3"
+    },
+    {
+      "id": "display.tt_polar",
+      "kind": "exact",
+      "expression": "f0 - 2*f1/rr - f3/rr^3 + f4/rr^2"
+    },
+    {
+      "id": "display.aether_original_alpha2",
+      "kind": "exact",
+      "expression": "((c1 + c2 + c3)*(-2*c1*(c1 + c4)*(2*c1 + 2*c4 - 1) + 12*c3*(c1 + c3) + (c1^2 - c3^2)*(c1 - 6*c3 + 7*c4 + 4)) - (c1 + 2*c3 - c4)^2*(-c1^2 + 2*c1 + c3^2))/((c1 + c2 + c3)*(c1 + c4 - 2)*(-c1^2 + 2*c1 + c3^2))"
+    },
+    {
+      "id": "display.aether_form_difference",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "display.aether_vector_speed",
+      "kind": "exact",
+      "expression": "(1/2)*(c1^2 - 2*c1 - c3^2)/((c1 + c4)*(c1 + c3 - 1))"
+    },
+    {
+      "id": "display.aether_scalar_speed",
+      "kind": "exact",
+      "expression": "(c1 + c2 + c3)*(c1 + c4 - 2)/((c1 + c4)*(c1 + c3 - 1)*(c1 + 3*c2 + c3 + 2))"
+    },
+    {
+      "id": "display.laue_product0",
+      "kind": "exact",
+      "expression": "T00[x, y, z]"
+    },
+    {
+      "id": "display.laue_product1",
+      "kind": "exact",
+      "expression": "T10[x, y, z]"
+    },
+    {
+      "id": "display.laue_product2",
+      "kind": "exact",
+      "expression": "T20[x, y, z]"
+    },
+    {
+      "id": "display.ray_velocity0",
+      "kind": "exact",
+      "expression": "cc*px/(nn*(px^2 + py^2 + pz^2)^(1/2))"
+    },
+    {
+      "id": "display.ray_velocity1",
+      "kind": "exact",
+      "expression": "cc*py/(nn*(px^2 + py^2 + pz^2)^(1/2))"
+    },
+    {
+      "id": "display.ray_velocity2",
+      "kind": "exact",
+      "expression": "cc*pz/(nn*(px^2 + py^2 + pz^2)^(1/2))"
+    },
+    {
+      "id": "display.ray_speed2",
+      "kind": "exact",
+      "expression": "cc^2/nn^2"
+    },
+    {
+      "id": "display.metric_B",
+      "kind": "exact",
+      "expression": "(ka*(ma^2 + mb^2) - kb*ma*mb)/(ma + mb)^2"
+    },
+    {
+      "id": "display.metric_C",
+      "kind": "exact",
+      "expression": "-kn*ma*mb/(ma + mb)^2"
+    },
+    {
+      "id": "display.metric_B_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "display.metric_C_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "display.scalar_field_cubic",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "display.face_energy",
+      "kind": "exact",
+      "expression": "bface*udot^2"
+    },
+    {
+      "id": "display.phase_space",
+      "kind": "exact",
+      "expression": "2*Pi*om/ca^3"
+    },
+    {
+      "id": "display.gaussian_power",
+      "kind": "exact",
+      "expression": "Exp[-om^2*sig^2/ca^2]"
+    },
+    {
+      "id": "display.slab_linear",
+      "kind": "exact",
+      "expression": "eta*kl - lapeta*th + lam*rho/hh0"
+    },
+    {
+      "id": "display.screening_length2",
+      "kind": "exact",
+      "expression": "th/kl"
+    },
+    {
+      "id": "display.coord_mass",
+      "kind": "exact",
+      "expression": "3*uu + 1"
+    },
+    {
+      "id": "display.clock_tau",
+      "kind": "exact",
+      "expression": "1 - uu"
+    },
+    {
+      "id": "display.wep_inversion",
+      "kind": "exact",
+      "expression": "budget/(-budget*trans + budget + contrast*trans)"
+    },
+    {
+      "id": "display.cassini_inversion",
+      "kind": "exact",
+      "expression": "budget/(-budget*trans + budget + 2*trans)"
+    },
+    {
+      "id": "display.charge_difference",
+      "kind": "exact",
+      "expression": "-2*sA + 2*sB"
+    },
+    {
+      "id": "display.J1738_symmetric",
+      "kind": "exact",
+      "expression": "2337/6925"
+    },
+    {
+      "id": "display.J1738_loss",
+      "kind": "exact",
+      "expression": "1338/6925"
+    },
+    {
+      "id": "display.c13_upper",
+      "kind": "exact",
+      "expression": "7/5000000000000000"
+    },
+    {
+      "id": "display.c13_chosen_lower",
+      "kind": "exact",
+      "expression": "-1/500000000000000"
+    },
+    {
+      "id": "display.c13_published_lower",
+      "kind": "exact",
+      "expression": "-1/250000000000000"
+    }
+  ]
+}

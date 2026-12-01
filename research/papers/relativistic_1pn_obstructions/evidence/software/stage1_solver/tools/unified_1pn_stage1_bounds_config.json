@@ -1,0 +1,8 @@
+{
+ "base_commit":"ba1431e7", "MICROSCOPE_mean":-1.5e-15,"MICROSCOPE_sigma":[2.3e-15,1.5e-15],"Delta_e_EM":0.002,
+ "Cassini_mean":2.1e-5,"Cassini_sigma":2.3e-5,"z_confidence":1.96,"r_cal_m":149597870700.0,"R_sun_m":695700000.0,"R_earth_m":6371000.0,"altitude_m":710000.0,
+ "yukawa_input":"research/pde_ledger_v3/_measurements/unified_1pn_yukawa_2020.json",
+ "binary_ratio":0.9983,"binary_sigma":0.0016,"binary_period_s":27906.98,"binary_response_coefficients":[0.001,0.0147,1.0],"c_m_s":299792458.0,
+ "perihelion_budgets":[0.001,0.00001],"w_over_c":0.00123,
+ "sources":["https://arxiv.org/abs/2209.15487","https://doi.org/10.1038/nature01997","https://arxiv.org/abs/2002.11761","https://arxiv.org/abs/1606.02744","https://arxiv.org/abs/1209.4503","https://arxiv.org/abs/1307.2552"]
+}

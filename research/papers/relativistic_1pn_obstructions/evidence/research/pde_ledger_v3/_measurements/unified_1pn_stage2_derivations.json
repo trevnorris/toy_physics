@@ -1,0 +1,316 @@
+{
+  "base_commit": "ba1431e7",
+  "source_sha256": "a301c62b9cb48dcef2a34a2a64cb70fbc5cefef9e59ad2438367a6b1b483d72f",
+  "input_sha256": "b53658b1b064140e9ecbd8b9cf7d05ffe2142053e8e2a98fd0534a0337843263",
+  "dependency_sha256": {
+    "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175"
+  },
+  "config": {
+    "base_commit": "ba1431e7",
+    "stage1_quadrupole": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json"
+  },
+  "rows": [
+    {
+      "test": "slab_from_functional",
+      "EL_linear": "-T_H laplacian eta + lambda_H rho_matter/H0",
+      "flux": "4*pi*A_eta",
+      "A_eta": "lambda_H*m1/(4*pi*H0*T_H)",
+      "lambda_H": "8*pi*G*H0**2*T_H/(alpha_H*c**2)",
+      "pair_energy": "-lambda_H**2*m1*m2/(4*pi*H0**2*T_H*r)",
+      "attraction_magnitude": "lambda_H**2*m1*m2/(4*pi*H0**2*T_H*r**2)",
+      "force_ratio": "16*pi*G*H0**2*T_H/(alpha_H**2*c**4)",
+      "force_ratio_beta": "4*beta_tension/alpha_H**2"
+    },
+    {
+      "test": "scalar_field_elimination",
+      "inverse_kernel_series": "K**(-2) + epsilon*omega**2/(K**4*c_s**2)",
+      "laplacian_green": "0",
+      "laplacian_biharmonic": "-1/(4*pi*sqrt(x**2 + y**2 + z**2))",
+      "derivative_kernel": "Matrix([[-x**2/(8*pi*(x**2 + y**2 + z**2)**(3/2)) + 1/(8*pi*sqrt(x**2 + y**2 + z**2)), -x*y/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -x*z/(8*pi*(x**2 + y**2 + z**2)**(3/2))], [-x*y/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -y**2/(8*pi*(x**2 + y**2 + z**2)**(3/2)) + 1/(8*pi*sqrt(x**2 + y**2 + z**2)), -y*z/(8*pi*(x**2 + y**2 + z**2)**(3/2))], [-x*z/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -y*z/(8*pi*(x**2 + y**2 + z**2)**(3/2)), -z**2/(8*pi*(x**2 + y**2 + z**2)**(3/2)) + 1/(8*pi*sqrt(x**2 + y**2 + z**2))]])",
+      "L_pair": "G*m1*m2*(2*c**2*c_s**2*(x**2 + y**2 + z**2) - c**2*epsilon*(v2x*(-v1x*(y**2 + z**2) + x*(v1y*y + v1z*z)) + v2y*(-v1y*(x**2 + z**2) + y*(v1x*x + v1z*z)) + v2z*(-v1z*(x**2 + y**2) + z*(v1x*x + v1y*y))) + c_s**2*epsilon*kappa*(x**2 + y**2 + z**2)*(v1x**2 + v1y**2 + v1z**2 + v2x**2 + v2y**2 + v2z**2))/(2*c**2*c_s**2*(x**2 + y**2 + z**2)**(3/2))",
+      "S1_particle_expansion": "-c**2*m + epsilon**2*(m*phi*v**2/(2*c**2) + m*v**4/(8*c**2)) + epsilon*(-m*phi + m*v**2/2)",
+      "S1_source_weight": "1 - epsilon*v**2/(2*c**2)",
+      "S2_minus_S1": "0",
+      "scope": "Conservative near-zone Fokker elimination; point self terms absorbed into isolated masses, dissipative terms excluded at 1PN."
+    },
+    {
+      "test": "boost_substitution",
+      "Delta_L_w": "-(c**2*m1*vx*wx + c**2*m1*vy*wy - c**2*m1*wx**2 - c**2*m1*wy**2 - c**2*m2*vx*wx - c**2*m2*vy*wy - c**2*m2*wx**2 - c**2*m2*wy**2 + 2*c_s**2*kappa*m1*vx*wx + 2*c_s**2*kappa*m1*vy*wy + 2*c_s**2*kappa*m1*vz*wz - 2*c_s**2*kappa*m1*wx**2 - 2*c_s**2*kappa*m1*wy**2 - 2*c_s**2*kappa*m1*wz**2 - 2*c_s**2*kappa*m2*vx*wx - 2*c_s**2*kappa*m2*vy*wy - 2*c_s**2*kappa*m2*vz*wz - 2*c_s**2*kappa*m2*wx**2 - 2*c_s**2*kappa*m2*wy**2 - 2*c_s**2*kappa*m2*wz**2 + c_s**2*m1*vx*wx + c_s**2*m1*vy*wy + 2*c_s**2*m1*vz*wz - c_s**2*m1*wx**2 - c_s**2*m1*wy**2 - 2*c_s**2*m1*wz**2 - c_s**2*m2*vx*wx - c_s**2*m2*vy*wy - 2*c_s**2*m2*vz*wz - c_s**2*m2*wx**2 - c_s**2*m2*wy**2 - 2*c_s**2*m2*wz**2)/(2*c_s**2*(m1 + m2))",
+      "coordinate_choice": "n=z; Delta is S2 minus S1 after the same velocity substitution, with its w=0 term subtracted"
+    },
+    {
+      "test": "Delaunay_from_contour",
+      "contour_residues": [
+        "1",
+        "1/j",
+        "j**(-3)"
+      ],
+      "averaged_H": "GM**2*mu*(A*(3*j - 4) + B*(j - 2) + C*(j - 1) - D)/(a**2*c**2*j)",
+      "Delaunay_H": "GM**4*mu**5*(A*(3*J_D - 4*Lambda_D) + B*(J_D - 2*Lambda_D) + C*(J_D - Lambda_D) - D*Lambda_D)/(J_D*Lambda_D**4*c**2)",
+      "precession_over_GR": "4*A/3 + 2*B/3 + C/3 + D/3",
+      "scalar_A": "(m1**2 - m1*m2 + m2**2)/(8*(m1 + m2)**2)",
+      "scalar_B": "(-c**2*m1*m2 + c_s**2*kappa*(m1**2 + m2**2))/(2*c_s**2*(m1 + m2)**2)",
+      "scalar_C": "c**2*m1*m2/(2*c_s**2*(m1 + m2)**2)",
+      "scalar_D": 0,
+      "S1_ratio": "-1/6",
+      "S2_ratio": "-(c**2*m1*m2 - 2*c_s**2*kappa*m1**2 - 2*c_s**2*kappa*m2**2 - c_s**2*m1**2 + c_s**2*m1*m2 - c_s**2*m2**2)/(6*c_s**2*(m1 + m2)**2)",
+      "metric_ratio": "-beta_PPN/3 + 2*gamma_PPN/3 + 2/3",
+      "T2_EH": "1",
+      "linear_beta0": "4/3",
+      "T3b": "f_sc**2/6 - 4*f_sc/3 + 1",
+      "scope": "D=0 only in the S scalar models; beta=1/2 for their metric S1 representative. EH/PPN coefficients are declared inputs; the averaging operation is derived."
+    },
+    {
+      "test": "spin2_unreduced_4D",
+      "basis": [
+        "n",
+        "shift",
+        "q",
+        "p",
+        "ux",
+        "zx",
+        "uy",
+        "zy",
+        "plus",
+        "cross"
+      ],
+      "L": "-a1*cross**2*k**2/4 + a1*cross**2*omega**2/4 - a1*k**2*n**2/4 - a1*k**2*p**2/2 - a1*k**2*plus**2/4 - a1*k**2*q**2/4 + a1*k**2*shift**2/2 + a1*k**2*ux**2/2 + a1*k**2*uy**2/2 - a1*k**2*zx**2/2 - a1*k**2*zy**2/2 + a1*n**2*omega**2/4 + a1*omega**2*p**2/2 + a1*omega**2*plus**2/4 + a1*omega**2*q**2/4 - a1*omega**2*shift**2/2 - a1*omega**2*ux**2/2 - a1*omega**2*uy**2/2 + a1*omega**2*zx**2/2 + a1*omega**2*zy**2/2 + a2*k**2*q**2/2 - a2*k**2*shift**2/2 + a2*k**2*zx**2/2 + a2*k**2*zy**2/2 + a2*k*n*omega*shift - a2*k*omega*q*shift - a2*k*omega*ux*zx - a2*k*omega*uy*zy - a2*n**2*omega**2/2 + a2*omega**2*shift**2/2 + a2*omega**2*ux**2/2 + a2*omega**2*uy**2/2 + a3*k**2*n*q/2 - a3*k**2*p*q - a3*k**2*q**2/2 - a3*k*n*omega*shift + 2*a3*k*omega*p*shift + a3*k*omega*q*shift + a3*n**2*omega**2/2 - a3*n*omega**2*p - a3*n*omega**2*q/2 + a4*k**2*n**2/4 - a4*k**2*n*p - a4*k**2*n*q/2 + a4*k**2*p**2 + a4*k**2*p*q + a4*k**2*q**2/4 - a4*n**2*omega**2/4 + a4*n*omega**2*p + a4*n*omega**2*q/2 - a4*omega**2*p**2 - a4*omega**2*p*q - a4*omega**2*q**2/4 - cross**2*m1sq/4 - m1sq*n**2/4 - m1sq*p**2/2 - m1sq*plus**2/4 - m1sq*q**2/4 + m1sq*shift**2/2 + m1sq*ux**2/2 + m1sq*uy**2/2 - m1sq*zx**2/2 - m1sq*zy**2/2 + m2sq*n**2/4 - m2sq*n*p - m2sq*n*q/2 + m2sq*p**2 + m2sq*p*q + m2sq*q**2/4",
+      "scalar_matrix": "Matrix([[-a1*k**2/2 + a1*omega**2/2 - a2*omega**2 + a3*omega**2 + a4*k**2/2 - a4*omega**2/2 - m1sq/2 + m2sq/2, a2*k*omega - a3*k*omega, a3*k**2/2 - a3*omega**2/2 - a4*k**2/2 + a4*omega**2/2 - m2sq/2, -a3*omega**2 - a4*k**2 + a4*omega**2 - m2sq], [a2*k*omega - a3*k*omega, a1*k**2 - a1*omega**2 - a2*k**2 + a2*omega**2 + m1sq, -a2*k*omega + a3*k*omega, 2*a3*k*omega], [a3*k**2/2 - a3*omega**2/2 - a4*k**2/2 + a4*omega**2/2 - m2sq/2, -a2*k*omega + a3*k*omega, -a1*k**2/2 + a1*omega**2/2 + a2*k**2 - a3*k**2 + a4*k**2/2 - a4*omega**2/2 - m1sq/2 + m2sq/2, -a3*k**2 + a4*k**2 - a4*omega**2 + m2sq], [-a3*omega**2 - a4*k**2 + a4*omega**2 - m2sq, 2*a3*k*omega, -a3*k**2 + a4*k**2 - a4*omega**2 + m2sq, -a1*k**2 + a1*omega**2 + 2*a4*k**2 - 2*a4*omega**2 - m1sq + 2*m2sq]])",
+      "vector_matrix": "Matrix([[a1*k**2 - a1*omega**2 + a2*omega**2 + m1sq, -a2*k*omega], [-a2*k*omega, -a1*k**2 + a1*omega**2 + a2*k**2 - m1sq]])",
+      "tensor_matrix": "Matrix([[-a1*k**2/2 + a1*omega**2/2 - m1sq/2, 0], [0, -a1*k**2/2 + a1*omega**2/2 - m1sq/2]])",
+      "scalar_time_kinetic": "Matrix([[a1/2 - a2 + a3 - a4/2, 0, -a3/2 + a4/2, -a3 + a4], [0, -a1 + a2, 0, 0], [-a3/2 + a4/2, 0, a1/2 - a4/2, -a4], [-a3 + a4, 0, -a4, a1 - 2*a4]])",
+      "scalar_potential": "Matrix([[-a1*k**2/2 + a4*k**2/2 - m1sq/2 + m2sq/2, 0, a3*k**2/2 - a4*k**2/2 - m2sq/2, -a4*k**2 - m2sq], [0, a1*k**2 - a2*k**2 + m1sq, 0, 0], [a3*k**2/2 - a4*k**2/2 - m2sq/2, 0, -a1*k**2/2 + a2*k**2 - a3*k**2 + a4*k**2/2 - m1sq/2 + m2sq/2, -a3*k**2 + a4*k**2 + m2sq], [-a4*k**2 - m2sq, 0, -a3*k**2 + a4*k**2 + m2sq, -a1*k**2 + 2*a4*k**2 - m1sq + 2*m2sq]])",
+      "scalar_mixed_w": "Matrix([[0, a2*k - a3*k, 0, 0], [a2*k - a3*k, 0, -a2*k + a3*k, 2*a3*k], [0, -a2*k + a3*k, 0, 0], [0, 2*a3*k, 0, 0]])",
+      "vector_time_kinetic": "Matrix([[-a1 + a2, 0], [0, a1]])",
+      "vector_potential": "Matrix([[a1*k**2 + m1sq, 0], [0, -a1*k**2 + a2*k**2 - m1sq]])",
+      "mass_convention": "L_mass=-(m1sq h_mn h^mn - m2sq h^2)/4; tensor omega^2=k^2+m1sq; derivatives paired at opposite Fourier momenta, no half factor in mixed terms."
+    },
+    {
+      "test": "massless_FP_constraints",
+      "full_scalar_rank": 2,
+      "scalar_gauge_n_p": "Matrix([[0, -k**2], [-k**2, k**2 - omega**2]])",
+      "gauge_det": "-k**4",
+      "vector_matrix": "Matrix([[k**2, -k*omega], [-k*omega, omega**2]])",
+      "tensor_matrix": "Matrix([[-k**2/2 + omega**2/2, 0], [0, -k**2/2 + omega**2/2]])",
+      "scope": "Scalar gauge shift=q=0; remaining n,p are constraints, not propagating poles. Vector constraint removes its longitudinal partner; two TT poles remain."
+    },
+    {
+      "test": "TDiff_trace_from_4D",
+      "gauge": "q=0 fixes the remaining scalar TDiff gauge",
+      "matrix": "Matrix([[k**2*(epsilon + 1)/2 - k**2/2 - omega**2*(epsilon + 1)/2 + omega**2/2, 0, -k**2*(epsilon + 1) + omega**2*(epsilon + 1) - omega**2], [0, 0, 2*k*omega], [-k**2*(epsilon + 1) + omega**2*(epsilon + 1) - omega**2, 2*k*omega, 2*k**2*(epsilon + 1) - k**2 - 2*omega**2*(epsilon + 1) + omega**2]])",
+      "determinant": "-2*epsilon*k**2*omega**2*(k - omega)*(k + omega)",
+      "trace_propagator": "2/(epsilon*(k - omega)*(k + omega))",
+      "trace_residue": "-2/epsilon",
+      "residue_eps_plus01": "-20",
+      "residue_eps_minus01": "20"
+    },
+    {
+      "test": "vector_detuning_from_4D",
+      "matrix": "Matrix([[k**2 - omega**2, 0], [0, -k**2 + omega**2]])",
+      "kinetic_eigenvalues": [
+        "-1",
+        "1"
+      ],
+      "inverse": "Matrix([[1/(k**2 - omega**2), 0], [0, -1/(k**2 - omega**2)]])",
+      "determinant": "-(k - omega)**2*(k + omega)**2"
+    },
+    {
+      "test": "massive_general_from_4D",
+      "determinant": "m1sq*(k**2 + m1sq - omega**2)*(2*k**2*m1sq - 2*k**2*m2sq - m1sq**2 + 4*m1sq*m2sq - 2*m1sq*omega**2 + 2*m2sq*omega**2)/4",
+      "transverse_scalar_propagator": "m1sq*(m1sq - 2*m2sq)/((k**2 + m1sq - omega**2)*(2*k**2*m1sq - 2*k**2*m2sq - m1sq**2 + 4*m1sq*m2sq - 2*m1sq*omega**2 + 2*m2sq*omega**2))",
+      "tensor_matrix": "Matrix([[-k**2/2 - m1sq/2 + omega**2/2, 0], [0, -k**2/2 - m1sq/2 + omega**2/2]])"
+    },
+    {
+      "test": "massive_poles",
+      "m1sq": 1,
+      "m2sq": 0.9,
+      "k": 1,
+      "determinant": "(omega2 - 14)*(omega2 - 2)/20",
+      "poles": [
+        "2",
+        "14"
+      ],
+      "numeric_poles": [
+        2.0,
+        14.0
+      ],
+      "p_scalar_propagator": "-4/((omega2 - 14)*(omega2 - 2))",
+      "p_scalar_residues": [
+        "1/3",
+        "-1/3"
+      ],
+      "scope": "Residues use p=(hxx+hyy)/2; positive healthy scalar residue, negative ghost. Negative omega^2 also denotes tachyonic growth; do not infer poles from kinetic Hessian alone."
+    },
+    {
+      "test": "massive_poles",
+      "m1sq": 1,
+      "m2sq": 1.0,
+      "k": 1,
+      "determinant": "-3*(omega2 - 2)/4",
+      "poles": [
+        "2"
+      ],
+      "numeric_poles": [
+        2.0
+      ],
+      "p_scalar_propagator": "1/(3*(omega2 - 2))",
+      "p_scalar_residues": [
+        "1/3"
+      ],
+      "scope": "Residues use p=(hxx+hyy)/2; positive healthy scalar residue, negative ghost. Negative omega^2 also denotes tachyonic growth; do not infer poles from kinetic Hessian alone."
+    },
+    {
+      "test": "massive_poles",
+      "m1sq": 1,
+      "m2sq": 1.1,
+      "k": 1,
+      "determinant": "-(omega2 - 2)*(omega2 + 16)/20",
+      "poles": [
+        "-16",
+        "2"
+      ],
+      "numeric_poles": [
+        -16.0,
+        2.0
+      ],
+      "p_scalar_propagator": "6/((omega2 - 2)*(omega2 + 16))",
+      "p_scalar_residues": [
+        "-1/3",
+        "1/3"
+      ],
+      "scope": "Residues use p=(hxx+hyy)/2; positive healthy scalar residue, negative ghost. Negative omega^2 also denotes tachyonic growth; do not infer poles from kinetic Hessian alone."
+    },
+    {
+      "test": "conserved_propagator_contractions",
+      "conservation": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "massless_weights": {
+        "aa": "2",
+        "bb": "-1"
+      },
+      "massive_weights": {
+        "aa": "2",
+        "bb": "-2/3"
+      },
+      "massless_trace_ratio": "-1/2",
+      "massive_trace_ratio": "-1/3",
+      "Newton_normalized_light_ratio": "3/4",
+      "gamma_PPN": "1/2"
+    },
+    {
+      "test": "continuum_TT_nearzone",
+      "radial_projection": "(exp(I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 - r)/(2*sigma)) - exp(-I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 + r)/(2*sigma)))*exp(-k**2*sigma**2/2)/(8*pi*r) - ((-sqrt(2)*r*exp(-r**2/(2*sigma**2))/(sqrt(pi)*sigma) + (1 - sigma**2/r**2)*erf(sqrt(2)*r/(2*sigma)) + sqrt(2)*(r + sigma**2/r)*exp(-r**2/(2*sigma**2))/(sqrt(pi)*sigma))/(8*pi*k**2) - (-(I*k*exp(I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 - r)/(2*sigma)) + I*k*exp(-I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 + r)/(2*sigma)) + sqrt(2)*exp(-(-I*k*sigma**2 + r)**2/(2*sigma**2))*exp(-I*k*r)/(sqrt(pi)*sigma) + sqrt(2)*exp(-(-I*k*sigma**2 - r)**2/(2*sigma**2))*exp(I*k*r)/(sqrt(pi)*sigma))*exp(-k**2*sigma**2/2)/(8*pi*r) + sqrt(2)*exp(-r**2/(2*sigma**2))/(4*pi**(3/2)*r*sigma) + (exp(I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 - r)/(2*sigma)) - exp(-I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 + r)/(2*sigma)))*exp(-k**2*sigma**2/2)/(8*pi*r**2) - erf(sqrt(2)*r/(2*sigma))/(4*pi*r**2))/k**4)/r**3 - 2*(-(I*k*exp(I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 - r)/(2*sigma)) + I*k*exp(-I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 + r)/(2*sigma)) + sqrt(2)*exp(-(-I*k*sigma**2 + r)**2/(2*sigma**2))*exp(-I*k*r)/(sqrt(pi)*sigma) + sqrt(2)*exp(-(-I*k*sigma**2 - r)**2/(2*sigma**2))*exp(I*k*r)/(sqrt(pi)*sigma))*exp(-k**2*sigma**2/2)/(8*pi*r) + sqrt(2)*exp(-r**2/(2*sigma**2))/(4*pi**(3/2)*r*sigma) + (exp(I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 - r)/(2*sigma)) - exp(-I*k*r)*erfc(sqrt(2)*(-I*k*sigma**2 + r)/(2*sigma)))*exp(-k**2*sigma**2/2)/(8*pi*r**2) - erf(sqrt(2)*r/(2*sigma))/(4*pi*r**2))/(k**2*r) + ((sqrt(2)*r**2*exp(-r**2/(2*sigma**2))/(sqrt(pi)*sigma**3) - sqrt(2)*r*(r + sigma**2/r)*exp(-r**2/(2*sigma**2))/(sqrt(pi)*sigma**3) + 2*sqrt(2)*(1 - sigma**2/r**2)*exp(-r**2/(2*sigma**2))/(sqrt(pi)*sigma) - sqrt(2)*exp(-r**2/(2*sigma**2))/(sqrt(pi)*sigma) + 2*sigma**2*erf(sqrt(2)*r/(2*sigma))/r**3)/pi - (-2*sqrt(2)*exp(-r**2/(2*sigma**2))/(pi**(3/2)*sigma**3) + (-k**2*(2 - erfc(sqrt(2)*(I*k*sigma**2 - r)/(2*sigma)))*exp(-I*k*r) + k**2*(2 - erfc(sqrt(2)*(I*k*sigma**2 + r)/(2*sigma)))*exp(I*k*r) - 2*sqrt(2)*I*k*exp(-(I*k*sigma**2 + r)**2/(2*sigma**2))*exp(I*k*r)/(sqrt(pi)*sigma) + 2*sqrt(2)*I*k*exp(-(I*k*sigma**2 - r)**2/(2*sigma**2))*exp(-I*k*r)/(sqrt(pi)*sigma) - sqrt(2)*(I*k*sigma**2 - r)*exp(-(I*k*sigma**2 - r)**2/(2*sigma**2))*exp(-I*k*r)/(sqrt(pi)*sigma**3) + sqrt(2)*(I*k*sigma**2 + r)*exp(-(I*k*sigma**2 + r)**2/(2*sigma**2))*exp(I*k*r)/(sqrt(pi)*sigma**3))*exp(-k**2*sigma**2/2)/(pi*r) + 2*(-I*k*(erfc(sqrt(2)*(I*k*sigma**2 - r)/(2*sigma)) - 2)*exp(-I*k*r) - I*k*(erfc(sqrt(2)*(I*k*sigma**2 + r)/(2*sigma)) - 2)*exp(I*k*r) + sqrt(2)*exp(-(I*k*sigma**2 + r)**2/(2*sigma**2))*exp(I*k*r)/(sqrt(pi)*sigma) + sqrt(2)*exp(-(I*k*sigma**2 - r)**2/(2*sigma**2))*exp(-I*k*r)/(sqrt(pi)*sigma))*exp(-k**2*sigma**2/2)/(pi*r**2) - 4*sqrt(2)*exp(-r**2/(2*sigma**2))/(pi**(3/2)*r**2*sigma) + 2*((2 - erfc(sqrt(2)*(I*k*sigma**2 - r)/(2*sigma)))*exp(-I*k*r) - (2 - erfc(sqrt(2)*(I*k*sigma**2 + r)/(2*sigma)))*exp(I*k*r))*exp(-k**2*sigma**2/2)/(pi*r**3) + 4*erf(sqrt(2)*r/(2*sigma))/(pi*r**3))/k**2)/(8*k**2*r**2)",
+      "radial_values": [
+        {
+          "r": 64.0,
+          "radial_kernel_real": 0.00032922984542796207,
+          "radial_kernel_imag": 0.0001306476752629186,
+          "continuum_over_far": 1.0245692820436614,
+          "polar_amplitude": 3.560855966333586e-07,
+          "measured_over_continuum": 0.9980496722276889
+        },
+        {
+          "r": 88.0,
+          "radial_kernel_real": 0.00010998509503101269,
+          "radial_kernel_imag": -0.00022728386640915644,
+          "continuum_over_far": 1.0042584580354477,
+          "polar_amplitude": 2.5383755511769393e-07,
+          "measured_over_continuum": 0.996437803525561
+        },
+        {
+          "r": 96.0,
+          "radial_kernel_real": 0.00020987844749962653,
+          "radial_kernel_imag": 0.00010093977359333028,
+          "continuum_over_far": 1.0104831338525369,
+          "polar_amplitude": 2.341266689082025e-07,
+          "measured_over_continuum": null
+        },
+        {
+          "r": 112.0,
+          "radial_kernel_real": -0.0001710674590571535,
+          "radial_kernel_imag": -9.420430688927812e-05,
+          "continuum_over_far": 0.9885685303759904,
+          "polar_amplitude": 1.9632780392765848e-07,
+          "measured_over_continuum": 0.9966634505958132
+        }
+      ],
+      "continuum_exponent": -1.063863884953941,
+      "saved_exponent": -1.0664824949944463,
+      "continuum_angular_power_over_quad": 1.021076163800444,
+      "saved_detector_over_continuum": 0.9969851404621543,
+      "scope": "Exact whole-space Gaussian steady-state transverse strain contraction of the spatial TT projector; no fitting to saved amplitudes, no new PDE."
+    },
+    {
+      "test": "source_width_and_midpoint",
+      "point_channel_ratios": [
+        1.0,
+        0.810873746295925,
+        0.3803628871563654
+      ],
+      "point_extra_total": 1.1912366334522904,
+      "finite_channel_ratios": [
+        1.0,
+        1.1323217036561943,
+        0.5827699024073967
+      ],
+      "midpoint_k": 0.20016683350215517,
+      "fractional_k_shift": 0.0008341675107756963,
+      "form_factor_power_ratio": 0.995736396083237,
+      "scope": "Form-factor shift alone is not the full midpoint power correction."
+    },
+    {
+      "test": "TT_prearrival",
+      "r": 64.0,
+      "max_abs_before_center_arrival": 9.243081033277152e-08,
+      "fraction_of_fitted_amplitude": 0.26008194057314743,
+      "before_center_minus_3sigma_fraction": 0.03288790955507001,
+      "scope": "Spatial TT projection is nonlocal; this field alone is not a local causal tidal observable. Gaussian source also has noncompact tails."
+    },
+    {
+      "test": "TT_prearrival",
+      "r": 88.0,
+      "max_abs_before_center_arrival": 5.6702189350520826e-08,
+      "fraction_of_fitted_amplitude": 0.22417839528601358,
+      "before_center_minus_3sigma_fraction": 0.018101300727926747,
+      "scope": "Spatial TT projection is nonlocal; this field alone is not a local causal tidal observable. Gaussian source also has noncompact tails."
+    },
+    {
+      "test": "TT_prearrival",
+      "r": 112.0,
+      "max_abs_before_center_arrival": 4.125701754921513e-08,
+      "fraction_of_fitted_amplitude": 0.21084703048829662,
+      "before_center_minus_3sigma_fraction": 0.011654803861648171,
+      "scope": "Spatial TT projection is nonlocal; this field alone is not a local causal tidal observable. Gaussian source also has noncompact tails."
+    },
+    {
+      "test": "saved_window_shift",
+      "start": 154.0,
+      "end": 188.0,
+      "max_amplitude_absolute_change": 8.67658743516265e-12,
+      "max_relative_change": 3.8379845792138115e-05,
+      "polar_plus_relative_change": [
+        -3.3283706207809516e-06,
+        -6.034634426832497e-06,
+        0.0
+      ],
+      "scope": "Saved-data fit only; shifted windows need not each span a cycle, and agreement is not an independent resolution study."
+    },
+    {
+      "test": "saved_window_shift",
+      "start": 160.0,
+      "end": 188.0,
+      "max_amplitude_absolute_change": 8.64061152957246e-12,
+      "max_relative_change": 4.1985446022147376e-05,
+      "polar_plus_relative_change": [
+        -3.38951575595825e-06,
+        -6.2387043178180335e-06,
+        -7.654319473693327e-06
+      ],
+      "scope": "Saved-data fit only; shifted windows need not each span a cycle, and agreement is not an independent resolution study."
+    }
+  ]
+}

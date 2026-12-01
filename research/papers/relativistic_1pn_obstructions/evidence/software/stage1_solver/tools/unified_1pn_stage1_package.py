@@ -1,0 +1,24 @@
+"""Pin the Option A evidence without replaying computations or changing prior preflight."""
+import argparse,json,hashlib,subprocess
+from pathlib import Path
+
+def main():
+ p=argparse.ArgumentParser();p.add_argument('--input',type=Path,required=True);p.add_argument('--output',type=Path,required=True);a=p.parse_args();c=json.loads(a.input.read_text());sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest();read=lambda p:json.loads(Path(p).read_text())
+ old=read(a.output);preflight=old.get('preflight_record',old);records=[];valid=True
+ for name in c['runs']:
+  folder=Path(c['log_root'])/name;inv=read(folder/'invocation.json');out=read(folder/'outcome.json');cmd=inv['command'];src=Path(cmd[1]);inp=Path(cmd[cmd.index('--input')+1]);resultpath=Path(cmd[cmd.index('--output')+1]);result=read(resultpath)
+  files=[src,inp,resultpath,Path('scripts/s11c_guarded_run.py')];checks={'source':sha(src)==result.get('source_sha256',sha(src)),'input':sha(inp)==result.get('input_sha256',sha(inp))}
+  for dep,h in result.get('dependency_sha256',{}).items():
+   dp=Path(dep) if Path(dep).exists() else src.parent/dep;files.append(dp);checks[str(dp)]=sha(dp)==h
+  samples=[json.loads(x) for x in (folder/'resource-samples.jsonl').read_text().splitlines() if x.strip()];peak=max([int(x.get('memory.peak',0)) for x in samples],default=0)
+  raw={'run':name,'exit_code':out['exitCode'],'hash_checks':checks,'limits_verified':out['limitsVerified'],'cap_bytes':inv['memoryMax'],'swap_bytes':inv['swapMax'],'wall_deadline':inv.get('wallDeadlineSeconds'),'inactivity_deadline':inv.get('inactivityDeadlineSeconds'),'observed_peak_bytes':peak};print(json.dumps(raw),flush=True)
+  valid=valid and out['exitCode']==0 and all(checks.values()) and out['limitsVerified'] and inv['swapMax']==0 and inv.get('wallDeadlineSeconds') is None and inv.get('inactivityDeadlineSeconds') is None
+  record={'name':name,'guard_command':['python3','scripts/s11c_guarded_run.py','--pool',inv['pool'],'--memory-gib',str(inv['memoryMax']//1024**3),'--log-directory',str(folder),'--']+cmd,'invocation':inv,'outcome':out,'effective_limits':read(folder/'effective-limits.json'),'duration_validation':read(folder/'duration-validation.json'),'started_utc':inv['startedUtc'],'last_resource_sample_utc':samples[-1]['utc'] if samples else None,'observed_peak_bytes':peak,'sha256':{str(f):sha(f) for f in files},'stdout_path':str(folder/'stdout'),'stdout_sha256':sha(folder/'stdout'),'stdout_bytes':(folder/'stdout').stat().st_size,'literal_stdout':(folder/'stdout').read_text().splitlines(),'checks':raw};records.append(record)
+ head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();locked=subprocess.check_output(['git','diff','--name-only','--','research/papers/gliding_mouth_0pn/','research/papers/two_sided_charge_light/'],text=True).splitlines()
+ raw={'test':'package_scope','HEAD':head,'base_commit':c['base_commit'],'locked_tracked_diff':locked,'preflight_script_matches':sha(c['preflight_script'])==read(c['preflight_measurement'])['source_sha256'],'preflight_measurement_sha256':sha(c['preflight_measurement']),'run_count':len(records),'status':'source-limited; ordinary mass-quadrupole/vector-emission comparison not completed; review pending'};print(json.dumps(raw),flush=True)
+ external=[]
+ for name in c['literature_logs']:
+  d=Path(c['log_root'])/name;external.append({'log':str(d),'invocation':read(d/'invocation.json'),'outcome':read(d/'outcome.json'),'stderr':(d/'stderr').read_text(),'scope':'Read-only primary-source figure extraction. Full copyrighted page text is not reproduced in this manifest.'})
+ obj={'base_commit':c['base_commit'],'status':raw['status'],'review':'pending; no review rounds initiated','preflight_record':preflight,'runs':records,'scope_checks':raw,'artifact_sha256':{p:sha(p) for p in c['artifacts']},'literature_provenance':external,'literature_files':{p:sha(p) for p in c['literature_files']},'literal_source_url':'https://arxiv.org/pdf/2002.11761','package_source_sha256':sha(__file__),'package_input_sha256':sha(a.input),'remaining':['Full conserved time-dependent density/current/stress source requires author choice; literal divergence-free stress cannot excite vector modes or an ordinary mass quadrupole.','No closed internal EM/support completion for non-metric S2.','Pulsar curves are sensitivity templates; finite-range Cassini and perihelion numbers are not refitted observational exclusions.','No independently measured local far-face wave flux or microscopic tensor/ruler/clock completion.','Formal two-leg review pending.']};a.output.write_text(json.dumps(obj,indent=2)+'\n')
+ if not valid or locked or not raw['preflight_script_matches'] or not head.startswith(c['base_commit']):raise RuntimeError('Provenance/scope validity stop after raw emission')
+if __name__=='__main__':main()

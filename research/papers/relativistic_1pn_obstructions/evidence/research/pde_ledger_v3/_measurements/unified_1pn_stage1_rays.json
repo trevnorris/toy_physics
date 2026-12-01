@@ -1,0 +1,556 @@
+{
+  "source_sha256": "712b25c8c3204452fe6d7f2d1ff989fc0e5700e6dd2da0886966a191111994f7",
+  "input_sha256": "372aced3a7cb9de5837fb3e2672e51ea594ff59d504eeef7b319b8d2dcba8882",
+  "base_commit": "ba1431e7",
+  "config": {
+    "base_commit": "ba1431e7",
+    "alpha_H": 0.2654091996458332,
+    "impact_over_rs": [
+      100,
+      200,
+      400
+    ],
+    "endpoint_over_b": 50,
+    "GM": 1.0,
+    "c": 1.0,
+    "rtol": 2e-13,
+    "atol": 1e-15,
+    "conservation_limit": 1e-10
+  },
+  "rows": [
+    {
+      "test": "ray",
+      "model": "unmatched",
+      "b_over_rs": 100,
+      "refinement": 1,
+      "b": 200.0,
+      "endpoint_x": 10000.0,
+      "deflection": 0.02028950876467025,
+      "first_order_finite_endpoint_deflection": 0.01999600119960014,
+      "delay": 20.5376615442583,
+      "straight_index_delay": 18.448043576227533,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.552713678800501e-15,
+      "endpoint_y": -2.881768296158612,
+      "clock_at_radius_b": {
+        "atomic": 1.0,
+        "cavity_fixed_length": 0.9900565546762065,
+        "throat_fixed_radius": 0.9900565546762065,
+        "alpha_em": 1.0100433104319435,
+        "impedance": 1.0100433104319435,
+        "mass": 1.0
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": -0.0,
+        "cavity_fixed_length": 1.9886890647587085,
+        "throat_fixed_radius": 1.9886890647587085
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "unmatched",
+      "b_over_rs": 100,
+      "refinement": 2,
+      "b": 200.0,
+      "endpoint_x": 10000.0,
+      "deflection": 0.020289508764670425,
+      "first_order_finite_endpoint_deflection": 0.01999600119960014,
+      "delay": 20.53766154425466,
+      "straight_index_delay": 18.448043576227533,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 4.6629367034256575e-15,
+      "endpoint_y": -2.8817682961611886,
+      "clock_at_radius_b": {
+        "atomic": 1.0,
+        "cavity_fixed_length": 0.9900565546762065,
+        "throat_fixed_radius": 0.9900565546762065,
+        "alpha_em": 1.0100433104319435,
+        "impedance": 1.0100433104319435,
+        "mass": 1.0
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": -0.0,
+        "cavity_fixed_length": 1.9886890647587085,
+        "throat_fixed_radius": 1.9886890647587085
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "unmatched",
+      "b_over_rs": 200,
+      "refinement": 1,
+      "b": 400.0,
+      "endpoint_x": 20000.0,
+      "deflection": 0.010071001964520272,
+      "first_order_finite_endpoint_deflection": 0.00999800059980007,
+      "delay": 19.46429107687436,
+      "straight_index_delay": 18.43460601597508,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 1.9984014443252818e-15,
+      "endpoint_y": 198.59343059947028,
+      "clock_at_radius_b": {
+        "atomic": 1.0,
+        "cavity_fixed_length": 0.9950141014144203,
+        "throat_fixed_radius": 0.9950141014144203,
+        "alpha_em": 1.005010882336735,
+        "impedance": 1.005010882336735,
+        "mass": 1.0
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": -0.0,
+        "cavity_fixed_length": 1.994359434231896,
+        "throat_fixed_radius": 1.994359434231896
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "unmatched",
+      "b_over_rs": 200,
+      "refinement": 2,
+      "b": 400.0,
+      "endpoint_x": 20000.0,
+      "deflection": 0.010071001964520454,
+      "first_order_finite_endpoint_deflection": 0.00999800059980007,
+      "delay": 19.464291076867084,
+      "straight_index_delay": 18.43460601597508,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.3306690738754696e-15,
+      "endpoint_y": 198.59343059946792,
+      "clock_at_radius_b": {
+        "atomic": 1.0,
+        "cavity_fixed_length": 0.9950141014144203,
+        "throat_fixed_radius": 0.9950141014144203,
+        "alpha_em": 1.005010882336735,
+        "impedance": 1.005010882336735,
+        "mass": 1.0
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": -0.0,
+        "cavity_fixed_length": 1.994359434231896,
+        "throat_fixed_radius": 1.994359434231896
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "unmatched",
+      "b_over_rs": 400,
+      "refinement": 1,
+      "b": 800.0,
+      "endpoint_x": 40000.0,
+      "deflection": 0.005017204169420554,
+      "first_order_finite_endpoint_deflection": 0.004999000299900035,
+      "delay": 18.938981435494497,
+      "straight_index_delay": 18.427854372633785,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 4.218847493575595e-15,
+      "endpoint_y": 599.3202148082324,
+      "clock_at_radius_b": {
+        "atomic": 1.0,
+        "cavity_fixed_length": 0.9975035205417421,
+        "throat_fixed_radius": 0.9975035205417421,
+        "alpha_em": 1.0025027274659664,
+        "impedance": 1.0025027274659664,
+        "mass": 1.0
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": -0.0,
+        "cavity_fixed_length": 1.997183566606342,
+        "throat_fixed_radius": 1.997183566606342
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "unmatched",
+      "b_over_rs": 400,
+      "refinement": 2,
+      "b": 800.0,
+      "endpoint_x": 40000.0,
+      "deflection": 0.005017204169420714,
+      "first_order_finite_endpoint_deflection": 0.004999000299900035,
+      "delay": 18.938981435567257,
+      "straight_index_delay": 18.427854372633785,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 5.551115123125783e-15,
+      "endpoint_y": 599.3202148082246,
+      "clock_at_radius_b": {
+        "atomic": 1.0,
+        "cavity_fixed_length": 0.9975035205417421,
+        "throat_fixed_radius": 0.9975035205417421,
+        "alpha_em": 1.0025027274659664,
+        "impedance": 1.0025027274659664,
+        "mass": 1.0
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": -0.0,
+        "cavity_fixed_length": 1.997183566606342,
+        "throat_fixed_radius": 1.997183566606342
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "coscaled",
+      "b_over_rs": 100,
+      "refinement": 1,
+      "b": 200.0,
+      "endpoint_x": 10000.0,
+      "deflection": 0.02028950876467025,
+      "first_order_finite_endpoint_deflection": 0.01999600119960014,
+      "delay": 20.5376615442583,
+      "straight_index_delay": 18.448043576227533,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.552713678800501e-15,
+      "endpoint_y": -2.881768296158612,
+      "clock_at_radius_b": {
+        "atomic": 0.9948865042762162,
+        "cavity": 0.9949727372200895,
+        "throat": 0.9949727372200895,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass": 1.0149707645861243,
+        "a0": 0.9951452255315055
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.0226991447567668,
+        "cavity": 1.0054525559821004,
+        "throat": 1.0054525559821004
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "coscaled",
+      "b_over_rs": 100,
+      "refinement": 2,
+      "b": 200.0,
+      "endpoint_x": 10000.0,
+      "deflection": 0.020289508764670425,
+      "first_order_finite_endpoint_deflection": 0.01999600119960014,
+      "delay": 20.53766154425466,
+      "straight_index_delay": 18.448043576227533,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 4.6629367034256575e-15,
+      "endpoint_y": -2.8817682961611886,
+      "clock_at_radius_b": {
+        "atomic": 0.9948865042762162,
+        "cavity": 0.9949727372200895,
+        "throat": 0.9949727372200895,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass": 1.0149707645861243,
+        "a0": 0.9951452255315055
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.0226991447567668,
+        "cavity": 1.0054525559821004,
+        "throat": 1.0054525559821004
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "coscaled",
+      "b_over_rs": 200,
+      "refinement": 1,
+      "b": 400.0,
+      "endpoint_x": 20000.0,
+      "deflection": 0.010071001964520272,
+      "first_order_finite_endpoint_deflection": 0.00999800059980007,
+      "delay": 19.46429107687436,
+      "straight_index_delay": 18.43460601597508,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 1.9984014443252818e-15,
+      "endpoint_y": 198.59343059947028,
+      "clock_at_radius_b": {
+        "atomic": 0.9974711964814588,
+        "cavity": 0.9974930223999666,
+        "throat": 0.9974930223999666,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass": 1.0074926635273727,
+        "a0": 0.9975366756697278
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.0115214074164935,
+        "cavity": 1.002791040013351,
+        "throat": 1.002791040013351
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "coscaled",
+      "b_over_rs": 200,
+      "refinement": 2,
+      "b": 400.0,
+      "endpoint_x": 20000.0,
+      "deflection": 0.010071001964520454,
+      "first_order_finite_endpoint_deflection": 0.00999800059980007,
+      "delay": 19.464291076867084,
+      "straight_index_delay": 18.43460601597508,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.3306690738754696e-15,
+      "endpoint_y": 198.59343059946792,
+      "clock_at_radius_b": {
+        "atomic": 0.9974711964814588,
+        "cavity": 0.9974930223999666,
+        "throat": 0.9974930223999666,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass": 1.0074926635273727,
+        "a0": 0.9975366756697278
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.0115214074164935,
+        "cavity": 1.002791040013351,
+        "throat": 1.002791040013351
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "coscaled",
+      "b_over_rs": 400,
+      "refinement": 1,
+      "b": 800.0,
+      "endpoint_x": 40000.0,
+      "deflection": 0.005017204169420554,
+      "first_order_finite_endpoint_deflection": 0.004999000299900035,
+      "delay": 18.938981435494497,
+      "straight_index_delay": 18.427854372633785,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 4.218847493575595e-15,
+      "endpoint_y": 599.3202148082324,
+      "clock_at_radius_b": {
+        "atomic": 0.9987427448349161,
+        "cavity": 0.9987482351012252,
+        "throat": 0.9987482351012252,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass": 1.003748162402551,
+        "a0": 0.9987592157243868
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.005804132067123,
+        "cavity": 1.0014119190198123,
+        "throat": 1.0014119190198123
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "coscaled",
+      "b_over_rs": 400,
+      "refinement": 2,
+      "b": 800.0,
+      "endpoint_x": 40000.0,
+      "deflection": 0.005017204169420714,
+      "first_order_finite_endpoint_deflection": 0.004999000299900035,
+      "delay": 18.938981435567257,
+      "straight_index_delay": 18.427854372633785,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 5.551115123125783e-15,
+      "endpoint_y": 599.3202148082246,
+      "clock_at_radius_b": {
+        "atomic": 0.9987427448349161,
+        "cavity": 0.9987482351012252,
+        "throat": 0.9987482351012252,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass": 1.003748162402551,
+        "a0": 0.9987592157243868
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.005804132067123,
+        "cavity": 1.0014119190198123,
+        "throat": 1.0014119190198123
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "T2_lin",
+      "b_over_rs": 100,
+      "refinement": 1,
+      "b": 200.0,
+      "endpoint_x": 10000.0,
+      "deflection": 0.020150363510883902,
+      "first_order_finite_endpoint_deflection": 0.01999600119960014,
+      "delay": 20.48221446444586,
+      "straight_index_delay": 18.4210806839657,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.774758283725532e-15,
+      "endpoint_y": -1.4903096045916957,
+      "clock_at_radius_b": {
+        "atomic": 0.995,
+        "cavity": 0.995,
+        "throat": 0.995,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass_coordinate": 1.015,
+        "a0_coordinate": 0.995
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.0000000000000009,
+        "cavity": 1.0000000000000009,
+        "throat": 1.0000000000000009
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "T2_lin",
+      "b_over_rs": 100,
+      "refinement": 2,
+      "b": 200.0,
+      "endpoint_x": 10000.0,
+      "deflection": 0.020150363510884107,
+      "first_order_finite_endpoint_deflection": 0.01999600119960014,
+      "delay": 20.482214464434946,
+      "straight_index_delay": 18.4210806839657,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 4.884981308350689e-15,
+      "endpoint_y": -1.4903096045930326,
+      "clock_at_radius_b": {
+        "atomic": 0.995,
+        "cavity": 0.995,
+        "throat": 0.995,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass_coordinate": 1.015,
+        "a0_coordinate": 0.995
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 1.0000000000000009,
+        "cavity": 1.0000000000000009,
+        "throat": 1.0000000000000009
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "T2_lin",
+      "b_over_rs": 200,
+      "refinement": 1,
+      "b": 400.0,
+      "endpoint_x": 20000.0,
+      "deflection": 0.010036430078709553,
+      "first_order_finite_endpoint_deflection": 0.00999800059980007,
+      "delay": 19.443728131816897,
+      "straight_index_delay": 18.421080683965418,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 4.440892098500626e-15,
+      "endpoint_y": 199.28479918125433,
+      "clock_at_radius_b": {
+        "atomic": 0.9975,
+        "cavity": 0.9975,
+        "throat": 0.9975,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass_coordinate": 1.0075,
+        "a0_coordinate": 0.9975
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 0.9999999999999787,
+        "cavity": 0.9999999999999787,
+        "throat": 0.9999999999999787
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "T2_lin",
+      "b_over_rs": 200,
+      "refinement": 2,
+      "b": 400.0,
+      "endpoint_x": 20000.0,
+      "deflection": 0.010036430078709697,
+      "first_order_finite_endpoint_deflection": 0.00999800059980007,
+      "delay": 19.443728131853277,
+      "straight_index_delay": 18.421080683965418,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.9968028886505635e-15,
+      "endpoint_y": 199.28479918125376,
+      "clock_at_radius_b": {
+        "atomic": 0.9975,
+        "cavity": 0.9975,
+        "throat": 0.9975,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass_coordinate": 1.0075,
+        "a0_coordinate": 0.9975
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 0.9999999999999787,
+        "cavity": 0.9999999999999787,
+        "throat": 0.9999999999999787
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "T2_lin",
+      "b_over_rs": 400,
+      "refinement": 1,
+      "b": 800.0,
+      "endpoint_x": 40000.0,
+      "deflection": 0.0050085876633409535,
+      "first_order_finite_endpoint_deflection": 0.004999000299900035,
+      "delay": 18.93045851167699,
+      "straight_index_delay": 18.421080683967887,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.774758283725532e-15,
+      "endpoint_y": 599.6648491622482,
+      "clock_at_radius_b": {
+        "atomic": 0.99875,
+        "cavity": 0.99875,
+        "throat": 0.99875,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass_coordinate": 1.00375,
+        "a0_coordinate": 0.99875
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 0.9999999999999787,
+        "cavity": 0.9999999999999787,
+        "throat": 0.9999999999999787
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    },
+    {
+      "test": "ray",
+      "model": "T2_lin",
+      "b_over_rs": 400,
+      "refinement": 2,
+      "b": 800.0,
+      "endpoint_x": 40000.0,
+      "deflection": 0.0050085876633411104,
+      "first_order_finite_endpoint_deflection": 0.004999000299900035,
+      "delay": 18.930458511633333,
+      "straight_index_delay": 18.421080683967887,
+      "first_order_Shapiro": 18.421080683965695,
+      "hamiltonian_relative_error": 3.774758283725532e-15,
+      "endpoint_y": 599.664849162243,
+      "clock_at_radius_b": {
+        "atomic": 0.99875,
+        "cavity": 0.99875,
+        "throat": 0.99875,
+        "alpha_em": 1.0,
+        "impedance": 1.0,
+        "mass_coordinate": 1.00375,
+        "a0_coordinate": 0.99875
+      },
+      "clock_slope_per_Phi_over_c2": {
+        "atomic": 0.9999999999999787,
+        "cavity": 0.9999999999999787,
+        "throat": 0.9999999999999787
+      },
+      "scope": "Finite endpoints and finite impact strength; geometric path delay retained. Five-exponent tuning is local 1PN, not exact higher-order clock equality. No dynamic substrate time rescaling."
+    }
+  ]
+}

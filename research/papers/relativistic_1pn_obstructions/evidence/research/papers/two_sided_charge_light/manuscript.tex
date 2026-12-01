@@ -1,0 +1,600 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,bm,graphicx,booktabs,array,longtable}
+\usepackage[margin=1in]{geometry}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black,pdftitle={Structural Conditions and Obstructions for Charge Transport, Electromagnetism, and Guided Light on a Two-Sided Brane}}
+\usepackage{placeins}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.85}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Conditional charge, magnetism and guided light}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\EM}{\mathrm{EM}}
+\newcommand{\curl}{\boldsymbol\nabla\times}
+\newcommand{\divg}{\boldsymbol\nabla\cdot}
+\newcommand{\vct}[1]{\mathbf{#1}}
+\input{numbers.tex}
+\title{Structural Conditions and Obstructions for Charge Transport, Electromagnetism, and Guided Light on a Two-Sided Brane}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+A registered two-face angular medium supports a classical curl-field description with four structural consequences. First, the lattice-to-Maxwell map fixes the single-face normalization; registering a counterrotating second face doubles permeability and halves permittivity while preserving the bare speed. Second, a history-sheet action gives the Lorentz force with one source/force charge under a physical terminal-field condition, but time-dependent sheet relabeling remains kinetically visible. Changing-stiffness attachments predominantly excite longitudinal bare-null motion, corresponding to magnetic-monopole error under the continuum map; fixed-operator rest offsets avoid that obstruction. Third, a positive-energy bulk reference law guides two polarizations by added inertia, with a frequency-independent weak-loss energy-decay rate. A continuous local sign-changing modulus encounters a zero or pole. Conservative sharp-launch controls confirm the zero- and positive-energy pole-layer attenuation rates to better than $1\%$ by a three-width linear extrapolation (finest-mesh zero intercept $\val{p6-an-zero-fit-n800-intercept}$). Under explicit photon and cosmological identifications, both local-grading routes require sub-Planck widths: sharp coexistence or a nonlocal law avoiding these singularities is required within this live-field class. Fourth, kinetic and electromagnetic-binding source deficits demand complete stress coupling, while the bulk supplies no gapless tensor channel. Independent Maxwell and sharp-guide convergence controls separate numerical verification from these constitutive constraints. The fields remain classical in substrate time; microscopic charge attachment, quantum matter and a common gravitational metric remain open.
+\end{abstract}
+
+\section{Constitutive conditions as a constraint problem}
+Conserved charge attachment, causal field--body exchange and guided propagation must coexist with gravitational sourcing in a material account of electromagnetism. We formulate these as constraints on a three-dimensional brane between two four-dimensional bulk half-spaces. The four results connect two-face normalization, the physical history-sheet endpoint, added-inertia guidance with interface obstructions, and scalar-gravity source deficits. Action identities and simulations test different parts of this conditional architecture.
+
+Rotational elasticity and mechanical light models originate with MacCullagh, Kelvin and Maxwell \cite{MacCullagh1839,Kelvin1890,Maxwell1861}. Popov's two-dimensional vortex correspondence, Volovik's quantum liquids, domain-wall confinement and quantum emergent gauge fields employ distinct mechanisms \cite{Popov1973,Volovik,DvaliShifman,Wen,Hermele}. Analogue gravity likewise separates propagation kinematics from gravitational dynamics \cite{Barcelo2011}.
+
+Our bulk law is a micromorphic continuum with internal inertia and no reference-gradient energy \cite{Mindlin1964,Eringen1999}. Eliminating positive-energy resonators can give a negative dynamic modulus \cite{Liu2000,Fang2006}; the additional constraints here are vanishing relaxed shear, low damping and interface compatibility. Maxwell duality, retarded fields and $4/3$ stress inertia are established \cite{Dirac1948,Lienard,Wiechert1901,Abraham,Lorentz,Poincare,Jackson1999}. The contribution connects these structures to explicit material identifications and discriminating controls.
+
+Elasticity dualities in two and three spatial dimensions use different gauge variables \cite{Kleinert,Beekman2,Beekman3,PretkoRadzihovsky,PaiPretko}; tensor notation alone adds no physical modes. Helicity-two proposals in qubit or Lifshitz models depend on their own Hamiltonians \cite{GuWen,XuHorava,Pretko2017}. We therefore count the present action's modes independently of those analogies.
+
+\begin{center}
+\fbox{\begin{minipage}{0.93\linewidth}\small
+\textbf{Scope and independent assumptions.}
+Curl elasticity, isotropy, face registration, flux spacing, handedness, source attachment, endpoint completion, Gaussian supports and the reversible bulk law are inputs. The sectors have independent dimensional normalizations. Classical field identities and numerical controls do not derive a microscopic throat, elementary charge quantization, $E=\hbar\omega$, photon solitons, spin-$\tfrac12$, $g=2$ or pair creation. All evolution uses substrate time $t$; operational clock time $\tau$ never rescales the equations, and an optical delay alone does not establish clock redshift. The gravitational obligations are universal stress-energy coupling including binding (G1), a common metric with a gapless tensor channel and physically locked GW/light speeds (G2), and removal or screening of unwanted scalar drainage (G3). Observational substitutions below are uncalibrated conditional targets, not measurements of this medium. Table~\ref{tab:obligations} separates each material assumption from a test that could reject it.
+\end{minipage}}
+\end{center}
+
+\section{Architecture and two-face charge normalization}
+\label{sec:architecture}
+A \emph{mouth} is a localized conversion/source region on the brane; a \emph{throat} denotes its hypothesized continuation into the bulk. The \emph{drain} is material intake through that region, and the \emph{collar} is the surrounding material that supports angular flux and its attachment. The brane has tangential coordinates $x,y,z$, bulk normal $w$ and thickness $H_{\rm slab}$; the bulk regions $w>H_{\rm slab}/2$ and $w<-H_{\rm slab}/2$ each have four spatial directions. Table~\ref{tab:notation} collects the distinct source, speed and response conventions. A mouth is represented by an effective source rather than a resolved microscopic throat in the calculations. Angular face coordinates counterrotate as $(U,-U)$ under a registration constraint. The bulk references $\theta_{ma}$ can relax angular gradients while carrying inertia.
+
+\begin{table}[!htbp]\centering\small
+\caption{Notation and physical roles used across the independently normalized sectors.}\label{tab:notation}
+\begin{tabular}{@{}p{0.22\textwidth}p{0.73\textwidth}@{}}\toprule
+Symbols & Meaning\\\midrule
+$D_{\rm mass},Q_d,Q_4$ & Mass intake rate, three-dimensional volume intake, and four-dimensional discharge; none is electric charge.\\
+$q_e,D_{\EM},H_{\EM}$ & Electric charge, electric displacement and magnetic intensity.\\
+$c_s,c_w,c_\gamma,c$ & Compressional/drain-carrier, wall/collar and electromagnetic speeds; $c$ is an explicitly imposed common speed or an external physical reference.\\
+$\Delta\phi,G_{\rm eff}$ & Fixed source-averaged velocity-potential drop and the effective Newtonian pair coefficient of a universal drainage family.\\
+$\Theta_*,g_q$ & Angular amplitude unit and turn-to-charge conversion.\\
+$\alpha_H,\beta_H,\beta$ & Optical logarithmic thickness sensitivity, material thickness response to $|\Phi|/c^2$, and spatial evanescence rate.\\
+$\gamma_b,\Gamma_{\rm loss},\Gamma_{\rm circ}$ & Local reference damping coefficient, guided-energy decay rate, and material circulation.\\
+$H_{\rm slab},H_{\rm cosm}$ & Slab thickness and an illustrative cosmological inverse-time scale.\\\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+
+\subsection{Single-face map and the registered pair}
+Angular edge coordinates and four corner reference sliders on each plaquette have compact spring energy $K[1-\cos(\text{extension})]$. At small circulation $F_p$, relaxing the sliders gives the one-face energy $KF_p^2/8$. With edge inertia $I$, shared corner inertia $J$ and lattice spacing $a_{\rm lat}$,
+\begin{equation}
+ c_{\gamma,0}^2=\frac{K a_{\rm lat}^2}{4(I+2J)}.
+ \label{eq:latticespeed}
+\end{equation}
+For a supplied flux spacing $q_0$ and angular unit $\Theta_*$, define
+\begin{equation}
+ g_q=\frac{q_0}{2\pi\Theta_*},\quad
+ \vct W_{\EM}=\frac{g_q}{a_{\rm lat}}\vct U,\quad
+ D_{\EM}=\frac{g_qF_p}{a_{\rm lat}^2},\quad
+ \varepsilon=\frac{4g_q^2}{Ka_{\rm lat}},\quad
+ \mu_{\EM}=\frac{I+2J}{a_{\rm lat}g_q^2}.
+ \label{eq:normalization}
+\end{equation}
+These are the \emph{single-face} continuum coefficients, fixed by
+\[
+ \frac{D_{\EM}^2a_{\rm lat}^3}{2\varepsilon}=\frac{KF_p^2}{8},\qquad
+ \frac{\mu_{\EM}|\dot{\vct W}_{\EM}|^2a_{\rm lat}^3}{2}
+ =\frac{I+2J}{2}|\dot{\vct U}|^2.
+\]
+The one-face angular modulus is $C_{{\rm curl},3}=K/(4a_{\rm lat})$. At fixed charge map, summing the two registered faces doubles $C_{{\rm curl},3}$ and $\mu_{\EM}$ and halves $\varepsilon$, preserving $c_{\gamma,0}^2=1/(\varepsilon\mu_{\EM})$. Their opposite velocities add kinetic energy. The choice $(a_{\rm lat},K,I,J)=(1,8,2,1)$ gives $c_{\gamma,0}=1/\sqrt2$ in lattice units. Material registration fixes the two-face interpretation; dimensional consistency alone cannot choose its factor of two.
+
+\subsection{Charge selection and independent model sectors}
+In the collar benchmark, supplied flux sectors $q_e=nq_0$ share an inverse-radius scaling of electric, collar and handedness-coupling energies. Under the stated constitutive inequalities, a charged sector of selected sign is then lowest in the sector ordering independently of radius. A contrasting parameter set admits a neutral trial below the proposed charged lower bound. This is a controlled test of the selection inequalities: variational trial upper bounds alone cannot certify a sector ordering. Flux spacing, handedness, mechanical attachment and conservation through motion are separate physical inputs.
+
+Figure~\ref{fig:dependencies} shows the identifications linking the models. The angular lattice motivates a curl continuum; the history-sheet source law adds conserved charge; Gaussian supports test causal field--body exchange; a separate internal-reference medium supplies optical loading. The scalar-drainage virial family tests compatibility with gravitational sourcing. Each arrow names an assumption rather than identifying all boxes with a single microscopic action. A prescribed contact motion tests radiation/contact work while leaving the contact hardware and the physical charged throat to be supplied.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=0.96\textwidth]{figures/model_dependencies.pdf}
+\caption{Model dependencies and independently chosen scales. Solid arrows are explicit mathematical maps or test constructions; dashed arrows are physical identifications required to unify sectors. The electromagnetic cloud is a verification preparation, and the scalar-drainage family is a gravitational compatibility test. No arrow is a derivation of a microscopic throat.}\label{fig:dependencies}
+\end{figure}
+
+\section{Dual electromagnetism and conserved transport}
+\label{sec:dual}
+\subsection{History-sheet action and its physical endpoint}
+With $b>0$ and $\varepsilon>0$, stipulate
+\begin{align}
+ L_{\rm dual}&=\int\dd^3x\left[\frac b2|\dot{\vct W}|^2-
+ \frac{|\curl\vct W+\vct D_{\rm string}|^2}{2\varepsilon}\right],
+ &\partial_t\vct D_{\rm string}&=-\vct j,\label{eq:dual}\\
+ \vct D_{\EM}&=\curl\vct W+\vct D_{\rm string},&
+ \vct E&=\vct D_{\EM}/\varepsilon,\nonumber\\
+ \vct H_{\EM}&=\dot{\vct W},&\vct B&=b\vct H_{\EM},\qquad
+ c_\gamma^2=(\varepsilon b)^{-1}.\label{eq:fields}
+\end{align}
+Here $b=\mu_{\EM}$ after electromagnetic normalization. The field equation and the curl definition give, respectively,
+\begin{equation}
+ \dot{\vct B}+\curl\vct E=0,\qquad
+ \curl\vct H_{\EM}=\vct j+\dot{\vct D}_{\EM}.
+ \label{eq:maxwell}
+\end{equation}
+With $\rho_e=\divg\vct D_{\rm string}$, electric Gauss and charge continuity follow as identities:
+\begin{equation}
+ \divg\vct D_{\EM}=\rho_e,\qquad \dot\rho_e+\divg\vct j=0.
+\end{equation}
+Magnetic Gauss is an initial constraint preserved by the field equation. Its longitudinal component is not projected out during the live evolution.
+
+The source force needs an endpoint qualification. For a translating normalized profile $f$ and a varied trajectory $\vct X$, the conserved-current variation can be written
+\begin{equation}
+ \delta\vct j=\partial_t(q_e\delta\vct X f)
+       +\curl(q_e\delta\vct X\times\vct v f),\qquad
+ \delta\vct D_{\rm string}=-q_e\delta\vct X f-\curl\vct\Lambda_{\rm hist}.
+ \label{eq:variation}
+\end{equation}
+Here the history variation is explicitly
+\[
+ \vct\Lambda_{\rm hist}(\vct x,t)=\int_0^t
+ q_e\,\delta\vct X(t')\times\vct v(t')\,
+ f(\vct x-\vct X(t'))\,\dd t'.
+\]
+An arbitrary fixed terminal $\vct W$ leaves a terminal magnetic-history term: in the point-support notation the force is $q_e[\vct E+\vct v\times(\vct B(t)-\vct B(t_f))]$. Holding the terminal physical displacement field fixed instead requires $\delta\vct W(t_f)=\vct\Lambda_{\rm hist}(t_f)$ modulo a curl-free contribution, with the trajectory endpoints fixed. The field boundary variation restores
+\begin{equation}
+ \vct F=q_e(\vct E+\vct v\times\vct B),\qquad r_{BA}=1,
+ \label{eq:lorentz}
+\end{equation}
+or its profile integral for a finite support. Here $r_{BA}$ is the magnetic-to-electric force coefficient ratio after using the same source-charge normalization. Its value follows from the stipulated action and endpoint condition.
+
+A Maxwell-parent formulation instead stipulates the standard field action and minimal coupling $q_e(\vct v\cdot\vct A-\Phi)$. The history-sheet construction represents that coupling in dual variables. An instantaneous Coulomb prescription for the string would require an additional transverse-current field to satisfy Amp\`ere's law.
+
+\subsection{Kinetic visibility of the history sheet}
+Under $\vct D_{\rm string}\mapsto\vct D_{\rm string}+\curl\vct\Lambda$ and $\vct W\mapsto\vct W-\vct\Lambda$, the electric displacement is unchanged. However,
+\begin{equation}
+ \vct B\mapsto\vct B-b\dot{\vct\Lambda},\quad
+ \vct j\mapsto\vct j-\curl\dot{\vct\Lambda},\quad
+ \Delta L=\int\dd^3x\left[-b\dot{\vct W}\cdot\dot{\vct\Lambda}
+                 +\frac b2|\dot{\vct\Lambda}|^2\right].
+\end{equation}
+Time-dependent relabeling is kinetically visible: it changes the magnetic field and current as well as the action. Time-independent relabeling, including compatible curl-free shifts, is the residual same-field symmetry. This is the dual electric-source form of the string-visibility question associated with Dirac's magnetic-pole construction \cite{Dirac1948}. A microscopic invisible-string interpretation would need a physical cancellation or symmetry removing this relabeling cost while preserving electromagnetic magnetic energy. The endpoint condition by itself supplies neither.
+
+The linear continuum is mathematically dual to Maxwell electromagnetism. Compact-shift controls measure incremental history-flux costs, leaving the relaxed Peierls barrier, permanent-string realization and attachment to a draining throat as microscopic tests.
+
+\subsection{A null-space lemma separates attachment and transport}
+\label{sec:transport}
+Let $S$ be the fixed spring-extension map and $\vct o(t)$ prescribed rest offsets. Then
+\begin{equation}
+ E=\tfrac12\dot x^{\mathsf T}M\dot x+\tfrac K2\|Sx-\vct o\|^2,
+ \qquad \dot E=-K(Sx-\vct o)\cdot\dot{\vct o}.
+ \label{eq:offset}
+\end{equation}
+\textbf{Null-space lemma.} For $z\in\ker S$, $z^{\mathsf T}S^{\mathsf T}\vct o=(Sz)^{\mathsf T}\vct o=0$. Thus $KS^{\mathsf T}\vct o\in\operatorname{range}(S^{\mathsf T})=\ker(S)^\perp$, independently of how offsets are shared among springs. This is a linear-algebra identity; the direct-coordinate evolution tests its implementation.
+
+Changing attachment stiffness changes the operator and can excite its bare null space. Open-edge detachment leaves a free drift; an open transfer ending still attached has bare-null energy $\val{openzero}$, which includes reactive motion. Exact divergence-free closed-loop torque gives $\val{loopzero}$. Closure mismatches yield a fitted exponent $\val{exponent}$ for the null/transverse energy ratio, consistent with quadratic leakage over the three specified amplitudes. The refined $1\%$ mismatch energy $\val{mismatchzero}$ is below its full energy--work discrepancy $\val{mismatch-work}$ (the largest discrepancy across attachment preparations is $\val{attachment-budget}$). Its resolution rests on direct mode projection, the post-drive displacement quadratic, the null-forcing identity and timestep control, rather than subtraction of total energies.
+
+Fixed-operator rest offsets instead move a monopole source with $\dot\rho_e\ne0$ and compatible current. Asymmetric single-spring forcing excites gapped energy $\val{asymgap}$ versus $\val{symgap}$ for symmetric sharing, while null energy remains at roundoff. Figure~\ref{fig:transport} displays the contrast. Electric Gauss and energy--work errors for the asymmetric case are $\val{asymgauss}$ and $\val{asymwork}$. The symmetric and single-spring continuity identities close exactly; a smooth Gaussian source closes at arithmetic precision.
+
+Bare-null coordinates have different physical meanings. Under $\vct W_{\EM}\propto\vct U$, a nonuniform longitudinal $\dot{\vct U}$ produces $\divg\vct B\ne0$, a magnetic-monopole component forbidden by the Maxwell initial constraint. Corner-slider null motion is internal, while the spatially uniform harmonic mode has zero divergence. Appendix~\ref{app:numerics}, Table~\ref{tab:nullsplit}, reports the components for changing attachments and rest-offset protocols. The latter roundoff levels support the lemma. For changing attachments, the same Fourier projector assigns longitudinal fractions $\val{p4-attachment-A-longitudinal-fraction}$ and $\val{p4-attachment-C-longitudinal-fraction}$ to the open transfer and refined mismatch, respectively. Their corner-slider components are negligible; the closed-loop bare-null split stays at roundoff. These are longitudinal failures under the continuum electromagnetic identification, rather than internal-slider excitation. That identification applies to the relaxed long-wave polarization: the full fifteen-coordinate lattice is not exactly a Maxwell field. The raw divergence contains finite-wavevector acoustic as well as optical contributions; the optical gap does not remove that mapping limitation. Appendix~\ref{app:numerics} compares normalized raw and bare-null divergences for closed-loop attachment and all three rest-offset protocols. All these protocols prescribe transport; they test source/contact laws rather than autonomous throat motion.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=\textwidth]{figures/transport.pdf}
+\caption{Changing attachments versus fixed-operator rest offsets. (a) Post-drive bare-null energy: open transfer, closed loop and a specified closure mismatch. The still-attached open result includes reactive motion. (b) Three mismatch amplitudes and their null/transverse energy ratios. (c) Symmetric and single-spring offsets excite transverse/gapped response while bare-null energy remains at roundoff. Lines join observations; panels use their preparation's lattice-energy normalization.}\label{fig:transport}
+\end{figure}
+
+\section{Independent dynamical verification of the electromagnetic sector}
+\label{sec:em}
+Once the action and endpoint in Sec.~\ref{sec:dual} are stipulated, attraction, repulsion, electromagnetic stress inertia and magnetic forces follow from Maxwell--Lorentz theory. The role of the following experiments is dynamical code verification. Bodies carry prescribed non-electromagnetic support mass $M_i$ and normalized Gaussian charge profiles of width $\sigma_i$; the fields supply their own inertia. There is one source/force charge and no independent transverse charge.
+
+\subsection{Two field formulations on the same torus}
+An independent implementation evolves standard fields directly,
+\begin{equation}
+ \dot{\vct E}=c_\gamma^2\curl\vct B-\vct j/\varepsilon,
+ \qquad \dot{\vct B}=-\curl\vct E,
+ \qquad M_i\dot{\vct v}_i=q_i\langle\vct E+\vct v_i\times\vct B\rangle_i.
+ \label{eq:standardmaxwell}
+\end{equation}
+It uses neither $\vct W$ nor a string field. The two codes share Fourier derivatives, Gaussian deposition/averaging and the fourth-order Runge--Kutta body update; the analytic self-energy ratios and Darwin comparison below separately check these shared components. The attraction and repulsion comparisons use $(L,N,\Delta t)=(64,95,0.05)$ through $t=30$. A uniform neutralizing background handles net charge. The $k=0$ field is evolved, giving
+\begin{equation}
+ \vct E_0(t)=-\frac{\sum_iq_i[\vct X_i(t)-\vct X_i(0)]}{\varepsilon L^3}
+ \label{eq:torus}
+\end{equation}
+for initially zero mean electric field. Table~\ref{tab:maxwellcheck} reports maximum discrepancies on common integer-time samples, including per-source electric and magnetic forces. This is an independent variable-level implementation of the same equations, not independent evidence for the constitutive law.
+
+\input{tables/maxwell_check.tex}
+
+The larger-box sequence and approximate open-space comparisons are given in Appendix~\ref{app:LW}; Table~\ref{tab:maxwellcheck} is the direct same-torus comparison.
+
+\subsection{Field inertia, magnetic startup and conservation}
+For an open Gaussian cloud,
+\begin{equation}
+ E_E=\frac{q_e^2}{8\pi^{3/2}\varepsilon\sigma},\qquad
+ M_{\EM}=\frac{4E_E}{3c_\gamma^2},\qquad
+ \frac{a(0)}{a_{\rm dressed}}=1+\frac{M_{\EM}}{M_i}.
+ \label{eq:em_mass}
+\end{equation}
+This gives the attraction preparation's initial ratios $\val{initial1}$ and $\val{initial2}$. Its evolving response approaches the dressed value before the direct partner crossing; the mean ratios on $8\le t\le14$ are $\val{pre1}$ and $\val{pre2}$. Equation~\eqref{eq:em_mass} is the classical electromagnetic stress contribution; covariant material support requires its own stresses \cite{Abraham,Lorentz,Poincare}. 
+
+At common initial geometry, reversing the relative transverse boost changes the partner magnetic force by $\val{magratio}$ times the finite-box Darwin difference \cite{Darwin1920}. Starting from $B(0)=0$ instead produces a radiation/startup pulse. The largest absolute partner magnetic/Darwin ratio on sampled times is $\val{causal-floor-5}$ for $t\le5$ and $\val{causal-floor-10}$ for $t\le10$, before the initial center-to-center crossing $d/c_\gamma=20$. The Gaussian supports have infinite tails. With $d=20$ and $\sigma_1=\sigma_2=1.5$, the overlap envelope $\exp[-(d-c_\gamma t)^2/(2(\sigma_1^2+\sigma_2^2))]$ predicts a time-10/time-5 ratio $\val{p4-an-Gaussian_tail_predicted_ratio}$, compared with $\val{p4-an-Gaussian_tail_measured_floor_ratio}$ for the measured endpoint floors, a $\val{p4-an-Gaussian_tail_relative_ratio_difference-percent}\%$ difference. This is compatible with a Gaussian-tail causal-front interpretation; the envelope omits retarded prefactors and source motion and is not an exact force formula. The subsequent overshoot is shown in Fig.~\ref{fig:causal}; a monotonic steady-field switch is not expected.
+
+Energy and momentum are counted once:
+\begin{align}
+ E_{\rm tot}&=\sum_i\tfrac12M_i|\vct v_i|^2+
+ \int\dd^3x\left(\tfrac\varepsilon2|\vct E|^2+\tfrac1{2\mu_{\EM}}|\vct B|^2\right),\nonumber\\
+ \vct P_{\rm tot}&=\sum_iM_i\vct v_i+\int\dd^3x\,\varepsilon\vct E\times\vct B.
+ \label{eq:budgets}
+\end{align}
+The field momentum is the Poynting momentum divided by $c_\gamma^2$; adding an electromagnetic body mass would count it twice. Appendix~\ref{app:numerics} gives the energy, momentum, Gauss, longitudinal-mode and discretization diagnostics for all seven dual-field preparations.
+
+An open collinear Li\'enard--Wiechert factor applied to a static periodic force is only an approximate comparator. Omitting $\vct E_0$ partly cancels the attraction residual: restoring it gives ratios around $1.03$--$1.05$ rather than the raw near-unity values. Appendix~\ref{app:LW} preserves the exact point-charge factor, windows and alternative diagnostics. The direct torus comparison above avoids this mixed-boundary comparator. Maxwell's transverse charge/current velocity field also differs from the scalar carrier in Paper~1 \cite{PaperOne}; a scalar post-crossing cancellation cannot be assigned to the vector theory.
+
+\section{Reversible bulk loading and the interface constraint}
+\label{sec:optics}
+\subsection{Added inertia, dispersion and damping}
+The bulk has angular fields $U_a$ and internal reference gradients $\theta_{ma}$, with positive coefficients in
+\begin{equation}
+ \mathcal L_b=\frac{\rho_{U,b}}2|\dot U|^2+
+ \frac{I_b}2|\dot\theta|^2-\frac{C_{\rm curl}}2|\nabla U-\theta|^2.
+ \label{eq:bulk}
+\end{equation}
+Indices run over three angular components and four bulk directions. For $[U]=\Theta$, $[\theta]=\Theta/L$, $[\rho_{U,b}]=ML^{-2}\Theta^{-2}$, $[I_b]=M\Theta^{-2}$ and $[C_{\rm curl}]=MT^{-2}\Theta^{-2}$. Thus $\rho_{U,b}$ is angular inertia density; a displacement convention $u=\ell_U U$ gives $\rho_{U,b}=\rho_4\ell_U^2$. The law is a micromorphic continuum with micro-inertia \cite{Mindlin1964,Eringen1999}.
+
+Static relaxation sets $\theta=\nabla U$: the relaxed static shear coefficient is the tuned value $\chi_B=0$. With a Rayleigh coefficient $\gamma_b$ and convention $e^{-i\omega t}$, eliminating the reference gives
+\begin{equation}
+ M_b(\omega)=C_{\rm curl}\left[1-
+ \frac{C_{\rm curl}}{C_{\rm curl}-I_b\omega^2-i\gamma_b\omega}\right],
+ \qquad \omega_0^2=C_{\rm curl}/I_b.
+ \label{eq:modulus}
+\end{equation}
+At zero damping and low frequency, $M_b\simeq-I_b\omega^2$. Its negative dynamic modulus is compatible with the positive Hamiltonian of the live fields, as in local-resonator media \cite{Liu2000,Fang2006}.
+
+For a slab of thickness $H=H_{\rm slab}$ and angular inertia density $\rho_{U,s}$, the symmetric guided branch satisfies
+\begin{equation}
+ C_{\rm curl}p\tan(pH/2)=M_b\beta,\qquad
+ p^2=\rho_{U,s}\omega^2/C_{\rm curl}-k^2,\qquad
+ \beta^2=k^2-\rho_{U,b}\omega^2/M_b.
+ \label{eq:guide}
+\end{equation}
+Here $\beta>0$ is the amplitude evanescence rate. Expanding the matching condition gives the closed form
+\begin{equation}
+ v_0^2=\lim_{\omega\to0}c_\gamma^2(\omega)
+ =\frac{C_{\rm curl}}{\rho_{U,s}+2\sqrt{\rho_{U,b}I_b}/H},
+ \qquad \ell_b=\sqrt{I_b/\rho_{U,b}}.
+ \label{eq:guideclosed}
+\end{equation}
+Each bulk face adds inertia $\sqrt{\rho_{U,b}I_b}$ per unit area. For $(C_{\rm curl},\rho_{U,s},\rho_{U,b},I_b,H)=(2,4,4,8192,80)$, $v_0=\val{an-guide_v0}$ and $\ell_b=\val{an-guide_bulk_decay_length}$, appreciable compared with $H$. Isotropy and registered faces produce two degenerate transverse optical blocks. Internal face counterrotation is compatible with a symmetric depth envelope; an ordinary odd-depth shear branch is a different mode.
+
+The thickness derivative obeys the low-frequency Hellmann--Feynman identity
+\begin{equation}
+ \alpha_H\equiv\frac{\partial\ln c_{\rm ph}}{\partial\ln H}
+ =f_b=\frac12\,
+ \frac{2\sqrt{\rho_{U,b}I_b}/H}{\rho_{U,s}+2\sqrt{\rho_{U,b}I_b}/H},
+ \label{eq:HF}
+\end{equation}
+where $f_b$ is the total time-averaged bulk-energy fraction, including both half-spaces. It is half the added-inertial-load fraction. The result $\alpha_H=\val{an-guide_alpha_H}$ and the independently evaluated finite-frequency derivative $\val{alpha}$ and bulk fraction $\val{bulkfrac}$ at $\omega/\omega_0=10^{-4}$ provide solver consistency checks, including finite-frequency corrections of a few $10^{-9}$ in absolute value. At the carrier ratio $0.05$, phase and group sensitivities instead are $\val{alphaphase}$ and $\val{alphagroup}$.
+
+Write $r=\omega/\omega_0$ and $g=\gamma_b/(I_b\omega_0)$. In the joint weak-loss, low-frequency regime $g/r\ll1$, $r\ll1$, the energy decay rate and propagation loss are
+\begin{equation}
+ \Gamma_{\rm loss}=f_b\frac{\gamma_b}{I_b},\qquad
+ -\Delta\ln E\big|_{\lambda}\simeq2\pi f_b\frac g r,
+ \qquad -\frac{\dd\ln E}{\dd x}\simeq\frac{\Gamma_{\rm loss}}{v_0}.
+ \label{eq:damping}
+\end{equation}
+Thus loss per unit time or distance is frequency independent at this order; loss per wavelength grows because the transit time of one wavelength grows. At fixed nonzero $\gamma_b$, taking $\omega\to0$ eventually violates $g/r\ll1$: $M_b\sim-i\gamma_b\omega$ rather than $-I_b\omega^2$. Uniformly small loss per wavelength down to arbitrarily low frequency requires $\gamma_b=0$ within this local law. Finite-band transparency instead supplies a quantitative damping target (Sec.~\ref{sec:targets}).
+
+Expanding Eq.~\eqref{eq:guide} to fourth order in frequency yields
+\begin{equation}
+ \frac{v_g}{v_0}=1-a_g r^2+O(r^4),\qquad
+ a_g=\val{an-guide_group_quadratic_coefficient}.
+ \label{eq:dispersion}
+\end{equation}
+This coefficient is derived from the matching equation, not fitted to a propagation target. Figure~\ref{fig:bulk} shows the finite-frequency dispersion and damping controls.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=0.98\textwidth]{figures/bulk_response.pdf}
+\caption{Constitutive guide controls. (a) Phase and group speeds separate at finite frequency. (b) Logarithmic energy loss per wavelength for three reference damping coefficients. The increasing low-frequency loss per wavelength is consistent with a frequency-independent weak-loss energy-decay rate. Lines connect the computed frequency samples; the fixed-damping asymptote outside the underdamped regime is a separate limit.}\label{fig:bulk}
+\end{figure}
+
+A positive static term $\chi_B|\nabla U|^2/2$ changes the confinement. A slow-slab Love-type branch exists at low frequency when $\chi_B/\rho_{U,b}>C_{\rm curl}/\rho_{U,s}$, comparing bulk speed with the \emph{bare} slab speed. Its decay rate is $\beta\simeq\omega^2H(\rho_{U,s}-C_{\rm curl}\rho_{U,b}/\chi_B)/(2\chi_B)$. For $\chi_B=2.5$, $r=10^{-4}$, the scalar matching root gives an amplitude decay length of $\val{an-Love_decay_length_in_wavelengths}$ wavelengths. This branch is effectively delocalized into the bulk. Finite static shear can therefore spoil brane confinement through leakage or delocalization, depending on the regime.
+
+\FloatBarrier
+\subsection{Three-mesh sharp-interface propagation}
+\label{sec:sharp}
+The time-domain optical calculation evolves $U$ and the live bulk references with an energy-consistent midpoint scheme. Pure-phase fitted cells keep the material interface sharp in the normal direction while its location changes smoothly along a taper. The Gaussian taper has width parameter $W=8\lambda$, where $\lambda$ is the carrier wavelength, changes thickness by $5\%$, and is tested with the same packet and physical observation window on joint grids with nominal timestep $(N_x,N_w,\Delta t)=(768,121,120),(1536,241,60),(3072,481,30)$. Each has a matched uniform reference. Table~\ref{tab:delay} gives both thinning and thickening sequences; Fig.~\ref{fig:guide} compares the associated speed and delay diagnostics.
+
+\input{tables/sharp_convergence.tex}
+
+The carrier-ray comparisons are $+\val{thintheory}$ for thinning and $-\val{thicktheory-absolute}$ for thickening. For the flux mean we also use the actual launched packet's normalized energy weights,
+\begin{equation}
+ w_j=\frac{|A_j|^2\omega_j^2 q_j^\dagger M q_j}
+ {\sum_m|A_m|^2\omega_m^2 q_m^\dagger M q_m},\qquad
+ \langle\Delta\tau\rangle_{\rm spec}=\sum_j w_j\int\!\dd x\left[
+ \frac1{v_g(\Omega_j,H(x))}-\frac1{v_g(\Omega_j,H_0)}\right].
+ \label{eq:spectraldelay}
+\end{equation}
+Here $A_j$ is the Gaussian packet amplitude, $q_j$ its normal eigenvector and $M$ the generalized inertia matrix. The energy weights use spatial eigenfrequencies $\omega_j$, whereas the table uses actual midpoint phase frequencies $\Omega_j=2\arctan(\omega_j\Delta t/2)/\Delta t$ in the transit integrals; the spatial-eigenfrequency alternative is also reported in the supplement. This is the complete-collection, lossless adiabatic reference with negligible reflection, not an exact finite-window tapered solution. The half-input threshold keeps the carrier ray because a mean-transit identity does not govern a threshold. Spectral weighting slightly increases the thinning reference and does not remove its residual.
+
+For a diagnostic $Y$ with three monotonically converging values, the joint refinement order and Richardson estimate are
+\begin{equation}
+ p_{\rm obs}=\log_2\left|\frac{Y_h-Y_{h/2}}{Y_{h/2}-Y_{h/4}}\right|,
+ \qquad Y_{\rm R}=Y_{h/4}+\frac{Y_{h/4}-Y_{h/2}}{2^{p_{\rm obs}}-1}.
+ \label{eq:richardson}
+\end{equation}
+These estimates use three computed levels and assume a leading power-law error; they are not error bounds. The group-speed diagnostic differentiates the semidiscrete spatial spectrum; its order is spatial. Arrival diagnostics refine space and time together. The half-input threshold and flux-mean detectors have different finite-bandwidth sensitivities, so their observed orders need not coincide.
+The spatial group-speed order is $\val{ob-sharp-discrete_group_speed-order}$. Thinning and thickening arrival orders and extrapolations are displayed separately in Table~\ref{tab:delay}. The distinct threshold and mean orders expose detector dependence; neither extrapolation removes finite bandwidth or proves an asymptotic continuum limit. Relative to their appropriate continuum references, the Richardson flux-mean deficits are $\val{p5-an-thin-flux-mean-delay-relative-residual}\%$ and $\val{p5-an-thick-flux-mean-delay-relative-residual}\%$ for thinning and thickening; the half-input deficits are $\val{p5-an-thin-half-input-delay-relative-residual}\%$ and $\val{p5-an-thick-half-input-delay-relative-residual}\%$. Because the delays have opposite signs, the similar fractional shortfall suggests an approximately multiplicative taper response, such as a small effective fitted-cell amplitude shift, rather than a purely even-in-$\delta H$ correction. This is a diagnostic indication, not an identified cause. A $2.5\%$ half-amplitude taper would discriminate multiplicative from quadratic response; it is not evaluated here.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=0.98\textwidth]{figures/guided_interface.pdf}
+\caption{Sharp-interface convergence for uniform speed, thinning and thickening delays. All resolutions use one physical packet envelope and observation interval. Open markers are three-level Richardson estimates. The flux mean uses an energy-weighted packet reference; the half-input threshold keeps the carrier ray. Joint space/time refinement, adiabaticity and finite bandwidth limit the comparison. Neither reference is fitted to the measured delay.}\label{fig:guide}
+\end{figure}
+
+The primary and refined thinning transmissions are $1-\val{thin-transmission-defect}$ and $1-\val{fine-transmission-defect}$ over the finite window. Appendix~\ref{app:opticalbudget} gives energy, midpoint local-flux closure, boundary, trapping and negative-flux diagnostics. Tiny negative fluxes below the conservation scale are numerical floors, rather than resolved reflection coefficients. The reduced-quadrature checkerboard direction is a numerical null mode; smooth initial data leave its kinetic energy at roundoff.
+
+\subsection{Zero- and pole-layer attenuation}
+\label{sec:interface}
+For the local parallel mixture with bulk fraction $f$,
+\begin{equation}
+ \frac{M_\parallel(f,\omega)}{C_{\rm curl}}
+ =\frac{1-f-r^2}{1-r^2},\qquad
+ f_*=1-r^2=\frac{399}{400}\quad(r=0.05).
+ \label{eq:mixture}
+\end{equation}
+At fixed $r\ne1$ this is a linear zero with finite slope. A real continuous local modulus joining positive and negative phases must cross zero, or traverse a pole if infinity is allowed. The intermediate-value argument constrains the coefficient; field singularity additionally requires a simple zero of the \emph{normal principal coefficient} and nonzero normal traction $J$:
+\begin{equation}
+ M(y)\simeq ay,\qquad (M U')'=0,\qquad
+ U(y)=\frac Ja\ln|y|+\mathrm{constant}.
+ \label{eq:critical}
+\end{equation}
+Zero traction can give a regular solution, and a tangential coefficient zero does not remove the normal highest derivative. This distinction underlies critical-layer connection formulas in plasma and MHD wave theory \cite{Ginzburg1970,Sakurai1991,Ruderman2002}.
+
+The uniform Cartesian sequence in Fig.~\ref{fig:widths} launches exact discrete eigenmodes, whose stationary modal energies cannot diagnose continuum absorption. On its coarse grid the quintic critical point is only $\val{p5-cusp1-nominal-distance-from-bulk-edge-in-cells}$ cells from the bulk edge; a single near-carrier mode hybridizes and slows. A three-frequency cusp check and regional-energy controls are detailed in Appendix~\ref{app:opticalbudget}. A sharp-profile launch into a resolved graded operator instead tests transfer out of an initially prepared coherent mode.
+
+\begin{figure}[!htb]\centering
+\includegraphics[width=0.98\textwidth]{figures/width_sweep.pdf}
+\caption{Uniform width controls: detector throughput, energy destination and normal eigenprofiles. The exact-branch launch diagnoses propagation, not continuum absorption. Transition-band energy overlaps the regional partition; crosses mark empty sampled bands. The two zero-width points distinguish binary assignment from interval averaging. Panel (c) marks the local nominal $f_*$ position and the mesh-resolved cusp for $\ell=32$.}\label{fig:widths}
+\end{figure}
+
+For a simple normal zero, passive limiting absorption $M=ay-i0^+$ gives $[U]=i\pi J_c/|a|$, $[J]=0$. Both faces transfer coherent-mode power $\mathcal D=\pi\omega|J_c|^2/|a|$ per unit length. With unperturbed sharp-mode power $P$ and positive line energy $E_{\rm line}$,
+\begin{equation}
+ \alpha_{\rm abs}=\frac{\pi\omega|J_c|^2}{2|a|P},\quad
+ \gamma_{\rm th}=\alpha_{\rm abs}v_g=\frac{\pi\omega|J_c|^2}{2|a|E_{\rm line}},\quad
+ |a|=\frac{C_{\rm curl}F'(s_*)}{\ell(1-r^2)}.
+ \label{eq:thinabs}
+\end{equation}
+Here $f=F(s)$ and $F(s_*)=1-r^2$; $\alpha_{\rm abs}$ and $\gamma_{\rm th}$ are amplitude rates, so energy rates are twice these values. This slab-specific coefficient is not the cylindrical MHD kink coefficient. A new fixed-real-$k$ control at $r=0.30$, $f_*=0.91$, launches the sharp profile into linear ramps centered at $|w|=40$. A nonuniform conservative finite-volume mesh resolves the local spectrum, and full normal-mode expansion tracks coherent survival. Table~\ref{tab:absorption} gives a finest-mesh linear zero-width intercept $\val{p6-an-zero-fit-n800-intercept}$, confirming Eq.~\eqref{eq:thinabs} within $1\%$. The leading finite-thickness correction is $\val{p6-an-zero-fit-n800-slope-H}\,\ell/H$. This unweighted three-width extrapolation is a leading-order diagnostic, not a rigorous error bound. Independent midpoint evolution checks the overlap and Hamiltonian (Appendix~\ref{app:opticalbudget}). The decay is pre-recurrence transfer among conservative modes, not viscosity or destruction of total energy.
+
+\input{tables/absorption.tex}
+
+A pole is not protected by its bounded displacement. A positive-energy local realization is
+\begin{align}
+ \mathcal L_{\rm pole}&=\frac{\rho_U}2|\dot U|^2+\frac{I_b}2|\dot{\tilde\theta}|^2
+ -\frac{C_{\rm curl}}2|\nabla U-\sqrt f\,\tilde\theta|^2,\nonumber\\
+ M_{\rm pole}&=\frac{C_{\rm curl}r^2}{r^2-f},\qquad f_{\rm pole}=r^2.
+ \label{eq:polelaw}
+\end{align}
+Its kinetic form is positive and its potential nonnegative, with relaxed null directions. For $f>0$, $\theta=\sqrt f\,\tilde\theta$ identifies inverse micro-inertia $1/I_b(w)=f/I_b$; at $f=0$ uncoupled references have zero launch amplitude. The pure-phase moduli match the zero-grading model. Although $U=U_c[1+(k^2/2)y^2\ln|y|+\cdots]$ stays bounded near a common normal/tangential pole, its traction is logarithmic. Passive limiting absorption gives $\operatorname{Im}M_{\rm pole}=-\pi C_{\rm curl}r^2\delta(y)/|f'|_{\rm pole}$ and
+\begin{equation}
+ \alpha_{\rm pole}=\frac{\pi\omega k^2|U_c|^2 C_{\rm curl}r^2}
+ {2|f'|_{\rm pole}P},\qquad
+ \gamma_{\rm pole}=\alpha_{\rm pole}\frac{P}{E_{\rm line}}.
+ \label{eq:poleabs}
+\end{equation}
+The same conservative sharp-launch apparatus, now clustered around $f=0.09$, gives the pole block in Table~\ref{tab:absorption}. Its finest-mesh zero-width intercept is $\val{p6-an-pole-fit-n800-intercept}$. Sparse midpoint overlap and Hamiltonian checks are given in Appendix~\ref{app:opticalbudget}.
+
+
+The low-frequency expansion is
+\begin{equation}
+ \alpha_{\rm abs}\simeq\frac{\pi}{2}\frac{q^4}{k}\frac{h}{|\dd f/\dd w|_*},\qquad
+ q^2=k^2\left(1-\frac{v_0^2}{c_{\rm bare}^2}\right),\qquad
+ c_{\rm bare}^2=\frac{C_{\rm curl}}{\rho_{U,s}},\quad h=H/2.
+ \label{eq:alphalow}
+\end{equation}
+At fixed width, linear, quintic and tanh tails give $\alpha_{\rm abs}\propto r^3\ell$, $r^{5/3}\ell$ and $r\ell$; tanh loss per wavelength is frequency independent. The corresponding low-frequency pole/zero ratio is
+\begin{equation}
+ \lim_{r\to0}\frac{\alpha_{\rm pole}}{\alpha_{\rm abs}}
+ =\left(\frac{2\ell_b}{H}+\frac{\rho_{U,s}}{\rho_{U,b}}\right)
+ \frac{|f'|_{\rm zero}}{|f'|_{\rm pole}}.
+ \label{eq:poleratio}
+\end{equation}
+Mirror symmetry equates the slopes at $f=r^2$ and $1-r^2$ for all three profiles. Their frequency scalings are therefore identical, and the pole attenuates more strongly by $\val{p6-an-pole-zero-low-frequency-ratio}$ here (strictly greater than one at every positive $H$ for equal densities). Both routes fail the conditional width targets in Sec.~\ref{sec:targets}. A sharp coexistence jump or a nonlocal law avoiding these singularities is required within this live-field class. Continuum grading at fractions of order $r^2$ is itself microscopically doubtful; the result diagnoses that premise, rather than every possible local material law.
+
+\FloatBarrier
+\section{Two-sided balance, sign selection and units}
+\label{sec:geometry}
+\subsection{A vanishing far advective flux does not settle thrust}
+For a hemispherical control volume in four spatial dimensions, the half-solid angle is $\pi^2$ and a radial discharge $Q_4$ gives $v_r=Q_4/(\pi^2r^3)$. The normal advective momentum flux at a hemisphere of radius $r$ is $4\rho_4Q_4^2/(3\pi^3r^3)$. Bernoulli pressure supplies minus one half of it. For an annular control volume between $r_0$ and $R$, the signed remaining pieces are
+\begin{align}
+ F_{\rm outer}&=\frac{2\rho_4 Q_4^2}{3\pi^3R^3},&
+ F_{\rm plane}&=\frac{2\rho_4Q_4^2}{3\pi^3}
+                       (r_0^{-3}-R^{-3}),\\
+ F_{\rm inner}&=-\frac{2\rho_4Q_4^2}{3\pi^3r_0^3},&
+ F_{\rm outer}+F_{\rm plane}+F_{\rm inner}&=0.
+ \label{eq:CV}
+\end{align}
+The inner term includes core momentum and pressure; the plane includes the Bernoulli traction. A reservoir pressure difference adds the pressure-volume term $\Delta P\,(4\pi/3)(R^3-r_0^3)$ in the normal force accounting. It must be balanced by the physical support or boundary load. Dropping the core or planar traction while sending the far advective term to zero would give a false no-thrust argument.
+
+The brane midpoint response may contain restoring, tension and bending terms, $(K_z-T_z\nabla^2+B_z\nabla^4)z_0$. For $K_z=0$ and $T_z,B_z>0$, the point-load Green function is
+\[
+ G_z(r)=\frac{1-e^{-r/\ell_z}}{4\pi T_zr},\qquad \ell_z=\sqrt{B_z/T_z}.
+\]
+A localized net load $F$ therefore has a decaying tension-supported dimple with far field $F/(4\pi T_z r)$: the displacement decays while transmitting a nonzero force to infinity. With bending alone the corresponding response grows linearly with radius. Zero net load and a tension-supported decaying dimple are therefore distinct conditions. Opposite face orientation does not by itself select either load condition.
+
+\subsection{Why independent pairs need a shared handedness}
+The tested collar selection has the form $n=-s h_{\rm favored}$, where $s$ is the face orientation and $h_{\rm favored}$ is a favored material handedness. Registration can correlate the signs within a pair. It cannot choose a universal sign convention across independently formed pairs if each pair may choose its own handedness. A shared brane-wide chiral order supplies that selection in this construction. Its origin is an additional material hypothesis, not a consequence of two-sided geometry.
+
+A time-even chiral contribution proportional to
+$(\curl\vct W)\cdot(\curl\curl\vct W)$ permits a $k^3$ optical activity term. Its optical overlap coefficient is independent input; handedness alone fixes no numerical birefringence. This response is distinct from time-odd Faraday rotation. The isotropic guide calculations set the relevant splitting to zero by construction and do not measure the chiral coefficient.
+
+\subsection{Dimensional audit and the four conversion boxes}
+\label{sec:units}
+The audit uses the bookkeeping basis $[M,L,T,Q,\Theta]$, retaining angular amplitude and electric charge independently. It gives $98$ compatible checks and catches $3$ intentional negative controls. The negative controls catch a four-dimensional angular modulus used as a three-dimensional one, a missing $a_{\rm lat}^2$ in a physical speed, and an angular inertia density mistaken for mass density. The corrected conventions are those of Eqs.~\eqref{eq:normalization} and \eqref{eq:bulk}. The inventory includes a trivial logarithmic-sensitivity identity; $H_0$, $a_{\rm lat}$ and $q_0$ are checked only in the formulas where they appear.
+
+We distinguish $C_{\rm push}$ (mass/time), $C_{\rm curl}$ (angular gradient modulus) and compactness $\mathcal C$; $H_{\rm slab}$, $H_{\EM}$ and $I_b$; $D_{\rm mass}$, $D_{\EM}$ and reference damping $\gamma_b$; the three-dimensional volume intake $Q_d$, four-dimensional discharge $Q_4$ and electric charge $q_e$; and permeability $\mu_{\EM}$ from positional shear modulus $\mu_{\rm el}$. Drainage and material circulation $\Gamma_{\rm circ}$ are not electric charge.
+
+Equation~\eqref{eq:normalization} fixes the single-face charge map; the registered-pair factors follow by adding the two face energies. The uniform projection $\rho_3=\rho_4H_0$ assumes constant density through a reference slab thickness $H_0$. Eigenmode-weighted inertia generally requires the full profile integral, counted once. A dimension check cannot certify a factor of two, equality of propagation speeds or a physical mode identification.
+
+Table~\ref{tab:units} summarizes the four independently normalized conversion boxes.
+
+\begin{table}[!htbp]\centering\small
+\caption{Parameterized conversion registry. Each independently normalized box retains its own physical scale choices until material identifications are supplied.}\label{tab:units}
+\begin{tabular}{@{}p{0.21\textwidth}p{0.34\textwidth}p{0.38\textwidth}@{}}\toprule
+Box & Numerical convention & Physical conversion or remaining freedom\\\midrule
+Continuum reference & Selected preparations set $\rho_3=\varepsilon=c_s=c_w=c_\gamma=c=1$, $\Delta\phi=0.02$ & $\rho_3=M_*/L_*^3$; $\Delta\phi=0.02L_*^2/T_*$; $\varepsilon=Q_*^2T_*^2/(M_*L_*^3)$. Equal speeds are imposed.\\[3pt]
+Angular lattice & $a_{\rm lat}=1$, $K=8$, $I=2$, $J=1$ & Spring unit $M_*L_*^2/(T_*^2\Theta_*^2)$; bare speed $(1/\sqrt2)L_*/T_*$; $q_0$ remains supplied.\\[3pt]
+Reversible bulk guide & $C_{\rm curl,4}=2$, $\rho_{U,4}=4$, $I_{b,4}=8192$, $H_0=80$, $\omega_0=1/64$ & Loaded low-frequency speed near $0.484346L_*/T_*$; $\rho_{U,4}=\rho_4\ell_U^2$ and modal projection are required.\\[3pt]
+Observational groups & $G_{\rm eff}M/(Rc^2)$, $q_e^2/(4\pi\varepsilon G_{\rm eff}M^2)$, $\alpha_H$, $\omega/\omega_0$, $\gamma_b/(I_b\omega_0)$, $v/c_\gamma$ & Dimensionless groups do not fix absolute length, mass, charge or angular amplitude. No unique SI calibration follows.\\\bottomrule
+\end{tabular}
+\end{table}
+
+In general $X_{\rm physical}=X_{\rm box}M_*^mL_*^lT_*^tQ_*^q\Theta_*^\theta$. Choosing a time unit to match one measured optical speed does not fix the other scales or equate the other modes. All evolution uses substrate time $t$. An operational clock reading $\tau$ never rescales these equations, and changed guide propagation does not establish operational clock redshift.
+
+\FloatBarrier
+\section{Virial compatibility and the gravitational gates}
+\label{sec:gravity}
+The scalar compatibility model assigns a velocity potential $\phi$ and fixed source-averaged potential drop $\Delta\phi$ to a mouth. $D_{\rm mass}$ is its mass intake rate; the isolated spherical family has $D_{\rm mass}=4\pi\rho_3\Delta\phi R_g$. The reciprocal force coefficient $C_{\rm push}$ multiplies an incident carrier velocity and equals $D_{\rm mass}$ in the stipulated coupling. For a family with universal intake/mass ratio, $G_{\rm eff}=(D_{\rm mass}/M)^2/(4\pi\rho_3)$ is the effective Newtonian pair coefficient. The carrier speed $c_s$, wall/collar speed $c_w$, electromagnetic speed $c_\gamma$ and an imposed common value $c$ have distinct meanings. The companion scalar analysis \cite{PaperOne} motivates this test; the definitions here specify the model independently.
+
+Its radial energy is
+\begin{equation}
+ E_0=A R_g+S_{\rm area}R_g^2+
+ \frac{B_{\rm neut}+e/\lambda_e-|B_{\rm col}|}{R_g},
+ \quad e=\frac{q_e^2}{8\pi\varepsilon},\quad R_e=\lambda_e R_g,
+ \label{eq:virial}
+\end{equation}
+Here $a=2\pi\rho_3(\Delta\phi)^2$ is the carrier coefficient, $\zeta$ is the ratio of linear wall/collar energy to carrier energy, $A=a(1+\zeta)$, $S_{\rm area}$ is an area-energy coefficient, $B_{\rm neut}$ is the neutral trapped-mode coefficient, and $B_{\rm col}$ sets negative collar binding. The electric/drain radius ratio $\lambda_e=R_e/R_g$ is prescribed. The components are $E_f=aR_g$, $E_r=a\zeta R_g$, $E_{\rm area}=S_{\rm area}R_g^2$, $E_{\rm neut}=B_{\rm neut}/R_g$, $E_E=e/(\lambda_e R_g)$ and $E_{\rm col}=-|B_{\rm col}|/R_g$, whose sum is $E_0$. The energy components contribute to inertial mass through their specified carrier speeds and stresses:
+\begin{equation}
+ M=\frac{2E_f}{3c_s^2}+\frac{2E_r}{3c_w^2}
+   +\frac{4(E_{\rm neut}+E_E+E_{\rm col})}{3c_\gamma^2}
+   +\frac{E_{\rm area}}{3c_w^2}.\label{eq:virialmass}
+\end{equation}
+For an energy term $E_n\propto R_g^n$, these stress/inertia assignments give weight $1-n/3$ at equal speeds. The resulting Laue scaling identity is
+\begin{equation}
+ Mc^2=E_0-\frac13R_g\frac{\dd E_0}{\dd R_g};\qquad
+ E_0'(R_g)=0\ \Longrightarrow\ M=E_0/c^2.
+ \label{eq:laue}
+\end{equation}
+It expresses stationary integrated-stress closure \cite{Laue1911} for the specified sector weights. Altering those material stress assignments changes the result. Without the area term, the tested isolated scale families have charge-independent $D_{\rm mass}/M$. Species-dependent but fixed $\lambda_e$ values alone do not spoil this homogeneity result. The isolated-family controls give $D_{\rm mass}/M=\val{drain-universal}$ in their native units. The area-collar family ranges from $\val{drain-area-min}$ to $\val{drain-area-max}$, a $\val{drain-area-spread}\%$ fractional spread. Thus the area term can spoil isolated-family universality even though the equal-speed energy--mass relation survives. A freely varied electric radius is a separate problem; its bare Coulomb term alone supplies no finite stationary radius.
+
+Negative collar binding matters. The simple force-hierarchy bound needs the extra positivity condition $E_{\rm neut}+E_{\rm col}\ge0$. For the isolated family without an area term,
+\[
+ \frac{|F_e|}{|F_g|}=\lambda_e(1+\zeta)
+ \frac{E_E}{E_{\rm neut}+E_E+E_{\rm col}}.
+\]
+The radially stable negative-binding counterexample gives $|F_e|/|F_g|=\val{negative-hierarchy}$ versus the proposed bound $\val{hierarchy-bound}$ when the positivity condition is dropped. Radial stability in this reduced family is not a proof of full shape stability. A positive total coefficient in Eq.~\eqref{eq:virial} does not imply positivity of each constituent contribution.
+
+Two source-response tests must be distinguished. Define the velocity-dependent scalar intake coefficient by
+\begin{equation}
+ \frac{\delta Q_d}{Q_{d,0}}=\kappa\frac{K}{Mc^2}+O(u^4/c^4),
+ \qquad K=\tfrac12Mu^2.
+ \label{eq:kappa}
+\end{equation}
+The contracted covariant scalar completion gives $Q_d(u)/Q_{d,0}=\sqrt{1-u^2/c^2}$ and hence $\kappa_{\EM}=\kappa_{\rm neut}=-1$. This is precisely the point-particle trace factor $m/\gamma=m\sqrt{1-u^2/c^2}$ in Nordstr\"om gravity: the coordinate-time trace source follows from the proper-time particle action \cite{Deruelle2011}. This coefficient describes kinetic response, not the gravitational weight of static rest energy. Internal kinetic energy then lowers the active intake while increasing inertial energy. Comparing compositions with different internal kinetic fractions gives the uncancelled response $(\kappa-1)\Delta K_{\rm int}/(Mc^2)=-2\Delta K_{\rm int}/(Mc^2)$ unless the supporting stresses also enter the source. Equal charged/neutral values of $\kappa$ alone do not specify a composition difference.
+
+Separately, leading interbody electromagnetic binding $U_E=q_1q_2/(4\pi\varepsilon d)$ is independent of the individual drain radii at order $1/d$. It contributes $U_E/c^2$ to composite inertial mass after complete stress closure, but produces no leading shift in the stipulated radius-controlled $D_{\rm mass}$. Its source deficit is therefore $\delta_{\EM}=-1$ relative to universal coupling. Mapping this particular deficit to a nuclear Coulomb fraction contrast is an additional physical identification used in Sec.~\ref{sec:targets}.
+
+The common structural cure for both kinetic and static-binding deficits is coupling to the complete local stress trace, including support and interaction stresses. For a stationary isolated body with a conserved relativistic total stress tensor and vanishing boundary traction, Laue closure gives $\int T^{ij}\,\dd^3x=0$. The same stress cancellation addresses both deficits, and a suitably normalized trace source then obeys
+\[
+ \frac1{c^2}\int\!\left(T^{00}-\sum_i T^{ii}\right)\dd^3x
+ =\frac{E_{\rm tot}}{c^2}.
+\]
+Equation~\eqref{eq:laue} supplies the stationary energy--inertia consistency target; it does not itself construct this local source law. This is a stationary weak/external-field consistency argument, not a derivation of a nonlinear self-gravitating source law. Nordstr\"om gravity demonstrates that a complete scalar theory can satisfy equivalence requirements \cite{Deruelle2011}. In the conformally flat Nordstr\"om-type completion, electromagnetic stress-energy is traceless and vacuum light rays are undeviated. Trace coupling by itself does not establish that metric premise. Within the proposed scalar-plus-guide interpretation, the leading light-bending and Shapiro-delay burden would therefore fall on the thickness-dependent optical metric in Eq.~\eqref{eq:PPN}. Its material origin and compatibility with G2 remain additional obligations.
+
+The mode inventory reinforces that obstruction. The fifteen-coordinate census counts only the added homogeneous four-dimensional angular-reference bulk block: three $U$ coordinates and twelve $\theta_{ma}$ references. It is not the total brane-plus-bulk system. That block has three zero branches, nine local internal gapped branches and three coupled gapped branches. Table~\ref{tab:modes} gives its complete homogeneous census. Its local gapped helicity-$\pm2$ references are not propagating gravitational waves.
+
+\begin{table}[tb]\centering\small
+\caption{The added homogeneous bulk block only, for wavevector $k$ along a brane axis. Helicity refers to the $SO(2)$ rotations of the two in-brane axes transverse to $k$; the bulk normal has helicity zero. Multiplicities in parentheses sum to each branch count. This is not a census of the combined brane and bulk.}\label{tab:modes}
+\begin{tabular}{@{}lrll@{}}\toprule
+Branch & Count & $\omega^2$ & Helicity content\\\midrule
+Relaxed & 3 & $0$ & $-1,0,+1$\\
+Local internal reference & 9 & $C_{\rm curl}/I_b$ & $-2(1),-1(2),0(3),+1(2),+2(1)$\\
+Coupled angular/reference & 3 & $C_{\rm curl}/I_b+(C_{\rm curl}/\rho_{U,b})k^2$ & $-1,0,+1$\\\bottomrule
+\end{tabular}
+\end{table}
+ The brane also contains two mixed phase/crystal longitudinal scalar branches, elastic transverse helicity-$\pm1$ modes, angular transverse modes, an angular longitudinal zero sector and corner zero sectors, plus thickness and midpoint scalar fields. Optional common-face registration adds further gapped coordinates. None supplies a gapless helicity-$\pm2$ gravitational channel in the stipulated action. Elasticity duality changes variables rather than this physical count.
+
+\begin{samepage}
+Three obligations remain open for a subsequent gravitational synthesis:
+\begin{enumerate}
+\item[G1.] Universal stress-energy coupling, including electromagnetic and binding energy.
+\item[G2.] A common metric and a gapless tensor channel, with gravitational-wave and light speeds locked by physical dynamics.
+\item[G3.] Cancellation or adequate screening of the unwanted long-range scalar drainage.
+\end{enumerate}
+\end{samepage}
+These are separate from optical or Maxwell consistency. The Weinberg--Witten theorem constrains massless higher-spin particles under Lorentz-covariant conserved-current/stress-tensor assumptions \cite{WeinbergWitten1980}; a substrate with a preferred frame does not automatically satisfy its hypotheses. Evading that theorem would still leave the explicit mode count and gravitational coupling problem to solve.
+
+\begin{table}[tb]\centering\small
+\caption{Microscopic obligations and gravity-gate summary. Tests are independent physical obligations, not additional calculations performed here.}\label{tab:obligations}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.34\textwidth}>{\raggedright\arraybackslash}p{0.35\textwidth}@{}}\toprule
+Assumed mechanism & Independent test & Failure condition / gate status\\\midrule
+Registered angular curl medium & Measure stiffness, inertia and polarization splitting without optical fitting & Anisotropy or unregistered faces spoils the two-block identification; G2 speed locking open.\\[3pt]
+Supplied flux sectors, handedness and attachment & Measure charge spacing and transport without longitudinal magnetic forcing & Stiffness changes give longitudinal bare-null fractions $\val{p4-attachment-A-longitudinal-fraction}$ and $\val{p4-attachment-C-longitudinal-fraction}$: magnetic-monopole error under the continuum map. Fixed-operator offsets avoid it; microscopic attachment remains open.\\[3pt]
+History sheet and endpoint-completed coupling & Realize a compact permanent string and freely evolving charged throat & Visible string energy or absent endpoint mechanics breaks the microscopic identification; G1 remains open.\\[3pt]
+Gaussian support and assigned stress weights & Measure deformable support stresses, total inertia and response to binding & Changed stress weights or uncounted binding defeats universal inertia/source coupling; G1 fails in the scalar completion.\\[3pt]
+Reversible bulk reference, $\chi_B=0$, low damping & Measure static shear, low-frequency loss and physical interface response independently & Static shear/loss constrains confinement. Uniform eigenmodes resolve slowdown; a sharp launch resolves pre-recurrence critical-layer transfer. Both zero- and positive-energy pole-graded interfaces fail the conditional width targets; G2 remains open.\\[3pt]
+Common material/metric identification & Detect a gapless helicity-two channel and a dynamical GW/light-speed constraint & No such channel is present; G2 unsatisfied.\\[3pt]
+Scalar drainage & Measure or derive its cancellation/screening across compositions & Unwanted long-range scalar force remains; G3 unsatisfied.\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Quantitative targets under physical identifications}
+\label{sec:targets}
+Table~\ref{tab:targets} translates the constitutive obligations into \emph{uncalibrated illustrative conditional targets}. It imports standard $\hbar,G,c$ and assumes that the classical optical and gravitational fields describe measured photons and gravity. This is an additional interpretation, not quantization of the PDEs or a unique SI calibration.
+
+For an anomalous electromagnetic-binding coupling $\delta_{\EM}$, a composition contrast gives $\eta\simeq\delta_{\EM}\Delta f_{\EM}$. Taking an illustrative Pt--Ti nuclear Coulomb fraction difference $\Delta f_{\EM}=0.002$, the MICROSCOPE uncertainty scale implies sensitivity to $\delta_{\EM}$ around $10^{-12}$ \cite{Touboul2022}. An order-one deficit produces an order-$10^{-3}$ effect, roughly twelve orders above that scale. The composition estimate and one-sigma uncertainty conversion are not a dedicated confidence-limit fit to this material model.
+
+The separate kinetic target is $-2\Delta K_{\rm int}/(Mc^2)$ before support-stress cancellation. Even an illustrative $10^{-6}$ internal kinetic contrast gives $\val{p5-an-kinetic-G1-anomaly}$, or $\val{p5-an-kinetic-G1-uncertainty-ratio}$ times the MICROSCOPE quadrature uncertainty. Both G1 rows therefore test complete stress sourcing, rather than two unrelated adjustable scalar charges.
+
+For a weak-field optical interpretation, define $\beta_H=-\partial\ln H/\partial(|\Phi|/c^2)$, the thickness response to a gravitational potential. This differs from the optical sensitivity $\alpha_H$ and from the evanescence rate $\beta$. Matching the PPN optical delay/deflection coefficient gives
+\begin{equation}
+ \alpha_H\beta_H=1+\gamma_{\rm PPN},\qquad
+ \frac{\delta H}{H}=-\frac{1+\gamma_{\rm PPN}}{\alpha_H}\frac{|\Phi|}{c^2}
+ \simeq\val{an-PPN_GR_thickness_coefficient}\frac{|\Phi|}{c^2}
+ \label{eq:PPN}
+\end{equation}
+when $\gamma_{\rm PPN}=1$. The factor two follows from the weak-field optical metric. Cassini constrains this identification if thickness is its sole source \cite{Bertotti2003}; propagation alone supplies no operational clock law.
+
+Dispersion, damping and Shapiro response share $(C_{\rm curl},\rho_{U,s},\rho_{U,b},I_b)$ and $H/\ell_b$. Put $x=H/(2\ell_b)$ and $\rho_{\rm rat}=\rho_{U,b}/\rho_{U,s}$. Expanding the same matching equation gives
+\begin{equation}
+ a_g(x,\rho_{\rm rat})=
+ \frac{2\rho_{\rm rat}x^2+3\rho_{\rm rat}x+3\rho_{\rm rat}+3x}{4x(\rho_{\rm rat}+x)},\qquad
+ a_g\longrightarrow\frac{\rho_{\rm rat}}2\quad(x\to\infty).
+ \label{eq:agclosed}
+\end{equation}
+For the material ratio used here the floor is $0.5$. At $H/\ell_b=\val{p5-an-base-H-over-lb}$, $H=\val{p5-an-base-H-omega0-over-v0}\,v_0/\omega_0$. The LHAASO identification already requires $H\lesssim\val{p5-an-base-H-upper-m}\,\mathrm m$ and $\ell_b\lesssim\val{p5-an-base-lb-upper-m}\,\mathrm m$. Table~\ref{tab:tradeoff} shows the coupled trade-off: thickening reduces $a_g$ only to a finite floor while $\alpha_H=\rho_{\rm rat}/[2(\rho_{\rm rat}+x)]$ collapses, forcing $\beta_H=2/\alpha_H$ upward. The same $f_b=\alpha_H$ controls bulk damping. The table preserves the dimensionless material parameters and gives separate physical $v_0\mapsto c$ calibrations; fixed SI coefficients would instead let $v_0$ change with $H$.
+
+\input{tables/guide_tradeoff.tex}
+
+The interface constraint uses the same imposed Hubble-path \emph{energy} criterion as bulk damping,
+\[
+ 2\alpha_{\rm abs}c\lesssim H_{\rm cosm}=\val{an-illustrative_H_cosm_per_second}\,\mathrm{s}^{-1}.
+\]
+Table~\ref{tab:interfacewall} applies Eq.~\eqref{eq:alphalow} at the minimum resonance benchmark $\hbar\omega_0=\val{p5-an-benchmark-E0-GeV}\,\mathrm{GeV}$. Linear and quintic profiles use compact total width $\ell$; the tanh law is $f=[1+\tanh((|w|-h)/\ell)]/2$, with scale length $\ell$. Every quintic/tanh entry and the GeV/TeV linear entries lie far below $\ell_{\rm Pl}\simeq1.6\times10^{-35}\,\mathrm m$. An amplitude-path criterion $\alpha_{\rm abs}10^{26}\,\mathrm m\lesssim1$ relaxes the widths by $\val{p5-an-amplitude-to-energy-path-width-factor}$, not an order-of-magnitude change. These extrapolations diagnose the failure of a resolved local mixture under this calibration. Raising $\omega_0$ at fixed dimensionless geometry relaxes the linear-ramp bound but strengthens the quintic and tanh bounds. For the symmetric pole profiles, Eq.~\eqref{eq:poleratio} tightens every width by a further factor $\val{p6-an-pole-zero-low-frequency-ratio}$.
+
+\input{tables/interface_wall.tex}
+Even the least restrictive linear ramp at $1\,\mathrm{TeV}$ reaches $\ell_{\max}=0.1H$ only at $\hbar\omega_0=\val{p6-an-calibration-fraction-E0-GeV}\,\mathrm{GeV}$ ($\val{p6-an-calibration-fraction-E0-over-Planck}$ Planck energies), with $H=\val{p6-an-calibration-fraction-H-m}\,\mathrm m$; reaching $\ell_{\rm Pl}=\val{p6-an-planck-length-m}\,\mathrm m$ requires $\val{p6-an-calibration-planck-E0-GeV}\,\mathrm{GeV}$ ($\val{p6-an-calibration-planck-E0-over-Planck}$ Planck energies) and $H=\val{p6-an-calibration-planck-H-m}\,\mathrm m$. Thus recalibration offers no physically resolved continuum escape: it requires sub-Planck geometry or energies far above the Planck scale, outside this classical material interpretation.
+
+The hierarchy formula above also reverses into a target: if $E_{\rm neut}+E_{\rm col}\ge0$, then $\lambda_e(1+\zeta)\ge |F_e|/|F_g|$. Identifying the source with an electron requires $\lambda_e(1+\zeta)\gtrsim\val{an-electron_electric_gravity_force_ratio}$. Negative collar binding removes this inference, as the explicit control demonstrates.
+
+\input{tables/observational_targets.tex}
+
+For $\omega_\pm^2=v^2k^2(1\pm\lambda k)$, each helicity shifts by $\pm v\lambda k^2/2$ (the full splitting is $v\lambda k^2$). Identifying these modes with Toma et al.'s photon dispersion gives $\lambda=2\xi\ell_{\rm Pl}$, with their nonreduced $M_{\rm Pl}=\sqrt{\hbar c/G}$ \cite{Toma2012}. Their conditional $|\xi|<2\times10^{-15}$ implies $|\lambda|<\val{p4-an-chiral_lambda_bound_m}\,\mathrm m$, or $4\times10^{-15}\ell_{\rm Pl}$. This stringent overlap target motivates a protecting symmetry; it does not derive that symmetry or determine the optical coefficient from charge handedness. The bound assumes the stated source polarization/redshift model and the physical-photon identification. Similarly, the dispersion/transparency entries combine an imported photon-energy map with an imposed cosmological optical-depth criterion. They test possible material identifications; they do not supply the absent metric or tensor channel.
+
+\section{Interpretation and outlook}
+The two-face curl map, physical endpoint and bulk added inertia define a conditional classical architecture. Changing-stiffness attachment excites longitudinal bare-null $\divg\vct B\ne0$; fixed-operator offsets avoid this magnetic-monopole obstruction. Registration, relaxed static shear and low loss remain material requirements. Both zero and positive-energy pole grading fail the conditional width wall, requiring sharp coexistence or a nonlocal law within this live-field class.
+
+The kinetic deficit $\kappa=-1$ and electromagnetic-binding deficit $\delta_{\EM}=-1$ share one stationary consistency requirement: complete local stress-trace sourcing, including support and interaction stresses. This supplies neither the absent gapless tensor channel nor screening of scalar drainage. The source law, metric and quantum matter remain microscopic obligations.
+
+\section*{Data and code availability}
+The supplement supplies measurements, producing sources/configurations, claim and number provenance, symbolic checks, checksums and standalone build instructions. Figures, tables and the manuscript reproduce from computed outputs without replaying field evolutions. Reproducibility checks establish traceability, not independent validation of the constitutive hypotheses.
+
+\appendix
+\input{appendices.tex}
+\clearpage
+\fontsize{10}{11}\selectfont
+\interlinepenalty=10000
+\bibliographystyle{unsrtnat}
+\setlength{\bibsep}{1pt plus 0.5pt}
+\bibliography{references}
+\end{document}

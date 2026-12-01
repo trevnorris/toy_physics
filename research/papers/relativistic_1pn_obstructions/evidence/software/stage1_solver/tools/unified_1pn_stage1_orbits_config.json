@@ -1,0 +1,171 @@
+{
+  "base_commit": "ba1431e7",
+  "masses": [
+    0.2,
+    0.8
+  ],
+  "G": 1.0,
+  "c": 1.0,
+  "semimajor": 400.0,
+  "ecc": 0.2,
+  "orbits": 8,
+  "steps_per_orbit": 256,
+  "samples": 2001,
+  "rtol": 2e-13,
+  "atol": 1e-15,
+  "conservation_limit": 1e-10,
+  "cases": [
+    {
+      "name": "S1_rest",
+      "kind": "S1",
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S1_boost",
+      "kind": "S1",
+      "boost": [
+        0.00123,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k-1_rest",
+      "kind": "S2",
+      "kappa": -1,
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k-1_boost",
+      "kind": "S2",
+      "kappa": -1,
+      "boost": [
+        0.00123,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k0_rest",
+      "kind": "S2",
+      "kappa": 0,
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k0_boost",
+      "kind": "S2",
+      "kappa": 0,
+      "boost": [
+        0.00123,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k1_rest",
+      "kind": "S2",
+      "kappa": 1,
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k1_boost",
+      "kind": "S2",
+      "kappa": 1,
+      "boost": [
+        0.00123,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k2_rest",
+      "kind": "S2",
+      "kappa": 2,
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "S2_k2_boost",
+      "kind": "S2",
+      "kappa": 2,
+      "boost": [
+        0.00123,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "EH",
+      "kind": "T2_EH",
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "linear_beta0",
+      "kind": "T2_lin_beta0",
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "T3b_f0.1",
+      "kind": "T3b",
+      "f": 0.1,
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "T3b_f1e-05",
+      "kind": "T3b",
+      "f": 1e-05,
+      "boost": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "kappa_scan": [
+    -1,
+    0,
+    1,
+    2,
+    2.5
+  ],
+  "w": 0.00123,
+  "cs_control": 1.2,
+  "throat_length": 1.0,
+  "c_w": 0.8,
+  "push_delta_v": 0.001,
+  "push_durations": [
+    0.5,
+    20.0
+  ]
+}

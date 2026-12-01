@@ -1,0 +1,20 @@
+{
+  "base_commit": "a1dc79f9",
+  "runs": {
+    "monopole": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+    "monopole_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+    "em_e1": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+    "em_e2": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+    "em_e3_parallel": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+    "em_e3_antiparallel": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+    "em_e3_turnon": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+    "em_e4_grid": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+    "em_e4_dt": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+    "guided_uniform": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+    "guided_thin": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+    "guided_thick": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+    "guided_uniform_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+    "guided_thin_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json"
+  },
+  "figure_directory": "software/stage1_solver/reports/figures"
+}

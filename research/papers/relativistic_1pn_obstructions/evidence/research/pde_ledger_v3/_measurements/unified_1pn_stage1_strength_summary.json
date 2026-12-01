@@ -1,0 +1,48 @@
+{
+  "source_sha256": "8058dff494f13998279c017b762be68164071c764fc02ab5cf9fc58ce7a91fe5",
+  "input_sha256": "e046f135e5d4cbb9f2eab86a5c1b6e202da92395850a4a3a94d4c6e4811c2789",
+  "dependency_sha256": {
+    "research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json": "afa375a75b3a6ea5247eacf442ec13f65723b918e89f9fee1056e1807b1a83a4",
+    "research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength.json": "4353622c27800c88d9b10e57f56d458021851dbfa8c06a290d9113ea7182baef"
+  },
+  "config": {
+    "primary": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_orbits.json",
+    "weak": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength.json",
+    "figure": "software/stage1_solver/reports/figures/unified_1pn_stage1_strength.png"
+  },
+  "rows": [
+    {
+      "name": "S1_rest",
+      "a_primary": 400.0,
+      "a_weak": 1600.0,
+      "ratio_primary": -0.1663544243665755,
+      "ratio_weak": -0.16658852260386978,
+      "leading_comparator": -0.16666666666666666,
+      "offset_weak_over_primary": 0.25026738137038296,
+      "weak_energy_error": 8.940768020119815e-15,
+      "weak_angular_error": 3.4007526992647428e-15
+    },
+    {
+      "name": "EH",
+      "a_primary": 400.0,
+      "a_weak": 1600.0,
+      "ratio_primary": 1.0120735112021422,
+      "ratio_weak": 1.002975712714162,
+      "leading_comparator": 1,
+      "offset_weak_over_primary": 0.2464662238135091,
+      "weak_energy_error": 1.4304782315925533e-14,
+      "weak_angular_error": 8.051615977504721e-15
+    },
+    {
+      "name": "linear_beta0",
+      "a_primary": 400.0,
+      "a_weak": 1600.0,
+      "ratio_primary": 1.357092189898292,
+      "ratio_weak": 1.3391477298045509,
+      "leading_comparator": 1.3333333333333333,
+      "offset_weak_over_primary": 0.24472543345343986,
+      "weak_energy_error": 1.1421401438707479e-14,
+      "weak_angular_error": 6.9215646122409e-15
+    }
+  ]
+}

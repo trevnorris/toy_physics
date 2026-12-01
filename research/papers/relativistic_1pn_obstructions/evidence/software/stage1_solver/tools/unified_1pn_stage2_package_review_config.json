@@ -1,0 +1,23 @@
+{
+  "mode":"review_metadata_refresh",
+  "base_commit":"ba1431e7",
+  "prior_manifest":"research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json",
+  "stage2_review_source":"_scratch/review_unified_1pn_stage2/claude_review.txt",
+  "historical_report_snapshots":{"software/stage1_solver/reports/unified_1pn_stage1_methods.md":"_scratch/s11c/unified_1pn_stage2_prose_fold/stage1_methods_before.md"},
+  "locked_papers":["research/papers/gliding_mouth_0pn/","research/papers/two_sided_charge_light/"],
+  "allowed_prose_artifacts":["software/stage1_solver/reports/unified_1pn_stage1_discriminators.md","software/stage1_solver/reports/unified_1pn_stage1_methods.md","software/stage1_solver/reports/unified_1pn_stage2_closeout.md","software/stage1_solver/reports/unified_1pn_stage2_methods.md","STATUS.md","docs/throat_model_force_targets.md"],
+  "refresh_command":["python3","scripts/s11c_guarded_run.py","--pool","unified-1pn-stage2-review-fold","--memory-gib","2","--log-directory","_scratch/s11c/unified_1pn_stage2_review_fold","--","python3","software/stage1_solver/tools/unified_1pn_stage2_package.py","--input","software/stage1_solver/tools/unified_1pn_stage2_package_review_config.json","--output","research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"],
+  "fold_disposition":{
+    "B1":"S1 identity uses typed weights, typed free4 and D=0; derived scalar_charge is not wired to S1pair. Values independently confirmed. S2 elimination, general Delaunay averaging and full FP Hessian remain symbolic derivations.",
+    "B2":"21-26 percent t<r is mainly near-side finite-source causal arrival. Reviewer r-sigma and r-2sigma cuts recorded; early r-3sigma precursor is 3.29/1.81/1.17 percent, roughly inverse-square in radius.",
+    "N1":"Independent generic-k review confirms 14/-16, ordinary omega^2=2 pole multiplicity five, negative trace-source residues at extra poles. Prior review 39.97/-49.98 wrong for this action; adjudication closed.",
+    "N2":"Slab script starts from the stated linearized Euler-Lagrange equation and supplied matching conditions; it does not vary the functional.",
+    "N3":"Drafting backlog: gamma_PPN/Lorentz gamma/gamma_b; delta_mass/delta_charge; eta length versus nu mass ratio; explicit m1sq,m2sq,delta_charge,alpha_A,s_A entries. Frozen registry unchanged.",
+    "N4":"Stage2 methods was outside the automated display inventory; log coverage gap for drafting, do not alter frozen audit.",
+    "N5":"Planning notes differ from baseline due to edits/creation before Stage2 packaging; unchanged during Stage2 and this fold.",
+    "N6":"Corridor I exclusion limited to tested 1PN constructions; added nonlinear stiffening required at 2PN optical order. No complete 2PN theory tested.",
+    "N7":"Retain accepted GR-by-construction, dominant-scalar-only exclusion and conditional Paper1 framing.",
+    "N8":"Reviewer verified J1738 envelope arithmetic, not the cited Freire source inputs; preserve citation and explicit limitation.",
+    "N9":"T1 inverse-cube channel-speed law inherited from Stage1 on-shell angular integral, not re-derived in Stage2."
+  }
+}

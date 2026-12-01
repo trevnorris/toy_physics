@@ -1,0 +1,163 @@
+{
+  "config": {
+    "base_commit": "a1dc79f9",
+    "runs": {
+      "monopole": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "monopole_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "em_e1": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "em_e2": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "em_e3_parallel": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "em_e3_antiparallel": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "em_e3_turnon": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "em_e4_grid": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "em_e4_dt": "research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "guided_uniform": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "guided_thin": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "guided_thick": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "guided_uniform_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "guided_thin_refine": "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json"
+    },
+    "figure_directory": "software/stage1_solver/reports/figures"
+  },
+  "source_sha256": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a",
+  "inputs_sha256": {
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11",
+    "research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530"
+  },
+  "rows": [
+    {
+      "test": "periodic_centroid_flux_audit",
+      "name": "guided_uniform",
+      "L": 435738.0100025913,
+      "coordinate_interval": [
+        -217869.00500129565,
+        217869.00500129565
+      ],
+      "largest_centroid_secant": 0.4691975178666303,
+      "secant_time_interval": [
+        203999.18138540364,
+        206399.1717546437
+      ],
+      "centroid_endpoints": [
+        -59975.755375107474,
+        -58849.68585095622
+      ],
+      "reference_cumulative_max": 1.0005539200725884,
+      "reference_cumulative_final": 1.0005539200725884,
+      "reference_return_flux_over_E0": 0.0,
+      "detector_net_flux_over_E0": 1.0005539011559417,
+      "final_spatial_right_fraction": 0.9999999999999982,
+      "final_spatial_left_fraction": 9.66071040222296e-16,
+      "scope": "ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient"
+    },
+    {
+      "test": "periodic_centroid_flux_audit",
+      "name": "guided_thin",
+      "L": 435738.0100025913,
+      "coordinate_interval": [
+        -217869.00500129565,
+        217869.00500129565
+      ],
+      "largest_centroid_secant": 0.4691974513038771,
+      "secant_time_interval": [
+        0.0,
+        2399.990369240043
+      ],
+      "centroid_endpoints": [
+        -155691.66523140404,
+        -154565.59586700276
+      ],
+      "reference_cumulative_max": 1.000553919819989,
+      "reference_cumulative_final": 1.000553919819989,
+      "reference_return_flux_over_E0": 0.0,
+      "detector_net_flux_over_E0": 1.0005535390087448,
+      "final_spatial_right_fraction": 0.9999999998752251,
+      "final_spatial_left_fraction": 1.247691259957132e-10,
+      "scope": "ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient"
+    },
+    {
+      "test": "periodic_centroid_flux_audit",
+      "name": "guided_thick",
+      "L": 435738.0100025913,
+      "coordinate_interval": [
+        -217869.00500129565,
+        217869.00500129565
+      ],
+      "largest_centroid_secant": 15.819401602592645,
+      "secant_time_interval": [
+        446398.208678648,
+        448798.199047888
+      ],
+      "centroid_endpoints": [
+        22623.576368028924,
+        60589.98786139104
+      ],
+      "reference_cumulative_max": 0.0975018971809198,
+      "reference_cumulative_final": 0.0975018971809198,
+      "reference_return_flux_over_E0": 0.0,
+      "detector_net_flux_over_E0": 0.0974928761790487,
+      "final_spatial_right_fraction": 0.9124932390037539,
+      "final_spatial_left_fraction": 0.08750676094615892,
+      "scope": "ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient"
+    },
+    {
+      "test": "periodic_centroid_flux_audit",
+      "name": "guided_uniform_refine",
+      "L": 435738.0100025913,
+      "coordinate_interval": [
+        -217869.00500129565,
+        217869.00500129565
+      ],
+      "largest_centroid_secant": 0.4791565770653839,
+      "secant_time_interval": [
+        155999.37400060278,
+        158399.36436984284
+      ],
+      "centroid_endpoints": [
+        -80908.0653613823,
+        -79758.09419106734
+      ],
+      "reference_cumulative_max": 1.000140495164393,
+      "reference_cumulative_final": 1.000140495164393,
+      "reference_return_flux_over_E0": 0.0,
+      "detector_net_flux_over_E0": 1.000140495164621,
+      "final_spatial_right_fraction": 0.9999999999999992,
+      "final_spatial_left_fraction": 1.0135747542396349e-15,
+      "scope": "ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient"
+    },
+    {
+      "test": "periodic_centroid_flux_audit",
+      "name": "guided_thin_refine",
+      "L": 435738.0100025913,
+      "coordinate_interval": [
+        -217869.00500129565,
+        217869.00500129565
+      ],
+      "largest_centroid_secant": 0.4791565124328257,
+      "secant_time_interval": [
+        0.0,
+        2399.990369240043
+      ],
+      "centroid_endpoints": [
+        -155656.19173927422,
+        -154506.2207240768
+      ],
+      "reference_cumulative_max": 1.0001404949986217,
+      "reference_cumulative_final": 0.9867507678405377,
+      "reference_return_flux_over_E0": 0.013389727158083953,
+      "detector_net_flux_over_E0": 0.7498738884590953,
+      "final_spatial_right_fraction": 0.8049740619523802,
+      "final_spatial_left_fraction": 0.03471317452380049,
+      "scope": "ordinary wrapped centroid and final half-space labels cannot distinguish an outgoing packet from periodic re-entry; return flux is a finite-window diagnostic, not an asymptotic scattering coefficient"
+    },
+    {
+      "test": "interface_discretization_obligation",
+      "energy": "C/2 [(1-f)|grad U|^2+f|grad U-theta|^2] + I_b f |theta_dot|^2/2",
+      "dynamic_edge_modulus": "C [(1-f)-(omega/omega0)^2]/[1-(omega/omega0)^2]",
+      "note": "A fractional interface edge retains a parallel ordered elastic contribution and an independent reference oscillator. This is not automatically an interface-fitted sharp slab. No causal attribution of the observed reflection to this term has been established; do not silently repair it."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "base_commit": "ba1431e7",
+  "source_sha256": "2aad864eb9387d454d3dcbe82da1a5a218699fab11edf4d2d108ee8ce6bf47f3",
+  "input_sha256": "c65ccebf167a749798d3832e06488249f0884ceed72e6e07cb4552834477b443",
+  "config": {
+    "base_commit": "ba1431e7",
+    "kinetic_trace_detunings": [
+      -0.1,
+      0,
+      0.1
+    ],
+    "mass_detunings": [
+      -0.1,
+      0,
+      0.1
+    ],
+    "c_gw": 1.0,
+    "c_gamma": 1.0,
+    "sources": [
+      "https://arxiv.org/abs/hep-th/0606019",
+      "https://arxiv.org/abs/1105.3735",
+      "https://arxiv.org/abs/gr-qc/0411023"
+    ]
+  },
+  "rows": [
+    {
+      "test": "T1_spectrum",
+      "Gram": "Matrix([[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 1]])",
+      "divergence_Gram": "Matrix([[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 1/2, 0, 0], [0, 0, 0, 1/2, 0], [0, 0, 0, 0, 2/3]])",
+      "omega2": [
+        "K_Q*k**2/rho_Q",
+        "K_Q*k**2/rho_Q",
+        "k**2*(K_Q + K_div/2)/rho_Q",
+        "k**2*(K_Q + K_div/2)/rho_Q",
+        "k**2*(K_Q + 2*K_div/3)/rho_Q"
+      ],
+      "helicities": [
+        2,
+        -2,
+        1,
+        -1,
+        0
+      ],
+      "kinetic_eigenvalues": [
+        "rho_Q",
+        "rho_Q",
+        "rho_Q",
+        "rho_Q",
+        "rho_Q"
+      ],
+      "static_pressureless_Tij": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "test": "massless_vector_ablation",
+      "L": "k**2*(-Fdot + V)**2/2 + (beta - 1)*(F*k**2 + Vdot)**2/2",
+      "velocity_Hessian": "Matrix([[k**2, 0], [0, beta - 1]])",
+      "beta1_constraint": "k**2*(-2*Fdot + 2*V)/2",
+      "reduced_beta1": "0",
+      "beta0_kinetic_eigenvalues": [
+        1,
+        -1
+      ],
+      "normalization": "k=1 for numerical eigenvalues"
+    },
+    {
+      "test": "massless_trace_ablation",
+      "a": 1,
+      "b": 0.9,
+      "Delta_b": "-1/10",
+      "trace_kinetic_Hessian": "1/20",
+      "trace_dof": 1,
+      "tensor_dof": 2,
+      "scope": "TDiff constraint (N-1)psi=(a-1)h has been eliminated. Negative Hessian is a ghost; positive is a healthy additional scalar, not pure spin-2."
+    },
+    {
+      "test": "massless_trace_ablation",
+      "a": 1,
+      "b": 1,
+      "Delta_b": "0",
+      "trace_kinetic_Hessian": "0",
+      "trace_dof": 0,
+      "tensor_dof": 2,
+      "scope": "TDiff constraint (N-1)psi=(a-1)h has been eliminated. Negative Hessian is a ghost; positive is a healthy additional scalar, not pure spin-2."
+    },
+    {
+      "test": "massless_trace_ablation",
+      "a": 1,
+      "b": 1.1,
+      "Delta_b": "1/10",
+      "trace_kinetic_Hessian": "-1/20",
+      "trace_dof": 1,
+      "tensor_dof": 2,
+      "scope": "TDiff constraint (N-1)psi=(a-1)h has been eliminated. Negative Hessian is a ghost; positive is a healthy additional scalar, not pure spin-2."
+    },
+    {
+      "test": "massive_mass_term_ablation",
+      "m1sq": 1,
+      "m2sq": 0.9,
+      "k": 1,
+      "h_constraint": "U/4 - V/2 - h/20",
+      "reduced_L": "U**2/4 - 2*U*V + Udot**2/8 + 9*V**2/4 - Vdot**2/8",
+      "kinetic_Hessian": "Matrix([[1/4, 0], [0, -1/4]])",
+      "eigenvalues": [
+        "1/4",
+        "-1/4"
+      ],
+      "scope": "Massless FP kinetic ratios retained. At exact mass tuning h is a multiplier; detuning makes h algebraic and releases the second scalar."
+    },
+    {
+      "test": "massive_mass_term_ablation",
+      "m1sq": 1,
+      "m2sq": 1,
+      "k": 1,
+      "h_constraint": "U/4 - V/2",
+      "reduced_L": "-3*U**2/16 + 3*Udot**2/32",
+      "kinetic_Hessian": "Matrix([[3/16]])",
+      "eigenvalues": [
+        "3/16"
+      ],
+      "scope": "Massless FP kinetic ratios retained. At exact mass tuning h is a multiplier; detuning makes h algebraic and releases the second scalar."
+    },
+    {
+      "test": "massive_mass_term_ablation",
+      "m1sq": 1,
+      "m2sq": 1.1,
+      "k": 1,
+      "h_constraint": "U/4 - V/2 + h/20",
+      "reduced_L": "-U**2 + 3*U*V + Udot**2/8 - 11*V**2/4 - Vdot**2/8",
+      "kinetic_Hessian": "Matrix([[1/4, 0], [0, -1/4]])",
+      "eigenvalues": [
+        "1/4",
+        "-1/4"
+      ],
+      "scope": "Massless FP kinetic ratios retained. At exact mass tuning h is a multiplier; detuning makes h algebraic and releases the second scalar."
+    },
+    {
+      "test": "vDVZ",
+      "massless_trace_weight": "-1/2",
+      "massive_trace_weight": "-1/3",
+      "dust_exchange": [
+        "1/2",
+        "2/3"
+      ],
+      "Newton_normalized_light_ratio": "3/4",
+      "gamma_PPN": "1/2",
+      "scope": "Ghost-free linear massive m->0 limit, five polarizations. Distinct from either ghost ablation; nonlinear Vainshtein recovery is outside this test."
+    },
+    {
+      "test": "universal_metric_linear",
+      "A": "1 - u",
+      "B": "u + 1",
+      "optical_index": "1 + 2*u + O(u**2)",
+      "coordinate_mass": "1 + 3*u + O(u**2)",
+      "epsilon_relative": "1 + 2*u + O(u**2)",
+      "mu_relative": "1 + 2*u + O(u**2)",
+      "impedance_relative": 1,
+      "alpha_em_relative": 1,
+      "clock_relative": "1 - u",
+      "c_gw": 1.0,
+      "c_gamma": 1.0,
+      "speed_fraction": 0.0,
+      "beta": "Not determined by quadratic action",
+      "scope": "Universal metric matter coupling is imposed. All coordinate evolution remains substrate t; local clock rates are outputs of the assumed matter coupling."
+    },
+    {
+      "test": "Lense_Thirring",
+      "potential": "Matrix([[-G*J*y/(2*(x**2 + y**2 + z**2)**(3/2))], [G*J*x/(2*(x**2 + y**2 + z**2)**(3/2))], [0]])",
+      "Omega": [
+        "3*G*J*x*z/(c**2*(x**2 + y**2 + z**2)**(5/2))",
+        "3*G*J*y*z/(c**2*(x**2 + y**2 + z**2)**(5/2))",
+        "G*J*(-x**2 - y**2 + 2*z**2)/(c**2*(x**2 + y**2 + z**2)**(5/2))"
+      ],
+      "scope": "Linear metric h0i=-4 V_i/c^3 and geodesic spin transport; same G as Poisson constraint."
+    },
+    {
+      "test": "trace_and_energy_boost",
+      "trace_source_relative": "1 - v**2/2 + O(v**4)",
+      "total_energy_relative": "1 + v**2/2 + O(v**4)",
+      "S1_kappa": -1,
+      "tensor_energy_kappa": 1,
+      "scope": "Closed stationary stresses integrate to zero by von Laue. Tensor energy boost is not a complete scalar source law; T0i and Tij also couple. Internal EM/kinetic WEP follows only with all supports and boundary stresses retained."
+    },
+    {
+      "test": "spatial_divergence_free_source",
+      "k_direction": "z",
+      "helicity_amplitudes": [
+        "sqrt(2)*Txx/2 - sqrt(2)*Tyy/2",
+        "sqrt(2)*Txy",
+        "0",
+        "0",
+        "-sqrt(6)*Txx/6 - sqrt(6)*Tyy/6"
+      ],
+      "identity": "Integral T_ij = integral partial_k(x_i T_kj) = 0 for compact support and partial_k T_kj=0",
+      "mass_quadrupole_identity": "d^2/dt^2 integral rho*x_i*x_j = 2 integral T_ij = 0 for a conserved full source",
+      "scope": "A purely spatial divergence-free stress can drive T1 helicity 0 and +/-2, but not +/-1; it cannot supply an ordinary varying mass quadrupole. This is a source limitation, not a tensor constraint generated by the medium."
+    }
+  ]
+}

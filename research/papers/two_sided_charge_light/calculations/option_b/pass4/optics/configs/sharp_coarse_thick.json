@@ -1,0 +1,12 @@
+{
+  "name": "pass4_sharp_coarse_thick",
+  "C": 2.0, "rho": 4.0, "I_b": 8192.0, "H0": 80.0,
+  "omega_ratio": 0.05, "width_wavelengths": 8, "domain_widths": 16,
+  "start_widths": 4, "end_widths": 4, "detector_widths": 3,
+  "packet_wavelengths": 1.5, "Nx": 768, "Nw": 121, "w_max": 480,
+  "flux_w": 400, "thin_fraction": -0.05, "dt": 120, "observe_every": 40,
+  "energy_relative_stop": 1e-10, "boundary_limit": 1e-6,
+  "archived_source": "../../../optics/sharp_solver_archived.py",
+  "archived_source_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+  "status": "author-written post-baseline supplement; not independently reviewed"
+}

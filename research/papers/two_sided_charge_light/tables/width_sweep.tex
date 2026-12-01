@@ -1,0 +1,13 @@
+\begin{table}[!htbp]\centering\small
+\caption{Uniform interface controls at the common finite observation time $t=\val{p4-uniform-0-time}$. Group speed is the semidiscrete spatial-eigenmode derivative; midpoint temporal values are separately archived. The binary row changes the phase-assignment law, while the other rows retain interval averaging. Detector throughput $T$ and final spatial energy fractions have different meanings: the detector lies beyond the right-region boundary.}\label{tab:widths}
+\begin{tabular}{@{}lrrrrrc@{}}\toprule
+$\ell$ / assignment & $v_g$ & $T$ & $E_L/E_0$ & $E_C/E_0$ & $E_R/E_0$ & $E_{\rm band}/E_0$\\\midrule
+0 (binary) & $\val{p4-binary-vg-spatial}$ & $\val{p4-binary-T}$ & $\val{p4-binary-left}$ & $\val{p4-binary-central}$ & $\val{p4-binary-right}$ & empty\\
+0 (cut) & $\val{p4-uniform-0-vg-spatial}$ & $\val{p4-uniform-0-T}$ & $\val{p4-uniform-0-left}$ & $\val{p4-uniform-0-central}$ & $\val{p4-uniform-0-right}$ & empty\\
+4 & $\val{p4-uniform-4-vg-spatial}$ & $\val{p4-uniform-4-T}$ & $\val{p4-uniform-4-left}$ & $\val{p4-uniform-4-central}$ & $\val{p4-uniform-4-right}$ & empty\\
+8 & $\val{p4-uniform-8-vg-spatial}$ & $\val{p4-uniform-8-T}$ & $\val{p4-uniform-8-left}$ & $\val{p4-uniform-8-central}$ & $\val{p4-uniform-8-right}$ & empty\\
+16 & $\val{p4-uniform-16-vg-spatial}$ & $\val{p4-uniform-16-T}$ & $\val{p4-uniform-16-left}$ & $\val{p4-uniform-16-central}$ & $\val{p4-uniform-16-right}$ & $\val{p4-uniform-16-critical-global}$\\
+32 & $\val{p4-uniform-32-vg-spatial}$ & $\val{p4-uniform-32-T}$ & $\val{p4-uniform-32-left}$ & $\val{p4-uniform-32-central}$ & $\val{p4-uniform-32-right}$ & $\val{p4-uniform-32-critical-global}$\\
+\bottomrule\end{tabular}
+\smallskip\par\footnotesize The band excludes pure phases and uses $|f-f_*(\omega_{\rm carrier})|\le0.0025$ at the actual semidiscrete carrier. Its positive energy includes selected edges and adjacent $U$ kinetic energy. An empty band means no selected mesh edge, not zero continuum absorption. Strict spatial partitions omit boundary nodes. Binary assignment gives tangential/normal brane coefficient measures $\val{p4-binary-fx-brane-measure}/\val{p4-binary-fw-brane-measure}$, versus $\val{p4-binary-prior-fx-brane-measure}/\val{p4-binary-prior-fw-brane-measure}$ under interval averaging; these are discrete measures, not inferred physical thicknesses.
+\end{table}

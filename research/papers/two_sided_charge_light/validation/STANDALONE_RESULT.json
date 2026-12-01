@@ -1,9 +1,10 @@
 {
   "copied_input": "/var/projects/toy_physics/research/papers/two_sided_charge_light",
-  "copy": "/var/projects/toy_physics/research/papers/two_sided_charge_light/_scratch/pass2b/standalone",
+  "copy": "/var/projects/toy_physics/research/papers/two_sided_charge_light/_scratch/pass6/standalone",
+  "copied_files": 439,
   "commands": [
     [
-      "/usr/bin/python3",
+      "/usr/bin/python",
       "calculations/b1_saved_data.py",
       "--input",
       "calculations/b1_config.json",
@@ -11,7 +12,64 @@
       "calculations/b1_results.json"
     ],
     [
-      "/usr/bin/python3",
+      "/usr/bin/python",
+      "calculations/option_b/em/summarize_em.py",
+      "--input",
+      "calculations/option_b/em/summary_config.json",
+      "--output",
+      "calculations/option_b/em/summary_results.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/optics/summarize_optics.py",
+      "--input",
+      "calculations/option_b/optics/summary_config.json",
+      "--output",
+      "calculations/option_b/optics/summary_results.json",
+      "--require-complete"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/frozen_diagnostics.py",
+      "--input",
+      "calculations/option_b/frozen_diagnostics_config.json",
+      "--output",
+      "calculations/option_b/frozen_diagnostics_results.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+      "--input",
+      "calculations/option_b/pass4/optics/results/modal_uniform_results.json",
+      "--output",
+      "calculations/option_b/pass4/optics/results/modal_profile_summary.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/pass4/optics/summarize_pass4_optics.py",
+      "--input",
+      "calculations/option_b/pass4/optics/configs/summary.json",
+      "--output",
+      "calculations/option_b/pass4/optics/results/summary_results.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+      "--input",
+      "calculations/option_b/pass4/optics/results/binary_modal_results.json",
+      "--output",
+      "calculations/option_b/pass4/optics/results/binary_profile_summary.json"
+    ],
+    [
+      "/usr/bin/python",
+      "render_tables.py",
+      "--input",
+      ".",
+      "--output",
+      "tables"
+    ],
+    [
+      "/usr/bin/python",
       "render_figures.py",
       "--input",
       ".",
@@ -19,7 +77,7 @@
       "figures"
     ],
     [
-      "/usr/bin/python3",
+      "/usr/bin/python",
       "prepare_numbers.py",
       "--input",
       "number_selection.json",
@@ -33,7 +91,7 @@
       "build.sh"
     ],
     [
-      "/usr/bin/python3",
+      "/usr/bin/python",
       "validate_package.py",
       "--input",
       ".",
@@ -42,15 +100,56 @@
     ]
   ],
   "same_saved_data_outputs": {
-    "transport.pdf": true,
-    "causal_em.pdf": true,
-    "retardation.pdf": true,
-    "guided_interface.pdf": true,
-    "bulk_response.pdf": true,
-    "B1_saved_data": true,
-    "number_registry": true
+    "NUMBER_PROVENANCE.json": true,
+    "calculations/b1_results.json": true,
+    "calculations/option_b/em/summary_results.json": true,
+    "calculations/option_b/frozen_diagnostics_results.json": true,
+    "calculations/option_b/optics/summary_results.json": true,
+    "calculations/option_b/pass4/optics/results/binary_profile_summary.json": true,
+    "calculations/option_b/pass4/optics/results/modal_profile_summary.json": true,
+    "calculations/option_b/pass4/optics/results/summary_results.json": true,
+    "figures/FIGURE_DATA.json": true,
+    "figures/FIGURE_MANIFEST.json": true,
+    "figures/OPTION_B_FIGURE_DATA.json": true,
+    "figures/OPTION_B_FIGURE_MANIFEST.json": true,
+    "figures/bulk_response.pdf": true,
+    "figures/causal_em.pdf": true,
+    "figures/guided_interface.pdf": true,
+    "figures/model_dependencies.pdf": true,
+    "figures/retardation.pdf": true,
+    "figures/transport.pdf": true,
+    "figures/width_sweep.pdf": true,
+    "numbers.tex": true,
+    "tables/absorption.tex": true,
+    "tables/guide_tradeoff.tex": true,
+    "tables/interface_wall.tex": true,
+    "tables/maxwell_check.tex": true,
+    "tables/null_split.tex": true,
+    "tables/observational_targets.tex": true,
+    "tables/sharp_convergence.tex": true,
+    "tables/width_sweep.tex": true
+  },
+  "mechanical_validation": {
+    "mechanical_integrity": "pass",
+    "scientific_review": "not performed",
+    "scope": "Mechanical packaging, source identity, selection and formatting only; not independent scientific review.",
+    "errors": []
   },
   "git_required": false,
+  "network_required": false,
   "archived_solver_executed": false,
-  "note": "PDF metadata timestamps may differ; the typesetting and local validation are rerun. No result is a scientific review."
+  "post_baseline_solver_executed": false,
+  "CAS_replayed": false,
+  "Love_root_replayed": false,
+  "Pass5_eigenproblem_replayed": false,
+  "Pass5_CAS_replayed": false,
+  "Pass4_eigenproblem_replayed": false,
+  "Pass4_continuum_quadrature_replayed": false,
+  "symbolic_layers_preserved": [
+    116,
+    40,
+    27,
+    31
+  ],
+  "note": "Only six independently whitelisted script/input/output reductions (five reducer scripts), baseline B1 reduction and presentation tools run. Physics/CAS/modal/root source and input hashes are archival provenance. PDF timestamps may differ. These checks are not independent scientific review."
 }

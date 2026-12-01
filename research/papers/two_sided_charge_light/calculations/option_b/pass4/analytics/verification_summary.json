@@ -1,0 +1,324 @@
+{
+  "authorship": "Author-written post-baseline paired-engine verification; not independent review",
+  "scope": "New Pass 4 analytic identities only; preceding 116 checks remain separate and unchanged",
+  "input_sha256": "1cef084c6e278a44e80b4a2b868c2153e3d66933eb77b9c514da926ffd8bcb31",
+  "sources": {
+    "verify_sympy.py": "17481fe97c6cb4814c77022f0a8e76269c16874cbd5dfd44aa611be5950c5534",
+    "verify_wolfram.wl": "d3300fef374bff0792472b3533fb4539297adabc650ac649742a51605abdfba6",
+    "run_verification.py": "2e31db831e28847bcc7f39b4b8494b2aceba55a0f4f1f0f71f7e214f45c43aa8"
+  },
+  "runs": [
+    {
+      "engine": "sympy",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass4/analytics/verify_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass4/analytics/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass4/analytics/sympy_results.json"
+      ],
+      "exit_code": 0,
+      "log_sha256": "968dcc98fcd7a944e327b39e845e092829a9a9ff5a61a42e30517bb4f8fbdc0d"
+    },
+    {
+      "engine": "wolfram",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass4/analytics/verify_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass4/analytics/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass4/analytics/wolfram_results.json"
+      ],
+      "exit_code": 0,
+      "log_sha256": "ac87e6ee9b2009b8db230e0a5b75f16dd41b52a66491cd7a5253a840dfe4f42e"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Gaussian_envelope_ratio",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "bulk_reference_energy_coefficient",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "chiral_Toma_coefficient_map",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "chiral_each_minus_shift",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "chiral_each_plus_shift",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "chiral_full_splitting",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "conformal_null_characteristic",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "critical_modulus_slope",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "critical_normal_equation",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "inertia_scaling_combination",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "inertia_trace_off_equilibrium_difference",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "interbody_binding_radius_derivative",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "internal_kinetic_anomaly",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "lowfreq_critical_alpha",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "lowfreq_critical_energy_rate",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "nonreduced_Planck_length",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_constant_balance",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_linear_balance",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_log_traction",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_reduced_equation",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_tangential_weight",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_bulk_endpoint",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_profile_derivative",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "scalar_kinetic_kappa",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "scalar_low_velocity_coefficient",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sharp_bulk_field_norm",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sharp_bulk_gradient_norm",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sharp_slab_field_norm",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sharp_slab_gradient_norm",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sharp_slab_norm_boundary_relation",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "spatial_amplitude_attenuation",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "static_binding_composition_deficit",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "stationary_inertia_closure",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "stationary_scalar_closure",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "trace_scalar_scaling_combination",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "two_face_power_to_alpha",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "zero_causal_imaginary_integrand",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "zero_causal_integrated_jump",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "zero_causal_primitive",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "zero_jump_power_loss",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    }
+  ],
+  "unresolved": [],
+  "statement": "Zero algebraic residual does not establish the stipulated physical law, boundary prescription, or observational identification."
+}

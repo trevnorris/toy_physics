@@ -1,0 +1,210 @@
+{
+	"engine":"Wolfram Language",
+	"version":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+	"authorship":"Author-written Pass 5 paired algebra verification; not independent scientific review",
+	"config":{
+		"authorship":"Author-written Pass 5 paired algebra verification; not independent scientific review",
+		"coverage":[
+			"Sharp-guide low-frequency critical-layer coefficient",
+			"Linear, quintic and tanh tail scalings with width conventions",
+			"Quadratic sharp-guide dispersion for unequal brane\/bulk densities",
+			"Coupled geometric\/damping\/Shapiro limits",
+			"Conservative midpoint and modal survival identities",
+			"Point-particle trace and stationary complete-stress cancellation"
+		],
+		"assumptions":"Positive material coefficients, even sharp branch, r small, nonzero simple normal zero, passive continuum limit and positive forward power. Tanh width is its scale in F=(1+tanh s)\/2. No experimental target is an algebraic acceptance criterion."
+	},
+	"source_sha256":"f380aa2d0c2ee1b89d613ec5e1d924da17488f54e418ac51325c5d3044984f17",
+	"rows":[
+		{
+			"name":"dispersion_K2_leading",
+			"computed":"eta^(-1) + x^(-1)",
+			"comparison":"eta^(-1) + x^(-1)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"dispersion_K2_quadratic",
+			"computed":"(3*x + eta*(3 + x*(3 + 2*x)))\/(6*eta*x^2)",
+			"comparison":"1\/3 + (1 + eta^(-1) + x^(-1))\/(2*x)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"group_dispersion_closed_form",
+			"computed":"(3*x + eta*(3 + x*(3 + 2*x)))\/(4*x*(eta + x))",
+			"comparison":"(3*eta + 3*x + 3*eta*x + 2*eta*x^2)\/(4*x*(eta + x))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"group_dispersion_large_H_floor",
+			"computed":"eta\/2",
+			"comparison":"eta\/2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"group_velocity_expansion",
+			"computed":"-1\/4*(3*x + eta*(3 + x*(3 + 2*x)))\/(x*(eta + x))",
+			"comparison":"-1\/4*(3*x + eta*(3 + x*(3 + 2*x)))\/(x*(eta + x))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sensitivity_from_loaded_speed",
+			"computed":"eta\/(2*(eta + x))",
+			"comparison":"eta\/(2*(eta + x))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"shapiro_coefficient",
+			"computed":"(4*(eta + x))\/eta",
+			"comparison":"(4*(eta + x))\/eta",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sensitivity_large_H",
+			"computed":"eta\/2",
+			"comparison":"eta\/2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sharp_low_frequency_alpha",
+			"computed":"(h*Pi*q^4)\/(2*fp*k)",
+			"comparison":"(h*Pi*q^4)\/(2*fp*k)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"q2_bare_speed_split",
+			"computed":"k^2*(1 - vzero^2\/cb^2)",
+			"comparison":"k^2*(1 - vzero^2\/cb^2)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"quintic_tail_leading",
+			"computed":"10",
+			"comparison":"10",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"quintic_critical_slope_coefficient",
+			"computed":"3*10^(1\/3)",
+			"comparison":"3*10^(1\/3)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"tanh_profile_slope",
+			"computed":"Sech[z]^2\/2",
+			"comparison":"(1 + (-1 - Tanh[z])\/2)*(1 + Tanh[z])",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"tanh_critical_slope_leading",
+			"computed":"2",
+			"comparison":"2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"linear_alpha_frequency_power",
+			"computed":"3",
+			"comparison":"3",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"quintic_alpha_frequency_power",
+			"computed":"5\/3",
+			"comparison":"5\/3",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"tanh_alpha_frequency_power",
+			"computed":"1",
+			"comparison":"1",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"tanh_loss_per_wavelength_power",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"energy_amplitude_path_width_ratio",
+			"computed":"(dpath*hcos)\/(2*cspeed)",
+			"comparison":"(dpath*hcos)\/(2*cspeed)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"geometric_scale_conversion",
+			"computed":"Sqrt[eta^(-1) + x^(-1)]",
+			"comparison":"Sqrt[(eta + x)\/(eta*x)]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"linear_continuum_frequency_spacing",
+			"computed":"1\/(2*ell*r)",
+			"comparison":"1\/(2*ell*r)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"temporal_spatial_amplitude_conversion",
+			"computed":"-1\/2*(cc*omega*Pi*q^2*z^2*(-1 + r^2*z^2)*Tanh[h*q*z]^2)\/(energy*fp)",
+			"comparison":"(cc*omega*Pi*q^2*z^2*(1 - r^2*z^2)*Tanh[h*q*z]^2)\/(2*energy*fp)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"midpoint_oscillator_energy",
+			"computed":"vzeroN^2 + qzero^2*wn^2",
+			"comparison":"vzeroN^2 + qzero^2*wn^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"survival_energy_inner_product",
+			"computed":"(om^2 + wn^2)*Cos[t*wn] - (2*I)*om*wn*Sin[t*wn]",
+			"comparison":"(om^2 + wn^2)*Cos[t*wn] - (2*I)*om*wn*Sin[t*wn]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"point_particle_trace_factor",
+			"computed":"m*Sqrt[1 - v^2\/c^2]",
+			"comparison":"m*Sqrt[1 - v^2\/c^2]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"complete_stationary_trace_source",
+			"computed":"etot",
+			"comparison":"etot",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"uncancelled_kinetic_fraction_response",
+			"computed":"(-2*kin)\/etot",
+			"comparison":"(-2*kin)\/etot",
+			"residual":"0",
+			"identity_holds":true
+		}
+	],
+	"all_algebraic_identities_hold":true
+}

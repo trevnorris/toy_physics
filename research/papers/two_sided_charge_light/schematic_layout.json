@@ -1,0 +1,185 @@
+{
+  "style": {
+    "font_size": 10,
+    "line": "#263746",
+    "bulk": "#eef4f8",
+    "slab_front": "#cadde8",
+    "slab_side": "#aec9db",
+    "slab_top": "#dceaf2",
+    "rotation": "#126a88",
+    "reference": "#7393a6",
+    "collar": "#9d6429",
+    "collar_fill": "#f4dcb6",
+    "scale_line": "#9db3bf",
+    "scale_text": "#506779"
+  },
+  "dependencies": {
+    "figsize": [
+      8,
+      4.8
+    ],
+    "boxes": [
+      {
+        "id": "lattice",
+        "rect": [
+          0.035,
+          0.69,
+          0.265,
+          0.23
+        ],
+        "title": "Angular lattice",
+        "body": "Edges + corner sliders\nRegistered face angles",
+        "scale": "Independent lattice scales"
+      },
+      {
+        "id": "dual",
+        "rect": [
+          0.3675,
+          0.69,
+          0.265,
+          0.23
+        ],
+        "title": "Dual continuum",
+        "body": "History sheet + endpoint law\nMaxwell\u2013Lorentz fields",
+        "scale": "Charge / field normalization"
+      },
+      {
+        "id": "gaussian",
+        "rect": [
+          0.7,
+          0.69,
+          0.265,
+          0.23
+        ],
+        "title": "Gaussian dynamics",
+        "body": "Finite charge supports\nLive field\u2013body exchange",
+        "scale": "Independent test-box scales"
+      },
+      {
+        "id": "guide",
+        "rect": [
+          0.12,
+          0.25,
+          0.3,
+          0.25
+        ],
+        "title": "Bulk-loaded guide",
+        "body": "Positive reference energy\nLocal phase-interface law",
+        "scale": "Independent guide scales"
+      },
+      {
+        "id": "virial",
+        "rect": [
+          0.58,
+          0.25,
+          0.3,
+          0.25
+        ],
+        "title": "Scalar virial sector",
+        "body": "Drainage + support stresses\nBinding-energy response",
+        "scale": "Independent virial scales"
+      }
+    ],
+    "edges": [
+      {
+        "start": [
+          0.307,
+          0.8
+        ],
+        "end": [
+          0.36,
+          0.8
+        ],
+        "kind": "mathematical",
+        "label": "Linear curl map",
+        "label_position": [
+          0.333,
+          0.965
+        ]
+      },
+      {
+        "start": [
+          0.64,
+          0.8
+        ],
+        "end": [
+          0.693,
+          0.8
+        ],
+        "kind": "mathematical",
+        "label": "Stipulated field laws",
+        "label_position": [
+          0.665,
+          0.965
+        ]
+      },
+      {
+        "start": [
+          0.465,
+          0.68
+        ],
+        "end": [
+          0.3,
+          0.51
+        ],
+        "kind": "assumption",
+        "label": "Bulk reference law",
+        "label_position": [
+          0.31,
+          0.595
+        ]
+      },
+      {
+        "start": [
+          0.54,
+          0.68
+        ],
+        "end": [
+          0.7,
+          0.51
+        ],
+        "kind": "assumption",
+        "label": "Shared inertia /\nsource identification",
+        "label_position": [
+          0.72,
+          0.605
+        ]
+      },
+      {
+        "start": [
+          0.43,
+          0.365
+        ],
+        "end": [
+          0.57,
+          0.365
+        ],
+        "kind": "assumption",
+        "label": "Speed / metric\nidentification",
+        "label_position": [
+          0.5,
+          0.435
+        ]
+      }
+    ],
+    "legend": [
+      {
+        "position": [
+          0.065,
+          0.13
+        ],
+        "kind": "mathematical",
+        "text": "Mathematical map or stipulated dynamics"
+      },
+      {
+        "position": [
+          0.565,
+          0.13
+        ],
+        "kind": "assumption",
+        "text": "Additional material identification"
+      }
+    ],
+    "footer": "Independent scale choices enter each sector; common-medium identification must satisfy G1\u2013G3."
+  }
+}

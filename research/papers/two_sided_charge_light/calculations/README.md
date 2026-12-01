@@ -1,4 +1,8 @@
-# Pass 2 author-written calculations
+# Author-written calculations
+
+**Major-revision verification completed:** both engines now verify 116 identities with matching source/configuration hashes and zero unresolved algebraic residuals. The completed SymPy result was reused without replay; the serialized Wolfram continuation completed under a 4 GiB guard. These are author-written checks, not independent review. The new analytic supplement has 42 finite scalar records; see `option_b/analytics/README.md` and `FORMULAE.md` for stable topics, result selectors and qualifications. The equation numbers in the historical coverage table below refer to Pass 2b, not the revised manuscript.
+
+## Completed Pass 2 scope
 
 These scripts perform saved-data reduction and symbolic algebra only. They import no archived solver, production state or trajectory integrator. They are not independent scientific review. Original evidence remains unchanged at `3b9e18415017f3dcdee0f21771ab17ce8290fef8`.
 
@@ -18,7 +22,7 @@ All calculated rows are emitted to the guarded log and saved before finite-value
 
 ## Paired symbolic verification: scope and equation coverage
 
-`verify_sympy.py` and `verify_wolfram.wl` separately encode the stated equations and emit the computed expression, comparison expression and symbolic residual before reporting identity status. `run_verification.py` runs the engines serially. It refuses to launch Wolfram if two kernels are already present. One Wolfram kernel is launched; the guard's supported 64-task allowance accommodates its internal threads without increasing the one-CPU allocation. `verification_config.json` records assumptions and exclusions. Both engines use the same names for 90 identity checks; `verification_summary.json` compares their coverage and results.
+`verify_sympy.py` and `verify_wolfram.wl` separately encode the stated equations and emit the computed expression, comparison expression and symbolic residual before reporting identity status. `run_verification.py` runs the engines serially. It refuses to launch Wolfram if two kernels are already present. One Wolfram kernel is launched; the guard's supported 64-task allowance accommodates its internal threads without increasing the one-CPU allocation. `verification_config.json` records assumptions and exclusions. Both engines use the same names for 116 identity checks (the original 90 plus 26 analytic additions); `verification_summary.json` compares their coverage and results.
 
 | Manuscript equations / accompanying result | Verified symbolic content | Assumptions and limits |
 |---|---|---|
@@ -51,7 +55,7 @@ python3 scripts/s11c_guarded_run.py --pool paper2-b1 --memory-gib 2 \
   python3 calculations/b1_saved_data.py --input calculations/b1_config.json \
   --output calculations/b1_results.json
 
-python3 scripts/s11c_guarded_run.py --pool paper2-cas --memory-gib 2 --tasks-max 64 \
+python3 scripts/s11c_guarded_run.py --pool paper2-cas --memory-gib 4 --tasks-max 64 \
   --log-directory _scratch/s11c/author-cas-01 -- \
   python3 calculations/run_verification.py --input calculations/verification_config.json \
   --output calculations

@@ -41,5 +41,20 @@ jthree={{0,-I,0},{I,0,0},{0,0,0}};jremaining=jthree;jinternal=KroneckerProduct[j
 depth[z_]:=Cos[pguide z]; tail[z_]:=Cos[pguide hguide/2]Exp[-betaguide(z-hguide/2)];
 ck["guide_slab_ODE",D[depth[z],{z,2}]+pguide^2 depth[z]];ck["guide_bulk_ODE",D[tail[z],{z,2}]-betaguide^2 tail[z]];ck["guide_interface_continuity",depth[hguide/2]-tail[hguide/2]];ck["guide_traction_condition",(-cc D[depth[z],z]+mb D[tail[z],z])/.z->hguide/2,Cos[pguide hguide/2](cc pguide Tan[pguide hguide/2]-mb betaguide)];
 xone={x11[t],x12[t],x13[t]};xtwo={x21[t],x22[t],x23[t]};torus=-(q1(xone-{a11,a12,a13})+q2(xtwo-{a21,a22,a23}))/(ep volume);vc["uniform_field_current_identity",D[torus,t],-(q1 D[xone,t]+q2 D[xtwo,t])/(ep volume)];
+(* Major-revision algebra, independently expressed. *)
+$Assumptions=$Assumptions && rhoS>0 && hhS>0 && waveA>0 && sigma>0 && support>0 && chiB>0 && yc>0 && ag>0 && eqg>0;
+load=Sqrt[rhob ib];den=rhoS hhS+2 load;vzero=Sqrt[cc hhS/den];betaZero=Sqrt[rhob/ib];fb=load/den;
+ck["guide_lowfreq_matching",cc(2 load/(cc hhS))hhS/2,load];ck["guide_loaded_speed_squared",vzero^2,cc/(rhoS+2 load/hhS)];
+ck["guide_Hellmann_Feynman",hhS D[Log[vzero],hhS],fb];ck["guide_tail_length",betaZero Sqrt[ib/rhob],1];
+eb=load omega^2 waveA^2/2;totalEnergy=den omega^2 waveA^2/2;ck["guide_bulk_energy_fraction",eb/totalEnergy,fb];
+powerLoss=gamma omega^2 betaZero waveA^2/2;rate=FullSimplify[powerLoss/totalEnergy];ck["guide_energy_decay_rate",rate,fb gamma/ib];
+wzero=Sqrt[cc/ib];ck["guide_loss_per_wavelength",(2 Pi rate/omega)/.{gamma->gdim ib wzero,omega->rdim wzero},2 Pi fb gdim/rdim];ck["guide_loss_per_distance",rate/vzero,fb gamma/(ib vzero)];ck["bulk_fixed_damping_lowfreq_order",Limit[mod/omega,omega->0],-I gamma];
+aTwo=2 load/(cc hhS);kTwo=rhoS/cc+aTwo;bFour=aTwo(ib/cc+ib((rhoS-rhob)/cc+aTwo)/(2 rhob))+aTwo^2 hhS^2/12;
+ck["guide_dispersion_omega4_balance",cc hhS bFour/2-cc hhS^3 aTwo^2/24,load(ib/cc+ib(kTwo-rhob/cc)/(2 rhob))];kSeries=Sqrt[kTwo]omega(1+bFour omega^2/(2 kTwo));groupRatio=FullSimplify[1/(D[kSeries,omega]vzero)];ck["guide_group_quadratic_coefficient",(D[groupRatio,{omega,2}]/.omega->0)/2,-3 bFour/(2 kTwo)];
+gaussianE=q^2/(2 ep)4 Pi/(2 Pi)^3 Integrate[Exp[-sigma^2 kr^2],{kr,0,Infinity}];ck["Gaussian_open_self_energy",gaussianE,q^2/(8 Pi^(3/2)ep sigma)];ck["Gaussian_initial_acceleration_ratio",(support+4 gaussianE/(3 c^2))/support,1+q^2/(6 Pi^(3/2)ep sigma c^2 support)];
+logU=flux Log[yc]/slope;ck["normal_simple_zero_flux",slope yc D[logU,yc],flux];ck["normal_simple_zero_ODE",D[slope yc D[logU,yc],yc]];ck["zero_flux_regular_solution",D[slope yc D[constantU,yc],yc]];ck["tangential_zero_no_normal_degeneracy",D[slope yc x^2/2,{x,2}],slope yc];ck["pole_regular_field_control",(slope/yc)D[flux yc^2/(2 slope),yc],flux];
+betaAsym=omega^2 hhS(rhoS-cc rhob/chiB)/(2 chiB);ck["Love_low_frequency_traction",chiB betaAsym,cc hhS(rhoS omega^2/cc-rhob omega^2/chiB)/2];ck["Love_slow_layer_condition",rhoS-cc rhob/chiB,rhoS(1-(cc/rhoS)/(chiB/rhob))];
+ck["Laue_homogeneous_power",an rr^npower-rr D[an rr^npower,rr]/3,(1-npower/3)an rr^npower];dH=-(1+gammaPPN)phiAbs/(alphaH c^2);ck["PPN_thickness_delay",-alphaH dH,(1+gammaPPN)phiAbs/c^2];ck["PPN_GR_factor_two",dH/.gammaPPN->1,-2 phiAbs/(alphaH c^2)];
+omegaEnergy=Sqrt[2 ag/3]eqg;ck["dispersion_QG_conversion",ag(ePhoton/omegaEnergy)^2,3/2(ePhoton/eqg)^2];ck["WEP_binding_composition_difference",(1+deltaEM fone)-(1+deltaEM ftwo),deltaEM(fone-ftwo)];ck["charge_hierarchy_positive_gap",le(1+zet)-le(1+zet)ee0/(en0+ec0+ee0),le(1+zet)(en0+ec0)/(en0+ec0+ee0)];
 result=<|"engine"->"Wolfram Language","version"->$Version,"authorship"->"Author-written verification; not independent review","config"->cfg,"source_sha256"->FileHash[$InputFileName,"SHA256","HexString"],"rows"->rows,"all_algebraic_identities_hold"->And@@Lookup[rows,"identity_holds"]|>;
 Export[output,result,"RawJSON"];Print[ExportString[<|"identities"->Length[rows],"nonzero_residuals"->Lookup[Select[rows,!TrueQ[#["identity_holds"]]&],"name"]|>,"RawJSON","Compact"->True]];

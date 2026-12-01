@@ -1,0 +1,264 @@
+{
+  "authorship": "Author-written Pass 6 paired symbolic verification; not independent scientific review",
+  "scope": "Positive-energy pole law, passive residue and absorption, low-frequency ratio and symmetric profile scalings, calibration scaling and linear extrapolation. Earlier CAS layers preserved without replay.",
+  "input_sha256": "599633072565f026e6cdeb4ad1f1895683885b66105cb98e6ef7363b79a13b73",
+  "sources": {
+    "verify_sympy.py": "a5ebc446efb9d9d3149d0f69eb2148dbf3babe4ea7f083a493509bb769d9c6dd",
+    "verify_wolfram.wl": "9127b8da4bee7c4a973770741e5374bd57d4c6665ff1231da55d821436edb7d6",
+    "run_verification.py": "2e31db831e28847bcc7f39b4b8494b2aceba55a0f4f1f0f71f7e214f45c43aa8"
+  },
+  "runs": [
+    {
+      "engine": "sympy",
+      "command": [
+        "/usr/bin/python",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass6/analytics/verify_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass6/analytics/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass6/analytics/sympy_results.json"
+      ],
+      "exit_code": 0,
+      "log_sha256": "3ee8788bd0c85ea5aeba7115004d718187e24ad4d0b01e5e6a49a8472cbdf974"
+    },
+    {
+      "engine": "wolfram",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass6/analytics/verify_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass6/analytics/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass6/analytics/wolfram_results.json"
+      ],
+      "exit_code": 0,
+      "log_sha256": "87505529dac03d305012a56269fa5baed10cc81a5334dd12ad21443333059258"
+    }
+  ],
+  "checks": [
+    {
+      "name": "constant_inertia_coordinate_map",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "equal_density_ratio",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "finite_frequency_pole_zero_ratio",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "fractional_width_calibration",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "inverse_inertia_identification",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "linear_calibration_width_ratio",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "linear_mirror_slope",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "linear_pole_frequency_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "lorentzian_delta_weight",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "low_frequency_ratio_theorem",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "passive_pole_imaginary_kernel",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "planck_width_calibration",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_amplitude_rate_from_energy_loss",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_effective_modulus",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "ConditionalExpression[0, r^2 < f]",
+      "both_symbolic_identities_hold": false
+    },
+    {
+      "name": "pole_reference_elimination",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "ConditionalExpression[0, ib*om^2 < cc*f]",
+      "both_symbolic_identities_hold": false
+    },
+    {
+      "name": "pole_residue_in_fraction",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_temporal_spatial_conversion",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_width_bound_tightening",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "potential_matrix_determinant",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "potential_matrix_positive_trace",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pure_brane_modulus",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pure_bulk_modulus",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_mirror_profile",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_mirror_slope",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_pole_frequency_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "tanh_mirror_profile",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "tanh_mirror_slope",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "tanh_pole_frequency_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "thickness_at_planck_width",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "three_width_linear_intercept",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "three_width_linear_slope",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    }
+  ],
+  "unresolved": [
+    "pole_effective_modulus",
+    "pole_reference_elimination"
+  ],
+  "statement": "Zero algebraic residual does not establish the stipulated physical law, boundary prescription, or observational identification."
+}

@@ -1,0 +1,9 @@
+# Positive-energy pole control
+
+The source is a paper-local adaptation of Pass 5's full-resolvent apparatus. It changes the stipulated constitutive law, not the earlier results. At fixed real k, nodal U and tangential reference, plus edge normal reference, discretize C|gradient U-sqrt(f) theta_tilde|^2/2. Fraction averages define directional coefficients. Reference mass is Ib times volume, reference stiffness C f times volume, and coupling C sqrt(f). This is a nonnegative square-form potential with positive kinetic weights; relaxed null directions exist. Pure-brane uncoupled references have zero initial data and are omitted.
+
+C=2, rho=4, Ib=8192, H=80, r=0.30, widths 8/4/2, ramp intervals 100/200/400/800. Seventy percent of ramp intervals cover f in [0,0.25] around the pole f=0.09. The same half-domain [0,480], natural zero-traction boundaries, maximum core/bulk spacings 0.5/2 and sharp-profile launch as Pass 5 are used.
+
+The full symmetric shifted inverse sqrt(M)(K+omega_sharp^2 M)^(-1)sqrt(M) is diagonalized without truncation. All modes enter the energy-inner-product survival amplitude. Three free-intercept log-amplitude fits use theoretical lifetime windows [0.4,1.8], [0.6,1.6], [0.8,2.0]. The theoretical rate defines observation times, never an acceptance target. Sparse midpoint dt=10,5 at n=800 is independently compared with the exact modal Cayley evolution. Raw spectra, mesh, fits, overlap and energy diagnostics precede finite-spectrum validity guards.
+
+Rates describe coherent transfer before discrete recurrence. The passive continuum limit supplies irreversible attenuation; finite Hamiltonian evolution does not destroy energy. Near-carrier gap estimates do not rigorously bound the earliest recurrence. Three-width linear fits in the analytic reducer are leading-order diagnostics, not rigorous error bars.

@@ -1,0 +1,15 @@
+# Post-baseline supplement controls
+
+These are **author-written post-baseline supplement controls, not yet independently reviewed**. They are not part of the 172-file frozen scientific checkpoint. `../../OPTION_B_MANIFEST.json` is the explicit source/configuration/result inventory; `../../SOURCE_MANIFEST.json` remains the separate immutable baseline inventory.
+
+- `em_maxwell_crosscheck.py` evolves standard Maxwell E/B fields on a periodic spectral torus and couples the same Gaussian bodies through the Lorentz force. Four unique runs compare E1/E2 at L64 and E1 at L96/L128. `em/` holds exact configurations, data, selectors, execution disposition and the stored-trajectory reducer. The completed data and final checkpoint-path annotation error are distinguished; no physics replay is part of the build.
+- `graded_width_sweep.py` uses one Cartesian edge stencil and energy-consistent midpoint flux bookkeeping for five interface widths, each in uniform/thin pairs. Its diagnostic crossing flags use nominal r=0.05; the reducer separately evaluates thresholds from recorded semidiscrete packet eigenfrequencies. Zero-width volume averaging still creates mixed cut cells.
+- `sharp_coarse_control.py` supplies uniform/thin coarse sharp runs. With four frozen primary/refined outputs, the optics reducer reports three-level group-speed/arrival estimates without imposing an order or continuum target. `optics/` holds configurations, outputs, summaries and limitations.
+- `frozen_diagnostics.py` selects the existing null-mode split, work-budget scale and causal startup floors; it performs no new evolution.
+- `analytics/` contains 42 scalar records, formula documentation and the explicit analytic reducer/configuration, including one Love-mode root. The paired symbolic programs and their 116-check results are in the parent `calculations/` directory.
+
+All new workloads use the supplied shared guard, capped memory, zero swap and no deadlines. Healthy runs write durable local logs/checkpoints. No run asserts agreement with a desired physics answer. The normal package reproduction invokes only declared stored-output reducers, figure/table/number tools, TeX and validation; it never executes a PDE solver, CAS engine or analytic root calculation. Archived runtime-record builders require original logs and are not standalone reproduction tools.
+
+## Pass 4 extension
+
+`pass4/` keeps its new producers/configurations/results separate from all pinned sources above. It contains three attachment-changing evolutions with null projections, two thickening evolutions, uniform-guide modal/eigenprofile/transition-band reconstruction, packet-weighted continuum references and 40 paired symbolic identities. Its subdirectory READMEs state exact inputs, diagnostic conventions and limitations. Only its completed optics-summary and profile-summary reducers enter the stored-data build. Eigenproblems, continuum roots, modal evolution/reconstruction, analytic reductions and symbolic engines are archival sources, never implicit rebuild commands. The author explicitly approved the binary phase-assignment ablation, labeled separately from unchanged-law alignment.

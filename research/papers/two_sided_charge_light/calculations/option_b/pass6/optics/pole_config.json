@@ -1,0 +1,48 @@
+{
+  "schema": "paper2-pass6-positive-energy-pole-v1",
+  "authorship": "Author-written post-baseline control; not independently reviewed",
+  "C": 2.0,
+  "rho": 4.0,
+  "I_b": 8192.0,
+  "H": 80.0,
+  "r": 0.3,
+  "widths": [
+    8.0,
+    4.0,
+    2.0
+  ],
+  "ramp_resolutions": [
+    100,
+    200,
+    400,
+    800
+  ],
+  "w_max": 480.0,
+  "core_spacing": 0.5,
+  "bulk_spacing": 2.0,
+  "cluster_center_fraction": 0.125,
+  "cluster_halfwidth_fraction": 0.125,
+  "cluster_fraction_of_intervals": 0.7,
+  "end_in_theory_amplitude_lifetimes": 2.5,
+  "fit_windows_in_theory_amplitude_lifetimes": [
+    [
+      0.4,
+      1.8
+    ],
+    [
+      0.6,
+      1.6
+    ],
+    [
+      0.8,
+      2.0
+    ]
+  ],
+  "sample_count": 501,
+  "midpoint_resolution": 800,
+  "midpoint_steps": [
+    10.0,
+    5.0
+  ],
+  "scope": "Positive conservative pole law C/2 |gradient U-sqrt(f) tilde theta|^2; references have constant inertia. Pure-brane uncoupled references omitted with zero initial data. Same sharp launch, full resolvent and midpoint comparison as Pass 5. No filters, damping, target-answer assertions or prior-case replay."
+}

@@ -1,0 +1,1702 @@
+{
+  "status": "completed",
+  "schema": "paper2-pass5-analytic-result-v1",
+  "authorship": "Author-written Pass 5 analytic and saved-data reduction; not independently reviewed",
+  "config": {
+    "authorship": "Author-written Pass 5 analytic and saved-data reduction; not independently reviewed",
+    "paper_root": "../../../..",
+    "decimal_digits": 60,
+    "prior_config": "calculations/option_b/analytics/analytic_config.json",
+    "prior_analytics": "calculations/option_b/analytics/analytic_results.json",
+    "guide_config": "calculations/option_b/optics/configs/width_32_uniform.json",
+    "attachment": "calculations/option_b/pass4/attachment/B_closed_loop_results.json",
+    "lattice_constants": "evidence/software/stage1_solver/tools/mouth_torsion_power.py",
+    "sharp_summary": "calculations/option_b/pass4/optics/results/summary_results.json",
+    "photon_energies_eV": [
+      "2.5",
+      "1e9",
+      "1e12"
+    ],
+    "thickness_factors": [
+      "1",
+      "10",
+      "100"
+    ],
+    "amplitude_path_m": "1e26",
+    "illustrative_internal_kinetic_fraction": "1e-6",
+    "tanh_convention": "F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width",
+    "scope": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+  },
+  "source_sha256": "e6d35fbb71bbd303d3b9135eb6114f494e352419baf0d29a5016bbf81eb8b710",
+  "config_sha256": "f9a2025a3560d7df0da6497c6b86700765535ce2a0f1edcc70218324fa1506e9",
+  "input_sha256": {
+    "calculations/option_b/analytics/analytic_config.json": "cdb1a50ebee74ebd7dab2e40d1a96b589a7c192c6acabfd427501e2e43dbd4bb",
+    "calculations/option_b/analytics/analytic_results.json": "68ca9249173ac95a36cdd625124b7c732e89ab09e14526ef6812dc0db28021e4",
+    "calculations/option_b/optics/configs/width_32_uniform.json": "2406a29a5b5b772ea2b27689b191b8f907df2375f355fcef3f356f17169bc605",
+    "calculations/option_b/pass4/attachment/B_closed_loop_results.json": "5aacc5fd7cf16798b7b90468dc1b564ae362b6b25de298ce7a637eb8519368a8",
+    "evidence/software/stage1_solver/tools/mouth_torsion_power.py": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1",
+    "calculations/option_b/pass4/optics/results/summary_results.json": "72b755956f1ba1978c4864b0ff493776c365599823fdf1c14e19fb0095c8f683"
+  },
+  "values": {
+    "base_H_over_lb": {
+      "full_precision_literal": "1.76776695296636881100211090526212259821208984422118509147085",
+      "units": "1",
+      "formula": "H/sqrt(I/rho)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "base_H_omega0_over_v0": {
+      "full_precision_literal": "2.58080102021305346933697934405801691732995644257861692220508",
+      "units": "1",
+      "formula": "H omega0/v0",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "base_ag_exact": {
+      "full_precision_literal": "1.48123273572878913727980700294746307673489464281406307735124",
+      "units": "1",
+      "formula": "closed-form a_g",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "base_H_upper_m": {
+      "full_precision_literal": "7.42721301856418783699614854260357611392989914732073427079803e-28",
+      "units": "m",
+      "formula": "(H omega0/v0)c/omega0_min",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "base_lb_upper_m": {
+      "full_precision_literal": "4.20146615259499544408685683685119628183802278512979284213587e-28",
+      "units": "m",
+      "formula": "H_phys/(2x)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "benchmark_E0_GeV": {
+      "full_precision_literal": "685669942698.61186046022724090756829672842629482424876216741",
+      "units": "GeV",
+      "formula": "prior full-precision LHAASO lower benchmark",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "amplitude_to_energy_path_width_factor": {
+      "full_precision_literal": "2.72538598181818181818181818181818181818181818181818181818182",
+      "units": "1",
+      "formula": "ell_amplitude_path/ell_Hubble_energy",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_H_over_lb": {
+      "full_precision_literal": "1.76776695296636881100211090526212259821208984422118509147085",
+      "units": "1",
+      "formula": "2x",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_ag": {
+      "full_precision_literal": "1.48123273572878913727980700294746307673489464281406307735124",
+      "units": "1",
+      "formula": "exact quadratic group coefficient",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_E0_min_GeV": {
+      "full_precision_literal": "685669942698.61186046022724090756829672842629482424876216741",
+      "units": "GeV",
+      "formula": "EQG sqrt(a_g/(3/2))",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_lb_upper_m": {
+      "full_precision_literal": "4.20146615259499544408685683685119628183802278512979284213587e-28",
+      "units": "m",
+      "formula": "c sqrt(1/eta+1/x)/omega0_min",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_H_upper_m": {
+      "full_precision_literal": "7.42721301856418783699614854260357611392989914732073427079804e-28",
+      "units": "m",
+      "formula": "2x ell_b",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_alphaH": {
+      "full_precision_literal": "0.265409196609864215997587536843288459186183035175788466890458",
+      "units": "1",
+      "formula": "eta/[2(eta+x)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_betaH": {
+      "full_precision_literal": "7.5355339059327376220042218105242451964241796884423701829417",
+      "units": "1",
+      "formula": "2/alpha_H",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_1_omega0_bound_ratio": {
+      "full_precision_literal": "1.0",
+      "units": "1",
+      "formula": "new lower bound / base exact coefficient bound",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_H_over_lb": {
+      "full_precision_literal": "17.6776695296636881100211090526212259821208984422118509147085",
+      "units": "1",
+      "formula": "2x",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_ag": {
+      "full_precision_literal": "0.61026232675642733681792483893495016021194513981955667517619",
+      "units": "1",
+      "formula": "exact quadratic group coefficient",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_E0_min_GeV": {
+      "full_precision_literal": "440110511704.151457098669553638283490041052172894645353381136",
+      "units": "GeV",
+      "formula": "EQG sqrt(a_g/(3/2))",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_lb_upper_m": {
+      "full_precision_literal": "4.73041294767386947395002175612057135329315960735166046300097e-28",
+      "units": "m",
+      "formula": "c sqrt(1/eta+1/x)/omega0_min",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_H_upper_m": {
+      "full_precision_literal": "8.36226768278209526580306127304448540549822617193393787268371e-27",
+      "units": "m",
+      "formula": "2x ell_b",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_alphaH": {
+      "full_precision_literal": "0.0508190260280832677796470309647365509955296545938795815711783",
+      "units": "1",
+      "formula": "eta/[2(eta+x)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_betaH": {
+      "full_precision_literal": "39.355339059327376220042218105242451964241796884423701829417",
+      "units": "1",
+      "formula": "2/alpha_H",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_10_omega0_bound_ratio": {
+      "full_precision_literal": "0.641869337267425272694687427841607438661044154462462576879145",
+      "units": "1",
+      "formula": "new lower bound / base exact coefficient bound",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_H_over_lb": {
+      "full_precision_literal": "176.776695296636881100211090526212259821208984422118509147085",
+      "units": "1",
+      "formula": "2x",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_ag": {
+      "full_precision_literal": "0.511282066487479255198081384513955177843196962706241694026129",
+      "units": "1",
+      "formula": "exact quadratic group coefficient",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_E0_min_GeV": {
+      "full_precision_literal": "402841070278.498187290473872389239645675291308013826390075554",
+      "units": "GeV",
+      "formula": "EQG sqrt(a_g/(3/2))",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_lb_upper_m": {
+      "full_precision_literal": "4.92601439056546995180733007989239120372234211142988868852312e-28",
+      "units": "m",
+      "formula": "c sqrt(1/eta+1/x)/omega0_min",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_H_upper_m": {
+      "full_precision_literal": "8.70804544947840504274407195127190205081978601379899115043582e-26",
+      "units": "m",
+      "formula": "2x ell_b",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_alphaH": {
+      "full_precision_literal": "0.00559357022648136981054250433739397874355786290796001117413701",
+      "units": "1",
+      "formula": "eta/[2(eta+x)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_betaH": {
+      "full_precision_literal": "357.55339059327376220042218105242451964241796884423701829417",
+      "units": "1",
+      "formula": "2/alpha_H",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "trade_100_omega0_bound_ratio": {
+      "full_precision_literal": "0.587514553566435251402586210868769640502541001777098752215148",
+      "units": "1",
+      "formula": "new lower bound / base exact coefficient bound",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "large_H_maximum_frequency_relaxation": {
+      "full_precision_literal": "0.419003720400870531816174535385761376687147366216645883463952",
+      "units": "1",
+      "formula": "1-sqrt((eta/2)/a_g(base))",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "wall_linear_0_r": {
+      "full_precision_literal": "3.6460691133122660251925506501893838978928294646993443297129e-21",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_0_width_bound_m": {
+      "full_precision_literal": "1.09775059084258926229632935172943860261423775900063263492781e-20",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_0_amplitude_path_width_m": {
+      "full_precision_literal": "2.99179407181501932752930273393195408761643239606555710163658e-20",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_0_slope_dimensionless": {
+      "full_precision_literal": "1.0",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_0_alpha_per_width": {
+      "full_precision_literal": "0.000000334247603944657239948365664260150017169967233064966377585906",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_0_r": {
+      "full_precision_literal": "3.6460691133122660251925506501893838978928294646993443297129e-21",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_0_width_bound_m": {
+      "full_precision_literal": "3.98160460328673178111982333699374410025107142309580796230471e-47",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_0_amplitude_path_width_m": {
+      "full_precision_literal": "1.08514093709404018131693620974828806767024283551222748955936e-46",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_0_slope_dimensionless": {
+      "full_precision_literal": "3.6270575816594295878111039807325794422638864251516334480617e-27",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_0_alpha_per_width": {
+      "full_precision_literal": "92153928196456777746.0387934347046356088625894509578823754776",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_0_r": {
+      "full_precision_literal": "3.6460691133122660251925506501893838978928294646993443297129e-21",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_0_width_bound_m": {
+      "full_precision_literal": "2.91865974731136379288750714990196121630703087568968925871747e-61",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_0_amplitude_path_width_m": {
+      "full_precision_literal": "7.95447436101938766183589714510621283688504062640822171024643e-61",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_0_slope_dimensionless": {
+      "full_precision_literal": "2.65876399580993875761703753543534302770833808641198499084747e-41",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_0_alpha_per_width": {
+      "full_precision_literal": "12571540929221717459465969253092140.6567358890137969988145169",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_1_r": {
+      "full_precision_literal": "0.00000000000145842764532490641007702026007575355915713178587973773188516",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_1_width_bound_m": {
+      "full_precision_literal": "1.7152352981915457223380146120772478165847464984384884920747e-46",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_1_amplitude_path_width_m": {
+      "full_precision_literal": "4.67467823721096769926453552176867826190067561885243297130715e-46",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_1_slope_dimensionless": {
+      "full_precision_literal": "1.0",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_1_alpha_per_width": {
+      "full_precision_literal": "21391846652458063356.695402512649601098877902916157848165498",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_1_r": {
+      "full_precision_literal": "0.00000000000145842764532490641007702026007575355915713178587973773188516",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_1_width_bound_m": {
+      "full_precision_literal": "1.83354458576003112400238587216119145861769080532777012981338e-61",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_1_amplitude_path_width_m": {
+      "full_precision_literal": "4.99711671106901389837434598617888508716002553466556093523393e-61",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_1_slope_dimensionless": {
+      "full_precision_literal": "0.00000000000000106897554387623932357351683797911120068615146571668615460414",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_1_alpha_per_width": {
+      "full_precision_literal": "20011539810245373639667538039904662.2218388050691781885973332",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_1_r": {
+      "full_precision_literal": "0.00000000000145842764532490641007702026007575355915713178587973773188516",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_1_width_bound_m": {
+      "full_precision_literal": "7.29664936827840948221875235469999869839216114923978507492021e-70",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_1_amplitude_path_width_m": {
+      "full_precision_literal": "1.98861859025484691545897005646254587489798785351154545363822e-69",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_1_slope_dimensionless": {
+      "full_precision_literal": "4.25402239329590201218725100834328751283638696832486839740918e-24",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_1_alpha_per_width": {
+      "full_precision_literal": "5028616371688686983786398397160182491725967.10372201726783271",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_2_r": {
+      "full_precision_literal": "0.00000000145842764532490641007702026007575355915713178587973773188516",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_2_width_bound_m": {
+      "full_precision_literal": "1.7152352981915457223380146120772478165847464984384884920747e-55",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_2_amplitude_path_width_m": {
+      "full_precision_literal": "4.67467823721096769926453552176867826190067561885243297130715e-55",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_2_slope_dimensionless": {
+      "full_precision_literal": "1.0",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_linear_2_alpha_per_width": {
+      "full_precision_literal": "21391846652458063356695402512.649601098877902916157848165498",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_2_r": {
+      "full_precision_literal": "0.00000000145842764532490641007702026007575355915713178587973773188516",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_2_width_bound_m": {
+      "full_precision_literal": "1.83354350220717530706498428469529785024299875368870777023884e-66",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_2_amplitude_path_width_m": {
+      "full_precision_literal": "4.99711375796925009583560367672886475969513176053885699348728e-66",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_2_slope_dimensionless": {
+      "full_precision_literal": "0.0000000000106897491215366635683315709561420741289688483175096909292776",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_quintic_2_alpha_per_width": {
+      "full_precision_literal": "2001155163628663450070625397184239930796.72206670437832843411",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_2_r": {
+      "full_precision_literal": "0.00000000145842764532490641007702026007575355915713178587973773188516",
+      "units": "1",
+      "formula": "E/(hbar omega0)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_2_width_bound_m": {
+      "full_precision_literal": "7.29664936827840946669871297041252752772734659935565487239964e-73",
+      "units": "m",
+      "formula": "Hcos/[2 c (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_2_amplitude_path_width_m": {
+      "full_precision_literal": "1.98861859025484691122916027894222991048185853712615726399669e-72",
+      "units": "m",
+      "formula": "1/[D (alpha_abs/ell)]",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_2_slope_dimensionless": {
+      "full_precision_literal": "0.00000000000000000425402239329590200313890679536505183381125529955725621803845",
+      "units": "1",
+      "formula": "dF/ds at F=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "wall_tanh_2_alpha_per_width": {
+      "full_precision_literal": "5028616371688686994482311027465887963792338685.69995631260264",
+      "units": "m^-2",
+      "formula": "pi k^3 [1-v0^2/cbare^2]^2 h/(2 Fprime)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_32_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_32_uniform.json#/H0",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV",
+        "calculations/option_b/pass5/analytics/analytic_config.json#/photon_energies_eV"
+      ],
+      "kind": "conditional analytic conversion",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark. F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width Local mixture at exponentially small brane fraction may fail microscopically; not a universal bound on all interface laws."
+    },
+    "closed_loop_transverse_energy_speed_scale": {
+      "full_precision_literal": "0.00000867258154604134466076764927653907170322588551626044575324107",
+      "units": "lattice angular velocity",
+      "formula": "sqrt(2 <E_trans>/I_edge)",
+      "selectors": [
+        "calculations/option_b/pass4/attachment/B_closed_loop_results.json#/rows/107/post_E_transverse",
+        "calculations/option_b/pass4/attachment/B_closed_loop_results.json#/rows/108",
+        "evidence/software/stage1_solver/tools/mouth_torsion_power.py:EDGE_INERTIA"
+      ],
+      "kind": "saved-data normalization",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Trapezoidal means over the same 53 post-drive samples, actual window [22.879027214114156,45.43806803362532]. Energy-defined velocity scale, not a measured total edge norm; fixed lattice spacing is one."
+    },
+    "closed_loop_raw_divergence_normalized": {
+      "full_precision_literal": "0.0241007000283860420830067227367246326038722031088437763451043",
+      "units": "1",
+      "formula": "a_lat <norm(div edge_velocity)>/sqrt(2 <E_trans>/I_edge), a_lat=1",
+      "selectors": [
+        "calculations/option_b/pass4/attachment/B_closed_loop_results.json#/rows/107/post_E_transverse",
+        "calculations/option_b/pass4/attachment/B_closed_loop_results.json#/rows/108",
+        "evidence/software/stage1_solver/tools/mouth_torsion_power.py:EDGE_INERTIA"
+      ],
+      "kind": "saved-data normalization",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Trapezoidal means over the same 53 post-drive samples, actual window [22.879027214114156,45.43806803362532]. Energy-defined velocity scale, not a measured total edge norm; fixed lattice spacing is one."
+    },
+    "closed_loop_null_divergence_normalized": {
+      "full_precision_literal": "0.00000000000000379659042125194463486681312601904967877926066043111001759997",
+      "units": "1",
+      "formula": "a_lat <norm(div bare-null velocity)>/sqrt(2 <E_trans>/I_edge), a_lat=1",
+      "selectors": [
+        "calculations/option_b/pass4/attachment/B_closed_loop_results.json#/rows/107/post_E_transverse",
+        "calculations/option_b/pass4/attachment/B_closed_loop_results.json#/rows/108",
+        "evidence/software/stage1_solver/tools/mouth_torsion_power.py:EDGE_INERTIA"
+      ],
+      "kind": "saved-data normalization",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Trapezoidal means over the same 53 post-drive samples, actual window [22.879027214114156,45.43806803362532]. Energy-defined velocity scale, not a measured total edge norm; fixed lattice spacing is one."
+    },
+    "thin_flux_mean_delay_relative_residual": {
+      "full_precision_literal": "-0.00115869949921123447907523708022086350233941884061362322122639",
+      "units": "1",
+      "formula": "Richardson/reference-1",
+      "selectors": [
+        "calculations/option_b/pass4/optics/results/summary_results.json#/three_mesh/thin"
+      ],
+      "kind": "saved-data ratio",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Finest actual-packet midpoint reference for flux mean; carrier ray for half-input. Similar fractional signed deficits suggest, but do not prove, a multiplicative response error. A half-amplitude taper is an unperformed discriminator."
+    },
+    "thin_half_input_delay_relative_residual": {
+      "full_precision_literal": "-0.00200595575525469415299415373481398094644654645310788890511829",
+      "units": "1",
+      "formula": "Richardson/reference-1",
+      "selectors": [
+        "calculations/option_b/pass4/optics/results/summary_results.json#/three_mesh/thin"
+      ],
+      "kind": "saved-data ratio",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Finest actual-packet midpoint reference for flux mean; carrier ray for half-input. Similar fractional signed deficits suggest, but do not prove, a multiplicative response error. A half-amplitude taper is an unperformed discriminator."
+    },
+    "thick_flux_mean_delay_relative_residual": {
+      "full_precision_literal": "-0.00110814698547389134496632632080486295191221203382812348961546",
+      "units": "1",
+      "formula": "Richardson/reference-1",
+      "selectors": [
+        "calculations/option_b/pass4/optics/results/summary_results.json#/three_mesh/thick"
+      ],
+      "kind": "saved-data ratio",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Finest actual-packet midpoint reference for flux mean; carrier ray for half-input. Similar fractional signed deficits suggest, but do not prove, a multiplicative response error. A half-amplitude taper is an unperformed discriminator."
+    },
+    "thick_half_input_delay_relative_residual": {
+      "full_precision_literal": "-0.00194656685533369735447592997320706604876450228051220302906684",
+      "units": "1",
+      "formula": "Richardson/reference-1",
+      "selectors": [
+        "calculations/option_b/pass4/optics/results/summary_results.json#/three_mesh/thick"
+      ],
+      "kind": "saved-data ratio",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Finest actual-packet midpoint reference for flux mean; carrier ray for half-input. Similar fractional signed deficits suggest, but do not prove, a multiplicative response error. A half-amplitude taper is an unperformed discriminator."
+    },
+    "kinetic_G1_anomaly": {
+      "full_precision_literal": "-0.000002",
+      "units": "1",
+      "formula": "-2 DeltaK/(M c^2)",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_config.json#/illustrative_internal_kinetic_fraction"
+      ],
+      "kind": "illustrative conditional target",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    },
+    "kinetic_G1_uncertainty_ratio": {
+      "full_precision_literal": "728357040.729229752673626945076908273951742299599480844320502",
+      "units": "1",
+      "formula": "2 illustrative kinetic fraction / MICROSCOPE quadrature sigma",
+      "selectors": [
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/analytics/analytic_config.json#/observational_inputs",
+        "calculations/option_b/analytics/analytic_results.json#/values/LHAASO_reference_energy_lower_GeV"
+      ],
+      "kind": "illustrative conditional target",
+      "preparation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark.",
+      "statistic_window": "declared analytic evaluation or specified saved post-drive window",
+      "limitation": "Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+    }
+  },
+  "width_rows": [
+    {
+      "profile": "linear",
+      "energy_eV": "2.5",
+      "r": "wall_linear_0_r",
+      "width_bound_m": "wall_linear_0_width_bound_m",
+      "amplitude_path_width_m": "wall_linear_0_amplitude_path_width_m",
+      "slope_dimensionless": "wall_linear_0_slope_dimensionless",
+      "alpha_per_width": "wall_linear_0_alpha_per_width"
+    },
+    {
+      "profile": "quintic",
+      "energy_eV": "2.5",
+      "r": "wall_quintic_0_r",
+      "width_bound_m": "wall_quintic_0_width_bound_m",
+      "amplitude_path_width_m": "wall_quintic_0_amplitude_path_width_m",
+      "slope_dimensionless": "wall_quintic_0_slope_dimensionless",
+      "alpha_per_width": "wall_quintic_0_alpha_per_width"
+    },
+    {
+      "profile": "tanh",
+      "energy_eV": "2.5",
+      "r": "wall_tanh_0_r",
+      "width_bound_m": "wall_tanh_0_width_bound_m",
+      "amplitude_path_width_m": "wall_tanh_0_amplitude_path_width_m",
+      "slope_dimensionless": "wall_tanh_0_slope_dimensionless",
+      "alpha_per_width": "wall_tanh_0_alpha_per_width"
+    },
+    {
+      "profile": "linear",
+      "energy_eV": "1e9",
+      "r": "wall_linear_1_r",
+      "width_bound_m": "wall_linear_1_width_bound_m",
+      "amplitude_path_width_m": "wall_linear_1_amplitude_path_width_m",
+      "slope_dimensionless": "wall_linear_1_slope_dimensionless",
+      "alpha_per_width": "wall_linear_1_alpha_per_width"
+    },
+    {
+      "profile": "quintic",
+      "energy_eV": "1e9",
+      "r": "wall_quintic_1_r",
+      "width_bound_m": "wall_quintic_1_width_bound_m",
+      "amplitude_path_width_m": "wall_quintic_1_amplitude_path_width_m",
+      "slope_dimensionless": "wall_quintic_1_slope_dimensionless",
+      "alpha_per_width": "wall_quintic_1_alpha_per_width"
+    },
+    {
+      "profile": "tanh",
+      "energy_eV": "1e9",
+      "r": "wall_tanh_1_r",
+      "width_bound_m": "wall_tanh_1_width_bound_m",
+      "amplitude_path_width_m": "wall_tanh_1_amplitude_path_width_m",
+      "slope_dimensionless": "wall_tanh_1_slope_dimensionless",
+      "alpha_per_width": "wall_tanh_1_alpha_per_width"
+    },
+    {
+      "profile": "linear",
+      "energy_eV": "1e12",
+      "r": "wall_linear_2_r",
+      "width_bound_m": "wall_linear_2_width_bound_m",
+      "amplitude_path_width_m": "wall_linear_2_amplitude_path_width_m",
+      "slope_dimensionless": "wall_linear_2_slope_dimensionless",
+      "alpha_per_width": "wall_linear_2_alpha_per_width"
+    },
+    {
+      "profile": "quintic",
+      "energy_eV": "1e12",
+      "r": "wall_quintic_2_r",
+      "width_bound_m": "wall_quintic_2_width_bound_m",
+      "amplitude_path_width_m": "wall_quintic_2_amplitude_path_width_m",
+      "slope_dimensionless": "wall_quintic_2_slope_dimensionless",
+      "alpha_per_width": "wall_quintic_2_alpha_per_width"
+    },
+    {
+      "profile": "tanh",
+      "energy_eV": "1e12",
+      "r": "wall_tanh_2_r",
+      "width_bound_m": "wall_tanh_2_width_bound_m",
+      "amplitude_path_width_m": "wall_tanh_2_amplitude_path_width_m",
+      "slope_dimensionless": "wall_tanh_2_slope_dimensionless",
+      "alpha_per_width": "wall_tanh_2_alpha_per_width"
+    }
+  ],
+  "tradeoff_rows": [
+    {
+      "H_over_lb": "trade_1_H_over_lb",
+      "ag": "trade_1_ag",
+      "E0_min_GeV": "trade_1_E0_min_GeV",
+      "lb_upper_m": "trade_1_lb_upper_m",
+      "H_upper_m": "trade_1_H_upper_m",
+      "alphaH": "trade_1_alphaH",
+      "betaH": "trade_1_betaH",
+      "omega0_bound_ratio": "trade_1_omega0_bound_ratio"
+    },
+    {
+      "H_over_lb": "trade_10_H_over_lb",
+      "ag": "trade_10_ag",
+      "E0_min_GeV": "trade_10_E0_min_GeV",
+      "lb_upper_m": "trade_10_lb_upper_m",
+      "H_upper_m": "trade_10_H_upper_m",
+      "alphaH": "trade_10_alphaH",
+      "betaH": "trade_10_betaH",
+      "omega0_bound_ratio": "trade_10_omega0_bound_ratio"
+    },
+    {
+      "H_over_lb": "trade_100_H_over_lb",
+      "ag": "trade_100_ag",
+      "E0_min_GeV": "trade_100_E0_min_GeV",
+      "lb_upper_m": "trade_100_lb_upper_m",
+      "H_upper_m": "trade_100_H_upper_m",
+      "alphaH": "trade_100_alphaH",
+      "betaH": "trade_100_betaH",
+      "omega0_bound_ratio": "trade_100_omega0_bound_ratio"
+    }
+  ],
+  "no_physics_replay": true
+}

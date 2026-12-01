@@ -1,0 +1,65 @@
+{
+  "schema": "paper2-option-b-analytic-input-v1",
+  "authorship": "Author-written post-baseline analytic reductions; not yet independently reviewed",
+  "precision_decimal_digits": 60,
+  "frozen_inputs": {
+    "guide": "evidence/software/stage1_solver/tools/charge_light_stage1_bulk_config.json",
+    "E1": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e1_config.json",
+    "E2": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e2_config.json"
+  },
+  "guide_identifications": {
+    "rho_U_s": "guide.rho",
+    "rho_U_b": "guide.rho",
+    "C_curl": "guide.C",
+    "I_b": "guide.I_ref",
+    "H_slab": "guide.H",
+    "limitation": "Same explicitly normalized test amplitudes on both faces; not a unique physical unit calibration"
+  },
+  "Love_control": {
+    "chi_B": "2.5",
+    "frequency_ratio": "0.0001",
+    "law": "M_chi = chi_B + C[1-C/(C-I_b omega^2)]",
+    "matching": "C p tan(p H/2) = M_chi beta; p^2=rho_s omega^2/C-k^2; beta^2=k^2-rho_b omega^2/M_chi",
+    "scope": "Single bound-mode root of a stipulated static-gradient extension; no PDE evolution or parameter sweep"
+  },
+  "observational_inputs": {
+    "MICROSCOPE_eta_central": "-1.5e-15",
+    "MICROSCOPE_sigma_stat": "2.3e-15",
+    "MICROSCOPE_sigma_syst": "1.5e-15",
+    "illustrative_PtTi_Coulomb_fraction_difference": "0.002",
+    "LHAASO_subluminal_EQG2_GeV": "6.9e11",
+    "LHAASO_confidence": "95 percent, 2024 arXiv v2, quadratic subluminal group-velocity convention 3/2",
+    "illustrative_H_cosm_per_second": "2.2e-18",
+    "GW170817_lower_fraction": "-3e-15",
+    "GW170817_upper_fraction": "7e-16",
+    "Cassini_gamma_minus_one": "2.1e-5",
+    "Cassini_gamma_uncertainty": "2.3e-5",
+    "Toma_xi_upper_example": "2e-15"
+  },
+  "CODATA2022": {
+    "e_C": "1.602176634e-19",
+    "h_J_s": "6.62607015e-34",
+    "c_m_per_s": "299792458",
+    "epsilon0_F_per_m": "8.8541878188e-12",
+    "G_m3_per_kg_s2": "6.67430e-11",
+    "electron_mass_kg": "9.1093837139e-31",
+    "proton_mass_kg": "1.67262192595e-27"
+  },
+  "primary_sources": {
+    "MICROSCOPE": "https://arxiv.org/html/2209.15487v1",
+    "GW170817": "https://arxiv.org/pdf/1710.05834",
+    "LHAASO2024": "https://arxiv.org/html/2402.06009v2",
+    "Cassini": "https://iris.uniroma1.it/handle/11573/17862",
+    "Toma2012": "https://arxiv.org/pdf/1208.5288",
+    "CODATA2022": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt"
+  },
+  "limitations": [
+    "All observational conversions are uncalibrated illustrative conditional targets, requiring physical-photon/gravity identifications and standard external constants",
+    "PtTi Coulomb fraction difference is an imposed illustrative nuclear-composition estimate, not a MICROSCOPE measurement",
+    "MICROSCOPE quadrature is an uncertainty scale, not a formal confidence upper bound",
+    "Gamma <= H_cosm is an imposed order-unity optical-depth condition, not a general observational opacity bound",
+    "Low-frequency damping requires r << 1 and gamma/(I_b omega) << 1; fixed nonzero damping eventually leaves this asymptotic regime",
+    "GW speed interval retains the paper's intrinsic electromagnetic delay assumption",
+    "Displayed high-precision arithmetic does not represent experimental precision of the external constants"
+  ]
+}

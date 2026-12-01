@@ -1,0 +1,358 @@
+{
+  "scope": "Author-written frozen-data reduction for major revision; no new physical evolution or independent review",
+  "config": {
+    "paper_root": "../..",
+    "summary": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+    "turnon": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+    "stage1": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+    "turnon_windows": [
+      5,
+      10
+    ]
+  },
+  "source_sha256": "30afaa34c691fa9765c547c5907a1f819ff19cee7a622c26f365b8323cf1d548",
+  "config_sha256": "1a0b741737c27e0f17a3ec8bf219b82b993dbd735930434c3cf429574b62b654",
+  "inputs_sha256": {
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json": "371a9f5a7eb2ef293bda37747717f7205240ec961014a6bc0a6d1fcf1c8bacc3",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json": "dcccb6c726d848b06638ee8a85743ee005b266e0321cf6ceea40674c909a17e6"
+  },
+  "rows": [
+    {
+      "test": "null_split",
+      "protocol": "M1_symmetric",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/0",
+      "post_E_longitudinal_zero": 2.797096262852654e-36,
+      "post_E_corner_zero": 5.161964601944213e-40,
+      "post_E_harmonic_zero": 3.198441930171867e-44,
+      "post_E_zero": 2.7976124912972678e-36,
+      "max_energy_work_error": 6.07255173166885e-13,
+      "max_continuity": 0.0
+    },
+    {
+      "test": "null_split",
+      "protocol": "M2_single_spring",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/1",
+      "post_E_longitudinal_zero": 2.7973910056611172e-36,
+      "post_E_corner_zero": 8.01329973905461e-40,
+      "post_E_harmonic_zero": 6.044806818078384e-44,
+      "post_E_zero": 2.7981923960830916e-36,
+      "max_energy_work_error": 6.073156434048548e-13,
+      "max_continuity": 0.0
+    },
+    {
+      "test": "null_split",
+      "protocol": "M3_gaussian",
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "selector": "/rows/2",
+      "post_E_longitudinal_zero": 8.737346171352096e-36,
+      "post_E_corner_zero": 4.271511995201522e-40,
+      "post_E_harmonic_zero": 5.548170814532603e-43,
+      "post_E_zero": 8.7377738773687e-36,
+      "max_energy_work_error": 6.6290190251744566e-15,
+      "max_continuity": 2.9778502051908996e-22
+    },
+    {
+      "test": "turnon_floor",
+      "tmax": 5,
+      "maximum_absolute_ratio": 6.655668911600144e-11,
+      "peak_t": 5.0,
+      "peak_body": 1,
+      "samples": [
+        {
+          "t": 0.0,
+          "body": 1,
+          "numerator": 0.0,
+          "denominator": -4.144668813853809e-07,
+          "absolute_ratio": 0.0,
+          "source_selector": "/rows/1"
+        },
+        {
+          "t": 0.0,
+          "body": 2,
+          "numerator": -0.0,
+          "denominator": 4.144668813853809e-07,
+          "absolute_ratio": 0.0,
+          "source_selector": "/rows/1"
+        },
+        {
+          "t": 1.0,
+          "body": 1,
+          "numerator": -3.1103028130607197e-22,
+          "denominator": -4.1100767961413327e-07,
+          "absolute_ratio": 7.567505346811933e-16,
+          "source_selector": "/rows/2"
+        },
+        {
+          "t": 1.0,
+          "body": 2,
+          "numerator": 3.637472781376096e-22,
+          "denominator": 4.1100767961413327e-07,
+          "absolute_ratio": 8.850133371695312e-16,
+          "source_selector": "/rows/2"
+        },
+        {
+          "t": 2.0,
+          "body": 1,
+          "numerator": -3.130896561055901e-21,
+          "denominator": -4.027556706608758e-07,
+          "absolute_ratio": 7.77368709897606e-15,
+          "source_selector": "/rows/3"
+        },
+        {
+          "t": 2.0,
+          "body": 2,
+          "numerator": 3.2665687453683236e-21,
+          "denominator": 4.0275567066087597e-07,
+          "absolute_ratio": 8.11054687326502e-15,
+          "source_selector": "/rows/3"
+        },
+        {
+          "t": 3.0,
+          "body": 1,
+          "numerator": -2.596941926934149e-20,
+          "denominator": -3.940454924383617e-07,
+          "absolute_ratio": 6.590462209995649e-14,
+          "source_selector": "/rows/4"
+        },
+        {
+          "t": 3.0,
+          "body": 2,
+          "numerator": 2.5886845599168705e-20,
+          "denominator": 3.940454924383619e-07,
+          "absolute_ratio": 6.56950684525798e-14,
+          "source_selector": "/rows/4"
+        },
+        {
+          "t": 4.0,
+          "body": 1,
+          "numerator": -8.217351963706734e-19,
+          "denominator": -3.8790872433109175e-07,
+          "absolute_ratio": 2.118372557326908e-12,
+          "source_selector": "/rows/5"
+        },
+        {
+          "t": 4.0,
+          "body": 2,
+          "numerator": 8.218580695994583e-19,
+          "denominator": 3.879087243310919e-07,
+          "absolute_ratio": 2.1186893154225048e-12,
+          "source_selector": "/rows/5"
+        },
+        {
+          "t": 5.0,
+          "body": 1,
+          "numerator": -2.5611713574155763e-17,
+          "denominator": -3.8481051137500527e-07,
+          "absolute_ratio": 6.655668911600144e-11,
+          "source_selector": "/rows/6"
+        },
+        {
+          "t": 5.0,
+          "body": 2,
+          "numerator": 2.561163200260365e-17,
+          "denominator": 3.8481051137500495e-07,
+          "absolute_ratio": 6.655647713750897e-11,
+          "source_selector": "/rows/6"
+        }
+      ],
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "definition": "max over both bodies and integer-time samples, partner x magnetic force / instantaneous finite-box Darwin x force"
+    },
+    {
+      "test": "turnon_floor",
+      "tmax": 10,
+      "maximum_absolute_ratio": 7.309179387633102e-05,
+      "peak_t": 10.0,
+      "peak_body": 1,
+      "samples": [
+        {
+          "t": 0.0,
+          "body": 1,
+          "numerator": 0.0,
+          "denominator": -4.144668813853809e-07,
+          "absolute_ratio": 0.0,
+          "source_selector": "/rows/1"
+        },
+        {
+          "t": 0.0,
+          "body": 2,
+          "numerator": -0.0,
+          "denominator": 4.144668813853809e-07,
+          "absolute_ratio": 0.0,
+          "source_selector": "/rows/1"
+        },
+        {
+          "t": 1.0,
+          "body": 1,
+          "numerator": -3.1103028130607197e-22,
+          "denominator": -4.1100767961413327e-07,
+          "absolute_ratio": 7.567505346811933e-16,
+          "source_selector": "/rows/2"
+        },
+        {
+          "t": 1.0,
+          "body": 2,
+          "numerator": 3.637472781376096e-22,
+          "denominator": 4.1100767961413327e-07,
+          "absolute_ratio": 8.850133371695312e-16,
+          "source_selector": "/rows/2"
+        },
+        {
+          "t": 2.0,
+          "body": 1,
+          "numerator": -3.130896561055901e-21,
+          "denominator": -4.027556706608758e-07,
+          "absolute_ratio": 7.77368709897606e-15,
+          "source_selector": "/rows/3"
+        },
+        {
+          "t": 2.0,
+          "body": 2,
+          "numerator": 3.2665687453683236e-21,
+          "denominator": 4.0275567066087597e-07,
+          "absolute_ratio": 8.11054687326502e-15,
+          "source_selector": "/rows/3"
+        },
+        {
+          "t": 3.0,
+          "body": 1,
+          "numerator": -2.596941926934149e-20,
+          "denominator": -3.940454924383617e-07,
+          "absolute_ratio": 6.590462209995649e-14,
+          "source_selector": "/rows/4"
+        },
+        {
+          "t": 3.0,
+          "body": 2,
+          "numerator": 2.5886845599168705e-20,
+          "denominator": 3.940454924383619e-07,
+          "absolute_ratio": 6.56950684525798e-14,
+          "source_selector": "/rows/4"
+        },
+        {
+          "t": 4.0,
+          "body": 1,
+          "numerator": -8.217351963706734e-19,
+          "denominator": -3.8790872433109175e-07,
+          "absolute_ratio": 2.118372557326908e-12,
+          "source_selector": "/rows/5"
+        },
+        {
+          "t": 4.0,
+          "body": 2,
+          "numerator": 8.218580695994583e-19,
+          "denominator": 3.879087243310919e-07,
+          "absolute_ratio": 2.1186893154225048e-12,
+          "source_selector": "/rows/5"
+        },
+        {
+          "t": 5.0,
+          "body": 1,
+          "numerator": -2.5611713574155763e-17,
+          "denominator": -3.8481051137500527e-07,
+          "absolute_ratio": 6.655668911600144e-11,
+          "source_selector": "/rows/6"
+        },
+        {
+          "t": 5.0,
+          "body": 2,
+          "numerator": 2.561163200260365e-17,
+          "denominator": 3.8481051137500495e-07,
+          "absolute_ratio": 6.655647713750897e-11,
+          "source_selector": "/rows/6"
+        },
+        {
+          "t": 6.0,
+          "body": 1,
+          "numerator": -6.438412687977603e-16,
+          "denominator": -3.8373459852829277e-07,
+          "absolute_ratio": 1.6778296021965031e-09,
+          "source_selector": "/rows/7"
+        },
+        {
+          "t": 6.0,
+          "body": 2,
+          "numerator": 6.4384118735995935e-16,
+          "denominator": 3.837345985282927e-07,
+          "absolute_ratio": 1.677829389972218e-09,
+          "source_selector": "/rows/7"
+        },
+        {
+          "t": 7.0,
+          "body": 1,
+          "numerator": -1.2980459608441576e-14,
+          "denominator": -3.8357757454995354e-07,
+          "absolute_ratio": 3.384050703086951e-08,
+          "source_selector": "/rows/8"
+        },
+        {
+          "t": 7.0,
+          "body": 2,
+          "numerator": 1.2980460259625617e-14,
+          "denominator": 3.835775745499535e-07,
+          "absolute_ratio": 3.384050872852882e-08,
+          "source_selector": "/rows/8"
+        },
+        {
+          "t": 8.0,
+          "body": 1,
+          "numerator": -2.0964298883920903e-13,
+          "denominator": -3.8370958187128885e-07,
+          "absolute_ratio": 5.463584928393356e-07,
+          "source_selector": "/rows/9"
+        },
+        {
+          "t": 8.0,
+          "body": 2,
+          "numerator": 2.0964298883920903e-13,
+          "denominator": 3.8370958187128885e-07,
+          "absolute_ratio": 5.463584928393356e-07,
+          "source_selector": "/rows/9"
+        },
+        {
+          "t": 9.0,
+          "body": 1,
+          "numerator": -2.711265375061342e-12,
+          "denominator": -3.838963540226778e-07,
+          "absolute_ratio": 7.062493161633882e-06,
+          "source_selector": "/rows/10"
+        },
+        {
+          "t": 9.0,
+          "body": 2,
+          "numerator": 2.711265374979967e-12,
+          "denominator": 3.838963540226778e-07,
+          "absolute_ratio": 7.06249316142191e-06,
+          "source_selector": "/rows/10"
+        },
+        {
+          "t": 10.0,
+          "body": 1,
+          "numerator": -2.8073508868784778e-11,
+          "denominator": -3.8408564600677693e-07,
+          "absolute_ratio": 7.309179387633102e-05,
+          "source_selector": "/rows/11"
+        },
+        {
+          "t": 10.0,
+          "body": 2,
+          "numerator": 2.8073508868703417e-11,
+          "denominator": 3.840856460067767e-07,
+          "absolute_ratio": 7.309179387611922e-05,
+          "source_selector": "/rows/11"
+        }
+      ],
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "definition": "max over both bodies and integer-time samples, partner x magnetic force / instantaneous finite-box Darwin x force"
+    },
+    {
+      "test": "attachment_budget",
+      "maximum_energy_work_error": 3.2183958094345903e-13,
+      "source": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "selection": "maximum over all lattice_summaries; distinct from resolved projected null energy"
+    }
+  ]
+}

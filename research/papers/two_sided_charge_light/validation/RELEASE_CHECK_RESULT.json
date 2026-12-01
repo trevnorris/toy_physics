@@ -1,16 +1,28 @@
 {
-  "archive_sha256": "70958d255229a9abaf6f29ffcc01bad2dd265c5ad65659bc2ec332e7939c2f31",
-  "payload_files": 227,
+  "archive_sha256": "700702550fbd1d56023f4f7875a39df7eae5d66f4679cb902ecca1c0c6cfaaa0",
+  "payload_files": 306,
   "safe_members_and_hashes": true,
   "reproduced": {
-    "calculations/b1_results.json": true,
     "NUMBER_PROVENANCE.json": true,
-    "numbers.tex": true,
-    "figures/transport.pdf": true,
+    "calculations/b1_results.json": true,
+    "calculations/option_b/em/summary_results.json": true,
+    "calculations/option_b/frozen_diagnostics_results.json": true,
+    "calculations/option_b/optics/summary_results.json": true,
+    "figures/FIGURE_DATA.json": true,
+    "figures/FIGURE_MANIFEST.json": true,
+    "figures/bulk_response.pdf": true,
     "figures/causal_em.pdf": true,
-    "figures/retardation.pdf": true,
     "figures/guided_interface.pdf": true,
-    "figures/bulk_response.pdf": true
+    "figures/model_dependencies.pdf": true,
+    "figures/retardation.pdf": true,
+    "figures/transport.pdf": true,
+    "figures/width_sweep.pdf": true,
+    "numbers.tex": true,
+    "tables/maxwell_check.tex": true,
+    "tables/null_split.tex": true,
+    "tables/observational_targets.tex": true,
+    "tables/sharp_convergence.tex": true,
+    "tables/width_sweep.tex": true
   },
   "mechanical_validation": {
     "mechanical_integrity": "pass",
@@ -26,6 +38,39 @@
       "calculations/b1_config.json",
       "--output",
       "calculations/b1_results.json"
+    ],
+    [
+      "/usr/bin/python3",
+      "calculations/option_b/em/summarize_em.py",
+      "--input",
+      "calculations/option_b/em/summary_config.json",
+      "--output",
+      "calculations/option_b/em/summary_results.json"
+    ],
+    [
+      "/usr/bin/python3",
+      "calculations/option_b/optics/summarize_optics.py",
+      "--input",
+      "calculations/option_b/optics/summary_config.json",
+      "--output",
+      "calculations/option_b/optics/summary_results.json",
+      "--require-complete"
+    ],
+    [
+      "/usr/bin/python3",
+      "calculations/option_b/frozen_diagnostics.py",
+      "--input",
+      "calculations/option_b/frozen_diagnostics_config.json",
+      "--output",
+      "calculations/option_b/frozen_diagnostics_results.json"
+    ],
+    [
+      "/usr/bin/python3",
+      "render_tables.py",
+      "--input",
+      ".",
+      "--output",
+      "tables"
     ],
     [
       "/usr/bin/python3",
@@ -61,6 +106,8 @@
   "network_required": false,
   "git_required": false,
   "archived_physics_executed": false,
+  "post_baseline_physics_executed": false,
   "CAS_replayed": false,
-  "note": "CAS source/input hashes and paired residuals validated; licensed symbolic rerun is a separate explicit command. PDF timestamps may differ."
+  "Love_root_replayed": false,
+  "note": "Archived and post-baseline source/input hashes are checked; only whitelisted stored-output reductions, rendering, number export, typesetting and validation run. These checks are not independent scientific review. PDF timestamps may differ."
 }

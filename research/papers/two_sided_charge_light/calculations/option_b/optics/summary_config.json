@@ -1,0 +1,52 @@
+{
+  "runs": {
+    "sharp_coarse_uniform": "calculations/option_b/optics/results/sharp_coarse_uniform.json",
+    "sharp_primary_uniform": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+    "sharp_refined_uniform": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+    "sharp_coarse_thin": "calculations/option_b/optics/results/sharp_coarse_thin.json",
+    "sharp_primary_thin": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+    "sharp_refined_thin": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json",
+    "width_32_uniform": "calculations/option_b/optics/results/width_32_uniform.json",
+    "width_32_thin": "calculations/option_b/optics/results/width_32_thin.json",
+    "width_16_uniform": "calculations/option_b/optics/results/width_16_uniform.json",
+    "width_16_thin": "calculations/option_b/optics/results/width_16_thin.json",
+    "width_8_uniform": "calculations/option_b/optics/results/width_8_uniform.json",
+    "width_8_thin": "calculations/option_b/optics/results/width_8_thin.json",
+    "width_4_uniform": "calculations/option_b/optics/results/width_4_uniform.json",
+    "width_4_thin": "calculations/option_b/optics/results/width_4_thin.json",
+    "width_0_uniform": "calculations/option_b/optics/results/width_0_uniform.json",
+    "width_0_thin": "calculations/option_b/optics/results/width_0_thin.json"
+  },
+  "sharp_uniform_sequence": [
+    "sharp_coarse_uniform",
+    "sharp_primary_uniform",
+    "sharp_refined_uniform"
+  ],
+  "sharp_thin_sequence": [
+    "sharp_coarse_thin",
+    "sharp_primary_thin",
+    "sharp_refined_thin"
+  ],
+  "width_pairs": {
+    "32": {
+      "uniform": "width_32_uniform",
+      "thin": "width_32_thin"
+    },
+    "16": {
+      "uniform": "width_16_uniform",
+      "thin": "width_16_thin"
+    },
+    "8": {
+      "uniform": "width_8_uniform",
+      "thin": "width_8_thin"
+    },
+    "4": {
+      "uniform": "width_4_uniform",
+      "thin": "width_4_thin"
+    },
+    "0": {
+      "uniform": "width_0_uniform",
+      "thin": "width_0_thin"
+    }
+  }
+}

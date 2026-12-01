@@ -3,17 +3,8 @@
   "runs": [
     {
       "engine": "sympy",
-      "command": [
-        "/usr/bin/python3",
-        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/verify_sympy.py",
-        "--input",
-        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/verification_config.json",
-        "--output",
-        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/sympy_results.json"
-      ],
-      "exit_code": 0,
-      "log": "_scratch/cas-pass2/sympy.log",
-      "log_sha256": "b80dc33cb59e645133b8fd266ea21db193c6607fc19815b8acb52d2ee0858130"
+      "reuse": "Completed unchanged source/config result",
+      "result_sha256": "1d3b955b573094d6d7812d5772de4d6942171c341d311bbeda2112d56672ef15"
     },
     {
       "engine": "wolfram",
@@ -29,14 +20,14 @@
       ],
       "exit_code": 0,
       "log": "_scratch/cas-pass2/wolfram.log",
-      "log_sha256": "30c2833fa58136a6f1cef154585be672c5a80c05dcd21ca3ff2965ae10ee2a7c"
+      "log_sha256": "b456dec44b39d18a6e8cfab26af01714e898f13e34349a27b48e72ac95643d45"
     }
   ],
-  "input_sha256": "9fc969cc1e9873d853b5b1ab72c32e518fca780a08695fcfd34d46e0a205bc43",
+  "input_sha256": "57f4e09906094e6042320a0a48f6ba1767273a5f7f8c68aeab59fafefc6bc62e",
   "sources": {
-    "calculations/verify_sympy.py": "cc2cbb61afe56c7e5dda0141aa74810059399fb86708d3d7afe410911184da5f",
-    "calculations/verify_wolfram.wl": "eba0069931ac3a79602f6f51c258a4334a4439121b690e3234c345892c474cdc",
-    "calculations/run_verification.py": "ea58a77c43a5b584995604fe34186110e4ab68f08e075e96b65ff70904bd03c6"
+    "calculations/verify_sympy.py": "3beb445447b65041de787a1ce9eab548fbbe7df2ccaa57c1a3bc192f84bc4982",
+    "calculations/verify_wolfram.wl": "0abae92116d1484b4bed58339c83df141e98c0f989b3b802aaa2c14f80cca084",
+    "calculations/run_verification.py": "ef72501b7349a8740fc7d165c58ac593478fcfd970fee9d70257f795948c1dc7"
   },
   "checks": [
     {
@@ -75,6 +66,55 @@
       "both_symbolic_identities_hold": true
     },
     {
+      "name": "Gaussian_initial_acceleration_ratio",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "Gaussian_open_self_energy",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "Laue_homogeneous_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "Love_low_frequency_traction",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "Love_slow_layer_condition",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "PPN_GR_factor_two",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "PPN_thickness_delay",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
       "name": "Poynting_energy_identity",
       "present_in_both": true,
       "sympy_residual": "0",
@@ -97,6 +137,13 @@
     },
     {
       "name": "Poynting_momentum_2",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "WEP_binding_composition_difference",
       "present_in_both": true,
       "sympy_residual": "0",
       "wolfram_residual": "0",
@@ -145,6 +192,13 @@
       "both_symbolic_identities_hold": true
     },
     {
+      "name": "bulk_fixed_damping_lowfreq_order",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
       "name": "bulk_low_frequency",
       "present_in_both": true,
       "sympy_residual": "0",
@@ -187,6 +241,13 @@
       "both_symbolic_identities_hold": true
     },
     {
+      "name": "charge_hierarchy_positive_gap",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
       "name": "closed_4D_CV",
       "present_in_both": true,
       "sympy_residual": "0",
@@ -223,6 +284,13 @@
     },
     {
       "name": "continuity",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "dispersion_QG_conversion",
       "present_in_both": true,
       "sympy_residual": "0",
       "wolfram_residual": "0",
@@ -292,7 +360,42 @@
       "both_symbolic_identities_hold": true
     },
     {
+      "name": "guide_Hellmann_Feynman",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
       "name": "guide_bulk_ODE",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_bulk_energy_fraction",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_dispersion_omega4_balance",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_energy_decay_rate",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_group_quadratic_coefficient",
       "present_in_both": true,
       "sympy_residual": "0",
       "wolfram_residual": "0",
@@ -306,7 +409,42 @@
       "both_symbolic_identities_hold": true
     },
     {
+      "name": "guide_loaded_speed_squared",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_loss_per_distance",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_loss_per_wavelength",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_lowfreq_matching",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
       "name": "guide_slab_ODE",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "guide_tail_length",
       "present_in_both": true,
       "sympy_residual": "0",
       "wolfram_residual": "0",
@@ -411,6 +549,20 @@
       "both_symbolic_identities_hold": true
     },
     {
+      "name": "normal_simple_zero_ODE",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "normal_simple_zero_flux",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
       "name": "null_forcing",
       "present_in_both": true,
       "sympy_residual": "0",
@@ -433,6 +585,13 @@
     },
     {
       "name": "plane_traction",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "pole_regular_field_control",
       "present_in_both": true,
       "sympy_residual": "0",
       "wolfram_residual": "0",
@@ -565,6 +724,13 @@
       "both_symbolic_identities_hold": true
     },
     {
+      "name": "tangential_zero_no_normal_degeneracy",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
       "name": "tension_bending_fourier",
       "present_in_both": true,
       "sympy_residual": "0",
@@ -664,6 +830,13 @@
     },
     {
       "name": "worldline_current_2",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "zero_flux_regular_solution",
       "present_in_both": true,
       "sympy_residual": "0",
       "wolfram_residual": "0",

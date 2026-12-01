@@ -1,6 +1,24 @@
 {
- "purpose":"Author-written paired symbolic verification of the manuscript's stipulated equations; not independent review or microscopic derivation",
- "domains":["positive inertias, permittivity, modulus, lengths and speeds","smooth commuting derivatives; decaying or periodic spatial boundary terms","endpoint worldline variations vanish; terminal physical D fixed","sub-light collinear point-charge LW law is a supplied classical premise","bulk mixture r != 1; tension and bending Green functions at r > 0 with explicit distributional flux normalization","equal speeds and prescribed sector stresses for virial closure; area term retained until explicitly set to zero","homogeneous bulk k along brane z; 15 coordinates of added block only"],
- "exclusions":["PDE/ODE replay","production states","parameter sweep","independent scientific review","microscopic contact or stress-law derivation"],
- "comparison":"Both engines emit computed expressions, comparison expressions and raw residuals. Identity status is algebraic verification within assumptions, never a physical-target acceptance test."
+  "purpose": "Author-written paired symbolic verification of the manuscript's stipulated equations; not independent review or microscopic derivation",
+  "domains": [
+    "positive inertias, permittivity, modulus, lengths and speeds",
+    "smooth commuting derivatives; decaying or periodic spatial boundary terms",
+    "endpoint worldline variations vanish; terminal physical D fixed",
+    "sub-light collinear point-charge LW law is a supplied classical premise",
+    "bulk mixture r != 1; tension and bending Green functions at r > 0 with explicit distributional flux normalization",
+    "equal speeds and prescribed sector stresses for virial closure; area term retained until explicitly set to zero",
+    "homogeneous bulk k along brane z; 15 coordinates of added block only",
+    "Low-frequency guide expansion takes omega/omega0 -> 0 with gamma/(Ib omega) << 1 before the attenuation expansion; the fixed-gamma low-frequency limit is checked separately",
+    "Simple normal modulus zero and nonzero local flux for logarithmic local solution; zero-flux and pole regular-field counterexamples delimit the statement",
+    "Love-type slow slab requires chi_B/rho_b > C/rho_s in the positive-modulus low-frequency limit",
+    "Illustrative physical targets require external calibration, E=hbar omega and PPN/constant assumptions, none derived by the classical PDE"
+  ],
+  "exclusions": [
+    "PDE/ODE replay",
+    "production states",
+    "parameter sweep",
+    "independent scientific review",
+    "microscopic contact or stress-law derivation"
+  ],
+  "comparison": "Both engines emit computed expressions, comparison expressions and raw residuals. Identity status is algebraic verification within assumptions, never a physical-target acceptance test. Numerical option-B controls are separate."
 }

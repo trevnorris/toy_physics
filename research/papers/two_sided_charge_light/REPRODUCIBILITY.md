@@ -1,107 +1,38 @@
-# Reproduce the manuscript, not the physics runs
+# Standalone reproduction of Paper 2
 
-This directory is self-contained for typesetting, saved-data figure rendering, literal-number export and mechanical validation. It does not need the mutable research checkout, Git, a production state, an archived runtime log or network access. The optional immutable-Git export tool is provenance infrastructure, not a prerequisite for use of this package.
+**Current Pass 5 status:** the current build/visual/standalone outcome is recorded in `validation/PASS5_AUDIT.md`; `release/paper2-pass5.check.json` identifies the exact checked archive. Historical receipts apply only to their own artifacts.
 
-## Inputs and evidence boundary
+**Historical major-revision reproduction:** the preceding candidate completed manuscript revision, mechanical validation, every-page visual inspection and fresh-copy reproduction. Its sixteen PDE controls and 116 paired symbolic checks were complete. Its artifact hashes and check outcomes are identified in `validation/MAJOR_REVISION_AUDIT.md`; the separate archive-check receipt identifies the tested release. These historical outcomes do not certify the final Pass 4 presentation. The historical Pass 2b archive remains separate.
 
-`SOURCE_MANIFEST.json` explicitly enumerates the 172 files exported from `3b9e18415017f3dcdee0f21771ab17ce8290fef8`. Each entry contains its original repository path, Git blob object ID, byte count, SHA-256 and selection reason. `evidence/` is the byte-preserving copy. `SOURCE_SELECTION.json` records the same fixed selection. The baseline includes Stage 1 at `a1dc79f9034951d37772fb29fc3e0ec47b7948ea`, completed Stage 2, sharp-interface closeout, dimensional audit and review-folded reports. The literal review disposition and old preparation wording are reconciled in `REVIEW_STATUS.md`.
+## Evidence and supplement
 
-The evidence contains actual producing Python/Wolfram code and its local source/configuration dependency closure, saved outputs, and foundational manifests with selected stdout and code hashes. Paper 1 files are read-only manuscript/package context; its trajectories and production states are intentionally absent. Reports can contain historical links outside this selected closure. Such links are not dependencies of the reproduction tools and do not authorize loading those files. Nothing in this package resumes R4 or evaluates radius three.
+`SOURCE_MANIFEST.json` enumerates the 172 byte-preserved files from `3b9e18415017f3dcdee0f21771ab17ce8290fef8`. Stage 1, Stage 2, sharp-interface closeout, dimensional audit and recorded review disposition are included. Neither working-tree HEAD nor Paper 3 results are inputs. `REVIEW_STATUS.md` preserves the exact scope of that review and the distinction between historical preparation wording and checkpoint status.
 
-## Environment
+`OPTION_B_MANIFEST.json` separately enumerates the author-written post-baseline supplement, **not yet independently reviewed**. Its **22 completed PDE controls comprise 4 electromagnetic, 15 optical and 3 attachment runs**. The optical count comprises ten width-control preparations, two coarse sharp references, two additional thickening meshes and one binary-assignment uniform preparation; unchanged frozen sharp outputs supply the other comparisons. Optical modal reconstructions, eigenproblems, analytic roots and symbolic checks are recorded separately from this PDE count. The supplement includes all producing source/configuration bytes and outputs. The preceding 42-record analytic supplement includes a scalar Love-mode matching root and closed-form arithmetic; the Pass 4 analytic layer adds its separate declared roots and quadratures. Neither analytic producer is part of the ordinary rebuild. The two symbolic engines completed **116 common identities in the unchanged layer and 40 in the separate Pass 4 layer**. Hashes establish identity, not scientific independence.
 
-The observed Python environment is Python 3.12.3, NumPy 1.26.4 and Matplotlib 3.6.3, as pinned in `requirements.txt`. The package uses standard-library JSON/Decimal for literal preservation and rounding. SciPy, SymPy and Wolfram are **not** required for the saved-data rendering/build/validation commands. The separately authorized paired symbolic verification uses SymPy 1.14.0 and a licensed Wolfram engine; its versions and results are recorded under `calculations/`. Archived physics calculations are never run.
+## Environment and containment
 
-Typesetting uses pdfTeX 1.40.25 (TeX Live), BibTeX, Latin Modern, microtype, amsmath/amssymb/bm, geometry, graphicx, booktabs/array/longtable, natbib, placeins, hyperref, fancyhdr and caption. Poppler supplies `pdfinfo`, `pdftotext`, `pdftoppm`; `rg` checks the final TeX log. Missing dependencies should be installed into an author-selected environment, rather than modifying shared research configuration.
+Presentation uses Python 3.12.3, NumPy 1.26.4 and Matplotlib 3.6.3. `requirements.txt` also lists SymPy 1.14.0 and mpmath 1.3.0 for the optional analytic/CAS sources; neither is needed to consume their supplied results. A licensed Wolfram Language 15.0.1 `math` executable is needed only for a fresh symbolic run. The new evolution engines additionally use SciPy; their own READMEs specify the numerical environment.
 
-Numerical formatting, saved-data reduction and figure workloads use the byte-identical `scripts/s11c_guarded_run.py`. This paper-local placement directs its run logs to this package's `_scratch/s11c/`; its real-user machine-wide admission registry and containment behavior remain unchanged. It requires Linux cgroups and a systemd user manager. Admission, memory cap and zero swap are mandatory. There is no wall-clock, CPU-time or inactivity deadline and no unguarded fallback. Do not change the registry to make a refused launch pass. Pure typesetting and read-only PDF inspection need no physics solver.
+Typesetting uses pdfTeX 1.40.25, BibTeX and the listed TeX packages. Poppler supplies `pdfinfo`, `pdftotext` and `pdftoppm`; `rg` checks the build log. Install missing dependencies in an author-selected environment without modifying shared research configuration.
 
-## Build from the supplied vector figures
+All numerical, CAS, figure and saved-output reduction commands run through the included byte-identical `scripts/s11c_guarded_run.py`, with shared admission, a memory cap, zero swap, and no wall/CPU/inactivity deadline. It requires Linux cgroups and a systemd user manager. No unguarded fallback is provided. Fresh log directories are mandatory. Runtime logs and checkpoints live under this paper's `_scratch/`, not in the release. The guard's machine-wide registry is not a package dependency and must not be edited to force admission.
 
-Run from the package directory:
+The author separately authorized three specific stale-reservation reconciliations, each conditional on the worker being terminal, its owner dead and no queued start. All are complete, after their workers terminated. Prior registry/run records and before/after comparisons are preserved locally. This runtime exception changes no numerical source, guard limit or evidence byte, and authorizes no other registry change.
 
-```sh
-bash build.sh
-```
+## Build the supplied manuscript
 
-The script runs pdfLaTeX, BibTeX and two resolving pdfLaTeX passes, writing logs under `build/` and the final `manuscript.pdf` here. It refuses unresolved references/citations and overfull boxes. It runs no Python or archived solver. PDF creation metadata can differ across builds; byte-identical PDF timestamps are not a scientific reproducibility requirement.
-
-## Regenerate only the saved-data artifacts
-
-Use fresh log directories for each invocation; the guard deliberately refuses to reuse one. All examples below keep outputs inside the package. No command has a time limit.
+From the package root:
 
 ```sh
-mkdir -p _scratch/s11c
-python3 scripts/s11c_guarded_run.py \
-  --pool paper2-figures --memory-gib 2 \
-  --log-directory _scratch/s11c/author-figures-01 -- \
-  python3 render_figures.py --input . --output figures
-
-python3 scripts/s11c_guarded_run.py \
-  --pool paper2-numbers --memory-gib 2 \
-  --log-directory _scratch/s11c/author-numbers-01 -- \
-  python3 prepare_numbers.py --input number_selection.json \
-  --output NUMBER_PROVENANCE.json --tex-output numbers.tex
-
-bash build.sh
-
-python3 scripts/s11c_guarded_run.py \
-  --pool paper2-validation --memory-gib 2 \
-  --log-directory _scratch/s11c/author-validation-01 -- \
-  python3 validate_package.py --input . --output validation
+python3 scripts/s11c_guarded_run.py --pool paper2-typeset --memory-gib 2 --log-directory _scratch/s11c/author-typeset-01 -- bash build.sh
 ```
 
-`render_figures.py` reads only named frozen JSON records. All ordinates are saved scalars; category spacing and reference lines are visual labels. It performs no fit, trajectory interpolation, root search or extrapolation. Figure 3 selects the separately recorded B1 uniform-field restoration as well as the original points; the analytic self-image estimate is excluded from that figure. Lines join existing observations. The missing graded thickening arrival remains null. The LW alternatives retain their raw points, and box/source-frozen-image points additionally show measured uniform-field restoration. The actual evolved uniform field is plotted separately. The refined optical gap and all failed controls are retained.
+This executes only TeX/BibTeX, resolves citations and cross-references, and rejects overfull boxes. It uses the supplied vector PDFs, tables and `numbers.tex`. All products stay in the package. PDF creation timestamps can differ; byte-identical timestamp metadata is not required for scientific reproduction.
 
-`figures/FIGURE_DATA.json` stores original numeric tokens as strings, JSON pointers, units, preparation and statistic. `FIGURE_MANIFEST.json` pins every source file, the renderer and each vector PDF. The PDF metadata omits creation timestamps, allowing the observed environment to reproduce identical vector files. Fonts/layout may change under different Matplotlib/font versions; that should be reported separately from data identity.
+## Rebuild from stored outputs
 
-`number_selection.json` is the declared numerical selection. `prepare_numbers.py` reads the JSON numeric tokens without first rounding through binary floating point, writes their exact literals and Decimal-formatted displays, and builds the TeX macros. `static_number_notes.json` separates report-only rounded N1 metric controls and interpretations, exact structural constants, inventory counts, imposed parameters and the explicitly excluded quantum claims. The main registry incorporates every figure selection and declared scalar, including full-precision B1 reductions, 12 indexed global extrema and their candidate sets. Transmission defects and percentage displays specify their exact Decimal transform; original literals are retained. Current inventory counts are in `validation/validation_results.json`. Raw rows are emitted to the durable guarded log before finite-value checks. Agreement with a desired physical result is never a validation assertion.
-
-`make_number_selection.py --input . --output number_selection.json` and `assemble_provenance.py --input . --output .` rebuild the author-maintained declaration/index from the same frozen structures. They do not run physics. They should be used only when intentionally revising the selection or claim map; ordinary reproduction uses the supplied declarations.
-
-## Standalone copy check
-
-The included standalone checker copies the required local files into a fresh directory under this package, then executes only the author B1 saved-data reducer, renderer, number serializer, build script and validator. It has no Git or external-checkout dependency. Launch the parent under the guard; all children inherit its containment:
-
-```sh
-python3 scripts/s11c_guarded_run.py \
-  --pool paper2-standalone --memory-gib 2 \
-  --log-directory _scratch/s11c/author-standalone-01 -- \
-  python3 standalone_check.py --input . --output build/author-standalone-01
-```
-
-The final `STANDALONE_RESULT.json` compares the B1 result, regenerated vector hashes and the number registry, and the copied validator checks the PDF. The copy is deliberately not a new evidence snapshot. No source is refreshed from Git or the working tree. The saved package validation and standalone result are summarized in `validation/`.
-
-## Mechanical checks and their limits
-
-Validation rejects inline `$...$` spans containing a newline, and verifies all original SHA-256 and Git blob hashes without needing Git; active producing-source hashes; embedded recovered Stage 1 A source identity; claim-selector resolution; numeric literals, metadata and rounding; figure inputs/outputs; the literal review quote; seven EM and five sharp configurations; the 101-record dimensional inventory including its three negative controls; citations; compilation diagnostics; and the paired author CAS input/source identities, coverage and residuals. It emits raw inventories before the final mechanical verdict. Numerical target agreement is not tested. A hash match, same-author check or accurate transcription is not independent scientific review.
-
-`validation/PROVENANCE_LINKS.json` separately records historical path-hash references. Older reports, pre-closeout manifests, embedded pre-CLI sources and `_scratch/` runtime logs need not have the same hash or location as their later checkpoint counterparts. Differences are reported rather than silently replaced. The active source pins for the load-bearing saved charge/light calculations are checked against the frozen code. The five historical differences are explicit: the two Stage 2 report hashes precede review wording, two follow-up source hashes precede CLI cleanup (their old sources are embedded in the historical manifest), and the moving-mirror manifest pins an earlier optical-matter report. These do not replace the designated baseline or the current load-bearing producing-source pins. The initial Stage 1 open-transfer calculation emitted completed samples before a NumPy API failure in its final reduction; the source and raw rows were embedded in `charge_light_stage1_checks.json`, and the saved recovery did not replay that physics.
-
-## Archival provenance tools are not standalone reproduction commands
-
-The copied `charge_light_stage1_checks.py`, validation/summary tools, Stage 2 manifest builders and foundational manifest builders may refer to historical `_scratch/` stdout, outcome receipts, installation paths and prior report versions. Those logs are not exported, and replaying those tools would not be a valid package check. Their saved outputs and recorded hashes are archival evidence. The package never launches them.
-
-Likewise, `snapshot_baseline.py --repository /path/to/original/repo --output . --inventory` or `--export` uses immutable Git objects only and refuses conflicting existing evidence. It is supplied to audit the export method, not to refresh the snapshot. Normal manuscript/figure reproduction does not invoke it. No mutable checkout file, future Paper 3 result or production state is an input.
-
-## Visual inspection
-
-The final PDF was rendered with Poppler and every page inspected for equations, glyphs, labels, captions, float order, bibliography, margins and overflow. `validation/VISUAL_INSPECTION.md` records the inspected PDF hash and observations. To inspect a later local build, render it into a paper-local directory, for example:
-
-```sh
-mkdir -p build/inspection
-pdftoppm -r 110 -png manuscript.pdf build/inspection/page
-```
-
-Inspect those images; a clean compilation log alone does not establish visual quality.
-
-`rebuild_saved_package.py --input . --output validation --standalone-output build/fresh-copy` combines the saved-data render, number export, typesetting, validation and standalone check. Run that parent under the same guard; all children inherit containment. The standalone output must be a fresh paper-local directory.
-
-## Pass 2 B1 and paired algebra checks
-
-[calculations/README.md](calculations/README.md) defines the B1 comparators, exact sample windows, the separate analytic self-image estimate, and coverage of Eqs. 1–24 by 90 paired symbolic identity checks. Its explicit commands use the shared guard, 2 GiB memory, zero swap and no deadlines. The symbolic runner serializes engines and launches only one Wolfram kernel. It uses `--tasks-max 64` for Wolfram's internal tasks while retaining the guard's one-CPU allocation. A fresh run requires a licensed Wolfram `math` executable; plotting and manuscript reproduction only validate the supplied CAS output and do not need that license.
-
-For a full saved-data regeneration after an intentional declaration edit:
+The complete presentation pipeline is explicit and has a separate executable whitelist. It never imports or runs an evolution solver, a CAS engine or the analytic Love root:
 
 ```sh
 python3 scripts/s11c_guarded_run.py --pool paper2-rebuild --memory-gib 2 \
@@ -110,24 +41,82 @@ python3 scripts/s11c_guarded_run.py --pool paper2-rebuild --memory-gib 2 \
   --standalone-output _scratch/author-standalone-01
 ```
 
-This parent rebuilds B1 results, the number/claim declarations, figures, numbers, typesetting and mechanical validation, then reproduces the saved-data package in a new local copy. It never runs the archived physics code or a new CAS job.
+The parent and its children share the guard containment. The standalone destination must be new. Steps are:
 
-## Clean standalone archive
+1. Reproduce the frozen-data B1 correction, the frozen null/causality diagnostics, the two earlier supplement summaries, the new three-mesh optics summary, and both modal-profile summaries. The EM summary uses cubic-Hermite interpolation and a bracketed retarded-time calculation on recorded trajectories; the optics summary computes three-point convergence estimates from existing scalar outputs. These reductions evolve no fields.
+2. Rebuild the separate supplement inventory and claim/number declarations, then generate tables and seven vector figures. The model-dependency diagram is explicitly schematic. The geometry schematic was removed at the author’s request; its physical definitions remain in the text. An inverse-volume display curve is analytic, labeled and fully registered; it is not fitted evidence.
+3. Export full literals and Decimal-rounded TeX macros, typeset the manuscript, and perform mechanical validation.
+4. Copy the explicit inventory into a fresh local directory and repeat the stored-output/presentation steps there, comparing deterministic outputs byte for byte.
 
-`pack_release.py` uses an explicit allowlist, fixed ZIP timestamps, per-file SHA-256/size records and a checksum inventory. It excludes all runtime logs, caches, build intermediates, third-party literature scans, preview images and concurrent research. No author, license or public-release status is assigned by creating the local archive.
+`number_selection.json` defines scalar selections. `NUMBER_PROVENANCE.json` retains source/configuration hashes, statistic/window, units, limitations and full original literals. Analytic arithmetic preserves 60-digit strings without passing through float64; this precision does not improve experimental precision. Null arrivals remain null, with reasons; no replacement delay is invented. Extrema identify every candidate and selected source. `figures/FIGURE_DATA.json` includes all plotted scalar selectors and separately identified analytic reference curves. Figure PDF timestamps are suppressed; font/library differences on another platform should be reported separately from data identity.
+
+Individual scripts have explicit input/output arguments. For example:
+
+```sh
+python3 scripts/s11c_guarded_run.py --pool paper2-render --memory-gib 2 \
+  --log-directory _scratch/s11c/author-render-01 -- \
+  python3 render_figures.py --input . --output figures
+python3 scripts/s11c_guarded_run.py --pool paper2-validation --memory-gib 2 \
+  --log-directory _scratch/s11c/author-validation-01 -- \
+  python3 validate_package.py --input . --output validation
+```
+
+## Numerical and symbolic source availability
+
+`calculations/option_b/` supplies the completed controls, exact configurations, results and saved-output reductions. Its EM execution record distinguishes all four complete numerical outputs from their final checkpoint-path annotation exception and nonzero process exits; no clean process exit is inferred from a `completed` data row. The producing source/configuration files remain pinned. All ten fixed-width uniform/thin preparations have null half-input arrivals in the common window; the reducer preserves these nulls and reports partial flux/localization diagnostics. Optional future experiments require deliberate fresh outputs/logs; ordinary reproduction never replays completed runs.
+
+`calculations/verify_sympy.py`, `verify_wolfram.wl`, `verification_config.json`, both result JSONs and `verification_summary.json` provide the unchanged 116/116 paired algebra check. The corresponding files in `calculations/option_b/pass4/analytics/` supply the separate completed 40/40 layer. `calculations/README.md` and each analytic supplement's `FORMULAE.md` map coverage to stable mathematical topics. These are author-written verifications under stated assumptions, not independent review. The symbolic runners serialize Wolfram kernels; the completed runs used a 4 GiB cap. The complete serialized results suffice for package validation without a Wolfram license.
+
+Historical scripts in `evidence/` are provenance, not standalone build commands. Their original manifests can refer to historical logs, prior report versions and runtime paths absent from the package. `validation/PROVENANCE_LINKS.json` reports such references without substituting current files. The optional `snapshot_baseline.py` documents immutable-object export; reproduction never invokes Git or refreshes the snapshot. New archival `build_execution_status.py` also requires original guard receipts; its supplied status JSON, rather than regeneration of runtime history, is the portable input.
+
+## Clean archive
 
 ```sh
 python3 scripts/s11c_guarded_run.py --pool paper2-pack --memory-gib 2 \
   --log-directory _scratch/s11c/author-pack-01 -- \
-  python3 pack_release.py --input . --output release/paper2-pass2.zip
+  python3 pack_release.py --input . --output release/paper2-pass6.zip
 python3 scripts/s11c_guarded_run.py --pool paper2-release-check --memory-gib 2 \
   --log-directory _scratch/s11c/author-release-check-01 -- \
-  python3 check_release.py --input release/paper2-pass2.zip \
+  python3 check_release.py --input release/paper2-pass6.zip \
   --output _scratch/author-release-check-01
 ```
 
-The checker rejects unsafe/duplicate members, verifies every payload byte, extracts a fresh package, and rebuilds B1, figures, numbers and PDF from its own files without network or Git. It checks all original evidence hashes and author CAS result/source/configuration consistency. Its `RELEASE_CHECK_RESULT.json` records the archive checksum and exact output comparisons; copy that result to `validation/` for the inspection record. A CAS result is not rerun as part of archive checking, and no historical guard log is required. The author checkout keeps the post-pack receipt in `validation/RELEASE_CHECK_RESULT.json`. That receipt is excluded from the archive to avoid a self-referential archive checksum; it is not a reproduction dependency. Running the checker produces a new receipt for the downloaded archive.
+The packer uses an explicit allowlist, fixed ZIP timestamps and per-file hashes. It excludes runtime files, preview images, third-party literature scans and unrelated research. The checker rejects unsafe/duplicate members, verifies payload hashes, and reproduces the presentation in a fresh extraction without network, Git, physics, CAS or historical logs. Its post-pack receipt is excluded from the archive to avoid a self-referential checksum. Creating this local archive assigns no authorship, license, DOI, venue or public status. The previous `paper2-pass2.zip` remains separate.
 
-`MPLCONFIGDIR` is set by the renderer to the package's `_scratch/mpl-cache`. Figure outputs contain only vector figures and provenance JSON. Optional literature and visual-inspection files remain outside the release allowlist.
+## Mechanical and visual limits
 
-The stable archive filename now contains the Pass 2b candidate. Pass 2b reruns typesetting, mechanical validation, standalone saved-data reproduction and archive checking; it preserves the existing 90-pair CAS outputs without launching either CAS engine. The inline-math regression check rejected the saved pre-polish newline typo and accepted the corrected source, displayed-math and escaped-dollar controls. Visual QA and the final PDF hash are in `validation/VISUAL_INSPECTION.md`.
+Validation checks all frozen identities, supplement hash/dependency closure, numeric selection and formatting, figure inputs/outputs, symbolic result consistency, claim selectors, review scope, dimensional inventory (98 compatible plus 3 intentional negative controls), labels/citations and TeX diagnostics. It rejects inline math containing newlines, unreferenced figures/tables, project-history language and unresolved result placeholders. It emits diagnostics before its integrity verdict and asserts no desired physical trend, convergence order or target force.
+
+Render every final page locally, then inspect equations, glyphs, vector labels, captions, float order, margins and bibliography:
+
+```sh
+mkdir -p _scratch/pdf-inspection
+python3 scripts/s11c_guarded_run.py --pool paper2-preview --memory-gib 2 --log-directory _scratch/s11c/author-preview-01 -- pdftoppm -r 110 -png manuscript.pdf _scratch/pdf-inspection/page
+```
+
+`validation/VISUAL_INSPECTION.md` identifies the inspected PDF hash. Compilation and mechanical checks alone do not establish scientific validity or visual quality.
+
+## Pass 4 supplement boundary
+
+`calculations/option_b/pass4/` contains completed author-written post-baseline controls, **not yet independently reviewed**: three instrumented attachment evolutions, coarse/refined sharp thickening, the binary-assignment uniform evolution and modal reconstruction, uniform-guide eigenmode/critical-band reconstruction, packet-weighted continuum references, and a separate 40-check paired symbolic layer. Existing producing code and all frozen evidence remain unchanged. New producers have explicit inputs/outputs and are never invoked by ordinary manuscript reproduction.
+
+The ordinary rebuild may rerun only stored-result reducers (optics summary and modal-profile summary); it never reconstructs modes, solves eigenproblems or roots, evolves fields or launches a symbolic engine. The completed Pass 4 analytic JSON contains the conditional thin-layer coefficient, Gaussian ratio and chiral conversion. Its two roots and new quadratures are provenance computations, not build steps. The prior 116 and new 40 symbolic records remain distinct author-written verification layers.
+
+A zero-mixed-cell control cannot be obtained by translating the current staggered interval averages alone. The separately authorized binary material-assignment ablation is complete, including its two-dimensional evolution, modal reconstruction and stored-profile reduction. Both directional coefficient arrays contain no partial edges, while their discrete brane measures are 84 and 80 rather than the interval-average values 80 and 80. These are quadrature measures, not a newly inferred physical slab thickness. Its finite-window detector fraction is `0.6311615153991442`; nearly all energy is already in the right region. The result remains separate from unchanged-law alignment and from an irreversible absorption measurement. Full selectors and controls are in `calculations/option_b/pass4/optics/RESULTS.md`.
+
+The geometry schematic has been removed from the manuscript, renderer and active release inventory at the author's request. Textual definitions and the model-dependency diagram remain. The final presentation checks are recorded in `validation/PASS4_AUDIT.md`; the post-pack archive receipt identifies its own tested checksum.
+
+## Pass 5 standalone layers
+
+`calculations/option_b/pass5/` contains every new source, input and completed result. The new 27/27 paired symbolic layer is separate from the preserved 116/116 and 40/40 layers. The primary twelve fixed-k cases are split among probe/wide/thin output files without duplicating the completed finest probe; the first stiffness-eigensolve result is a preserved conditioning control. Three cusp eigenprofiles and high-precision conversions are also inventoried. None is executed by the ordinary rebuild: the independent reduction whitelist is unchanged. The declared source/configuration hashes and output checksums, all figure inputs and exact number selectors are validated mechanically. This does not count as independent review.
+
+New computations used the shared admission mechanism with 6 GiB for fixed-k spectra/midpoint, 2 GiB for cusp and analytic reductions, and 4 GiB for the serialized paired CAS layer; swap was zero and no time deadline was set. No completed Pass 3/4 calculation was replayed. Runtime receipts are paper-local `_scratch/` records, excluded from portable scientific inventory.
+
+
+## Pass 6 standalone supplement
+
+All new scripts, configurations and completed outputs are under calculations/option_b/pass6/, explicitly inventoried separately from the unchanged 172-file baseline. The preserved 116/40/27 paired CAS layers are joined by 31 new author-written SymPy/Wolfram identities. Both engine sources and results are bundled; a Wolfram license is unnecessary for ordinary reproduction. See calculations/option_b/pass6/README.md for deliberate fresh-run commands and methodological limits.
+
+The twelve pole cases and three instrumented rest-offset protocols ran with 8 GiB caps; the paired CAS layer used 4 GiB, and scalar reductions 2 GiB, with zero swap and no deadlines. A diagnostic of the preserved closed-loop final velocity uses its supplied exact JSON export; the historical NPZ exporter is archival only. No prior completed physics or CAS layer is part of the rebuild whitelist.
+
+The Pass 6 referee response and audit identify the final PDF/archive checks. Round 4's “Accept with Minor Revisions” is an author-reported verdict on Pass 5. New Pass 6 work awaits inspection. Author/companion-DOI placeholders and the decision against a geometry sketch remain intentional.

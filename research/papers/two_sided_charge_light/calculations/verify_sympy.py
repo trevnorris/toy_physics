@@ -47,6 +47,46 @@ def main():
  J3=s.Matrix([[0,-s.I,0],[s.I,0,0],[0,0,0]]);Jremaining=s.diag(J3[:2,:2],s.zeros(1));Jinternal=s.kronecker_product(Jremaining,s.eye(3))+s.kronecker_product(s.eye(3),J3);ck('internal_helicity_characteristic',Jinternal.charpoly(lamv).as_expr(),lamv**3*(lamv-1)**2*(lamv+1)**2*(lamv-2)*(lamv+2));ck('vector_helicity_characteristic',J3.charpoly(lamv).as_expr(),lamv*(lamv-1)*(lamv+1));ck('bulk_coordinate_count',3+4*3,15)
  pg,hg,bg,mb=s.symbols('pg hg bg mb');depth=s.cos(pg*z);tail=s.cos(pg*hg/2)*s.exp(-bg*(z-hg/2));ck('guide_slab_ODE',s.diff(depth,z,2)+pg**2*depth);ck('guide_bulk_ODE',s.diff(tail,z,2)-bg**2*tail);ck('guide_interface_continuity',depth.subs(z,hg/2)-tail.subs(z,hg/2));ck('guide_traction_condition',(-C*s.diff(depth,z)+mb*s.diff(tail,z)).subs(z,hg/2),s.cos(pg*hg/2)*(C*pg*s.tan(pg*hg/2)-mb*bg))
  qi=s.symbols('q1 q2');volume=s.symbols('volume',positive=True);xc=[s.Matrix([s.Function('X'+str(i)+str(j))(t) for j in range(3)]) for i in range(2)];xx0=[s.Matrix([s.Symbol('xinit_'+str(i)+'_'+str(j)) for j in range(3)]) for i in range(2)];torus=-sum((qi[i]*(xc[i]-xx0[i]) for i in range(2)),s.zeros(3,1))/(ep*volume);vec('uniform_field_current_identity',s.diff(torus,t),-sum((qi[i]*s.diff(xc[i],t) for i in range(2)),s.zeros(3,1))/(ep*volume))
+ # Major-revision closed-form and constraint identities; no target-answer assertions.
+ rs,hs,amp=s.symbols('rho_s H_s A_wave',positive=True);load=s.sqrt(rhob*Ib);den=rs*hs+2*load;v0=s.sqrt(C*hs/den);beta0=s.sqrt(rhob/Ib)
+ ck('guide_lowfreq_matching',C*(2*load/(C*hs))*hs/2,load)
+ ck('guide_loaded_speed_squared',v0**2,C/(rs+2*load/hs))
+ alpha=s.simplify(hs*s.diff(s.log(v0),hs));fb=load/den
+ ck('guide_Hellmann_Feynman',alpha,fb);ck('guide_tail_length',beta0*s.sqrt(Ib/rhob),1)
+ eb=load*omega**2*amp**2/2;etotal=den*omega**2*amp**2/2
+ ck('guide_bulk_energy_fraction',eb/etotal,fb)
+ powerloss=gamma*omega**2*beta0*amp**2/2
+ rate=s.simplify(powerloss/etotal)
+ ck('guide_energy_decay_rate',rate,fb*gamma/Ib)
+ w0=s.sqrt(C/Ib);gg,rrat=s.symbols('g_dim r_dim',positive=True)
+ ck('guide_loss_per_wavelength',(2*s.pi*rate/omega).subs({gamma:gg*Ib*w0,omega:rrat*w0}),2*s.pi*fb*gg/rrat)
+ ck('guide_loss_per_distance',rate/v0,fb*gamma/(Ib*v0))
+ ck('bulk_fixed_damping_lowfreq_order',s.limit(mod/omega,omega,0),-s.I*gamma)
+ aa2=2*load/(C*hs);kk2=rs/C+aa2
+ bb4=aa2*(Ib/C+Ib*((rs-rhob)/C+aa2)/(2*rhob))+aa2**2*hs**2/12
+ ck('guide_dispersion_omega4_balance',C*hs*bb4/2-C*hs**3*aa2**2/24,load*(Ib/C+Ib*(kk2-rhob/C)/(2*rhob)))
+ kseries=s.sqrt(kk2)*omega*(1+bb4*omega**2/(2*kk2))
+ ck('guide_group_quadratic_coefficient',s.limit((1/(s.diff(kseries,omega)*v0)-1)/omega**2,omega,0),-3*bb4/(2*kk2))
+ sig=s.symbols('sigma',positive=True);kr=s.symbols('kr',positive=True)
+ gaussianE=q**2/(2*ep)*4*s.pi/(2*s.pi)**3*s.integrate(s.exp(-sig**2*kr**2),(kr,0,s.oo))
+ ck('Gaussian_open_self_energy',gaussianE,q**2/(8*s.pi**s.Rational(3,2)*ep*sig))
+ support=s.symbols('M_support',positive=True);ck('Gaussian_initial_acceleration_ratio',(support+4*gaussianE/(3*c**2))/support,1+q**2/(6*s.pi**s.Rational(3,2)*ep*sig*c**2*support))
+ slope,flux,ycrit=s.symbols('slope flux ycrit',nonzero=True,real=True);yc=s.symbols('yc',positive=True);logU=flux*s.log(yc)/slope
+ ck('normal_simple_zero_flux',slope*yc*s.diff(logU,yc),flux)
+ ck('normal_simple_zero_ODE',s.diff(slope*yc*s.diff(logU,yc),yc))
+ ck('zero_flux_regular_solution',s.diff(slope*yc*s.diff(s.Symbol('constant_U'),yc),yc))
+ ck('tangential_zero_no_normal_degeneracy',s.diff(slope*yc*(x**2)/2,x,2),slope*yc)
+ ck('pole_regular_field_control',(slope/yc)*s.diff(flux*yc**2/(2*slope),yc),flux)
+ chi=s.symbols('chi_B',positive=True);beta_asym=omega**2*hs*(rs-C*rhob/chi)/(2*chi)
+ ck('Love_low_frequency_traction',chi*beta_asym,C*hs*(rs*omega**2/C-rhob*omega**2/chi)/2)
+ ck('Love_slow_layer_condition',rs-C*rhob/chi,rs*(1-(C/rs)/(chi/rhob)))
+ ncoef,An=s.symbols('n A_n',real=True);ck('Laue_homogeneous_power',An*R**ncoef-R*s.diff(An*R**ncoef,R)/3,(1-ncoef/3)*An*R**ncoef)
+ ph,ppn,al=s.symbols('Phi_abs gamma_PPN alpha_H',positive=True);dh=-(1+ppn)*ph/(al*c**2)
+ ck('PPN_thickness_delay',-al*dh,(1+ppn)*ph/c**2);ck('PPN_GR_factor_two',dh.subs(ppn,1),-2*ph/(al*c**2))
+ ag,eqg,eephys=s.symbols('a_group E_QG E_photon',positive=True);omegaenergy=s.sqrt(2*ag/3)*eqg
+ ck('dispersion_QG_conversion',ag*(eephys/omegaenergy)**2,s.Rational(3,2)*(eephys/eqg)**2)
+ mismatch,df=s.symbols('delta_EM Delta_f',real=True);ck('WEP_binding_composition_difference',(1+mismatch*(s.Symbol('f1')))-(1+mismatch*(s.Symbol('f2'))),mismatch*(s.Symbol('f1')-s.Symbol('f2')))
+ ratio=s.symbols('force_ratio',positive=True);ck('charge_hierarchy_positive_gap',le*(1+zet)-le*(1+zet)*ee0/(en0+ec0+ee0),le*(1+zet)*(en0+ec0)/(en0+ec0+ee0))
  result={'engine':'SymPy','version':s.__version__,'authorship':'Author-written verification; not independent review','config':cfg,'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'rows':rows,'all_algebraic_identities_hold':all(r['identity_holds'] for r in rows)};a.output.write_text(json.dumps(result,indent=2)+'\n')
  print(json.dumps({'identities':len(rows),'nonzero_residuals':[r['name'] for r in rows if not r['identity_holds']]}),flush=True)
 if __name__=='__main__':main()

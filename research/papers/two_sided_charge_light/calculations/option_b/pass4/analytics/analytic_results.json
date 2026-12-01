@@ -1,0 +1,592 @@
+{
+  "schema": "paper2-pass4-analytic-result-v1",
+  "authorship": "Author-written post-baseline analytic benchmark and frozen-data reduction; not independently reviewed",
+  "config": {
+    "schema": "paper2-pass4-analytic-input-v1",
+    "authorship": "Author-written post-baseline analytic benchmark and frozen-data reduction; not independently reviewed",
+    "paper_root": "../../../..",
+    "decimal_digits": 60,
+    "guide_config": "calculations/option_b/optics/configs/width_8_uniform.json",
+    "uniform_results": [
+      "calculations/option_b/optics/results/width_4_uniform.json",
+      "calculations/option_b/optics/results/width_8_uniform.json",
+      "calculations/option_b/optics/results/width_16_uniform.json",
+      "calculations/option_b/optics/results/width_32_uniform.json"
+    ],
+    "turnon_config": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+    "frozen_diagnostics": "calculations/option_b/frozen_diagnostics_results.json",
+    "prior_analytic_config": "calculations/option_b/analytics/analytic_config.json",
+    "gaussian_times": [
+      "5",
+      "10"
+    ],
+    "Toma_xi_bound": "2e-15",
+    "critical_layer": {
+      "reference": "even sharp continuum guide, unit face amplitude, nominal omega/omega0 from guide_config",
+      "profile": "F(s)=6s^5-15s^4+10s^3, s in [0,1], total width ell",
+      "causal_limit": "M=a y-i eta; eta tends to zero from above after driven response",
+      "fit": "none",
+      "branch_root_bracket": "k in [omega sqrt(rho/C),4 omega sqrt(rho/C)]",
+      "bisection_steps": 256,
+      "limitation": "Continuum limiting-absorption coefficient evaluated on an unperturbed sharp branch; not identified with finite-window conservative Cartesian detector attenuation"
+    },
+    "primary_sources": {
+      "Sakurai1991": "https://link.springer.com/article/10.1007/BF00149888",
+      "Ruderman2002": "https://eprints.whiterose.ac.uk/id/eprint/1657/1/rudermanm4.pdf",
+      "Toma2012": "https://arxiv.org/pdf/1208.5288"
+    }
+  },
+  "source_sha256": "37a3212199c08e360fdf1afca1d9e52edd2d5bacda86a41818cee7d1dceb7afa",
+  "config_sha256": "ebaa5caf607a1b37201e5d3a07ee5b691584fe2a2c1debd79011053888008976",
+  "input_sha256": {
+    "calculations/option_b/optics/configs/width_8_uniform.json": "051b07bcdc7263150a352d77cbe1d9fe8b129bea4e8a2d1461dc10b26a49871b",
+    "calculations/option_b/optics/results/width_4_uniform.json": "7f632535b3fce5984b93aa3e09d47cc26f3362ffc3aac775b1bbbd60376f3d7d",
+    "calculations/option_b/optics/results/width_8_uniform.json": "993870794ef060846d4f16f12e55781526ef0c9b2d9f0f74dca52a8dbd9d7e0d",
+    "calculations/option_b/optics/results/width_16_uniform.json": "685cdaf4f70afb5fa17e02fb6d9aa50e165665c178cb11df5fe1dc0190a401bb",
+    "calculations/option_b/optics/results/width_32_uniform.json": "e959de2d9eaa253fa8db5ff6870707d7dbe3c743c56ec68cc237d32f35bb75d0",
+    "calculations/option_b/frozen_diagnostics_results.json": "7c4971b9b524376d42a3fe28fff8efb261f2157bfc265f9559aba0f1f9c8631d",
+    "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json": "1f490b5482b86e511c9c9727d4d855424698c6ab2df227f01f5cf09dffe5335e",
+    "calculations/option_b/analytics/analytic_config.json": "cdb1a50ebee74ebd7dab2e40d1a96b589a7c192c6acabfd427501e2e43dbd4bb"
+  },
+  "mpmath_version": "1.3.0",
+  "values": {
+    "sharp_omega": {
+      "full_precision_literal": "0.000781250000000000000000000000000000000000000000000000000000000",
+      "units": "test_time^-1",
+      "kind": "analytic benchmark",
+      "formula": "r sqrt(C/I_b)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_k": {
+      "full_precision_literal": "0.00161499969763926269642483624560178237431723738851218711367604",
+      "units": "test_length^-1",
+      "kind": "analytic benchmark",
+      "formula": "C q tanh(qH/2)+M_b beta=0",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_q": {
+      "full_precision_literal": "0.00117793076977168311488100240171708182436300393473396366136987",
+      "units": "test_length^-1",
+      "kind": "analytic benchmark",
+      "formula": "sqrt(k^2-rho omega^2/C)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_beta": {
+      "full_precision_literal": "0.0221284606536102033924902524862192620826604605435328470469482",
+      "units": "test_length^-1",
+      "kind": "analytic benchmark",
+      "formula": "sqrt(k^2-rho omega^2/M_b)",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_normal_traction": {
+      "full_precision_literal": "0.000110919602273735355350828333264256952795290529040264897478437",
+      "units": "test_modulus/test_length",
+      "kind": "analytic benchmark",
+      "formula": "C q tanh(qH/2), unit face amplitude",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_guided_power": {
+      "full_precision_literal": "0.000100645388109523116352172058038881846663463439900010761403977",
+      "units": "test_power/remaining_transverse_measure",
+      "kind": "analytic benchmark",
+      "formula": "omega k (C A_s+M_b A_b)/2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_line_energy": {
+      "full_precision_literal": "0.000208571248501609444473918779109686874273221951831763541545554",
+      "units": "test_energy/test_length/remaining_transverse_measure",
+      "kind": "analytic benchmark",
+      "formula": "Full positive microscopic time-average energy",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_energy_velocity": {
+      "full_precision_literal": "0.482546797953057676953970516841646546514922611964537404595576",
+      "units": "test_length/test_time",
+      "kind": "analytic benchmark",
+      "formula": "P/E",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_dispersion_residual": {
+      "full_precision_literal": "-5.06025501275065114768731554460960912370078146353688362403733e-80",
+      "units": "test_modulus/test_length",
+      "kind": "analytic benchmark",
+      "formula": "C q tanh(qH/2)+M_b beta",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "sharp_virial_energy_residual": {
+      "full_precision_literal": "0.0",
+      "units": "test_energy/test_length/remaining_transverse_measure",
+      "kind": "analytic benchmark",
+      "formula": "E-omega^2 inertial_norm/2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "critical_profile_s": {
+      "full_precision_literal": "0.934868959134142568240516593388982922618433976403002495601282",
+      "units": "1",
+      "kind": "analytic benchmark",
+      "formula": "F(s*)=1-r^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "critical_profile_derivative": {
+      "full_precision_literal": "0.111224067183992711201575650356103363073793958954851435912036",
+      "units": "1",
+      "kind": "analytic benchmark",
+      "formula": "30s*^2(1-s*)^2",
+      "selectors": [
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Sharp lossless continuum even branch; unit face amplitude; no Cartesian grading or packet-mode identification"
+    },
+    "width_4_throughput_log": {
+      "full_precision_literal": "1.14473693524224774620539746902439479548620416864629720304736",
+      "units": "1",
+      "kind": "saved-data transform",
+      "formula": "-log(T_detector)/2",
+      "selectors": [
+        "calculations/option_b/optics/results/width_4_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_4_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_4_conditional_alpha_distance": {
+      "full_precision_literal": "0.585363260148157490428928347644929989314028254748669394235457",
+      "units": "1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D d/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_4_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_4_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_4_conditional_alpha": {
+      "full_precision_literal": "0.00000269077115673671763954480454027358055313051094918227077913355",
+      "units": "test_length^-1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_4_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_4_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_8_throughput_log": {
+      "full_precision_literal": "1.11643448246686550314561319636759878854334011874632903312034",
+      "units": "1",
+      "kind": "saved-data transform",
+      "formula": "-log(T_detector)/2",
+      "selectors": [
+        "calculations/option_b/optics/results/width_8_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_8_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_8_conditional_alpha_distance": {
+      "full_precision_literal": "1.17072652029631498085785669528985997862805650949733878847091",
+      "units": "1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D d/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_8_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_8_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_8_conditional_alpha": {
+      "full_precision_literal": "0.00000538154231347343527908960908054716110626102189836454155826709",
+      "units": "test_length^-1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_8_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_8_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_16_throughput_log": {
+      "full_precision_literal": "2.19470551468783295433250500784031143159565312618388024737288",
+      "units": "1",
+      "kind": "saved-data transform",
+      "formula": "-log(T_detector)/2",
+      "selectors": [
+        "calculations/option_b/optics/results/width_16_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_16_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_16_conditional_alpha_distance": {
+      "full_precision_literal": "2.34145304059262996171571339057971995725611301899467757694183",
+      "units": "1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D d/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_16_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_16_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_16_conditional_alpha": {
+      "full_precision_literal": "0.0000107630846269468705581792181610943222125220437967290831165342",
+      "units": "test_length^-1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_16_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_16_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_32_throughput_log": {
+      "full_precision_literal": "6.45885990938309485432201107226334124085164333287108830519736",
+      "units": "1",
+      "kind": "saved-data transform",
+      "formula": "-log(T_detector)/2",
+      "selectors": [
+        "calculations/option_b/optics/results/width_32_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_32_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_32_conditional_alpha_distance": {
+      "full_precision_literal": "4.68290608118525992343142678115943991451222603798935515388365",
+      "units": "1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D d/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_32_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_32_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "width_32_conditional_alpha": {
+      "full_precision_literal": "0.0000215261692538937411163584363221886444250440875934581662330684",
+      "units": "test_length^-1",
+      "kind": "conditional analytic benchmark",
+      "formula": "D/(2P)",
+      "selectors": [
+        "calculations/option_b/optics/results/width_32_uniform.json#/rows/115/transmitted_plane_fraction",
+        "calculations/option_b/optics/results/width_32_uniform.json#/rows/5",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/C",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/rho",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/I_b",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/H0",
+        "calculations/option_b/optics/configs/width_8_uniform.json#/omega_ratio"
+      ],
+      "limitation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    "Gaussian_tail_predicted_ratio": {
+      "full_precision_literal": "1076137.59604004306289975378045185898999059851477314909605139",
+      "units": "1",
+      "kind": "analytic envelope benchmark",
+      "formula": "exp[((d-ct1)^2-(d-ct2)^2)/(2(sigma1^2+sigma2^2))]",
+      "selectors": [
+        "calculations/option_b/frozen_diagnostics_results.json#/rows/3/maximum_absolute_ratio",
+        "calculations/option_b/frozen_diagnostics_results.json#/rows/4/maximum_absolute_ratio",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/positions",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/sigmas",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/c"
+      ],
+      "limitation": "Two-window envelope compatibility only: omitted retarded prefactors, motion, torus effects and comparator changes; no amplitude fit or exact force-envelope derivation"
+    },
+    "Gaussian_tail_measured_floor_ratio": {
+      "full_precision_literal": "1098188.54944751784261048090645691307989333400851022214479212",
+      "units": "1",
+      "kind": "saved-data transform",
+      "formula": "max_abs_ratio(t<=10)/max_abs_ratio(t<=5)",
+      "selectors": [
+        "calculations/option_b/frozen_diagnostics_results.json#/rows/3/maximum_absolute_ratio",
+        "calculations/option_b/frozen_diagnostics_results.json#/rows/4/maximum_absolute_ratio",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/positions",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/sigmas",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/c"
+      ],
+      "limitation": "Two-window envelope compatibility only: omitted retarded prefactors, motion, torus effects and comparator changes; no amplitude fit or exact force-envelope derivation"
+    },
+    "Gaussian_tail_relative_ratio_difference": {
+      "full_precision_literal": "0.0204908308088274095423212380850688574265941026992756137859366",
+      "units": "1",
+      "kind": "saved-data transform",
+      "formula": "measured/predicted-1",
+      "selectors": [
+        "calculations/option_b/frozen_diagnostics_results.json#/rows/3/maximum_absolute_ratio",
+        "calculations/option_b/frozen_diagnostics_results.json#/rows/4/maximum_absolute_ratio",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/positions",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/sigmas",
+        "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json#/c"
+      ],
+      "limitation": "Two-window envelope compatibility only: omitted retarded prefactors, motion, torus effects and comparator changes; no amplitude fit or exact force-envelope derivation"
+    },
+    "Planck_length_m": {
+      "full_precision_literal": "1.61625502442370528650004769724931415691749859007987646356856e-35",
+      "units": "m",
+      "kind": "illustrative conditional observational conversion",
+      "formula": "sqrt(hbar G/c^3)",
+      "selectors": [
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/pass4/analytics/analytic_config.json#/Toma_xi_bound"
+      ],
+      "limitation": "Conditional historical Toma Eq. (3) mapping, nonreduced Planck mass; physical-photon and standard-constant identification, source polarization/redshift assumptions; no PDE quantization"
+    },
+    "chiral_lambda_bound_m": {
+      "full_precision_literal": "6.46502009769482114600019078899725662766999436031950585427425e-50",
+      "units": "m",
+      "kind": "illustrative conditional observational conversion",
+      "formula": "2 |xi|max ell_Pl",
+      "selectors": [
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/pass4/analytics/analytic_config.json#/Toma_xi_bound"
+      ],
+      "limitation": "Conditional historical Toma Eq. (3) mapping, nonreduced Planck mass; physical-photon and standard-constant identification, source polarization/redshift assumptions; no PDE quantization"
+    },
+    "chiral_lambda_bound_in_Planck_lengths": {
+      "full_precision_literal": "0.00000000000000400000000000000000000000000000000000000000000000000000000000",
+      "units": "1",
+      "kind": "illustrative conditional observational conversion",
+      "formula": "2 |xi|max",
+      "selectors": [
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022",
+        "calculations/option_b/pass4/analytics/analytic_config.json#/Toma_xi_bound"
+      ],
+      "limitation": "Conditional historical Toma Eq. (3) mapping, nonreduced Planck mass; physical-photon and standard-constant identification, source polarization/redshift assumptions; no PDE quantization"
+    }
+  },
+  "critical_layer_comparison": [
+    {
+      "case": "width_4",
+      "source": "calculations/option_b/optics/results/width_4_uniform.json",
+      "source_sha256": "7f632535b3fce5984b93aa3e09d47cc26f3362ffc3aac775b1bbbd60376f3d7d",
+      "completed_selector": "/rows/115",
+      "setup_selector": "/rows/1",
+      "detector_selector": "/rows/5",
+      "eigenmode_selector": "/rows/4",
+      "ell": "4.00000000000000000000000000000000000000000000000000000000000",
+      "ell_over_H": "0.0500000000000000000000000000000000000000000000000000000000000",
+      "beta_ell": "0.0885138426144408135699610099448770483306418421741313881877927",
+      "q_ell": "0.00471172307908673245952400960686832729745201573893585464547948",
+      "pointwise_zero_slope_abs": "0.0557514121223021108779827821333851443978917087492989653694414",
+      "two_face_causal_power_transfer": "0.000000000541627414767354806309550239629481045173776254737968172032234",
+      "alpha_amplitude_per_length": "0.00000269077115673671763954480454027358055313051094918227077913355",
+      "alpha_over_k": "0.00166611248328403499442487661583167290010722761417501926399648",
+      "distance": "217544.795172424690000000000000000000000000000000000000000000",
+      "alpha_distance": "0.585363260148157490428928347644929989314028254748669394235457",
+      "observed_detector_T_literal": "0.10131975514675327",
+      "minus_half_log_detector_T": "1.14473693524224774620539746902439479548620416864629720304736",
+      "launched_semidiscrete_group_speed_literal": "0.40748979671649105",
+      "interpretation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    {
+      "case": "width_8",
+      "source": "calculations/option_b/optics/results/width_8_uniform.json",
+      "source_sha256": "993870794ef060846d4f16f12e55781526ef0c9b2d9f0f74dca52a8dbd9d7e0d",
+      "completed_selector": "/rows/115",
+      "setup_selector": "/rows/1",
+      "detector_selector": "/rows/5",
+      "eigenmode_selector": "/rows/4",
+      "ell": "8.00000000000000000000000000000000000000000000000000000000000",
+      "ell_over_H": "0.100000000000000000000000000000000000000000000000000000000000",
+      "beta_ell": "0.177027685228881627139922019889754096661283684348262776375585",
+      "q_ell": "0.00942344615817346491904801921373665459490403147787170929095897",
+      "pointwise_zero_slope_abs": "0.0278757060611510554389913910666925721989458543746494826847207",
+      "two_face_causal_power_transfer": "0.00000000108325482953470961261910047925896209034755250947593634406447",
+      "alpha_amplitude_per_length": "0.00000538154231347343527908960908054716110626102189836454155826709",
+      "alpha_over_k": "0.00333222496656806998884975323166334580021445522835003852799297",
+      "distance": "217544.795172424690000000000000000000000000000000000000000000",
+      "alpha_distance": "1.17072652029631498085785669528985997862805650949733878847091",
+      "observed_detector_T_literal": "0.10722037694854993",
+      "minus_half_log_detector_T": "1.11643448246686550314561319636759878854334011874632903312034",
+      "launched_semidiscrete_group_speed_literal": "0.40793639909593205",
+      "interpretation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    {
+      "case": "width_16",
+      "source": "calculations/option_b/optics/results/width_16_uniform.json",
+      "source_sha256": "685cdaf4f70afb5fa17e02fb6d9aa50e165665c178cb11df5fe1dc0190a401bb",
+      "completed_selector": "/rows/115",
+      "setup_selector": "/rows/1",
+      "detector_selector": "/rows/5",
+      "eigenmode_selector": "/rows/4",
+      "ell": "16.0000000000000000000000000000000000000000000000000000000000",
+      "ell_over_H": "0.200000000000000000000000000000000000000000000000000000000000",
+      "beta_ell": "0.354055370457763254279844039779508193322567368696525552751171",
+      "q_ell": "0.0188468923163469298380960384274733091898080629557434185819179",
+      "pointwise_zero_slope_abs": "0.0139378530305755277194956955333462860994729271873247413423604",
+      "two_face_causal_power_transfer": "0.00000000216650965906941922523820095851792418069510501895187268812894",
+      "alpha_amplitude_per_length": "0.0000107630846269468705581792181610943222125220437967290831165342",
+      "alpha_over_k": "0.00666444993313613997769950646332669160042891045670007705598594",
+      "distance": "217544.795172424690000000000000000000000000000000000000000000",
+      "alpha_distance": "2.34145304059262996171571339057971995725611301899467757694183",
+      "observed_detector_T_literal": "0.01240803503691902",
+      "minus_half_log_detector_T": "2.19470551468783295433250500784031143159565312618388024737288",
+      "launched_semidiscrete_group_speed_literal": "0.3968320901798461",
+      "interpretation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    },
+    {
+      "case": "width_32",
+      "source": "calculations/option_b/optics/results/width_32_uniform.json",
+      "source_sha256": "e959de2d9eaa253fa8db5ff6870707d7dbe3c743c56ec68cc237d32f35bb75d0",
+      "completed_selector": "/rows/115",
+      "setup_selector": "/rows/1",
+      "detector_selector": "/rows/5",
+      "eigenmode_selector": "/rows/4",
+      "ell": "32.0000000000000000000000000000000000000000000000000000000000",
+      "ell_over_H": "0.400000000000000000000000000000000000000000000000000000000000",
+      "beta_ell": "0.708110740915526508559688079559016386645134737393051105502341",
+      "q_ell": "0.0376937846326938596761920768549466183796161259114868371638359",
+      "pointwise_zero_slope_abs": "0.00696892651528776385974784776667314304973646359366237067118018",
+      "two_face_causal_power_transfer": "0.00000000433301931813883845047640191703584836139021003790374537625787",
+      "alpha_amplitude_per_length": "0.0000215261692538937411163584363221886444250440875934581662330684",
+      "alpha_over_k": "0.0133288998662722799553990129266533832008578209134001541119719",
+      "distance": "217544.795172424690000000000000000000000000000000000000000000",
+      "alpha_distance": "4.68290608118525992343142678115943991451222603798935515388365",
+      "observed_detector_T_literal": "2.4541752044536844e-06",
+      "minus_half_log_detector_T": "6.45885990938309485432201107226334124085164333287108830519736",
+      "launched_semidiscrete_group_speed_literal": "0.3503897283588374",
+      "interpretation": "Unfitted conditional sharp-branch limiting-absorption benchmark beside finite-window throughput; different branch/normalization/averaged-coefficient effects prevent identifying them as one measured damping rate"
+    }
+  ],
+  "diagnostics": {
+    "sharp_branch_has_real_decay_and_positive_forward_power": true
+  },
+  "limitations": [
+    "No fit; no PDE or CAS executed by this reduction",
+    "Scalar roots are explicit new analytic work and excluded from default reproduction",
+    "The singular coefficient assumes a causal passive limit and does not establish dissipation in finite conservative simulations",
+    "Reported arithmetic precision exceeds physical precision of observational inputs"
+  ]
+}

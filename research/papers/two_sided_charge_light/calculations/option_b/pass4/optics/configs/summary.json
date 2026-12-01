@@ -1,0 +1,22 @@
+{
+  "sharp_runs": {
+    "uniform_coarse": "../../../optics/results/sharp_coarse_uniform.json",
+    "uniform_primary": "../../../../../evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+    "uniform_refined": "../../../../../evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+    "thin_coarse": "../../../optics/results/sharp_coarse_thin.json",
+    "thin_primary": "../../../../../evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+    "thin_refined": "../../../../../evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json",
+    "thick_coarse": "../results/sharp_coarse_thick.json",
+    "thick_primary": "../../../../../evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+    "thick_refined": "../results/sharp_refine_thick.json"
+  },
+  "uniform_widths": {
+    "0": "../../../optics/results/width_0_uniform.json",
+    "4": "../../../optics/results/width_4_uniform.json",
+    "8": "../../../optics/results/width_8_uniform.json",
+    "16": "../../../optics/results/width_16_uniform.json",
+    "32": "../../../optics/results/width_32_uniform.json"
+  },
+  "modal": "../results/modal_uniform_results.json",
+  "spectral": "../results/packet_spectral_reference.json"
+}

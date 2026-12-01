@@ -1,0 +1,55 @@
+{
+  "status": "completed",
+  "source_sha256": "1aeddb219b2446c5b00769739e17b320885de7b90e4f81fe9e0798ae114ded8c",
+  "input_sha256": "be644fe5f09499fd0e4d217273782637f98a80b748d4d85694e0f9668703597d",
+  "scope": "Author-written reduction of completed profiles; frequency-window counts are descriptive finite-grid counts, not a continuum density or branch-identification proof",
+  "cases": {
+    "width_0_binary": {
+      "U_peak_abs": 1.0009680021283835,
+      "U_center_abs": 1.0,
+      "peak_to_center_ratio": 1.0009680021283835,
+      "peak_normal_coordinate": -40.0,
+      "U_slab_inertia_fraction_including_faces": 0.49087064385571894,
+      "reference_slab_inertia_fraction_including_faces": 0.0,
+      "U_core_inertia_fraction": 0.25699001788579284,
+      "reference_total_inertia_fraction": 0.267304319215183,
+      "census_frequency_windows": {
+        "0.8_to_1.2": {
+          "relative_frequency_interval": [
+            0.8,
+            1.2
+          ],
+          "count": 1,
+          "modes": [
+            {
+              "index": 220,
+              "omega2": 5.843028295449987e-07,
+              "relative_frequency": 0.9999999999916667,
+              "core_U_inertia_fraction": 0.2569900178858093,
+              "reference_inertia_fraction": 0.2673043192158622,
+              "U_peak_normal_coordinate": 40.0
+            }
+          ]
+        },
+        "0.5_to_1.5": {
+          "relative_frequency_interval": [
+            0.5,
+            1.5
+          ],
+          "count": 1,
+          "modes": [
+            {
+              "index": 220,
+              "omega2": 5.843028295449987e-07,
+              "relative_frequency": 0.9999999999916667,
+              "core_U_inertia_fraction": 0.2569900178858093,
+              "reference_inertia_fraction": 0.2673043192158622,
+              "U_peak_normal_coordinate": 40.0
+            }
+          ]
+        }
+      },
+      "max_normal_profile_imaginary_U": 4.9955653050836175e-14
+    }
+  }
+}

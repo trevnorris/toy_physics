@@ -1,0 +1,313 @@
+{
+	"engine":"Wolfram Language",
+	"version":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+	"authorship":"Author-written post-baseline paired-engine verification; not independent review",
+	"config":{
+		"schema":"paper2-pass4-analytic-verification-v1",
+		"authorship":"Author-written post-baseline paired-engine verification; not independent review",
+		"coverage":"New Pass 4 analytic identities only; preceding 116 checks remain separate and unchanged",
+		"harmonic_convention":"exp(i k x - i omega t)",
+		"passive_zero_prescription":"M=a y-i eta; eta -> 0+ after forming the response",
+		"assumptions":[
+			"Critical zero is simple and normal; traction and forward guided normalization are nonzero",
+			"Connection formula uses causal limiting absorption, not a finite-time conservative attenuation theorem",
+			"Shared pole has identical principal moduli in normal and tangential directions",
+			"Laue closure requires complete conserved stationary localized stress-energy, including supports, with vanishing boundary terms",
+			"Scalar source sign is minus the integrated trace for metric (-+++)",
+			"Chiral map identifies classical waves with Toma photon kinematics and standard hbar,G,c"
+		],
+		"topics":[
+			"critical_layer_connection",
+			"sharp_guide_normalization",
+			"shared_pole_asymptotics",
+			"kinetic_vs_static_scalar_response",
+			"stationary_Laue_closure",
+			"Gaussian_tail_ratio",
+			"chiral_Planck_conversion"
+		]
+	},
+	"source_sha256":"d3300fef374bff0792472b3533fb4539297adabc650ac649742a51605abdfba6",
+	"rows":[
+		{
+			"name":"critical_normal_equation",
+			"computed":"(omega^2*rho - k^2*mod[y])*u[y] + Derivative[1][mod][y]*Derivative[1][u][y] + mod[y]*Derivative[2][u][y]",
+			"comparison":"(omega^2*rho - k^2*mod[y])*u[y] + Derivative[1][mod][y]*Derivative[1][u][y] + mod[y]*Derivative[2][u][y]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"critical_modulus_slope",
+			"computed":"cc\/(-1 + rr^2)",
+			"comparison":"-(cc\/(1 - rr^2))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"quintic_profile_derivative",
+			"computed":"30*(-1 + z)^2*z^2",
+			"comparison":"30*(1 - z)^2*z^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"quintic_bulk_endpoint",
+			"computed":"y^3*(10 + 3*y*(-5 + 2*y))",
+			"comparison":"10*y^3 - 15*y^4 + 6*y^5",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"zero_causal_primitive",
+			"computed":"((-I)*eta + aa*y)^(-1)",
+			"comparison":"((-I)*eta + aa*y)^(-1)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"zero_causal_imaginary_integrand",
+			"computed":"eta\/(eta^2 + aa^2*y^2)",
+			"comparison":"eta\/(eta^2 + aa^2*y^2)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"zero_causal_integrated_jump",
+			"computed":"Pi\/aa",
+			"comparison":"Pi\/aa",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"zero_jump_power_loss",
+			"computed":"-1\/2*((ji^2 + jr^2)*omega*Pi)\/aa",
+			"comparison":"-1\/2*((ji^2 + jr^2)*omega*Pi)\/aa",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"spatial_amplitude_attenuation",
+			"computed":"(2*alpha*power)\/E^(2*alpha*x)",
+			"comparison":"(2*alpha*power)\/E^(2*alpha*x)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"two_face_power_to_alpha",
+			"computed":"((ji^2 + jr^2)*omega*Pi)\/(2*aa*power)",
+			"comparison":"((ji^2 + jr^2)*omega*Pi)\/(2*aa*power)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"lowfreq_critical_alpha",
+			"computed":"(load^2*omega^3*Pi)\/(aa*den*vzero)",
+			"comparison":"(load^2*omega^3*Pi)\/(aa*den*vzero)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"lowfreq_critical_energy_rate",
+			"computed":"(2*load^2*omega^3*Pi)\/(aa*den)",
+			"comparison":"(2*load^2*omega^3*Pi)\/(aa*den)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sharp_slab_field_norm",
+			"computed":"hh*Sech[hh*q]^2 + Tanh[hh*q]\/q",
+			"comparison":"hh*Sech[hh*q]^2 + Tanh[hh*q]\/q",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sharp_slab_gradient_norm",
+			"computed":"q*(-(hh*q*Sech[hh*q]^2) + Tanh[hh*q])",
+			"comparison":"-(hh*q^2*Sech[hh*q]^2) + q*Tanh[hh*q]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sharp_bulk_field_norm",
+			"computed":"beta^(-1)",
+			"comparison":"beta^(-1)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sharp_bulk_gradient_norm",
+			"computed":"beta",
+			"comparison":"beta",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"bulk_reference_energy_coefficient",
+			"computed":"(cc*ib*omega^2*(cc + ib*omega^2))\/(cc - ib*omega^2)^2",
+			"comparison":"(cc*ib*omega^2*(cc + ib*omega^2))\/(cc - ib*omega^2)^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"sharp_slab_norm_boundary_relation",
+			"computed":"2*q*Tanh[hh*q]",
+			"comparison":"2*q*Tanh[hh*q]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"pole_reduced_equation",
+			"computed":"(-k^2 + (omega^2*rho*y)\/aa)*u[y] - Derivative[1][u][y]\/y + Derivative[2][u][y]",
+			"comparison":"-(k^2*u[y]) + (omega^2*rho*y*u[y])\/aa - Derivative[1][u][y]\/y + Derivative[2][u][y]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"pole_constant_balance",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"pole_linear_balance",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"pole_log_traction",
+			"computed":"aa*k^2",
+			"comparison":"aa*k^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"pole_tangential_weight",
+			"computed":"k^2",
+			"comparison":"k^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"scalar_low_velocity_coefficient",
+			"computed":"-1\/2*1\/c^2",
+			"comparison":"-1\/2*1\/c^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"scalar_kinetic_kappa",
+			"computed":"-1",
+			"comparison":"-1",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"internal_kinetic_anomaly",
+			"computed":"(-2*deltaK)\/(c^2*m)",
+			"comparison":"(-2*deltaK)\/(c^2*m)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"static_binding_composition_deficit",
+			"computed":"delta*(fone - ftwo)",
+			"comparison":"delta*(fone - ftwo)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"interbody_binding_radius_derivative",
+			"computed":"0",
+			"comparison":"0",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"inertia_scaling_combination",
+			"computed":"energyFn[rad] - (rad*Derivative[1][energyFn][rad])\/3",
+			"comparison":"energyFn[rad] - (rad*Derivative[1][energyFn][rad])\/3",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"trace_scalar_scaling_combination",
+			"computed":"energyFn[rad] + rad*Derivative[1][energyFn][rad]",
+			"comparison":"energyFn[rad] + rad*Derivative[1][energyFn][rad]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"inertia_trace_off_equilibrium_difference",
+			"computed":"(4*rad*Derivative[1][energyFn][rad])\/3",
+			"comparison":"(4*rad*Derivative[1][energyFn][rad])\/3",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"stationary_inertia_closure",
+			"computed":"energyFn[rad]",
+			"comparison":"energyFn[rad]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"stationary_scalar_closure",
+			"computed":"energyFn[rad]",
+			"comparison":"energyFn[rad]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"conformal_null_characteristic",
+			"computed":"(pone^2 + pthree^2 + ptwo^2 - pzero^2)\/conformal^2",
+			"comparison":"(pone^2 + pthree^2 + ptwo^2 - pzero^2)\/conformal^2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"Gaussian_envelope_ratio",
+			"computed":"E^((c*(2*dist*(-tone + ttwo) + c*(tone - ttwo)*(tone + ttwo)))\/(2*(sigma1^2 + sigma2^2)))",
+			"comparison":"E^(((dist - c*tone)^2 - (dist - c*ttwo)^2)\/(2*(sigma1^2 + sigma2^2)))",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"chiral_each_plus_shift",
+			"computed":"(k^2*lambda*v)\/2",
+			"comparison":"(k^2*lambda*v)\/2",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"chiral_each_minus_shift",
+			"computed":"-1\/2*(k^2*lambda*v)",
+			"comparison":"-1\/2*(k^2*lambda*v)",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"chiral_full_splitting",
+			"computed":"k^2*lambda*v",
+			"comparison":"k^2*lambda*v",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"nonreduced_Planck_length",
+			"computed":"Sqrt[(grav*hbar)\/c^3]",
+			"comparison":"Sqrt[(grav*hbar)\/c^3]",
+			"residual":"0",
+			"identity_holds":true
+		},
+		{
+			"name":"chiral_Toma_coefficient_map",
+			"computed":"2*Sqrt[(grav*hbar)\/c^3]*xi",
+			"comparison":"2*Sqrt[(grav*hbar)\/c^3]*xi",
+			"residual":"0",
+			"identity_holds":true
+		}
+	],
+	"all_algebraic_identities_hold":true
+}

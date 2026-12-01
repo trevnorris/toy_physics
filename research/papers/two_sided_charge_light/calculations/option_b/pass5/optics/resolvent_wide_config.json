@@ -1,0 +1,47 @@
+{
+  "schema": "paper2-pass5-fixed-k-control-v1",
+  "authorship": "Author-written post-baseline control; not independently reviewed",
+  "C": 2.0,
+  "rho": 4.0,
+  "I_b": 8192.0,
+  "H": 80.0,
+  "r": 0.3,
+  "widths": [
+    8.0,
+    4.0
+  ],
+  "ramp_resolutions": [
+    100,
+    200,
+    400,
+    800
+  ],
+  "w_max": 480.0,
+  "core_spacing": 0.5,
+  "bulk_spacing": 2.0,
+  "cluster_center_fraction": 0.91,
+  "cluster_halfwidth_fraction": 0.04,
+  "cluster_fraction_of_intervals": 0.7,
+  "end_in_theory_amplitude_lifetimes": 2.5,
+  "fit_windows_in_theory_amplitude_lifetimes": [
+    [
+      0.4,
+      1.8
+    ],
+    [
+      0.6,
+      1.6
+    ],
+    [
+      0.8,
+      2.0
+    ]
+  ],
+  "sample_count": 501,
+  "midpoint_resolution": 800,
+  "midpoint_steps": [
+    10.0,
+    5.0
+  ],
+  "scope": "Positive conservative local parallel mixture at fixed real k; even half-domain. The reference damping sets observation windows only, never an acceptance target. No viscosity, PML, frequency projection or target-answer assertion."
+}

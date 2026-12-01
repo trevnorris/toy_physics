@@ -1,0 +1,406 @@
+{
+  "schema": "paper2-em-execution-status-v1",
+  "status": "author-written archival execution provenance; not independently reviewed",
+  "source_sha256": "8a6a7501e0713da7da3ecfabfe1ec5097827d1cbcd48d499eb898eda14abfa7e",
+  "config_sha256": "aa3347d430b71b67f5d6a1ffa9dd7c97a2cdbdd51e3863e1d94501e0464412d9",
+  "records": [
+    {
+      "name": "e1_L64",
+      "result": "calculations/option_b/em/e1_L64_results.json",
+      "result_sha256": "91dd94dd6eca4e8d62a92fc7d96c120166a05d930dc23b302f0a1fcc70dfde06",
+      "numerical_completion": {
+        "status": "completed",
+        "complete_sample_inventory": true,
+        "sample_count": 31,
+        "sample_times": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0,
+          24.0,
+          25.0,
+          26.0,
+          27.0,
+          28.0,
+          29.0,
+          30.0
+        ],
+        "completed_record_count": 1,
+        "summary_record_count": 1,
+        "source_hash_matches": true,
+        "configuration_hash_matches": true
+      },
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "guard_child_outcome": {
+        "exitCode": 1,
+        "guardReason": null,
+        "wallSeconds": 1589.41024039872,
+        "childPid": 3040040
+      },
+      "guard_outer_outcome": null,
+      "observed_outer_launcher": {
+        "exit_code": 143,
+        "source": "Existing exec session 8355 returned exit 143; original outer guard outcome.json was not produced. This is an author-recorded tool observation, not a reconstructed guard receipt."
+      },
+      "containment": {
+        "limits_verified": true,
+        "duration_verified": true,
+        "memory_max_bytes": 3221225472,
+        "swap_max_bytes": 0,
+        "wall_deadline_seconds": null,
+        "inactivity_deadline_seconds": null
+      },
+      "command": [
+        "python3",
+        "research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py",
+        "--input",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e1_L64_config.json",
+        "--output",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e1_L64_results.json",
+        "--checkpoint",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e1_L64_state.npz"
+      ],
+      "unit": "s11c-guard-8b6d265f2e00",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e1-L64",
+      "guard_log_sha256": {
+        "calculations/option_b/em/e1_L64_results.json": "91dd94dd6eca4e8d62a92fc7d96c120166a05d930dc23b302f0a1fcc70dfde06",
+        "_scratch/s11c/optionb-em-e1-L64/invocation.json": "9563a80deac8597792b8c589c95135a5ddd29517f72f7e6fc17096ac5e981535",
+        "_scratch/s11c/optionb-em-e1-L64/limit-validation.json": "8c5376b4108c6433966acde2cb923ac27765df3dc2aee3b5b0d6baef1b63865e",
+        "_scratch/s11c/optionb-em-e1-L64/duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "_scratch/s11c/optionb-em-e1-L64/stderr": "27d7cd02e7e2f3fe46536418e22fe250c555a52838d25b35bbca54e41172fd60",
+        "_scratch/s11c/optionb-em-e1-L64/stdout": "26752c0d2b9c6d977f3ea027642445ceb0f8a706bc5a2fe9561931e40c7f1a2b",
+        "_scratch/s11c/optionb-em-e1-L64/child-outcome.json": "9a27673cba09f6001864104998a2f995802723e89caa264f91e26adc21548e90"
+      },
+      "literal_summary_and_completion_stdout": [
+        "{\"test\": \"summary\", \"window\": [0, 30.0], \"sample_count\": 31, \"max_absolute_energy_error\": 1.1220191442617988e-14, \"max_relative_energy_error\": 5.119004591809948e-13, \"max_momentum_error_norm\": 2.6216008575052113e-14, \"max_gauss_relative\": 8.779234674100956e-13, \"max_magnetic_gauss_L2\": 2.2786632012927605e-18, \"max_uniform_identity_absolute_residual\": 8.978549240895584e-20}",
+        "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05, \"wall_seconds\": 1588.8458106517792}"
+      ],
+      "literal_terminal_stderr": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 248, in <module>\n    main()\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 243, in main\n    provenance['checkpoint_path']=str(args.checkpoint.relative_to(root))\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 682, in relative_to\n    raise ValueError(f\"{str(self)!r} is not in the subpath of {str(other)!r}\")\nValueError: 'research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e1_L64_state.npz' is not in the subpath of '/var/projects/toy_physics/research/papers/two_sided_charge_light'\n",
+      "interpretation": "Complete numerical result is retained without rerun. The terminal exception is the optional checkpoint-path annotation after the completed JSON was saved; no clean process exit or outer receipt is inferred."
+    },
+    {
+      "name": "e2_L64",
+      "result": "calculations/option_b/em/e2_L64_results.json",
+      "result_sha256": "f305783aa9a4752f8e11b1bc6e9baf25686eba94b84af23fe3d536e3fa7370ad",
+      "numerical_completion": {
+        "status": "completed",
+        "complete_sample_inventory": true,
+        "sample_count": 31,
+        "sample_times": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0,
+          24.0,
+          25.0,
+          26.0,
+          27.0,
+          28.0,
+          29.0,
+          30.0
+        ],
+        "completed_record_count": 1,
+        "summary_record_count": 1,
+        "source_hash_matches": true,
+        "configuration_hash_matches": true
+      },
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "guard_child_outcome": {
+        "exitCode": 1,
+        "guardReason": null,
+        "wallSeconds": 1610.4253226029687,
+        "childPid": 3040305
+      },
+      "guard_outer_outcome": {
+        "exitCode": 1,
+        "wallSeconds": 1610.529072766658,
+        "unit": "s11c-guard-20a5577eac5e",
+        "stderrBytes": 816,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 1610.4253226029687,
+          "childPid": 3040305
+        }
+      },
+      "observed_outer_launcher": null,
+      "containment": {
+        "limits_verified": true,
+        "duration_verified": true,
+        "memory_max_bytes": 3221225472,
+        "swap_max_bytes": 0,
+        "wall_deadline_seconds": null,
+        "inactivity_deadline_seconds": null
+      },
+      "command": [
+        "python3",
+        "research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py",
+        "--input",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e2_L64_config.json",
+        "--output",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e2_L64_results.json",
+        "--checkpoint",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e2_L64_state.npz"
+      ],
+      "unit": "s11c-guard-20a5577eac5e",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e2-L64",
+      "guard_log_sha256": {
+        "calculations/option_b/em/e2_L64_results.json": "f305783aa9a4752f8e11b1bc6e9baf25686eba94b84af23fe3d536e3fa7370ad",
+        "_scratch/s11c/optionb-em-e2-L64/invocation.json": "91c45c8f12b2c809e4a5dd3e19bdeb3abb05c30b9c36297cf55b6b946fa7c1bc",
+        "_scratch/s11c/optionb-em-e2-L64/limit-validation.json": "9c502b16b354230ddabd35492ced28d59b7617e6635bfc3b4c922c727188959c",
+        "_scratch/s11c/optionb-em-e2-L64/duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "_scratch/s11c/optionb-em-e2-L64/stderr": "8bdc7d8df6f668b747a452b7e7c70a341bdd3abb709532ea4ae6b68877dd0a7f",
+        "_scratch/s11c/optionb-em-e2-L64/stdout": "ee777b54992280da83b916875924168f2d7480af7424064328c7e085d1955323",
+        "_scratch/s11c/optionb-em-e2-L64/child-outcome.json": "e4842d35add4f3c261ed9b13f42c5bf1b5ddbf0aac34379c9b0308f3ce09ab72",
+        "_scratch/s11c/optionb-em-e2-L64/outcome.json": "fa8c6031e55ee34915a59f1bb3243f2702e399ce75bc24d38c11fb9fb0868795"
+      },
+      "literal_summary_and_completion_stdout": [
+        "{\"test\": \"summary\", \"window\": [0, 30.0], \"sample_count\": 31, \"max_absolute_energy_error\": 1.1667750099420005e-14, \"max_relative_energy_error\": 4.295352081164028e-13, \"max_momentum_error_norm\": 0.0, \"max_gauss_relative\": 6.992213824450275e-13, \"max_magnetic_gauss_L2\": 2.7597222602568322e-18, \"max_uniform_identity_absolute_residual\": 0.0}",
+        "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05, \"wall_seconds\": 1609.9160039424896}"
+      ],
+      "literal_terminal_stderr": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 248, in <module>\n    main()\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 243, in main\n    provenance['checkpoint_path']=str(args.checkpoint.relative_to(root))\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 682, in relative_to\n    raise ValueError(f\"{str(self)!r} is not in the subpath of {str(other)!r}\")\nValueError: 'research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e2_L64_state.npz' is not in the subpath of '/var/projects/toy_physics/research/papers/two_sided_charge_light'\n",
+      "interpretation": "Complete numerical result is retained without rerun. The terminal exception is the optional checkpoint-path annotation after the completed JSON was saved; no clean process exit or outer receipt is inferred."
+    },
+    {
+      "name": "e1_L96",
+      "result": "calculations/option_b/em/e1_L96_results.json",
+      "result_sha256": "ca74d186bd624379e718e260592368bfc4fd65c8491e01aa9567763c2eb823e0",
+      "numerical_completion": {
+        "status": "completed",
+        "complete_sample_inventory": true,
+        "sample_count": 31,
+        "sample_times": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0,
+          24.0,
+          25.0,
+          26.0,
+          27.0,
+          28.0,
+          29.0,
+          30.0
+        ],
+        "completed_record_count": 1,
+        "summary_record_count": 1,
+        "source_hash_matches": true,
+        "configuration_hash_matches": true
+      },
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "guard_child_outcome": {
+        "exitCode": 1,
+        "guardReason": null,
+        "wallSeconds": 3828.813997135032,
+        "childPid": 3040364
+      },
+      "guard_outer_outcome": {
+        "exitCode": 1,
+        "wallSeconds": 3828.897753402125,
+        "unit": "s11c-guard-6e2c4a204fd1",
+        "stderrBytes": 816,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 3828.813997135032,
+          "childPid": 3040364
+        }
+      },
+      "observed_outer_launcher": null,
+      "containment": {
+        "limits_verified": true,
+        "duration_verified": true,
+        "memory_max_bytes": 7516192768,
+        "swap_max_bytes": 0,
+        "wall_deadline_seconds": null,
+        "inactivity_deadline_seconds": null
+      },
+      "command": [
+        "python3",
+        "research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py",
+        "--input",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e1_L96_config.json",
+        "--output",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e1_L96_results.json",
+        "--checkpoint",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e1_L96_state.npz"
+      ],
+      "unit": "s11c-guard-6e2c4a204fd1",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e1-L96",
+      "guard_log_sha256": {
+        "calculations/option_b/em/e1_L96_results.json": "ca74d186bd624379e718e260592368bfc4fd65c8491e01aa9567763c2eb823e0",
+        "_scratch/s11c/optionb-em-e1-L96/invocation.json": "9e7cec58ae58706657d4a29780ce4bb3a6bfbf1fff17036d380b901f98689b44",
+        "_scratch/s11c/optionb-em-e1-L96/limit-validation.json": "8fbcae7851ca20816fdebb0ca243fb306e7a05e0720259ff352b15f426f71525",
+        "_scratch/s11c/optionb-em-e1-L96/duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "_scratch/s11c/optionb-em-e1-L96/stderr": "d1938cbded19466b37b36387a116b25ebd51c3a5d38faf4b9d90e6388c4e4a4b",
+        "_scratch/s11c/optionb-em-e1-L96/stdout": "5ab0a519cbdb07d3fb13cba679d5098f80d09cdc5ac3e8b1a28bdd8dc400fc3b",
+        "_scratch/s11c/optionb-em-e1-L96/child-outcome.json": "7264ae4b279f730057227c430de8a842e9c595f4a404c72a478e754dd7efb5ad",
+        "_scratch/s11c/optionb-em-e1-L96/outcome.json": "50d19e9be9557ef9a2561a80be2cbe4f06eccacad6e9c190459964cea0140288"
+      },
+      "literal_summary_and_completion_stdout": [
+        "{\"test\": \"summary\", \"window\": [0, 30.0], \"sample_count\": 31, \"max_absolute_energy_error\": 1.6903145549918008e-14, \"max_relative_energy_error\": 7.637885602161909e-13, \"max_momentum_error_norm\": 4.067926557958903e-14, \"max_gauss_relative\": 1.208629692570889e-12, \"max_magnetic_gauss_L2\": 2.6138997049079154e-18, \"max_uniform_identity_absolute_residual\": 4.1928130889087867e-20}",
+        "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05, \"wall_seconds\": 3828.426948070526}"
+      ],
+      "literal_terminal_stderr": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 248, in <module>\n    main()\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 243, in main\n    provenance['checkpoint_path']=str(args.checkpoint.relative_to(root))\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 682, in relative_to\n    raise ValueError(f\"{str(self)!r} is not in the subpath of {str(other)!r}\")\nValueError: 'research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e1_L96_state.npz' is not in the subpath of '/var/projects/toy_physics/research/papers/two_sided_charge_light'\n",
+      "interpretation": "Complete numerical result is retained without rerun. The terminal exception is the optional checkpoint-path annotation after the completed JSON was saved; no clean process exit or outer receipt is inferred."
+    },
+    {
+      "name": "e1_L128",
+      "result": "calculations/option_b/em/e1_L128_results.json",
+      "result_sha256": "d5f47d27fc79957a34e0753e9cc4eaf9d6418e4d63ffe512d891a6c640623a9d",
+      "numerical_completion": {
+        "status": "completed",
+        "complete_sample_inventory": true,
+        "sample_count": 31,
+        "sample_times": [
+          0.0,
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0,
+          6.0,
+          7.0,
+          8.0,
+          9.0,
+          10.0,
+          11.0,
+          12.0,
+          13.0,
+          14.0,
+          15.0,
+          16.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0,
+          24.0,
+          25.0,
+          26.0,
+          27.0,
+          28.0,
+          29.0,
+          30.0
+        ],
+        "completed_record_count": 1,
+        "summary_record_count": 1,
+        "source_hash_matches": true,
+        "configuration_hash_matches": true
+      },
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "guard_child_outcome": {
+        "exitCode": 1,
+        "guardReason": null,
+        "wallSeconds": 5895.557267220225,
+        "childPid": 3040442
+      },
+      "guard_outer_outcome": null,
+      "observed_outer_launcher": {
+        "exit_code": 143,
+        "source": "Existing exec session 34987 returned exit 143; no original outer guard outcome.json was produced at observation. This is an author-recorded tool observation, not a reconstructed guard receipt."
+      },
+      "containment": {
+        "limits_verified": true,
+        "duration_verified": true,
+        "memory_max_bytes": 12884901888,
+        "swap_max_bytes": 0,
+        "wall_deadline_seconds": null,
+        "inactivity_deadline_seconds": null
+      },
+      "command": [
+        "python3",
+        "research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py",
+        "--input",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e1_L128_config.json",
+        "--output",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/e1_L128_results.json",
+        "--checkpoint",
+        "research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e1_L128_state.npz"
+      ],
+      "unit": "s11c-guard-7fa843984778",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e1-L128",
+      "guard_log_sha256": {
+        "calculations/option_b/em/e1_L128_results.json": "d5f47d27fc79957a34e0753e9cc4eaf9d6418e4d63ffe512d891a6c640623a9d",
+        "_scratch/s11c/optionb-em-e1-L128/invocation.json": "cc2097b5233125d63a1d17e04eba1a8e81c6192e6cfe78c3058b4c6c8f153920",
+        "_scratch/s11c/optionb-em-e1-L128/limit-validation.json": "06d595785e10c470fad4107f3e5583203d43b73618f882579816bb2b9efa028f",
+        "_scratch/s11c/optionb-em-e1-L128/duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "_scratch/s11c/optionb-em-e1-L128/stderr": "64fa14da8c283948f34b29d946cf23e7b19d33a977b1e8473793a4fbfb0bf60e",
+        "_scratch/s11c/optionb-em-e1-L128/stdout": "a3b37921cfc7cf0ceb9c292fff0a40016af6ea83e3b4bd9ba54301bd3e8b3310",
+        "_scratch/s11c/optionb-em-e1-L128/child-outcome.json": "924ae85f2716dc6dd1bdefcf4270477ad2f738fe67ead99801ff9b0ec120be69"
+      },
+      "literal_summary_and_completion_stdout": [
+        "{\"test\": \"summary\", \"window\": [0, 30.0], \"sample_count\": 31, \"max_absolute_energy_error\": 1.837419105754634e-14, \"max_relative_energy_error\": 8.284884744591271e-13, \"max_momentum_error_norm\": 4.435883086481836e-14, \"max_gauss_relative\": 1.276884096563794e-12, \"max_magnetic_gauss_L2\": 2.7951828106603313e-18, \"max_uniform_identity_absolute_residual\": 9.529120656610879e-21}",
+        "{\"test\": \"completed\", \"steps\": 600, \"actual_dt\": 0.05, \"wall_seconds\": 5895.273263454437}"
+      ],
+      "literal_terminal_stderr": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 248, in <module>\n    main()\n  File \"/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/em_maxwell_crosscheck.py\", line 243, in main\n    provenance['checkpoint_path']=str(args.checkpoint.relative_to(root))\n                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 682, in relative_to\n    raise ValueError(f\"{str(self)!r} is not in the subpath of {str(other)!r}\")\nValueError: 'research/papers/two_sided_charge_light/calculations/option_b/em/_scratch/e1_L128_state.npz' is not in the subpath of '/var/projects/toy_physics/research/papers/two_sided_charge_light'\n",
+      "interpretation": "Complete numerical result is retained without rerun. The terminal exception is the optional checkpoint-path annotation after the completed JSON was saved; no clean process exit or outer receipt is inferred."
+    }
+  ],
+  "problems": [],
+  "reproduction_scope": "This builder requires original runtime logs; ordinary standalone reproduction consumes this serialized record and never executes the builder or a physics solver."
+}

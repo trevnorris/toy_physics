@@ -1,0 +1,895 @@
+{
+  "dimensions": {
+    "basis": [
+      "M",
+      "L",
+      "T",
+      "Q"
+    ],
+    "Theta": "dimensionless radians",
+    "registry": {
+      "L": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "T": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "w": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "c_b": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "sigma_b": [
+        1,
+        -1,
+        -2,
+        0
+      ],
+      "kappa_K": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "mu_psi": [
+        0,
+        -1,
+        0,
+        0
+      ],
+      "psi_A1": [
+        "1/2",
+        "1/2",
+        -1,
+        0
+      ],
+      "A0": [
+        1,
+        2,
+        -2,
+        -1
+      ],
+      "Ai": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "mu0": [
+        1,
+        1,
+        0,
+        -2
+      ],
+      "eps0": [
+        -1,
+        -3,
+        2,
+        2
+      ],
+      "u": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "theta": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "ell_lat": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "rho_el": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "lambda_el": [
+        1,
+        -1,
+        -2,
+        0
+      ],
+      "mu_el": [
+        1,
+        -1,
+        -2,
+        0
+      ],
+      "kappa_c": [
+        1,
+        -1,
+        -2,
+        0
+      ],
+      "I_rot": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "K_rot": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "K_div": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "psi_A2": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rho_psi": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "c_psi": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "c_T": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "omega_psi": [
+        0,
+        0,
+        -1,
+        0
+      ],
+      "W": [
+        0,
+        -1,
+        0,
+        1
+      ],
+      "p1": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "p2": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "hbar": [
+        1,
+        2,
+        -1,
+        0
+      ]
+    },
+    "terms": [
+      {
+        "term": "A1 tension",
+        "factors": {
+          "sigma_b": 1
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A1 curvature_squared",
+        "factors": {
+          "kappa_K": 1,
+          "L": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A1 scalar spatial gradient",
+        "factors": {
+          "psi_A1": 2,
+          "L": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A1 scalar time gradient",
+        "factors": {
+          "psi_A1": 2,
+          "T": -2,
+          "c_b": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A1 scalar mass",
+        "factors": {
+          "mu_psi": 2,
+          "psi_A1": 2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A1 Maxwell spatial",
+        "factors": {
+          "mu0": -1,
+          "Ai": 2,
+          "L": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A1 Maxwell temporal",
+        "factors": {
+          "mu0": -1,
+          "Ai": 2,
+          "T": -2,
+          "c_b": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 elastic kinetic",
+        "factors": {
+          "rho_el": 1,
+          "u": 2,
+          "T": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 Lam\u00e9 trace",
+        "factors": {
+          "lambda_el": 1
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 shear",
+        "factors": {
+          "mu_el": 1
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 lattice dispersion",
+        "factors": {
+          "mu_el": 1,
+          "ell_lat": 2,
+          "u": 2,
+          "L": -4
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 rotation inertia",
+        "factors": {
+          "I_rot": 1,
+          "T": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 rotation curl",
+        "factors": {
+          "K_rot": 1,
+          "L": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 rotation divergence",
+        "factors": {
+          "K_div": 1,
+          "L": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 Cosserat",
+        "factors": {
+          "kappa_c": 1
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 scalar kinetic",
+        "factors": {
+          "rho_psi": 1,
+          "T": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 scalar gradient",
+        "factors": {
+          "rho_psi": 1,
+          "c_psi": 2,
+          "L": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 scalar mass",
+        "factors": {
+          "rho_psi": 1,
+          "omega_psi": 2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 W kinetic including Lie transport",
+        "factors": {
+          "mu0": 1,
+          "W": 2,
+          "T": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "term": "A2 W curl including photoelastic terms",
+        "factors": {
+          "eps0": -1,
+          "W": 2,
+          "L": -2
+        },
+        "dimension": [
+          1,
+          -1,
+          -2,
+          0
+        ],
+        "minus_energy_density": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "A1_F0i_terms": [
+      [
+        1,
+        1,
+        -2,
+        -1
+      ],
+      [
+        1,
+        1,
+        -2,
+        -1
+      ]
+    ],
+    "eps_mu_minus_cb_inverse_squared": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "A1_metric_component_rule": "[g_mu_nu]=L^2/[x_mu x_nu]; the determinant divided by c_b^2 is dimensionless. K_mu_nu=w_mu_nu/sqrt(D) gives K^mu_nu K_mu_nu dimension L^-2.",
+    "A2_geometric_factors": "F,J,e,theta,p1,p2 dimensionless; v_el=L/T; each Lie term has [W]/T.",
+    "quantum_loop_strength": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "scalar_finite_source": {
+    "oscillating": {
+      "S_Fourier": "Matrix([[pi**(3/2)*a_p*psi_amp**2*rho_psi*(4*a_p**2*(-omega_p**2 + omega_psi**2) + c_psi**2*(a_p**2*qx**2 - 2) - c_psi**2*(a_p**2*qy**2 - 2) - c_psi**2*(a_p**2*qz**2 - 2))*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/16, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qy*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8], [pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qy*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8, pi**(3/2)*a_p*psi_amp**2*rho_psi*(4*a_p**2*(-omega_p**2 + omega_psi**2) - c_psi**2*(a_p**2*qx**2 - 2) + c_psi**2*(a_p**2*qy**2 - 2) - c_psi**2*(a_p**2*qz**2 - 2))*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/16, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qy*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8], [pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qy*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8, pi**(3/2)*a_p*psi_amp**2*rho_psi*(4*a_p**2*(-omega_p**2 + omega_psi**2) - c_psi**2*(a_p**2*qx**2 - 2) - c_psi**2*(a_p**2*qy**2 - 2) + c_psi**2*(a_p**2*qz**2 - 2))*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/16]])",
+      "longitudinal_P_plus_Bq2": "pi**(3/2)*a_p*psi_amp**2*rho_psi*(a_p**2*c_psi**2*qx**2 + a_p**2*c_psi**2*qy**2 + a_p**2*c_psi**2*qz**2 - 4*a_p**2*omega_p**2 + 4*a_p**2*omega_psi**2 + 2*c_psi**2)/16",
+      "P": "pi**(3/2)*a_p*psi_amp**2*rho_psi*(-2*a_p**2*omega_p**2 + 2*a_p**2*omega_psi**2 + c_psi**2)/8",
+      "B": "pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*rho_psi/16",
+      "pair_U_ell_zero_exact": "-sqrt(2)*pi**(3/2)*psi_amp**4*rho_psi**2*(R**4*c_psi**4 + 8*R**2*a_p**4*c_psi**2*omega_p**2 - 8*R**2*a_p**4*c_psi**2*omega_psi**2 - 14*R**2*a_p**2*c_psi**4 + 16*a_p**8*omega_p**4 - 32*a_p**8*omega_p**2*omega_psi**2 + 16*a_p**8*omega_psi**4 - 40*a_p**6*c_psi**2*omega_p**2 + 40*a_p**6*c_psi**2*omega_psi**2 + 31*a_p**4*c_psi**4)*exp(-R**2/(2*a_p**2))/(1024*a_p**5*(lambda_el + 2*mu_el))"
+    },
+    "static": {
+      "S_Fourier": "Matrix([[pi**(3/2)*a_p*psi_amp**2*rho_psi*(4*a_p**2*omega_psi**2 + c_psi**2*(a_p**2*qx**2 - 2) - c_psi**2*(a_p**2*qy**2 - 2) - c_psi**2*(a_p**2*qz**2 - 2))*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qy*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/4, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/4], [pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qy*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/4, pi**(3/2)*a_p*psi_amp**2*rho_psi*(4*a_p**2*omega_psi**2 - c_psi**2*(a_p**2*qx**2 - 2) + c_psi**2*(a_p**2*qy**2 - 2) - c_psi**2*(a_p**2*qz**2 - 2))*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qy*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/4], [pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qx*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/4, pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*qy*qz*rho_psi*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/4, pi**(3/2)*a_p*psi_amp**2*rho_psi*(4*a_p**2*omega_psi**2 - c_psi**2*(a_p**2*qx**2 - 2) - c_psi**2*(a_p**2*qy**2 - 2) + c_psi**2*(a_p**2*qz**2 - 2))*exp(-a_p**2*(qx**2 + qy**2 + qz**2)/4)/8]])",
+      "longitudinal_P_plus_Bq2": "pi**(3/2)*a_p*psi_amp**2*rho_psi*(a_p**2*c_psi**2*qx**2 + a_p**2*c_psi**2*qy**2 + a_p**2*c_psi**2*qz**2 + 4*a_p**2*omega_psi**2 + 2*c_psi**2)/8",
+      "P": "pi**(3/2)*a_p*psi_amp**2*rho_psi*(2*a_p**2*omega_psi**2 + c_psi**2)/4",
+      "B": "pi**(3/2)*a_p**3*c_psi**2*psi_amp**2*rho_psi/8",
+      "pair_U_ell_zero_exact": "-sqrt(2)*pi**(3/2)*psi_amp**4*rho_psi**2*(R**4*c_psi**4 - 8*R**2*a_p**4*c_psi**2*omega_psi**2 - 14*R**2*a_p**2*c_psi**4 + 16*a_p**8*omega_psi**4 + 40*a_p**6*c_psi**2*omega_psi**2 + 31*a_p**4*c_psi**4)*exp(-R**2/(2*a_p**2))/(256*a_p**5*(lambda_el + 2*mu_el))"
+    }
+  },
+  "generic_direction_modes": {
+    "k_hat": "Matrix([[sqrt(21)/21], [2*sqrt(21)/21], [4*sqrt(21)/21]])",
+    "generic_eigenvalues": [
+      0.9999999999999997,
+      1.0000000000000007,
+      4.000000000000003,
+      5.4999999999999964,
+      5.999999999999999,
+      5.999999999999999
+    ],
+    "z_eigenvalues": [
+      1.0,
+      1.0,
+      4.0,
+      5.5,
+      6.0,
+      6.0
+    ],
+    "maximum_difference": 3.552713678800501e-15
+  },
+  "loop_vertex_direct_parent_checks": [
+    {
+      "polarization": 0,
+      "field": "psi",
+      "symbolic_cubic": [
+        0.0,
+        0.08654411169744539
+      ],
+      "symbolic_quartic": [
+        0.012760675199999997,
+        0.0
+      ],
+      "direct_parent_variations": [
+        {
+          "delta": 0.001,
+          "cubic": [
+            0.0,
+            0.08654411169744537
+          ],
+          "quartic": [
+            0.012760675197065474,
+            0.0
+          ],
+          "cubic_abs_error": 1.3877787807814457e-17,
+          "quartic_abs_error": 2.934522416730978e-12
+        },
+        {
+          "delta": 0.0005,
+          "cubic": [
+            0.0,
+            0.08654411169744537
+          ],
+          "quartic": [
+            0.012760675183187686,
+            0.0
+          ],
+          "cubic_abs_error": 1.3877787807814457e-17,
+          "quartic_abs_error": 1.6812310224545435e-11
+        }
+      ]
+    },
+    {
+      "polarization": 0,
+      "field": "W",
+      "symbolic_cubic": [
+        0.0,
+        -0.0016922881433136595
+      ],
+      "symbolic_quartic": [
+        0.01097586,
+        0.0
+      ],
+      "direct_parent_variations": [
+        {
+          "delta": 0.001,
+          "cubic": [
+            0.0,
+            -0.0016922904856999236
+          ],
+          "quartic": [
+            0.010975859584053116,
+            0.0
+          ],
+          "cubic_abs_error": 2.342386264120311e-09,
+          "quartic_abs_error": 4.159468845743586e-10
+        },
+        {
+          "delta": 0.0005,
+          "cubic": [
+            0.0,
+            -0.0016922887289102264
+          ],
+          "quartic": [
+            0.010975859894568618,
+            0.0
+          ],
+          "cubic_abs_error": 5.855965668974394e-10,
+          "quartic_abs_error": 1.0543138237451011e-10
+        }
+      ]
+    },
+    {
+      "polarization": 1,
+      "field": "psi",
+      "symbolic_cubic": [
+        0.0,
+        0.0
+      ],
+      "symbolic_quartic": [
+        0.0,
+        0.0
+      ],
+      "direct_parent_variations": [
+        {
+          "delta": 0.001,
+          "cubic": [
+            0.0,
+            0.0
+          ],
+          "quartic": [
+            0.0,
+            0.0
+          ],
+          "cubic_abs_error": 0.0,
+          "quartic_abs_error": 0.0
+        },
+        {
+          "delta": 0.0005,
+          "cubic": [
+            0.0,
+            0.0
+          ],
+          "quartic": [
+            0.0,
+            0.0
+          ],
+          "cubic_abs_error": 0.0,
+          "quartic_abs_error": 0.0
+        }
+      ]
+    },
+    {
+      "polarization": 1,
+      "field": "W",
+      "symbolic_cubic": [
+        0.0,
+        0.0
+      ],
+      "symbolic_quartic": [
+        -0.0005080320000000001,
+        0.0
+      ],
+      "direct_parent_variations": [
+        {
+          "delta": 0.001,
+          "cubic": [
+            0.0,
+            0.0
+          ],
+          "quartic": [
+            -0.0005080319984140935,
+            0.0
+          ],
+          "cubic_abs_error": 0.0,
+          "quartic_abs_error": 1.5859065363027502e-12
+        },
+        {
+          "delta": 0.0005,
+          "cubic": [
+            0.0,
+            0.0
+          ],
+          "quartic": [
+            -0.0005080319984140935,
+            0.0
+          ],
+          "cubic_abs_error": 0.0,
+          "quartic_abs_error": 1.5859065363027502e-12
+        }
+      ]
+    },
+    {
+      "polarization": 2,
+      "field": "psi",
+      "symbolic_cubic": [
+        0.0,
+        -0.10141793600000001
+      ],
+      "symbolic_quartic": [
+        0.0012620447999999998,
+        0.0
+      ],
+      "direct_parent_variations": [
+        {
+          "delta": 0.001,
+          "cubic": [
+            0.0,
+            -0.10141794789359779
+          ],
+          "quartic": [
+            0.0012620423039955142,
+            0.0
+          ],
+          "cubic_abs_error": 1.189359777331589e-08,
+          "quartic_abs_error": 2.496004485562364e-09
+        },
+        {
+          "delta": 0.0005,
+          "cubic": [
+            0.0,
+            -0.10141793897340057
+          ],
+          "quartic": [
+            0.0012620442468858073,
+            0.0
+          ],
+          "cubic_abs_error": 2.973400553551997e-09,
+          "quartic_abs_error": 5.531141924683403e-10
+        }
+      ]
+    },
+    {
+      "polarization": 2,
+      "field": "W",
+      "symbolic_cubic": [
+        0.0,
+        0.034642968
+      ],
+      "symbolic_quartic": [
+        0.164338396,
+        0.0
+      ],
+      "direct_parent_variations": [
+        {
+          "delta": 0.001,
+          "cubic": [
+            0.0,
+            0.03464295297727937
+          ],
+          "quartic": [
+            0.164338338624892,
+            0.0
+          ],
+          "cubic_abs_error": 1.5022720629975783e-08,
+          "quartic_abs_error": 5.7375107997970076e-08
+        },
+        {
+          "delta": 0.0005,
+          "cubic": [
+            0.0,
+            0.03464296424431844
+          ],
+          "quartic": [
+            0.1643383816460342,
+            0.0
+          ],
+          "cubic_abs_error": 3.755681564354685e-09,
+          "quartic_abs_error": 1.435396579374526e-08
+        }
+      ]
+    }
+  ],
+  "base_commit": "54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+  "source_sha256": "3fc0ce08914cc8fa6ba0458527ed3410f641181d17d0a07a32a5e53934d9c102"
+}

@@ -1,0 +1,14 @@
+{
+ "base_commit":"54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+ "inputs":{
+  "a1":"research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+  "a2":"research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+  "loops":"research/pde_ledger_v3/_measurements/paper4_stage1a_loops.json",
+  "summary":"research/pde_ledger_v3/_measurements/paper4_stage1a_summary.json"
+ },
+ "a1_parameters":{"c_b":1,"sigma_b":1,"kappa_K":1,"s_tilt":0,"k_x":0,"k_y":0},
+ "a2_parameters":{"rho_el":1,"I_rot":1,"lambda_el":2,"mu_el":1,"kappa_c":4,"K_rot":1,"K_div_theta":1.5,"ell_lat":0.2},
+ "photoelastic_parameters":{"p1":0.2,"p2":0.1},
+ "wave_grid":[0,2.2,160],"strain_grid":[-0.03,0.03,100],"angle_samples":150,
+ "metadata_output":"research/pde_ledger_v3/_measurements/paper4_stage1a_plot.json"
+}

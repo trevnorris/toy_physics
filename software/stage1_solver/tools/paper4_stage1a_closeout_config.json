@@ -1,0 +1,16 @@
+{
+ "base_commit":"54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+ "previous_manifest":"_scratch/s11c/paper4_stage1a_resume/preflight_manifest.json",
+ "preserve_files":["software/stage1_solver/tools/paper4_stage1a_dimensions.py","software/stage1_solver/tools/paper4_stage1a_dimensions_config.json","research/pde_ledger_v3/_measurements/paper4_stage1a_dimensions.json"],
+ "conventions":{"angle":"dimensionless radians; M,L,T,Q","packet_preparations":"user-specified prescribed scalar and curl Gaussians","loops":"zero temperature, explicit hbar, spatial cutoff, cubic and quartic parent vertices","time":"substrate t; Euclidean continuation for vacuum integrals only"},
+ "new_runs":[
+  {"name":"a1","directory":"_scratch/s11c/paper4_stage1a_a1","recorded_exit_code":0,"disposition":"completed"},
+  {"name":"a2","directory":"_scratch/s11c/paper4_stage1a_a2","recorded_exit_code":0,"disposition":"completed"},
+  {"name":"loops","directory":"_scratch/s11c/paper4_stage1a_loops","recorded_exit_code":0,"disposition":"completed"},
+  {"name":"checks","directory":"_scratch/s11c/paper4_stage1a_checks","recorded_exit_code":0,"disposition":"completed"},
+  {"name":"summary_first_attempt","directory":"_scratch/s11c/paper4_stage1a_summary","recorded_exit_code":1,"disposition":"failed before measurement; matrix shape error; source preserved before correction","failed_source":"_scratch/s11c/paper4_stage1a_summary/failed_source.py"},
+  {"name":"summary_second_attempt","directory":"_scratch/s11c/paper4_stage1a_summary_v2","recorded_exit_code":1,"disposition":"raw measurement emitted; plotting failed on symbolic e_z; no second repair"},
+  {"name":"variations","directory":"_scratch/s11c/paper4_stage1a_variations","recorded_exit_code":0,"disposition":"already running at stop; completed unchanged"}
+ ],
+ "artifact_globs":["software/stage1_solver/tools/paper4_stage1a_*.py","software/stage1_solver/tools/paper4_stage1a_*_config.json","research/pde_ledger_v3/_measurements/paper4_stage1a_*.json","software/stage1_solver/reports/paper4_stage1a_class_a*.md","software/stage1_solver/reports/figures/paper4_stage1a_*.png"]
+}

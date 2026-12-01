@@ -1,0 +1,56 @@
+{
+  "source_sha256": "a94ba7216c696b0f1be052c9709eb685dcf988893df251276056aedb9a32db1f",
+  "input_sha256": "613c4c2820c474ce8638c9a14a1862e2db2e21dc28ca4e05e95d313f040d56ce",
+  "dependency_sha256": {
+    "research/pde_ledger_v3/_measurements/unified_1pn_stage2_derivations.json": "bc770a8b1bd4e8a3fdb51e9107f6e2e55a359b810da04e8212f67fbbfd0af07e",
+    "research/pde_ledger_v3/_measurements/unified_1pn_stage2_corridor2_pf_and_binary.json": "af3ad93fbaaa69f9b4a8c6f8bb271dbfce4fe63ee4ca2d6f7b5d2a3aa33bed50",
+    "research/pde_ledger_v3/_measurements/cross_sector_trilogy_dimensional_audit.json": "a331745d88a4d5e0d0635b29ec96b2ec8fd540293a882b797be274aa361b0a0b"
+  },
+  "rows": [
+    {
+      "test": "single_channel_sensitivity",
+      "binary": "B1913+16",
+      "positive_power_budget": 0.002,
+      "f_bmon_squared_upper": 0.13590214013722762,
+      "f_delta_charge_squared_upper": 2.472058397008983e-07,
+      "f_Delta_s_squared_upper_T3b": 6.180145992522458e-08,
+      "scope": "Illustrative one-channel positive-power budgets at fixed GR orbit and masses; no likelihood, cancellations, simultaneous saturation or neutron-star sensitivity inference."
+    },
+    {
+      "test": "single_channel_sensitivity",
+      "binary": "J1738+0333",
+      "positive_power_budget": 0.34,
+      "f_bmon_squared_upper": 37647058823541.76,
+      "f_delta_charge_squared_upper": 9.140237391613093e-06,
+      "f_Delta_s_squared_upper_T3b": 2.2850593479032734e-06,
+      "scope": "Illustrative one-channel positive-power budgets at fixed GR orbit and masses; no likelihood, cancellations, simultaneous saturation or neutron-star sensitivity inference."
+    },
+    {
+      "test": "audit_totals",
+      "inherited_compatible": 98,
+      "inherited_deliberate_invalid": 3,
+      "new_checks": 110,
+      "new_compatible": 110,
+      "symbols": 220,
+      "new_mismatches": [],
+      "qualification": "Every encoded expression is evaluated; no claim of automated proof of every unparsed manuscript expression."
+    },
+    {
+      "test": "plot_inputs",
+      "continuum_exponent": -1.063863884953941,
+      "saved_exponent": -1.0664824949944463,
+      "point_T1_ratios": [
+        1.0,
+        0.810873746295925,
+        0.3803628871563654
+      ],
+      "finite_T1_ratios": [
+        1.0,
+        1.1323217036561943,
+        0.5827699024073967
+      ]
+    }
+  ],
+  "figure": "software/stage1_solver/reports/figures/unified_1pn_stage2_closeout.png",
+  "figure_sha256": "92bc8ddab61db05b1e7f4ee9f140871a2c4de3be63face02159d78e2c9c65008"
+}

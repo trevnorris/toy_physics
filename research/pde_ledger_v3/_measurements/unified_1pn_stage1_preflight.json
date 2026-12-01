@@ -1,0 +1,185 @@
+{
+  "base_commit": "ba1431e7a1ce667e629bd227e3ed23a64b9c630a",
+  "status": "Partial structural preflight; live comparisons blocked by unspecified action/response completions",
+  "config": {
+    "base_commit": "ba1431e7a1ce667e629bd227e3ed23a64b9c630a",
+    "alpha_H_decimal": "0.2654091996458332",
+    "kappa_scan": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "beta_examples": [
+      0,
+      1,
+      2
+    ],
+    "figure_output": "software/stage1_solver/reports/figures/unified_1pn_stage1_preflight.png",
+    "literature": {
+      "PPN_comparator": "https://arxiv.org/abs/1403.7377",
+      "nonlinear_spin2": "https://arxiv.org/abs/gr-qc/0411023",
+      "massless_massive_ghost_distinction": "https://arxiv.org/abs/1105.3735"
+    },
+    "evidence": [
+      "docs/notes/paper3_1pn_relativistic_synthesis_notes_2026-11-29.md",
+      "docs/notes/gravitational_waves_tensor_hurdle_2026-11-27.md",
+      "research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json",
+      "research/pde_ledger_v3/steps/S17_post_newtonian_ladder.md",
+      "software/stage1_solver/reports/zero_pn_effective_closeout.md",
+      "software/stage1_solver/reports/charge_light_stage2_dynamics.md",
+      "research/papers/two_sided_charge_light/manuscript.tex"
+    ]
+  },
+  "source_sha256": "68bdfa9278ead96e5267c7c03daec81ced9c3e1385884f5c1c9fa135005615c4",
+  "input_sha256": "cc03b973cbc48690bf6755edc9ba807168636bf2cbaa1826767ddc0b16b50051",
+  "evidence_sha256": {
+    "docs/notes/paper3_1pn_relativistic_synthesis_notes_2026-11-29.md": "7c7acb1da354155d9058a9df9d9339e2fb6ff756ef714958aa8fa0905f1d2082",
+    "docs/notes/gravitational_waves_tensor_hurdle_2026-11-27.md": "e91208ee283a5ca9a2d3643c5b904e5a7de745c840ebefd9c726c4aa3de574f8",
+    "research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json": "cc35868b2a236df0618fa93ad13219fcd362644bcabf0b3860a11fb30ab6d43c",
+    "research/pde_ledger_v3/steps/S17_post_newtonian_ladder.md": "3dc241f4aa1d141492ddef9ac16cc1bf6ce409154720f53978d485e896668588",
+    "software/stage1_solver/reports/zero_pn_effective_closeout.md": "c4e92100c563eb826f61b3dd7fd33ee4378902a63dbfb497ab03451b9ed653bc",
+    "software/stage1_solver/reports/charge_light_stage2_dynamics.md": "425469c8722503c423b35ef3926ee357a9072599c2a8eeedefd9e52f6eb7e509",
+    "research/papers/two_sided_charge_light/manuscript.tex": "7fdc800339a15063f3f0c73cfe684d0902dede67895f513790c4770930cff22b"
+  },
+  "rows": [
+    {
+      "test": "clock_coscaling",
+      "convention": "n_X=d ln X/d ln H_slab; q_e,hbar fixed; target clock slope alpha_H/2",
+      "speed_slope": "-n_epsilon/2 - n_mu/2",
+      "impedance_slope": "-n_epsilon/2 + n_mu/2",
+      "alpha_em_slope": "-n_epsilon/2 + n_mu/2",
+      "bohr_slope": "-2*n_epsilon + n_mass",
+      "cavity_slope": "-n_epsilon/2 - n_length - n_mu/2",
+      "throat_slope": "-n_epsilon/2 - n_mu/2 - n_radius",
+      "full_solution": [
+        {
+          "n_epsilon": "-alpha_H",
+          "n_length": "alpha_H/2",
+          "n_mass": "-3*alpha_H/2",
+          "n_mu": "-alpha_H",
+          "n_radius": "alpha_H/2"
+        }
+      ],
+      "unmatched_fixed_mass_clock_slopes": {
+        "atomic": "0",
+        "fixed_length_cavity": "alpha_H",
+        "fixed_radius_throat": "alpha_H"
+      },
+      "matched_impedance_but_fixed_mass_atomic_slope": "2*alpha_H"
+    },
+    {
+      "test": "T1_quadratic_spectrum",
+      "gram": "Matrix([[1, 0, 0, 0, 0], [0, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 0], [0, 0, 0, 0, 1]])",
+      "divergence_gram": "Matrix([[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 1/2, 0, 0], [0, 0, 0, 1/2, 0], [0, 0, 0, 0, 2/3]])",
+      "speed_squared": [
+        "K_Q/rho_Q",
+        "K_Q/rho_Q",
+        "(K_Q + K_div/2)/rho_Q",
+        "(K_Q + K_div/2)/rho_Q",
+        "(K_Q + 2*K_div/3)/rho_Q"
+      ],
+      "real_basis_helicity_blocks": [
+        "abs2",
+        "abs2",
+        "abs1",
+        "abs1",
+        "0"
+      ],
+      "kinetic_eigenvalues": [
+        "rho_Q",
+        "rho_Q",
+        "rho_Q",
+        "rho_Q",
+        "rho_Q"
+      ],
+      "rest_dust_Tij_couplings": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "qualification": "Positive rho_Q and K_Q,K_div>=0 give positive kinetic/gradient energy, but all five branches remain gapless. T_ij-only coupling supplies no Newton force between static pressureless sources."
+    },
+    {
+      "test": "T2_missing_nonlinear_coefficient",
+      "test_particle_L_over_m": "-U**2*beta_PPN*z + U**2*z/2 + U*gamma_PPN*v_squared*z + U*v_squared*z/2 + U + v_squared**2*z/8 + v_squared/2",
+      "PPN_perihelion_ratio": "-beta_PPN/3 + 2*gamma_PPN/3 + 2/3",
+      "gamma_one_examples": [
+        {
+          "beta": 0,
+          "ratio": "4/3"
+        },
+        {
+          "beta": 1,
+          "ratio": "1"
+        },
+        {
+          "beta": 2,
+          "ratio": "2/3"
+        }
+      ],
+      "qualification": "Kinematic PPN coefficient-sensitivity examples, not three constructed consistent tensor theories. Quadratic spin-2 plus linear source does not determine nonlinear beta or full EIH."
+    },
+    {
+      "test": "S1_named_Nordstrom_II_comparison",
+      "conformal_factor": "Omega=1-U/c^2 for exterior static solution",
+      "beta": "1/2",
+      "gamma": "-1",
+      "ratio": "-1/6",
+      "qualification": "Conditional on full universal Nordstrom-II matter/field action and isolated conserved support stress; trace/Laue statement alone is not the action. PPN ratio is an external comparator, not a live orbit measurement."
+    },
+    {
+      "test": "S2_missing_response",
+      "illustrative_pair_term": "V_N/c^2 [kappa_sub/2*(v1^2+v2^2)+b_velocity*v1.v2+c_anisotropic*(n.v1)*(n.v2)]",
+      "common_boost_at_rest_coefficient": "c_anisotropic*n_dot_w_squared + w_squared*(b_velocity + kappa_sub)",
+      "controls": [
+        {
+          "kappa_sub": -1,
+          "b0_c0_w2_coefficient": -1,
+          "b_minus_kappa_c0_w2_coefficient": 0
+        },
+        {
+          "kappa_sub": 0,
+          "b0_c0_w2_coefficient": 0,
+          "b_minus_kappa_c0_w2_coefficient": 0
+        },
+        {
+          "kappa_sub": 1,
+          "b0_c0_w2_coefficient": 1,
+          "b_minus_kappa_c0_w2_coefficient": 0
+        },
+        {
+          "kappa_sub": 2,
+          "b0_c0_w2_coefficient": 2,
+          "b_minus_kappa_c0_w2_coefficient": 0
+        }
+      ],
+      "ram_pressure_potential_conversion": "delta_Delta_phi=t_conv*delta_p/rho_3; kappa_sub=-1+t_conv*c^2/Delta_phi for this illustrative linear conversion law",
+      "qualification": "b_velocity,c_anisotropic,nonlinear potential and response inertia not fixed by D_mass(v). This is an underdetermination witness, not an alpha1/alpha2 calculation. t_conv has units time, since Delta_phi is a velocity potential."
+    },
+    {
+      "test": "optical_local_2PN",
+      "input_law": "c(H)^2/c0^2=h/[(1-2 alpha_H)h+2 alpha_H]",
+      "index_series": "-alpha_H**2*beta1**2*u**2/2 + alpha_H*beta1**2*u**2 + alpha_H*beta1*u - alpha_H*beta2*u**2 + 1",
+      "matched_beta1": "2/alpha_H",
+      "linear_thinning_quadratic": "-2 + 4/alpha_H",
+      "matched_beta2": "-(15*alpha_H - 16)/(4*alpha_H**2)",
+      "quadratic_H_discriminant": "3*(5*alpha_H - 4)/alpha_H**2",
+      "numeric": {
+        "alpha_H": 0.2654091996458332,
+        "beta1": 7.535533819735096,
+        "beta2": 42.65514403636809,
+        "linear_index_u2": 13.071067639470192
+      },
+      "strong_field_counterexample": "H/H0=1-beta1*u+beta2*u^2-A_cubic*u^3 has the same 2PN series and tends negative for A_cubic>0; a positive quadratic truncation alone is not a strong-field guarantee."
+    },
+    {
+      "test": "hybrid_normalization",
+      "point_source_Yukawa_force_fraction": "f_sc*(x + 1)*exp(-x)/(f_sc*(x + 1)*exp(-x) - f_sc + 1)",
+      "convention": "f_sc is the unscreened coupling fraction at r/ell_drain -> 0, x=r/ell_drain",
+      "qualification": "WEP requires composition charges; corrected universal-trace S1 and original no-EM-intake scalar have different WEP. Finite-source experiments require density/geometry form factors. No joint observational exclusion computed."
+    }
+  ]
+}

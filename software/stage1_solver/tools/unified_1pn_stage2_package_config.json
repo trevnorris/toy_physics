@@ -1,0 +1,12 @@
+{
+ "base_commit":"ba1431e7",
+ "stage1_manifest":"research/pde_ledger_v3/_measurements/unified_1pn_stage1_discriminators.json",
+ "audit":"research/pde_ledger_v3/_measurements/cross_sector_trilogy_dimensional_audit.json",
+ "review_source":"_scratch/review_unified_1pn_stage1/claude_review.txt",
+ "new_guard_logs":["_scratch/s11c/unified_1pn_stage2_derivations","_scratch/s11c/unified_1pn_stage2_corridor2_pf_and_binary","_scratch/s11c/cross_sector_trilogy_dimensional_audit","_scratch/s11c/unified_1pn_stage2_summary"],
+ "locked_papers":["research/papers/gliding_mouth_0pn/","research/papers/two_sided_charge_light/"],
+ "protected_notes":["docs/notes/paper4_microscopic_emergent_spin2_notes_2026-11-30.md","docs/notes/cross_sector_units_and_notation_todo_2026-11-29.md"],
+ "artifacts":["software/stage1_solver/reports/unified_1pn_stage1_discriminators.md","software/stage1_solver/reports/unified_1pn_stage1_methods.md","software/stage1_solver/reports/unified_1pn_stage2_closeout.md","software/stage1_solver/reports/unified_1pn_stage2_methods.md","software/stage1_solver/reports/figures/unified_1pn_stage2_closeout.png","research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json","STATUS.md","docs/throat_model_force_targets.md"],
+ "package_command":["python3","scripts/s11c_guarded_run.py","--pool","unified-1pn-stage2-package","--memory-gib","2","--log-directory","_scratch/s11c/unified_1pn_stage2_package","--","python3","software/stage1_solver/tools/unified_1pn_stage2_package.py","--input","software/stage1_solver/tools/unified_1pn_stage2_package_config.json","--output","research/pde_ledger_v3/_measurements/unified_1pn_stage2_closeout.json"],
+ "literature_sources":["https://arxiv.org/abs/hep-th/0606019","https://arxiv.org/abs/1105.3735","https://arxiv.org/abs/gr-qc/0411023","https://arxiv.org/abs/gr-qc/0509083","https://arxiv.org/abs/0801.1547","https://arxiv.org/abs/1710.05834","https://arxiv.org/abs/hep-ph/0106220","https://arxiv.org/abs/1307.2552","https://arxiv.org/abs/1606.02744","https://arxiv.org/abs/1205.1450","https://doi.org/10.1103/PhysRev.131.435","https://arxiv.org/abs/2002.11761"]
+}

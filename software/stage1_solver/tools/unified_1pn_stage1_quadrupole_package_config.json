@@ -1,0 +1,20 @@
+{
+  "base_commit": "ba1431e7",
+  "prior_manifest": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_discriminators.json",
+  "new_logs": ["_scratch/s11c/unified_1pn_stage1_quadrupole", "_scratch/s11c/unified_1pn_stage1_quadrupole_summary"],
+  "measurement": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+  "summary": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole_summary.json",
+  "old_wave": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_waves.json",
+  "preflight": "research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
+  "artifacts": [
+    "software/stage1_solver/tools/unified_1pn_stage1_quadrupole.py",
+    "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_config.json",
+    "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_summary.py",
+    "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_summary_config.json",
+    "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_package.py",
+    "software/stage1_solver/tools/unified_1pn_stage1_quadrupole_package_config.json",
+    "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole_summary.json",
+    "software/stage1_solver/reports/figures/unified_1pn_stage1_quadrupole.png"
+  ]
+}

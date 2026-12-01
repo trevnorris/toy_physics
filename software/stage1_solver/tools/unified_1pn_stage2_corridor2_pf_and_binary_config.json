@@ -1,0 +1,27 @@
+{
+ "base_commit":"ba1431e7",
+ "sources":["https://arxiv.org/abs/gr-qc/0509083","https://arxiv.org/abs/0801.1547","https://arxiv.org/abs/1710.05834","https://arxiv.org/abs/hep-ph/0106220","https://arxiv.org/abs/1307.2552","https://arxiv.org/abs/1606.02744","https://arxiv.org/abs/1205.1450"],
+ "alpha_limits":["0.0001","0.0000000016"],
+ "gw_delta_endpoints":["-3e-15","-2e-15","-1e-15","7e-16"],
+ "aether_points":{
+   "generic":["0.1","0.05","0.02","0.03"],
+   "large_c1_cancellation":["0.1","0.01","-0.099999999999999","-0.099999999"],
+   "small_regular":["1e-16","1e-16","0","0"]
+ },
+ "loaded_light_speed":"0.484346", "alpha_H":"0.2654091996458332",
+ "G_SI":6.67430e-11,"c_SI":299792458.0,"solar_mass_kg":1.98847e30,
+ "N_harm":128,"quadrature_nodes":16384,
+ "binaries":[
+  {"name":"B1913+16","e":0.6171334,"m1_Msun":1.4398,"m2_Msun":1.3886,"period_days":0.32299745,"source":"https://arxiv.org/abs/1606.02744","qualification":"User-specified illustrative masses; cited 2016 paper reports updated masses 1.438 and 1.390 solar masses."},
+  {"name":"J1738+0333","e":3.4e-7,"m1_Msun":1.46,"m2_Msun":0.181,"period_days":0.35479,"source":"https://arxiv.org/abs/1205.1450"}
+ ],
+ "mass_frequency_over_Omega":[0,0.5,1,2,5,10,30,100],
+ "scalar_states":[
+  {"model":"T3a_retained","f_sc":1,"zeta":0,"kappa":-1,"Delta_s_EM":0},
+  {"model":"T3a_retained","f_sc":1e-5,"zeta":0.5,"kappa":-1,"Delta_s_EM":0.002},
+  {"model":"T3b_parameterized","f_sc":1e-5,"b_mon":1,"Delta_s":0},
+  {"model":"T3b_parameterized","f_sc":1e-5,"b_mon":1,"Delta_s":0.01},
+  {"model":"T3b_parameterized","f_sc":1e-5,"b_mon":1,"Delta_s":0.15},
+  {"model":"T3b_parameterized","f_sc":1e-12,"b_mon":2,"Delta_s":0.15}
+ ]
+}

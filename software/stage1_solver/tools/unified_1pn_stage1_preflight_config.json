@@ -1,0 +1,21 @@
+{
+  "base_commit": "ba1431e7a1ce667e629bd227e3ed23a64b9c630a",
+  "alpha_H_decimal": "0.2654091996458332",
+  "kappa_scan": [-1, 0, 1, 2],
+  "beta_examples": [0, 1, 2],
+  "figure_output": "software/stage1_solver/reports/figures/unified_1pn_stage1_preflight.png",
+  "literature": {
+    "PPN_comparator": "https://arxiv.org/abs/1403.7377",
+    "nonlinear_spin2": "https://arxiv.org/abs/gr-qc/0411023",
+    "massless_massive_ghost_distinction": "https://arxiv.org/abs/1105.3735"
+  },
+  "evidence": [
+    "docs/notes/paper3_1pn_relativistic_synthesis_notes_2026-11-29.md",
+    "docs/notes/gravitational_waves_tensor_hurdle_2026-11-27.md",
+    "research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json",
+    "research/pde_ledger_v3/steps/S17_post_newtonian_ladder.md",
+    "software/stage1_solver/reports/zero_pn_effective_closeout.md",
+    "software/stage1_solver/reports/charge_light_stage2_dynamics.md",
+    "research/papers/two_sided_charge_light/manuscript.tex"
+  ]
+}

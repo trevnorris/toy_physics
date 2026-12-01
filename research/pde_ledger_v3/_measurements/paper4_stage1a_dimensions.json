@@ -1,0 +1,434 @@
+{
+  "base_commit": "54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+  "scope": "A2 parent Cosserat coupling dimensional preflight only",
+  "base_dimensions": [
+    "M",
+    "L",
+    "T",
+    "Q",
+    "Theta"
+  ],
+  "input_dimensions": {
+    "u": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "theta": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "energy_density": [
+      1,
+      -1,
+      -2,
+      0,
+      0
+    ]
+  },
+  "parent_term": "-kappa_c*((theta_0(x, y, z) + Derivative(u_1(x, y, z), z)/2 - Derivative(u_2(x, y, z), y)/2)**2 + (theta_1(x, y, z) - Derivative(u_0(x, y, z), z)/2 + Derivative(u_2(x, y, z), x)/2)**2 + (theta_2(x, y, z) + Derivative(u_0(x, y, z), y)/2 - Derivative(u_1(x, y, z), x)/2)**2)/2",
+  "expanded_parent_term": "-kappa_c*theta_0(x, y, z)**2/2 - kappa_c*theta_0(x, y, z)*Derivative(u_1(x, y, z), z)/2 + kappa_c*theta_0(x, y, z)*Derivative(u_2(x, y, z), y)/2 - kappa_c*theta_1(x, y, z)**2/2 + kappa_c*theta_1(x, y, z)*Derivative(u_0(x, y, z), z)/2 - kappa_c*theta_1(x, y, z)*Derivative(u_2(x, y, z), x)/2 - kappa_c*theta_2(x, y, z)**2/2 - kappa_c*theta_2(x, y, z)*Derivative(u_0(x, y, z), y)/2 + kappa_c*theta_2(x, y, z)*Derivative(u_1(x, y, z), x)/2 - kappa_c*Derivative(u_0(x, y, z), y)**2/8 + kappa_c*Derivative(u_0(x, y, z), y)*Derivative(u_1(x, y, z), x)/4 - kappa_c*Derivative(u_0(x, y, z), z)**2/8 + kappa_c*Derivative(u_0(x, y, z), z)*Derivative(u_2(x, y, z), x)/4 - kappa_c*Derivative(u_1(x, y, z), x)**2/8 - kappa_c*Derivative(u_1(x, y, z), z)**2/8 + kappa_c*Derivative(u_1(x, y, z), z)*Derivative(u_2(x, y, z), y)/4 - kappa_c*Derivative(u_2(x, y, z), x)**2/8 - kappa_c*Derivative(u_2(x, y, z), y)**2/8",
+  "curl_u": [
+    "-Derivative(u_1(x, y, z), z) + Derivative(u_2(x, y, z), y)",
+    "Derivative(u_0(x, y, z), z) - Derivative(u_2(x, y, z), x)",
+    "-Derivative(u_0(x, y, z), y) + Derivative(u_1(x, y, z), x)"
+  ],
+  "curl_u_dimensions": [
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "expanded_monomials": [
+    {
+      "expression": "-kappa_c*theta_0(x, y, z)**2/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 2"
+      ]
+    },
+    {
+      "expression": "-kappa_c*theta_1(x, y, z)**2/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 2"
+      ]
+    },
+    {
+      "expression": "-kappa_c*theta_2(x, y, z)**2/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 2"
+      ]
+    },
+    {
+      "expression": "-kappa_c*Derivative(u_0(x, y, z), y)**2/8",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "-kappa_c*Derivative(u_0(x, y, z), z)**2/8",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "-kappa_c*Derivative(u_1(x, y, z), x)**2/8",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "-kappa_c*Derivative(u_1(x, y, z), z)**2/8",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "-kappa_c*Derivative(u_2(x, y, z), x)**2/8",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "-kappa_c*Derivative(u_2(x, y, z), y)**2/8",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "kappa_c*theta_1(x, y, z)*Derivative(u_0(x, y, z), z)/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 1"
+      ]
+    },
+    {
+      "expression": "kappa_c*theta_2(x, y, z)*Derivative(u_1(x, y, z), x)/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 1"
+      ]
+    },
+    {
+      "expression": "kappa_c*theta_0(x, y, z)*Derivative(u_2(x, y, z), y)/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 1"
+      ]
+    },
+    {
+      "expression": "-kappa_c*theta_2(x, y, z)*Derivative(u_0(x, y, z), y)/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 1"
+      ]
+    },
+    {
+      "expression": "-kappa_c*theta_0(x, y, z)*Derivative(u_1(x, y, z), z)/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 1"
+      ]
+    },
+    {
+      "expression": "-kappa_c*theta_1(x, y, z)*Derivative(u_2(x, y, z), x)/2",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 1"
+      ]
+    },
+    {
+      "expression": "kappa_c*Derivative(u_0(x, y, z), y)*Derivative(u_1(x, y, z), x)/4",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "kappa_c*Derivative(u_0(x, y, z), z)*Derivative(u_2(x, y, z), x)/4",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    },
+    {
+      "expression": "kappa_c*Derivative(u_1(x, y, z), z)*Derivative(u_2(x, y, z), y)/4",
+      "dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ]
+    }
+  ],
+  "kappa_dimension_alternatives": [
+    {
+      "monomial_dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 1"
+      ],
+      "required_kappa_dimension": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "monomial_dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta + 2"
+      ],
+      "required_kappa_dimension": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "-2"
+      ]
+    },
+    {
+      "monomial_dimension": [
+        "k_M",
+        "k_L",
+        "k_T",
+        "k_Q",
+        "k_Theta"
+      ],
+      "required_kappa_dimension": [
+        "1",
+        "-1",
+        "-2",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "simultaneous_kappa_dimension_solutions": [],
+  "theta_variation_from_parent": [
+    {
+      "expression": "-kappa_c*theta_0(x, y, z) - kappa_c*Derivative(u_1(x, y, z), z)/2 + kappa_c*Derivative(u_2(x, y, z), y)/2",
+      "monomials": [
+        {
+          "expression": "kappa_c*Derivative(u_2(x, y, z), y)/2",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta"
+          ]
+        },
+        {
+          "expression": "-kappa_c*theta_0(x, y, z)",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta + 1"
+          ]
+        },
+        {
+          "expression": "-kappa_c*Derivative(u_1(x, y, z), z)/2",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta"
+          ]
+        }
+      ]
+    },
+    {
+      "expression": "-kappa_c*theta_1(x, y, z) + kappa_c*Derivative(u_0(x, y, z), z)/2 - kappa_c*Derivative(u_2(x, y, z), x)/2",
+      "monomials": [
+        {
+          "expression": "kappa_c*Derivative(u_0(x, y, z), z)/2",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta"
+          ]
+        },
+        {
+          "expression": "-kappa_c*theta_1(x, y, z)",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta + 1"
+          ]
+        },
+        {
+          "expression": "-kappa_c*Derivative(u_2(x, y, z), x)/2",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta"
+          ]
+        }
+      ]
+    },
+    {
+      "expression": "-kappa_c*theta_2(x, y, z) - kappa_c*Derivative(u_0(x, y, z), y)/2 + kappa_c*Derivative(u_1(x, y, z), x)/2",
+      "monomials": [
+        {
+          "expression": "kappa_c*Derivative(u_1(x, y, z), x)/2",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta"
+          ]
+        },
+        {
+          "expression": "-kappa_c*theta_2(x, y, z)",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta + 1"
+          ]
+        },
+        {
+          "expression": "-kappa_c*Derivative(u_0(x, y, z), y)/2",
+          "dimension": [
+            "k_M",
+            "k_L",
+            "k_T",
+            "k_Q",
+            "k_Theta"
+          ]
+        }
+      ]
+    }
+  ],
+  "MLTQ_projection_only": {
+    "action_reinterpreted": false,
+    "solutions": [
+      {
+        "k_L": "-1",
+        "k_M": "1",
+        "k_Q": "0",
+        "k_T": "-2"
+      }
+    ]
+  },
+  "completed_scope": [
+    "literal coupling expansion",
+    "local theta variation",
+    "independent-dimension compatibility equations"
+  ],
+  "not_evaluated": [
+    "remaining A1/A2 dimensions",
+    "mode spectra",
+    "matter-sourced solutions",
+    "metrics",
+    "equilibria",
+    "cubic vertices",
+    "loop corrections"
+  ],
+  "versions": {
+    "sympy": "1.14.0"
+  },
+  "source_sha256": "79ccbfe4357799e5bcae0fc02ed56e4f668d1bee2c3b2318f3f28adeee62f8c2",
+  "config_sha256": "cd9f7d6382148296766d346880753ef97a34bc783d15f219231e756c8a7d3a4f"
+}

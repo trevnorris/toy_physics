@@ -1,0 +1,16 @@
+{
+  "base_commit": "54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+  "completed_guard_directory": "_scratch/s11c/paper4_stage1a_dimensions",
+  "completed_guard_command": ["python3", "scripts/s11c_guarded_run.py", "--pool", "paper4-stage1a-dimensions", "--memory-gib", "2", "--log-directory", "_scratch/s11c/paper4_stage1a_dimensions", "--", "python3", "software/stage1_solver/tools/paper4_stage1a_dimensions.py", "--input", "software/stage1_solver/tools/paper4_stage1a_dimensions_config.json", "--output", "research/pde_ledger_v3/_measurements/paper4_stage1a_dimensions.json"],
+  "packaging_guard_command": ["python3", "scripts/s11c_guarded_run.py", "--pool", "paper4-stage1a-package", "--memory-gib", "2", "--log-directory", "_scratch/s11c/paper4_stage1a_package", "--", "python3", "software/stage1_solver/tools/paper4_stage1a_package.py", "--input", "software/stage1_solver/tools/paper4_stage1a_package_config.json", "--output", "research/pde_ledger_v3/_measurements/paper4_stage1a_class_a.json"],
+  "artifacts": [
+    "software/stage1_solver/tools/paper4_stage1a_dimensions.py",
+    "software/stage1_solver/tools/paper4_stage1a_dimensions_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1a_dimensions.json",
+    "software/stage1_solver/reports/paper4_stage1a_class_a.md",
+    "software/stage1_solver/reports/paper4_stage1a_class_a_methods.md",
+    "software/stage1_solver/reports/figures/paper4_stage1a_dimensions.png",
+    "software/stage1_solver/tools/paper4_stage1a_package.py",
+    "software/stage1_solver/tools/paper4_stage1a_package_config.json"
+  ]
+}

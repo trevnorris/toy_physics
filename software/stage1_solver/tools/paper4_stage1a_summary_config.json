@@ -1,0 +1,11 @@
+{
+ "base_commit":"54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+ "inputs":{
+  "a1":"research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+  "a2":"research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+  "loops":"research/pde_ledger_v3/_measurements/paper4_stage1a_loops.json",
+  "checks":"research/pde_ledger_v3/_measurements/paper4_stage1a_checks.json"
+ },
+ "mode_parameters":{"rho_el":1,"I_rot":1,"lambda_el":2,"mu_el":1,"kappa_c":4,"K_rot":1,"K_div_theta":1.5,"ell_lat":0.2},
+ "figure_output":"software/stage1_solver/reports/figures/paper4_stage1a_class_a.png"
+}

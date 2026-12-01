@@ -1,0 +1,6 @@
+{
+  "critical_band_halfwidths": [0.00025, 0.0005, 0.001, 0.0025],
+  "cases": [
+    {"name": "width_0_binary", "prior_output": "../results/binary_uniform.json", "phase_assignment": "binary_midpoint"}
+  ]
+}

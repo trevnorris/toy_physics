@@ -44,18 +44,28 @@ def main():
    c['producing_sources'] += ['calculations/verify_sympy.py','calculations/verify_wolfram.wl']
    c['configurations'].append('calculations/verification_config.json')
    c['evidence'].append({'path':'calculations/verification_summary.json','selector':'/checks','selection':'author-written symbolic verification only; exact equation coverage in calculations/README.md'})
+ # Separate author supplement; immutable evidence is not refreshed.
+ from supplement_claims import extend
+ extend(root,claims)
+ from pass5_provenance import extend as extend_pass5
+ extend_pass5(root,claims)
+ from pass6_provenance import extend as extend_pass6
+ extend_pass6(root,claims)
  # Fix original historical source spelling from the enumerated evidence rather than guessing.
  for c in claims:
   for field in ['producing_sources','configurations']:
    for s in c[field]:
     if not (root/s).is_file():raise FileNotFoundError((c['id'],s))
- (out/'CLAIM_EVIDENCE.json').write_text(json.dumps({'baseline':'3b9e18415017f3dcdee0f21771ab17ce8290fef8','claims':claims},indent=2)+'\n')
- md=['# Claim-to-evidence map','','All paths below are package-relative. JSON pointers are exact; the companion `CLAIM_EVIDENCE.json` enumerates each selected row, including its predicate. Numerical literals and windows are in `NUMBER_PROVENANCE.json` and `figures/FIGURE_DATA.json`. Original sources/configurations are frozen and hashed in `SOURCE_MANIFEST.json`. Pass 2 author-written calculations are separate and pin their own inputs, sources and results; see `calculations/README.md`. No archived solver is executed by this package.','','The recorded baseline review and the new manuscript validation have different scopes; see `REVIEW_STATUS.md`. A source hash proves identity, not scientific correctness.']
+ (out/'CLAIM_EVIDENCE.json').write_text(json.dumps({'baseline':'3b9e18415017f3dcdee0f21771ab17ce8290fef8','claims':claims,'supplement_manifest':{'path':'OPTION_B_MANIFEST.json','sha256':hashlib.sha256((root/'OPTION_B_MANIFEST.json').read_bytes()).hexdigest(),'status':'author-written post-baseline supplement; not yet independently reviewed'}},indent=2)+'\n')
+ md=['# Claim-to-evidence map','','All paths below are package-relative. JSON pointers are exact; the companion `CLAIM_EVIDENCE.json` enumerates each selected row, including its predicate. Numerical literals and windows are in `NUMBER_PROVENANCE.json` and `figures/FIGURE_DATA.json`. Original sources/configurations are frozen and hashed in `SOURCE_MANIFEST.json`. Author-written calculations are separate and pin their own inputs, sources and results; see `calculations/README.md` and `OPTION_B_MANIFEST.json`. The post-baseline controls are not yet independently reviewed. Build/figure/validation commands read stored outputs and do not execute physics or CAS; explicitly documented research-control commands are separate.','','The recorded baseline review and the new manuscript validation have different scopes; see `REVIEW_STATUS.md`. A source hash proves identity, not scientific correctness.']
  for c in claims:
   md+=['',f"## {c['id']} — {c['claim']}",'',f"Manuscript: {c['manuscript_section']}. **{c['kind']}**.",'',f"Assumptions: {c['assumptions']}",'','Reports: '+ '; '.join(f"[{Path(r['path']).stem}]({r['path']}), {r['section']}" for r in c['reports'])+'.','','Exact saved selectors:']
   byfile={}
   for e in c['evidence']:byfile.setdefault(e['path'],[]).append(e['selector'])
   for f,ss in byfile.items():md.append(f"- [{Path(f).name}]({f}): "+', '.join('`'+s+'`' for s in ss))
+  if c.get('review_status'):md+=['','Review scope: '+c['review_status']+'.']
+  if c.get('upstream_claim_ids'):md+=['','Upstream producing laws and frozen preparations: '+', '.join(c['upstream_claim_ids'])+'.']
+  if c.get('primary_sources'):md+=['','Primary sources: '+', '.join('['+k+']('+v+')' for k,v in c['primary_sources'].items())+'.']
   md+=['','Producing source: '+', '.join(f'[{Path(s).name}]({s})' for s in c['producing_sources'])+'.','', 'Configuration: '+(', '.join(f'[{Path(s).name}]({s})' for s in c['configurations']) if c['configurations'] else 'Embedded script constants / manifest command; no separate configuration asserted.')+'.','', '**Limit:** '+c['scientific_limitation']]
  (out/'CLAIM_EVIDENCE.md').write_text('\n'.join(md)+'\n')
  print('Indexed',len(claims),'claims and',sum(len(c['evidence']) for c in claims),'exact evidence selectors')

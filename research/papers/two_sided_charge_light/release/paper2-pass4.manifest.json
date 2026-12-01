@@ -1,0 +1,1933 @@
+{
+  "baseline_commit": "3b9e18415017f3dcdee0f21771ab17ce8290fef8",
+  "purpose": "Unpublished Pass 4 referee-inspection package; no license or publication status assigned",
+  "supplement_status": "Author-written post-baseline supplement controls; not yet independently reviewed",
+  "scope": "Explicit inventory; excludes runtime logs/checkpoints, caches, build products, literature scans and other checkout files",
+  "symbolic_layers": [
+    {
+      "control": "paired-CAS",
+      "checks": 116
+    },
+    {
+      "control": "P4-paired-CAS",
+      "checks": 40
+    }
+  ],
+  "author_dispositions": [
+    {
+      "id": "P4-face-assignment",
+      "status": "authorized_pending_execution",
+      "required": true,
+      "author_instruction": "Add the binary phase-assignment control (recommended)",
+      "reason": "The original Cartesian interval averages are staggered by half a normal-grid spacing, so translating a sharp interface cannot make both directional fractions pure. The authorized binary assignment is a distinct constitutive/quadrature control, not mere face alignment.",
+      "scientific_scope": "Compare an explicitly binary directional phase assignment with the existing cut-cell zero-width preparation on the declared stencil and window. Preserve all measured outcomes; near-unity transmission is not an acceptance criterion.",
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed",
+      "controls": [
+        {
+          "id": "P4-face-binary-uniform",
+          "kind": "author-authorized uniform binary phase-assignment PDE control; changed coefficient quadrature",
+          "sources": [
+            "calculations/option_b/pass4/optics/binary_uniform.py",
+            "calculations/option_b/pass4/optics/binary_diagnostics.py",
+            "calculations/option_b/pass4/optics/optics_diagnostics.py",
+            "calculations/option_b/graded_width_sweep.py"
+          ],
+          "configurations": [
+            "calculations/option_b/pass4/optics/configs/binary_uniform.json"
+          ],
+          "results": [
+            "calculations/option_b/pass4/optics/results/binary_uniform.json"
+          ],
+          "inputs": [],
+          "documents": [
+            "calculations/option_b/pass4/optics/BINARY_METHODS.md"
+          ],
+          "status_test": "completed_marker"
+        },
+        {
+          "id": "P4-face-binary-modal",
+          "kind": "author-authorized binary modal/eigenproblem diagnostic; changed coefficient quadrature",
+          "sources": [
+            "calculations/option_b/pass4/optics/binary_modal.py",
+            "calculations/option_b/pass4/optics/binary_diagnostics.py",
+            "calculations/option_b/pass4/optics/modal_uniform.py",
+            "calculations/option_b/pass4/optics/optics_diagnostics.py"
+          ],
+          "configurations": [
+            "calculations/option_b/pass4/optics/configs/binary_modal.json"
+          ],
+          "results": [
+            "calculations/option_b/pass4/optics/results/binary_modal_results.json"
+          ],
+          "inputs": [
+            "calculations/option_b/pass4/optics/results/binary_uniform.json"
+          ],
+          "status_test": "pass4_completed"
+        },
+        {
+          "id": "P4-face-binary-profile-reduction",
+          "kind": "stored binary modal-profile scalar reduction; no eigensolve",
+          "sources": [
+            "calculations/option_b/pass4/optics/reduce_modal_profiles.py"
+          ],
+          "configurations": [],
+          "results": [
+            "calculations/option_b/pass4/optics/results/binary_profile_summary.json"
+          ],
+          "inputs": [
+            "calculations/option_b/pass4/optics/results/binary_modal_results.json"
+          ],
+          "status_test": "pass4_completed",
+          "stored_data_reduction": {
+            "script": "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+            "input": "calculations/option_b/pass4/optics/results/binary_modal_results.json",
+            "output": "calculations/option_b/pass4/optics/results/binary_profile_summary.json",
+            "arguments": [],
+            "deterministic_outputs": [
+              "calculations/option_b/pass4/optics/results/binary_profile_summary.json"
+            ]
+          }
+        }
+      ],
+      "execution_status": "completed",
+      "execution_completion_basis": "All explicitly declared control outputs have their required completion marker; producing/input hashes are checked separately."
+    }
+  ],
+  "files": [
+    {
+      "path": "AUTHOR_DECISIONS.md",
+      "bytes": 4704,
+      "sha256": "ab0b53a1e2f08633628a189a9fa75e86e8e10527394f6b399c44edb35889dddc"
+    },
+    {
+      "path": "AUTHOR_REPORT.md",
+      "bytes": 2754,
+      "sha256": "40af2f652578fd1769399511dec2b6e074c4c06ac321842b78ef76755d56d5c5"
+    },
+    {
+      "path": "CLAIM_EVIDENCE.json",
+      "bytes": 344196,
+      "sha256": "03533fb1fc178c5c01bded9456fb5488235586c85c5b3a2cbf23b8222765b858"
+    },
+    {
+      "path": "CLAIM_EVIDENCE.md",
+      "bytes": 86942,
+      "sha256": "c7805f1fe52cf7a350a95d79f55020fc6920a9940f9f2b90c35404c6a80490ff"
+    },
+    {
+      "path": "LITERATURE.md",
+      "bytes": 26419,
+      "sha256": "b037e6dd94dbd754b7b49f166f0f1e1887345f277805aab03532f685adc225f6"
+    },
+    {
+      "path": "NUMBER_PROVENANCE.json",
+      "bytes": 18431688,
+      "sha256": "47162d4ec8f6a31c190027eb3ca31b8382ae3f92b60125ac4c67c872869f08eb"
+    },
+    {
+      "path": "OPTION_B_MANIFEST.json",
+      "bytes": 164695,
+      "sha256": "efe1b709146d294b75f67108b678aa00a6869ba464405f16e0044ecd6667c9fe"
+    },
+    {
+      "path": "PASS4_RESPONSE.md",
+      "bytes": 6388,
+      "sha256": "8946f46dba75f2094cf3cf7411ba848405051b35f0bd4b6733fce3163a3ea871"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5802,
+      "sha256": "3a5ec920f9737d9bb5180ee428dc2e184e95232434783f825367eb1f455bec84"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "bytes": 13645,
+      "sha256": "a576f662c61b144b45c658fac4cb9e2e8a59cc94f179dd618b1b917c4fb4bb8f"
+    },
+    {
+      "path": "REVIEW_STATUS.md",
+      "bytes": 12650,
+      "sha256": "f2f88f38f2abbf4aab857d7b76996cbc5c626308c4bc9a08e9c4cfa27af26d4e"
+    },
+    {
+      "path": "REVISION_RESPONSE.md",
+      "bytes": 8850,
+      "sha256": "a8fa6c8ce2dbbb7290656d6d9076182dcea0784c952e5d2b3434273d718cf09c"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 56129,
+      "sha256": "feb3f521254be1207f9b73df91a204818354bc0b22569f421505dce947989447"
+    },
+    {
+      "path": "SOURCE_SELECTION.json",
+      "bytes": 55992,
+      "sha256": "e0a0e3f2034166cbaafbbaad7687867687c461733dc00392a4fd1d80214bdbd9"
+    },
+    {
+      "path": "appendices.tex",
+      "bytes": 14090,
+      "sha256": "950dc05d7e9379fff9c63058a33ae2bc335d44b67beed99f7602a0e68cf3c46c"
+    },
+    {
+      "path": "assemble_provenance.py",
+      "bytes": 21790,
+      "sha256": "3c5eabd4164acc99a263a49e831def445728782fb30783f174af0ddf1d900b04"
+    },
+    {
+      "path": "build.sh",
+      "bytes": 879,
+      "sha256": "37a91f6cc003bdc6b183630819601727f3a618211816762d627399d1b575262e"
+    },
+    {
+      "path": "build_option_b_manifest.py",
+      "bytes": 21328,
+      "sha256": "3e721a23818d696ab3ecf04ecdec7456642692e58485cccd072e53d1c1e6ab7d"
+    },
+    {
+      "path": "calculations/README.md",
+      "bytes": 9387,
+      "sha256": "fdf6be374f1bec89e490a5b8d2686c932cb05f27320ae2cce139b88079da17ca"
+    },
+    {
+      "path": "calculations/b1_config.json",
+      "bytes": 539,
+      "sha256": "e01381512a93f4c6e087abfce659530627ffcd133b79750fd0ee3833be594c21"
+    },
+    {
+      "path": "calculations/b1_results.json",
+      "bytes": 112214,
+      "sha256": "12743946202e410a5210c8c35595b4440044c5c05d3b462277e17f417789cf09"
+    },
+    {
+      "path": "calculations/b1_saved_data.py",
+      "bytes": 5737,
+      "sha256": "3c0f09fd438797acef0ad70b62437255786af43fb0fdc6765d6893db5199998a"
+    },
+    {
+      "path": "calculations/option_b/README.md",
+      "bytes": 3160,
+      "sha256": "b92fecbdd4443c6bdcbe4c266657d31cfb3aaaac2a1cede21c62473a80dec61c"
+    },
+    {
+      "path": "calculations/option_b/analytics/FORMULAE.md",
+      "bytes": 7236,
+      "sha256": "1aed2f8f585571866dc0f24672b80b1520b014df13ea955d0ca81f04846e5cec"
+    },
+    {
+      "path": "calculations/option_b/analytics/README.md",
+      "bytes": 5014,
+      "sha256": "3ef257cdb4e9da3ab8d235eae9b29ba382725582219216db4af6b924e6b81c0c"
+    },
+    {
+      "path": "calculations/option_b/analytics/analytic_config.json",
+      "bytes": 3259,
+      "sha256": "cdb1a50ebee74ebd7dab2e40d1a96b589a7c192c6acabfd427501e2e43dbd4bb"
+    },
+    {
+      "path": "calculations/option_b/analytics/analytic_reductions.py",
+      "bytes": 11165,
+      "sha256": "d1f18c670ab4bdc0b8988da29782f12d153869a2658bf24fa32f06b2f9ecb1ed"
+    },
+    {
+      "path": "calculations/option_b/analytics/analytic_results.json",
+      "bytes": 27738,
+      "sha256": "68ca9249173ac95a36cdd625124b7c732e89ab09e14526ef6812dc0db28021e4"
+    },
+    {
+      "path": "calculations/option_b/em/EXECUTION_STATUS.json",
+      "bytes": 21090,
+      "sha256": "f1aa2ba88ad4ee6b44d27451a10c3cf52a1225345fc8bdec4e26696064097574"
+    },
+    {
+      "path": "calculations/option_b/em/README.md",
+      "bytes": 7957,
+      "sha256": "5023915bbceab0360fdf1af9bf0202019e89ec3a49db718f4c56f52c1f599b09"
+    },
+    {
+      "path": "calculations/option_b/em/RESULTS.md",
+      "bytes": 8709,
+      "sha256": "fca547c66967e3f2c7b9c989bdc1b62ab6832ddf36a9357d765952a762b7a377"
+    },
+    {
+      "path": "calculations/option_b/em/SELECTORS.md",
+      "bytes": 7009,
+      "sha256": "42d6e08328c018c9f04d483eae4494a179d447894725080217216e3eded781dc"
+    },
+    {
+      "path": "calculations/option_b/em/build_execution_status.py",
+      "bytes": 5633,
+      "sha256": "8a6a7501e0713da7da3ecfabfe1ec5097827d1cbcd48d499eb898eda14abfa7e"
+    },
+    {
+      "path": "calculations/option_b/em/e1_L128_config.json",
+      "bytes": 1146,
+      "sha256": "916a303663b9b0c1ad00bf8ce17c614d5888c50df50020befd505744985d83d7"
+    },
+    {
+      "path": "calculations/option_b/em/e1_L128_results.json",
+      "bytes": 138695,
+      "sha256": "d5f47d27fc79957a34e0753e9cc4eaf9d6418e4d63ffe512d891a6c640623a9d"
+    },
+    {
+      "path": "calculations/option_b/em/e1_L64_config.json",
+      "bytes": 1216,
+      "sha256": "4f6369a4bce6c022bb6599473d107142396f0f3428a15ba51b0158a95550a815"
+    },
+    {
+      "path": "calculations/option_b/em/e1_L64_results.json",
+      "bytes": 155797,
+      "sha256": "91dd94dd6eca4e8d62a92fc7d96c120166a05d930dc23b302f0a1fcc70dfde06"
+    },
+    {
+      "path": "calculations/option_b/em/e1_L96_config.json",
+      "bytes": 1144,
+      "sha256": "95ecdb3c8431f710f25f5b422f5445e38e664cdf8039ac7aa9deb2fd27d2c926"
+    },
+    {
+      "path": "calculations/option_b/em/e1_L96_results.json",
+      "bytes": 139667,
+      "sha256": "ca74d186bd624379e718e260592368bfc4fd65c8491e01aa9567763c2eb823e0"
+    },
+    {
+      "path": "calculations/option_b/em/e2_L64_config.json",
+      "bytes": 1208,
+      "sha256": "87641b5e2917c0f67431de153385a85b303821544dc17f49241daa20a83a6059"
+    },
+    {
+      "path": "calculations/option_b/em/e2_L64_results.json",
+      "bytes": 143109,
+      "sha256": "f305783aa9a4752f8e11b1bc6e9baf25686eba94b84af23fe3d536e3fa7370ad"
+    },
+    {
+      "path": "calculations/option_b/em/execution_status_config.json",
+      "bytes": 1173,
+      "sha256": "aa3347d430b71b67f5d6a1ffa9dd7c97a2cdbdd51e3863e1d94501e0464412d9"
+    },
+    {
+      "path": "calculations/option_b/em/summarize_em.py",
+      "bytes": 9225,
+      "sha256": "d0633245c04870590b7b1ce2f7e58c89f73ed49e55b773ebb1eca61559411f41"
+    },
+    {
+      "path": "calculations/option_b/em/summary_config.json",
+      "bytes": 380,
+      "sha256": "011429b3e21e1ff07434b01b05315628586fbebbd2a9e5664e430b0ebb5ca9e4"
+    },
+    {
+      "path": "calculations/option_b/em/summary_results.json",
+      "bytes": 125684,
+      "sha256": "f88fa207448e9cf727991e18823448bfd80d19238e11ca9f3631371284f261af"
+    },
+    {
+      "path": "calculations/option_b/em_maxwell_crosscheck.py",
+      "bytes": 13828,
+      "sha256": "fa14cf2d24f89609f513ce6b91b63d8512b65fa3f12b42c8fd40c1b0ee86cc31"
+    },
+    {
+      "path": "calculations/option_b/frozen_diagnostics.py",
+      "bytes": 2697,
+      "sha256": "30afaa34c691fa9765c547c5907a1f819ff19cee7a622c26f365b8323cf1d548"
+    },
+    {
+      "path": "calculations/option_b/frozen_diagnostics_config.json",
+      "bytes": 356,
+      "sha256": "1a0b741737c27e0f17a3ec8bf219b82b993dbd735930434c3cf429574b62b654"
+    },
+    {
+      "path": "calculations/option_b/frozen_diagnostics_results.json",
+      "bytes": 12192,
+      "sha256": "7c4971b9b524376d42a3fe28fff8efb261f2157bfc265f9559aba0f1f9c8631d"
+    },
+    {
+      "path": "calculations/option_b/graded_width_sweep.py",
+      "bytes": 12772,
+      "sha256": "ab0fa30084eaa89d2b03a2940d268fa6796d85d36dce302b7df6dd2122b2073e"
+    },
+    {
+      "path": "calculations/option_b/optics/README.md",
+      "bytes": 10533,
+      "sha256": "fbd7abace7bfbba0a76840712795c192570561baea1300ebbeb27f0816872d1e"
+    },
+    {
+      "path": "calculations/option_b/optics/RESULTS.md",
+      "bytes": 8961,
+      "sha256": "be1a1afcbb6b6cea97eecc7ed2ec35c4350202bf86a5aabab1105dee960e86dc"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/sharp_coarse_thin.json",
+      "bytes": 647,
+      "sha256": "8cfb5076d264bf378d6fdb44d930449d674d630653f172aa3f506bc5ee400562"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/sharp_coarse_uniform.json",
+      "bytes": 647,
+      "sha256": "d3cb1967eae7cf2db8c03b583ad7ab9b6188afd379c40c4f661d78701d4a7e4a"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_0_thin.json",
+      "bytes": 662,
+      "sha256": "5a57b74fc4ad67c7f87e59893e807bb097a1323fac305804284dc1a7776a79b4"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_0_uniform.json",
+      "bytes": 662,
+      "sha256": "f3535808e54e1aa621255621341f57944712ad0e45ebada7c6a24450dd9fd8e6"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_16_thin.json",
+      "bytes": 664,
+      "sha256": "b518bd5548c5213f9641b68fb8c5c29498a5416d01453d8232914f9bf1aa5bc6"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_16_uniform.json",
+      "bytes": 664,
+      "sha256": "c74418f8415b4af8c79ed91338dbe4b8cd4b2af8e2ea82c9394df112c971d7c4"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_32_thin.json",
+      "bytes": 664,
+      "sha256": "3df9e4e9d4962f4f9827732d7385cc33b006b3f39af016bbcb501fbbe677441b"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_32_uniform.json",
+      "bytes": 664,
+      "sha256": "2406a29a5b5b772ea2b27689b191b8f907df2375f355fcef3f356f17169bc605"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_4_thin.json",
+      "bytes": 662,
+      "sha256": "9d3754626e868696a111be86f74abc93e5e6501bb4f90807625e106f3d824c19"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_4_uniform.json",
+      "bytes": 662,
+      "sha256": "766952d9216a7be565965114a696ade76ca53dda0e0a2527681ed4286f96cf59"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_8_thin.json",
+      "bytes": 662,
+      "sha256": "c74c22f11f6569abbf0128b167d033c872c545e7f672fbab210cb01372b4cd21"
+    },
+    {
+      "path": "calculations/option_b/optics/configs/width_8_uniform.json",
+      "bytes": 662,
+      "sha256": "051b07bcdc7263150a352d77cbe1d9fe8b129bea4e8a2d1461dc10b26a49871b"
+    },
+    {
+      "path": "calculations/option_b/optics/results/sharp_coarse_thin.json",
+      "bytes": 137012,
+      "sha256": "4a1f5c690eda4bdd600f9a03c01dffe6b0098f2e489ad3219d338366b64c5ca8"
+    },
+    {
+      "path": "calculations/option_b/optics/results/sharp_coarse_uniform.json",
+      "bytes": 134558,
+      "sha256": "46ca57c417f37bc2f7389b60949fa6ee914ae1e4e2051a938c86feabe09b346f"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_0_thin.json",
+      "bytes": 241707,
+      "sha256": "3e2ff220cc785494dcd4d799fbd078171238de97152e12fb09bdd0454ef7d4f1"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_0_uniform.json",
+      "bytes": 240711,
+      "sha256": "c106939ed9b7ebf90a4567db3cdf860d24d8db81b21a9496b740a2fe5852d0f6"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_16_thin.json",
+      "bytes": 245095,
+      "sha256": "a7f1b6713673daab197b62223a8567fbfd510c6417a8fd7278bc986e5383a15d"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_16_uniform.json",
+      "bytes": 240817,
+      "sha256": "685cdaf4f70afb5fa17e02fb6d9aa50e165665c178cb11df5fe1dc0190a401bb"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_32_thin.json",
+      "bytes": 248479,
+      "sha256": "14d8250f69a30debecd9da2faa875925e20ccc1ede8db7b1bac10d36ce62468d"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_32_uniform.json",
+      "bytes": 240390,
+      "sha256": "e959de2d9eaa253fa8db5ff6870707d7dbe3c743c56ec68cc237d32f35bb75d0"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_4_thin.json",
+      "bytes": 242371,
+      "sha256": "120f006c91f01fbc2a36d4ca42d6311a4c2215bfec596b6f4451d4a6fc7eb508"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_4_uniform.json",
+      "bytes": 240832,
+      "sha256": "7f632535b3fce5984b93aa3e09d47cc26f3362ffc3aac775b1bbbd60376f3d7d"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_8_thin.json",
+      "bytes": 243219,
+      "sha256": "8189cbe91f3525be8998d1bca9cb6e3e76d16f2f024e8680fe9c1259f7d45f2a"
+    },
+    {
+      "path": "calculations/option_b/optics/results/width_8_uniform.json",
+      "bytes": 240789,
+      "sha256": "993870794ef060846d4f16f12e55781526ef0c9b2d9f0f74dca52a8dbd9d7e0d"
+    },
+    {
+      "path": "calculations/option_b/optics/run_width_campaign.py",
+      "bytes": 2242,
+      "sha256": "95d16ae531516829912cf94223604e894d20d44cb5ec81cf4e6e8cbd91a36ea4"
+    },
+    {
+      "path": "calculations/option_b/optics/sharp_solver_archived.py",
+      "bytes": 10288,
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547"
+    },
+    {
+      "path": "calculations/option_b/optics/summarize_optics.py",
+      "bytes": 13793,
+      "sha256": "e601d4c57120bf423c8e2eaab60b9573552fc4f6efef09a0d2e24fabb140e50e"
+    },
+    {
+      "path": "calculations/option_b/optics/summary_config.json",
+      "bytes": 2161,
+      "sha256": "478faf21994b9b7547d2890c67c3fd7e3796e426da36cb685e24aefcbd5e44b0"
+    },
+    {
+      "path": "calculations/option_b/optics/summary_results.json",
+      "bytes": 1486099,
+      "sha256": "a8aeeeef7e7d4bc983f168cd4003163d0e2415151c2b37e1ffb9546581202f86"
+    },
+    {
+      "path": "calculations/option_b/optics/width_campaign_config.json",
+      "bytes": 1613,
+      "sha256": "d50462701ffac97893958e2e66c53650cdfc23b877ad32664409e9a63894d817"
+    },
+    {
+      "path": "calculations/option_b/pass4/FACE_CONTROL_DECISION.json",
+      "bytes": 3143,
+      "sha256": "54c549b38f885e4f2c128283bfe64ae4558acc798fd4fbc98df1c85e57ec7c2f"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/FORMULAE.md",
+      "bytes": 7068,
+      "sha256": "5537028b0fac2b8322bbadf2ed70db4edee457e90b31092de182b5fd0593e152"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/LITERATURE_NOTES.md",
+      "bytes": 3800,
+      "sha256": "714051bb901602b1b26dc37c09be7d4fe9bfd35c083b34afb513e452f056baf8"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/README.md",
+      "bytes": 2014,
+      "sha256": "5406f28771c185f97c43801ce7478e73584b86cca4c49efe810a3a4258c4155e"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/RESULTS.md",
+      "bytes": 6266,
+      "sha256": "ef0f221f1afa6ffa595f509d51177374b705709aa56df5a3609118486af18b12"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/analytic_config.json",
+      "bytes": 1758,
+      "sha256": "ebaa5caf607a1b37201e5d3a07ee5b691584fe2a2c1debd79011053888008976"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/analytic_reductions.py",
+      "bytes": 10666,
+      "sha256": "37a3212199c08e360fdf1afca1d9e52edd2d5bacda86a41818cee7d1dceb7afa"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/analytic_results.json",
+      "bytes": 37999,
+      "sha256": "8f835c9f327dc27041b283f1faad9a778f6262a6287de190ecef52e7316d47c6"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/references_additions.bib",
+      "bytes": 531,
+      "sha256": "017d375b811ce7633443e7858cf4d31193e36d1bc2ff9f61bf852478196e2759"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/run_verification.py",
+      "bytes": 2905,
+      "sha256": "2e31db831e28847bcc7f39b4b8494b2aceba55a0f4f1f0f71f7e214f45c43aa8"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/sympy_results.json",
+      "bytes": 9659,
+      "sha256": "0619a97631a18a5d01ca94bc868e179b1dd4fdc4b05eaf1cb1d38991f4d0cb67"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/verification_config.json",
+      "bytes": 1228,
+      "sha256": "1cef084c6e278a44e80b4a2b868c2153e3d66933eb77b9c514da926ffd8bcb31"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/verification_summary.json",
+      "bytes": 9761,
+      "sha256": "9653b36eedc9a2b9b26f0e039420e1708d5744b87a7ab5cda97cba6fda4bb46b"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/verify_sympy.py",
+      "bytes": 6080,
+      "sha256": "17481fe97c6cb4814c77022f0a8e76269c16874cbd5dfd44aa611be5950c5534"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/verify_wolfram.wl",
+      "bytes": 5440,
+      "sha256": "d3300fef374bff0792472b3533fb4539297adabc650ac649742a51605abdfba6"
+    },
+    {
+      "path": "calculations/option_b/pass4/analytics/wolfram_results.json",
+      "bytes": 8932,
+      "sha256": "83ef3ef4665d81b14314c9246c291e2474add1c2c85e203ecfb1d7e60f5fcfdd"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/A_open_transfer_config.json",
+      "bytes": 809,
+      "sha256": "9be7e1e5c9a037d28ed34ded4c395bb999fdba01b987225b06d94cb9f36ae095"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/A_open_transfer_results.json",
+      "bytes": 167179,
+      "sha256": "444d0d49f62dffd69f0f2cf39081e0e9f53e56fbd2862f2ad1340d014ee935f9"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/B_closed_loop_config.json",
+      "bytes": 809,
+      "sha256": "9da372882b7a9cb0eeaec7767f95d7ae54cd7c247dff18ce20005a24df832cf5"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/B_closed_loop_results.json",
+      "bytes": 164906,
+      "sha256": "5aacc5fd7cf16798b7b90468dc1b564ae362b6b25de298ce7a637eb8519368a8"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/C_mismatch_01_config.json",
+      "bytes": 842,
+      "sha256": "e21df228b7ad5b4b3f8c798549ab14c07ca8b9d00db554461f9998749a43d33d"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/C_mismatch_01_results.json",
+      "bytes": 165818,
+      "sha256": "0f031985e1fcfbf08496ab8eadeb8db6da992d9f46768ae0a89a7d261ac6f614"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/README.md",
+      "bytes": 4731,
+      "sha256": "7a2d8e79a8ab23d0e604d629cca63397362a29f3344ee2af2a447fafee566b97"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/RESULTS.md",
+      "bytes": 6003,
+      "sha256": "6cb0e1844b0641c997881bd8aad845edf331cc1f4fa65f34f867654278aad35f"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/SOURCE_AUDIT.md",
+      "bytes": 3733,
+      "sha256": "7aa5d940ebaad1c19867ee3863d610b1c090fe6ca6e37e88b44bf39873d10c03"
+    },
+    {
+      "path": "calculations/option_b/pass4/attachment/attachment_null_split.py",
+      "bytes": 15106,
+      "sha256": "1b3414205d4c779a58ebb480dc16cce468047a43757a6d150ffafef398ad9d49"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/BINARY_METHODS.md",
+      "bytes": 6345,
+      "sha256": "fbf7caf0927d7727547d9a922fca9319b9a7c6ee1f0cc158ae8af747f9592bf9"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/FEASIBILITY.md",
+      "bytes": 8278,
+      "sha256": "f6cdb6562eae2b577fa816854324feda6d7b06313d6e8ef7639165ccd5ab9f28"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/README.md",
+      "bytes": 11365,
+      "sha256": "bf846b4224ce2e55a067586bf8438ef3aa7e093b1c2a3fe8c706a1993b4109ad"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/RESULTS.md",
+      "bytes": 18936,
+      "sha256": "ffaea1b39921ad9a42b06646c3cff6f6d035a1db538df1f4b5699c840ba10b9e"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/binary_diagnostics.py",
+      "bytes": 1802,
+      "sha256": "c44b491b5dfb0535600bc481ce896073e7883d813293b31e1d297c4077803c0a"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/binary_modal.py",
+      "bytes": 1642,
+      "sha256": "6471bccda82fa94c24f0b4fe7a4dfb3dbee924c650a49380c3c4ea4fc668225c"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/binary_uniform.py",
+      "bytes": 15076,
+      "sha256": "8774a6e40900b29a1674e5abfaffdcd75ff8b61652d70b648733808f2231d5ff"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/configs/binary_modal.json",
+      "bytes": 205,
+      "sha256": "13b6e8a7249dd15f3201759242fff851c1bfdf71a84fdbea12add0bce7aaa5bb"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/configs/binary_uniform.json",
+      "bytes": 781,
+      "sha256": "811b2e43c32325873260f59981f39f7b37320a965d5ab7b048d17b61e160b017"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/configs/modal_uniform.json",
+      "bytes": 537,
+      "sha256": "f84070b69870f72a22a6f37018999a37e31b37def23f0efbeced12dcfbd9ab9d"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/configs/packet_spectral_reference.json",
+      "bytes": 491,
+      "sha256": "74eeb353992520d3e28765f2e6dc04f578eb16da72baea068cceda4d254cd527"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/configs/sharp_coarse_thick.json",
+      "bytes": 659,
+      "sha256": "58146726c32ff96dc47b7a60de802724c3e9e9a8009875255f071d4fb3567a0e"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/configs/sharp_refine_thick.json",
+      "bytes": 659,
+      "sha256": "3466dce8e751bff8b837b65f96a387e62f9ea50cdd0ed113f4a89f5601f7072d"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/configs/summary.json",
+      "bytes": 1340,
+      "sha256": "a3388de1cff58ec25ca14281c01400e00abb39de46fb0ba05212dc9e5c149ec4"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/modal_uniform.py",
+      "bytes": 10048,
+      "sha256": "7248f58be7398c611fd3869b6c9b5f9d8a54b7246ce52ea5c68c2a2102b5d023"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/optics_diagnostics.py",
+      "bytes": 9949,
+      "sha256": "a6b4e41de61e31342a26d187182686f1f6f8de9e66dba68fb12d8dabe2119859"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/packet_spectral_reference.py",
+      "bytes": 6918,
+      "sha256": "adaecb529a300da7589b79da91c0dea635a3fb5ae5461b3c95fff7dc5c8deec6"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+      "bytes": 3164,
+      "sha256": "1aeddb219b2446c5b00769739e17b320885de7b90e4f81fe9e0798ae114ded8c"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/binary_modal_results.json",
+      "bytes": 855438,
+      "sha256": "be644fe5f09499fd0e4d217273782637f98a80b748d4d85694e0f9668703597d"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/binary_profile_summary.json",
+      "bytes": 1956,
+      "sha256": "5d4699951fe3cad35e9c7e8ddf00d8559b421cdfe82a686af30e28139c678794"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/binary_uniform.json",
+      "bytes": 243077,
+      "sha256": "3c4e003474aa609acbd0fe56612fe07d61c0e9b8b7e8a74747dd208c62fc1632"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/modal_profile_summary.json",
+      "bytes": 8944,
+      "sha256": "3576e1e9a5d91a768f50ef527536ff5079b49a4334c1de62426e8164f916f04f"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/modal_uniform_results.json",
+      "bytes": 4465450,
+      "sha256": "ef24646fe664f141f4bf5b293b530a53a6380d90cbd77df066f88a28c1272098"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/packet_spectral_reference.json",
+      "bytes": 955588,
+      "sha256": "9805727f11bff1787aadfd7ce0b74316f5b0580d725641af404d73b9302708b9"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/sharp_coarse_thick.json",
+      "bytes": 136438,
+      "sha256": "54612c8fcbae4ed998205b0329f5c89ca6d7b05d767344eef6e8cda553bbc036"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/sharp_refine_thick.json",
+      "bytes": 264931,
+      "sha256": "c3b76140aaac6afeadebf94e9f411639904260554b73c1b93b1c0a87698b7147"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/results/summary_results.json",
+      "bytes": 712496,
+      "sha256": "72b755956f1ba1978c4864b0ff493776c365599823fdf1c14e19fb0095c8f683"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/run_sharp_thick.py",
+      "bytes": 1753,
+      "sha256": "9baaffe011fe1b303a7bab18929696a0b8d8f8d2e57c76e3d647770cf1cf7cf9"
+    },
+    {
+      "path": "calculations/option_b/pass4/optics/summarize_pass4_optics.py",
+      "bytes": 7996,
+      "sha256": "efe85d0c7c0f200665ae12117b3f1a92ae931d610cabad9a9e6bba04800675ae"
+    },
+    {
+      "path": "calculations/option_b/sharp_coarse_control.py",
+      "bytes": 1482,
+      "sha256": "44311d9f66eb94bd3c8a45db4dae49960bd002454220b826b194df94cc85c36b"
+    },
+    {
+      "path": "calculations/run_verification.py",
+      "bytes": 3687,
+      "sha256": "ef72501b7349a8740fc7d165c58ac593478fcfd970fee9d70257f795948c1dc7"
+    },
+    {
+      "path": "calculations/sympy_results.json",
+      "bytes": 28412,
+      "sha256": "1d3b955b573094d6d7812d5772de4d6942171c341d311bbeda2112d56672ef15"
+    },
+    {
+      "path": "calculations/verification_config.json",
+      "bytes": 1801,
+      "sha256": "57f4e09906094e6042320a0a48f6ba1767273a5f7f8c68aeab59fafefc6bc62e"
+    },
+    {
+      "path": "calculations/verification_summary.json",
+      "bytes": 23394,
+      "sha256": "da3133574942f231eda441f1d66d6582799fc16d64caf0501e48f44ec2aec906"
+    },
+    {
+      "path": "calculations/verify_sympy.py",
+      "bytes": 14548,
+      "sha256": "3beb445447b65041de787a1ce9eab548fbbe7df2ccaa57c1a3bc192f84bc4982"
+    },
+    {
+      "path": "calculations/verify_wolfram.wl",
+      "bytes": 12104,
+      "sha256": "0abae92116d1484b4bed58339c83df141e98c0f989b3b802aaa2c14f80cca084"
+    },
+    {
+      "path": "calculations/wolfram_results.json",
+      "bytes": 25984,
+      "sha256": "1df0244670865f75cfed8e42a5364fd455e638837741fb1936c074e3151f5d01"
+    },
+    {
+      "path": "check_release.py",
+      "bytes": 4466,
+      "sha256": "79cc1177a52f51e4108dd740f3b8ea41c20974004e29e97434a73a808446870e"
+    },
+    {
+      "path": "evidence/AGENTS.md",
+      "bytes": 9710,
+      "sha256": "5bc791aa54dbf59fbd0613642ebdbb3667c6136b4e7fc7354c8eefcb6a5a0080"
+    },
+    {
+      "path": "evidence/CLAUDE.md",
+      "bytes": 31053,
+      "sha256": "587bf0aa7c01339337ba0d89abc8f5092be8f6e2ba4b6e6220454260b2542e97"
+    },
+    {
+      "path": "evidence/docs/notes/cross_sector_units_and_notation_todo_2026-11-29.md",
+      "bytes": 5500,
+      "sha256": "820f71c18a18f18ac6ff9c4c399aaed9e2fc6cdab25d1c166609cec8596c4e91"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/AUTHOR_DECISIONS.md",
+      "bytes": 3857,
+      "sha256": "041f24b7fea92f7fa6264f603e654118c9f59f15563bd972189f341e5892d8ea"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/AUTHOR_REPORT.md",
+      "bytes": 2315,
+      "sha256": "6cdfcda00824a6ac558f87e6b87f1984aef0bf7a75b7180db15912e1fac0bb5f"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/CLAIM_EVIDENCE.md",
+      "bytes": 42451,
+      "sha256": "86202652a418def57c7baed6ad47d2151c8cd62ce9764239b230673bac15dd3f"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/NUMBER_PROVENANCE.json",
+      "bytes": 96089,
+      "sha256": "d467855d485da0499082becfd455f1369e2179957c17fe13233e946935507fbe"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/README.md",
+      "bytes": 12304,
+      "sha256": "3b9487776c62c9a266ce1fc7f4cf1ed79f16a65184b0c8f7eeacd29791fdb938"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/REPRODUCIBILITY.md",
+      "bytes": 29038,
+      "sha256": "9305a071ec23783280416fad5d709319e9e8f64c562a47b05da9ec10be1a7130"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/SOURCE_MANIFEST.json",
+      "bytes": 36009,
+      "sha256": "5c7613a02fd7916ed247ededfe1a2aa54abd44911ab7fe02db3a70f217925d9b"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/build.sh",
+      "bytes": 829,
+      "sha256": "70705adb193d02a901aca8275bdf8781c6acd8cfb0acc1cef772f7c40778cc67"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/manuscript.tex",
+      "bytes": 85454,
+      "sha256": "bac26763fb2b69609c525d2926d2c561db5bf63bdb6eda5d3a50e610308ae8b4"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/render_figures.py",
+      "bytes": 6252,
+      "sha256": "4ea077c5cef3f3849cb274375db28d78edc811705f228b3c65f26c0ce18c7f56"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/requirements.txt",
+      "bytes": 149,
+      "sha256": "a62bf094ff8eeae3309ade859e92517c37a04c40723bb5454873619384fe34ba"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/snapshot_baseline.py",
+      "bytes": 5044,
+      "sha256": "4998d7943eeb7f503d33ca77de094025851ca5eb0159b480286a550c1afaee1c"
+    },
+    {
+      "path": "evidence/research/papers/gliding_mouth_0pn/validate_package.py",
+      "bytes": 18056,
+      "sha256": "4b3ea6404145328595453294ad71876eca577d8c29bb61129764068f909c8606"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_balance.json",
+      "bytes": 24900,
+      "sha256": "557953b06d8c544345e042f38dbd749605615cedc02116dfe8d5e31705ed819e"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json",
+      "bytes": 21635,
+      "sha256": "d3a9b800dee703a7b4980711fd031c56ccd18c58ddd8ecff59fdb0974da4803e"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_checks.json",
+      "bytes": 86404,
+      "sha256": "4698565e8e1aaedb08a0b1d45decd5a4087ddcdbe5888bdaebf509bbfa3265c0"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json",
+      "bytes": 552960,
+      "sha256": "dcccb6c726d848b06638ee8a85743ee005b266e0321cf6ceea40674c909a17e6"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_em.json",
+      "bytes": 37661,
+      "sha256": "2eba7b9bfa8168a45bc0797d5a18654ab55941a7b8dec0651caeead762569a6f"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_refined.json",
+      "bytes": 143434,
+      "sha256": "b82115b5ec5db96985f956fcf650386b1799a21cfe7fde9f50ac3bca40eb1b02"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_lattice_remaining.json",
+      "bytes": 283015,
+      "sha256": "bfd9baa180286f0a0d06b5be86faa61e2446d0b61cbb9fb81cf3ddf94d19dae4"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_validation.json",
+      "bytes": 14717,
+      "sha256": "a1b5f24eeedce64bfbdcb4a5b68efc14a59e3f93087b78adf22ab62b0d6b22ed"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_dual_action.json",
+      "bytes": 8424,
+      "sha256": "1e510a1653af1f40917ac4c711c5f2a0fd9f153114d849affa5607de49807747"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics.json",
+      "bytes": 323807,
+      "sha256": "57e50be90f9f18a02e722092038503501831aeff05d2bc984b713c60b1306267"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_dynamics_pre_sharp.json",
+      "bytes": 158280,
+      "sha256": "a92b8fb1a9878604c76b1f2e7195bf2b9f45cc7d7274da403cc7da6df95b65ae"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
+      "bytes": 141158,
+      "sha256": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json",
+      "bytes": 132452,
+      "sha256": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_antiparallel.json",
+      "bytes": 134790,
+      "sha256": "cc284b69df8c8d90636f89e55f5e467137e566ad325bac41d81266bf621188de"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_parallel.json",
+      "bytes": 140070,
+      "sha256": "3a70016add5233e829f0e851fcae06bcda5501f370bc2b2e6da516876775a00c"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e3_turnon.json",
+      "bytes": 139612,
+      "sha256": "119d0c9815767e9c7d507c5a46018e65ecb8047fbf1d10eca2f1eea41ab9b95e"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_dt.json",
+      "bytes": 140791,
+      "sha256": "b310fb436fc8c1f910b6cf92648616bff2e0804b20fad6d3c8aac041da8a68bd"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e4_grid.json",
+      "bytes": 142147,
+      "sha256": "4713d889f01cc037a46b477f4b5ac28fc7a10b2762b771ce452d7216c91be67d"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thick.json",
+      "bytes": 188022,
+      "sha256": "ffdfccf7dbf9719a2b27a30bc27b60bfbc5c34fc59425d6c77b3d559318c5f90"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin.json",
+      "bytes": 187711,
+      "sha256": "16cb40f67a72c9eb4f5ebc2ee3e801fc00c6c1c92f04caea7c3eacdd23a3971b"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_thin_refine.json",
+      "bytes": 188016,
+      "sha256": "e6992599820388b2d7dc7b673e657ced0fbc6d492c8601bda25d846d1b41f530"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform.json",
+      "bytes": 187457,
+      "sha256": "38ac838373e13ae8594c0a35e5c130e28c0fcaea1d95ad83c67d3033c2d67a8b"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_guided_uniform_refine.json",
+      "bytes": 187485,
+      "sha256": "830b80f50ee53bd8cd80ce186774ba35afaef9f1f74f5ba744664af965ed1c11"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_monopole.json",
+      "bytes": 255061,
+      "sha256": "0520f934520666d0e0eb3d3b86c09815b534d647dc2e5c6823c1353ed2faf9f0"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_monopole_refine.json",
+      "bytes": 81228,
+      "sha256": "780092d27ad9807587a710e60994269f6ac2fd53ec8d4bf864bde70920844c81"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_optical_audit.json",
+      "bytes": 7969,
+      "sha256": "5849ba564bd3f6d9a436a5d7b0f6ff9c5f5ea529abce87b05af93910f0c4deb9"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json",
+      "bytes": 14798,
+      "sha256": "6b60eb0e3a83e9e3ce65cf8f23e584e8d4decc0ec045b329ebd400826f3ba539"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary_primary.json",
+      "bytes": 11355,
+      "sha256": "08f12e86761408c9049e40f7be773ab0b489767c467de8436ce2b08df5baa30c"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json",
+      "bytes": 263817,
+      "sha256": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json",
+      "bytes": 263653,
+      "sha256": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json",
+      "bytes": 263907,
+      "sha256": "ff6ff54727d9dc381ffcfcf05277c8b9be77af9e69667f6ad8cd05cd9097a421"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json",
+      "bytes": 262162,
+      "sha256": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json",
+      "bytes": 262828,
+      "sha256": "3b5b2f367dfdd173d2e4e656686113344c7f9f7cec52efc5abe1c164d4fe6d7f"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary.json",
+      "bytes": 39663,
+      "sha256": "c962c8c8bd34196169286208fba32eab5b748937f97815c6f2c46bfae6f509f5"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json",
+      "bytes": 72823,
+      "sha256": "371a9f5a7eb2ef293bda37747717f7205240ec961014a6bc0a6d1fcf1c8bacc3"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/cross_sector_dimensional_audit.json",
+      "bytes": 72913,
+      "sha256": "cc35868b2a236df0618fa93ad13219fcd362644bcabf0b3860a11fb30ab6d43c"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/force_live_band_cleanup.json",
+      "bytes": 1007409,
+      "sha256": "4ec00b27a226951fe3308e382c19e4bd33879e650186de5bd68b0c22bc3c9272"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/force_response_experiments.json",
+      "bytes": 108986,
+      "sha256": "58a3e10dbfcf05b212726c1c49b43c55e13ea8dd006f7e6233043e1bf89342fb"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/force_response_followup.json",
+      "bytes": 1717402,
+      "sha256": "2c07a3d6d4378e5eb8c2da12686d73b84a14caea2191f14aaa01fa3767fb8c43"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/force_response_review_a.json",
+      "bytes": 6288,
+      "sha256": "b58096cebe22134b01b76c75deed52fb84ec0d8074043897e635d90d396c3032"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/force_response_review_b.json",
+      "bytes": 16190,
+      "sha256": "024a89d612f0364aba406d12eb80eb468c786f6da188d0faa26840ed34bb52f2"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/mouth_free_flux.json",
+      "bytes": 28499,
+      "sha256": "c78678c0bf9e4db541fbe00a05bcc9cf734c0fca0fa4b54defd6a808f6846a00"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/mouth_torsional_light.json",
+      "bytes": 19935,
+      "sha256": "9d9a7a6c59401a8347d2e8ebe219527d2335c369250082bac95952aa3319d8b0"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/moving_mirror_mouths.json",
+      "bytes": 27127,
+      "sha256": "47dd42cbc1fd437528501781390098d63e9feac16d121c78721a779980b03143"
+    },
+    {
+      "path": "evidence/research/pde_ledger_v3/_measurements/optical_matter_and_bulk.json",
+      "bytes": 21862,
+      "sha256": "3fc222c301d5a5dbc2e4ec51a674bee51dd94d16e7ddfe204ecfac12b060f155"
+    },
+    {
+      "path": "evidence/scripts/s11c_guarded_run.py",
+      "bytes": 27888,
+      "sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/charge_light_stage1_discriminators.md",
+      "bytes": 7344,
+      "sha256": "6922613ac70c7b3d9e3cc330c01686ad82ef6442181c0d64b5a478e162272a94"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/charge_light_stage1_methods.md",
+      "bytes": 21702,
+      "sha256": "206fb24dc927089ffe02ecc392f0634405e5b571a05ec3879fde66292c342eeb"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/charge_light_stage2_dynamics.md",
+      "bytes": 6419,
+      "sha256": "425469c8722503c423b35ef3926ee357a9072599c2a8eeedefd9e52f6eb7e509"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/charge_light_stage2_methods.md",
+      "bytes": 35990,
+      "sha256": "f5c0c945b3a827fdb794528068265052126b32dd58249a71ff654a23fcf2d057"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/force_experiments_review_a.md",
+      "bytes": 4234,
+      "sha256": "d6cc8f8fa8d5b807a4056f0e84fa19e074e40bc128856414523b1f0839887b1e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/force_experiments_review_b.md",
+      "bytes": 5145,
+      "sha256": "d2dc6762e86e89094a44d5263310069c62292756fe277f64febdf6bb0ec35269"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/force_live_band_cleanup.md",
+      "bytes": 9797,
+      "sha256": "00a4358390f00bdb631e658246e8701cc8bd1a96ed5f60ada3d974b58c9d749b"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/force_response_experiments.md",
+      "bytes": 12826,
+      "sha256": "a3b5881e5b80242a3dcbdceca1dd3cd706d999403dec48a55a54e03ae335f2fd"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/force_response_followup.md",
+      "bytes": 13970,
+      "sha256": "b74a64ec4e725923ea9a0dee18975c4405eb5f4317c2fee4d616ea6f6e5b8959"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/mouth_free_flux.md",
+      "bytes": 12178,
+      "sha256": "dede54c38040684b479c2aba5bfbc51e8790ec07623f963e340385890ce70d62"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/mouth_torsional_light.md",
+      "bytes": 12167,
+      "sha256": "70db9087c43271186dda86c14f9944189dbec15ac13a7e17f0677ddea58d33c3"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/moving_mirror_mouths.md",
+      "bytes": 11764,
+      "sha256": "abb50bc981ec678e0fd09562f21e148dde9d88e3bac3e569bc6a7a06cc224cc9"
+    },
+    {
+      "path": "evidence/software/stage1_solver/reports/optical_matter_and_bulk.md",
+      "bytes": 13053,
+      "sha256": "7f96a45b1e891a1bd1b10dd44194336b89e9f96ada54a425cf246d7278efaa06"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_balance.py",
+      "bytes": 6228,
+      "sha256": "f5a2f4e75728a3275e9ce01626faae60c807181802ed10481ee9e026d26444bc"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_balance_config.json",
+      "bytes": 279,
+      "sha256": "ec42cca5607ab972f890fca580d6aa8f02f698402ff35db53ebe3b3f25d24e19"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_bulk.py",
+      "bytes": 9056,
+      "sha256": "0768a6ee69a1c7fe1ccca3cd6b957362b56408c4c7097f83c1a2ec46fb12184e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_bulk_config.json",
+      "bytes": 285,
+      "sha256": "7253fdf4268a03956d1d44a201ae0cb8adb642206ae41fa267bcf2e166b6b431"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_checks.py",
+      "bytes": 3976,
+      "sha256": "02d3baab0e785c3d64355287f432b89c3dfec257685b941567bc6223d8b0eb46"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_checks_config.json",
+      "bytes": 341,
+      "sha256": "64638e5bcc9d3a465fc50152fa02f45faedb39eeaaeee45bbd31f74ad2dcd473"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_em.py",
+      "bytes": 8660,
+      "sha256": "586b6e3d97dbd4bcc44c3c8a35d247121890d13f4216e76df49656c54aa0d6f6"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_em_config.json",
+      "bytes": 1480,
+      "sha256": "503fc1592335a42c7b4b99f1d45be3564afa12e542e8fda43881ae83d6cbeca6"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice.py",
+      "bytes": 6446,
+      "sha256": "7aa9e12198afcce7f04812d7023301c225610fd62de1579e96e783a8f1c2a6b7"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice_config.json",
+      "bytes": 405,
+      "sha256": "1da0fa18e456b646dec5c94072b6bb1289b00964c1da0661cf510d077f73d204"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice_refine_config.json",
+      "bytes": 260,
+      "sha256": "8eff0c7742e604fb41fad496353599bddc95c1f9c388ee8c9dd69fbbcd55abf5"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice_remaining_config.json",
+      "bytes": 364,
+      "sha256": "7bf597aa0fae0efb63e3b944ee154dcb517544d96e42d4b14b5c97ce40344e73"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_summary.py",
+      "bytes": 8991,
+      "sha256": "e00bf23a6e15664eed2f278343803fb5206288c73b71b4624d068f4bdc07d1a5"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_summary_config.json",
+      "bytes": 2040,
+      "sha256": "0552b7bdc4110b5b5999025b3abd267e40e364fa8175bfb9cfae81fff16ccea3"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_validate.py",
+      "bytes": 3039,
+      "sha256": "5697e338999f00ae8453bf8059a0e2e845ea15a2f7176a62a1f1dcf8805c5ebb"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage1_validate_config.json",
+      "bytes": 817,
+      "sha256": "cd33eeb45306777a0cb20361ec772e047bb9847394360a1d0dcf3541a5f06d3d"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_dual_action.py",
+      "bytes": 6262,
+      "sha256": "e7e50f85bc6b157dcad3c0109c18e89da110ec7ac6b6bcf3a3b67802cd8456a7"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_dual_action_config.json",
+      "bytes": 208,
+      "sha256": "ff1acc42f7a4b0ebf715511294ebef604ec827811459b2af9d3f7e2b3eba5963"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e1_config.json",
+      "bytes": 372,
+      "sha256": "1fba31fb38a2960e6617e18042aa9bed32646ee5747d3838e45ba177fc214463"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e2_config.json",
+      "bytes": 621,
+      "sha256": "8f022bb47ce773495d52f7bea5d80c9793c4d6c83d32fed178539b31f8101847"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_antiparallel_config.json",
+      "bytes": 641,
+      "sha256": "bdf5009a9caedbd5c6e0bbcd25f3a4406eb414234e9b6d2645868c4ad2a43391"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_parallel_config.json",
+      "bytes": 636,
+      "sha256": "bc5305a7dc7eba46b0c6a0ba7f0cd9df0c556f9045a246b5cad9535b29a495d5"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+      "bytes": 633,
+      "sha256": "1f490b5482b86e511c9c9727d4d855424698c6ab2df227f01f5cf09dffe5335e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e4_dt_config.json",
+      "bytes": 624,
+      "sha256": "eee53b85dcb90652efcdae43ece4736a836cf91f4f0255ce5073364b0c1b8aa7"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e4_grid_config.json",
+      "bytes": 626,
+      "sha256": "deff21ae18532de84fdcb60f1f86f4f0ff9e24c5899759df70a8f6f69244fd5e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_em_pde.py",
+      "bytes": 7897,
+      "sha256": "db60bf4ab0078b31a5f95c8a27e3467fd41b0a473901e793b9f14057525abbe3"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_packet.py",
+      "bytes": 7924,
+      "sha256": "ab8aff9a84adff4d848d27126781ff8cdc124b39a9e21088aa4d312f13bf59b1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_sharp.py",
+      "bytes": 10288,
+      "sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_thick_config.json",
+      "bytes": 408,
+      "sha256": "a85379832702a16cbb56e38665cbe0ff5339979dcacd099e03b1e1f8e7a58eb8"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_thin_config.json",
+      "bytes": 407,
+      "sha256": "74bb268e8e58a6bd2c5ac9d0e191f9068dc6886f12c39e33ada7d98656f32c25"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_thin_refine_config.json",
+      "bytes": 407,
+      "sha256": "2455d14d549036ded1026cfbb35ff00efad0e22bdd2fe96cf60c8dbbde1a28ba"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_uniform_config.json",
+      "bytes": 328,
+      "sha256": "fd2c0ec1836eb007e1ebb23ec1b2587343ff277c909c2e03ab8b082ccc81b001"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_guided_uniform_refine_config.json",
+      "bytes": 406,
+      "sha256": "1ad08d7cd2b892db0c5100d1f48f73f11394acee7e3749a7b92bbdca3926d2e4"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest.py",
+      "bytes": 4563,
+      "sha256": "9a69d8c2c68220e090bbf5e8325131cd820f140007df2519299d21983b593288"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest_closeout.py",
+      "bytes": 6346,
+      "sha256": "d7aab1efe8432c08d08911ac0ed3bf563e56695939d54bacf2e98f5afe5752cf"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest_closeout_config.json",
+      "bytes": 1635,
+      "sha256": "416dfa98e2d560ae0f37b85df2c218b8ee2a9f58258a3b4d9a4839ec51d9e542"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_manifest_config.json",
+      "bytes": 1246,
+      "sha256": "f15138595ad6ebd063f0a618d9c134852c0972a7c0e4d823fdd6270df8f8a8ba"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_monopole.py",
+      "bytes": 8203,
+      "sha256": "3f09b45f27add7d2098883f6baebbf7e57e3ba06402e83e9499c047e12bb5510"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_monopole_config.json",
+      "bytes": 185,
+      "sha256": "9a398d71fe39214ebadee041b002187108bd41cb66e52f0475b2e1b6ee0234a0"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_monopole_refine_config.json",
+      "bytes": 193,
+      "sha256": "09db978864c7e1718132dd8569edcbbee2e960843a877c92f61b5bd0672614a1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_optical_audit.py",
+      "bytes": 2440,
+      "sha256": "9a4cbea85ca32de1f84f5b9e595f4b93213756758b43241dca434b390225c68a"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_summary.py",
+      "bytes": 7037,
+      "sha256": "9f1477bd065e36a22741344508b9cc838be4bacb557390277471ac0ef95ca126"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_summary_config.json",
+      "bytes": 1030,
+      "sha256": "869d7ee274dabd3d92950c01a4c404d7819aaa2b726de9d910868e104abfcd7f"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_summary_primary_config.json",
+      "bytes": 808,
+      "sha256": "56b6d4093603a443aae3fa3525b477dcfd8a0e266fe4ec46535ae682af6542d8"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_thick_config.json",
+      "bytes": 460,
+      "sha256": "62063cd22a0a4d9eb6ee1ab887ef90ca0a3591512daceb32c6fb89024d043eb6"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_thin_config.json",
+      "bytes": 458,
+      "sha256": "71584570d50f1f37b1e2da47e484362a26ee9b0942f5211ab2de25ffa235d5e8"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_thin_refine_config.json",
+      "bytes": 465,
+      "sha256": "6bc12fb83996173a641082fd7aa323904c62c01bc5c7a25a8ed5d09e484d2c8d"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_uniform_config.json",
+      "bytes": 458,
+      "sha256": "b113be01100dfaf123679975647c0ce019aa7b51a1a0458a028c4edf9bb61296"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_sharp_uniform_refine_config.json",
+      "bytes": 465,
+      "sha256": "0eb182cfd90c1e8bdc510b578d93a2f525b54df1501f12dbb1f81ca8c18ade2c"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_summary.py",
+      "bytes": 12581,
+      "sha256": "907f04eb202491ca4af880593900fb10a6650d0b772924b482d365e547fa751e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_summary_closeout.py",
+      "bytes": 5642,
+      "sha256": "7ecde3f5be78cdab6aeac00598e94ebe54746fb3d69e9f72fed9ab0ceb9e60a9"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_summary_closeout_config.json",
+      "bytes": 334,
+      "sha256": "57aa55f93a64e6dd23dba6db6ebdd7694c724c50617b46ef95d10fd8896369b1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/charge_light_stage2_summary_config.json",
+      "bytes": 1490,
+      "sha256": "e580696ec8fde8e7e74316b9c429e5dbd1b011f6dc6ab9865db5be5a5a08c0ac"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/cross_sector_dimensional_audit.py",
+      "bytes": 16255,
+      "sha256": "63bb2403168b020c0545f021b07d89c8f11863aaebd0a43369b11829c8d6c4a7"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/cross_sector_dimensional_audit_config.json",
+      "bytes": 322,
+      "sha256": "426378a064fda620ef7cbff7bdcdc923ed9838699af6f839fa838dd3c1c645f7"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_followup_crossover.py",
+      "bytes": 1254,
+      "sha256": "7de7a9e2934b832a2d1d188793805830b61dd7f5943f443175f1e73932c4972f"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_followup_summary.py",
+      "bytes": 3382,
+      "sha256": "6b327ea75b8c67038aeae875beb2cd9c8b774202819a59d178751ff946b57c51"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_live_band_cleanup.py",
+      "bytes": 4815,
+      "sha256": "a6d6466d40cf1dbffb82b1e42e2e2ee1a0f1c4fcc9f3b3fe127e227638bf6eee"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_live_band_summary.py",
+      "bytes": 3442,
+      "sha256": "db965d49318cd34117e7832d719b44baed3816f1ffa996cb5362fcb833692525"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_response_experiments.py",
+      "bytes": 9379,
+      "sha256": "7c0a3eb0282f0b5ef6e66865a4cafeb93374eb9bcc74ff8b07d5e7c9617930d5"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_response_followup.py",
+      "bytes": 8487,
+      "sha256": "6317f0be9d80b8fafd1e171ecc21f02441799bb71f342c32213ed5245c7a7335"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_response_review_a.py",
+      "bytes": 2516,
+      "sha256": "00dd9da2a28f2e687fe1364c3febcf48dfcca190a4dd514658caa4fbdf44c441"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/force_response_review_b.py",
+      "bytes": 5102,
+      "sha256": "16c7f9c0092755d9cdba80ecd771b08530b68ef300d2d741b365ad96a912b7c2"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_flux_free_certificate.py",
+      "bytes": 5422,
+      "sha256": "288479bf72ee9eb333ecb3c08fa44332e5d7615a740f342d1d84f7b919c69e8c"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_flux_handed_probe.py",
+      "bytes": 4834,
+      "sha256": "d68ec6920d4528ffd0301a8027782efbe85d889da93cc0324af7951311a37e1d"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_flux_patch_trials.py",
+      "bytes": 7424,
+      "sha256": "6c1c3848c8c3ad406a137ff7eb237c3321f23f743a98515c4e6e9fced7ca3cd1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_flux_relaxation.wl",
+      "bytes": 6937,
+      "sha256": "1425af1b3a0d33c0cd9c51dff764e75eee11f5a3379159935e175afba80f0f5d"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_flux_relaxation_bound.py",
+      "bytes": 5322,
+      "sha256": "bf5fe9750736d7a67f679c81b014f048696b8c2cc28f32b66cb693d19774f1d9"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_flux_ritz.py",
+      "bytes": 13864,
+      "sha256": "e87791869afd949dd524c48b146c159f5cce43bf605d3977c050f41f2f2f716b"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_flux_ritz_stability.py",
+      "bytes": 5110,
+      "sha256": "66ac1ac6bf6d94240b0a7a13531b06d704a78eecb487a274d91b09c086e82862"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_formation_spin_match.py",
+      "bytes": 4048,
+      "sha256": "827de49e3f7c3d7350297609ffd519e36f7f63311074ec67b513898c9bd4b050"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_formation_spin_match.wl",
+      "bytes": 2939,
+      "sha256": "251cb1a0dd9a6eef0624efaa7b88fbc721538e9726095be02ef42252dbb6d6b4"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_handed_pair_force.py",
+      "bytes": 4258,
+      "sha256": "a2df0926b3ef2f0aed6fe822cf4f1b78c0aa041c8b2f26c4ec833d7c59d39d34"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_handed_pair_force.wl",
+      "bytes": 3557,
+      "sha256": "c6f3781ef55645fb720edcb41a872e5bfc0d73a2e3e2330bfa83cd524099bf36"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_held_contact_prediction.py",
+      "bytes": 3196,
+      "sha256": "ded43a0437490035320a74fb92658bc5bcda936e042ed7281623f6dba6074b12"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_material_pair_hop.wl",
+      "bytes": 3064,
+      "sha256": "c979d255db67e0f011d609a34cdd3ee54e71760b0d0fa49661579926d9c95af1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_contact_motion.py",
+      "bytes": 4140,
+      "sha256": "fa2cc5f539ac1ce3de19829389eea3faf137190a993376dfa20d09ea05b6311e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_optical_loop.py",
+      "bytes": 3040,
+      "sha256": "39799393449704644ebf040b349a35e190e2d4ea746bcf486377455fe2a04aaa"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_optical_polarization.py",
+      "bytes": 3040,
+      "sha256": "65fedeaae7e917350421ca2747d7d6118d236e27b5aaa79fb6ed031b64b0935f"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_optical_transition.py",
+      "bytes": 4507,
+      "sha256": "1a8c3feb2d7b6f24a7e08982e3ec04890e803bc4dd7f10463924e7f8c4b1a59d"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_outgoing_work.wl",
+      "bytes": 6389,
+      "sha256": "1ed5936450b037613a8de0c46c17a6d1bcf16c7e7fc8781a0f95af1511913b9e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_remote_current.py",
+      "bytes": 4649,
+      "sha256": "43a02198a706b454ad5773db783f7928136e35edc022430c98b79da38ffb6eaf"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_spacetime_flux.py",
+      "bytes": 9809,
+      "sha256": "e47cc1e19ed854bffbb6f066775f3cf3be207bdccacc8f42caff91b16b9ff9c1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_pair_translating_cuts.py",
+      "bytes": 7570,
+      "sha256": "fadad190e1dbf4848f3b0c8902f3acd1efaa9448192d2fd602b62bbe7b61b427"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_bulk_power.py",
+      "bytes": 6181,
+      "sha256": "7aa48aed59fe70c06409053a00c981610cf5acb31fb657098ddb61625c8a0af1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_contact.py",
+      "bytes": 3561,
+      "sha256": "b6d8082b847b895efeee0bb6e1cd3099afee260554ecd16943a0304b7a4e8b6a"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_exterior.py",
+      "bytes": 4251,
+      "sha256": "da1b69a61d79dd22bea04d85fda58d0650305fcc9d7bab95538ef2423a1067eb"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_flux.py",
+      "bytes": 6955,
+      "sha256": "e1c6d5dfa00c6d83664085923704c5fcdbe187394a63d7a49f2ff3495c0ca4e4"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_guidance.wl",
+      "bytes": 4415,
+      "sha256": "271e641273892c697981f0cf646c20dce8d2ddc12f9c6e12844ddaba039bb559"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_guided_power.py",
+      "bytes": 5862,
+      "sha256": "774bc2d0eb3201da3b936d701585bd48312cf586a3cf0a31ea323f28f89b333a"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_loop.wl",
+      "bytes": 7907,
+      "sha256": "56cdda1a3fcd8df7e2a7aed5da1bcb186c86aa17bb1dd5bae23fa4f90b43a2ad"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_optical_ports.py",
+      "bytes": 5488,
+      "sha256": "2a93365c9a7ee6f116eadd7c40ad38da5938015638526f76b7cf51fa98e53567"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_power.py",
+      "bytes": 3496,
+      "sha256": "38bced06c23a867f78b3e3573275f9d6fc912048c7a359b43076dcc5118410b1"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_probes.py",
+      "bytes": 2599,
+      "sha256": "0edbdba326aec3f95be74804eaaa203664f7eb90368f0d3d6733d2032cbeae5e"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_torsion_wave_overlap.py",
+      "bytes": 1641,
+      "sha256": "a0d33613ca0cd60ee3acfc9fcb4ffffdd01153aef5a70ef1fa4eee467932fcba"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/mouth_translation_load.py",
+      "bytes": 4734,
+      "sha256": "d297bc29313dec016ccb85a6f0560c0f59d65785d3770cdf3627df24fe5da623"
+    },
+    {
+      "path": "evidence/software/stage1_solver/tools/plot_force_response_experiments.py",
+      "bytes": 2308,
+      "sha256": "80589aa5cd449b316d5a77ca61263a834f2deb5a96eecc858eb72055e4d41f3d"
+    },
+    {
+      "path": "figures/FIGURE_DATA.json",
+      "bytes": 1014069,
+      "sha256": "3d8a9f3af23eb66b9a8184b9556ec2c778c299bc63943dc70a3aae29315e46bb"
+    },
+    {
+      "path": "figures/FIGURE_MANIFEST.json",
+      "bytes": 13873,
+      "sha256": "ba2e6e8281f2d759ef960b9fa9f39d8ba4cd3ff98af7c9a2ad24eae92e16439b"
+    },
+    {
+      "path": "figures/OPTION_B_FIGURE_DATA.json",
+      "bytes": 906489,
+      "sha256": "22c6f3256d8cb28a5ba46102946ba69825f24b689e39bf5bf1859d20ca9e3ce4"
+    },
+    {
+      "path": "figures/OPTION_B_FIGURE_MANIFEST.json",
+      "bytes": 5152,
+      "sha256": "5cd2bfd153d0c6e57f73f5a8b8eb354161a63567b5d867b4f68553b22cbc55b4"
+    },
+    {
+      "path": "figures/bulk_response.pdf",
+      "bytes": 20989,
+      "sha256": "49af11da8e20b91b27a7652adcd0cfa8d91af952c100f20583394a67f868d1ea"
+    },
+    {
+      "path": "figures/causal_em.pdf",
+      "bytes": 14895,
+      "sha256": "8f4759820a376195fce8b66b71d791920f4843381ce64fdaa314c7433e21be90"
+    },
+    {
+      "path": "figures/guided_interface.pdf",
+      "bytes": 18864,
+      "sha256": "99739dce38361e2b08143b9564ce53f308d46c594588111caad72805dda630ce"
+    },
+    {
+      "path": "figures/model_dependencies.pdf",
+      "bytes": 23602,
+      "sha256": "cc86c5be4679fe2b28530f9c02d721a78bc7a2ba2ab0443372c76ca15c6659e7"
+    },
+    {
+      "path": "figures/retardation.pdf",
+      "bytes": 24977,
+      "sha256": "701882231a6efed6ac2ade690e766152ecadfdf9be32d504baa4b8231d4ff83b"
+    },
+    {
+      "path": "figures/transport.pdf",
+      "bytes": 16912,
+      "sha256": "e52f1ffeb52e0820ef4535187defc917de8687d1f8d3a0bffacf5e43083d88b5"
+    },
+    {
+      "path": "figures/width_sweep.pdf",
+      "bytes": 24524,
+      "sha256": "18f12fa1b9e944eea8abb850af67e3001a01dc8da8c7c3859d04ddd1847a23e9"
+    },
+    {
+      "path": "make_number_selection.py",
+      "bytes": 13725,
+      "sha256": "3037cea723b2c4bce2a143e7136dde67a391c108095c33182773ec01b7e36e74"
+    },
+    {
+      "path": "manuscript.pdf",
+      "bytes": 681437,
+      "sha256": "aae7e6eb68190aac47afc812e8f969ee175036d2855b086b19e3b7fa45a1b814"
+    },
+    {
+      "path": "manuscript.tex",
+      "bytes": 67862,
+      "sha256": "985ff78dbaae0c8e5458c99c67234b23db2503527bf50623ce01f5d807c1ae25"
+    },
+    {
+      "path": "number_selection.json",
+      "bytes": 3778942,
+      "sha256": "a57720d632e4e28e895a01d985fdd5086c789c1bd69540459e1786c92e5a87c6"
+    },
+    {
+      "path": "numbers.tex",
+      "bytes": 262702,
+      "sha256": "7b6d9a2330298088bb531e4a0305de2aab2edb7e6c398fbb1ac9c296096cb25b"
+    },
+    {
+      "path": "pack_release.py",
+      "bytes": 8420,
+      "sha256": "afe676f4c94ea7ef1d539b0b38a254bae7fb6c126799bf697f37f030441fe3b6"
+    },
+    {
+      "path": "prepare_numbers.py",
+      "bytes": 7358,
+      "sha256": "96aeb5ff55c87a9a848f34198921bb92d7baf0ceca6c7a1aaae79145136dcef1"
+    },
+    {
+      "path": "rebuild_saved_package.py",
+      "bytes": 6409,
+      "sha256": "cfc0fcbd86534e1f1f5c3b9f971916506066363758f980e7c155d8568c21666a"
+    },
+    {
+      "path": "references.bib",
+      "bytes": 11802,
+      "sha256": "7df62fa5bf5a0a787d3db4f13c9c5f2924728295704892a2298e61adf5a0e00a"
+    },
+    {
+      "path": "render_figures.py",
+      "bytes": 15887,
+      "sha256": "914da9d3d12d23068ff4c9fa8046f0ede63c15fcd10ba8683baa17ac33ee1a8a"
+    },
+    {
+      "path": "render_option_b_figures.py",
+      "bytes": 15050,
+      "sha256": "39e3d98bfe48ebeecd92b300bf9a08a0bdb3683f7e0b5482b5eb30d7f1fdcddd"
+    },
+    {
+      "path": "render_schematics.py",
+      "bytes": 3891,
+      "sha256": "933a0c5012e0eda52857304543740fbb3f115e9796645c08994d0dec0a2ea0f9"
+    },
+    {
+      "path": "render_tables.py",
+      "bytes": 11907,
+      "sha256": "6d11099af56b52d5efac523178e17df6d0cdc1c6b5bdbd0d5ad51f708d5a54e6"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 919,
+      "sha256": "db82f446b2d7eb456573cb03764469855a2b80dc94885e578b31e592d24dbddd"
+    },
+    {
+      "path": "reviews/CLAUDE_MAJOR_REVISION.md",
+      "bytes": 19389,
+      "sha256": "c697efe100b3f50db8434bf883efc1046144169065c4ea5ba862b381b202beff"
+    },
+    {
+      "path": "reviews/CLAUDE_ROUND2.md",
+      "bytes": 14049,
+      "sha256": "c9530716351f64213200f853d2f6cf22707f18dd38032eb700d9e19f24d7626c"
+    },
+    {
+      "path": "schematic_layout.json",
+      "bytes": 3786,
+      "sha256": "207b45b2120cb021bd1e930fcfb9d7a8f19874914f63db8f47ec3af797b08dcb"
+    },
+    {
+      "path": "scripts/s11c_guarded_run.py",
+      "bytes": 27888,
+      "sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+    },
+    {
+      "path": "snapshot_baseline.py",
+      "bytes": 4973,
+      "sha256": "4b4ec313d60906725b8380bdc421826c85956a333af2ec4a704aa27942f22ade"
+    },
+    {
+      "path": "standalone_check.py",
+      "bytes": 2457,
+      "sha256": "71fd111328b1c1b7bfe478527e30c01e3085def1d704054faebdba140484be29"
+    },
+    {
+      "path": "static_number_notes.json",
+      "bytes": 7063,
+      "sha256": "0518e9f35eb7af87e2144477d46b40ab1db9fc4e813c550a3000283c93e9afc2"
+    },
+    {
+      "path": "supplement_claims.py",
+      "bytes": 22473,
+      "sha256": "65f069081fb82ebbf76d613d0df6c75b5d43c7b72146c310d2ca30374542b5ea"
+    },
+    {
+      "path": "supplement_selections.py",
+      "bytes": 35920,
+      "sha256": "a6483761708d8d770095e1ea66295748d730538346d5f3613dfff97056c19bbc"
+    },
+    {
+      "path": "tables/maxwell_check.tex",
+      "bytes": 1261,
+      "sha256": "169cdf5e9574609e7e74867e572b9702a1a147d3748fa8e23ccdf99ebfbcae8c"
+    },
+    {
+      "path": "tables/null_split.tex",
+      "bytes": 1545,
+      "sha256": "9610b233e26915f56de8846e715f017e25f1d012459516650858d63a393ae517"
+    },
+    {
+      "path": "tables/observational_targets.tex",
+      "bytes": 3297,
+      "sha256": "b281e1d7e53c4dacc8a3772c4df9875594ee4a28dcfd4535a7cae5d5d4a9ed49"
+    },
+    {
+      "path": "tables/sharp_convergence.tex",
+      "bytes": 2831,
+      "sha256": "17effd2476f26815a5df877ac5d3adcf4b8f00773aa6129bf935973d28082fc8"
+    },
+    {
+      "path": "tables/width_sweep.tex",
+      "bytes": 2368,
+      "sha256": "3fd3d230c47f7af229f81f86a9b07e320aa65b79ce0d608d06ccc45e2ed578e0"
+    },
+    {
+      "path": "validate_package.py",
+      "bytes": 21672,
+      "sha256": "cc4a4cb5fc0959042f9374e2c47e3d453face75a5be9bc511eeb035de0f6dfbd"
+    },
+    {
+      "path": "validation/MAJOR_REVISION_AUDIT.md",
+      "bytes": 5844,
+      "sha256": "86721b1dc24ec18b2b57835c7b426e5853c9f6d705448d64e9ca53458feb2a84"
+    },
+    {
+      "path": "validation/PASS2_AUDIT.md",
+      "bytes": 7498,
+      "sha256": "7206bd058c4c967396b16d4887c2a9c72963047c1961de4d2fee256cb000a88b"
+    },
+    {
+      "path": "validation/PASS4_AUDIT.md",
+      "bytes": 5033,
+      "sha256": "61076f313a0389a0a4c2d79dcea5c3f8c638cf26304724356aae77a7c81699e2"
+    },
+    {
+      "path": "validation/PROVENANCE_LINKS.json",
+      "bytes": 154075,
+      "sha256": "e8f07eb1af3270d87d581886ac39e750e8fdc2f87840c7ecb7b229d686af65fd"
+    },
+    {
+      "path": "validation/SOURCE_HASH_VALIDATION.json",
+      "bytes": 42770,
+      "sha256": "c777b61580d084d088f4049a727fb95c461f9ca185ba39c70766cabbec1aebc7"
+    },
+    {
+      "path": "validation/STANDALONE_RESULT.json",
+      "bytes": 4810,
+      "sha256": "1a7cfbfbcb3b7c206816aa83a4230d5265bc81f82f8e8d1c5acf75585d9aed85"
+    },
+    {
+      "path": "validation/VISUAL_INSPECTION.md",
+      "bytes": 1935,
+      "sha256": "4f2b822b88f50e8a31c6f2a8892ca7cb8aacff484893f8f7c1268ba7a9d6aa15"
+    },
+    {
+      "path": "validation/validation_results.json",
+      "bytes": 16963,
+      "sha256": "86f641b56b33108555c7a71dfb80cbf5f901ed2178e57504353daebddbe2ce96"
+    },
+    {
+      "path": "validation/validation_status.json",
+      "bytes": 212,
+      "sha256": "e224c4317be4babbdbee9a97df56f24acc90b0f2ed337195bc8f9bb0dc49a410"
+    }
+  ]
+}

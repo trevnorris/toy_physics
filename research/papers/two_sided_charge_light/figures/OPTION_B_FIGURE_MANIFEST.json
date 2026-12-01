@@ -1,0 +1,42 @@
+{
+  "renderer_sha256": "f31e22341524514e0a6dd3dbd4ce42c66847759cb7d3050feedd38b64219f238",
+  "inputs": {
+    "render_option_b_figures.py": "f31e22341524514e0a6dd3dbd4ce42c66847759cb7d3050feedd38b64219f238",
+    "calculations/option_b/pass5/optics/cusp_results.json": "1783eca64c533051ade6d11b45e5a17f3a64cfe660faad57339806ccde2f6dd8",
+    "calculations/option_b/pass4/optics/results/modal_uniform_results.json": "ef24646fe664f141f4bf5b293b530a53a6380d90cbd77df066f88a28c1272098",
+    "calculations/option_b/pass4/optics/results/binary_modal_results.json": "be644fe5f09499fd0e4d217273782637f98a80b748d4d85694e0f9668703597d",
+    "calculations/option_b/pass4/optics/results/summary_results.json": "72b755956f1ba1978c4864b0ff493776c365599823fdf1c14e19fb0095c8f683",
+    "calculations/option_b/pass4/optics/results/modal_profile_summary.json": "3576e1e9a5d91a768f50ef527536ff5079b49a4334c1de62426e8164f916f04f",
+    "calculations/option_b/pass4/optics/results/binary_profile_summary.json": "5d4699951fe3cad35e9c7e8ddf00d8559b421cdfe82a686af30e28139c678794",
+    "calculations/option_b/optics/summary_results.json": "a8aeeeef7e7d4bc983f168cd4003163d0e2415151c2b37e1ffb9546581202f86",
+    "calculations/option_b/optics/results/sharp_coarse_uniform.json": "46ca57c417f37bc2f7389b60949fa6ee914ae1e4e2051a938c86feabe09b346f",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json": "3b5b2f367dfdd173d2e4e656686113344c7f9f7cec52efc5abe1c164d4fe6d7f",
+    "calculations/option_b/optics/results/sharp_coarse_thin.json": "4a1f5c690eda4bdd600f9a03c01dffe6b0098f2e489ad3219d338366b64c5ca8",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json": "ff6ff54727d9dc381ffcfcf05277c8b9be77af9e69667f6ad8cd05cd9097a421",
+    "calculations/option_b/pass4/optics/results/sharp_coarse_thick.json": "54612c8fcbae4ed998205b0329f5c89ca6d7b05d767344eef6e8cda553bbc036",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+    "calculations/option_b/pass4/optics/results/sharp_refine_thick.json": "c3b76140aaac6afeadebf94e9f411639904260554b73c1b93b1c0a87698b7147",
+    "calculations/option_b/pass4/optics/results/packet_spectral_reference.json": "9805727f11bff1787aadfd7ce0b74316f5b0580d725641af404d73b9302708b9",
+    "calculations/option_b/optics/results/width_0_uniform.json": "c106939ed9b7ebf90a4567db3cdf860d24d8db81b21a9496b740a2fe5852d0f6",
+    "calculations/option_b/optics/results/width_4_uniform.json": "7f632535b3fce5984b93aa3e09d47cc26f3362ffc3aac775b1bbbd60376f3d7d",
+    "calculations/option_b/optics/results/width_8_uniform.json": "993870794ef060846d4f16f12e55781526ef0c9b2d9f0f74dca52a8dbd9d7e0d",
+    "calculations/option_b/optics/results/width_16_uniform.json": "685cdaf4f70afb5fa17e02fb6d9aa50e165665c178cb11df5fe1dc0190a401bb",
+    "calculations/option_b/optics/results/width_32_uniform.json": "e959de2d9eaa253fa8db5ff6870707d7dbe3c743c56ec68cc237d32f35bb75d0"
+  },
+  "outputs": [
+    {
+      "path": "width_sweep.pdf",
+      "sha256": "450d665ec94c760ae2428216a567e0c250b03aa89fbe8216b5dc531da80da42c",
+      "selection_rule": "Five interval-averaged uniform Cartesian preparations plus the explicitly authorized binary coefficient-assignment control at one common endpoint. The binary point is not connected to the width sequence: interval-centroid phase assignment changes discrete directional phase measures and the tie convention; it is not an unchanged-law face alignment or fitted-sharp equivalence. Panel(a) detector flux is a finite-window transport statistic, not absorption. Panel(b) strict-region energy fractions; diamonds are an overlapping global transition-band diagnostic, not an additional part of the stacked energy. Pure phases are excluded; crosses mark empty sampled bands. Band halfwidth0.0025 uses each actual semidiscrete carrier f_star. Panel(c) reconstructed eigenprofile amplitude, restricted to |w|<=120; nominal slab shading is a geometric annotation. Every marker and empty-mask flag is selected from completed output; no partial-window mean-delay surrogate or imputed binary value."
+    },
+    {
+      "path": "guided_interface.pdf",
+      "sha256": "99739dce38361e2b08143b9564ce53f308d46c594588111caad72805dda630ce",
+      "selection_rule": "Three spatial speed levels and two joint-space/time sharp-taper arrival sequences from completed outputs. Open markers are three-point Richardson estimates, not continuum measurements; no order is imposed. Carrier reference and energy-weighted packet reference are distinct. The plotted packet reference uses actual midpoint temporal frequencies and complete-window adiabatic/reflection-free assumptions; alternate semidiscrete frequencies remain in the source JSON."
+    }
+  ],
+  "data_file": "OPTION_B_FIGURE_DATA.json",
+  "data_sha256": "3dd0a57e330a20028b594274859e50863f61645781e0e1975c6f79314ef834ea"
+}

@@ -1,0 +1,4125 @@
+{
+  "config": {
+    "name": "pass4_sharp_coarse_thick",
+    "C": 2.0,
+    "rho": 4.0,
+    "I_b": 8192.0,
+    "H0": 80.0,
+    "omega_ratio": 0.05,
+    "width_wavelengths": 8,
+    "domain_widths": 16,
+    "start_widths": 4,
+    "end_widths": 4,
+    "detector_widths": 3,
+    "packet_wavelengths": 1.5,
+    "Nx": 768,
+    "Nw": 121,
+    "w_max": 480,
+    "flux_w": 400,
+    "thin_fraction": -0.05,
+    "dt": 120,
+    "observe_every": 40,
+    "energy_relative_stop": 1e-10,
+    "boundary_limit": 1e-06,
+    "archived_source": "../../../optics/sharp_solver_archived.py",
+    "archived_source_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+    "status": "author-written post-baseline supplement; not independently reviewed"
+  },
+  "source_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+  "rows": [
+    {
+      "test": "setup",
+      "name": "pass4_sharp_coarse_thick",
+      "Nx": 768,
+      "Nw": 121,
+      "L": 497986.29714581865,
+      "dx": 648.4196577419514,
+      "dw": 8.0,
+      "W": 31124.143571613666,
+      "wavelength": 3890.517946451708,
+      "omega": 0.00078125,
+      "omega0": 0.015625,
+      "analytic_cg": 0.4825467979472303,
+      "dt": 119.99951846200213,
+      "steps": 4300,
+      "time_end": 515997.9293866092,
+      "thin_fraction": -0.05,
+      "partial_phase_cells": 0,
+      "bulk_cells": 84480,
+      "reference_coordinates": 168960,
+      "interface_grid_error": 0.0,
+      "min_J": 1.0,
+      "time": "substrate t",
+      "quadrature": "cell-center bilinear gradients with lumped nodal mass; checkerboard null retained and monitored",
+      "map": "slab w=H(x)xi/H0; bulk w=xi+sign(xi)(H(x)-H0)/2",
+      "boundary_energy_fraction_limit": 1e-06,
+      "energy_relative_stop": 1e-10
+    },
+    {
+      "test": "initial_eigenmode",
+      "grid_cg": 0.46875722073029225,
+      "max_eigen_residual": 5.30179842646385e-12,
+      "packet_width": 5835.776919677563,
+      "spectral_modes": 149
+    },
+    {
+      "test": "optical_comparator",
+      "geometric_optics_delay": -2096.733642698712,
+      "detector_x": 93372.430714841,
+      "reference_x": -93372.430714841,
+      "xstart": -124496.57428645466,
+      "scope": "monochromatic continuum group speed; finite-bandwidth and spatial/time discretization retained separately"
+    },
+    {
+      "test": "sample",
+      "t": 0.0,
+      "total_energy": 0.015546342330721552,
+      "relative_energy_error": 0.0,
+      "strip_flux_closure": 0.0,
+      "far_bulk_flux_closure": 0.0,
+      "periodic_boundary_energy_fraction": 3.955725397269925e-16,
+      "centroid": -124496.54297546849,
+      "bulk_energy_fraction": 0.24873193913099004,
+      "energy_left": 0.9999999999999984,
+      "energy_middle": 5.23135203193052e-16,
+      "energy_right": 1.0629553738710032e-15,
+      "far_bulk_energy_fraction": 2.662074456246641e-09,
+      "integrated_flux": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        0.0,
+        0.0
+      ],
+      "last_midpoint_power": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "checkerboard_kinetic": 6.001990778148814e-39,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 4799.980738480085,
+      "total_energy": 0.015546342330721526,
+      "relative_energy_error": -1.6737603988194438e-15,
+      "strip_flux_closure": 1.259503364181835e-25,
+      "far_bulk_flux_closure": 2.236061383358194e-22,
+      "periodic_boundary_energy_fraction": 3.8561777067041364e-16,
+      "centroid": -122253.21651428558,
+      "bulk_energy_fraction": 0.24873179529952993,
+      "energy_left": 0.9999999999999966,
+      "energy_middle": 5.424420690670051e-16,
+      "energy_right": 1.0555445425484362e-15,
+      "far_bulk_energy_fraction": 2.6656729980311047e-09,
+      "integrated_flux": [
+        1.7590464228827798e-14,
+        1.0829870530998677e-19,
+        2.7972082495302075e-14,
+        2.7972079973900718e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        5.2501011366688334e-11,
+        2.53726630583731e-16
+      ],
+      "last_midpoint_power": [
+        8.84871954774918e-19,
+        1.795086934320758e-23,
+        4.252177979281119e-16,
+        4.2521777343406786e-16
+      ],
+      "checkerboard_kinetic": 5.3660185798909746e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 9599.96147696017,
+      "total_energy": 0.015546342330721075,
+      "relative_energy_error": -3.06856073116898e-14,
+      "strip_flux_closure": -1.4595042466746117e-23,
+      "far_bulk_flux_closure": 2.6920176146074353e-22,
+      "periodic_boundary_energy_fraction": 3.785870147455844e-16,
+      "centroid": -120009.88646982159,
+      "bulk_energy_fraction": 0.248732270120295,
+      "energy_left": 0.9999999999999677,
+      "energy_middle": 5.486512758053302e-16,
+      "energy_right": 1.0586720703899278e-15,
+      "far_bulk_energy_fraction": 2.659381916740234e-09,
+      "integrated_flux": [
+        6.721813846409595e-13,
+        2.505324443387635e-19,
+        -2.0929568725592438e-14,
+        -2.0929572184190458e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        5.225784314995935e-09,
+        1.1491388783924095e-15
+      ],
+      "last_midpoint_power": [
+        7.212146450756167e-16,
+        2.1759443753867053e-24,
+        -1.027424587911897e-15,
+        -1.027424626187641e-15
+      ],
+      "checkerboard_kinetic": 1.1316106812296184e-33,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 14399.942215440256,
+      "total_energy": 0.015546342330719833,
+      "relative_energy_error": -1.1057977034867125e-13,
+      "strip_flux_closure": -4.678201650235167e-22,
+      "far_bulk_flux_closure": 1.9568393909413903e-22,
+      "periodic_boundary_energy_fraction": 3.6265780531611753e-16,
+      "centroid": -117766.55182640752,
+      "bulk_energy_fraction": 0.2487309550981881,
+      "energy_left": 0.9999999999998878,
+      "energy_middle": 5.646512165042352e-16,
+      "energy_right": 1.0558395042606134e-15,
+      "far_bulk_energy_fraction": 2.664524841516181e-09,
+      "integrated_flux": [
+        3.4158643046877023e-11,
+        4.377201313466338e-19,
+        1.9047264528982745e-14,
+        1.9047263710398766e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        4.5133937658891943e-07,
+        3.395441911045672e-15
+      ],
+      "last_midpoint_power": [
+        4.14388746203264e-14,
+        2.5830745073931916e-23,
+        1.4020677946373068e-16,
+        1.402067746823376e-16
+      ],
+      "checkerboard_kinetic": 3.856813846534187e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 19199.92295392034,
+      "total_energy": 0.015546342330719911,
+      "relative_energy_error": -1.0555848915221293e-13,
+      "strip_flux_closure": 2.181613767013292e-21,
+      "far_bulk_flux_closure": 1.8598643069560883e-22,
+      "periodic_boundary_energy_fraction": 3.5543575534019877e-16,
+      "centroid": -115523.21127090049,
+      "bulk_energy_fraction": 0.24872871779154934,
+      "energy_left": 0.9999999999998926,
+      "energy_middle": 5.918015287961059e-16,
+      "energy_right": 1.0476524405398644e-15,
+      "far_bulk_energy_fraction": 2.6641973478992664e-09,
+      "integrated_flux": [
+        1.0207917374978306e-09,
+        5.829981382076335e-19,
+        1.650160156326826e-14,
+        1.6501598796585474e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1.8410552261644064e-05,
+        5.9882595525902974e-15
+      ],
+      "last_midpoint_power": [
+        7.721201097486735e-13,
+        7.253765610104122e-23,
+        5.488008118175593e-18,
+        5.487957254440365e-18
+      ],
+      "checkerboard_kinetic": 3.526298615151902e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 23999.903692400425,
+      "total_energy": 0.015546342330719169,
+      "relative_energy_error": -1.5331645253186106e-13,
+      "strip_flux_closure": 1.7286339135615306e-19,
+      "far_bulk_flux_closure": 3.864913170768233e-22,
+      "periodic_boundary_energy_fraction": 3.524749320522339e-16,
+      "centroid": -113279.86310972252,
+      "bulk_energy_fraction": 0.24872669314314028,
+      "energy_left": 0.999999999999845,
+      "energy_middle": 6.081595925155221e-16,
+      "energy_right": 1.048098967169285e-15,
+      "far_bulk_energy_fraction": 2.6647214376003173e-09,
+      "integrated_flux": [
+        1.5846873573045204e-08,
+        6.932607822095925e-19,
+        2.0575439453167713e-14,
+        2.0575438808109815e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        0.0003556976924011295,
+        8.362909691009415e-15
+      ],
+      "last_midpoint_power": [
+        4.259605678730073e-12,
+        4.082134977104172e-23,
+        3.922864751608506e-16,
+        3.922864510229661e-16
+      ],
+      "checkerboard_kinetic": 1.5964863148821103e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 28799.884430880513,
+      "total_energy": 0.015546342330718122,
+      "relative_energy_error": -2.206016205644027e-13,
+      "strip_flux_closure": 1.709610900826949e-18,
+      "far_bulk_flux_closure": 7.245711044866527e-22,
+      "periodic_boundary_energy_fraction": 3.422250150145486e-16,
+      "centroid": -111036.5053055414,
+      "bulk_energy_fraction": 0.2487242925622723,
+      "energy_left": 0.9999999999997776,
+      "energy_middle": 6.204233966203805e-16,
+      "energy_right": 1.0495653983310477e-15,
+      "far_bulk_energy_fraction": 2.6610560244743254e-09,
+      "integrated_flux": [
+        1.4508882283029944e-07,
+        8.580733829446933e-19,
+        -7.91644399182441e-15,
+        -7.916444992345763e-15
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        0.0038390350587151852,
+        1.27106094999369e-14
+      ],
+      "last_midpoint_power": [
+        1.950655409412834e-13,
+        1.9886104405271026e-23,
+        1.293353666752366e-17,
+        1.2933506491024236e-17
+      ],
+      "checkerboard_kinetic": 1.668856769164054e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 33599.86516936059,
+      "total_energy": 0.015546342330718351,
+      "relative_energy_error": -2.0587252905479158e-13,
+      "strip_flux_closure": -1.3864416182774285e-17,
+      "far_bulk_flux_closure": 1.2563697753675233e-21,
+      "periodic_boundary_energy_fraction": 3.340176998834761e-16,
+      "centroid": -108793.13527132214,
+      "bulk_energy_fraction": 0.24872121590936594,
+      "energy_left": 0.9999999999997924,
+      "energy_middle": 6.477508399789963e-16,
+      "energy_right": 1.0456004055138314e-15,
+      "far_bulk_energy_fraction": 2.6626720222335963e-09,
+      "integrated_flux": [
+        1.162656263224397e-06,
+        9.73693297752033e-19,
+        4.64498049984821e-15,
+        4.644984879020547e-15
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        0.03570547322841382,
+        1.6315777831061496e-14
+      ],
+      "last_midpoint_power": [
+        4.445474902350451e-10,
+        2.3825233292209154e-23,
+        1.0264048533347807e-16,
+        1.0264053740923915e-16
+      ],
+      "checkerboard_kinetic": 6.646213607174822e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 38399.84590784068,
+      "total_energy": 0.015546342330719184,
+      "relative_energy_error": -1.523121962925694e-13,
+      "strip_flux_closure": -2.4615598159946427e-16,
+      "far_bulk_flux_closure": 1.6227226974290766e-21,
+      "periodic_boundary_energy_fraction": 3.296214640116378e-16,
+      "centroid": -106549.74988086328,
+      "bulk_energy_fraction": 0.24871728323845047,
+      "energy_left": 0.9999999999998457,
+      "energy_middle": 6.59556510932114e-16,
+      "energy_right": 1.0529966455836e-15,
+      "far_bulk_energy_fraction": 2.6591863462581863e-09,
+      "integrated_flux": [
+        1.0589829782650326e-05,
+        1.11645912347603e-18,
+        -2.2449774251494273e-14,
+        -2.2449772343027473e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        0.3798602939531931,
+        2.132075128949107e-14
+      ],
+      "last_midpoint_power": [
+        7.712799084956389e-09,
+        5.433318245595602e-24,
+        -1.5402810418989468e-16,
+        -1.5402808329472873e-16
+      ],
+      "checkerboard_kinetic": 2.1527880032574476e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 43199.82664632077,
+      "total_energy": 0.015546342330718964,
+      "relative_energy_error": -1.6648336766924068e-13,
+      "strip_flux_closure": -7.0532380300476e-16,
+      "far_bulk_flux_closure": 1.7855382574045254e-21,
+      "periodic_boundary_energy_fraction": 3.1779493260202203e-16,
+      "centroid": -104306.34528940973,
+      "bulk_energy_fraction": 0.24871238974669335,
+      "energy_left": 0.9999999999998316,
+      "energy_middle": 6.764141011603563e-16,
+      "energy_right": 1.0563601752771304e-15,
+      "far_bulk_energy_fraction": 2.6608463024297815e-09,
+      "integrated_flux": [
+        7.51550232408496e-05,
+        1.313384307879927e-18,
+        -9.54664999686745e-15,
+        -9.546649702571884e-15
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        3.068736657480751,
+        2.933235761745388e-14
+      ],
+      "last_midpoint_power": [
+        4.1291813152232566e-08,
+        1.9454353043735752e-23,
+        -3.2494750578673077e-16,
+        -3.249474964411875e-16
+      ],
+      "checkerboard_kinetic": 1.5603060150577038e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 47999.80738480085,
+      "total_energy": 0.01554634233071757,
+      "relative_energy_error": -2.5608534101937493e-13,
+      "strip_flux_closure": 1.4302327493368191e-15,
+      "far_bulk_flux_closure": 2.0118580053207822e-21,
+      "periodic_boundary_energy_fraction": 3.114677015956279e-16,
+      "centroid": -102062.9167835933,
+      "bulk_energy_fraction": 0.24870629779689854,
+      "energy_left": 0.9999999999997419,
+      "energy_middle": 7.111233018120177e-16,
+      "energy_right": 1.0513449340265452e-15,
+      "far_bulk_energy_fraction": 2.6627827100752305e-09,
+      "integrated_flux": [
+        0.0003325849292855595,
+        1.4724163307018472e-18,
+        5.505380219751525e-15,
+        5.505376225264513e-15
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        15.033774020117034,
+        3.6750574574159244e-14
+      ],
+      "last_midpoint_power": [
+        7.62855590088164e-08,
+        6.996712445354154e-23,
+        -5.5488286693162794e-17,
+        -5.548833554746962e-17
+      ],
+      "checkerboard_kinetic": 9.727382439258976e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 52799.78812328094,
+      "total_energy": 0.015546342330717708,
+      "relative_energy_error": -2.4727020291892583e-13,
+      "strip_flux_closure": 7.63391024548494e-15,
+      "far_bulk_flux_closure": 2.5578352583510423e-21,
+      "periodic_boundary_energy_fraction": 3.1042214736045813e-16,
+      "centroid": -99819.4587209745,
+      "bulk_energy_fraction": 0.24869878095113843,
+      "energy_left": 0.9999999999997509,
+      "energy_middle": 7.384625422500298e-16,
+      "energy_right": 1.0540458500988228e-15,
+      "far_bulk_energy_fraction": 2.663066856950771e-09,
+      "integrated_flux": [
+        0.0009628017065575188,
+        1.5855473698770065e-18,
+        7.714101517995434e-15,
+        7.714099517898544e-15
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        47.146280130431705,
+        4.246144168195716e-14
+      ],
+      "last_midpoint_power": [
+        1.4833119910213363e-08,
+        4.383150981105839e-23,
+        -1.6807396233278798e-16,
+        -1.6807397295346487e-16
+      ],
+      "checkerboard_kinetic": 2.2205903050357284e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 57599.768861761026,
+      "total_energy": 0.015546342330720463,
+      "relative_energy_error": -7.007476869724072e-14,
+      "strip_flux_closure": -8.06052093184287e-15,
+      "far_bulk_flux_closure": 3.0342959413026634e-21,
+      "periodic_boundary_energy_fraction": 3.0258681305658607e-16,
+      "centroid": -97575.96427258919,
+      "bulk_energy_fraction": 0.24868958651063353,
+      "energy_left": 0.999999999999928,
+      "energy_middle": 7.549038734717981e-16,
+      "energy_right": 1.0591387701854864e-15,
+      "far_bulk_energy_fraction": 2.6665636463984695e-09,
+      "integrated_flux": [
+        0.002200837778309579,
+        1.756876844925179e-18,
+        3.4895245617202765e-14,
+        3.489524122365368e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        115.40991720975633,
+        5.1911950311039296e-14
+      ],
+      "last_midpoint_power": [
+        1.2681240917606518e-07,
+        2.4188260020645965e-23,
+        2.506468610057969e-16,
+        2.5064681632395815e-16
+      ],
+      "checkerboard_kinetic": 2.5182827688074117e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 62399.749600241106,
+      "total_energy": 0.015546342330723687,
+      "relative_energy_error": 1.3735993672978236e-13,
+      "strip_flux_closure": -6.872623782491171e-14,
+      "far_bulk_flux_closure": 3.2513544651835416e-21,
+      "periodic_boundary_energy_fraction": 2.95602459054337e-16,
+      "centroid": -95332.42532461128,
+      "bulk_energy_fraction": 0.24867834767603736,
+      "energy_left": 1.0000000000001354,
+      "energy_middle": 7.992853404115582e-16,
+      "energy_right": 1.0581872749775877e-15,
+      "far_bulk_energy_fraction": 2.664021537501713e-09,
+      "integrated_flux": [
+        0.00460767125023013,
+        1.88276434902829e-18,
+        1.513499595612705e-14,
+        1.513499573040551e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        259.0918130608796,
+        5.946825919258244e-14
+      ],
+      "last_midpoint_power": [
+        8.764102843952066e-07,
+        3.2160717597447786e-23,
+        1.5146478974627297e-16,
+        1.5146479137164985e-16
+      ],
+      "checkerboard_kinetic": 5.34151722797186e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 67199.73033872119,
+      "total_energy": 0.015546342330728533,
+      "relative_energy_error": 4.490141229899628e-13,
+      "strip_flux_closure": -6.97211642204676e-14,
+      "far_bulk_flux_closure": 3.3389521247157377e-21,
+      "periodic_boundary_energy_fraction": 2.9295184715790497e-16,
+      "centroid": -93088.83223824714,
+      "bulk_energy_fraction": 0.24866475599149662,
+      "energy_left": 1.000000000000447,
+      "energy_middle": 9.004876347189294e-16,
+      "energy_right": 1.0692541868542452e-15,
+      "far_bulk_energy_fraction": 2.6646985606173955e-09,
+      "integrated_flux": [
+        0.008255135549296034,
+        2.0278092936369066e-18,
+        2.0397612529355986e-14,
+        2.0397612278027634e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        495.0546203534198,
+        6.872706401787783e-14
+      ],
+      "last_midpoint_power": [
+        1.3914434378520214e-06,
+        1.1539024079635115e-23,
+        1.4362454593696372e-16,
+        1.4362451218441677e-16
+      ],
+      "checkerboard_kinetic": 7.291797051020959e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 71999.71107720128,
+      "total_energy": 0.01554634233073489,
+      "relative_energy_error": 8.579695804348469e-13,
+      "strip_flux_closure": -8.113337980668766e-15,
+      "far_bulk_flux_closure": 3.029689431991708e-21,
+      "periodic_boundary_energy_fraction": 2.8633024889556014e-16,
+      "centroid": -90845.17366128265,
+      "bulk_energy_fraction": 0.24864833413631543,
+      "energy_left": 1.000000000000855,
+      "energy_middle": 1.4996532919396863e-15,
+      "energy_right": 1.079359114735794e-15,
+      "far_bulk_energy_fraction": 2.6628991454316545e-09,
+      "integrated_flux": [
+        0.011682890125141163,
+        2.2368075299619792e-18,
+        6.410449992154523e-15,
+        6.410450347405027e-15
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        734.1993444125035,
+        8.322167545582028e-14
+      ],
+      "last_midpoint_power": [
+        7.60754770922176e-07,
+        1.2537630205115275e-23,
+        8.425207846684615e-17,
+        8.425206803427682e-17
+      ],
+      "checkerboard_kinetic": 1.0320784943706689e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 76799.69181568136,
+      "total_energy": 0.01554634233073831,
+      "relative_energy_error": 1.0779016968397218e-12,
+      "strip_flux_closure": -3.510524808393717e-14,
+      "far_bulk_flux_closure": 2.994581175650614e-21,
+      "periodic_boundary_energy_fraction": 3.0897481811792637e-16,
+      "centroid": -88601.43632950574,
+      "bulk_energy_fraction": 0.24862864235119314,
+      "energy_left": 1.000000000001073,
+      "energy_middle": 3.7471714481097664e-15,
+      "energy_right": 1.077942591297537e-15,
+      "far_bulk_energy_fraction": 2.6622528287066717e-09,
+      "integrated_flux": [
+        0.013734330258019456,
+        2.414414090876903e-18,
+        1.3865198289299776e-15,
+        1.3865194505214225e-15
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        887.4193503383183,
+        9.661521564685398e-14
+      ],
+      "last_midpoint_power": [
+        7.625199806656664e-08,
+        6.464180399338525e-23,
+        -1.7896663970926084e-16,
+        -1.7896665104935576e-16
+      ],
+      "checkerboard_kinetic": 5.8217157480974236e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 81599.67255416144,
+      "total_energy": 0.015546342330737298,
+      "relative_energy_error": 1.0128482093389394e-12,
+      "strip_flux_closure": -1.9722920770635384e-13,
+      "far_bulk_flux_closure": 3.332055198612049e-21,
+      "periodic_boundary_energy_fraction": 5.317201527672689e-16,
+      "centroid": -86357.60480944572,
+      "bulk_energy_fraction": 0.24860515653722637,
+      "energy_left": 1.0000000000010025,
+      "energy_middle": 9.239345679471479e-15,
+      "energy_right": 1.0832467719032017e-15,
+      "far_bulk_energy_fraction": 2.6640696204893628e-09,
+      "integrated_flux": [
+        0.01477974391972819,
+        2.533048383009891e-18,
+        1.5508754854141977e-14,
+        1.5508751417420945e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        970.0921957730735,
+        1.0604071426046092e-13
+      ],
+      "last_midpoint_power": [
+        2.780676265735917e-08,
+        4.5593847757656046e-23,
+        -6.511483726144162e-17,
+        -6.511487690914185e-17
+      ],
+      "checkerboard_kinetic": 5.778060518541636e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 86399.65329264154,
+      "total_energy": 0.01554634233073685,
+      "relative_energy_error": 9.84059530479245e-13,
+      "strip_flux_closure": -2.5423703803153306e-13,
+      "far_bulk_flux_closure": 4.166900296551422e-21,
+      "periodic_boundary_energy_fraction": 1.5029335252064631e-15,
+      "centroid": -84113.66131710963,
+      "bulk_energy_fraction": 0.24857728710051252,
+      "energy_left": 1.0000000000009643,
+      "energy_middle": 1.8551311243795703e-14,
+      "energy_right": 1.0932658428148043e-15,
+      "far_bulk_energy_fraction": 2.6640802978703886e-09,
+      "integrated_flux": [
+        0.015309424015118835,
+        2.7134988402328964e-18,
+        1.5591749520658538e-14,
+        1.5591750958549256e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1014.2171179602364,
+        1.211884980308365e-13
+      ],
+      "last_midpoint_power": [
+        7.469868131788861e-08,
+        2.9403949138742154e-23,
+        -1.925351192891777e-16,
+        -1.9253512076371555e-16
+      ],
+      "checkerboard_kinetic": 4.07898405346515e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 91199.63403112162,
+      "total_energy": 0.015546342330739793,
+      "relative_energy_error": 1.17330603957243e-12,
+      "strip_flux_closure": -7.513564297567632e-14,
+      "far_bulk_flux_closure": 4.7288585067693514e-21,
+      "periodic_boundary_energy_fraction": 4.331255551202588e-15,
+      "centroid": -81869.58545988504,
+      "bulk_energy_fraction": 0.2485444566762668,
+      "energy_left": 1.000000000001142,
+      "energy_middle": 3.00220089061461e-14,
+      "energy_right": 1.0988523302195387e-15,
+      "far_bulk_energy_fraction": 2.667240232397241e-09,
+      "integrated_flux": [
+        0.015501479853217745,
+        2.8539193456066134e-18,
+        4.015446179210928e-14,
+        4.015446257547591e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1031.1050671478583,
+        1.336692158564914e-13
+      ],
+      "last_midpoint_power": [
+        3.0745787476786784e-08,
+        4.518995035881533e-23,
+        -1.9697923053730512e-17,
+        -1.969792636631831e-17
+      ],
+      "checkerboard_kinetic": 1.7451760964498479e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 95999.6147696017,
+      "total_energy": 0.015546342330743822,
+      "relative_energy_error": 1.432515733336268e-12,
+      "strip_flux_closure": 1.8174039481377153e-13,
+      "far_bulk_flux_closure": 4.6521089934838845e-21,
+      "periodic_boundary_energy_fraction": 1.0214983397771154e-14,
+      "centroid": -79625.35405321767,
+      "bulk_energy_fraction": 0.24850596517168078,
+      "energy_left": 1.0000000000013898,
+      "energy_middle": 4.1653967791422554e-14,
+      "energy_right": 1.140986739298539e-15,
+      "far_bulk_energy_fraction": 2.66774429821442e-09,
+      "integrated_flux": [
+        0.015540745414355578,
+        3.0032976811187153e-18,
+        4.407265086723282e-14,
+        4.407265325262947e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1034.7536389187978,
+        1.475086514903017e-13
+      ],
+      "last_midpoint_power": [
+        3.86364945599128e-09,
+        2.3480671918695972e-23,
+        5.691184212987868e-17,
+        5.691189582222734e-17
+      ],
+      "checkerboard_kinetic": 4.65053819996772e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 100799.5955080818,
+      "total_energy": 0.015546342330745765,
+      "relative_energy_error": 1.5574898431147865e-12,
+      "strip_flux_closure": 3.056130027043072e-13,
+      "far_bulk_flux_closure": 4.791620534312922e-21,
+      "periodic_boundary_energy_fraction": 1.9341389790405812e-14,
+      "centroid": -77380.94092463478,
+      "bulk_energy_fraction": 0.24846114366226274,
+      "energy_left": 1.0000000000015044,
+      "energy_middle": 5.172702443922525e-14,
+      "energy_right": 1.3116189218772211e-15,
+      "far_bulk_energy_fraction": 2.668967954352771e-09,
+      "integrated_flux": [
+        0.015545603904543551,
+        3.226207012369672e-18,
+        5.3584341721915315e-14,
+        5.35843396176688e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.2306647306684,
+        1.6935352210022884e-13
+      ],
+      "last_midpoint_power": [
+        6.38487615698022e-11,
+        5.171156297137875e-24,
+        6.028886717799462e-17,
+        6.028885038568027e-17
+      ],
+      "checkerboard_kinetic": 7.234693496828618e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 105599.57624656188,
+      "total_energy": 0.015546342330746974,
+      "relative_energy_error": 1.6352639096465965e-12,
+      "strip_flux_closure": 3.835116843853665e-13,
+      "far_bulk_flux_closure": 5.14895599950362e-21,
+      "periodic_boundary_energy_fraction": 3.0358749575695385e-14,
+      "centroid": -75136.31674685935,
+      "bulk_energy_fraction": 0.24840923572319207,
+      "energy_left": 1.0000000000015732,
+      "energy_middle": 6.012492775666852e-14,
+      "energy_right": 1.90188324085851e-15,
+      "far_bulk_energy_fraction": 2.669709333839521e-09,
+      "integrated_flux": [
+        0.015546241299821817,
+        3.4287933062140024e-18,
+        5.934720999725868e-14,
+        5.934721063475792e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.2962082753668,
+        1.9044795992895372e-13
+      ],
+      "last_midpoint_power": [
+        1.4137239539144347e-11,
+        5.359125993345507e-23,
+        1.373033615995811e-16,
+        1.3730337148328362e-16
+      ],
+      "checkerboard_kinetic": 1.386380301554074e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 110399.55698504196,
+      "total_energy": 0.015546342330750125,
+      "relative_energy_error": 1.8379005019303374e-12,
+      "strip_flux_closure": 5.862680691501551e-13,
+      "far_bulk_flux_closure": 5.6038738354042306e-21,
+      "periodic_boundary_energy_fraction": 4.192149260112651e-14,
+      "centroid": -72891.44893799088,
+      "bulk_energy_fraction": 0.24834948439982354,
+      "energy_left": 1.0000000000017673,
+      "energy_middle": 6.71510561780366e-14,
+      "energy_right": 3.495012472541739e-15,
+      "far_bulk_energy_fraction": 2.669550240720136e-09,
+      "integrated_flux": [
+        0.015546334242263832,
+        3.556404749256068e-18,
+        5.811055333669657e-14,
+        5.811055119182718e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3061480606575,
+        2.042846133838864e-13
+      ],
+      "last_midpoint_power": [
+        5.786015975406159e-12,
+        4.3245677473819346e-23,
+        -1.1678945675393577e-18,
+        -1.1679051793648947e-18
+      ],
+      "checkerboard_kinetic": 3.345015971883951e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 115199.53772352205,
+      "total_energy": 0.015546342330753922,
+      "relative_energy_error": 2.082157936131388e-12,
+      "strip_flux_closure": 8.30984275634097e-13,
+      "far_bulk_flux_closure": 5.544457973950872e-21,
+      "periodic_boundary_energy_fraction": 5.198369374249958e-14,
+      "centroid": -70646.30156969279,
+      "bulk_energy_fraction": 0.24828112786130013,
+      "energy_left": 1.000000000002003,
+      "energy_middle": 7.23248081062034e-14,
+      "energy_right": 6.8438223719756505e-15,
+      "far_bulk_energy_fraction": 2.6712471458013373e-09,
+      "integrated_flux": [
+        0.015546342025088637,
+        3.749741807018807e-18,
+        7.130088567029487e-14,
+        7.130088615424722e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070155678772,
+        2.260791840390097e-13
+      ],
+      "last_midpoint_power": [
+        4.1248585534142754e-13,
+        3.4836409904294777e-23,
+        -3.088778631549108e-18,
+        -3.088760791142659e-18
+      ],
+      "checkerboard_kinetic": 8.052851804215481e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 119999.51846200213,
+      "total_energy": 0.015546342330754867,
+      "relative_energy_error": 2.142971230621828e-12,
+      "strip_flux_closure": 8.911384897694838e-13,
+      "far_bulk_flux_closure": 5.2303437869303905e-21,
+      "periodic_boundary_energy_fraction": 6.074625589500324e-14,
+      "centroid": -68400.83538006523,
+      "bulk_energy_fraction": 0.24820337547960647,
+      "energy_left": 1.0000000000020546,
+      "energy_middle": 7.597276264851557e-14,
+      "energy_right": 1.2566677941024196e-14,
+      "far_bulk_energy_fraction": 2.672109540966417e-09,
+      "integrated_flux": [
+        0.01554634232275356,
+        3.911793839773393e-18,
+        7.800443282755292e-14,
+        7.80044294625615e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070502314902,
+        2.45163938636764e-13
+      ],
+      "last_midpoint_power": [
+        6.427497723738028e-15,
+        6.577946267003385e-23,
+        -7.120957792944712e-17,
+        -7.120962826016692e-17
+      ],
+      "checkerboard_kinetic": 5.9835130745529346e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 124799.49920048221,
+      "total_energy": 0.015546342330754574,
+      "relative_energy_error": 2.124113530128462e-12,
+      "strip_flux_closure": 8.72067701853233e-13,
+      "far_bulk_flux_closure": 5.070178408359764e-21,
+      "periodic_boundary_energy_fraction": 6.799368632259486e-14,
+      "centroid": -66155.00782865101,
+      "bulk_energy_fraction": 0.2481155117957477,
+      "energy_left": 1.0000000000020253,
+      "energy_middle": 7.807190866958796e-14,
+      "energy_right": 2.070827869621231e-14,
+      "far_bulk_energy_fraction": 2.674596294287543e-09,
+      "integrated_flux": [
+        0.015546342330238608,
+        4.068510769182546e-18,
+        9.733439167064587e-14,
+        9.73343890442459e-14
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.307051144417,
+        2.6421535349388984e-13
+      ],
+      "last_midpoint_power": [
+        1.1891929132173143e-17,
+        4.704428839780901e-23,
+        -9.494925699112257e-17,
+        -9.494929094335626e-17
+      ],
+      "checkerboard_kinetic": 6.031833905470546e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 129599.4799389623,
+      "total_energy": 0.015546342330757338,
+      "relative_energy_error": 2.301866884483087e-12,
+      "strip_flux_closure": 1.050059409673883e-12,
+      "far_bulk_flux_closure": 5.3560220993406276e-21,
+      "periodic_boundary_energy_fraction": 7.328656952316749e-14,
+      "centroid": -63908.773249181955,
+      "bulk_energy_fraction": 0.2480168261888247,
+      "energy_left": 1.0000000000021902,
+      "energy_middle": 8.069273024905265e-14,
+      "energy_right": 3.08370815449944e-14,
+      "far_bulk_energy_fraction": 2.6772521916249104e-09,
+      "integrated_flux": [
+        0.01554634233060177,
+        4.3045883957727286e-18,
+        1.1797913376783095e-13,
+        1.179791361445805e-13
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511902472,
+        2.9410754201031446e-13
+      ],
+      "last_midpoint_power": [
+        8.828321958632514e-18,
+        1.0867490159458358e-25,
+        -5.898230048370409e-18,
+        -5.898189512833688e-18
+      ],
+      "checkerboard_kinetic": 1.3230961810993909e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 134399.46067744237,
+      "total_energy": 0.015546342330759697,
+      "relative_energy_error": 2.4536211606427167e-12,
+      "strip_flux_closure": 1.201717185006358e-12,
+      "far_bulk_flux_closure": 5.992102983007828e-21,
+      "periodic_boundary_energy_fraction": 7.635771857935147e-14,
+      "centroid": -61662.083103667195,
+      "bulk_energy_fraction": 0.24790669823803407,
+      "energy_left": 1.0000000000022113,
+      "energy_middle": 1.993472471396382e-13,
+      "energy_right": 4.260833271359239e-14,
+      "far_bulk_energy_fraction": 2.6795671303655935e-09,
+      "integrated_flux": [
+        0.015546342330613947,
+        4.5390769776048895e-18,
+        1.3597354687737946e-13,
+        1.3597355316245293e-13
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918356,
+        3.252385437065271e-13
+      ],
+      "last_midpoint_power": [
+        2.8397642166417713e-19,
+        3.371940469592178e-23,
+        -3.0896083858698306e-17,
+        -3.0896027173001545e-17
+      ],
+      "checkerboard_kinetic": 2.8358800212357127e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 139199.44141592248,
+      "total_energy": 0.015546342330758859,
+      "relative_energy_error": 2.3997260758007307e-12,
+      "strip_flux_closure": 1.1487238750046919e-12,
+      "far_bulk_flux_closure": 6.356504245476973e-21,
+      "periodic_boundary_energy_fraction": 7.64622950437874e-14,
+      "centroid": -59414.88632127777,
+      "bulk_energy_fraction": 0.24778459551514326,
+      "energy_left": 0.9999999999931483,
+      "energy_middle": 9.196620125389721e-12,
+      "energy_right": 5.488593951874016e-14,
+      "far_bulk_energy_fraction": 2.682916747675145e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        4.6805895426346826e-18,
+        1.6201069850758357e-13,
+        1.620106988977854e-13
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        3.4467332055452907e-13
+      ],
+      "last_midpoint_power": [
+        7.388346050811459e-22,
+        3.2140109704956427e-23,
+        7.552605700167763e-17,
+        7.552605304037965e-17
+      ],
+      "checkerboard_kinetic": 3.8292135965784474e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 143999.42215440256,
+      "total_energy": 0.015546342330757953,
+      "relative_energy_error": 2.341479213921814e-12,
+      "strip_flux_closure": 1.0907139135113506e-12,
+      "far_bulk_flux_closure": 6.061802936627805e-21,
+      "periodic_boundary_energy_fraction": 7.381060463290198e-14,
+      "centroid": -57167.12977264753,
+      "bulk_energy_fraction": 0.24765008687083717,
+      "energy_left": 0.9999999995969194,
+      "energy_middle": 4.0535434410862363e-10,
+      "energy_right": 6.781501895983604e-14,
+      "far_bulk_energy_fraction": 2.684870234716641e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        4.894077083115173e-18,
+        1.7719548571673647e-13,
+        1.771954899789335e-13
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        3.7487911179024673e-13
+      ],
+      "last_midpoint_power": [
+        7.585212811875318e-24,
+        3.654277704575517e-23,
+        2.8256097401816876e-17,
+        2.8256153020865755e-17
+      ],
+      "checkerboard_kinetic": 2.678128286316887e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 148799.40289288264,
+      "total_energy": 0.015546342330758774,
+      "relative_energy_error": 2.3942584584979203e-12,
+      "strip_flux_closure": 1.143283072296981e-12,
+      "far_bulk_flux_closure": 5.7094386166440386e-21,
+      "periodic_boundary_energy_fraction": 6.877708907970881e-14,
+      "centroid": -54918.75883687823,
+      "bulk_energy_fraction": 0.2475029144712448,
+      "energy_left": 0.999999989642135,
+      "energy_middle": 1.0360178409769482e-08,
+      "energy_right": 8.103718482808223e-14,
+      "far_bulk_energy_fraction": 2.688137347109469e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.0974584175099825e-18,
+        2.0259131007978267e-13,
+        2.0259131331321368e-13
+      ],
+      "integrated_negative_plane_flux": [
+        0.0,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        4.0471536563988306e-13
+      ],
+      "last_midpoint_power": [
+        1.8348884348254413e-23,
+        9.349776719699748e-23,
+        3.514399328231278e-17,
+        3.5144020183973056e-17
+      ],
+      "checkerboard_kinetic": 2.0080729934469812e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 153599.38363136273,
+      "total_energy": 0.015546342330760476,
+      "relative_energy_error": 2.503722388580712e-12,
+      "strip_flux_closure": 1.2527602369941273e-12,
+      "far_bulk_flux_closure": 5.562653843031023e-21,
+      "periodic_boundary_energy_fraction": 6.276893746242778e-14,
+      "centroid": -52669.71809773962,
+      "bulk_energy_fraction": 0.2473429569072211,
+      "energy_left": 0.9999998410482536,
+      "energy_middle": 1.5895415580003407e-07,
+      "energy_right": 9.424230711690145e-14,
+      "far_bulk_energy_fraction": 2.691043990369659e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.3032082628809745e-18,
+        2.251851472236561e-13,
+        2.2518514732782135e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.6327080925363123e-22,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        4.357660789600414e-13
+      ],
+      "last_midpoint_power": [
+        3.319844749440478e-22,
+        1.0416112366899885e-22,
+        3.680766804376465e-17,
+        3.6807630878531016e-17
+      ],
+      "checkerboard_kinetic": 6.2320633453855715e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 158399.3643698428,
+      "total_energy": 0.015546342330760653,
+      "relative_energy_error": 2.5151039592926842e-12,
+      "strip_flux_closure": 1.2643890495210207e-12,
+      "far_bulk_flux_closure": 5.577642783552071e-21,
+      "periodic_boundary_energy_fraction": 5.655445551225894e-14,
+      "centroid": -50419.95214879321,
+      "bulk_energy_fraction": 0.2471703154863694,
+      "energy_left": 0.9999982995391294,
+      "energy_middle": 1.7004632788432478e-06,
+      "energy_right": 1.0696429950806764e-13,
+      "far_bulk_energy_fraction": 2.6943090653430544e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.677467204160584e-18,
+        2.505651335769158e-13,
+        2.505651342462054e-13
+      ],
+      "integrated_negative_plane_flux": [
+        2.5775546895460094e-22,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        4.940343913948153e-13
+      ],
+      "last_midpoint_power": [
+        6.904588375769221e-22,
+        4.8165885422419067e-23,
+        -2.989797409616013e-17,
+        -2.989797916376483e-17
+      ],
+      "checkerboard_kinetic": 3.700454216791291e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 163199.3451083229,
+      "total_energy": 0.015546342330760065,
+      "relative_energy_error": 2.477276974279365e-12,
+      "strip_flux_closure": 1.2262731189108147e-12,
+      "far_bulk_flux_closure": 5.5491750005150196e-21,
+      "periodic_boundary_energy_fraction": 5.128340733639513e-14,
+      "centroid": -48169.406496473384,
+      "bulk_energy_fraction": 0.24698529536642858,
+      "energy_left": 0.9999821111593299,
+      "energy_middle": 1.788884302885538e-05,
+      "energy_right": 1.1832805336296162e-13,
+      "far_bulk_energy_fraction": 2.698431728202292e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        6.389590467938842e-18,
+        2.826112980604449e-13,
+        2.826112978869734e-13
+      ],
+      "integrated_negative_plane_flux": [
+        2.5775546895460094e-22,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        6.088643010974131e-13
+      ],
+      "last_midpoint_power": [
+        3.9785524697142935e-22,
+        1.1954940070776322e-22,
+        5.007503727510304e-18,
+        5.007488804536197e-18
+      ],
+      "checkerboard_kinetic": 7.1759045982381885e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 167999.32584680297,
+      "total_energy": 0.01554634233076136,
+      "relative_energy_error": 2.5606302421405732e-12,
+      "strip_flux_closure": 1.30993838651666e-12,
+      "far_bulk_flux_closure": 5.800630674774535e-21,
+      "periodic_boundary_energy_fraction": 4.727283276403146e-14,
+      "centroid": -45918.028569796756,
+      "bulk_energy_fraction": 0.24678844404938627,
+      "energy_left": 0.9998027006179302,
+      "energy_middle": 0.00019729938450193236,
+      "energy_right": 1.283231903121063e-13,
+      "far_bulk_energy_fraction": 2.7022234432371563e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        7.770598353210477e-18,
+        3.120849479691281e-13,
+        3.120849479269287e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.442493824222558e-22,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        8.380711416008253e-13
+      ],
+      "last_midpoint_power": [
+        1.541766684957118e-22,
+        3.042652437448969e-22,
+        -3.1977430692901114e-17,
+        -3.1977411156743965e-17
+      ],
+      "checkerboard_kinetic": 2.9353359599438827e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 172799.30658528308,
+      "total_energy": 0.015546342330763413,
+      "relative_energy_error": 2.692634145594133e-12,
+      "strip_flux_closure": 1.4419260563855226e-12,
+      "far_bulk_flux_closure": 5.755428407823506e-21,
+      "periodic_boundary_energy_fraction": 4.430566827928828e-14,
+      "centroid": -43665.7687921364,
+      "bulk_energy_fraction": 0.24658057292850025,
+      "energy_left": 0.9983655368297455,
+      "energy_middle": 0.0016344631728102063,
+      "energy_right": 1.3671938867622601e-13,
+      "far_bulk_energy_fraction": 2.7071075903925146e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        1.0987672440201538e-17,
+        3.500502627805477e-13,
+        3.5005025678702995e-13
+      ],
+      "integrated_negative_plane_flux": [
+        8.09314331060201e-22,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.3872236954826854e-12
+      ],
+      "last_midpoint_power": [
+        1.2288809711086709e-22,
+        8.887320129729171e-22,
+        1.4964431172833544e-17,
+        1.4964382266468216e-17
+      ],
+      "checkerboard_kinetic": 8.82585962500911e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 177599.28732376316,
+      "total_energy": 0.015546342330765604,
+      "relative_energy_error": 2.8335647711747305e-12,
+      "strip_flux_closure": 1.5831611611083374e-12,
+      "far_bulk_flux_closure": 4.857105203609138e-21,
+      "periodic_boundary_energy_fraction": 4.2220661329429996e-14,
+      "centroid": -41412.58172135954,
+      "bulk_energy_fraction": 0.2463627458970821,
+      "energy_left": 0.9913471718961193,
+      "energy_middle": 0.00865282810657067,
+      "energy_right": 1.4357271165183166e-13,
+      "far_bulk_energy_fraction": 2.711451425637462e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        1.7455932893655502e-17,
+        3.8381563765543814e-13,
+        3.8381563167231324e-13
+      ],
+      "integrated_negative_plane_flux": [
+        8.09314331060201e-22,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        2.522368059344011e-12
+      ],
+      "last_midpoint_power": [
+        6.696801289340517e-24,
+        2.3453478380860033e-21,
+        3.0218542618936545e-17,
+        3.0218459399454553e-17
+      ],
+      "checkerboard_kinetic": 2.820907244149015e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 182399.26806224324,
+      "total_energy": 0.015546342330766915,
+      "relative_energy_error": 2.9179222952752302e-12,
+      "strip_flux_closure": 1.6677192169807633e-12,
+      "far_bulk_flux_closure": 3.891428380847147e-21,
+      "periodic_boundary_energy_fraction": 4.0175016286841986e-14,
+      "centroid": -39158.42721597356,
+      "bulk_energy_fraction": 0.24613631123856664,
+      "energy_left": 0.9700794457163543,
+      "energy_middle": 0.02992055428641413,
+      "energy_right": 1.4961126802710479e-13,
+      "far_bulk_energy_fraction": 2.71593003339217e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.9247085848088565e-17,
+        4.1862862029613523e-13,
+        4.186286183663482e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.4282204783529793e-21,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        4.647677641868889e-12
+      ],
+      "last_midpoint_power": [
+        2.8020144091723957e-22,
+        3.868651821497253e-21,
+        -1.3237848704486987e-17,
+        -1.3237847529964436e-17
+      ],
+      "checkerboard_kinetic": 7.556368566051734e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 187199.24880072332,
+      "total_energy": 0.015546342330767187,
+      "relative_energy_error": 2.9354409874495404e-12,
+      "strip_flux_closure": 1.684928938879339e-12,
+      "far_bulk_flux_closure": 2.8573912075341727e-21,
+      "periodic_boundary_energy_fraction": 3.8221023490332386e-14,
+      "centroid": -36903.27160341623,
+      "bulk_energy_fraction": 0.24590287633034696,
+      "energy_left": 0.9222507318788454,
+      "energy_middle": 0.07774926812393511,
+      "energy_right": 1.5480196737886976e-13,
+      "far_bulk_energy_fraction": 2.720869663203366e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        4.87298568351774e-17,
+        4.570252079466868e-13,
+        4.57025206763763e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.5274150649046356e-21,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        8.252040242404266e-12
+      ],
+      "last_midpoint_power": [
+        6.078379851369187e-22,
+        3.388634068092711e-21,
+        3.336759181470338e-17,
+        3.336759920489057e-17
+      ],
+      "checkerboard_kinetic": 1.9302606271610015e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 191999.2295392034,
+      "total_energy": 0.015546342330768612,
+      "relative_energy_error": 3.027051473278258e-12,
+      "strip_flux_closure": 1.7772538082744786e-12,
+      "far_bulk_flux_closure": 2.4864526820883462e-21,
+      "periodic_boundary_energy_fraction": 3.79400450942014e-14,
+      "centroid": -34647.088827462045,
+      "bulk_energy_fraction": 0.24566431014316742,
+      "energy_left": 0.8191981711546594,
+      "energy_middle": 0.18080182884820833,
+      "energy_right": 1.5960034307662726e-13,
+      "far_bulk_energy_fraction": 2.7253872911265207e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        7.891786654996292e-17,
+        4.921415017240132e-13,
+        4.921415032083865e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.0637269723588688e-21,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.3980302781612686e-11
+      ],
+      "last_midpoint_power": [
+        1.6712221997342527e-22,
+        1.0567352358017608e-20,
+        -6.8330852545648986e-18,
+        -6.833092213076358e-18
+      ],
+      "checkerboard_kinetic": 2.246826675977092e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 196799.21027768348,
+      "total_energy": 0.015546342330772553,
+      "relative_energy_error": 3.28057038168611e-12,
+      "strip_flux_closure": 2.030545855862587e-12,
+      "far_bulk_flux_closure": 2.6128267762138115e-21,
+      "periodic_boundary_energy_fraction": 4.452319970162441e-14,
+      "centroid": -32389.861524277574,
+      "bulk_energy_fraction": 0.2454227280888416,
+      "energy_left": 0.625829374458004,
+      "energy_middle": 0.3741706255451125,
+      "energy_right": 1.6406654724016967e-13,
+      "far_bulk_energy_fraction": 2.730660551596205e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        1.204938209602039e-16,
+        5.331314558914236e-13,
+        5.331314614997867e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.3457010745801382e-21,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        2.207076262861885e-11
+      ],
+      "last_midpoint_power": [
+        1.0254496151025343e-23,
+        1.215971277495954e-20,
+        3.749849712069543e-17,
+        3.7498566798771395e-17
+      ],
+      "checkerboard_kinetic": 3.715277849508706e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 201599.1910161636,
+      "total_energy": 0.015546342330776248,
+      "relative_energy_error": 3.518244358318471e-12,
+      "strip_flux_closure": 2.2681522674754662e-12,
+      "far_bulk_flux_closure": 3.0641349907539743e-21,
+      "periodic_boundary_energy_fraction": 8.18422627563673e-14,
+      "centroid": -30131.582014140327,
+      "bulk_energy_fraction": 0.2451804521252377,
+      "energy_left": 0.3854005160925007,
+      "energy_middle": 0.6145994839108487,
+      "energy_right": 1.6856042180125015e-13,
+      "far_bulk_energy_fraction": 2.7351687220832687e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        1.7321985979303274e-16,
+        5.681742395888494e-13,
+        5.681742394724906e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.8480413066798095e-21,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        3.2578287936911574e-11
+      ],
+      "last_midpoint_power": [
+        2.4189832282951972e-22,
+        1.6416615369712443e-20,
+        6.986407682621902e-18,
+        6.986392103368981e-18
+      ],
+      "checkerboard_kinetic": 5.32420490776791e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 206399.17175464367,
+      "total_energy": 0.015546342330777453,
+      "relative_energy_error": 3.5957952567971052e-12,
+      "strip_flux_closure": 2.3459682567339757e-12,
+      "far_bulk_flux_closure": 3.3736109036331523e-21,
+      "periodic_boundary_energy_fraction": 2.4988073255716727e-13,
+      "centroid": -27872.253157425595,
+      "bulk_energy_fraction": 0.2449400014926907,
+      "energy_left": 0.20193632587958849,
+      "energy_middle": 0.7980636741238346,
+      "energy_right": 1.7296432962086271e-13,
+      "far_bulk_energy_fraction": 2.740178558064477e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.3805637346488257e-16,
+        6.071165516674803e-13,
+        6.071165525736818e-13
+      ],
+      "integrated_negative_plane_flux": [
+        7.032820606500363e-21,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        4.580648463133866e-11
+      ],
+      "last_midpoint_power": [
+        2.7038201044832784e-22,
+        3.5440872103624515e-21,
+        3.475442654391232e-18,
+        3.475411580966048e-18
+      ],
+      "checkerboard_kinetic": 6.716857868355291e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 211199.15249312375,
+      "total_energy": 0.015546342330777316,
+      "relative_energy_error": 3.586980118696656e-12,
+      "strip_flux_closure": 2.3370723891467417e-12,
+      "far_bulk_flux_closure": 3.1667567046452395e-21,
+      "periodic_boundary_energy_fraction": 7.867210677943337e-13,
+      "centroid": -25611.889052793325,
+      "bulk_energy_fraction": 0.24470402865266935,
+      "energy_left": 0.09757640284874171,
+      "energy_middle": 0.9024235971546679,
+      "energy_right": 1.772762636020417e-13,
+      "far_bulk_energy_fraction": 2.7448432068525615e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        3.1312915817011814e-16,
+        6.4337566604807e-13,
+        6.433756651084537e-13
+      ],
+      "integrated_negative_plane_flux": [
+        9.621641058733354e-21,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        6.148549507170636e-11
+      ],
+      "last_midpoint_power": [
+        1.1294106158422075e-22,
+        2.2378485593330315e-20,
+        5.281253521541252e-18,
+        5.2812079353821884e-18
+      ],
+      "checkerboard_kinetic": 5.102764708892139e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 215999.13323160383,
+      "total_energy": 0.015546342330776081,
+      "relative_energy_error": 3.5075322917660263e-12,
+      "strip_flux_closure": 2.2576509966195834e-12,
+      "far_bulk_flux_closure": 2.6658328399522047e-21,
+      "periodic_boundary_energy_fraction": 1.8450184216181262e-12,
+      "centroid": -23350.515549173644,
+      "bulk_energy_fraction": 0.2444752906956845,
+      "energy_left": 0.037459506477659436,
+      "energy_middle": 0.9625404935256668,
+      "energy_right": 1.8141663399457896e-13,
+      "far_bulk_energy_fraction": 2.7494227482414995e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        3.916026728747483e-16,
+        6.789732230433776e-13,
+        6.78973226271074e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.2401272310912417e-20,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        7.825270562621123e-11
+      ],
+      "last_midpoint_power": [
+        1.109715033905543e-21,
+        2.3309952240524522e-20,
+        -7.561177293932712e-18,
+        -7.561170500247735e-18
+      ],
+      "checkerboard_kinetic": 4.377007943058242e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 220799.1139700839,
+      "total_energy": 0.01554634233077461,
+      "relative_energy_error": 3.412909037219434e-12,
+      "strip_flux_closure": 2.163304557286498e-12,
+      "far_bulk_flux_closure": 2.256657983514108e-21,
+      "periodic_boundary_energy_fraction": 3.1805116181990307e-12,
+      "centroid": -21088.170537803246,
+      "bulk_energy_fraction": 0.24425658697558153,
+      "energy_left": 0.009107104511612948,
+      "energy_middle": 0.990892895491615,
+      "energy_right": 1.8521752308163397e-13,
+      "far_bulk_energy_fraction": 2.7540333084121225e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        4.722339698892629e-16,
+        7.14811898049212e-13,
+        7.148118980204967e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.904647440213237e-20,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        9.586014930035195e-11
+      ],
+      "last_midpoint_power": [
+        3.357966983716491e-22,
+        1.374086414042125e-20,
+        1.8546135479150653e-17,
+        1.854610215038497e-17
+      ],
+      "checkerboard_kinetic": 3.369095959147167e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 225599.094708564,
+      "total_energy": 0.015546342330773804,
+      "relative_energy_error": 3.3610224648560313e-12,
+      "strip_flux_closure": 2.111443368278161e-12,
+      "far_bulk_flux_closure": 2.2706872811093694e-21,
+      "periodic_boundary_energy_fraction": 4.537040437875284e-12,
+      "centroid": -18824.904019151898,
+      "bulk_energy_fraction": 0.24405070976167934,
+      "energy_left": 0.0014043872910174586,
+      "energy_middle": 0.998595612712155,
+      "energy_right": 1.886892855185494e-13,
+      "far_bulk_energy_fraction": 2.7579040356948334e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.506911446355755e-16,
+        7.448997218466874e-13,
+        7.448997256286877e-13
+      ],
+      "integrated_negative_plane_flux": [
+        2.733577018091672e-20,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.1336837853071952e-10
+      ],
+      "last_midpoint_power": [
+        9.442962417110868e-23,
+        1.905165193868065e-20,
+        1.6204762257723288e-18,
+        1.6204634098790425e-18
+      ],
+      "checkerboard_kinetic": 1.3435909826172926e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 230399.0754470441,
+      "total_energy": 0.01554634233077308,
+      "relative_energy_error": 3.3144919257688505e-12,
+      "strip_flux_closure": 2.0646973738505578e-12,
+      "far_bulk_flux_closure": 2.852403012833635e-21,
+      "periodic_boundary_energy_fraction": 5.862326187777348e-12,
+      "centroid": -16560.77791665756,
+      "bulk_energy_fraction": 0.24386038304513014,
+      "energy_left": 0.0002201898973889443,
+      "energy_middle": 0.9997798101057335,
+      "energy_right": 1.9189148925800862e-13,
+      "far_bulk_energy_fraction": 2.761893152360211e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        6.236694350993602e-16,
+        7.759078086507496e-13,
+        7.759078120927287e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.599316191503167e-20,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.3000342116615884e-10
+      ],
+      "last_midpoint_power": [
+        -2.100504362158084e-23,
+        9.439186571238753e-21,
+        9.799372212737809e-18,
+        9.799404726870927e-18
+      ],
+      "checkerboard_kinetic": 1.1452884960833121e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 235199.05618552418,
+      "total_energy": 0.015546342330771585,
+      "relative_energy_error": 3.2183064948500267e-12,
+      "strip_flux_closure": 1.9687925686246246e-12,
+      "far_bulk_flux_closure": 3.403559556971926e-21,
+      "periodic_boundary_energy_fraction": 6.834917882494045e-12,
+      "centroid": -14295.86564239026,
+      "bulk_energy_fraction": 0.2436881994302331,
+      "energy_left": 3.678791261024717e-05,
+      "energy_middle": 0.9999632120904131,
+      "energy_right": 1.9490886443365949e-13,
+      "far_bulk_energy_fraction": 2.7650828998291304e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        6.904821833230035e-16,
+        8.00702263489206e-13,
+        8.007022633460777e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.599316191503167e-20,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.45554624403946e-10
+      ],
+      "last_midpoint_power": [
+        7.550472046818719e-22,
+        1.1120588154588572e-20,
+        2.4322896844862048e-18,
+        2.4322991381377045e-18
+      ],
+      "checkerboard_kinetic": 3.46048977390294e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 239999.03692400426,
+      "total_energy": 0.015546342330770868,
+      "relative_energy_error": 3.172222291869198e-12,
+      "strip_flux_closure": 1.9230801354901587e-12,
+      "far_bulk_flux_closure": 3.5189310445574035e-21,
+      "periodic_boundary_energy_fraction": 7.2533257681223225e-12,
+      "centroid": -12030.251410341703,
+      "bulk_energy_fraction": 0.24353657173712598,
+      "energy_left": 3.4132694760135964e-06,
+      "energy_middle": 0.9999965867334982,
+      "energy_right": 1.9796933519911679e-13,
+      "far_bulk_energy_fraction": 2.7680983143544666e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        7.46568825426123e-16,
+        8.241415981531897e-13,
+        8.241415951602088e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.784706529865134e-20,
+        0.0
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.588782335490209e-10
+      ],
+      "last_midpoint_power": [
+        2.050720724572584e-22,
+        1.2484706595402639e-20,
+        -8.883143211772154e-18,
+        -8.883153701912219e-18
+      ],
+      "checkerboard_kinetic": 5.362947227066687e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 244799.01766248434,
+      "total_energy": 0.015546342330771361,
+      "relative_energy_error": 3.203912155420179e-12,
+      "strip_flux_closure": 1.9550606731695567e-12,
+      "far_bulk_flux_closure": 3.0706690062080638e-21,
+      "periodic_boundary_energy_fraction": 7.363909251575953e-12,
+      "centroid": -9764.029304620384,
+      "bulk_energy_fraction": 0.24340766939536704,
+      "energy_left": 1.4352879016778856e-07,
+      "energy_middle": 0.9999998564742116,
+      "energy_right": 2.022803616039025e-13,
+      "far_bulk_energy_fraction": 2.7707800176975605e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        7.927211083566162e-16,
+        8.449869348476119e-13,
+        8.449869366739331e-13
+      ],
+      "integrated_negative_plane_flux": [
+        4.0669700576127564e-20,
+        1.9284673210056998e-19
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.700624224973047e-10
+      ],
+      "last_midpoint_power": [
+        9.35121993835487e-22,
+        1.1286711306903479e-20,
+        1.1892361675025821e-17,
+        1.1892409719089526e-17
+      ],
+      "checkerboard_kinetic": 3.590163347499286e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 249598.99840096442,
+      "total_energy": 0.015546342330770964,
+      "relative_energy_error": 3.1783594133315357e-12,
+      "strip_flux_closure": 1.929515041349693e-12,
+      "far_bulk_flux_closure": 2.550000204158735e-21,
+      "periodic_boundary_energy_fraction": 7.392206934926432e-12,
+      "centroid": -7497.302125672866,
+      "bulk_energy_fraction": 0.24330336773204414,
+      "energy_left": 6.515609833225521e-09,
+      "energy_middle": 0.9999999934873532,
+      "energy_right": 2.154995997580563e-13,
+      "far_bulk_energy_fraction": 2.7726143437431547e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        8.292608400246418e-16,
+        8.592454651443523e-13,
+        8.592454670362528e-13
+      ],
+      "integrated_negative_plane_flux": [
+        4.784627329250254e-20,
+        1.9284673210056998e-19
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.7909371998972631e-10
+      ],
+      "last_midpoint_power": [
+        1.7404357101115523e-21,
+        6.0747445924956106e-21,
+        -1.3261587866376528e-17,
+        -1.3261499486871357e-17
+      ],
+      "checkerboard_kinetic": 8.072063502098178e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 254398.9791394445,
+      "total_energy": 0.015546342330770175,
+      "relative_energy_error": 3.127588681234013e-12,
+      "strip_flux_closure": 1.878817512440898e-12,
+      "far_bulk_flux_closure": 2.8155046611490606e-21,
+      "periodic_boundary_energy_fraction": 7.398200795761766e-12,
+      "centroid": -5230.180026679393,
+      "bulk_energy_fraction": 0.24322521211421477,
+      "energy_left": 4.414373145897871e-10,
+      "energy_middle": 0.9999999995614118,
+      "energy_right": 2.784631074767387e-13,
+      "far_bulk_energy_fraction": 2.7744739179981215e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        8.56419733995962e-16,
+        8.737002548363838e-13,
+        8.737002552972065e-13
+      ],
+      "integrated_negative_plane_flux": [
+        5.3538092666695144e-20,
+        1.1367443399297007e-18
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.8593651918452383e-10
+      ],
+      "last_midpoint_power": [
+        3.441818753337708e-23,
+        7.255556690450198e-21,
+        1.4407199754496744e-17,
+        1.440721247183621e-17
+      ],
+      "checkerboard_kinetic": 3.3043065570286234e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 259198.9598779246,
+      "total_energy": 0.015546342330770978,
+      "relative_energy_error": 3.1792520855442395e-12,
+      "strip_flux_closure": 1.930659331806199e-12,
+      "far_bulk_flux_closure": 3.2927475911049083e-21,
+      "periodic_boundary_energy_fraction": 7.397140787280743e-12,
+      "centroid": -2962.7789813361887,
+      "bulk_energy_fraction": 0.24317436340932364,
+      "energy_left": 1.894122051850303e-11,
+      "energy_middle": 0.9999999999837382,
+      "energy_right": 5.000768776627467e-13,
+      "far_bulk_energy_fraction": 2.775116807106504e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        8.696017763749597e-16,
+        8.786975427431518e-13,
+        8.786975415426192e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.170116256245294e-20,
+        5.068741515400395e-18
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.893161169034537e-10
+      ],
+      "last_midpoint_power": [
+        6.532609190320701e-22,
+        3.59271946540053e-21,
+        -1.5340023428771176e-17,
+        -1.5340025794992233e-17
+      ],
+      "checkerboard_kinetic": 9.725904655640975e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 263998.9406164047,
+      "total_energy": 0.015546342330771,
+      "relative_energy_error": 3.180702677889883e-12,
+      "strip_flux_closure": 1.9322995895966047e-12,
+      "far_bulk_flux_closure": 3.1297934025088352e-21,
+      "periodic_boundary_energy_fraction": 7.395103039999804e-12,
+      "centroid": -695.219108239678,
+      "bulk_energy_fraction": 0.2431515918141604,
+      "energy_left": 7.335174177775384e-12,
+      "energy_middle": 0.9999999999947677,
+      "energy_right": 1.077736057090165e-12,
+      "far_bulk_energy_fraction": 2.77576954408911e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        8.708156568315627e-16,
+        8.837713773717663e-13,
+        8.837713795000566e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.255635716310725e-20,
+        1.431751716822972e-17
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.8963007711667407e-10
+      ],
+      "last_midpoint_power": [
+        8.357545535826937e-24,
+        -2.32834511687843e-21,
+        -3.072332154969281e-18,
+        -3.0722763415284473e-18
+      ],
+      "checkerboard_kinetic": 3.433912390644947e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 268798.92135488475,
+      "total_energy": 0.015546342330768785,
+      "relative_energy_error": 3.0382098759370544e-12,
+      "strip_flux_closure": 1.7901435726806741e-12,
+      "far_bulk_flux_closure": 2.7238985438881486e-21,
+      "periodic_boundary_energy_fraction": 7.393318253017132e-12,
+      "centroid": 1572.3771026488746,
+      "bulk_energy_fraction": 0.24315723723086635,
+      "energy_left": 6.404891559528324e-12,
+      "energy_middle": 0.9999999999921658,
+      "energy_right": 4.467517925980924e-12,
+      "far_bulk_energy_fraction": 2.775608023429469e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        8.621736444992362e-16,
+        8.825158494948043e-13,
+        8.825158519150636e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.255635716310725e-20,
+        2.943272067401369e-17
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.8732313166178224e-10
+      ],
+      "last_midpoint_power": [
+        1.3100578835187759e-21,
+        3.266097800485135e-21,
+        5.402349675901384e-18,
+        5.4023824371772244e-18
+      ],
+      "checkerboard_kinetic": 1.0808483004153509e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 273598.90209336486,
+      "total_energy": 0.015546342330768091,
+      "relative_energy_error": 2.9935762653018693e-12,
+      "strip_flux_closure": 1.7456700775538226e-12,
+      "far_bulk_flux_closure": 2.9238225296658094e-21,
+      "periodic_boundary_energy_fraction": 7.39196540875901e-12,
+      "centroid": 3839.8866205365243,
+      "bulk_energy_fraction": 0.2431912131023563,
+      "energy_left": 5.131912865243251e-12,
+      "energy_middle": 0.9999999999271408,
+      "energy_right": 7.072070213551303e-11,
+      "far_bulk_energy_fraction": 2.774885814037044e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        8.421114498165478e-16,
+        8.76901992539911e-13,
+        8.769019944177519e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.255635716310725e-20,
+        5.2841093076630075e-17
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.8187289420058178e-10
+      ],
+      "last_midpoint_power": [
+        2.5816805488348062e-23,
+        -1.751099200369299e-20,
+        -4.3704638381162395e-18,
+        -4.370451523652882e-18
+      ],
+      "checkerboard_kinetic": 3.2243432242626706e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 278398.88283184497,
+      "total_energy": 0.01554634233077098,
+      "relative_energy_error": 3.1793636695708275e-12,
+      "strip_flux_closure": 1.931819818765367e-12,
+      "far_bulk_flux_closure": 3.553601595744212e-21,
+      "periodic_boundary_energy_fraction": 7.391099962804358e-12,
+      "centroid": 6107.187720352365,
+      "bulk_energy_fraction": 0.24325300650164,
+      "energy_left": 3.4323573340107512e-12,
+      "energy_middle": 0.9999999984547424,
+      "energy_right": 1.5450046724918126e-09,
+      "far_bulk_energy_fraction": 2.7736681821017317e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        8.113152709695434e-16,
+        8.674371321067209e-13,
+        8.67437131941965e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.395737994986687e-20,
+        8.404970374426218e-17
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.7336792332988375e-10
+      ],
+      "last_midpoint_power": [
+        2.0609796752686937e-21,
+        1.1044353287881171e-21,
+        -2.1786246113473344e-18,
+        -2.1786644935502615e-18
+      ],
+      "checkerboard_kinetic": 5.337109614510383e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 283198.863570325,
+      "total_energy": 0.01554634233077275,
+      "relative_energy_error": 3.2932909607171375e-12,
+      "strip_flux_closure": 2.045847451116009e-12,
+      "far_bulk_flux_closure": 4.023446669236632e-21,
+      "periodic_boundary_energy_fraction": 7.390789077370867e-12,
+      "centroid": 8374.161792278233,
+      "bulk_energy_fraction": 0.24334168664173475,
+      "energy_left": 1.9274568869743265e-12,
+      "energy_middle": 0.9999999629628222,
+      "energy_right": 3.703854351746314e-08,
+      "far_bulk_energy_fraction": 2.7717979515535164e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        7.695071227825479e-16,
+        8.52899510220586e-13,
+        8.528995094808695e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.395737994986687e-20,
+        1.2653771319862855e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.616308074105312e-10
+      ],
+      "last_midpoint_power": [
+        1.6310872558832476e-21,
+        -4.383592541338985e-21,
+        -8.827398512547697e-18,
+        -8.827453587707918e-18
+      ],
+      "checkerboard_kinetic": 2.7386882334450606e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 287998.8443088051,
+      "total_energy": 0.01554634233077164,
+      "relative_energy_error": 3.2218771837008414e-12,
+      "strip_flux_closure": 1.9749154735157864e-12,
+      "far_bulk_flux_closure": 3.870196078143948e-21,
+      "periodic_boundary_energy_fraction": 7.390998489036467e-12,
+      "centroid": 10640.695081830567,
+      "bulk_energy_fraction": 0.24345593361901285,
+      "energy_left": 1.1300492172080406e-12,
+      "energy_middle": 0.9999992067259321,
+      "energy_right": 7.93276159796706e-07,
+      "far_bulk_energy_fraction": 2.769680136906423e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        7.214861902083105e-16,
+        8.364373737684393e-13,
+        8.364373744386691e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.509044992879597e-20,
+        1.747627889271403e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.479125570585845e-10
+      ],
+      "last_midpoint_power": [
+        2.210681699019756e-22,
+        -2.002006147995631e-20,
+        3.295757089254987e-18,
+        3.2957307226527436e-18
+      ],
+      "checkerboard_kinetic": 7.9498289493708e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 292798.8250472852,
+      "total_energy": 0.015546342330770156,
+      "relative_energy_error": 3.126361256941545e-12,
+      "strip_flux_closure": 1.8793143895862716e-12,
+      "far_bulk_flux_closure": 3.4962828220043124e-21,
+      "periodic_boundary_energy_fraction": 7.39156804098413e-12,
+      "centroid": 12906.680308501667,
+      "bulk_energy_fraction": 0.24359406646528783,
+      "energy_left": 8.143080175850675e-13,
+      "energy_middle": 0.9999878798793357,
+      "energy_right": 1.2120122976285626e-05,
+      "far_bulk_energy_fraction": 2.766885991811765e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        6.715900503608277e-16,
+        8.147180043220409e-13,
+        8.147180077276184e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.519718751671669e-20,
+        2.246589287746232e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.334193660738475e-10
+      ],
+      "last_midpoint_power": [
+        1.1271641566106919e-21,
+        -6.577460502242538e-21,
+        1.1170214902722233e-17,
+        1.117022815163408e-17
+      ],
+      "checkerboard_kinetic": 2.1070046593525963e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 297598.8057857653,
+      "total_energy": 0.015546342330768285,
+      "relative_energy_error": 3.006073676279721e-12,
+      "strip_flux_closure": 1.7594869369887473e-12,
+      "far_bulk_flux_closure": 3.6785402848842364e-21,
+      "periodic_boundary_energy_fraction": 7.390435372344689e-12,
+      "centroid": 15172.0181311888,
+      "bulk_energy_fraction": 0.24375408373457585,
+      "energy_left": 6.790567147479071e-13,
+      "energy_middle": 0.9998781801998204,
+      "energy_right": 0.00012181980250650811,
+      "far_bulk_energy_fraction": 2.763538588321983e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        6.162933136292382e-16,
+        7.886980667249352e-13,
+        7.886980647506888e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        2.7995566550621235e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918604,
+        1.170938758382838e-10
+      ],
+      "last_midpoint_power": [
+        6.251038336484578e-23,
+        -2.1201983138210178e-20,
+        -1.8021559392225928e-17,
+        -1.802157368239946e-17
+      ],
+      "checkerboard_kinetic": 8.76273932846487e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 302398.78652424534,
+      "total_energy": 0.015546342330767068,
+      "relative_energy_error": 2.927741689614971e-12,
+      "strip_flux_closure": 1.6816508422555543e-12,
+      "far_bulk_flux_closure": 3.858264680142793e-21,
+      "periodic_boundary_energy_fraction": 7.377111382393001e-12,
+      "centroid": 17436.618427559017,
+      "bulk_energy_fraction": 0.24393371514779347,
+      "energy_left": 6.336935981204835e-13,
+      "energy_middle": 0.9991970342246641,
+      "energy_right": 0.0008029657776300238,
+      "far_bulk_energy_fraction": 2.7600127703022046e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.632872976970798e-16,
+        7.612912801886142e-13,
+        7.612912773529138e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        3.3296168143837065e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918606,
+        1.0119195954763144e-10
+      ],
+      "last_midpoint_power": [
+        1.3855992243459258e-21,
+        -1.42621354204819e-20,
+        -1.8364898213574942e-18,
+        -1.8365082945485885e-18
+      ],
+      "checkerboard_kinetic": 3.25380907421493e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 307198.76726272545,
+      "total_energy": 0.015546342330767514,
+      "relative_energy_error": 2.9564187844480777e-12,
+      "strip_flux_closure": 1.7105986112366927e-12,
+      "far_bulk_flux_closure": 3.983768438213738e-21,
+      "periodic_boundary_energy_fraction": 7.319620246837449e-12,
+      "centroid": 19700.40135523967,
+      "bulk_energy_fraction": 0.24413046889722662,
+      "energy_left": 6.256246873386891e-13,
+      "energy_middle": 0.9963297247051525,
+      "energy_right": 0.003670275297178255,
+      "far_bulk_energy_fraction": 2.755886323149861e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.102494159552241e-16,
+        7.292157010771392e-13,
+        7.292156964224702e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        3.859995631802262e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918609,
+        8.502611765435484e-11
+      ],
+      "last_midpoint_power": [
+        4.965697074389494e-24,
+        -1.3396726944610208e-20,
+        -2.8696025889173084e-17,
+        -2.869609687492315e-17
+      ],
+      "checkerboard_kinetic": 1.9567737115162574e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 311998.74800120556,
+      "total_energy": 0.015546342330767434,
+      "relative_energy_error": 2.9512859192250314e-12,
+      "strip_flux_closure": 1.7057253772338243e-12,
+      "far_bulk_flux_closure": 3.800023609986908e-21,
+      "periodic_boundary_energy_fraction": 7.154395455377793e-12,
+      "centroid": 21963.29818561877,
+      "bulk_energy_fraction": 0.24434169563266558,
+      "energy_left": 6.247607138916144e-13,
+      "energy_middle": 0.9865588573709502,
+      "energy_right": 0.01344114263137632,
+      "far_bulk_energy_fraction": 2.7519673604707094e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        4.605093040285688e-16,
+        6.987529305085738e-13,
+        6.987529316024797e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        4.3573967510688115e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918609,
+        6.962499961719387e-11
+      ],
+      "last_midpoint_power": [
+        2.4431689236133493e-21,
+        -1.2892903626973836e-20,
+        1.8271082184405195e-17,
+        1.8271122074437892e-17
+      ],
+      "checkerboard_kinetic": 4.0329928885551085e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 316798.7287396856,
+      "total_energy": 0.015546342330766157,
+      "relative_energy_error": 2.8691600756562906e-12,
+      "strip_flux_closure": 1.6241846455241076e-12,
+      "far_bulk_flux_closure": 3.2612141467414845e-21,
+      "periodic_boundary_energy_fraction": 6.745309112522031e-12,
+      "centroid": 24225.25188204626,
+      "bulk_energy_fraction": 0.24456462615347116,
+      "energy_left": 6.247754421541977e-13,
+      "energy_middle": 0.9542720068514996,
+      "energy_right": 0.04572799315074485,
+      "far_bulk_energy_fraction": 2.74706139187207e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        4.1582922553544174e-16,
+        6.606179971658645e-13,
+        6.606179976553466e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        4.804197536000082e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918613,
+        5.5576933631018844e-11
+      ],
+      "last_midpoint_power": [
+        1.2853556126720309e-21,
+        -1.3471359497062886e-20,
+        -2.7809790758659695e-17,
+        -2.7809785801743076e-17
+      ],
+      "checkerboard_kinetic": 2.204509338900573e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 321598.7094781657,
+      "total_energy": 0.015546342330765545,
+      "relative_energy_error": 2.8297709142707397e-12,
+      "strip_flux_closure": 1.5850918210142117e-12,
+      "far_bulk_flux_closure": 2.6163405956578098e-21,
+      "periodic_boundary_energy_fraction": 5.806077030280125e-12,
+      "centroid": 26486.217433325084,
+      "bulk_energy_fraction": 0.24479648930628142,
+      "energy_left": 6.25108221032212e-13,
+      "energy_middle": 0.8636018255961113,
+      "energy_right": 0.1363981744060933,
+      "far_bulk_energy_fraction": 2.742745831367826e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        3.7533336967419375e-16,
+        6.270724072484585e-13,
+        6.270724066348601e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        5.20915609461256e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918615,
+        4.2648966763933524e-11
+      ],
+      "last_midpoint_power": [
+        4.493538687128978e-22,
+        -1.1545167417397592e-20,
+        4.70868084012523e-18,
+        4.7086855100720285e-18
+      ],
+      "checkerboard_kinetic": 2.9143649912373467e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 326398.6902166458,
+      "total_energy": 0.015546342330765158,
+      "relative_energy_error": 2.804887676341624e-12,
+      "strip_flux_closure": 1.560383745180742e-12,
+      "far_bulk_flux_closure": 2.0011234208796742e-21,
+      "periodic_boundary_energy_fraction": 4.2108492881335416e-12,
+      "centroid": 28746.16193204922,
+      "bulk_energy_fraction": 0.2450344545819072,
+      "energy_left": 6.257766681431388e-13,
+      "energy_middle": 0.691795581458437,
+      "energy_right": 0.3082044185437422,
+      "far_bulk_energy_fraction": 2.738057177450368e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        3.381578596290082e-16,
+        5.90626697134348e-13,
+        5.906266978874614e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        5.580911195064417e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918615,
+        3.060457683303548e-11
+      ],
+      "last_midpoint_power": [
+        1.3779792406103238e-21,
+        -1.0264828850192317e-20,
+        5.2695541620040624e-17,
+        5.269552246889372e-17
+      ],
+      "checkerboard_kinetic": 1.7706844218243133e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 331198.6709551259,
+      "total_energy": 0.01554634233076437,
+      "relative_energy_error": 2.7542285282706887e-12,
+      "strip_flux_closure": 1.5102800125710868e-12,
+      "far_bulk_flux_closure": 2.0114245625398985e-21,
+      "periodic_boundary_energy_fraction": 2.5256899594516402e-12,
+      "centroid": 31005.064410269148,
+      "bulk_energy_fraction": 0.24527584322247498,
+      "energy_left": 6.267590900698461e-13,
+      "energy_middle": 0.4874155042777129,
+      "energy_right": 0.5125844957244146,
+      "far_bulk_energy_fraction": 2.732824406697207e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        3.068938985783725e-16,
+        5.499514763982309e-13,
+        5.49951473156584e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        5.895942049025198e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191862,
+        2.0327768828543664e-11
+      ],
+      "last_midpoint_power": [
+        2.8617055293433845e-23,
+        -1.8486525119097787e-21,
+        -2.172848184857127e-17,
+        -2.1728570777541992e-17
+      ],
+      "checkerboard_kinetic": 2.2844116348192697e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 335998.65169360593,
+      "total_energy": 0.015546342330764825,
+      "relative_energy_error": 2.783463543236735e-12,
+      "strip_flux_closure": 1.5396374309477635e-12,
+      "far_bulk_flux_closure": 2.2545470938296354e-21,
+      "periodic_boundary_energy_fraction": 1.3697248398597004e-12,
+      "centroid": 33262.91545875989,
+      "bulk_energy_fraction": 0.24551801966558517,
+      "energy_left": 6.279782211687713e-13,
+      "energy_middle": 0.31211086510901626,
+      "energy_right": 0.6878891348931393,
+      "far_bulk_energy_fraction": 2.7292737876948922e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.810412482868517e-16,
+        5.223519047840175e-13,
+        5.223519062710706e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        6.162093589182492e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        1.170720180404325e-11
+      ],
+      "last_midpoint_power": [
+        1.1451435435315079e-21,
+        -4.222503061412578e-21,
+        8.077885703522951e-17,
+        8.077887155915772e-17
+      ],
+      "checkerboard_kinetic": 6.0139154688493425e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 340798.63243208604,
+      "total_energy": 0.015546342330765002,
+      "relative_energy_error": 2.7948451139487074e-12,
+      "strip_flux_closure": 1.5513386751228446e-12,
+      "far_bulk_flux_closure": 2.6265702918210215e-21,
+      "periodic_boundary_energy_fraction": 6.651232432026451e-13,
+      "centroid": 35519.71662758577,
+      "bulk_energy_fraction": 0.24575860393099894,
+      "energy_left": 6.296041019737303e-13,
+      "energy_middle": 0.16712083190554336,
+      "energy_right": 0.8328791680966218,
+      "far_bulk_energy_fraction": 2.7232732486645637e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.599901492387416e-16,
+        4.757086886339766e-13,
+        4.757086884809797e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.605431490689927e-20,
+        6.392311558395098e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        4.586742602852099e-12
+      ],
+      "last_midpoint_power": [
+        1.421172076649093e-23,
+        -1.0329778786211215e-20,
+        -3.2507117466408915e-17,
+        -3.2507112733831117e-17
+      ],
+      "checkerboard_kinetic": 1.3736670153480137e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 345598.61317056615,
+      "total_energy": 0.015546342330764247,
+      "relative_energy_error": 2.7463060623829434e-12,
+      "strip_flux_closure": 1.5032686003260947e-12,
+      "far_bulk_flux_closure": 2.973201110669502e-21,
+      "periodic_boundary_energy_fraction": 2.4550890550802046e-13,
+      "centroid": 37775.47966430569,
+      "bulk_energy_fraction": 0.24599527786487452,
+      "energy_left": 6.315095199289913e-13,
+      "energy_middle": 0.06224388437133117,
+      "energy_right": 0.9377561156307838,
+      "far_bulk_energy_fraction": 2.718024824202589e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.429948939713102e-16,
+        4.349117876322553e-13,
+        4.349117860945276e-13
+      ],
+      "integrated_negative_plane_flux": [
+        6.743373086296617e-20,
+        6.583904035221172e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -1.2432153459070049e-12
+      ],
+      "last_midpoint_power": [
+        2.070207175652184e-21,
+        -1.734547883473253e-21,
+        -4.111954396520981e-17,
+        -4.111956088147994e-17
+      ],
+      "checkerboard_kinetic": 6.020151821055115e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 350398.5939090462,
+      "total_energy": 0.015546342330763734,
+      "relative_energy_error": 2.7132771905129063e-12,
+      "strip_flux_closure": 1.4702971107533161e-12,
+      "far_bulk_flux_closure": 2.961847771689633e-21,
+      "periodic_boundary_energy_fraction": 8.34439226228393e-14,
+      "centroid": 40030.22559847278,
+      "bulk_energy_fraction": 0.24622604515494922,
+      "energy_left": 6.336920723344429e-13,
+      "energy_middle": 0.015542420745744894,
+      "energy_right": 0.9844575792563346,
+      "far_bulk_energy_fraction": 2.712954679102953e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.300091910004023e-16,
+        3.955006816780617e-13,
+        3.9550068066351917e-13
+      ],
+      "integrated_negative_plane_flux": [
+        7.511653009937897e-20,
+        6.76643480528884e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -5.760913938267368e-12
+      ],
+      "last_midpoint_power": [
+        9.187572521696307e-22,
+        -7.3497891202695e-21,
+        -4.914527292156655e-18,
+        -4.914550455713766e-18
+      ],
+      "checkerboard_kinetic": 1.164792571182184e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 355198.5746475263,
+      "total_energy": 0.01554634233076336,
+      "relative_energy_error": 2.6892866247964944e-12,
+      "strip_flux_closure": 1.4467367036294107e-12,
+      "far_bulk_flux_closure": 2.7104992656756372e-21,
+      "periodic_boundary_energy_fraction": 5.167513231212984e-14,
+      "centroid": 42283.983713601665,
+      "bulk_energy_fraction": 0.24644916030533587,
+      "energy_left": 6.362132556353219e-13,
+      "energy_middle": 0.0036790133121610627,
+      "energy_right": 0.9963209866898922,
+      "far_bulk_energy_fraction": 2.70935367034095e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.2281879592819594e-16,
+        3.675094219773373e-13,
+        3.675094254181264e-13
+      ],
+      "integrated_negative_plane_flux": [
+        9.112858548869548e-20,
+        6.897470856223942e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -8.294799744836359e-12
+      ],
+      "last_midpoint_power": [
+        4.837860071167884e-22,
+        6.2084847571429924e-21,
+        2.359388643865424e-17,
+        2.3593953871471472e-17
+      ],
+      "checkerboard_kinetic": 1.3566815975728358e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 359998.55538600637,
+      "total_energy": 0.015546342330762434,
+      "relative_energy_error": 2.629700754598522e-12,
+      "strip_flux_closure": 1.3871385450542149e-12,
+      "far_bulk_flux_closure": 2.4348073303157895e-21,
+      "periodic_boundary_energy_fraction": 4.825410244584813e-14,
+      "centroid": 44536.790432530295,
+      "bulk_energy_fraction": 0.24666310782218576,
+      "energy_left": 6.389876971674789e-13,
+      "energy_middle": 0.0008990277784272957,
+      "energy_right": 0.9991009722235633,
+      "far_bulk_energy_fraction": 2.7043021758389147e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.1742358618125783e-16,
+        3.282432920879095e-13,
+        3.282432925014437e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.3174705200673785e-19,
+        7.029639422693094e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -1.0222272527675502e-11
+      ],
+      "last_midpoint_power": [
+        1.304858513408636e-21,
+        -1.650395239374534e-21,
+        -5.642158062824451e-17,
+        -5.642152813708093e-17
+      ],
+      "checkerboard_kinetic": 1.327126940889525e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 364798.5361244865,
+      "total_energy": 0.015546342330762533,
+      "relative_energy_error": 2.636061044114036e-12,
+      "strip_flux_closure": 1.393958684512856e-12,
+      "far_bulk_flux_closure": 2.78226301990251e-21,
+      "periodic_boundary_energy_fraction": 4.857027731613644e-14,
+      "centroid": 46788.68816085273,
+      "bulk_energy_fraction": 0.24686666383135572,
+      "energy_left": 6.419336686935253e-13,
+      "energy_middle": 0.00012893333437019743,
+      "energy_right": 0.999871066667624,
+      "far_bulk_energy_fraction": 2.699196873298121e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.158989534379896e-16,
+        2.885589009854975e-13,
+        2.885589025973722e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.7670798576657153e-19,
+        7.123333961861593e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -1.0774653902827165e-11
+      ],
+      "last_midpoint_power": [
+        -2.0474236735437952e-22,
+        6.5916833467073924e-21,
+        -1.5055935656045433e-16,
+        -1.5055933335278509e-16
+      ],
+      "checkerboard_kinetic": 3.610889792173147e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 369598.5168629666,
+      "total_energy": 0.01554634233076203,
+      "relative_energy_error": 2.603701676403527e-12,
+      "strip_flux_closure": 1.3616846831348643e-12,
+      "far_bulk_flux_closure": 3.590600620629123e-21,
+      "periodic_boundary_energy_fraction": 4.954917441113711e-14,
+      "centroid": 49039.724125769644,
+      "bulk_energy_fraction": 0.24705886600563215,
+      "energy_left": 6.45176742674066e-13,
+      "energy_middle": 9.0415011698275e-06,
+      "energy_right": 0.9999909585007886,
+      "far_bulk_energy_fraction": 2.6965941202375405e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.1549136419085174e-16,
+        2.683272575730233e-13,
+        2.6832725591516246e-13
+      ],
+      "integrated_negative_plane_flux": [
+        2.394898913565578e-19,
+        7.213310613367935e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -1.0923632942138724e-11
+      ],
+      "last_midpoint_power": [
+        4.929945302538756e-22,
+        -1.3026292282518323e-21,
+        -4.319555188123675e-17,
+        -4.3195567473356914e-17
+      ],
+      "checkerboard_kinetic": 1.6696215986276027e-33,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 374398.49760144664,
+      "total_energy": 0.015546342330761445,
+      "relative_energy_error": 2.566097859443383e-12,
+      "strip_flux_closure": 1.3240765123465699e-12,
+      "far_bulk_flux_closure": 3.992497778939678e-21,
+      "periodic_boundary_energy_fraction": 5.027613109700918e-14,
+      "centroid": 51289.94920899624,
+      "bulk_energy_fraction": 0.24723900422766715,
+      "energy_left": 6.485449202539158e-13,
+      "energy_middle": 7.747822858654999e-07,
+      "energy_right": 0.9999992252196316,
+      "far_bulk_energy_fraction": 2.692366165328318e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.171584015639443e-16,
+        2.354626405041407e-13,
+        2.3546263860016803e-13
+      ],
+      "integrated_negative_plane_flux": [
+        4.484542579283805e-19,
+        7.280939032383287e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -1.0302578857120964e-11
+      ],
+      "last_midpoint_power": [
+        -3.1576543696170005e-22,
+        4.244413926267476e-21,
+        -1.1637748844123944e-16,
+        -1.1637749141751177e-16
+      ],
+      "checkerboard_kinetic": 2.5934964925732334e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 379198.47833992675,
+      "total_energy": 0.015546342330763074,
+      "relative_energy_error": 2.6708752604094804e-12,
+      "strip_flux_closure": 1.4290033250642616e-12,
+      "far_bulk_flux_closure": 3.7766138433861114e-21,
+      "periodic_boundary_energy_fraction": 5.0549689556029836e-14,
+      "centroid": 53539.41683709421,
+      "bulk_energy_fraction": 0.2474066247656698,
+      "energy_left": 6.520966220453413e-13,
+      "energy_middle": 7.460698054176122e-08,
+      "energy_right": 0.9999999253950383,
+      "far_bulk_energy_fraction": 2.6881436437666387e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.1948120780246635e-16,
+        2.0264025829248817e-13,
+        2.0264025511845446e-13
+      ],
+      "integrated_negative_plane_flux": [
+        8.550393114914244e-19,
+        7.325217679861553e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -9.42728530310773e-12
+      ],
+      "last_midpoint_power": [
+        9.660810234917057e-22,
+        1.1052185637742477e-21,
+        -2.1020330173521805e-16,
+        -2.1020338362995948e-16
+      ],
+      "checkerboard_kinetic": 6.65454073803289e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 383998.4590784068,
+      "total_energy": 0.015546342330766457,
+      "relative_energy_error": 2.8884641122560083e-12,
+      "strip_flux_closure": 1.6466703234643692e-12,
+      "far_bulk_flux_closure": 3.1179480638563545e-21,
+      "periodic_boundary_energy_fraction": 5.0465581078121885e-14,
+      "centroid": 55788.18193600623,
+      "bulk_energy_fraction": 0.24756151733579335,
+      "energy_left": 6.55901323705003e-13,
+      "energy_middle": 2.507794206869663e-09,
+      "energy_right": 0.9999999974944385,
+      "far_bulk_energy_fraction": 2.6852294623896354e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.224308243523639e-16,
+        1.7998782887261045e-13,
+        1.7998782324786496e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.6477480393422482e-18,
+        7.374763801597329e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -8.30130245155818e-12
+      ],
+      "last_midpoint_power": [
+        1.9068900648987992e-22,
+        1.362712987177141e-21,
+        -1.7187565099997407e-16,
+        -1.7187571263038974e-16
+      ],
+      "checkerboard_kinetic": 7.772478708780881e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 388798.4398168869,
+      "total_energy": 0.015546342330769496,
+      "relative_energy_error": 3.083959326838119e-12,
+      "strip_flux_closure": 1.8419431077756923e-12,
+      "far_bulk_flux_closure": 2.451085537305662e-21,
+      "periodic_boundary_energy_fraction": 5.0201701585056885e-14,
+      "centroid": 58036.2999638758,
+      "bulk_energy_fraction": 0.24770366844809658,
+      "energy_left": 6.598408468018984e-13,
+      "energy_middle": 5.930872943826803e-11,
+      "energy_right": 0.9999999999431154,
+      "far_bulk_energy_fraction": 2.6815971766402163e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        2.293811880738347e-16,
+        1.5175345065680146e-13,
+        1.5175344377056984e-13
+      ],
+      "integrated_negative_plane_flux": [
+        3.0410317495044976e-18,
+        7.399958326007952e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        -5.611432924272625e-12
+      ],
+      "last_midpoint_power": [
+        -5.1073875918604435e-24,
+        3.8999669346379204e-21,
+        -1.7790958095964416e-16,
+        -1.7790964404114924e-16
+      ],
+      "checkerboard_kinetic": 1.5907537135211564e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 393598.42055536696,
+      "total_energy": 0.01554634233077165,
+      "relative_energy_error": 3.222546687860369e-12,
+      "strip_flux_closure": 1.9806448007566637e-12,
+      "far_bulk_flux_closure": 2.0227129510679377e-21,
+      "periodic_boundary_energy_fraction": 4.956659031414632e-14,
+      "centroid": 60283.82604672777,
+      "bulk_energy_fraction": 0.24783323853646563,
+      "energy_left": 6.639711573810367e-13,
+      "energy_middle": 3.2309563475241294e-12,
+      "energy_right": 0.9999999999993276,
+      "far_bulk_energy_fraction": 2.679033904716878e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        3.1962952911828205e-16,
+        1.318286960175696e-13,
+        1.3182869560951985e-13
+      ],
+      "integrated_negative_plane_flux": [
+        5.394866326738077e-18,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        2.971037287371096e-11
+      ],
+      "last_midpoint_power": [
+        -3.853893040088478e-22,
+        2.733812078422578e-20,
+        -7.774013900125592e-17,
+        -7.774014704986534e-17
+      ],
+      "checkerboard_kinetic": 4.9643264202922475e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 398398.40129384707,
+      "total_energy": 0.0155463423307718,
+      "relative_energy_error": 3.232142914146934e-12,
+      "strip_flux_closure": 1.989666722056971e-12,
+      "far_bulk_flux_closure": 2.1045229164316025e-21,
+      "periodic_boundary_energy_fraction": 4.868400055071434e-14,
+      "centroid": 62530.81422077253,
+      "bulk_energy_fraction": 0.24795055703372554,
+      "energy_left": 6.681509790299628e-13,
+      "energy_middle": 1.0203172651070081e-13,
+      "energy_right": 1.0000000000024618,
+      "far_bulk_energy_fraction": 2.677864885445669e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        4.102806705684986e-15,
+        1.227417041418251e-13,
+        1.2274171370256485e-13
+      ],
+      "integrated_negative_plane_flux": [
+        9.104056769719413e-18,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918625,
+        1.5292590100246162e-09
+      ],
+      "last_midpoint_power": [
+        -1.8855324449413237e-21,
+        2.702781732763879e-18,
+        8.005693243961943e-17,
+        8.005707412149586e-17
+      ],
+      "checkerboard_kinetic": 1.2234488147389645e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 403198.3820323272,
+      "total_energy": 0.015546342330771519,
+      "relative_energy_error": 3.2140663018396838e-12,
+      "strip_flux_closure": 1.9714621364011485e-12,
+      "far_bulk_flux_closure": 2.502890017685202e-21,
+      "periodic_boundary_energy_fraction": 4.7778065980993445e-14,
+      "centroid": 64777.31678844833,
+      "bulk_energy_fraction": 0.2480561050493035,
+      "energy_left": 6.725662198507502e-13,
+      "energy_middle": 5.929363084316096e-14,
+      "energy_right": 1.0000000000024822,
+      "far_bulk_energy_fraction": 2.6774294452080308e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        1.7412453451563768e-13,
+        1.193569554721737e-13,
+        1.193569593671302e-13
+      ],
+      "integrated_negative_plane_flux": [
+        1.4472305162787625e-17,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191862,
+        6.978542258613324e-08
+      ],
+      "last_midpoint_power": [
+        -8.114928722330004e-22,
+        1.9129095718473467e-16,
+        1.4719787757776137e-16,
+        1.4719793989233753e-16
+      ],
+      "checkerboard_kinetic": 7.794912842911062e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 407998.36277080723,
+      "total_energy": 0.01554634233077274,
+      "relative_energy_error": 3.29262145655761e-12,
+      "strip_flux_closure": 2.049683168762152e-12,
+      "far_bulk_flux_closure": 3.0335352091356055e-21,
+      "periodic_boundary_energy_fraction": 4.669037868136271e-14,
+      "centroid": 67023.38379449888,
+      "bulk_energy_fraction": 0.24815047392977818,
+      "energy_left": 6.770739021740974e-13,
+      "energy_middle": 5.784683033457269e-14,
+      "energy_right": 1.000000000002558,
+      "far_bulk_energy_fraction": 2.675659943864937e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        6.3917256310720245e-12,
+        1.056023201818461e-13,
+        1.0560232101479641e-13
+      ],
+      "integrated_negative_plane_flux": [
+        2.171359316560322e-17,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191861,
+        2.597797885141064e-06
+      ],
+      "last_midpoint_power": [
+        -1.12107123292654e-21,
+        7.849540270079546e-15,
+        6.116044407622419e-17,
+        6.116041038815974e-17
+      ],
+      "checkerboard_kinetic": 5.2990980258936246e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 412798.34350928734,
+      "total_energy": 0.015546342330771972,
+      "relative_energy_error": 3.2431897327791424e-12,
+      "strip_flux_closure": 1.9995857018787945e-12,
+      "far_bulk_flux_closure": 3.075194428939313e-21,
+      "periodic_boundary_energy_fraction": 4.545876453152434e-14,
+      "centroid": 69269.06260599522,
+      "bulk_energy_fraction": 0.24823431792696016,
+      "energy_left": 6.816688467440868e-13,
+      "energy_middle": 5.665238054504494e-14,
+      "energy_right": 1.0000000000025049,
+      "far_bulk_energy_fraction": 2.6717353305823056e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        1.827887580871221e-10,
+        7.509563140562457e-14,
+        7.509562818289167e-14
+      ],
+      "integrated_negative_plane_flux": [
+        3.142255209321837e-17,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191857,
+        7.520614945485349e-05
+      ],
+      "last_midpoint_power": [
+        -2.1876817259796927e-21,
+        2.0737048212576776e-13,
+        -1.2236478158093901e-16,
+        -1.2236484016119048e-16
+      ],
+      "checkerboard_kinetic": 1.5618524564816722e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 417598.3242477674,
+      "total_energy": 0.01554634233076845,
+      "relative_energy_error": 3.0166741588055774e-12,
+      "strip_flux_closure": 1.7722699235071198e-12,
+      "far_bulk_flux_closure": 2.630926843377513e-21,
+      "periodic_boundary_energy_fraction": 4.420908335645213e-14,
+      "centroid": 71514.39760691197,
+      "bulk_energy_fraction": 0.2483083221075801,
+      "energy_left": 6.862945241493912e-13,
+      "energy_middle": 5.514046218484625e-14,
+      "energy_right": 1.0000000000022755,
+      "far_bulk_energy_fraction": 2.6702424565523152e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        3.8034170272083815e-09,
+        6.349126634905467e-14,
+        6.349126251949285e-14
+      ],
+      "integrated_negative_plane_flux": [
+        4.325207364656547e-17,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191852,
+        0.001583278481547631
+      ],
+      "last_midpoint_power": [
+        -3.403055430846237e-21,
+        3.519105058830421e-12,
+        -1.9167347716867457e-17,
+        -1.9167417540530905e-17
+      ],
+      "checkerboard_kinetic": 1.6241330942334261e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 422398.3049862475,
+      "total_energy": 0.01554634233076678,
+      "relative_energy_error": 2.909218741201369e-12,
+      "strip_flux_closure": 1.6639772761840244e-12,
+      "far_bulk_flux_closure": 2.340803729501706e-21,
+      "periodic_boundary_energy_fraction": 4.274105845863271e-14,
+      "centroid": 73759.42998869967,
+      "bulk_energy_fraction": 0.2483732388374947,
+      "energy_left": 6.909077228413558e-13,
+      "energy_middle": 5.353996254516066e-14,
+      "energy_right": 1.000000000002165,
+      "far_bulk_energy_fraction": 2.670157872533493e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.5808172405103395e-08,
+        6.283377949062896e-14,
+        6.28337772701094e-14
+      ],
+      "integrated_negative_plane_flux": [
+        5.736960842858554e-17,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191845,
+        0.023493862240073188
+      ],
+      "last_midpoint_power": [
+        -3.2108422650193186e-21,
+        3.727559050218667e-11,
+        7.686919607475773e-17,
+        7.686916946994412e-17
+      ],
+      "checkerboard_kinetic": 2.2229025774659136e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 427198.28572472755,
+      "total_energy": 0.015546342330766428,
+      "relative_energy_error": 2.8865671838040127e-12,
+      "strip_flux_closure": 1.640197314335788e-12,
+      "far_bulk_flux_closure": 2.7377524752634695e-21,
+      "periodic_boundary_energy_fraction": 4.133732102052621e-14,
+      "centroid": 76004.19763863555,
+      "bulk_energy_fraction": 0.24842986634425307,
+      "energy_left": 6.954971390353774e-13,
+      "energy_middle": 5.1837020274933534e-14,
+      "energy_right": 1.0000000000021394,
+      "far_bulk_energy_fraction": 2.668640775957574e-09,
+      "integrated_flux": [
+        0.01554634233061412,
+        5.697167292359689e-07,
+        5.1041128929356636e-14,
+        5.104112510720942e-14
+      ],
+      "integrated_negative_plane_flux": [
+        7.398501330803437e-17,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918374,
+        0.242422843795259
+      ],
+      "last_midpoint_power": [
+        -5.143421507556507e-21,
+        2.2591353723523232e-10,
+        -1.9885208424096043e-17,
+        -1.988522118123777e-17
+      ],
+      "checkerboard_kinetic": 3.2255500132043057e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 431998.26646320766,
+      "total_energy": 0.015546342330765033,
+      "relative_energy_error": 2.7968536264272907e-12,
+      "strip_flux_closure": 1.5492628094982195e-12,
+      "far_bulk_flux_closure": 2.9897764659764964e-21,
+      "periodic_boundary_energy_fraction": 3.969763229658248e-14,
+      "centroid": 78248.73510370962,
+      "bulk_energy_fraction": 0.2484789546131981,
+      "energy_left": 7.000856767504839e-13,
+      "energy_middle": 4.98324279018564e-14,
+      "energy_right": 1.0000000000020466,
+      "far_bulk_energy_fraction": 2.6671323437048937e-09,
+      "integrated_flux": [
+        0.015546342330614119,
+        4.059713427375639e-06,
+        3.9315828225105786e-14,
+        3.931582162467221e-14
+      ],
+      "integrated_negative_plane_flux": [
+        9.277058230794275e-17,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191829,
+        1.745052078646552
+      ],
+      "last_midpoint_power": [
+        -4.8150604830952455e-21,
+        6.014089654417011e-10,
+        -1.6687785599750674e-17,
+        -1.6687871341589193e-17
+      ],
+      "checkerboard_kinetic": 1.2392041499817609e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 436798.2472016878,
+      "total_energy": 0.015546342330764035,
+      "relative_energy_error": 2.732692811139212e-12,
+      "strip_flux_closure": 1.4844504698986472e-12,
+      "far_bulk_flux_closure": 2.6272754101637e-21,
+      "periodic_boundary_energy_fraction": 3.799263455907924e-14,
+      "centroid": 80493.07361984425,
+      "bulk_energy_fraction": 0.24852123914938967,
+      "energy_left": 7.045548692706899e-13,
+      "energy_middle": 4.788323674289011e-14,
+      "energy_right": 1.0000000000019804,
+      "far_bulk_energy_fraction": 2.666738269959073e-09,
+      "integrated_flux": [
+        0.015546342330614119,
+        2.1002055653965692e-05,
+        3.625262171432813e-14,
+        3.62526227850053e-14
+      ],
+      "integrated_negative_plane_flux": [
+        1.1355097202264021e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918208,
+        9.113389195116135
+      ],
+      "last_midpoint_power": [
+        -5.003080354028263e-21,
+        1.0152996711335554e-10,
+        1.5146988857542967e-17,
+        1.5147028217948845e-17
+      ],
+      "checkerboard_kinetic": 9.617538989221444e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 441598.2279401678,
+      "total_energy": 0.015546342330765569,
+      "relative_energy_error": 2.8313330906429713e-12,
+      "strip_flux_closure": 1.583237857249959e-12,
+      "far_bulk_flux_closure": 2.0139631103556383e-21,
+      "periodic_boundary_energy_fraction": 3.615034109946226e-14,
+      "centroid": 82737.24120563333,
+      "bulk_energy_fraction": 0.24855746402157652,
+      "energy_left": 7.088927672754195e-13,
+      "energy_middle": 4.5807235306425965e-14,
+      "energy_right": 1.0000000000020768,
+      "far_bulk_energy_fraction": 2.665566881758932e-09,
+      "integrated_flux": [
+        0.015546342330614115,
+        8.767303585546912e-05,
+        2.714722079902077e-14,
+        2.7147221748287317e-14
+      ],
+      "integrated_negative_plane_flux": [
+        1.3650803259185983e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918115,
+        38.394478945253994
+      ],
+      "last_midpoint_power": [
+        -3.2643129526821333e-21,
+        7.449491539977215e-09,
+        -4.5374127936272055e-17,
+        -4.537413748135256e-17
+      ],
+      "checkerboard_kinetic": 2.515005912648366e-31,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 446398.20867864793,
+      "total_energy": 0.015546342330767206,
+      "relative_energy_error": 2.9366684117420083e-12,
+      "strip_flux_closure": 1.6896088175957654e-12,
+      "far_bulk_flux_closure": 1.5269591423405644e-21,
+      "periodic_boundary_energy_fraction": 3.4240299949390285e-14,
+      "centroid": 84981.26279886383,
+      "bulk_energy_fraction": 0.24858831413241064,
+      "energy_left": 7.131265807154752e-13,
+      "energy_middle": 4.362343801513483e-14,
+      "energy_right": 1.00000000000218,
+      "far_bulk_energy_fraction": 2.664656132618541e-09,
+      "integrated_flux": [
+        0.015546342330614103,
+        0.0003339435819335029,
+        2.0067810998125395e-14,
+        2.00678136428279e-14
+      ],
+      "integrated_negative_plane_flux": [
+        1.6184012148353994e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511918013,
+        147.69784021600088
+      ],
+      "last_midpoint_power": [
+        -5.1909089548232274e-21,
+        1.0436330707909438e-07,
+        -6.619509754479198e-18,
+        -6.6194764987556004e-18
+      ],
+      "checkerboard_kinetic": 2.018519934716625e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 451198.189417128,
+      "total_energy": 0.015546342330766471,
+      "relative_energy_error": 2.8893567844687117e-12,
+      "strip_flux_closure": 1.6480542286942418e-12,
+      "far_bulk_flux_closure": 1.3844610985483228e-21,
+      "periodic_boundary_energy_fraction": 3.217079934970807e-14,
+      "centroid": 87225.16042869577,
+      "bulk_energy_fraction": 0.2486144407211484,
+      "energy_left": 7.172168242189583e-13,
+      "energy_middle": 4.136547715858776e-14,
+      "energy_right": 1.0000000000021307,
+      "far_bulk_energy_fraction": 2.6655297994104253e-09,
+      "integrated_flux": [
+        0.015546342330614082,
+        0.0011334875200912965,
+        2.6858973659607145e-14,
+        2.685897401317945e-14
+      ],
+      "integrated_negative_plane_flux": [
+        1.886512040381651e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191788,
+        506.60596734909734
+      ],
+      "last_midpoint_power": [
+        -6.607810835568023e-21,
+        4.4565871840626764e-07,
+        9.315788378854223e-17,
+        9.315785886680901e-17
+      ],
+      "checkerboard_kinetic": 6.848258070537675e-32,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 455998.1701556081,
+      "total_energy": 0.015546342330764568,
+      "relative_energy_error": 2.7669491073017167e-12,
+      "strip_flux_closure": 1.5454666642499335e-12,
+      "far_bulk_flux_closure": 6.673531054321703e-22,
+      "periodic_boundary_energy_fraction": 3.007835111971855e-14,
+      "centroid": 89468.95341082309,
+      "bulk_energy_fraction": 0.248636419571602,
+      "energy_left": 7.210524407523671e-13,
+      "energy_middle": 3.9123813187023575e-14,
+      "energy_right": 1.0000000000020064,
+      "far_bulk_energy_fraction": 2.66474773237307e-09,
+      "integrated_flux": [
+        0.01554634233061406,
+        0.0030029995147858733,
+        2.0779833224205944e-14,
+        2.0779832571426495e-14
+      ],
+      "integrated_negative_plane_flux": [
+        2.1706011912239776e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511917742,
+        1355.3496764542354
+      ],
+      "last_midpoint_power": [
+        -8.242980673374815e-21,
+        8.289372245865889e-07,
+        -1.8710083865559424e-17,
+        -1.871018749538569e-17
+      ],
+      "checkerboard_kinetic": 1.2668003214547843e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 460798.1508940882,
+      "total_energy": 0.015546342330763449,
+      "relative_energy_error": 2.6949774101524804e-12,
+      "strip_flux_closure": 1.5092297516154925e-12,
+      "far_bulk_flux_closure": -3.0492450996719663e-22,
+      "periodic_boundary_energy_fraction": 2.7879004077366356e-14,
+      "centroid": 91712.65855273748,
+      "bulk_energy_fraction": 0.24865479621258138,
+      "energy_left": 7.248139973157883e-13,
+      "energy_middle": 3.6779970841274945e-14,
+      "energy_right": 1.0000000000019331,
+      "far_bulk_energy_fraction": 2.6619810977873968e-09,
+      "integrated_flux": [
+        0.015546342330614037,
+        0.00582555877849873,
+        -7.256953745853905e-16,
+        -7.2568718755613325e-16
+      ],
+      "integrated_negative_plane_flux": [
+        2.4438600939232954e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511917617,
+        2650.7532061423026
+      ],
+      "last_midpoint_power": [
+        -2.324897746959595e-22,
+        5.921093038684907e-07,
+        -1.3099574055495227e-16,
+        -1.3099566112302404e-16
+      ],
+      "checkerboard_kinetic": 1.2717200311267322e-30,
+      "half_input_flux_time": null
+    },
+    {
+      "test": "sample",
+      "t": 465598.13163256826,
+      "total_energy": 0.015546342330763864,
+      "relative_energy_error": 2.7216459925070037e-12,
+      "strip_flux_closure": 1.5519106417853883e-12,
+      "far_bulk_flux_closure": -1.1388154451751555e-21,
+      "periodic_boundary_energy_fraction": 2.5710161745637296e-14,
+      "centroid": 93956.29039320874,
+      "bulk_energy_fraction": 0.24867013295999912,
+      "energy_left": 7.282769665839756e-13,
+      "energy_middle": 3.4532402791755446e-14,
+      "energy_right": 1.000000000001959,
+      "far_bulk_energy_fraction": 2.6643980067909198e-09,
+      "integrated_flux": [
+        0.015546342330614017,
+        0.00870825578116051,
+        1.8061355610755645e-14,
+        1.8061356591042923e-14
+      ],
+      "integrated_negative_plane_flux": [
+        2.7171773324152355e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511917495,
+        3987.1037125637768
+      ],
+      "last_midpoint_power": [
+        -6.040080000352387e-21,
+        3.8074846002180977e-08,
+        1.6233164476865322e-16,
+        1.6233163228383058e-16
+      ],
+      "checkerboard_kinetic": 4.5105101196125414e-32,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 470398.11237104837,
+      "total_energy": 0.015546342330766703,
+      "relative_energy_error": 2.904309044031499e-12,
+      "strip_flux_closure": 1.6053593905210225e-12,
+      "far_bulk_flux_closure": -1.6493590806946865e-21,
+      "periodic_boundary_energy_fraction": 2.3520134941513822e-14,
+      "centroid": 96199.86141486726,
+      "bulk_energy_fraction": 0.2486827953793451,
+      "energy_left": 7.316771295407019e-13,
+      "energy_middle": 3.2253932932489694e-14,
+      "energy_right": 1.0000000000021403,
+      "far_bulk_energy_fraction": 2.663934174269209e-09,
+      "integrated_flux": [
+        0.015546342330614,
+        0.0112822154115333,
+        1.4455905004383152e-14,
+        1.44559080387135e-14
+      ],
+      "integrated_negative_plane_flux": [
+        2.9849163599636933e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191737,
+        5191.181587758153
+      ],
+      "last_midpoint_power": [
+        -1.1184793939020226e-20,
+        2.138770976348969e-07,
+        -8.428468959733393e-17,
+        -8.428464396618328e-17
+      ],
+      "checkerboard_kinetic": 5.276319446386314e-30,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 475198.0931095284,
+      "total_energy": 0.015546342330770431,
+      "relative_energy_error": 3.144103117169031e-12,
+      "strip_flux_closure": 1.6183031376052263e-12,
+      "far_bulk_flux_closure": -2.105055510136608e-21,
+      "periodic_boundary_energy_fraction": 2.1425303953874567e-14,
+      "centroid": 98443.38224349648,
+      "bulk_energy_fraction": 0.24869319220820071,
+      "energy_left": 7.347811715977787e-13,
+      "energy_middle": 3.0017405701764806e-14,
+      "energy_right": 1.0000000000023794,
+      "far_bulk_energy_fraction": 2.661122232437063e-09,
+      "integrated_flux": [
+        0.015546342330613987,
+        0.013528498260263101,
+        -7.401796553842392e-15,
+        -7.401800732599869e-15
+      ],
+      "integrated_negative_plane_flux": [
+        3.228731051278604e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511917253,
+        6251.953454289776
+      ],
+      "last_midpoint_power": [
+        -2.589137646103204e-21,
+        5.531295848751292e-07,
+        -5.4905388573323137e-17,
+        -5.490538428209455e-17
+      ],
+      "checkerboard_kinetic": 5.080215998326932e-32,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 479998.0738480085,
+      "total_energy": 0.015546342330773564,
+      "relative_energy_error": 3.3456238691868924e-12,
+      "strip_flux_closure": 1.6167409612329948e-12,
+      "far_bulk_flux_closure": -2.2707303107837066e-21,
+      "periodic_boundary_energy_fraction": 1.941524863176421e-14,
+      "centroid": 100686.86190150073,
+      "bulk_energy_fraction": 0.24870175457750868,
+      "energy_left": 7.377495915969968e-13,
+      "energy_middle": 2.7892991570720095e-14,
+      "energy_right": 1.0000000000025797,
+      "far_bulk_energy_fraction": 2.665054126619383e-09,
+      "integrated_flux": [
+        0.01554634233061397,
+        0.014903366199936529,
+        2.3161488419896286e-14,
+        2.3161487262761587e-14
+      ],
+      "integrated_negative_plane_flux": [
+        3.4667412218062436e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511917138,
+        6907.9456353341075
+      ],
+      "last_midpoint_power": [
+        -9.346059547565708e-21,
+        3.0021206221976283e-07,
+        1.708594432062691e-16,
+        1.7085948696120753e-16
+      ],
+      "checkerboard_kinetic": 1.1246244311393809e-30,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 484798.0545864886,
+      "total_energy": 0.015546342330774536,
+      "relative_energy_error": 3.4081109240761514e-12,
+      "strip_flux_closure": 1.6204232341103975e-12,
+      "far_bulk_flux_closure": -2.6362701343764143e-21,
+      "periodic_boundary_energy_fraction": 1.754757990314343e-14,
+      "centroid": 102930.30796741102,
+      "bulk_energy_fraction": 0.24870865965647784,
+      "energy_left": 7.404970136015018e-13,
+      "energy_middle": 2.5818690132896796e-14,
+      "energy_right": 1.0000000000026419,
+      "far_bulk_energy_fraction": 2.6609916774900933e-09,
+      "integrated_flux": [
+        0.015546342330613954,
+        0.015375906484059287,
+        -8.416623963803987e-15,
+        -8.416625212934164e-15
+      ],
+      "integrated_negative_plane_flux": [
+        3.692161351860481e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511917035,
+        7135.831429722893
+      ],
+      "last_midpoint_power": [
+        -3.067202374591945e-21,
+        3.279757970184293e-08,
+        -1.804428512060601e-16,
+        -1.8044281603773438e-16
+      ],
+      "checkerboard_kinetic": 8.540581958543923e-31,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 489598.0353249687,
+      "total_energy": 0.015546342330774022,
+      "relative_energy_error": 3.3750820522061143e-12,
+      "strip_flux_closure": 1.622320162562393e-12,
+      "far_bulk_flux_closure": -3.605433071155294e-21,
+      "periodic_boundary_energy_fraction": 1.5796034226834442e-14,
+      "centroid": 105173.726776323,
+      "bulk_energy_fraction": 0.24871429183246468,
+      "energy_left": 7.429844452426774e-13,
+      "energy_middle": 2.393177139076223e-14,
+      "energy_right": 1.0000000000026081,
+      "far_bulk_energy_fraction": 2.663755889549728e-09,
+      "integrated_flux": [
+        0.015546342330613944,
+        0.015496548818399979,
+        1.3070068106202269e-14,
+        1.3070069685916e-14
+      ],
+      "integrated_negative_plane_flux": [
+        3.900385012838171e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511916937,
+        7194.59791880886
+      ],
+      "last_midpoint_power": [
+        6.840420021839782e-22,
+        1.672092437539651e-09,
+        1.658904186619824e-16,
+        1.6589045136886824e-16
+      ],
+      "checkerboard_kinetic": 3.2480994558426383e-31,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 494398.0160634488,
+      "total_energy": 0.015546342330774152,
+      "relative_energy_error": 3.3834508542002117e-12,
+      "strip_flux_closure": 1.622096994509217e-12,
+      "far_bulk_flux_closure": -4.4746421338518215e-21,
+      "periodic_boundary_energy_fraction": 1.4254956582449037e-14,
+      "centroid": 107417.12360089518,
+      "bulk_energy_fraction": 0.24871879416559495,
+      "energy_left": 7.453244969318433e-13,
+      "energy_middle": 2.2137685815716868e-14,
+      "energy_right": 1.0000000000026161,
+      "far_bulk_energy_fraction": 2.661700491595491e-09,
+      "integrated_flux": [
+        0.015546342330613935,
+        0.015536432086120785,
+        -2.906891022025487e-15,
+        -2.9068913947757244e-15
+      ],
+      "integrated_negative_plane_flux": [
+        4.094092016845315e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511916842,
+        7214.190919256643
+      ],
+      "last_midpoint_power": [
+        -1.994333958626368e-21,
+        5.017530284833112e-09,
+        -1.2694709301535945e-16,
+        -1.2694712486638123e-16
+      ],
+      "checkerboard_kinetic": 5.938297196426481e-33,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 499197.99680192885,
+      "total_energy": 0.015546342330774322,
+      "relative_energy_error": 3.394386088805832e-12,
+      "strip_flux_closure": 1.6216506584028652e-12,
+      "far_bulk_flux_closure": -4.6808784916667025e-21,
+      "periodic_boundary_energy_fraction": 1.2866840845301586e-14,
+      "centroid": 109660.5027798143,
+      "bulk_energy_fraction": 0.24872241512778137,
+      "energy_left": 7.473395745045915e-13,
+      "energy_middle": 2.057369795492123e-14,
+      "energy_right": 1.0000000000026266,
+      "far_bulk_energy_fraction": 2.6629736122269147e-09,
+      "integrated_flux": [
+        0.015546342330613926,
+        0.015545385587608932,
+        6.989291205382913e-15,
+        6.989295545434952e-15
+      ],
+      "integrated_negative_plane_flux": [
+        4.2618321032588635e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511916771,
+        7218.630325690503
+      ],
+      "last_midpoint_power": [
+        -3.2055581689230153e-22,
+        8.720200121997091e-10,
+        9.857737546266683e-17,
+        9.857741087075575e-17
+      ],
+      "checkerboard_kinetic": 2.572534758668753e-30,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 503997.97754040896,
+      "total_energy": 0.015546342330774414,
+      "relative_energy_error": 3.400300042214994e-12,
+      "strip_flux_closure": 1.6215390743762772e-12,
+      "far_bulk_flux_closure": -4.355247168745643e-21,
+      "periodic_boundary_energy_fraction": 1.1754410833065564e-14,
+      "centroid": 111903.86788447853,
+      "bulk_energy_fraction": 0.24872528652020923,
+      "energy_left": 7.491786287776672e-13,
+      "energy_middle": 1.917964804386519e-14,
+      "energy_right": 1.0000000000026317,
+      "far_bulk_energy_fraction": 2.662069616462227e-09,
+      "integrated_flux": [
+        0.015546342330613923,
+        0.015546243570803463,
+        -3.762220931612899e-17,
+        -3.761866827849355e-17
+      ],
+      "integrated_negative_plane_flux": [
+        4.3925130050221015e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511916724,
+        7219.060188074675
+      ],
+      "last_midpoint_power": [
+        -1.9512703522722066e-21,
+        6.92087614611416e-12,
+        -4.8387512134781683e-17,
+        -4.8387509821536177e-17
+      ],
+      "checkerboard_kinetic": 8.645493904317412e-31,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 508797.958278889,
+      "total_energy": 0.015546342330774898,
+      "relative_energy_error": 3.4314319856330356e-12,
+      "strip_flux_closure": 1.6213159063231011e-12,
+      "far_bulk_flux_closure": -3.937108591787072e-21,
+      "periodic_boundary_energy_fraction": 1.0817611737194324e-14,
+      "centroid": 114147.2218164588,
+      "bulk_energy_fraction": 0.24872757916866445,
+      "energy_left": 7.507224737619343e-13,
+      "energy_middle": 1.801967556888989e-14,
+      "energy_right": 1.0000000000026628,
+      "far_bulk_energy_fraction": 2.6626793233533667e-09,
+      "integrated_flux": [
+        0.015546342330613923,
+        0.01554632991447143,
+        4.701733508299168e-15,
+        4.7017376586592025e-15
+      ],
+      "integrated_negative_plane_flux": [
+        4.493409079832356e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511916685,
+        7219.103868529817
+      ],
+      "last_midpoint_power": [
+        2.0862451862056806e-21,
+        5.160977214997752e-12,
+        4.53887182050721e-17,
+        4.53887390997503e-17
+      ],
+      "checkerboard_kinetic": 2.5442939313575702e-30,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 513597.9390173691,
+      "total_energy": 0.015546342330774704,
+      "relative_energy_error": 3.4189345746551837e-12,
+      "strip_flux_closure": 1.6210927382699253e-12,
+      "far_bulk_flux_closure": -3.721844324137995e-21,
+      "periodic_boundary_energy_fraction": 1.0162676974186566e-14,
+      "centroid": 116390.56693370045,
+      "bulk_energy_fraction": 0.24872939833085772,
+      "energy_left": 7.520095234304501e-13,
+      "energy_middle": 1.708678621717023e-14,
+      "energy_right": 1.0000000000026499,
+      "far_bulk_energy_fraction": 2.6619515432105553e-09,
+      "integrated_flux": [
+        0.015546342330613923,
+        0.015546341787837375,
+        -9.55421754734139e-16,
+        -9.554263233044382e-16
+      ],
+      "integrated_negative_plane_flux": [
+        4.561127329079188e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.3070511916662,
+        7219.109923855171
+      ],
+      "last_midpoint_power": [
+        2.006846305123266e-21,
+        7.030651057714009e-13,
+        -3.2962791311943096e-17,
+        -3.2962855840806404e-17
+      ],
+      "checkerboard_kinetic": 9.02351175199318e-32,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "sample",
+      "t": 515997.9293866092,
+      "total_energy": 0.015546342330775488,
+      "relative_energy_error": 3.4693705546729433e-12,
+      "strip_flux_closure": 1.6210927382699253e-12,
+      "far_bulk_flux_closure": -4.366862110893019e-21,
+      "periodic_boundary_energy_fraction": 9.926918177271604e-15,
+      "centroid": 117512.2367941609,
+      "bulk_energy_fraction": 0.24873005007815882,
+      "energy_left": 7.525850457788391e-13,
+      "energy_middle": 1.6692921006742246e-14,
+      "energy_right": 1.0000000000027003,
+      "far_bulk_energy_fraction": 2.6622626784476697e-09,
+      "integrated_flux": [
+        0.015546342330613923,
+        0.015546342153533699,
+        1.463081641273002e-15,
+        1.4630851980492625e-15
+      ],
+      "integrated_negative_plane_flux": [
+        4.602688624533337e-16,
+        7.403899270501254e-16
+      ],
+      "flux_time_moment": [
+        1035.307051191666,
+        7219.110111876767
+      ],
+      "last_midpoint_power": [
+        -5.345200576243619e-21,
+        8.84232784462666e-14,
+        2.970537682119627e-17,
+        2.9705432868461475e-17
+      ],
+      "checkerboard_kinetic": 2.9663713673828648e-30,
+      "half_input_flux_time": 464061.1583568521
+    },
+    {
+      "test": "completed",
+      "max_relative_energy_error": 3.5957952567971052e-12,
+      "max_local_flux_closure": 2.3459682567339757e-12,
+      "max_boundary_energy_fraction": 7.398200795761766e-12,
+      "half_input_flux_time": 464061.1583568521,
+      "conditional_flux_mean_arrival": 464360.68630046566,
+      "reflected_plane_fraction": 2.9606247737371884e-14,
+      "transmitted_plane_fraction": 0.9999999886026019
+    }
+  ],
+  "pass4_provenance": {
+    "status": "author-written post-baseline supplement; not independently reviewed",
+    "source": "../../../optics/sharp_solver_archived.py",
+    "source_sha256": "9aa03f371d49ed29eab8ddf5a8d115cf578de4646752263f8d982a119628a547",
+    "wrapper_sha256": "9baaffe011fe1b303a7bab18929696a0b8d8f8d2e57c76e3d647770cf1cf7cf9",
+    "config_sha256": "58146726c32ff96dc47b7a60de802724c3e9e9a8009875255f071d4fb3567a0e",
+    "scope": "New thickening mesh; archived fitted-sharp equations and implementation unchanged"
+  }
+}

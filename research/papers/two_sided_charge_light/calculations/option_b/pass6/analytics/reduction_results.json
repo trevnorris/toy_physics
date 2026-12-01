@@ -1,0 +1,910 @@
+{
+  "status": "completed",
+  "authorship": "Author-written post-baseline Pass 6 saved-data and analytic reduction; not independently reviewed",
+  "config": {
+    "authorship": "Author-written post-baseline Pass 6 saved-data and analytic reduction; not independently reviewed",
+    "paper_root": "../../../..",
+    "prior_analytics": "calculations/option_b/pass5/analytics/analytic_results.json",
+    "prior_constants": "calculations/option_b/analytics/analytic_config.json",
+    "width_fraction": "0.1",
+    "widths": [
+      8,
+      4,
+      2
+    ],
+    "resolutions": [
+      100,
+      200,
+      400,
+      800
+    ],
+    "zero_results": [
+      "calculations/option_b/pass5/optics/resolvent_wide_results.json",
+      "calculations/option_b/pass5/optics/resolvent_thin_results.json",
+      "calculations/option_b/pass5/optics/resolvent_probe_results.json"
+    ],
+    "pole_results": "calculations/option_b/pass6/optics/pole_results.json",
+    "scope": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+  },
+  "source_sha256": "6a6ec074c841863a9395e716f287aebab5f026f83933a4d8e36ae9894c607560",
+  "config_sha256": "ba8b51da3d742aa6290a8ee179caff31cdba1d942c81ac40ecfc7d9370ed6e9b",
+  "input_sha256": {
+    "calculations/option_b/pass5/analytics/analytic_results.json": "290f55cde6ee3818a2343d8a7c5e8c76d79648c3b84765d4bdcf63ecf08ef687",
+    "calculations/option_b/analytics/analytic_config.json": "cdb1a50ebee74ebd7dab2e40d1a96b589a7c192c6acabfd427501e2e43dbd4bb",
+    "calculations/option_b/pass5/optics/resolvent_wide_results.json": "08f485b455b11cfdb44f3b2e9cb328663db937b5af8f8f9d9815af812a675f84",
+    "calculations/option_b/pass5/optics/resolvent_thin_results.json": "939c79bb7b48bdd7f8ae42e3c29037987cbc61a7115e2c5e8c36d5c2ad39408d",
+    "calculations/option_b/pass5/optics/resolvent_probe_results.json": "3a8183bc8d0a9f10b4faefe248befd89c411af8d0070a97036f75e706362d0a1",
+    "calculations/option_b/pass6/optics/pole_results.json": "debf976f377e06658e0c2f69a3d94f9fcdd9069f774e4488cddf8db6949c0a98"
+  },
+  "values": {
+    "calibration_fraction_scale": {
+      "full_precision_literal": "20808994108217.1209909300766835951357216778724781705614081123",
+      "units": "1",
+      "formula": "E0_new/E0_base",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_fraction_E0_GeV": {
+      "full_precision_literal": "14268101797796985161505478.329501543317462309016376229687538",
+      "units": "GeV",
+      "formula": "E0_base scale",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_fraction_H_m": {
+      "full_precision_literal": "3.56923212142739115791659440217249568444880985680975202966885e-41",
+      "units": "m",
+      "formula": "H_base/scale",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_fraction_E0_over_Planck": {
+      "full_precision_literal": "1168663.86775904946872708145543561423041443732554490224751481",
+      "units": "1",
+      "formula": "E0_new/E_Planck",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_fraction_width_m": {
+      "full_precision_literal": "3.56923212142739115791659440217249568444880985680975202966885e-42",
+      "units": "m",
+      "formula": "linear 1 TeV bound times scale",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_planck_scale": {
+      "full_precision_literal": "94229347199640769213.7000344108351003831621220722653353613666",
+      "units": "1",
+      "formula": "E0_new/E0_base",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_planck_E0_GeV": {
+      "full_precision_literal": "64610231094905288204686829786300.9943196120796464073859569316",
+      "units": "GeV",
+      "formula": "E0_base scale",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_planck_H_m": {
+      "full_precision_literal": "7.88205929393566107669520513649813886726198242170227344851035e-48",
+      "units": "m",
+      "formula": "H_base/scale",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_planck_E0_over_Planck": {
+      "full_precision_literal": "5292059423057.69819599629447042996944044719955351545199224787",
+      "units": "1",
+      "formula": "E0_new/E_Planck",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "calibration_planck_width_m": {
+      "full_precision_literal": "1.61625502442370528650004769724931415691749859007987646356856e-35",
+      "units": "m",
+      "formula": "linear 1 TeV bound times scale",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "planck_length_m": {
+      "full_precision_literal": "1.61625502442370528650004769724931415691749859007987646356856e-35",
+      "units": "m",
+      "formula": "sqrt(hbar G/c^3)",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "planck_energy_GeV": {
+      "full_precision_literal": "12208901285838954689.5677558605750098649472473202218486464944",
+      "units": "GeV",
+      "formula": "sqrt(hbar c^5/G)/(e 1e9)",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_zero_low_frequency_ratio": {
+      "full_precision_literal": "2.13137084989847603904135097936775846285573750030155845854134",
+      "units": "1",
+      "formula": "1+2 ell_b/H; equal densities and symmetric profiles",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values",
+        "calculations/option_b/analytics/analytic_config.json#/CODATA2022"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_linear_0_width_bound_m": {
+      "full_precision_literal": "5.15044386055518498077517183732609208850711049359865686986822e-21",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_linear_0_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_quintic_0_width_bound_m": {
+      "full_precision_literal": "1.86809564533379456253880630095684604215857549826281194949221e-47",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_quintic_0_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_tanh_0_width_bound_m": {
+      "full_precision_literal": "1.36938146988844706390441591103697871896648100098384990858035e-61",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_tanh_0_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_linear_1_width_bound_m": {
+      "full_precision_literal": "8.04756853211747653246120599582201888829236014624790135916909e-47",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_linear_1_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_quintic_1_width_bound_m": {
+      "full_precision_literal": "8.60265394850158842307161225705110557941571930962451691248072e-62",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_quintic_1_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_tanh_1_width_bound_m": {
+      "full_precision_literal": "3.42345367472111765976103249586814946002655521770316988997827e-70",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_tanh_1_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_linear_2_width_bound_m": {
+      "full_precision_literal": "8.04756853211747653246120599582201888829236014624790135916909e-56",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_linear_2_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_quintic_2_width_bound_m": {
+      "full_precision_literal": "8.60264886467088918764543323043183144025629226231667850381469e-67",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_quintic_2_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_wall_tanh_2_width_bound_m": {
+      "full_precision_literal": "3.42345367472111765247931548025505710462071469999632493444804e-73",
+      "units": "m",
+      "formula": "zero width bound / pole-to-zero absorption ratio",
+      "selectors": [
+        "calculations/option_b/pass5/analytics/analytic_results.json#/values/wall_tanh_2_width_bound_m"
+      ],
+      "kind": "analytic conversion",
+      "statistic_window": "declared parameter values",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n100_intercept": {
+      "full_precision_literal": "0.9947857178552755",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n100_slope": {
+      "full_precision_literal": "-0.00846562606058424285714285714285714285714285714285714285714286",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n100_slope_H": {
+      "full_precision_literal": "-0.677250084846739428571428571428571428571428571428571428571429",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n100_max_abs_residual": {
+      "full_precision_literal": "0.00365488096685262857142857142857142857142857142857142857142857",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n200_intercept": {
+      "full_precision_literal": "1.0096929639451966",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n200_slope": {
+      "full_precision_literal": "-0.0135430450175082",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n200_slope_H": {
+      "full_precision_literal": "-1.083443601400656",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n200_max_abs_residual": {
+      "full_precision_literal": "0.0060339776926008",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n400_intercept": {
+      "full_precision_literal": "0.9970287233059262",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n400_slope": {
+      "full_precision_literal": "-0.00984069144746397142857142857142857142857142857142857142857143",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n400_slope_H": {
+      "full_precision_literal": "-0.787255315797117714285714285714285714285714285714285714285714",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n400_max_abs_residual": {
+      "full_precision_literal": "0.00252440407337271428571428571428571428571428571428571428571429",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n800_intercept": {
+      "full_precision_literal": "0.9995768412184514",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_probe_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n800_slope": {
+      "full_precision_literal": "-0.0104224143040716285714285714285714285714285714285714285714286",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_probe_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n800_slope_H": {
+      "full_precision_literal": "-0.833793144325730285714285714285714285714285714285714285714286",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_probe_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "zero_fit_n800_max_abs_residual": {
+      "full_precision_literal": "0.000223758309757114285714285714285714285714285714285714285714286",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass5/optics/resolvent_probe_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n100_intercept": {
+      "full_precision_literal": "1.00587952754609645",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n100_slope": {
+      "full_precision_literal": "-0.0119051475861173464285714285714285714285714285714285714285714",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n100_slope_H": {
+      "full_precision_literal": "-0.952411806889387714285714285714285714285714285714285714285714",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n100_max_abs_residual": {
+      "full_precision_literal": "0.000333759351845764285714285714285714285714285714285714285714286",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n200_intercept": {
+      "full_precision_literal": "1.001965591103998",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n200_slope": {
+      "full_precision_literal": "-0.0111691273823546857142857142857142857142857142857142857142857",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n200_slope_H": {
+      "full_precision_literal": "-0.893530190588374857142857142857142857142857142857142857142857",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n200_max_abs_residual": {
+      "full_precision_literal": "0.000468092960027142857142857142857142857142857142857142857142857",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n400_intercept": {
+      "full_precision_literal": "1.0015365277158348",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n400_slope": {
+      "full_precision_literal": "-0.0111082984480072428571428571428571428571428571428571428571429",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n400_slope_H": {
+      "full_precision_literal": "-0.888663875840579428571428571428571428571428571428571428571429",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n400_max_abs_residual": {
+      "full_precision_literal": "0.000376884439343871428571428571428571428571428571428571428571429",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n800_intercept": {
+      "full_precision_literal": "1.0010795385988857",
+      "units": "1",
+      "formula": "unweighted least-squares intercept at ell=0",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n800_slope": {
+      "full_precision_literal": "-0.0110370444316233142857142857142857142857142857142857142857143",
+      "units": "guide length^-1",
+      "formula": "unweighted slope in ell",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n800_slope_H": {
+      "full_precision_literal": "-0.882963554529865142857142857142857142857142857142857142857143",
+      "units": "1",
+      "formula": "slope multiplying ell/H, H=80",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    },
+    "pole_fit_n800_max_abs_residual": {
+      "full_precision_literal": "0.000536992798548857142857142857142857142857142857142857142857143",
+      "units": "1",
+      "formula": "maximum residual of three-width linear fit",
+      "selectors": [
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+        "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+      ],
+      "kind": "saved-data fitted extrapolation",
+      "statistic_window": "widths 8,4,2; first declared lifetime window [0.4,1.8]; no extrapolation error bound",
+      "limitation": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+    }
+  },
+  "linear_fits": {
+    "zero": {
+      "100": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.9282790030262191",
+          "0.9572683326460859",
+          "0.9802910530453421"
+        ],
+        "slope": "-0.0084656260605842428571428571428571428571428571428571428571428571428571428571428572",
+        "intercept": "0.9947857178552755",
+        "residuals": [
+          "0.001218293655617542857142857142857142857142857142857142857142857142857142857142856",
+          "-0.0036548809668526285714285714285714285714285714285714285714285714285714285714285732",
+          "0.002436587311235085714285714285714285714285714285714285714285714285714285714285713"
+        ],
+        "selectors": [
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+        ]
+      },
+      "200": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.8993372779075974",
+          "0.9615547615677646",
+          "0.978584222115113"
+        ],
+        "slope": "-0.0135430450175082",
+        "intercept": "1.0096929639451966",
+        "residuals": [
+          "-0.0020113258975336000000000000000000000000000000000000000000000000000000000000000001",
+          "0.0060339776926007999999999999999999999999999999999999999999999999999999999999999992",
+          "-0.0040226517950672000000000000000000000000000000000000000000000000000000000000000002"
+        ],
+        "selectors": [
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+        ]
+      },
+      "400": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.919144659750672",
+          "0.9551415534426976",
+          "0.9790302764599134"
+        ],
+        "slope": "-0.0098406914474639714285714285714285714285714285714285714285714285714285714285714286",
+        "intercept": "0.9970287233059262",
+        "residuals": [
+          "0.00084146802445757142857142857142857142857142857142857142857142857142857142857142803",
+          "-0.0025244040733727142857142857142857142857142857142857142857142857142857142857142862",
+          "0.0016829360489151428571428571428571428571428571428571428571428571428571428571428571"
+        ],
+        "selectors": [
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_thin_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+        ]
+      },
+      "800": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.916122940682626",
+          "0.958110942311922",
+          "0.9785828404038034"
+        ],
+        "slope": "-0.010422414304071628571428571428571428571428571428571428571428571428571428571428571",
+        "intercept": "0.9995768412184514",
+        "residuals": [
+          "-0.000074586103252371428571428571428571428571428571428571428571428571428571428571427913",
+          "0.00022375830975711428571428571428571428571428571428571428571428571428571428571428585",
+          "-0.00014917220650474285714285714285714285714285714285714285714285714285714285714285688"
+        ],
+        "selectors": [
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_wide_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+          "calculations/option_b/pass5/optics/resolvent_probe_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+        ]
+      }
+    },
+    "pole": {
+      "100": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.9107495999744396",
+          "0.9579251778497813",
+          "0.9822917386084256"
+        ],
+        "slope": "-0.011905147586117346428571428571428571428571428571428571428571428571428571428571429",
+        "intercept": "1.00587952754609645",
+        "residuals": [
+          "0.00011125311728192142857142857142857142857142857142857142857142857142857142857142824",
+          "-0.00033375935184576428571428571428571428571428571428571428571428571428571428571428579",
+          "0.00022250623456384285714285714285714285714285714285714285714285714285714285714285754"
+        ],
+        "selectors": [
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_100/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_100/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_100/fits/0/gamma_ratio"
+        ]
+      },
+      "200": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.9124565410584848",
+          "0.9577571745346064",
+          "0.9793152743659372"
+        ],
+        "slope": "-0.011169127382354685714285714285714285714285714285714285714285714285714285714285714",
+        "intercept": "1.001965591103998",
+        "residuals": [
+          "-0.0001560309866757142857142857142857142857142857142857142857142857142857142857142868",
+          "0.00046809296002714285714285714285714285714285714285714285714285714285714285714285617",
+          "-0.00031206197335142857142857142857142857142857142857142857142857142857142857142857254"
+        ],
+        "selectors": [
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_200/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_200/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_200/fits/0/gamma_ratio"
+        ]
+      },
+      "400": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.9125445119853289",
+          "0.9574802183631497",
+          "0.9790686745269244"
+        ],
+        "slope": "-0.011108298448007242857142857142857142857142857142857142857142857142857142857142857",
+        "intercept": "1.0015365277158348",
+        "residuals": [
+          "-0.00012562814644795714285714285714285714285714285714285714285714285714285714285714361",
+          "0.00037688443934387142857142857142857142857142857142857142857142857142857142857142767",
+          "-0.00025125629289591428571428571428571428571428571428571428571428571428571428571428722"
+        ],
+        "selectors": [
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_400/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_400/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_400/fits/0/gamma_ratio"
+        ]
+      },
+      "800": {
+        "widths": [
+          8,
+          4,
+          2
+        ],
+        "ratios": [
+          "0.9126041855463829",
+          "0.9574683536709413",
+          "0.9786474545366065"
+        ],
+        "slope": "-0.011037044431623314285714285714285714285714285714285714285714285714285714285714286",
+        "intercept": "1.0010795385988857",
+        "residuals": [
+          "-0.0001789975995162857142857142857142857142857142857142857142857142857142857142857137",
+          "0.00053699279854885714285714285714285714285714285714285714285714285714285714285714322",
+          "-0.00035799519903257142857142857142857142857142857142857142857142857142857142857142846"
+        ],
+        "selectors": [
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_8_n_800/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_4_n_800/fits/0/gamma_ratio",
+          "calculations/option_b/pass6/optics/pole_results.json#/cases/ell_2_n_800/fits/0/gamma_ratio"
+        ]
+      }
+    }
+  }
+}

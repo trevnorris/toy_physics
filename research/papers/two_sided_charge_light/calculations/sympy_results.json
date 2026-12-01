@@ -11,7 +11,11 @@
       "sub-light collinear point-charge LW law is a supplied classical premise",
       "bulk mixture r != 1; tension and bending Green functions at r > 0 with explicit distributional flux normalization",
       "equal speeds and prescribed sector stresses for virial closure; area term retained until explicitly set to zero",
-      "homogeneous bulk k along brane z; 15 coordinates of added block only"
+      "homogeneous bulk k along brane z; 15 coordinates of added block only",
+      "Low-frequency guide expansion takes omega/omega0 -> 0 with gamma/(Ib omega) << 1 before the attenuation expansion; the fixed-gamma low-frequency limit is checked separately",
+      "Simple normal modulus zero and nonzero local flux for logarithmic local solution; zero-flux and pole regular-field counterexamples delimit the statement",
+      "Love-type slow slab requires chi_B/rho_b > C/rho_s in the positive-modulus low-frequency limit",
+      "Illustrative physical targets require external calibration, E=hbar omega and PPN/constant assumptions, none derived by the classical PDE"
     ],
     "exclusions": [
       "PDE/ODE replay",
@@ -20,9 +24,9 @@
       "independent scientific review",
       "microscopic contact or stress-law derivation"
     ],
-    "comparison": "Both engines emit computed expressions, comparison expressions and raw residuals. Identity status is algebraic verification within assumptions, never a physical-target acceptance test."
+    "comparison": "Both engines emit computed expressions, comparison expressions and raw residuals. Identity status is algebraic verification within assumptions, never a physical-target acceptance test. Numerical option-B controls are separate."
   },
-  "source_sha256": "cc2cbb61afe56c7e5dda0141aa74810059399fb86708d3d7afe410911184da5f",
+  "source_sha256": "3beb445447b65041de787a1ce9eab548fbbe7df2ccaa57c1a3bc192f84bc4982",
   "rows": [
     {
       "name": "dual_EL_0",
@@ -651,6 +655,188 @@
       "name": "uniform_field_current_identity_2",
       "computed": "(-q1*Derivative(X02(t), t) - q2*Derivative(X12(t), t))/(ep*volume)",
       "comparison": "(-q1*Derivative(X02(t), t) - q2*Derivative(X12(t), t))/(ep*volume)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_lowfreq_matching",
+      "computed": "sqrt(Ib)*sqrt(rhob)",
+      "comparison": "sqrt(Ib)*sqrt(rhob)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_loaded_speed_squared",
+      "computed": "C*H_s/(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob))",
+      "comparison": "C/(rho_s + 2*sqrt(Ib)*sqrt(rhob)/H_s)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_Hellmann_Feynman",
+      "computed": "sqrt(Ib)*sqrt(rhob)/(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob))",
+      "comparison": "sqrt(Ib)*sqrt(rhob)/(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_tail_length",
+      "computed": "1",
+      "comparison": "1",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_bulk_energy_fraction",
+      "computed": "sqrt(Ib)*sqrt(rhob)/(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob))",
+      "comparison": "sqrt(Ib)*sqrt(rhob)/(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_energy_decay_rate",
+      "computed": "gamma*sqrt(rhob)/(H_s*sqrt(Ib)*rho_s + 2*Ib*sqrt(rhob))",
+      "comparison": "gamma*sqrt(rhob)/(sqrt(Ib)*(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob)))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_loss_per_wavelength",
+      "computed": "2*pi*Ib*g_dim*sqrt(rhob)/(r_dim*(H_s*sqrt(Ib)*rho_s + 2*Ib*sqrt(rhob)))",
+      "comparison": "2*pi*sqrt(Ib)*g_dim*sqrt(rhob)/(r_dim*(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob)))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_loss_per_distance",
+      "computed": "gamma*sqrt(rhob)*sqrt(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob))/(sqrt(C)*sqrt(H_s)*(H_s*sqrt(Ib)*rho_s + 2*Ib*sqrt(rhob)))",
+      "comparison": "gamma*sqrt(rhob)/(sqrt(C)*sqrt(H_s)*sqrt(Ib)*sqrt(H_s*rho_s + 2*sqrt(Ib)*sqrt(rhob)))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "bulk_fixed_damping_lowfreq_order",
+      "computed": "-I*gamma",
+      "comparison": "-I*gamma",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_dispersion_omega4_balance",
+      "computed": "Ib**(3/2)*(H_s*rhob + H_s*(rho_s - rhob)/2 + sqrt(Ib)*sqrt(rhob))/(C*H_s*sqrt(rhob))",
+      "comparison": "sqrt(Ib)*sqrt(rhob)*(Ib*(rho_s/C - rhob/C + 2*sqrt(Ib)*sqrt(rhob)/(C*H_s))/(2*rhob) + Ib/C)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "guide_group_quadratic_coefficient",
+      "computed": "(-H_s**5*Ib*rho_s**3*rhob**(3/2) - 3*H_s**4*Ib**(3/2)*rho_s**4 - 3*H_s**4*Ib**(3/2)*rho_s**3*rhob - 6*H_s**4*Ib**(3/2)*rho_s**2*rhob**2 - 24*H_s**3*Ib**2*rho_s**3*sqrt(rhob) - 18*H_s**3*Ib**2*rho_s**2*rhob**(3/2) - 12*H_s**3*Ib**2*rho_s*rhob**(5/2) - 72*H_s**2*Ib**(5/2)*rho_s**2*rhob - 36*H_s**2*Ib**(5/2)*rho_s*rhob**2 - 8*H_s**2*Ib**(5/2)*rhob**3 - 96*H_s*Ib**3*rho_s*rhob**(3/2) - 24*H_s*Ib**3*rhob**(5/2) - 48*Ib**(7/2)*rhob**2)/(2*C*H_s*(H_s**4*rho_s**4*sqrt(rhob) + 8*H_s**3*sqrt(Ib)*rho_s**3*rhob + 24*H_s**2*Ib*rho_s**2*rhob**(3/2) + 32*H_s*Ib**(3/2)*rho_s*rhob**2 + 16*Ib**2*rhob**(5/2)))",
+      "comparison": "(-6*sqrt(Ib)*sqrt(rhob)*(Ib*((rho_s - rhob)/C + 2*sqrt(Ib)*sqrt(rhob)/(C*H_s))/(2*rhob) + Ib/C)/(C*H_s) - Ib*rhob/C**2)/(2*rho_s/C + 4*sqrt(Ib)*sqrt(rhob)/(C*H_s))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "Gaussian_open_self_energy",
+      "computed": "q**2/(8*pi**(3/2)*ep*sigma)",
+      "comparison": "q**2/(8*pi**(3/2)*ep*sigma)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "Gaussian_initial_acceleration_ratio",
+      "computed": "1 + q**2/(6*pi**(3/2)*M_support*c**2*ep*sigma)",
+      "comparison": "1 + q**2/(6*pi**(3/2)*M_support*c**2*ep*sigma)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "normal_simple_zero_flux",
+      "computed": "flux",
+      "comparison": "flux",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "normal_simple_zero_ODE",
+      "computed": "0",
+      "comparison": "0",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "zero_flux_regular_solution",
+      "computed": "0",
+      "comparison": "0",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "tangential_zero_no_normal_degeneracy",
+      "computed": "slope*yc",
+      "comparison": "slope*yc",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pole_regular_field_control",
+      "computed": "flux",
+      "comparison": "flux",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "Love_low_frequency_traction",
+      "computed": "H_s*omega**2*(-C*rhob + chi_B*rho_s)/(2*chi_B)",
+      "comparison": "C*H_s*(-omega**2*rhob/chi_B + omega**2*rho_s/C)/2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "Love_slow_layer_condition",
+      "computed": "-C*rhob/chi_B + rho_s",
+      "comparison": "rho_s*(-C*rhob/(chi_B*rho_s) + 1)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "Laue_homogeneous_power",
+      "computed": "A_n*R**n*(3 - n)/3",
+      "comparison": "A_n*R**n*(1 - n/3)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "PPN_thickness_delay",
+      "computed": "Phi_abs*(gamma_PPN + 1)/c**2",
+      "comparison": "Phi_abs*(gamma_PPN + 1)/c**2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "PPN_GR_factor_two",
+      "computed": "-2*Phi_abs/(alpha_H*c**2)",
+      "comparison": "-2*Phi_abs/(alpha_H*c**2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "dispersion_QG_conversion",
+      "computed": "3*E_photon**2/(2*E_QG**2)",
+      "comparison": "3*E_photon**2/(2*E_QG**2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "WEP_binding_composition_difference",
+      "computed": "delta_EM*(f1 - f2)",
+      "comparison": "delta_EM*(f1 - f2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "charge_hierarchy_positive_gap",
+      "computed": "le*(ec0 + en0)*(zet + 1)/(ec0 + ee0 + en0)",
+      "comparison": "le*(ec0 + en0)*(zet + 1)/(ec0 + ee0 + en0)",
       "residual": "0",
       "identity_holds": true
     }

@@ -1,0 +1,28 @@
+{
+  "runs": {
+    "e1_L64": {
+      "result": "calculations/option_b/em/e1_L64_results.json",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e1-L64",
+      "observed_outer_launcher": {
+        "exit_code": 143,
+        "source": "Existing exec session 8355 returned exit 143; original outer guard outcome.json was not produced. This is an author-recorded tool observation, not a reconstructed guard receipt."
+      }
+    },
+    "e2_L64": {
+      "result": "calculations/option_b/em/e2_L64_results.json",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e2-L64"
+    },
+    "e1_L96": {
+      "result": "calculations/option_b/em/e1_L96_results.json",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e1-L96"
+    },
+    "e1_L128": {
+      "result": "calculations/option_b/em/e1_L128_results.json",
+      "guard_log_directory": "_scratch/s11c/optionb-em-e1-L128",
+      "observed_outer_launcher": {
+        "exit_code": 143,
+        "source": "Existing exec session 34987 returned exit 143; no original outer guard outcome.json was produced at observation. This is an author-recorded tool observation, not a reconstructed guard receipt."
+      }
+    }
+  }
+}

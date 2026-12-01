@@ -1,0 +1,16 @@
+{
+  "schema": "paper2-pass4-analytic-verification-v1",
+  "authorship": "Author-written post-baseline paired-engine verification; not independent review",
+  "coverage": "New Pass 4 analytic identities only; preceding 116 checks remain separate and unchanged",
+  "harmonic_convention": "exp(i k x - i omega t)",
+  "passive_zero_prescription": "M=a y-i eta; eta -> 0+ after forming the response",
+  "assumptions": [
+    "Critical zero is simple and normal; traction and forward guided normalization are nonzero",
+    "Connection formula uses causal limiting absorption, not a finite-time conservative attenuation theorem",
+    "Shared pole has identical principal moduli in normal and tangential directions",
+    "Laue closure requires complete conserved stationary localized stress-energy, including supports, with vanishing boundary terms",
+    "Scalar source sign is minus the integrated trace for metric (-+++)",
+    "Chiral map identifies classical waves with Toma photon kinematics and standard hbar,G,c"
+  ],
+  "topics": ["critical_layer_connection", "sharp_guide_normalization", "shared_pole_asymptotics", "kinetic_vs_static_scalar_response", "stationary_Laue_closure", "Gaussian_tail_ratio", "chiral_Planck_conversion"]
+}

@@ -15,6 +15,9 @@ def main():
   if engine=='sympy' and a.reuse_sympy:
    old=json.loads((out/'sympy_results.json').read_text())
    if old['source_sha256']!=sha(root/'calculations/verify_sympy.py') or old['config']!=json.loads(a.input.read_text()):raise RuntimeError('Cannot reuse changed SymPy source/config')
+   rows=old.get('rows',[])
+   if old.get('engine')!='SymPy' or len(rows)!=116 or len({r.get('name') for r in rows})!=116:raise RuntimeError('Cannot reuse incomplete or unexpected SymPy coverage; expected 116 unique checks')
+   if not old.get('all_algebraic_identities_hold') or not all(r.get('identity_holds') and r.get('residual')=='0' for r in rows):raise RuntimeError('Cannot reuse a SymPy result with unresolved algebraic residuals')
    runs.append({'engine':'sympy','reuse':'Completed unchanged source/config result','result_sha256':sha(out/'sympy_results.json')})
    continue
   log=scratch/(engine+'.log')

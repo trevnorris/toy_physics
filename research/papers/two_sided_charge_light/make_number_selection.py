@@ -74,8 +74,30 @@ for f in sorted((root/'evidence/software/stage1_solver/tools').glob('charge_ligh
    units={'N':'grid count','Nx':'grid count','Nw':'grid count','side':'grid count','L':'EM length','positions':'EM length','sigmas':'EM length','charges':'EM charge','body_masses':'EM mass','velocities':'EM length / substrate time','epsilon':'EM Q^2 T^2 / (M L^3)','mu':'EM M L / Q^2','c_s':'box length / substrate time','c_w':'box length / substrate time','c':'box length / substrate time','time_end':'box substrate time','dt':'box substrate time','H0':'guide length','w_max':'guide length','flux_w':'guide length','C':'4D angular modulus M / (T^2 Theta^2)','rho':'4D angular inertia density M / (L^2 Theta^2)','I_b':'4D reference inertia M / Theta^2','omega_ratio':'dimensionless','thin_fraction':'dimensionless','width_wavelengths':'dimensionless wavelength count','domain_widths':'dimensionless width count','start_widths':'dimensionless width count','end_widths':'dimensionless width count','packet_wavelengths':'dimensionless wavelength count'}.get(top,'declared native-box parameter; see frozen configuration and dimensional registry')
    out.append(dict(id='config-'+f.stem+ptr.replace('/','-'),source=str(f.relative_to(root)),selector=ptr,units=units,preparation=f.stem,statistic_window='imposed configuration value',kind='imposed',format='.17g',limitation='Not a measured prediction'))
  walk(d,'')
+# Post-baseline controls are separately inventoried, never merged into frozen evidence.
+from supplement_selections import build as supplement_numbers
+supplement,unavailable=supplement_numbers(root)
+out.extend(supplement)
+from pass5_provenance import numbers as pass5_numbers
+out.extend(pass5_numbers(root))
+from pass6_provenance import numbers as pass6_numbers
+out.extend(pass6_numbers(root))
+# Uniform scientific notation for small displayed non-configuration decimals.
+from decimal import Decimal
+_literal_cache={}
+for row in out:
+ if row['id'].startswith('config-') or row.get('transform')=='percent':continue
+ path=row['source']
+ if path not in _literal_cache:_literal_cache[path]=json.loads((root/path).read_text(),parse_float=str,parse_int=str)
+ value=_literal_cache[path]
+ for key in row['selector'].strip('/').split('/'):
+  key=key.replace('~1','/').replace('~0','~');value=value[int(key)] if isinstance(value,list) else value[key]
+ value=Decimal(str(value))
+ if row.get('transform')=='one_minus':value=1-value
+ if 0<abs(value)<Decimal('0.001') and row['format'][-1] in 'fg':row['format']='.3e'
+if len({r['id'] for r in out})!=len(out):raise ValueError('Duplicate number identifiers')
 conventions={'exact_mathematical_constants':'Integers, rational coefficients, mode multiplicities and algebraic zeros in equations are exact structural quantities; source equations and selectors are mapped in CLAIM_EVIDENCE.md.',
 'report_precision':'N1 metric controls retain only report precision. B1 restored ratios are now an author-written saved-data reduction, not independent review; E2 image mean is selected directly from the frozen summary because uniform_E is exactly zero.',
-'unit_basis':['M','L','T','Q','Theta'],'counts':'Audit inventory: dimension_check rows, 101 total, 98 compatible and 3 deliberately incompatible. EM run count: seven manifest labels beginning em_. Sharp run count: five sharp_run rows.'}
+'unit_basis':['M','L','T','Q','Theta'],'counts':'Frozen audit inventory: 101 dimension_check rows, 98 compatible and 3 intentional negative controls; seven original EM runs and five original sharp runs. Post-baseline controls are enumerated separately in OPTION_B_MANIFEST.json.', 'supplement':'Author-written post-baseline controls, not yet independently reviewed; SOURCE_MANIFEST.json and evidence bytes remain unchanged.', 'supplement_unavailable_quantities':unavailable}
 a.output.write_text(json.dumps(dict(baseline_commit='3b9e18415017f3dcdee0f21771ab17ce8290fef8',numbers=out,conventions=conventions),indent=2)+'\n')
 print('Declared selections',len(out))

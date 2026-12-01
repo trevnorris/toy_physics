@@ -11,14 +11,27 @@
       "recorded_sha256": "4d4d4d5db9b65af7855f04625f18d89bc210c25e4c72a18af1d76a6cd305a7d3"
     }
   ],
+  "tex_sources": [
+    "manuscript.tex",
+    "tables/maxwell_check.tex",
+    "tables/sharp_convergence.tex",
+    "tables/absorption.tex",
+    "tables/guide_tradeoff.tex",
+    "tables/interface_wall.tex",
+    "tables/observational_targets.tex",
+    "appendices.tex",
+    "tables/null_split.tex",
+    "tables/width_sweep.tex"
+  ],
   "inline_math_newline_violations": [],
-  "number_selections": 854,
-  "manuscript_number_macro_occurrences": 97,
+  "number_selections": 3496,
+  "manuscript_number_macro_occurrences": 427,
   "explicit_global_extrema": 12,
-  "plotted_selections": 235,
-  "vector_figures": 5,
-  "claim_groups": 18,
-  "claim_selectors": 718,
+  "pass4_optical_display_values": 366,
+  "plotted_selections": 2532,
+  "vector_figures": 7,
+  "claim_groups": 41,
+  "claim_selectors": 2002,
   "dimensional_record_counts": {
     "total": 101,
     "compatible": 98,
@@ -45,11 +58,481 @@
     "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json",
     "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json"
   ],
-  "paired_author_symbolic_identities": 90,
-  "bibliography_entries": 24,
+  "paired_author_symbolic_layers": [
+    {
+      "source": "calculations/verification_summary.json",
+      "checks": 116,
+      "scope": "author-written algebra verification; not independent scientific review"
+    },
+    {
+      "source": "calculations/option_b/pass4/analytics/verification_summary.json",
+      "checks": 40,
+      "scope": "author-written algebra verification; not independent scientific review"
+    },
+    {
+      "source": "calculations/option_b/pass5/analytics/verification_summary.json",
+      "checks": 27,
+      "scope": "author-written algebra verification; not independent scientific review"
+    },
+    {
+      "source": "calculations/option_b/pass6/analytics/verification_summary.json",
+      "checks": 31,
+      "scope": "author-written algebra verification; not independent scientific review"
+    }
+  ],
+  "paired_author_symbolic_identities": 116,
+  "pass4_paired_author_symbolic_identities": 40,
+  "pass5_paired_author_symbolic_identities": 27,
+  "pass6_paired_author_symbolic_identities": 31,
+  "supplement_manifest_schema": "paper2-option-b-manifest-v1",
+  "supplement_files": 197,
+  "supplement_review_status": "author-written post-baseline supplement controls; not yet independently reviewed",
+  "pending_author_controls": [],
+  "author_dispositions": [
+    {
+      "id": "P4-face-assignment",
+      "status": "authorized_pending_execution",
+      "required": true,
+      "author_instruction": "Add the binary phase-assignment control (recommended)",
+      "reason": "The original Cartesian interval averages are staggered by half a normal-grid spacing, so translating a sharp interface cannot make both directional fractions pure. The authorized binary assignment is a distinct constitutive/quadrature control, not mere face alignment.",
+      "scientific_scope": "Compare an explicitly binary directional phase assignment with the existing cut-cell zero-width preparation on the declared stencil and window. Preserve all measured outcomes; near-unity transmission is not an acceptance criterion.",
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed",
+      "controls": [
+        {
+          "id": "P4-face-binary-uniform",
+          "kind": "author-authorized uniform binary phase-assignment PDE control; changed coefficient quadrature",
+          "sources": [
+            "calculations/option_b/pass4/optics/binary_uniform.py",
+            "calculations/option_b/pass4/optics/binary_diagnostics.py",
+            "calculations/option_b/pass4/optics/optics_diagnostics.py",
+            "calculations/option_b/graded_width_sweep.py"
+          ],
+          "configurations": [
+            "calculations/option_b/pass4/optics/configs/binary_uniform.json"
+          ],
+          "results": [
+            "calculations/option_b/pass4/optics/results/binary_uniform.json"
+          ],
+          "inputs": [],
+          "documents": [
+            "calculations/option_b/pass4/optics/BINARY_METHODS.md"
+          ],
+          "status_test": "completed_marker"
+        },
+        {
+          "id": "P4-face-binary-modal",
+          "kind": "author-authorized binary modal/eigenproblem diagnostic; changed coefficient quadrature",
+          "sources": [
+            "calculations/option_b/pass4/optics/binary_modal.py",
+            "calculations/option_b/pass4/optics/binary_diagnostics.py",
+            "calculations/option_b/pass4/optics/modal_uniform.py",
+            "calculations/option_b/pass4/optics/optics_diagnostics.py"
+          ],
+          "configurations": [
+            "calculations/option_b/pass4/optics/configs/binary_modal.json"
+          ],
+          "results": [
+            "calculations/option_b/pass4/optics/results/binary_modal_results.json"
+          ],
+          "inputs": [
+            "calculations/option_b/pass4/optics/results/binary_uniform.json"
+          ],
+          "status_test": "pass4_completed"
+        },
+        {
+          "id": "P4-face-binary-profile-reduction",
+          "kind": "stored binary modal-profile scalar reduction; no eigensolve",
+          "sources": [
+            "calculations/option_b/pass4/optics/reduce_modal_profiles.py"
+          ],
+          "configurations": [],
+          "results": [
+            "calculations/option_b/pass4/optics/results/binary_profile_summary.json"
+          ],
+          "inputs": [
+            "calculations/option_b/pass4/optics/results/binary_modal_results.json"
+          ],
+          "status_test": "pass4_completed",
+          "stored_data_reduction": {
+            "script": "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+            "input": "calculations/option_b/pass4/optics/results/binary_modal_results.json",
+            "output": "calculations/option_b/pass4/optics/results/binary_profile_summary.json",
+            "arguments": [],
+            "deterministic_outputs": [
+              "calculations/option_b/pass4/optics/results/binary_profile_summary.json"
+            ]
+          }
+        }
+      ],
+      "execution_status": "completed",
+      "execution_completion_basis": "All explicitly declared control outputs have their required completion marker; producing/input hashes are checked separately."
+    }
+  ],
+  "supplement_controls": [
+    {
+      "id": "B1-e1_L64",
+      "numerical_status": "completed",
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B1-e2_L64",
+      "numerical_status": "completed",
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B1-e1_L96",
+      "numerical_status": "completed",
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B1-e1_L128",
+      "numerical_status": "completed",
+      "process_status": "nonzero terminal metadata exception after completed numerical output",
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B1-execution-status",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B1-reduction",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-sharp_coarse_uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-sharp_coarse_thin",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_32_uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_32_thin",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_16_uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_16_thin",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_8_uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_8_thin",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_4_uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_4_thin",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_0_uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-width_0_thin",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "B2-reduction",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "analytic-supplement",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "frozen-diagnostics",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "paired-CAS",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-attachment-A_open_transfer",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-attachment-B_closed_loop",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-attachment-C_mismatch_01",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-sharp-coarse-thick",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-sharp-refine-thick",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-modal-uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-packet-spectral-reference",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-modal-profile-reduction",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-optics-reduction",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-analytic-supplement",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-paired-CAS",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-face-binary-uniform",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-face-binary-modal",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P4-face-binary-profile-reduction",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P5-fixed-k-stiffness",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P5-fixed-k-probe",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P5-fixed-k-wide",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P5-fixed-k-thin",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P5-cusp",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P5-analytics",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P5-paired-CAS",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P6-pole",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P6-rest-offset",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P6-branch-attribution",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P6-reduction",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    },
+    {
+      "id": "P6-paired-CAS",
+      "numerical_status": "completed",
+      "process_status": null,
+      "review_status": "author-written post-baseline supplement controls; not yet independently reviewed"
+    }
+  ],
+  "stored_output_reproduction_commands": [
+    [
+      "/usr/bin/python",
+      "calculations/b1_saved_data.py",
+      "--input",
+      "calculations/b1_config.json",
+      "--output",
+      "calculations/b1_results.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/em/summarize_em.py",
+      "--input",
+      "calculations/option_b/em/summary_config.json",
+      "--output",
+      "calculations/option_b/em/summary_results.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/optics/summarize_optics.py",
+      "--input",
+      "calculations/option_b/optics/summary_config.json",
+      "--output",
+      "calculations/option_b/optics/summary_results.json",
+      "--require-complete"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/frozen_diagnostics.py",
+      "--input",
+      "calculations/option_b/frozen_diagnostics_config.json",
+      "--output",
+      "calculations/option_b/frozen_diagnostics_results.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+      "--input",
+      "calculations/option_b/pass4/optics/results/modal_uniform_results.json",
+      "--output",
+      "calculations/option_b/pass4/optics/results/modal_profile_summary.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/pass4/optics/summarize_pass4_optics.py",
+      "--input",
+      "calculations/option_b/pass4/optics/configs/summary.json",
+      "--output",
+      "calculations/option_b/pass4/optics/results/summary_results.json"
+    ],
+    [
+      "/usr/bin/python",
+      "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+      "--input",
+      "calculations/option_b/pass4/optics/results/binary_modal_results.json",
+      "--output",
+      "calculations/option_b/pass4/optics/results/binary_profile_summary.json"
+    ]
+  ],
+  "pass6_diagnostics": {
+    "rest_offset_baseline_rows": 295,
+    "maximum_baseline_discrepancy": 0,
+    "preserved_state_export_checksum_matches": true,
+    "pole_cases": 12,
+    "scope": "Raw observations only, not target-answer assertions or independent review."
+  },
+  "project_history_terms": [],
+  "bibliography_entries": 42,
+  "unreferenced_floats": [],
+  "figure_count": 7,
+  "table_count": 14,
   "typesetting_issues": [],
-  "pdf_pages": 18,
-  "pdf_sha256": "1e06d342fc2eaf4843bfc32f758c0b1f42157f6280fa33aa5421ab1e0dc0320c",
+  "pdf_pages": 30,
+  "pdf_sha256": "de88dab6c09408f2067810c67448003f3d3bd089deedb5d995b4c42c6c41bc8e",
   "files_checked_are_local": true,
+  "input_snapshots_rechecked": 389,
   "errors": []
 }

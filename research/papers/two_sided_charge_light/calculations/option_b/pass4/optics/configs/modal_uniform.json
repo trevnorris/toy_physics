@@ -1,0 +1,10 @@
+{
+  "critical_band_halfwidths": [0.00025, 0.0005, 0.001, 0.0025],
+  "cases": [
+    {"name": "width_0_cut", "prior_output": "../../../optics/results/width_0_uniform.json"},
+    {"name": "width_4", "prior_output": "../../../optics/results/width_4_uniform.json"},
+    {"name": "width_8", "prior_output": "../../../optics/results/width_8_uniform.json"},
+    {"name": "width_16", "prior_output": "../../../optics/results/width_16_uniform.json"},
+    {"name": "width_32", "prior_output": "../../../optics/results/width_32_uniform.json"}
+  ]
+}

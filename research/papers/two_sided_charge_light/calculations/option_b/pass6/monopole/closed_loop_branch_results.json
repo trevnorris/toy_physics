@@ -1,0 +1,37 @@
+{
+  "status": "completed",
+  "authorship": "Author-written Pass 6 diagnostic of a preserved Pass 4 final state; no evolution",
+  "source_sha256": "ccdd3b70796afaf8ebd3b61ffee36062dc6d7f4622db02d65bfa09ba71872ee5",
+  "input_sha256": {
+    "calculations/option_b/pass6/monopole/closed_loop_velocity.json": "6ed702945b6376b11e005525d7814aea73de21749936ca49833a7d0be7b07322"
+  },
+  "time": 45.43806803362532,
+  "full_divergence_l2": 2.367585448141224e-07,
+  "branches": {
+    "bare_null": {
+      "divergence_l2": 3.02777998175623e-20,
+      "ratio_to_full_divergence": 1.2788471833755018e-13,
+      "real_inner_product_with_full": 4.60288259479706e-28,
+      "kinetic_energy": 4.964701104290268e-39,
+      "minimum_frequency": 0.0,
+      "maximum_frequency": 2.0885011012254864e-07
+    },
+    "acoustic": {
+      "divergence_l2": 1.961457636549248e-07,
+      "ratio_to_full_divergence": 0.8284632928831251,
+      "real_inner_product_with_full": 4.391881371305419e-14,
+      "kinetic_energy": 3.557125665667873e-11,
+      "minimum_frequency": 0.13870055356002337,
+      "maximum_frequency": 3.1849008680725035
+    },
+    "gapped": {
+      "divergence_l2": 8.179328649814128e-08,
+      "ratio_to_full_divergence": 0.3454713178878366,
+      "real_inner_product_with_full": 1.2135794829446916e-14,
+      "kinetic_energy": 4.756317173414805e-13,
+      "minimum_frequency": 3.9999999999999956,
+      "maximum_frequency": 6.928203230275508
+    }
+  },
+  "limitation": "One final-time sample, not the post-drive time mean. Divergence norms are not orthogonal energy components; interference can occur. Full 32^3 Fourier diagonalization; no mode projected from an evolution."
+}

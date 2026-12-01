@@ -1,0 +1,32 @@
+{
+  "schema": "paper2-pass4-analytic-input-v1",
+  "authorship": "Author-written post-baseline analytic benchmark and frozen-data reduction; not independently reviewed",
+  "paper_root": "../../../..",
+  "decimal_digits": 60,
+  "guide_config": "calculations/option_b/optics/configs/width_8_uniform.json",
+  "uniform_results": [
+    "calculations/option_b/optics/results/width_4_uniform.json",
+    "calculations/option_b/optics/results/width_8_uniform.json",
+    "calculations/option_b/optics/results/width_16_uniform.json",
+    "calculations/option_b/optics/results/width_32_uniform.json"
+  ],
+  "turnon_config": "evidence/software/stage1_solver/tools/charge_light_stage2_em_e3_turnon_config.json",
+  "frozen_diagnostics": "calculations/option_b/frozen_diagnostics_results.json",
+  "prior_analytic_config": "calculations/option_b/analytics/analytic_config.json",
+  "gaussian_times": ["5", "10"],
+  "Toma_xi_bound": "2e-15",
+  "critical_layer": {
+    "reference": "even sharp continuum guide, unit face amplitude, nominal omega/omega0 from guide_config",
+    "profile": "F(s)=6s^5-15s^4+10s^3, s in [0,1], total width ell",
+    "causal_limit": "M=a y-i eta; eta tends to zero from above after driven response",
+    "fit": "none",
+    "branch_root_bracket": "k in [omega sqrt(rho/C),4 omega sqrt(rho/C)]",
+    "bisection_steps": 256,
+    "limitation": "Continuum limiting-absorption coefficient evaluated on an unperturbed sharp branch; not identified with finite-window conservative Cartesian detector attenuation"
+  },
+  "primary_sources": {
+    "Sakurai1991": "https://link.springer.com/article/10.1007/BF00149888",
+    "Ruderman2002": "https://eprints.whiterose.ac.uk/id/eprint/1657/1/rudermanm4.pdf",
+    "Toma2012": "https://arxiv.org/pdf/1208.5288"
+  }
+}

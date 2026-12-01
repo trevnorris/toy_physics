@@ -1,0 +1,15 @@
+{
+ "authorship":"Author-written Pass 5 analytic and saved-data reduction; not independently reviewed",
+ "paper_root":"../../../..", "decimal_digits":60,
+ "prior_config":"calculations/option_b/analytics/analytic_config.json",
+ "prior_analytics":"calculations/option_b/analytics/analytic_results.json",
+ "guide_config":"calculations/option_b/optics/configs/width_32_uniform.json",
+ "attachment":"calculations/option_b/pass4/attachment/B_closed_loop_results.json",
+ "lattice_constants":"evidence/software/stage1_solver/tools/mouth_torsion_power.py",
+ "sharp_summary":"calculations/option_b/pass4/optics/results/summary_results.json",
+ "photon_energies_eV":["2.5","1e9","1e12"],
+ "thickness_factors":["1","10","100"],
+ "amplitude_path_m":"1e26", "illustrative_internal_kinetic_fraction":"1e-6",
+ "tanh_convention":"F(s)=(1+tanh(s))/2, s=(|w|-h)/ell; ell is scale length, not compact total width",
+ "scope":"Uncalibrated conditional targets. Each thickness row separately identifies its low-frequency speed with c; this is not simultaneous fixed-SI-material speed locking. Interface limits use the same Hubble energy-decay criterion as bulk damping and the prior recorded LHAASO lower-energy benchmark."
+}

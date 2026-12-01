@@ -1,40 +1,131 @@
 {
-  "renderer_sha256": "f1e3f2e0c14c44c3474178a7f14f1b8e6d235d640747eac7a72ec173ce77b0ae",
+  "renderer_sha256": "914da9d3d12d23068ff4c9fa8046f0ede63c15fcd10ba8683baa17ac33ee1a8a",
   "inputs": {
+    "calculations/option_b/optics/summary_results.json": "a8aeeeef7e7d4bc983f168cd4003163d0e2415151c2b37e1ffb9546581202f86",
+    "calculations/option_b/em/summary_results.json": "f88fa207448e9cf727991e18823448bfd80d19238e11ca9f3631371284f261af",
+    "render_schematics.py": "933a0c5012e0eda52857304543740fbb3f115e9796645c08994d0dec0a2ea0f9",
+    "schematic_layout.json": "207b45b2120cb021bd1e930fcfb9d7a8f19874914f63db8f47ec3af797b08dcb",
     "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_discriminators.json": "dcccb6c726d848b06638ee8a85743ee005b266e0321cf6ceea40674c909a17e6",
     "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_summary_closeout.json": "371a9f5a7eb2ef293bda37747717f7205240ec961014a6bc0a6d1fcf1c8bacc3",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json": "d3a9b800dee703a7b4980711fd031c56ccd18c58ddd8ecff59fdb0974da4803e",
+    "render_option_b_figures.py": "f31e22341524514e0a6dd3dbd4ce42c66847759cb7d3050feedd38b64219f238",
+    "calculations/option_b/pass5/optics/cusp_results.json": "1783eca64c533051ade6d11b45e5a17f3a64cfe660faad57339806ccde2f6dd8",
+    "calculations/option_b/pass4/optics/results/modal_uniform_results.json": "ef24646fe664f141f4bf5b293b530a53a6380d90cbd77df066f88a28c1272098",
+    "calculations/option_b/pass4/optics/results/binary_modal_results.json": "be644fe5f09499fd0e4d217273782637f98a80b748d4d85694e0f9668703597d",
+    "calculations/option_b/pass4/optics/results/summary_results.json": "72b755956f1ba1978c4864b0ff493776c365599823fdf1c14e19fb0095c8f683",
+    "calculations/option_b/pass4/optics/results/modal_profile_summary.json": "3576e1e9a5d91a768f50ef527536ff5079b49a4334c1de62426e8164f916f04f",
+    "calculations/option_b/pass4/optics/results/binary_profile_summary.json": "5d4699951fe3cad35e9c7e8ddf00d8559b421cdfe82a686af30e28139c678794",
+    "calculations/option_b/optics/results/sharp_coarse_uniform.json": "46ca57c417f37bc2f7389b60949fa6ee914ae1e4e2051a938c86feabe09b346f",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json": "3b5b2f367dfdd173d2e4e656686113344c7f9f7cec52efc5abe1c164d4fe6d7f",
+    "calculations/option_b/optics/results/sharp_coarse_thin.json": "4a1f5c690eda4bdd600f9a03c01dffe6b0098f2e489ad3219d338366b64c5ca8",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json": "ff6ff54727d9dc381ffcfcf05277c8b9be77af9e69667f6ad8cd05cd9097a421",
+    "calculations/option_b/pass4/optics/results/sharp_coarse_thick.json": "54612c8fcbae4ed998205b0329f5c89ca6d7b05d767344eef6e8cda553bbc036",
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+    "calculations/option_b/pass4/optics/results/sharp_refine_thick.json": "c3b76140aaac6afeadebf94e9f411639904260554b73c1b93b1c0a87698b7147",
+    "calculations/option_b/pass4/optics/results/packet_spectral_reference.json": "9805727f11bff1787aadfd7ce0b74316f5b0580d725641af404d73b9302708b9",
+    "calculations/option_b/optics/results/width_0_uniform.json": "c106939ed9b7ebf90a4567db3cdf860d24d8db81b21a9496b740a2fe5852d0f6",
+    "calculations/option_b/optics/results/width_4_uniform.json": "7f632535b3fce5984b93aa3e09d47cc26f3362ffc3aac775b1bbbd60376f3d7d",
+    "calculations/option_b/optics/results/width_8_uniform.json": "993870794ef060846d4f16f12e55781526ef0c9b2d9f0f74dca52a8dbd9d7e0d",
+    "calculations/option_b/optics/results/width_16_uniform.json": "685cdaf4f70afb5fa17e02fb6d9aa50e165665c178cb11df5fe1dc0190a401bb",
+    "calculations/option_b/optics/results/width_32_uniform.json": "e959de2d9eaa253fa8db5ff6870707d7dbe3c743c56ec68cc237d32f35bb75d0",
     "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e1.json": "01adcccb3023cf14d19f42649b7a23a042325184606930bc04364a333549b220",
-    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a",
-    "calculations/b1_results.json": "12743946202e410a5210c8c35595b4440044c5c05d3b462277e17f417789cf09",
-    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_summary.json": "6b60eb0e3a83e9e3ce65cf8f23e584e8d4decc0ec045b329ebd400826f3ba539",
-    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_bulk.json": "d3a9b800dee703a7b4980711fd031c56ccd18c58ddd8ecff59fdb0974da4803e"
+    "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_em_e2.json": "dafed5dad202703e2311a17b3a3921bbeb178fa3063e05cc9286dd3e69fb9c1a"
   },
   "outputs": [
     {
-      "path": "transport.pdf",
-      "sha256": "7739536a261cb14e9b8a4a5ac0885906ad28a141fe551fdd8dd712b993ddf04f",
-      "selection_rule": "Exact named post-drive/post-hop summaries. Different preparations have independent energy budgets; heights across panels are not efficiency comparisons. No fit is recomputed."
+      "path": "model_dependencies.pdf",
+      "bytes": 23602,
+      "sha256": "cc86c5be4679fe2b28530f9c02d721a78bc7a2ba2ab0443372c76ca15c6659e7",
+      "selection_rule": "Conceptual geometry/model-dependency schematics; labels and coordinates come from schematic_layout.json, not numerical measurements."
     },
     {
-      "path": "causal_em.pdf",
-      "sha256": "17879f1c37c3450d0bd4052f5a82b62781ba897e696169c25764f5d2faf8aaf6",
-      "selection_rule": "All saved one-unit samples for acceleration; all magnetic_comparison rows for turn-on. Shading marks the declared 8\u201314 window, vertical lines the initial partner crossing time. No smoothing."
+      "path": "transport.pdf",
+      "sha256": "e52f1ffeb52e0820ef4535187defc917de8687d1f8d3a0bffacf5e43083d88b5",
+      "selection_rule": "Named post-drive/post-hop summaries. Different preparations have independent energy budgets; panel heights are not efficiency comparisons. No fit is recomputed."
     },
     {
       "path": "retardation.pdf",
-      "sha256": "093c131004dbbb4d0f7ea8e5da3362776563d4ed5219969c27cf8c6979ca33a8",
-      "selection_rule": "All original LW_window alternatives retained; measured uniform-field-restored means selected from calculations/b1_results.json accompany raw box and source-frozen-image points. E2 uniform E is zero. No new retarded solve, fit or analytic self-image correction is plotted."
-    },
-    {
-      "path": "guided_interface.pdf",
-      "sha256": "7de98052b0cfa7ea931680f1e1bb85ffb3d320c9b6bdd4c1f05b6c3590b3b38c",
-      "selection_rule": "All three sharp-delay rows; both failed thinning controls and the missing thickening arrival are retained. Uniform-guide speeds use the two prescribed resolutions. Connecting lines do not extrapolate a continuum limit."
+      "sha256": "701882231a6efed6ac2ade690e766152ecadfdf9be32d504baa4b8231d4ff83b",
+      "selection_rule": "Completed independent standard-Maxwell versus frozen-dual body/force samples at the same torus discretization. Relative maxima use whole-window reference peaks; symmetry-zero magnetic force is shown absolutely. Harmonic endpoints are measured, with a labeled inverse-volume analytic reference anchored at L64, not a fit. Separate late-window point/Gaussian comparators remain approximate and need not scale as L^-3."
     },
     {
       "path": "bulk_response.pdf",
-      "sha256": "e79c5b04bdfac6511877f5977b976b4b020f829d9d60d47e50b6f01fc9f16300",
-      "selection_rule": "All six guided frequency samples and all eighteen existing loss controls. No additional root evaluation; curves connect saved points only."
+      "sha256": "49af11da8e20b91b27a7652adcd0cfa8d91af952c100f20583394a67f868d1ea",
+      "selection_rule": "All six guided frequency samples and all eighteen loss controls. No additional root evaluation; lines join existing observations."
+    },
+    {
+      "path": "width_sweep.pdf",
+      "sha256": "450d665ec94c760ae2428216a567e0c250b03aa89fbe8216b5dc531da80da42c",
+      "selection_rule": "Five interval-averaged uniform Cartesian preparations plus the explicitly authorized binary coefficient-assignment control at one common endpoint. The binary point is not connected to the width sequence: interval-centroid phase assignment changes discrete directional phase measures and the tie convention; it is not an unchanged-law face alignment or fitted-sharp equivalence. Panel(a) detector flux is a finite-window transport statistic, not absorption. Panel(b) strict-region energy fractions; diamonds are an overlapping global transition-band diagnostic, not an additional part of the stacked energy. Pure phases are excluded; crosses mark empty sampled bands. Band halfwidth0.0025 uses each actual semidiscrete carrier f_star. Panel(c) reconstructed eigenprofile amplitude, restricted to |w|<=120; nominal slab shading is a geometric annotation. Every marker and empty-mask flag is selected from completed output; no partial-window mean-delay surrogate or imputed binary value."
+    },
+    {
+      "path": "guided_interface.pdf",
+      "sha256": "99739dce38361e2b08143b9564ce53f308d46c594588111caad72805dda630ce",
+      "selection_rule": "Three spatial speed levels and two joint-space/time sharp-taper arrival sequences from completed outputs. Open markers are three-point Richardson estimates, not continuum measurements; no order is imposed. Carrier reference and energy-weighted packet reference are distinct. The plotted packet reference uses actual midpoint temporal frequencies and complete-window adiabatic/reflection-free assumptions; alternate semidiscrete frequencies remain in the source JSON."
+    },
+    {
+      "path": "causal_em.pdf",
+      "sha256": "8f4759820a376195fce8b66b71d791920f4843381ce64fdaa314c7433e21be90",
+      "selection_rule": "All integer-time acceleration samples and all magnetic-comparison startup rows. Shading marks the declared 8\u201314 window; vertical lines mark the initial separation/c_gamma crossing time. No smoothing or new evolution."
     }
   ],
-  "data_sha256": "0abaf3eff2924ad081ee515566b97b9ea7befe47e968c5b39f065d15ba51e5e2"
+  "data_sha256": "71403c64815da18fcc4a63365134ad3b4828a36a7bf52c12ffb8d9e0a27e6d04",
+  "schematics": {
+    "kind": "conceptual vector schematics, not measured or fitted data",
+    "input_spec": "schematic_layout.json",
+    "input_sha256": "207b45b2120cb021bd1e930fcfb9d7a8f19874914f63db8f47ec3af797b08dcb",
+    "renderer": "render_schematics.py",
+    "renderer_sha256": "933a0c5012e0eda52857304543740fbb3f115e9796645c08994d0dec0a2ea0f9",
+    "outputs": [
+      {
+        "path": "model_dependencies.pdf",
+        "bytes": 23602,
+        "sha256": "cc86c5be4679fe2b28530f9c02d721a78bc7a2ba2ab0443372c76ca15c6659e7"
+      }
+    ]
+  },
+  "option_b_figures": {
+    "renderer_sha256": "f31e22341524514e0a6dd3dbd4ce42c66847759cb7d3050feedd38b64219f238",
+    "inputs": {
+      "render_option_b_figures.py": "f31e22341524514e0a6dd3dbd4ce42c66847759cb7d3050feedd38b64219f238",
+      "calculations/option_b/pass5/optics/cusp_results.json": "1783eca64c533051ade6d11b45e5a17f3a64cfe660faad57339806ccde2f6dd8",
+      "calculations/option_b/pass4/optics/results/modal_uniform_results.json": "ef24646fe664f141f4bf5b293b530a53a6380d90cbd77df066f88a28c1272098",
+      "calculations/option_b/pass4/optics/results/binary_modal_results.json": "be644fe5f09499fd0e4d217273782637f98a80b748d4d85694e0f9668703597d",
+      "calculations/option_b/pass4/optics/results/summary_results.json": "72b755956f1ba1978c4864b0ff493776c365599823fdf1c14e19fb0095c8f683",
+      "calculations/option_b/pass4/optics/results/modal_profile_summary.json": "3576e1e9a5d91a768f50ef527536ff5079b49a4334c1de62426e8164f916f04f",
+      "calculations/option_b/pass4/optics/results/binary_profile_summary.json": "5d4699951fe3cad35e9c7e8ddf00d8559b421cdfe82a686af30e28139c678794",
+      "calculations/option_b/optics/summary_results.json": "a8aeeeef7e7d4bc983f168cd4003163d0e2415151c2b37e1ffb9546581202f86",
+      "calculations/option_b/optics/results/sharp_coarse_uniform.json": "46ca57c417f37bc2f7389b60949fa6ee914ae1e4e2051a938c86feabe09b346f",
+      "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json": "d08ed94e1f73e35cc33390ea100a5b4b0a6fea1511152237fa80a552b5c136e4",
+      "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json": "3b5b2f367dfdd173d2e4e656686113344c7f9f7cec52efc5abe1c164d4fe6d7f",
+      "calculations/option_b/optics/results/sharp_coarse_thin.json": "4a1f5c690eda4bdd600f9a03c01dffe6b0098f2e489ad3219d338366b64c5ca8",
+      "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin.json": "6af4abb2ce36ff55d1417bce86e48dbfb61afa832c133bcd80fa5024455969ad",
+      "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thin_refine.json": "ff6ff54727d9dc381ffcfcf05277c8b9be77af9e69667f6ad8cd05cd9097a421",
+      "calculations/option_b/pass4/optics/results/sharp_coarse_thick.json": "54612c8fcbae4ed998205b0329f5c89ca6d7b05d767344eef6e8cda553bbc036",
+      "evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_thick.json": "50b1323af48b7ca0ceebc4bf4350d09b45b7d2c5c3b516a920dc73320daa0d26",
+      "calculations/option_b/pass4/optics/results/sharp_refine_thick.json": "c3b76140aaac6afeadebf94e9f411639904260554b73c1b93b1c0a87698b7147",
+      "calculations/option_b/pass4/optics/results/packet_spectral_reference.json": "9805727f11bff1787aadfd7ce0b74316f5b0580d725641af404d73b9302708b9",
+      "calculations/option_b/optics/results/width_0_uniform.json": "c106939ed9b7ebf90a4567db3cdf860d24d8db81b21a9496b740a2fe5852d0f6",
+      "calculations/option_b/optics/results/width_4_uniform.json": "7f632535b3fce5984b93aa3e09d47cc26f3362ffc3aac775b1bbbd60376f3d7d",
+      "calculations/option_b/optics/results/width_8_uniform.json": "993870794ef060846d4f16f12e55781526ef0c9b2d9f0f74dca52a8dbd9d7e0d",
+      "calculations/option_b/optics/results/width_16_uniform.json": "685cdaf4f70afb5fa17e02fb6d9aa50e165665c178cb11df5fe1dc0190a401bb",
+      "calculations/option_b/optics/results/width_32_uniform.json": "e959de2d9eaa253fa8db5ff6870707d7dbe3c743c56ec68cc237d32f35bb75d0"
+    },
+    "outputs": [
+      {
+        "path": "width_sweep.pdf",
+        "sha256": "450d665ec94c760ae2428216a567e0c250b03aa89fbe8216b5dc531da80da42c",
+        "selection_rule": "Five interval-averaged uniform Cartesian preparations plus the explicitly authorized binary coefficient-assignment control at one common endpoint. The binary point is not connected to the width sequence: interval-centroid phase assignment changes discrete directional phase measures and the tie convention; it is not an unchanged-law face alignment or fitted-sharp equivalence. Panel(a) detector flux is a finite-window transport statistic, not absorption. Panel(b) strict-region energy fractions; diamonds are an overlapping global transition-band diagnostic, not an additional part of the stacked energy. Pure phases are excluded; crosses mark empty sampled bands. Band halfwidth0.0025 uses each actual semidiscrete carrier f_star. Panel(c) reconstructed eigenprofile amplitude, restricted to |w|<=120; nominal slab shading is a geometric annotation. Every marker and empty-mask flag is selected from completed output; no partial-window mean-delay surrogate or imputed binary value."
+      },
+      {
+        "path": "guided_interface.pdf",
+        "sha256": "99739dce38361e2b08143b9564ce53f308d46c594588111caad72805dda630ce",
+        "selection_rule": "Three spatial speed levels and two joint-space/time sharp-taper arrival sequences from completed outputs. Open markers are three-point Richardson estimates, not continuum measurements; no order is imposed. Carrier reference and energy-weighted packet reference are distinct. The plotted packet reference uses actual midpoint temporal frequencies and complete-window adiabatic/reflection-free assumptions; alternate semidiscrete frequencies remain in the source JSON."
+      }
+    ],
+    "data_file": "OPTION_B_FIGURE_DATA.json",
+    "data_sha256": "3dd0a57e330a20028b594274859e50863f61645781e0e1975c6f79314ef834ea"
+  }
 }

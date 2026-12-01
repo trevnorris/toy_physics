@@ -1,0 +1,240 @@
+{
+  "authorship": "Author-written Pass 5 paired algebra verification; not independent scientific review",
+  "scope": [
+    "Sharp-guide low-frequency critical-layer coefficient",
+    "Linear, quintic and tanh tail scalings with width conventions",
+    "Quadratic sharp-guide dispersion for unequal brane/bulk densities",
+    "Coupled geometric/damping/Shapiro limits",
+    "Conservative midpoint and modal survival identities",
+    "Point-particle trace and stationary complete-stress cancellation"
+  ],
+  "input_sha256": "5e63a73193c1b3acfbd06775b934a043961f65647955720a74b58fde326bf06e",
+  "sources": {
+    "verify_sympy.py": "58517331250bed7542b86065115f5f0503b4e6956de09e7637de0b6191257af2",
+    "verify_wolfram.wl": "f380aa2d0c2ee1b89d613ec5e1d924da17488f54e418ac51325c5d3044984f17",
+    "run_verification.py": "2e31db831e28847bcc7f39b4b8494b2aceba55a0f4f1f0f71f7e214f45c43aa8"
+  },
+  "runs": [
+    {
+      "engine": "sympy",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass5/analytics/verify_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass5/analytics/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass5/analytics/sympy_results.json"
+      ],
+      "exit_code": 0,
+      "log_sha256": "60408eb4d8fd24e55bd790643b8c95c42a0f61c72238b9c66253adafb33457f3"
+    },
+    {
+      "engine": "wolfram",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass5/analytics/verify_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass5/analytics/verification_config.json",
+        "--output",
+        "/var/projects/toy_physics/research/papers/two_sided_charge_light/calculations/option_b/pass5/analytics/wolfram_results.json"
+      ],
+      "exit_code": 0,
+      "log_sha256": "196352782a103ae2ebdf5c068ae23a4e81f132db5fda01153026ae886165df57"
+    }
+  ],
+  "checks": [
+    {
+      "name": "complete_stationary_trace_source",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "dispersion_K2_leading",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "dispersion_K2_quadratic",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "energy_amplitude_path_width_ratio",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "geometric_scale_conversion",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "group_dispersion_closed_form",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "group_dispersion_large_H_floor",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "group_velocity_expansion",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "linear_alpha_frequency_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "linear_continuum_frequency_spacing",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "midpoint_oscillator_energy",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "point_particle_trace_factor",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "q2_bare_speed_split",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_alpha_frequency_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_critical_slope_coefficient",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "quintic_tail_leading",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sensitivity_from_loaded_speed",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sensitivity_large_H",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "shapiro_coefficient",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "sharp_low_frequency_alpha",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "survival_energy_inner_product",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "tanh_alpha_frequency_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "tanh_critical_slope_leading",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "tanh_loss_per_wavelength_power",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "tanh_profile_slope",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "temporal_spatial_amplitude_conversion",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    },
+    {
+      "name": "uncancelled_kinetic_fraction_response",
+      "present_in_both": true,
+      "sympy_residual": "0",
+      "wolfram_residual": "0",
+      "both_symbolic_identities_hold": true
+    }
+  ],
+  "unresolved": [],
+  "statement": "Zero algebraic residual does not establish the stipulated physical law, boundary prescription, or observational identification."
+}

@@ -1,0 +1,230 @@
+{
+  "engine": "SymPy",
+  "version": "1.14.0",
+  "authorship": "Author-written Pass 6 paired symbolic verification; not independent scientific review",
+  "config": {
+    "authorship": "Author-written Pass 6 paired symbolic verification; not independent scientific review",
+    "coverage": "Positive-energy pole law, passive residue and absorption, low-frequency ratio and symmetric profile scalings, calibration scaling and linear extrapolation. Earlier CAS layers preserved without replay."
+  },
+  "source_sha256": "a5ebc446efb9d9d3149d0f69eb2148dbf3babe4ea7f083a493509bb769d9c6dd",
+  "rows": [
+    {
+      "name": "pole_reference_elimination",
+      "computed": "C*sqrt(f)*g/(C*f - I*om**2)",
+      "comparison": "C*sqrt(f)*g/(C*f - I*om**2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pole_effective_modulus",
+      "computed": "C*r**2/(-f + r**2)",
+      "comparison": "C*r**2/(-f + r**2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pure_brane_modulus",
+      "computed": "C",
+      "comparison": "C",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pure_bulk_modulus",
+      "computed": "C*r**2/(r**2 - 1)",
+      "comparison": "-C*r**2/(1 - r**2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pole_residue_in_fraction",
+      "computed": "-C*r**2",
+      "comparison": "-C*r**2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "potential_matrix_determinant",
+      "computed": "0",
+      "comparison": "0",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "potential_matrix_positive_trace",
+      "computed": "C*(f + 1)",
+      "comparison": "C*(f + 1)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "inverse_inertia_identification",
+      "computed": "C*r**2/(-f + r**2)",
+      "comparison": "C*r**2/(-f + r**2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "constant_inertia_coordinate_map",
+      "computed": "I*t**2",
+      "comparison": "I*t**2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "passive_pole_imaginary_kernel",
+      "computed": "-e/(e**2 + z**2)",
+      "comparison": "-e/(e**2 + z**2)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "lorentzian_delta_weight",
+      "computed": "pi",
+      "comparison": "pi",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pole_amplitude_rate_from_energy_loss",
+      "computed": "pi*C*U**2*k**2*om*r**2/(2*P*fpp)",
+      "comparison": "pi*C*U**2*k**2*om*r**2/(2*P*fpp)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pole_temporal_spatial_conversion",
+      "computed": "pi*C*U**2*k**2*om*r**2/(2*E*fpp)",
+      "comparison": "pi*C*U**2*k**2*om*r**2/(2*E*fpp)",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "finite_frequency_pole_zero_ratio",
+      "computed": "-C**2*U**2*fpz*k**2*r**2/(J**2*fpp*(r**2 - 1))",
+      "comparison": "C**2*U**2*fpz*k**2*r**2/(J**2*fpp*(1 - r**2))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "low_frequency_ratio_theorem",
+      "computed": "fpz*(h*rs + lb*rb)/(fpp*h*rb)",
+      "comparison": "fpz*(rs/rb + lb/h)/fpp",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "equal_density_ratio",
+      "computed": "(h + lb)/h",
+      "comparison": "1 + lb/h",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "quintic_mirror_profile",
+      "computed": "(x - 1)**3*(-15*x - 6*(x - 1)**2 + 5)",
+      "comparison": "-6*x**5 + 15*x**4 - 10*x**3 + 1",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "quintic_mirror_slope",
+      "computed": "30*x**2*(x**2 - 2*x + 1)",
+      "comparison": "30*x**4 - 60*x**3 + 30*x**2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "tanh_mirror_profile",
+      "computed": "1/2 - tanh(x)/2",
+      "comparison": "1/2 - tanh(x)/2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "tanh_mirror_slope",
+      "computed": "1/(2*cosh(x)**2)",
+      "comparison": "1/2 - tanh(x)**2/2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "linear_mirror_slope",
+      "computed": "1",
+      "comparison": "1",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "linear_pole_frequency_power",
+      "computed": "3",
+      "comparison": "3",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "quintic_pole_frequency_power",
+      "computed": "5/3",
+      "comparison": "5/3",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "tanh_pole_frequency_power",
+      "computed": "1",
+      "comparison": "1",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "linear_calibration_width_ratio",
+      "computed": "L0*scale**2/H0",
+      "comparison": "L0*scale**2/H0",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "fractional_width_calibration",
+      "computed": "0",
+      "comparison": "0",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "planck_width_calibration",
+      "computed": "Lp",
+      "comparison": "Lp",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "thickness_at_planck_width",
+      "computed": "H0*L0/Lp",
+      "comparison": "H0*L0/Lp",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "pole_width_bound_tightening",
+      "computed": "h*rb/(p*(h*rs + lb*rb))",
+      "comparison": "1/(p*(rs/rb + lb/h))",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "three_width_linear_intercept",
+      "computed": "y2 + y4/2 - y8/2",
+      "comparison": "y2 + y4/2 - y8/2",
+      "residual": "0",
+      "identity_holds": true
+    },
+    {
+      "name": "three_width_linear_slope",
+      "computed": "-y2/7 - y4/28 + 5*y8/28",
+      "comparison": "-y2/7 - y4/28 + 5*y8/28",
+      "residual": "0",
+      "identity_holds": true
+    }
+  ],
+  "all_algebraic_identities_hold": true
+}

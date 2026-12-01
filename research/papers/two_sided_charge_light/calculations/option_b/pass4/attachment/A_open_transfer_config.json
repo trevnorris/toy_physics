@@ -1,0 +1,19 @@
+{
+  "base_commit": "356445e1",
+  "side": 32,
+  "dt": 0.04,
+  "omega_drive": 0.2765604075652983,
+  "amplitude": 0.001,
+  "energy_work_stop_absolute": 1e-10,
+  "protocols": [{"name": "A_open_transfer", "kind": "open"}],
+  "instrumentation": {
+    "requested_protocol": "A_open_transfer",
+    "baseline_protocol": "A_open_transfer",
+    "baseline_config": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice_config.json",
+    "baseline_source": "evidence/software/stage1_solver/tools/charge_light_stage1_lattice.py",
+    "baseline_result": "evidence/research/pde_ledger_v3/_measurements/charge_light_stage1_checks.json",
+    "baseline_rows_key": "recovered_A_raw_rows",
+    "recovered_A": true,
+    "projector_source": "evidence/software/stage1_solver/tools/charge_light_stage2_monopole.py"
+  }
+}

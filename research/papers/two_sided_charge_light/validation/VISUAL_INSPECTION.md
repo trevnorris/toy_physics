@@ -1,13 +1,19 @@
-# Pass 2b visual PDF inspection
+# Pass 6 visual inspection
 
-Inspected manuscript: `manuscript.pdf`, **18 pages**, SHA-256 `1e06d342fc2eaf4843bfc32f758c0b1f42157f6280fa33aa5421ab1e0dc0320c`.
+Inspected all 30 pages of the final manuscript.pdf, SHA-256
+`de88dab6c09408f2067810c67448003f3d3bd089deedb5d995b4c42c6c41bc8e`.
+Rendering ran under guarded containment. Full-page images and paired contact sheets are in `_scratch/pass6/preview-final/`, outside the release payload.
 
-The final PDF and saved pre-polish PDF were rendered with Poppler at 110 dpi. Changed raster pages are **10, 11, 13, 14, 15, 16, 17 and 18**; each was visually inspected. Pages 1–9 and 12 are pixel-identical to the previously inspected Pass 2 manuscript (page 12 was also inspected again). The former page 19 is gone. Runtime images, before/after comparison and the inline-math regression are paper-local under `_scratch/pass2b/`, excluded from the release archive.
+- Pages 1–4: title and intentional blank author block, revised four-result abstract, scope box, notation and two-face normalization. The dependency diagram is Figure 1; there is no geometry sketch. Endpoint equations and history integral are legible.
+- Pages 5–8: sheet relabeling, null-space lemma, measured longitudinal obstruction and acoustic/optical qualification; transport figure, same-torus numerical comparison, causal startup and bulk constitutive equations. Figure labels and small exponents remain readable.
+- Pages 9–12: damping/dispersion, three-mesh table with signed thinning estimates, convergence plots, zero-modulus crossing and uniform-width figure with cusp marker. All floats appear after their scientific introduction.
+- Pages 13–16: expanded zero/pole attenuation table, positive-energy pole action, low-frequency ratio, hemispherical accounting, unit registry and virial equations. Table 4 retains all four resolutions and both extrapolated rows without crowding.
+- Pages 17–20: kinetic/static-binding distinction, complete stationary stress trace, homogeneous bulk census, obligations, coupled geometry, interface-width wall and calibration limits. Tables and equations fit within the text block.
+- Page 21: conditional observational targets, compact conclusion and data/code availability. Main text ends here.
+- Pages 22–24: normalized raw/null lattice divergence and approved branch attribution, rest-offset benchmark, null-split/run tables and electromagnetic verification figures. No claim that all raw divergence is optical remains.
+- Pages 25–28: comparator limitations, optical budgets, Cartesian coefficient ablations, modal/cusp limits and full conservative fixed-k/pole diagnostics. Detailed window and midpoint qualifications are readable.
+- Pages 29–30: all 42 references, including unpublished Paper 1 as [30]. Bibliography begins on its own page and ends without a trailing orphan page.
 
-- **Page 10 / Sec. 5.2:** Table 2 follows the subsection heading and its preparation paragraph; the caption, matched signed delays, table rules and Fig. 4 remain legible. The table no longer floats above the subsection heading.
-- **Page 11 / Sec. 5.3:** the inequality renders as `r ≠ 1`, with a genuine not-equal symbol. The zero-modulus formula, directional crossing discussion and metric-energy qualification are intact, with no broken equation or overflow.
-- **Pages 13–14 / Sec. 6.3:** the prose explicitly cites Table 3. The table is before the Sec. 7 heading; Eqs. (22) and (23) follow together below it. The conversion cells and single-/two-face normalization remain readable.
-- **Pages 15–16:** shifted mode/obligation tables, gravitational gates, interpretation and data/code availability remain readable; equations and table numbering are intact.
-- **Pages 17–18:** appendices and optical diagnostics are intact. All 24 bibliography entries fit by page 18; references [22]–[24] are present at the end. Bibliography text remains 10 point, with 11-point leading and compact entry spacing. There is no trailing orphan page, clipped text, collision or overflow.
+All seven vector figures, fourteen tables, captions, equations, headers, page numbers and bibliography were checked. No clipped equation, missing glyph, overlapping annotation, unresolved reference or margin overflow was observed. Ordinary paragraph continuation across pages remains. The last layout adjustment moved the opening bibliography entry off the appendix page while retaining 30 pages total.
 
-The final TeX log has no overfull boxes, unresolved references/citations or missing-character diagnostics. Five vector figures, six tables and 24 references remain. The validator finds zero newline-containing inline-math spans; its helper rejects the actual saved pre-polish typo and accepts displayed-math and escaped-dollar controls. This is author visual/mechanical QA, not a newly commissioned independent scientific review.
+This is author visual QA, not independent scientific review. Earlier revision audits identify their own artifact hashes and inspection scopes.

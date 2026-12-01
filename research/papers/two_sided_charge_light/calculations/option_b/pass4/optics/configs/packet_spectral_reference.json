@@ -1,0 +1,9 @@
+{
+  "group_relative_step": 0.0001,
+  "tapers": {"thin": 0.05, "thick": -0.05},
+  "cases": [
+    {"name": "coarse", "uniform_output": "../../../optics/results/sharp_coarse_uniform.json"},
+    {"name": "primary", "uniform_output": "../../../../../evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform.json"},
+    {"name": "refined", "uniform_output": "../../../../../evidence/research/pde_ledger_v3/_measurements/charge_light_stage2_sharp_uniform_refine.json"}
+  ]
+}

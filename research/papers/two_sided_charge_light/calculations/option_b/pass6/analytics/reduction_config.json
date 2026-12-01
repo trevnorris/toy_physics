@@ -1,0 +1,25 @@
+{
+  "authorship": "Author-written post-baseline Pass 6 saved-data and analytic reduction; not independently reviewed",
+  "paper_root": "../../../..",
+  "prior_analytics": "calculations/option_b/pass5/analytics/analytic_results.json",
+  "prior_constants": "calculations/option_b/analytics/analytic_config.json",
+  "width_fraction": "0.1",
+  "widths": [
+    8,
+    4,
+    2
+  ],
+  "resolutions": [
+    100,
+    200,
+    400,
+    800
+  ],
+  "zero_results": [
+    "calculations/option_b/pass5/optics/resolvent_wide_results.json",
+    "calculations/option_b/pass5/optics/resolvent_thin_results.json",
+    "calculations/option_b/pass5/optics/resolvent_probe_results.json"
+  ],
+  "pole_results": "calculations/option_b/pass6/optics/pole_results.json",
+  "scope": "Three-width linear fits are leading-order diagnostics, not rigorous error bars. Calibration conversions fix physical c and dimensionless geometry and extrapolate a classical constitutive law far outside an established microscopic calibration. CODATA central values only."
+}

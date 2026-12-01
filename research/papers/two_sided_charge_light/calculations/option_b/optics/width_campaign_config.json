@@ -1,0 +1,46 @@
+{
+  "concurrency": 2,
+  "memory_gib": 3,
+  "cases": [
+    {
+      "name": "width_16_uniform",
+      "input": "calculations/option_b/optics/configs/width_16_uniform.json",
+      "output": "calculations/option_b/optics/results/width_16_uniform.json"
+    },
+    {
+      "name": "width_16_thin",
+      "input": "calculations/option_b/optics/configs/width_16_thin.json",
+      "output": "calculations/option_b/optics/results/width_16_thin.json"
+    },
+    {
+      "name": "width_8_uniform",
+      "input": "calculations/option_b/optics/configs/width_8_uniform.json",
+      "output": "calculations/option_b/optics/results/width_8_uniform.json"
+    },
+    {
+      "name": "width_8_thin",
+      "input": "calculations/option_b/optics/configs/width_8_thin.json",
+      "output": "calculations/option_b/optics/results/width_8_thin.json"
+    },
+    {
+      "name": "width_4_uniform",
+      "input": "calculations/option_b/optics/configs/width_4_uniform.json",
+      "output": "calculations/option_b/optics/results/width_4_uniform.json"
+    },
+    {
+      "name": "width_4_thin",
+      "input": "calculations/option_b/optics/configs/width_4_thin.json",
+      "output": "calculations/option_b/optics/results/width_4_thin.json"
+    },
+    {
+      "name": "width_0_uniform",
+      "input": "calculations/option_b/optics/configs/width_0_uniform.json",
+      "output": "calculations/option_b/optics/results/width_0_uniform.json"
+    },
+    {
+      "name": "width_0_thin",
+      "input": "calculations/option_b/optics/configs/width_0_thin.json",
+      "output": "calculations/option_b/optics/results/width_0_thin.json"
+    }
+  ]
+}

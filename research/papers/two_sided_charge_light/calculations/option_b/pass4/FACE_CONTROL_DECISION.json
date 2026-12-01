@@ -1,0 +1,55 @@
+{
+  "id": "P4-face-assignment",
+  "status": "authorized_pending_execution",
+  "required": true,
+  "author_instruction": "Add the binary phase-assignment control (recommended)",
+  "reason": "The original Cartesian interval averages are staggered by half a normal-grid spacing, so translating a sharp interface cannot make both directional fractions pure. The authorized binary assignment is a distinct constitutive/quadrature control, not mere face alignment.",
+  "scientific_scope": "Compare an explicitly binary directional phase assignment with the existing cut-cell zero-width preparation on the declared stencil and window. Preserve all measured outcomes; near-unity transmission is not an acceptance criterion.",
+  "review_status": "author-written post-baseline supplement controls; not yet independently reviewed",
+  "controls": [
+    {
+      "id": "P4-face-binary-uniform",
+      "kind": "author-authorized uniform binary phase-assignment PDE control; changed coefficient quadrature",
+      "sources": [
+        "calculations/option_b/pass4/optics/binary_uniform.py",
+        "calculations/option_b/pass4/optics/binary_diagnostics.py",
+        "calculations/option_b/pass4/optics/optics_diagnostics.py",
+        "calculations/option_b/graded_width_sweep.py"
+      ],
+      "configurations": ["calculations/option_b/pass4/optics/configs/binary_uniform.json"],
+      "results": ["calculations/option_b/pass4/optics/results/binary_uniform.json"],
+      "inputs": [],
+      "documents": ["calculations/option_b/pass4/optics/BINARY_METHODS.md"],
+      "status_test": "completed_marker"
+    },
+    {
+      "id": "P4-face-binary-modal",
+      "kind": "author-authorized binary modal/eigenproblem diagnostic; changed coefficient quadrature",
+      "sources": [
+        "calculations/option_b/pass4/optics/binary_modal.py",
+        "calculations/option_b/pass4/optics/binary_diagnostics.py",
+        "calculations/option_b/pass4/optics/modal_uniform.py",
+        "calculations/option_b/pass4/optics/optics_diagnostics.py"
+      ],
+      "configurations": ["calculations/option_b/pass4/optics/configs/binary_modal.json"],
+      "results": ["calculations/option_b/pass4/optics/results/binary_modal_results.json"],
+      "inputs": ["calculations/option_b/pass4/optics/results/binary_uniform.json"],
+      "status_test": "pass4_completed"
+    },
+    {
+      "id": "P4-face-binary-profile-reduction",
+      "kind": "stored binary modal-profile scalar reduction; no eigensolve",
+      "sources": ["calculations/option_b/pass4/optics/reduce_modal_profiles.py"],
+      "configurations": [],
+      "results": ["calculations/option_b/pass4/optics/results/binary_profile_summary.json"],
+      "inputs": ["calculations/option_b/pass4/optics/results/binary_modal_results.json"],
+      "status_test": "pass4_completed",
+      "stored_data_reduction": {
+        "script": "calculations/option_b/pass4/optics/reduce_modal_profiles.py",
+        "input": "calculations/option_b/pass4/optics/results/binary_modal_results.json",
+        "output": "calculations/option_b/pass4/optics/results/binary_profile_summary.json",
+        "arguments": []
+      }
+    }
+  ]
+}

@@ -41,3 +41,100 @@ The novelty position is an inference from this comparison: the contribution lies
 ## Pass 2b literature hygiene
 
 The local `wiechert1901.pdf` scan and its extracted `wiechert1901.txt` were deleted at the author's request. The verified citation, DOI 10.1002/andp.19013090403, source link, inspected passages and historical retrieval hash remain documented here and in `literature/SOURCE_MANIFEST.json`. No third-party scan is needed to reproduce this package.
+
+## Major-revision additions: primary texts and observational conventions
+
+Checked 30 November 2026. These entries distinguish a paper's measured result from an illustrative conversion using this model. The new author-written algebra and Option B controls have not yet had independent review. Original scans remain outside the durable release tree.
+
+| Key | Primary source actually inspected | Scope and access limits |
+|---|---|---|
+| Dirac1948 | [APS record and abstract](https://journals.aps.org/pr/abstract/10.1103/PhysRev.74.817), published 1 October 1948; [original scan](https://www.rusmagnet.ru/BOOKS/EM/EM_THEORY_1948.pdf) located | *Physical Review* **74**, 817–830. Historical magnetic-pole/string construction; the scanned PDF had no browser-extractable text and the APS PDF was access-blocked. We do not attribute this paper's endpoint condition or kinetic term to Dirac. Here a relabeling that changes B and current is physically distinguishable; an unobservable-string realization must remove this dependence while retaining physical magnetic energy. Classical Maxwell duality alone does not supply Dirac quantization. |
+| Mindlin1964 | [Springer primary record](https://link.springer.com/article/10.1007/BF00248490); [original first-page/contents text](https://mech.fsv.cvut.cz/wiki/images/6/61/Mindlin1964.pdf) | *Arch. Ration. Mech. Anal.* **16**, 51–78, January 1964; received 6 November 1963. Internal microstructure, microinertia, and acoustic/optical branches are antecedents. Full PDF retrieval timed out; no detailed equation in this manuscript is attributed to an unread section. |
+| Eringen1999 | [Publisher description and chapter list](https://link.springer.com/book/10.1007/978-1-4612-0555-5) | *Microcontinuum Field Theories: I. Foundations and Solids*, Springer New York, copyright 1999; hardcover ISBN 978-0-387-98620-3. The electronic release date is 2012. General context for internal coordinates; no claim that this book derives the particular reversible law. |
+| Liu2000 | [Author-hosted original paper](https://sheng.people.ust.hk/wp-content/uploads/2017/08/Locally-Resonant-Sonic-Materials.pdf), opening and constituent description | *Science* **289**, 1734–1736 (2000). Local resonances can yield dynamic effective constants of either sign; soft-coated inclusions supply the mechanism. This antecedent does not make a negative dynamic modulus a negative static energy. |
+| Fang2006 | [Author-hosted original paper](https://xlab.hku.hk/pdf/10.1038_nmat1644.pdf), abstract and Helmholtz-resonator construction | *Nature Materials* **5**, 452–456 (2006). Negative dynamic compressive modulus from resonators, distinct from this angular-reference guide and from negative static stiffness. |
+| Ginzburg1970 | [Second-edition catalog and contents preview](https://books.google.com/books?id=vF55AAAAIAAJ) | Pergamon, Oxford, 1970; ISBN 978-0-08-015569-2. Full critical-layer chapters were not accessible. Plasma propagation is an analogy only: the simple-normal-zero logarithmic solution and its exceptions are derived explicitly in this paper and checked by both CAS engines, rather than assigned an unverified page citation. |
+| Laue1911 | [Wiley primary bibliographic record and references](https://onlinelibrary.wiley.com/doi/10.1002/andp.19113400808) | M. Laue, *Annalen der Physik* **340** (fourth series **35**), 524–542 (1911). The full text was not available through the publisher endpoint. The manuscript's radial scaling identity is separately verified from its imposed stress weights; the citation supplies the historical stress/energy context, not a claim that an arbitrary nonrelativistic sector automatically obeys Laue's theorem. |
+| Deruelle2011 | [Author's full paper](https://arxiv.org/pdf/1104.4608), abstract and §§I–III | *Gen. Relativ. Gravit.* **43**, 3337–3354. Crucial counterexample: Nordström scalar gravity can satisfy the strong equivalence principle, including binding energy, despite observational failure. Therefore this work does **not** support a universal claim that scalar theories fail electromagnetic binding universality. The drainage completion tested here is a particular completion. |
+| WeinbergWitten1980 | [Original paper hosted by University of Crete](https://hep.physics.uoc.gr/Erasmus-IP-2013/files/lectures/chiral-symmetry/Weinberg-Witten.pdf), theorems and qualifications | *Phys. Lett. B* **96**, 59–62, 20 October 1980. The spin-two obstruction assumes a Lorentz-covariant conserved stress tensor whose integral is four-momentum. General relativity avoids that premise for gravitational energy. The theorem is a conditional guide, not a blanket prohibition for a classical substrate that has not met its assumptions. |
+| Barcelo2011 | [Published full review](https://link.springer.com/article/10.12942/lrr-2011-3), introduction and kinematics/dynamics discussion | Barceló, Liberati, Visser, *Living Rev. Relativ.* **14**, 3, 11 May 2011. An effective wave metric is distinct from supplying Einstein dynamics. The 2011 article is the cited version; later arXiv revisions are not substituted. |
+| Touboul2022 | [Author-submitted full paper](https://arxiv.org/html/2209.15487v1), abstract and final result | *PRL* **129**, 121102 (2022). η(Ti,Pt) = (−1.5 ± 2.3_stat ± 1.5_syst)×10⁻¹⁵, with the statistical uncertainty quoted at one sigma. Quadrature of the two errors gives a sensitivity scale about 2.75×10⁻¹⁵, not a new confidence bound. The illustrative Δf_EM=0.002 is a separate nuclear-composition estimate supplied for the conditional target; it is not measured by MICROSCOPE. |
+| Abbott2017 | [Collaboration paper](https://arxiv.org/pdf/1710.05834), §4.1 | *ApJL* **848**, L13. −3×10⁻¹⁵ ≤ (v_gw−c)/c ≤ 7×10⁻¹⁶ uses the observed 1.74 s arrival delay and, for the lower bound, an assumed intrinsic electromagnetic delay no greater than 10 s. Source-emission assumptions remain attached to the speed-locking target. |
+| Bertotti2003 | [Author-institution primary record/abstract](https://iris.uniroma1.it/handle/11573/17862); [Nature DOI](https://doi.org/10.1038/nature01997) | *Nature* **425**, 374–376. γ_PPN−1=(2.1±2.3)×10⁻⁵; delay/deflection is proportional to 1+γ_PPN. The publisher's full text was inaccessible. Converting this into a thickness change assumes the entire relevant optical index perturbation is supplied by the guide. It does not establish clock redshift. |
+| LHAASO2024 | [2024 author-submitted version 2](https://arxiv.org/html/2402.06009v2), group-velocity convention, Table I and final limits | *PRL* **133**, 071501. At 95% confidence, E_QG,2>6.9×10¹¹ GeV for subluminal quadratic dispersion (7.0×10¹¹ GeV for superluminal); the abstract's 6×10⁻⁸ E_Pl is rounded. We use the subluminal result and its coefficient 3/2, giving ℏω₀≥sqrt(2a_g/3)E_QG,2. Version 3 was revised in 2026; the table here uses the published 2024 version. Emission/light-curve assumptions and the identification E=ℏω remain explicit. |
+| Toma2012 | [Author-submitted primary paper](https://arxiv.org/pdf/1208.5288), pp.2–3, Eq.(3); [APS record](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.109.241104) | *PRL* **109**, 241104, published 13 December 2012. A k³ helicity splitting is constrained by polarization survival; |ξ|<2×10⁻¹⁵ uses the paper's dimension-five convention, luminosity-based distance estimate and source-polarization assumptions. This is an example of the constraint on any calibrated optical-activity coefficient, not a direct numerical bound on the uncalibrated brane coefficient or a claim to be the latest limit. |
+| CODATA2022 | [NIST 2022 adjustment table](https://physics.nist.gov/cuu/Constants/Table/allascii.txt) | Source of e, h, c, ε₀, G, m_e and m_p for illustrative force-ratio arithmetic. The tiny numerical precision of an arithmetic result is not the uncertainty of G or a calibration of the model. |
+
+### Qualifications on the new analytic targets
+
+`calculations/option_b/analytics/analytic_config.json` records the chosen inputs; the corresponding reduction records their mathematical conversions. These targets assume identification of the classical modes with physical photons/gravity and import standard constants. They do not quantize the PDE or fit its independent unit boxes.
+
+The damping target is an **assumed transparency criterion** Γ≲H_cosm for a propagation time of order H_cosm⁻¹, using an illustrative H_cosm=2.2×10⁻¹⁸ s⁻¹. It is not a measured, wavelength-independent limit on all cosmological opacity. Astrophysical absorption and source modeling would be necessary for a real bound. Combining that illustrative condition with the subluminal LHAASO limit gives an order-of-magnitude reference quality-factor requirement.
+
+For Γ=f_b γ_b/I_b, the expansion requires both ω/ω₀≪1 and γ_b/(I_bω)≪1. Its constant loss rate per unit time (and leading per unit distance) differs from the loss over one wavelength, which grows as 1/ω. Fixed nonzero γ_b eventually leaves the underdamped expansion as ω→0; it therefore does not guarantee uniformly small loss per wavelength down to zero frequency.
+
+The IVT fixes a coefficient obstruction for a continuous real local law changing sign. A logarithmic local field additionally requires a simple **normal-principal-coefficient** zero and nonzero local normal flux. Zero-flux regular solutions, tangential-only zeros and regular fields at a pole are explicit algebraic controls. No theorem excluding all graded media or all nonlocal regularizations follows.
+# Primary-source verification for Pass 4
+
+Access date: 2026-11-30. No literature scans are included in the release.
+
+- **Sakurai, Goossens and Hollweg (1991):** Publisher text verifies *Resonant
+  behaviour of MHD waves on magnetic flux tubes. I. Connection formulae at the
+  resonant surfaces*, *Solar Physics* **133**, 227–245 (June 1991), DOI
+  [10.1007/BF00149888](https://link.springer.com/article/10.1007/BF00149888).
+  The actual abstract concerns dissipative-MHD connection formulae. The full
+  article is subscription restricted in the accessible publisher view; an ADS
+  scan request was inaccessible. Accordingly no particular numbered formula or
+  coefficient from its inaccessible body is represented as independently
+  inspected here. The present slab formula is derived explicitly from its own
+  scalar modulus equation; this source is cited for the connection-formula
+  method, not its coefficient. An author's publication list interchanges the
+  page ranges of Parts I and II; the publisher establishes the citation above.
+
+- **Ruderman and Roberts (2002):** Full primary paper read at the institutional
+  [White Rose repository](https://eprints.whiterose.ac.uk/id/eprint/1657/1/rudermanm4.pdf),
+  *The Damping of Coronal Loop Oscillations*, *Astrophysical Journal* **577**,
+  475–486, DOI [10.1086/342130](https://doi.org/10.1086/342130). Abstract,
+  model setup (pp. 475–476), and damping discussion explicitly concern a cold
+  cylindrical magnetic tube with a thin density-transition layer. Coherent kink
+  energy is transferred into Alfvén motions; their global damping and viscous
+  conversion times are distinct. The geometrical and constitutive assumptions
+  differ from this scalar slab. Neither its cylindrical decrement nor an
+  identification of detector loss with dissipated heat is imported.
+
+- **Toma et al. (2012):** Actual [arXiv:1208.5288v2 text](https://arxiv.org/pdf/1208.5288)
+  was read, including p. 2's definition `M_Pl=(hbar c/G)^(1/2)=1.22e19 GeV`
+  and Eq. (1), and p. 3 Eq. (3), `|xi|<2e-15`. The Eq. (1) coefficient is
+  `E_±^2=p^2±2xi p^3/M_Pl`, using the nonreduced Planck convention. Eq. (3)
+  uses GRB 110721A polarization, a luminosity-indicator redshift lower limit
+  (its redshift was not directly measured), an intrinsic polarization premise,
+  and no tuned intrinsic cancellation. The text uses two-sigma lower input
+  limits and distinguishes a rough `7e-15` bound from the Eq. (3) Stokes-integral
+  result. The PDF's printed dateline differs from its arXiv version history;
+  the bibliographic year follows the published 2012 article, not that dateline.
+  This is the specified historical illustrative bound, not a claim to the
+  latest or assumption-free birefringence constraint.
+
+The mapped length bound also assumes standard external `hbar,G,c`, a physical
+photon identification, and equal limiting light speeds. A small coefficient can
+motivate a protecting symmetry but does not logically prove one is required.
+
+- **Deruelle (2011), already in the bibliography:** The actual
+  [arXiv:1104.4608 paper](https://arxiv.org/pdf/1104.4608), Sections II–IV, was
+  rechecked for the scalar comparison. Its scalar equation sources the matter
+  trace with a specified coupling factor; conservation includes matter and the
+  scalar-field stress. Section III explicitly gives undeviated massless rays and
+  PPN `gamma=-1`. The flat-space Laue/support argument in this supplement is a
+  conditional weak/external-field structural observation, not a derivation of
+  the paper's nonlinear self-gravitating mass equality. Nordstrom's consistent
+  completion is an example showing that scalar notation alone does not prove
+  static composition nonuniversality; it does not cure the present drainage law
+  or supply its missing optical metric.
+
+## Pass 5 trace-coupling verification
+
+Primary text checked: Deruelle, arXiv:1104.4608, https://arxiv.org/pdf/1104.4608 (the already cited 2011 journal work). Equations (2.2), (2.4) and (5.1) give the point-particle proper-time action and trace source; converting the source to coordinate time gives m/gamma. Section III discusses absent light deflection (PPN gamma=-1); footnote 2 notes the tracefree electromagnetic-wave source limitation. The manuscript's stationary complete-stress cancellation adds the stated conserved-total-stress and vanishing-surface assumptions; it is not a claim that the present drainage law is already a nonlinear Nordstroem theory. The prior verified Sakurai/Ruderman references motivate critical-layer connection methods; their cylindrical kink coefficient is not used for this slab.
+
+## Pass 6 scope
+
+No new bibliographic or priority claim is introduced. The positive-energy pole realization, its limiting-absorption coefficient and the low-frequency pole/zero ratio are author-derived identities for the stated local micromorphic law, verified in a separate paired layer. Existing resonator and critical-layer sources provide context; they are not claimed to establish this slab coefficient or the conditional physical calibration. Round 4's reported review verdict is documented in REVIEW_STATUS.md, not promoted into a publication claim.

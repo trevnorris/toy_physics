@@ -8,7 +8,7 @@ emit[key_,expr_,kind_:"exact"]:=Module[{value,row},
  row=<|"id"->key,"kind"->kind,"expression"->If[kind=="exact",ToString[value,InputForm],ToString[FortranForm[N[value,32]]]]|>;
  AppendTo[rows,row];Print[ExportString[row,"RawJSON","Compact"->True]];
  Export[output,<|"engine"->"Wolfram","version"->$Version,"rows"->rows,"complete"->False|>,"RawJSON"]];
-$Assumptions=And@@Thread[{hh,hzero,th,lam,rho,vp,laph,gg,al,cc,rr,ma,mb,bt,amp,kval,om,cs,kap,aorb,jj,ecc,zz,gm,AA,BB,CC,DD,ld,jd}>0];
+$Assumptions=And@@Thread[{hh,hzero,th,lam,rho,vp,laph,gg,al,cc,rr,ma,mb,bt,amp,kval,om,cs,aorb,jj,ecc,zz,gm,AA,BB,CC,DD,ld,jd}>0];
 (* Vary the density with independent first and second spatial jets. *)
 density=th(hx^2+hy^2+hz^2)/2+pot[hh]+lam rho Log[hh/hzero];
 el=D[density,hh]-D[density,{hx,2}]hxx-D[density,{hy,2}]hyy-D[density,{hz,2}]hzz;
@@ -19,6 +19,12 @@ emit["slab.flux",flux];emit["slab.amplitude",av];emit["slab.lambda",match];
 pair=-lam mb av/(hzero rr);force=D[pair,rr];emit["slab.pair",pair];emit["slab.force",force];
 emit["slab.fraction",(force/(gg ma mb/rr^2)/.lam->match)/.th->bt cc^4/(4 Pi gg hzero^2)];
 (* S1 coefficients are extracted from the parent expansion and then consumed. *)
+eldecl=el/.Derivative[1][pot][hh]->vp;
+emit["slab.scale_EL_residual",(eldecl/.{th->soft th,vp->soft vp,lam->soft lam})-soft eldecl];
+emit["slab.scale_profile_residual",(av/.{th->soft th,lam->soft lam})-av];
+ell2=th/stiff;emit["slab.scale_range_residual",(ell2/.{th->soft th,stiff->soft stiff})-ell2];
+emit["slab.scale_force_residual",(force/.{th->soft th,lam->soft lam})-soft force];
+emit["slab.scale_fraction",((force/(gg ma mb/rr^2))/.lam->match)/.th->soft bt cc^4/(4 Pi gg hzero^2)];
 parent=-ma cc^2(1+eps phi/cc^2+curv(eps phi/cc^2)^2/2)Sqrt[1-eps vv/cc^2];
 expansion=Normal[Series[parent,{eps,0,2}]];
 source=Normal[Series[-(D[expansion,phi]/.phi->0)/(ma eps),{eps,0,1}]];
@@ -81,6 +87,19 @@ kdb=(D[kc2-kc1,eps]/.eps->0)/.boosted;emit["kernel.control_boost_delta",(kdb-(kd
 masspoly=Factor[(ratio/.{AA->acoef,BB->btwo,CC->ctwo,DD->dbase})/.{ma->massfrac,mb->1-massfrac,cs->cc/Sqrt[chicheck]}];
 constant=Coefficient[Expand[masspoly],massfrac,0];slope=Coefficient[Expand[masspoly],massfrac,1];fitkap=kap/.First[Solve[constant==1,kap]];
 emit["s2.nu_form_residual",masspoly-(constant+slope massfrac(1-massfrac))];emit["s2.testmass_fit",fitkap];emit["s2.nu_independent_chi",chicheck/.First[Solve[(slope/.kap->fitkap)==0,chicheck]]];emit["s2.fitted_boost_coefficient",(kap+1)/.kap->fitkap];
+(* Supplied weak-body semi-conservative PPN reference; coefficients solved against stwo. *)
+ppnpair=gg ma mb/rr (1+eps/cc^2 ((2 ge+1)(va.va+vb.vb)/2-(4 ge+3+apone-aptwo)va.vb/2-(1+aptwo)va[[3]]vb[[3]]/2));
+pairdiff=Expand[ppnpair-(stwo/.axis)];
+ppneq={Coefficient[pairdiff,va[[1]],2],Coefficient[Coefficient[pairdiff,va[[1]],1],vb[[1]],1],Coefficient[Coefficient[pairdiff,va[[3]],1],vb[[3]],1],1/2-be-dbase};
+ppnmap=First[Solve[Thread[ppneq==0],{ge,apone,aptwo,be}]];
+MapThread[emit["s2.ppn_"<>#1,#2/.ppnmap]& ,{{"gamma","alpha1","alpha2","beta"},{ge,apone,aptwo,be}}];
+emit["s2.ppn_pair_residual",pairdiff/.ppnmap];ppnratio=((2+2 ge-be)/3+(2 apone-aptwo)ma mb/(6 mass^2))/.ppnmap;
+emit["s2.ppn_ratio",ppnratio];emit["s2.ppn_ratio_residual",ppnratio-(ratio/.{AA->acoef,BB->btwo,CC->ctwo,DD->dbase})];
+ppnboost=((D[ppnpair/.ppnmap,eps]-D[sone/.axis,eps])/.eps->0)/.boosted;
+emit["s2.ppn_boost_residual",(ppnboost-(ppnboost/.{wx->0,wy->0,wz->0}))rr cc^2/(gg ma mb)-delta];
+emit["s2.ppn_alpha1_fitted",(apone/.ppnmap)/.kap->fitkap];emit["s2.ppn_nu_line",((2 apone-aptwo)/.ppnmap)/.kap->fitkap];
+noframe=First[Solve[{(apone/.ppnmap)==0,((aptwo/.ppnmap)/.cs->cc/Sqrt[chicheck])==0},{kap,chicheck}]];
+emit["s2.ppn_noframe_kappa",kap/.noframe];emit["s2.ppn_noframe_chi",chicheck/.noframe];
 mutated=-ma eps phi Sqrt[1-(1+deform)eps vv/cc^2]-ma cc^2 Sqrt[1-eps vv/cc^2];
 mutq=Normal[Series[-D[mutated,phi]/(ma eps),{eps,0,1}]];
 mutpair=eliminate[ma(mutq/.vv->va.va),mb(mutq/.vv->vb.vb),cc];mutrel=(D[mutpair,eps]/.eps->0)/.relative;{bm,cm}=bc[mutrel];

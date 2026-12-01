@@ -1,8 +1,8 @@
 {
 	"engine":"Wolfram",
 	"version":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
-	"source_sha256":"becea501dfa63f71017dc7e6dc5ed412cc2ae259500a8d579713b790a22dfe80",
-	"input_sha256":"047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+	"source_sha256":"5ed9527aeeb9738ff4fb6d643cc206d279a9525a6c9f8a0772654cadf85d634b",
+	"input_sha256":"8e6ec0c88238f7df50bb49cde5b5dfae451917614a6b519202ab68a25d47689b",
 	"rows":[
 		{
 			"id":"slab.variation",
@@ -38,6 +38,31 @@
 			"id":"slab.fraction",
 			"kind":"exact",
 			"expression":"(4*bt)\/al^2"
+		},
+		{
+			"id":"slab.scale_EL_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"slab.scale_profile_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"slab.scale_range_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"slab.scale_force_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"slab.scale_fraction",
+			"kind":"exact",
+			"expression":"(4*bt*soft)\/al^2"
 		},
 		{
 			"id":"s1.parent",
@@ -258,6 +283,66 @@
 			"id":"s2.fitted_boost_coefficient",
 			"kind":"exact",
 			"expression":"7\/2"
+		},
+		{
+			"id":"s2.ppn_gamma",
+			"kind":"exact",
+			"expression":"(-1 + kap)\/2"
+		},
+		{
+			"id":"s2.ppn_alpha1",
+			"kind":"exact",
+			"expression":"-2*(1 + kap)"
+		},
+		{
+			"id":"s2.ppn_alpha2",
+			"kind":"exact",
+			"expression":"-1 + cc^2\/cs^2"
+		},
+		{
+			"id":"s2.ppn_beta",
+			"kind":"exact",
+			"expression":"1\/2"
+		},
+		{
+			"id":"s2.ppn_pair_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"s2.ppn_ratio",
+			"kind":"exact",
+			"expression":"(-(cc^2*ma*mb) + cs^2*((1 + 2*kap)*ma^2 - ma*mb + (1 + 2*kap)*mb^2))\/(6*cs^2*(ma + mb)^2)"
+		},
+		{
+			"id":"s2.ppn_ratio_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"s2.ppn_boost_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"s2.ppn_alpha1_fitted",
+			"kind":"exact",
+			"expression":"-7"
+		},
+		{
+			"id":"s2.ppn_nu_line",
+			"kind":"exact",
+			"expression":"-13 - cc^2\/cs^2"
+		},
+		{
+			"id":"s2.ppn_noframe_kappa",
+			"kind":"exact",
+			"expression":"-1"
+		},
+		{
+			"id":"s2.ppn_noframe_chi",
+			"kind":"exact",
+			"expression":"1"
 		},
 		{
 			"id":"s1.form_control_charge",

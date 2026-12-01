@@ -1,0 +1,29 @@
+{
+  "scope": "Pre-polish hashes prove all calculation sources, configuration and selected results remain unchanged; no CAS rerun in this three-item polish.",
+  "reviewed_pdf_sha256": "2d676914f9be66e60310b39efdea22b99ea586485b5a407392a7592a98327a89",
+  "reviewed_archive_sha256": "1b08a04e58537fe955b8cbfba32acaff91503ace3a702caca13d7a069cd48117",
+  "ai_review_round2_sha256": "339e27f178638d8fb1ed6b50abd97cb13014216524007748f78637e3f7c1fc28",
+  "prior_ai_review_sha256": "e7ba3cb5b7ad3ecda051eaaa83a78c28ae614b1cca3e3ab7f0856cfa8192251b",
+  "calculations": {
+    "calculations/README.md": "43438c041ecbf61db3781862457d08a703215a4a681b3991701a433127a70f44",
+    "calculations/compare_engines.py": "f48f9b7b7c90ef4dd3f0491f58affdd647be3e994de6e355df3cde7faffa2594",
+    "calculations/dimension_spec.json": "ab974ea1226fd94223c6a2c1252e800b89b621e6614a9b776dc815b3a09f2248",
+    "calculations/prepare_dimension_spec.py": "5d2290542300d6263fe964e28578cbf3861fbc93f2b7ca484343cc5f9d4916fd",
+    "calculations/results/VERIFICATION_RUNS.json": "1b08da18014e4f0118bb414345a7653501d636ee442306461b119ff1c2b258be",
+    "calculations/results/display_sympy_final.json": "8ad74aa4b1a6a42e91139943ac2c5224f33fd9aeb80a2e21b443ef19f1566fea",
+    "calculations/results/display_wolfram_final.json": "821be28d944af3da1f883a642aa99cfa5e4589795d49913fee4fc4f81a977bd5",
+    "calculations/results/supplement_sympy_final.json": "05db59fd42bf8199151cf0bfd51b15733578c8cc2fe8fef2f20376255e9592d3",
+    "calculations/results/supplement_wolfram_complete.json": "45618cb3abe87a0f03b1c5207d2124a816ad444a6d891186ff84a7eab9bf2d48",
+    "calculations/results/sympy_corrected.json": "28dc395f8a765df132dda061447c5028b4bce34883ed6fb769d9a851c6e21572",
+    "calculations/results/verification_summary.json": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+    "calculations/results/wolfram_final.json": "901f880fb9c0c51e52efe71209483299b9a19af3d95d5799912be2eb2935d952",
+    "calculations/run_verification.py": "251753b5bf23cfd53dc974da7572c9729f4a1a3446021d5e1db145e97ebf0d53",
+    "calculations/verification_config.json": "8e6ec0c88238f7df50bb49cde5b5dfae451917614a6b519202ab68a25d47689b",
+    "calculations/verify_display_sympy.py": "4c698a3edcec5cda2331db2f071cd17f283a72446a965c0f0fa8845d6a8d89de",
+    "calculations/verify_display_wolfram.wl": "97528229136168656842049c18e2053b20f782ad1eae4009f61482e9c208c5a6",
+    "calculations/verify_supplement_sympy.py": "e3f1778b17781852a24fae3b34166e1db63f0051b36da9052f71765a9bcfb12c",
+    "calculations/verify_supplement_wolfram.wl": "a4ec3b053bd1cbd7b0f4c7b942f150cd80c7699f8cf7c193edbd1b370550b2b8",
+    "calculations/verify_sympy.py": "1b4bae6c3389ba5218ad64fd94580c2a0229d1aa53fb1afbb119ec1c5dc29f65",
+    "calculations/verify_wolfram.wl": "5ed9527aeeb9738ff4fb6d643cc206d279a9525a6c9f8a0772654cadf85d634b"
+  }
+}

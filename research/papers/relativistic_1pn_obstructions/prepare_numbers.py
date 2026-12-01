@@ -21,6 +21,10 @@ def main():
   row('ring-'+key,'unified_1pn_stage1_orbits',i,'ring_energy',fmt='.3e',unit='solver energy')
   row('ring-duration-'+key,'unified_1pn_stage1_orbits',i,'T_over_crossing',fmt='.3g',unit='crossing times')
  for key in ['alpha_H','beta1','beta2','p','c1']:row(key,'unified_1pn_stage1_algebra',8,key,fmt='.6g')
+ for key,i in [('rho-AU-q1',17),('rho-AU-q001',18)]:row(key,'unified_1pn_stage1_algebra',i,'rho3_min_kg_m3',fmt='.4g',unit='kg/m^3',scope='Conditional saved drain-to-mass normalization, including 4pi; not a measured density')
+ row('density-qtol-tight','unified_1pn_stage1_algebra',18,'tolerance_times_u2',fmt='.2g')
+ add('T1-modulus-ratio','unified_1pn_stage1_quadrupole',['config','K_div_over_K'],fmt='.2g')
+ add('MICROSCOPE-altitude-km','unified_1pn_stage1_bounds',['config','altitude_m'],fmt='.0f',unit='km',scale='.001')
  row('linear-index','unified_1pn_stage1_preflight',5,'numeric/linear_index_u2',fmt='.6g')
  for key in ['unmatched_alpha_em_slope_per_Phi_over_c2','coscaled_alpha_em_slope','annual_potential_interval','unmatched_annual_alpha_drift']:
   row(key,'unified_1pn_stage1_algebra',9,key,fmt='.4g')
@@ -61,13 +65,13 @@ def main():
   row('lock-'+key,'unified_1pn_stage2_corridor2_pf_and_binary',8,key,fmt='.7g')
  for key in ['N_harm','quadrature_nodes']:add('binary-'+key,'unified_1pn_stage2_corridor2_pf_and_binary',['config',key],fmt='.0f')
  for key in json.loads((root/'OBSERVATIONAL_INPUTS.json').read_text())['values']:
-  selection.append(dict(key=key,source='OBSERVATIONAL_INPUTS.json',pointer=['values',key],format='.6g',units='see primary-source record',scale='1',scope='Explicit literature input or labeled comparator; see source record'))
+  selection.append(dict(key=key,source='OBSERVATIONAL_INPUTS.json',pointer=['values',key],format='.0e' if key.startswith('unplotted-') and key!='unplotted-T3a-min-mm' else '.6g',units='see primary-source record',scale='1',scope='Explicit literature input or labeled comparator; see source record'))
  # Evaluated algebraic values point to the current paired record, never an observation alias.
  comparison=json.loads((root/'calculations/results/verification_summary.json').read_text())
- aliases={'FP-heavy':'fp.pole_low1','FP-tachyon':'fp.pole_high0','c13-chosen-lower':'display.c13_chosen_lower','c13-upper':'display.c13_upper','c13-published-lower':'display.c13_published_lower','J1738-symmetric-envelope':'display.J1738_symmetric','J1738-loss-envelope':'display.J1738_loss'}
+ aliases={'FP-heavy':'fp.pole_low1','FP-tachyon':'fp.pole_high0','c13-chosen-lower':'display.c13_chosen_lower','c13-upper':'display.c13_upper','c13-published-lower':'display.c13_published_lower','J1738-symmetric-envelope':'display.J1738_symmetric','J1738-loss-envelope':'display.J1738_loss','S2-alpha1-fit':'s2.ppn_alpha1_fitted','slab-soft-scale':'display.slab_soft_scale','slab-Cassini-beta':'display.slab_Cassini_beta_upper','J1738-sensitivity-example':'display.J1738_sensitivity_example','rho-ratio-q1':'display.density_critical_ratio_q1','rho-ratio-q001':'display.density_critical_ratio_q001','Shapiro-flat-difference':'display.shapiro_difference','Shapiro-flat-magnitude':'display.shapiro_magnitude'}
  for key,record_id in aliases.items():
   index=next(i for i,r in enumerate(comparison['checks']) if r['id']==record_id)
-  selection.append(dict(key=key,source='calculations/results/verification_summary.json',pointer=['checks',index,'sympy'],record_id=record_id,format='.6g',units='dimensionless',scale='1',scope='Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion'))
+  selection.append(dict(key=key,source='calculations/results/verification_summary.json',pointer=['checks',index,'sympy'],record_id=record_id,format='.1g' if key in {'rho-ratio-q1','rho-ratio-q001'} else '.6g',units='dimensionless',scale='1',scope='Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion'))
  for key,index in [('FP-low',0),('FP-high',2)]:
   selection.append(dict(key=key,source='calculations/verification_config.json',pointer=['fp_mass_squared_pairs',index,1],format='.2g',units='declared natural tensor units',scale='1',scope='Ablation preparation, not observational input'))
  row('J1738-budget','unified_1pn_stage2_summary',1,'positive_power_budget',fmt='.2g',scope='Frozen rounded illustrative symmetric envelope; not a likelihood')
@@ -121,6 +125,10 @@ def main():
  counts=comparison['counts'];metadata=[('paired-'+key.replace('_','-'),value) for key,value in counts['by_class'].items()]+[('paired-layer-'+key,value) for key,value in counts['by_layer'].items()]+[('paired-derived-and-numerical',counts['derived_and_numerical'])]
  for key,val in metadata+[('paired-count',comparison['counts']['compared']),('paired-agree',comparison['counts']['agree']),('source-files',len(json.loads((root/'SOURCE_MANIFEST.json').read_text())['files']))]:
   records[key]={'source':'calculations/results/verification_summary.json' if key!='source-files' else 'SOURCE_MANIFEST.json','full_literal':str(val),'display_tex':str(val),'units':'metadata count','scope':'Serialization/coverage count, not independent proofs'}
+  tex.append(r'\expandafter\def\csname number-'+key+r'\endcsname{'+str(val)+'}')
+ spec=json.loads((root/'calculations/dimension_spec.json').read_text())
+ for key,val in [('dimension-positive',sum(r['equation']!='negative_control' for r in spec['checks'])),('dimension-invalid',sum(r['equation']=='negative_control' for r in spec['checks'])),('dimension-inherited',sum('expression' in r for r in spec['inherited'])),('dimension-symbols',len(spec['symbols']))]:
+  records[key]={'source':'calculations/dimension_spec.json','source_sha256':sha(root/'calculations/dimension_spec.json'),'full_literal':str(val),'display_tex':str(val),'units':'metadata count','scope':'Dimensional coverage count, not independent physical proofs'}
   tex.append(r'\expandafter\def\csname number-'+key+r'\endcsname{'+str(val)+'}')
  (out/'number_selection.json').write_text(json.dumps(selection,indent=2)+'\n');(out/'NUMBER_PROVENANCE.json').write_text(json.dumps({'baseline':'e3c81cde406460a86b25678e42a64454a8d12e36','numbers':records,'formatting':'Decimal rounding of original literals; scale changes explicitly declared. Exact integers in equations are algebra, not empirical numbers.'},indent=2)+'\n');(out/'numbers.tex').write_text('\n'.join(tex)+'\n');print(json.dumps({'macros':len(records)}))
 if __name__=='__main__':main()

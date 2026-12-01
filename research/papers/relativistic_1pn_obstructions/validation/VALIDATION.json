@@ -2,35 +2,35 @@
   "baseline": "e3c81cde406460a86b25678e42a64454a8d12e36",
   "scope": "Author integrity and mapped coverage validation; not independent scientific review",
   "counts": {
-    "checks": 1403,
-    "passed": 1403,
+    "checks": 1577,
+    "passed": 1577,
     "source_files": 339,
     "stage1_pins": 71,
     "stage2_pins": 25,
     "historical_runs_preserved": 19,
-    "paired_records": 2536,
+    "paired_records": 2725,
     "paired_by_layer": {
-      "core": 405,
-      "supplement": 2097,
-      "display": 34
+      "core": 422,
+      "supplement": 2237,
+      "display": 66
     },
     "paired_by_class": {
-      "derived_algebra": 214,
-      "dimensional_component": 2060,
+      "derived_algebra": 254,
+      "dimensional_component": 2200,
       "numerical_quadrature": 132,
-      "shared_formula_evaluation": 83,
+      "shared_formula_evaluation": 92,
       "structural_or_convention": 47
     },
-    "display_equations": 39,
+    "display_equations": 43,
     "stage2_methods_displays": 8,
-    "positive_dimensions": 148,
+    "positive_dimensions": 162,
     "invalid_controls": 3,
     "inherited_dimensions_recomputed": 110,
     "symbols": 330,
-    "number_macros": 167,
-    "claims": 32,
+    "number_macros": 196,
+    "claims": 34,
     "vector_figures": 6,
-    "pdf_pages": 23
+    "pdf_pages": 25
   },
   "checks": [
     {
@@ -3785,6 +3785,300 @@
           "0",
           "0",
           "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_ppn.1",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_ppn.2",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_ppn.3",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_ppn.4",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_ppn.5",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_slab.1",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "1",
+          "-1",
+          "-2",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "1",
+          "-1",
+          "-2",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_slab.2",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "1",
+          "-1",
+          "-2",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "1",
+          "-1",
+          "-2",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_slab.3",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "2",
+          "-2",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "2",
+          "-2",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_slab.4",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_optics.1",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_density.1",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_density.2",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_density.3",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "deliberate_invalid": false
+      }
+    },
+    {
+      "id": "dimensional:path1_density.4",
+      "ok": true,
+      "detail": {
+        "lhs": [
+          "1",
+          "-1",
+          "-2",
+          "0",
+          "0"
+        ],
+        "rhs": [
+          "1",
+          "-1",
+          "-2",
           "0",
           "0"
         ],
@@ -8027,6 +8321,36 @@
       "detail": null
     },
     {
+      "id": "display_cas:s2ppn",
+      "ok": true,
+      "detail": {
+        "s2.ppn_": [
+          "s2.ppn_alpha1",
+          "s2.ppn_alpha1_fitted",
+          "s2.ppn_alpha2",
+          "s2.ppn_beta",
+          "s2.ppn_boost_residual",
+          "s2.ppn_gamma",
+          "s2.ppn_noframe_chi",
+          "s2.ppn_noframe_kappa",
+          "s2.ppn_nu_line",
+          "s2.ppn_pair_residual",
+          "s2.ppn_ratio",
+          "s2.ppn_ratio_residual"
+        ]
+      }
+    },
+    {
+      "id": "display_dimensions:s2ppn",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "display_literal:s2ppn",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "display_cas:boost",
       "ok": true,
       "detail": {
@@ -8249,6 +8573,29 @@
       "detail": null
     },
     {
+      "id": "display_cas:slabscale",
+      "ok": true,
+      "detail": {
+        "slab.scale_": [
+          "slab.scale_EL_residual",
+          "slab.scale_force_residual",
+          "slab.scale_fraction",
+          "slab.scale_profile_residual",
+          "slab.scale_range_residual"
+        ]
+      }
+    },
+    {
+      "id": "display_dimensions:slabscale",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "display_literal:slabscale",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "display_cas:optics",
       "ok": true,
       "detail": {
@@ -8270,6 +8617,28 @@
     },
     {
       "id": "display_literal:optics",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "display_cas:opticaldeflection",
+      "ok": true,
+      "detail": {
+        "display.optics_": [
+          "display.optics_GR_deflection2",
+          "display.optics_deflection1",
+          "display.optics_deflection2",
+          "display.optics_ray_ode_residual"
+        ]
+      }
+    },
+    {
+      "id": "display_dimensions:opticaldeflection",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "display_literal:opticaldeflection",
       "ok": true,
       "detail": null
     },
@@ -8305,6 +8674,13 @@
         "density.": [
           "density.Lmed",
           "density.floor"
+        ],
+        "display.density_": [
+          "display.density_critical_ratio_q001",
+          "display.density_critical_ratio_q1",
+          "display.density_flow2",
+          "display.density_flow_length_residual",
+          "display.density_qtol_floor"
         ]
       }
     },
@@ -8743,6 +9119,49 @@
     },
     {
       "id": "display_literal:aetherzero",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "display_cas:aetherlimit",
+      "ok": true,
+      "detail": {
+        "display.aether_path_": [
+          "display.aether_path_c123",
+          "display.aether_path_c14",
+          "display.aether_path_c2",
+          "display.aether_path_c3",
+          "display.aether_path_c4"
+        ],
+        "display.aether_endpoint_": [
+          "display.aether_endpoint_c123",
+          "display.aether_endpoint_c14",
+          "display.aether_endpoint_c2",
+          "display.aether_endpoint_c3",
+          "display.aether_endpoint_c4"
+        ],
+        "display.aether_vector_path": [
+          "display.aether_vector_path"
+        ],
+        "display.aether_vector_pole_coefficient": [
+          "display.aether_vector_pole_coefficient"
+        ],
+        "display.aether_scalar_": [
+          "display.aether_scalar_endpoint_denominator",
+          "display.aether_scalar_endpoint_numerator",
+          "display.aether_scalar_path",
+          "display.aether_scalar_path_limit",
+          "display.aether_scalar_speed"
+        ]
+      }
+    },
+    {
+      "id": "display_dimensions:aetherlimit",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "display_literal:aetherlimit",
       "ok": true,
       "detail": null
     },
@@ -9481,6 +9900,56 @@
     },
     {
       "id": "number_display:c1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:rho-AU-q1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:rho-AU-q1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:rho-AU-q001",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:rho-AU-q001",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:density-qtol-tight",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:density-qtol-tight",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:T1-modulus-ratio",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:T1-modulus-ratio",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:MICROSCOPE-altitude-km",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:MICROSCOPE-altitude-km",
       "ok": true,
       "detail": null
     },
@@ -10605,6 +11074,126 @@
       "detail": null
     },
     {
+      "id": "number_source:alpha2-solar",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:alpha2-solar",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Shapiro-lower",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Shapiro-lower",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Shapiro-upper",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Shapiro-upper",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Delva-mean",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Delva-mean",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Delva-sigma",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Delva-sigma",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Filzinger-mean",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Filzinger-mean",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Filzinger-sigma",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Filzinger-sigma",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:rho-critical",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:rho-critical",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:sensitivity-example",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:sensitivity-example",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:unplotted-T3b-scale",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:unplotted-T3b-scale",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:unplotted-T3a-min-mm",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:unplotted-T3a-min-mm",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:unplotted-T3a-max",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:unplotted-T3a-max",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "number_source:FP-heavy",
       "ok": true,
       "detail": null
@@ -10671,6 +11260,86 @@
     },
     {
       "id": "number_display:J1738-loss-envelope",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:S2-alpha1-fit",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:S2-alpha1-fit",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:slab-soft-scale",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:slab-soft-scale",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:slab-Cassini-beta",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:slab-Cassini-beta",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:J1738-sensitivity-example",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:J1738-sensitivity-example",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:rho-ratio-q1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:rho-ratio-q1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:rho-ratio-q001",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:rho-ratio-q001",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Shapiro-flat-difference",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Shapiro-flat-difference",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:Shapiro-flat-magnitude",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:Shapiro-flat-magnitude",
       "ok": true,
       "detail": null
     },
@@ -10775,9 +11444,69 @@
       "detail": null
     },
     {
+      "id": "number_source:dimension-positive",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:dimension-positive",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:dimension-invalid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:dimension-invalid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:dimension-inherited",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:dimension-inherited",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_source:dimension-symbols",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "number_display:dimension-symbols",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "no_empirical_decimal_literals",
       "ok": true,
       "detail": []
+    },
+    {
+      "id": "dimension_count_macro:dimension-positive",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "dimension_count_macro:dimension-invalid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "dimension_count_macro:dimension-inherited",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "dimension_count_macro:dimension-symbols",
+      "ok": true,
+      "detail": null
     },
     {
       "id": "claim_hash:C01:calculations/results/verification_summary.json",
@@ -10791,6 +11520,16 @@
     },
     {
       "id": "claim_paired_ids:C01",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C01:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C01:LITERATURE_VERIFICATION.json",
       "ok": true,
       "detail": null
     },
@@ -10855,6 +11594,26 @@
       "detail": null
     },
     {
+      "id": "claim_hash:C03:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C03:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C03:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C03:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "claim_equations:C03",
       "ok": true,
       "detail": null
@@ -10871,6 +11630,16 @@
     },
     {
       "id": "claim_paired_ids:C04",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C04:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C04:LITERATURE_VERIFICATION.json",
       "ok": true,
       "detail": null
     },
@@ -10995,6 +11764,26 @@
       "detail": null
     },
     {
+      "id": "claim_hash:C08:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C08:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C08:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C08:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "claim_equations:C08",
       "ok": true,
       "detail": null
@@ -11050,6 +11839,16 @@
       "detail": null
     },
     {
+      "id": "claim_hash:C11:evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C11:evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "claim_hash:C11:calculations/results/verification_summary.json",
       "ok": true,
       "detail": null
@@ -11061,6 +11860,26 @@
     },
     {
       "id": "claim_paired_ids:C11",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C11:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C11:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C11:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C11:OBSERVATIONAL_INPUTS.json",
       "ok": true,
       "detail": null
     },
@@ -11091,6 +11910,16 @@
     },
     {
       "id": "claim_paired_ids:C12",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C12:evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C12:evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
       "ok": true,
       "detail": null
     },
@@ -11275,6 +12104,16 @@
       "detail": null
     },
     {
+      "id": "claim_hash:C19:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C19:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "claim_equations:C19",
       "ok": true,
       "detail": null
@@ -11315,6 +12154,16 @@
       "detail": null
     },
     {
+      "id": "claim_hash:C20:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C20:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "claim_equations:C20",
       "ok": true,
       "detail": null
@@ -11341,6 +12190,16 @@
     },
     {
       "id": "claim_paired_ids:C21",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C21:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C21:LITERATURE_VERIFICATION.json",
       "ok": true,
       "detail": null
     },
@@ -11405,6 +12264,26 @@
       "detail": null
     },
     {
+      "id": "claim_hash:C23:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C23:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C23:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C23:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "claim_equations:C23",
       "ok": true,
       "detail": null
@@ -11431,6 +12310,16 @@
     },
     {
       "id": "claim_paired_ids:C24",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C24:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C24:LITERATURE_VERIFICATION.json",
       "ok": true,
       "detail": null
     },
@@ -11481,6 +12370,16 @@
     },
     {
       "id": "claim_paired_ids:C26",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C26:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C26:LITERATURE_VERIFICATION.json",
       "ok": true,
       "detail": null
     },
@@ -11575,6 +12474,26 @@
       "detail": null
     },
     {
+      "id": "claim_hash:C29:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C29:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C29:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C29:OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
       "id": "claim_equations:C29",
       "ok": true,
       "detail": null
@@ -11651,6 +12570,71 @@
     },
     {
       "id": "claim_equations:C32",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C33:calculations/results/verification_summary.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C33:calculations/results/verification_summary.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_paired_ids:C33",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C33:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C33:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C33:PARAMETER_LEDGER.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C33:PARAMETER_LEDGER.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_equations:C33",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C34:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C34:LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_hash:C34:PARAMETER_LEDGER.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_nonempty_pointers:C34:PARAMETER_LEDGER.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "claim_equations:C34",
       "ok": true,
       "detail": null
     },
@@ -11775,62 +12759,62 @@
       "detail": null
     },
     {
-      "id": "guard:round2-polish-sympy_corrected",
+      "id": "guard:path1-sympy_corrected",
       "ok": true,
       "detail": null
     },
     {
-      "id": "run_output:round2-polish-sympy_corrected",
+      "id": "run_output:path1-sympy_corrected",
       "ok": true,
       "detail": null
     },
     {
-      "id": "guard:round2-polish-wolfram_final",
+      "id": "guard:path1-wolfram_final",
       "ok": true,
       "detail": null
     },
     {
-      "id": "run_output:round2-polish-wolfram_final",
+      "id": "run_output:path1-wolfram_final",
       "ok": true,
       "detail": null
     },
     {
-      "id": "guard:round2-polish-supplement_sympy_final",
+      "id": "guard:path1-supplement_sympy_final",
       "ok": true,
       "detail": null
     },
     {
-      "id": "run_output:round2-polish-supplement_sympy_final",
+      "id": "run_output:path1-supplement_sympy_final",
       "ok": true,
       "detail": null
     },
     {
-      "id": "guard:round2-polish-supplement_wolfram_complete",
+      "id": "guard:path1-supplement_wolfram_complete",
       "ok": true,
       "detail": null
     },
     {
-      "id": "run_output:round2-polish-supplement_wolfram_complete",
+      "id": "run_output:path1-supplement_wolfram_complete",
       "ok": true,
       "detail": null
     },
     {
-      "id": "guard:round2-polish-display_sympy_final",
+      "id": "guard:path1-display_sympy_final",
       "ok": true,
       "detail": null
     },
     {
-      "id": "run_output:round2-polish-display_sympy_final",
+      "id": "run_output:path1-display_sympy_final",
       "ok": true,
       "detail": null
     },
     {
-      "id": "guard:round2-polish-display_wolfram_final",
+      "id": "guard:path1-display_wolfram_final",
       "ok": true,
       "detail": null
     },
     {
-      "id": "run_output:round2-polish-display_wolfram_final",
+      "id": "run_output:path1-display_wolfram_final",
       "ok": true,
       "detail": null
     },
@@ -11856,6 +12840,176 @@
     },
     {
       "id": "round2_literal_report",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "prior_ai_review_literal_report",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "ai_review_round2_literal",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/README.md",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/compare_engines.py",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/dimension_spec.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/prepare_dimension_spec.py",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/VERIFICATION_RUNS.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/display_sympy_final.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/display_wolfram_final.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/supplement_sympy_final.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/supplement_wolfram_complete.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/sympy_corrected.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/verification_summary.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/results/wolfram_final.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/run_verification.py",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/verification_config.json",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/verify_display_sympy.py",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/verify_display_wolfram.wl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/verify_supplement_sympy.py",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/verify_supplement_wolfram.wl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/verify_sympy.py",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "final_polish_unchanged:calculations/verify_wolfram.wl",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "appendix_process_metadata_removed",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "appendix_reproducibility_pointer",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "solar_ppn_normalization",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "density_ratio_full_literal:rho-ratio-q1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "density_ratio_full_literal:rho-ratio-q001",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "path1_input_pin:alphaH",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "path1_input_pin:Cassini_gamma_budget",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "path1_input_pin:J1738_f_ds2",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "path1_input_pin:rho_AU_q1",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "path1_input_pin:rho_AU_q001",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "path1_primary_source_records",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "main_text_process_metadata_removed",
       "ok": true,
       "detail": null
     },
@@ -11891,6 +13045,11 @@
     },
     {
       "id": "latex_no_overfull",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "id": "latex_no_warnings",
       "ok": true,
       "detail": null
     },

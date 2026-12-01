@@ -31,6 +31,14 @@ def main():
     pair=-lam*mb*av/(hzero*rr);emit('slab.pair',pair)
     force=s.diff(pair,rr);emit('slab.force',force)
     emit('slab.fraction',s.cancel(force/(gg*ma*mb/rr**2)).subs(lam,match).subs(th,bt*cc**4/(4*s.pi*gg*hzero**2)))
+    soft,stiff=s.symbols('soft stiff',positive=True)
+    eldecl=el.subs(s.diff(pot(hh),hh),vp)
+    emit('slab.scale_EL_residual',eldecl.subs({th:soft*th,vp:soft*vp,lam:soft*lam},simultaneous=True)-soft*eldecl)
+    emit('slab.scale_profile_residual',av.subs({th:soft*th,lam:soft*lam},simultaneous=True)-av)
+    ell2=th/stiff
+    emit('slab.scale_range_residual',ell2.subs({th:soft*th,stiff:soft*stiff},simultaneous=True)-ell2)
+    emit('slab.scale_force_residual',force.subs({th:soft*th,lam:soft*lam},simultaneous=True)-soft*force)
+    emit('slab.scale_fraction',s.cancel(force/(gg*ma*mb/rr**2)).subs(lam,match).subs(th,soft*bt*cc**4/(4*s.pi*gg*hzero**2)))
     # S1 parent: the source and kinetic terms must feed every downstream quantity.
     eps,phi,vv,curv,deform=s.symbols('eps phi vv curv deform',real=True)
     parent=-ma*cc**2*(1+eps*phi/cc**2+curv*(eps*phi/cc**2)**2/2)*s.sqrt(1-eps*vv/cc**2)
@@ -44,7 +52,7 @@ def main():
     green=1/(4*s.pi*radius);bih=-radius/(8*s.pi);ker=-s.hessian(bih,list(xx))
     emit('kernel.green_laplacian',sum(s.diff(green,x,2) for x in xx))
     emit('kernel.bih_laplacian',sum(s.diff(bih,x,2) for x in xx))
-    kval,om,cs,kap=sy('kval om cs kap')
+    kval,om,cs=sy('kval om cs');kap=s.Symbol('kap',real=True)
     modephi,ja0,jb0,retard=s.symbols('modephi ja0 jb0 retard')
     # Field stationarity and on-shell mixed-source derivative determine the exchange kernel.
     modeaction=-(kval**2-eps*retard*om**2/cs**2)*modephi**2/(8*s.pi*gg)-(ja0+jb0)*modephi
@@ -136,6 +144,26 @@ def main():
     emit('s2.nu_form_residual',masspoly-(constant+slope*massfrac*(1-massfrac)))
     emit('s2.testmass_fit',fitkap);emit('s2.nu_independent_chi',s.solve(slope.subs(kap,fitkap),chicheck)[0])
     emit('s2.fitted_boost_coefficient',(kap+1).subs(kap,fitkap))
+    # Will's weak-body semi-conservative pair Lagrangian (xi=zeta_i=alpha3=0).
+    # This reference is supplied; solve its coefficients against the computed S2 pair.
+    ge,apone,aptwo,be=s.symbols('ge apone aptwo be')
+    ppnpair=gg*ma*mb/rr*(1+eps/cc**2*((2*ge+1)*(v1.dot(v1)+v2.dot(v2))/2
+        -(4*ge+3+apone-aptwo)*v1.dot(v2)/2-(1+aptwo)*v1[2]*v2[2]/2))
+    pairdiff=s.expand(ppnpair-s2pair.subs(onaxis))
+    equations=[pairdiff.coeff(v1[0],2),pairdiff.coeff(v1[0],1).coeff(v2[0],1),
+        pairdiff.coeff(v1[2],1).coeff(v2[2],1),s.Rational(1,2)-be-dbase]
+    ppnmap=s.solve(equations,[ge,apone,aptwo,be],dict=True)[0]
+    for name,symbol in [('gamma',ge),('alpha1',apone),('alpha2',aptwo),('beta',be)]:emit('s2.ppn_'+name,ppnmap[symbol])
+    emit('s2.ppn_pair_residual',pairdiff.subs(ppnmap))
+    ppnratio=((2+2*ge-be)/3+(2*apone-aptwo)*ma*mb/(6*mass**2)).subs(ppnmap)
+    emit('s2.ppn_ratio',ppnratio)
+    emit('s2.ppn_ratio_residual',ppnratio-ratio.subs({AA:aa,BB:bs2,CC:cs2,DD:dbase}))
+    ppnboost=s.diff(ppnpair.subs(ppnmap)-s1pair.subs(onaxis),eps).subs(eps,0).subs(boosted,simultaneous=True)
+    emit('s2.ppn_boost_residual',(ppnboost-ppnboost.subs({wx:0,wy:0,wz:0}))*rr*cc**2/(gg*ma*mb)-delta)
+    emit('s2.ppn_alpha1_fitted',ppnmap[apone].subs(kap,fitkap))
+    emit('s2.ppn_nu_line',((2*apone-aptwo).subs(ppnmap)).subs(kap,fitkap))
+    noframe=s.solve([ppnmap[apone],ppnmap[aptwo].subs(cs,cc/s.sqrt(chicheck))],[kap,chicheck],dict=True)[0]
+    emit('s2.ppn_noframe_kappa',noframe[kap]);emit('s2.ppn_noframe_chi',noframe[chicheck])
     # Form perturbation: source velocity law changes while free action is retained.
     mutated=-ma*eps*phi*s.sqrt(1-(1+deform)*eps*vv/cc**2)-ma*cc**2*s.sqrt(1-eps*vv/cc**2)
     mutq=s.series(-s.diff(mutated,phi)/(ma*eps),eps,0,2).removeO()

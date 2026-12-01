@@ -20,4 +20,27 @@ audit=Map[ToExpression,cfg["observation_audit_inputs"]];
 emit["display.J1738_symmetric",(Abs[audit["J1738_mean"]]+audit["z"]audit["J1738_plus"])/audit["J1738_GR"]];emit["display.J1738_loss",(audit["z"]audit["J1738_minus"]-audit["J1738_mean"])/audit["J1738_GR"]];
 Clear[c13];inverse=c13/.First[Solve[1/(1-c13)==(1+ds)^2,c13]];linear=(D[inverse,ds]/.ds->0)ds;
 Do[emit["display."<>item[[1]],linear/.ds->item[[2]]],{item,{{"c13_upper",audit["GW_upper"]},{"c13_chosen_lower",-audit["Cherenkov_chosen"]},{"c13_published_lower",-audit["Cherenkov_published"]}}}];
+(* Follow the exact zero-PPN surface at fixed nonzero c1; avoid substituting a 0/0 quotient. *)
+c13=c1+c3;c14=c1+c4;c123=c1+c2+c3;
+z4=c4/.First[Solve[al1==0,c4]];z2=c2/.First[Solve[(compact/.c4->z4)==0,c2]];
+surface={c3->q-c1,c4->(z4/.c3->q-c1),c2->(z2/.c3->q-c1)};
+Do[wired=Factor[item[[2]]/.surface];emit["display.aether_path_"<>item[[1]],wired];emit["display.aether_endpoint_"<>item[[1]],wired/.q->0],{item,{{"c3",c3},{"c4",c4},{"c2",c2},{"c14",c14},{"c123",c123}}}];
+vnum=2 c1-c1^2+c3^2;vden=2 c14(1-c13);snum=c123(2-c14);sden=c14(1-c13)(2+c13+3 c2);
+vpath=Factor[(vnum/vden)/.surface];spath=Factor[(snum/sden)/.surface];
+emit["display.aether_vector_path",vpath];emit["display.aether_vector_pole_coefficient",Limit[q vpath,q->0]];
+emit["display.aether_scalar_path",spath];emit["display.aether_scalar_path_limit",Limit[spath,q->0]];
+emit["display.aether_scalar_endpoint_numerator",(snum/.surface)/.q->0];emit["display.aether_scalar_endpoint_denominator",(sden/.surface)/.q->0];
+(* Optical central-ray first integral, expanded to quadratic impact strength. *)
+qq=Sqrt[1-(a1o^2+2 a2o)g^2];ray=Sin[qq theta]/qq+a1o g(1-Cos[qq theta])/qq^2;
+emit["display.optics_ray_ode_residual",D[ray,{theta,2}]+qq^2 ray-a1o g];
+endpoint=Normal[Series[ray/.theta->Pi+d1 g+d2 g^2,{g,0,2}]];deflect=First[Solve[{Coefficient[endpoint,g,1]==0,Coefficient[endpoint,g,2]==0},{d1,d2}]];
+emit["display.optics_deflection1",d1/.deflect];emit["display.optics_deflection2",d2/.deflect];emit["display.optics_GR_deflection2",(d2/.deflect)/.{a1o->2,a2o->7/4}];
+gw=gwgamma/.First[Solve[1+gwgamma==0,gwgamma]];em=emgamma/.First[Solve[1+emgamma==2,emgamma]];
+emit["display.shapiro_gamma_GW",gw];emit["display.shapiro_gamma_EM",em];emit["display.shapiro_difference",gw-em];emit["display.shapiro_magnitude",Abs[gw-em]];
+revision=AssociationMap[Rationalize[ToExpression[StringReplace[cfg["path1_inputs"][#],RegularExpression["[eE]([+-]?[0-9]+)"]->"*10^($1)"]],0]&,Keys[cfg["path1_inputs"]]];
+emit["display.slab_soft_scale",revision["alphaH"]^2/4];emit["display.slab_Cassini_beta_upper",revision["alphaH"]^2/4 revision["Cassini_gamma_budget"]/2];
+emit["display.J1738_sensitivity_example",revision["J1738_f_ds2"]/revision["sensitivity_example"]^2];
+emit["display.density_critical_ratio_q1",revision["rho_AU_q1"]/revision["rho_critical_reference"]];emit["display.density_critical_ratio_q001",revision["rho_AU_q001"]/revision["rho_critical_reference"]];
+Clear[mass];flow=dmass/(4 Pi rhob rad^2);normalized=FullSimplify[((flow/light)^2/.dmass->mass Sqrt[4 Pi rhob grav])/.mass->uu rad light^2/grav,Assumptions->rhob>0&&grav>0];
+emit["display.density_flow2",normalized];emit["display.density_flow_length_residual",(normalized/.rhob->light^2/(4 Pi grav med^2))-uu^2(med/rad)^2];emit["display.density_qtol_floor",rhob/.First[Solve[normalized==qtol uu^2,rhob]]];
 Export[arg["--output"],<|"engine"->"Wolfram","version"->$Version,"source_sha256"->FileHash[$InputFileName,"SHA256","HexString"],"input_sha256"->FileHash[arg["--input"],"SHA256","HexString"],"complete"->True,"rows"->rows|>,"RawJSON"];Print[Length[rows]];

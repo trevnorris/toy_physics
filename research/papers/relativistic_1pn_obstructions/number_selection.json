@@ -416,6 +416,69 @@
     "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
   },
   {
+    "key": "rho-AU-q1",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      17,
+      "rho3_min_kg_m3"
+    ],
+    "format": ".4g",
+    "units": "kg/m^3",
+    "scale": "1",
+    "scope": "Conditional saved drain-to-mass normalization, including 4pi; not a measured density"
+  },
+  {
+    "key": "rho-AU-q001",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      18,
+      "rho3_min_kg_m3"
+    ],
+    "format": ".4g",
+    "units": "kg/m^3",
+    "scale": "1",
+    "scope": "Conditional saved drain-to-mass normalization, including 4pi; not a measured density"
+  },
+  {
+    "key": "density-qtol-tight",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+    "pointer": [
+      "rows",
+      18,
+      "tolerance_times_u2"
+    ],
+    "format": ".2g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "T1-modulus-ratio",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+    "pointer": [
+      "config",
+      "K_div_over_K"
+    ],
+    "format": ".2g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
+    "key": "MICROSCOPE-altitude-km",
+    "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+    "pointer": [
+      "config",
+      "altitude_m"
+    ],
+    "format": ".0f",
+    "units": "km",
+    "scale": ".001",
+    "scope": "Saved conditional preparation; not a measurement of a microscopic medium"
+  },
+  {
     "key": "linear-index",
     "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
     "pointer": [
@@ -1858,6 +1921,150 @@
     "scope": "Explicit literature input or labeled comparator; see source record"
   },
   {
+    "key": "alpha2-solar",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "alpha2-solar"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Shapiro-lower",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Shapiro-lower"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Shapiro-upper",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Shapiro-upper"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Delva-mean",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Delva-mean"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Delva-sigma",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Delva-sigma"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Filzinger-mean",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Filzinger-mean"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "Filzinger-sigma",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "Filzinger-sigma"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "rho-critical",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "rho-critical"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "sensitivity-example",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "sensitivity-example"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "unplotted-T3b-scale",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "unplotted-T3b-scale"
+    ],
+    "format": ".0e",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "unplotted-T3a-min-mm",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "unplotted-T3a-min-mm"
+    ],
+    "format": ".6g",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
+    "key": "unplotted-T3a-max",
+    "source": "OBSERVATIONAL_INPUTS.json",
+    "pointer": [
+      "values",
+      "unplotted-T3a-max"
+    ],
+    "format": ".0e",
+    "units": "see primary-source record",
+    "scale": "1",
+    "scope": "Explicit literature input or labeled comparator; see source record"
+  },
+  {
     "key": "FP-heavy",
     "source": "calculations/results/verification_summary.json",
     "pointer": [
@@ -1890,7 +2097,7 @@
     "source": "calculations/results/verification_summary.json",
     "pointer": [
       "checks",
-      2508,
+      2682,
       "sympy"
     ],
     "record_id": "display.c13_chosen_lower",
@@ -1904,7 +2111,7 @@
     "source": "calculations/results/verification_summary.json",
     "pointer": [
       "checks",
-      2510,
+      2684,
       "sympy"
     ],
     "record_id": "display.c13_upper",
@@ -1918,7 +2125,7 @@
     "source": "calculations/results/verification_summary.json",
     "pointer": [
       "checks",
-      2509,
+      2683,
       "sympy"
     ],
     "record_id": "display.c13_published_lower",
@@ -1932,7 +2139,7 @@
     "source": "calculations/results/verification_summary.json",
     "pointer": [
       "checks",
-      2503,
+      2661,
       "sympy"
     ],
     "record_id": "display.J1738_symmetric",
@@ -1946,10 +2153,122 @@
     "source": "calculations/results/verification_summary.json",
     "pointer": [
       "checks",
-      2502,
+      2659,
       "sympy"
     ],
     "record_id": "display.J1738_loss",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "S2-alpha1-fit",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      373,
+      "sympy"
+    ],
+    "record_id": "s2.ppn_alpha1_fitted",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "slab-soft-scale",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2720,
+      "sympy"
+    ],
+    "record_id": "display.slab_soft_scale",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "slab-Cassini-beta",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2718,
+      "sympy"
+    ],
+    "record_id": "display.slab_Cassini_beta_upper",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "J1738-sensitivity-example",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2660,
+      "sympy"
+    ],
+    "record_id": "display.J1738_sensitivity_example",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "rho-ratio-q1",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2690,
+      "sympy"
+    ],
+    "record_id": "display.density_critical_ratio_q1",
+    "format": ".1g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "rho-ratio-q001",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2689,
+      "sympy"
+    ],
+    "record_id": "display.density_critical_ratio_q001",
+    "format": ".1g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "Shapiro-flat-difference",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2714,
+      "sympy"
+    ],
+    "record_id": "display.shapiro_difference",
+    "format": ".6g",
+    "units": "dimensionless",
+    "scale": "1",
+    "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion"
+  },
+  {
+    "key": "Shapiro-flat-magnitude",
+    "source": "calculations/results/verification_summary.json",
+    "pointer": [
+      "checks",
+      2717,
+      "sympy"
+    ],
+    "record_id": "display.shapiro_magnitude",
     "format": ".6g",
     "units": "dimensionless",
     "scale": "1",

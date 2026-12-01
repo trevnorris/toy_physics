@@ -43,5 +43,64 @@
     "Cherenkov_chosen": "1/1000000000000000",
     "Cherenkov_published": "2/1000000000000000"
   },
-  "observation_audit_provenance": "J1738: Freire et al. 1205.1450 Eqs. 13\u201314 and Table 1; GW upper: Abbott et al. 1710.05834 abstract; Cherenkov published: Moore\u2013Nelson hep-ph/0106220 abstract; chosen and z are declared envelope choices. See OBSERVATIONAL_INPUTS.json and LITERATURE.md."
+  "observation_audit_provenance": "J1738: Freire et al. 1205.1450 Eqs. 13\u201314 and Table 1; GW upper: Abbott et al. 1710.05834 abstract; Cherenkov published: Moore\u2013Nelson hep-ph/0106220 abstract; chosen and z are declared envelope choices. See OBSERVATIONAL_INPUTS.json and LITERATURE.md.",
+  "path1_inputs": {
+    "alphaH": "663522999114583/2500000000000000",
+    "Cassini_gamma_budget": "413/6250000",
+    "J1738_f_ds2": "11425296739516367/5000000000000000000000",
+    "rho_AU_q1": "9576459796079309/2000000000000",
+    "rho_AU_q001": "2394114949019827/5000000000",
+    "sensitivity_example": "1/5",
+    "rho_critical_reference": "17/2000000000000000000000000000"
+  },
+  "path1_input_provenance": {
+    "alphaH": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "config",
+        "alpha_H"
+      ],
+      "sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc"
+    },
+    "Cassini_gamma_budget": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "rows",
+        0,
+        "Cassini_gamma_abs_budget"
+      ],
+      "sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61"
+    },
+    "J1738_f_ds2": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage2_summary.json",
+      "pointer": [
+        "rows",
+        1,
+        "f_Delta_s_squared_upper_T3b"
+      ],
+      "sha256": "1bf2045a964d29ebc9a6708984e3a2f299fb52525a2474f54a811d17ca7a980f"
+    },
+    "rho_AU_q1": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        17,
+        "rho3_min_kg_m3"
+      ],
+      "sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc"
+    },
+    "rho_AU_q001": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        18,
+        "rho3_min_kg_m3"
+      ],
+      "sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc"
+    }
+  },
+  "path1_declared_examples": {
+    "sensitivity_example": "Illustrative Brans-Dicke-like NS/WD sensitivity contrast, not computed for a star.",
+    "rho_critical_reference": "Rounded contextual critical-density benchmark in SI, about 8.5e-27 kg/m^3 for Planck base-LambdaCDM H0 about 67.4 km/s/Mpc; not a medium measurement or likelihood."
+  }
 }

@@ -225,6 +225,33 @@
     ]
   },
   {
+    "equation": "s2ppn",
+    "status": "coefficient matching to the declared semi-conservative weak-body reference; no photon metric inferred",
+    "paired_records": {
+      "s2.ppn_": [
+        "s2.ppn_alpha1",
+        "s2.ppn_alpha1_fitted",
+        "s2.ppn_alpha2",
+        "s2.ppn_beta",
+        "s2.ppn_boost_residual",
+        "s2.ppn_gamma",
+        "s2.ppn_noframe_chi",
+        "s2.ppn_noframe_kappa",
+        "s2.ppn_nu_line",
+        "s2.ppn_pair_residual",
+        "s2.ppn_ratio",
+        "s2.ppn_ratio_residual"
+      ]
+    },
+    "dimension_checks": [
+      "path1_ppn.1",
+      "path1_ppn.2",
+      "path1_ppn.3",
+      "path1_ppn.4",
+      "path1_ppn.5"
+    ]
+  },
+  {
     "equation": "boost",
     "status": "derived within declared action",
     "paired_records": {
@@ -425,6 +452,25 @@
     ]
   },
   {
+    "equation": "slabscale",
+    "status": "overall positive static-functional scaling; no dynamical stability conclusion",
+    "paired_records": {
+      "slab.scale_": [
+        "slab.scale_EL_residual",
+        "slab.scale_force_residual",
+        "slab.scale_fraction",
+        "slab.scale_profile_residual",
+        "slab.scale_range_residual"
+      ]
+    },
+    "dimension_checks": [
+      "path1_slab.1",
+      "path1_slab.2",
+      "path1_slab.3",
+      "path1_slab.4"
+    ]
+  },
+  {
     "equation": "optics",
     "status": "constitutive optical index imposed; coefficients matched to isotropic GR",
     "paired_records": {
@@ -442,6 +488,24 @@
       "optics.1",
       "optics.2",
       "optics.3"
+    ]
+  },
+  {
+    "equation": "opticaldeflection",
+    "status": "central isotropic optical ray; fixed asymptotic impact parameter, coordinate identification stipulated",
+    "paired_records": {
+      "display.optics_": [
+        "display.optics_GR_deflection2",
+        "display.optics_deflection1",
+        "display.optics_deflection2",
+        "display.optics_ray_ode_residual"
+      ]
+    },
+    "dimension_checks": [
+      "optics.1",
+      "optics.2",
+      "optics.3",
+      "path1_optics.1"
     ]
   },
   {
@@ -466,14 +530,25 @@
   },
   {
     "equation": "densityfloor",
-    "status": "conditional dimensional/gravitational response estimate, order-one factors unspecified",
+    "status": "conditional drain-to-mass normalization; radial comparison radius L and u=GM/(Lc^2)",
     "paired_records": {
       "density.": [
         "density.Lmed",
         "density.floor"
+      ],
+      "display.density_": [
+        "display.density_critical_ratio_q001",
+        "display.density_critical_ratio_q1",
+        "display.density_flow2",
+        "display.density_flow_length_residual",
+        "display.density_qtol_floor"
       ]
     },
     "dimension_checks": [
+      "path1_density.1",
+      "path1_density.2",
+      "path1_density.3",
+      "path1_density.4",
       "density_floor.1",
       "density_floor.2"
     ]
@@ -860,6 +935,46 @@
       ],
       "aether.speed_inverse": [
         "aether.speed_inverse"
+      ]
+    },
+    "dimension_checks": [
+      "aether.1",
+      "aether.2",
+      "aether.3",
+      "aether.4",
+      "aether.5"
+    ]
+  },
+  {
+    "equation": "aetherlimit",
+    "status": "path q=c13 to zero on exact zero-PPN surface at fixed nonzero c1; raw scalar endpoint is indeterminate",
+    "paired_records": {
+      "display.aether_path_": [
+        "display.aether_path_c123",
+        "display.aether_path_c14",
+        "display.aether_path_c2",
+        "display.aether_path_c3",
+        "display.aether_path_c4"
+      ],
+      "display.aether_endpoint_": [
+        "display.aether_endpoint_c123",
+        "display.aether_endpoint_c14",
+        "display.aether_endpoint_c2",
+        "display.aether_endpoint_c3",
+        "display.aether_endpoint_c4"
+      ],
+      "display.aether_vector_path": [
+        "display.aether_vector_path"
+      ],
+      "display.aether_vector_pole_coefficient": [
+        "display.aether_vector_pole_coefficient"
+      ],
+      "display.aether_scalar_": [
+        "display.aether_scalar_endpoint_denominator",
+        "display.aether_scalar_endpoint_numerator",
+        "display.aether_scalar_path",
+        "display.aether_scalar_path_limit",
+        "display.aether_scalar_speed"
       ]
     },
     "dimension_checks": [

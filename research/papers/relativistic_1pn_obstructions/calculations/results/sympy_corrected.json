@@ -2,8 +2,8 @@
   "engine": "SymPy",
   "version": "1.14.0",
   "python": "3.12.3",
-  "source_sha256": "c62afc93b8f8a18d127b0ae54de4eb4afba734c9368114d5d4c8205761f3e579",
-  "input_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+  "source_sha256": "1b4bae6c3389ba5218ad64fd94580c2a0229d1aa53fb1afbb119ec1c5dc29f65",
+  "input_sha256": "8e6ec0c88238f7df50bb49cde5b5dfae451917614a6b519202ab68a25d47689b",
   "rows": [
     {
       "id": "slab.variation",
@@ -39,6 +39,31 @@
       "id": "slab.fraction",
       "kind": "exact",
       "expression": "4*bt/al^2"
+    },
+    {
+      "id": "slab.scale_EL_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "slab.scale_profile_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "slab.scale_range_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "slab.scale_force_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "slab.scale_fraction",
+      "kind": "exact",
+      "expression": "4*bt*soft/al^2"
     },
     {
       "id": "s1.parent",
@@ -259,6 +284,66 @@
       "id": "s2.fitted_boost_coefficient",
       "kind": "exact",
       "expression": "7/2"
+    },
+    {
+      "id": "s2.ppn_gamma",
+      "kind": "exact",
+      "expression": "(1/2)*kap - 1/2"
+    },
+    {
+      "id": "s2.ppn_alpha1",
+      "kind": "exact",
+      "expression": "-2*kap - 2"
+    },
+    {
+      "id": "s2.ppn_alpha2",
+      "kind": "exact",
+      "expression": "cc^2/cs^2 - 1"
+    },
+    {
+      "id": "s2.ppn_beta",
+      "kind": "exact",
+      "expression": "1/2"
+    },
+    {
+      "id": "s2.ppn_pair_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "s2.ppn_ratio",
+      "kind": "exact",
+      "expression": "(1/6)*(cs^2*(2*kap + 1)*(ma + mb)^2 - ma*mb*(cc^2 + 4*cs^2*(kap + 1) - cs^2))/(cs^2*(ma + mb)^2)"
+    },
+    {
+      "id": "s2.ppn_ratio_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "s2.ppn_boost_residual",
+      "kind": "exact",
+      "expression": "0"
+    },
+    {
+      "id": "s2.ppn_alpha1_fitted",
+      "kind": "exact",
+      "expression": "-7"
+    },
+    {
+      "id": "s2.ppn_nu_line",
+      "kind": "exact",
+      "expression": "-cc^2/cs^2 - 13"
+    },
+    {
+      "id": "s2.ppn_noframe_kappa",
+      "kind": "exact",
+      "expression": "-1"
+    },
+    {
+      "id": "s2.ppn_noframe_chi",
+      "kind": "exact",
+      "expression": "1"
     },
     {
       "id": "s1.form_control_charge",

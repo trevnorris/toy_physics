@@ -26,7 +26,7 @@ def main():
   body.append(' & '.join(cells)+(r'\\*[5pt]' if i%2==0 else r'\\[5pt]'))
  (o/'ledger.tex').write_text(top+'\n'+'\n'.join(body)+r'\bottomrule\end{longtable}\endgroup'+'\n')
  head=r'Symbol & Dimension & Meaning\\\midrule'
- top=r'\begin{longtable}{@{}P{.24\linewidth}P{.20\linewidth}P{.51\linewidth}@{}}'+'\n'+r'\caption{Trilogy notation and dimensions in the basis $[M,L,T,Q,\Theta]$.}\label{tab:notation}\\\toprule '+head+r'\endfirsthead\toprule '+head+r'\endhead'
+ top=r'\begin{longtable}{@{}P{.24\linewidth}P{.20\linewidth}P{.51\linewidth}@{}}'+'\n'+r'\caption{Notation for Papers 1--3 and dimensions in the basis $[M,L,T,Q,\Theta]$.}\label{tab:notation}\\\toprule '+head+r'\endfirsthead\toprule '+head+r'\endhead'
  body=['$'+row[0]+'$ & $'+row[1].replace(',',r',\allowbreak{}')+'$ & '+row[2]+r'\\[3pt]' for row in notation]
  (o/'notation.tex').write_text(top+'\n'+'\n'.join(body)+r'\bottomrule\end{longtable}'+'\n')
  print(json.dumps({'ledger_rows':len(ledger),'notation_rows':len(notation)}))

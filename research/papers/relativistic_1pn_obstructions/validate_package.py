@@ -2,6 +2,7 @@
 """Integrity/coverage validation, not an expected-physics-answer test."""
 import argparse,hashlib,json,re,subprocess
 from pathlib import Path
+from fractions import Fraction
 
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
@@ -52,6 +53,7 @@ def main():
   if 'source_sha256' in row:check('number_source:'+key,sha(root/row['source'])==row['source_sha256'])
   check('number_display:'+key,r'\csname number-'+key+r'\endcsname{'+row['display_tex']+'}' in (root/'numbers.tex').read_text())
  check('no_empirical_decimal_literals',not re.search(r'(?<![A-Za-z0-9])\d+\.\d+',text.split(r'\begin{document}',1)[-1]),re.findall(r'(?<![A-Za-z0-9])\d+\.\d+',text.split(r'\begin{document}',1)[-1]))
+ for key,expected_count in [('dimension-positive',sum(r['equation']!='negative_control' for r in spec['checks'])),('dimension-invalid',sum(r['equation']=='negative_control' for r in spec['checks'])),('dimension-inherited',inherited_checked),('dimension-symbols',len(spec['symbols']))]:check('dimension_count_macro:'+key,int(numbers[key]['full_literal'])==expected_count)
  for row in read('CLAIM_EVIDENCE.json')['claims']:
   for evidence in row['evidence']:
    check('claim_hash:'+row['id']+':'+evidence['path'],sha(root/evidence['path'])==evidence['sha256'])
@@ -84,12 +86,32 @@ def main():
  check('comparator_output',comp['output_sha256']==sha(root/comp['output']))
  check('comparator_inputs',comp['input_sha256']==comparison['sources'])
  check('round2_literal_report',sha(root/'reviews/round2_opus_report.md')=='dc9689accbb5ec86b1279b2bc0842f33b184611b6b5a87c3a99c6d040db03be1')
+ check('prior_ai_review_literal_report',sha(root/'reviews/external_physics_report.md')=='e7ba3cb5b7ad3ecda051eaaa83a78c28ae614b1cca3e3ab7f0856cfa8192251b')
+ polish=read('reviews/FINAL_POLISH_INPUTS.json')
+ check('ai_review_round2_literal',sha(root/'reviews/ai_physics_review_round2.md')==polish['ai_review_round2_sha256'])
+ for name,digest in polish['calculations'].items():check('final_polish_unchanged:'+name,sha(root/name)==digest)
+ appendix=(root/'appendices.tex').read_text()+'\n'+(root/'tables/ledger.tex').read_text()+'\n'+(root/'tables/notation.tex').read_text()
+ check('appendix_process_metadata_removed',not re.search(r'e3c81cde|93383407|SCOPED CLEAR|REVISE|Round [123]|Stage [12]|\b(?:B1|N2|N3|N8|R3|R4)\b|external physics referee|radius.three|step ten',appendix))
+ check('appendix_reproducibility_pointer','REPRODUCIBILITY.md' in appendix and r'SOURCE\_MANIFEST.json' in appendix)
+ obs=read('OBSERVATIONAL_INPUTS.json');solar=obs['sources']['alpha2-solar']
+ check('solar_ppn_normalization',Fraction(obs['values']['alpha2-solar'])==Fraction(solar['printed_bound'])*Fraction(solar['standard_ppn_conversion_factor']) and 'FreireWex2024' in (root/'references.bib').read_text())
+ for key in ['rho-ratio-q1','rho-ratio-q001']:
+  number=numbers[key];paired=comparison['checks'][number['pointer'][1]]['sympy']
+  check('density_ratio_full_literal:'+key,number['format']=='.1g' and Fraction(number['full_literal'].replace(' ',''))==Fraction(paired.replace(' ','')))
+ config=read('calculations/verification_config.json')
+ for key,pin in config['path1_input_provenance'].items():
+  value=read(pin['source'])
+  for part in pin['pointer']:value=value[part]
+  check('path1_input_pin:'+key,sha(root/pin['source'])==pin['sha256'] and Fraction(str(value))==Fraction(config['path1_inputs'][key]))
+ literature=read('LITERATURE_VERIFICATION.json');check('path1_primary_source_records',all(r.get('urls') and r.get('locator') and r.get('access') and r.get('checked') for r in literature['records']))
+ maintext=(root/'manuscript.tex').read_text().split(r'\section{Question',1)[1].split(r'\appendix',1)[0]
+ check('main_text_process_metadata_removed',not re.search(r'e3c81cde|Stage [12]|SCOPED CLEAR|REVISE|Round [123]|\b(?:B1|N2|N3|N8|R3|R4)\b|hash pins|frozen|saved live',maintext))
  record=numbers['TT-absolute-precursor-exponent'];check('precursor_local_provenance',record['source'].startswith('evidence/') and len(record.get('pointers',[]))==12 and bool(record.get('operation')) and len(record.get('operands',[]))==3)
  # Names are explicitly disambiguated; this lint is additional to human notation review.
  check('eta_not_mass_ratio',not re.search(r'\\eta\s*=\s*(?:m_1|\\nu)',text));check('gamma_no_bare',not re.search(r'(?<!c_)\\gamma(?!_|[A-Za-z])',text));check('no_target_assertions',all(not re.search(r'\bassert\b|\bAssert\[', (root/'calculations'/f).read_text()) for f in [p[1] for p in pairs]))
  citekeys=set(k for match in re.findall(r'\\cite\{([^}]+)\}',text) for k in match.split(','));bibkeys=set(re.findall(r'@\w+\{([^,]+),',(root/'references.bib').read_text()));check('citation_keys',citekeys<=bibkeys)
  if not a.skip_build:
-  log=(root/'build/manuscript.log').read_text();check('latex_no_errors',not re.search(r'^!|Fatal error|Undefined control sequence',log,re.M));check('latex_no_overfull','Overfull' not in log);check('latex_references_resolved',not re.search(r'undefined|multiply defined|Rerun to get',log));info=(root/'build/pdfinfo.txt').read_text();pages=int(re.search(r'Pages:\s+(\d+)',info)[1]);check('pdf_matches_build',sha(root/'manuscript.pdf')==read('build/BUILD_RESULT.json')['pdf_sha256'])
+  log=(root/'build/manuscript.log').read_text();check('latex_no_errors',not re.search(r'^!|Fatal error|Undefined control sequence',log,re.M));check('latex_no_overfull','Overfull' not in log);check('latex_no_warnings',not re.search(r'Warning:|Underfull',log));check('latex_references_resolved',not re.search(r'undefined|multiply defined|Rerun to get',log));info=(root/'build/pdfinfo.txt').read_text();pages=int(re.search(r'Pages:\s+(\d+)',info)[1]);check('pdf_matches_build',sha(root/'manuscript.pdf')==read('build/BUILD_RESULT.json')['pdf_sha256'])
  else:pages=None
  result={'baseline':manifest['baseline_commit'],'scope':'Author integrity and mapped coverage validation; not independent scientific review','counts':{'checks':len(checks),'passed':sum(r['ok'] for r in checks),'source_files':len(manifest['files']),'stage1_pins':pins,'stage2_pins':stage2pins,'historical_runs_preserved':19,'paired_records':comparison['counts']['compared'],'paired_by_layer':comparison['counts']['by_layer'],'paired_by_class':comparison['counts']['by_class'],'display_equations':len(equations),'stage2_methods_displays':len(literal),'positive_dimensions':sum(not r['deliberate_invalid'] for r in dimchecks),'invalid_controls':sum(r['deliberate_invalid'] for r in dimchecks),'inherited_dimensions_recomputed':inherited_checked,'symbols':len(spec['symbols']),'number_macros':len(numbers),'claims':len(read('CLAIM_EVIDENCE.json')['claims']),'vector_figures':len(figures['figures']),'pdf_pages':pages},'checks':checks,'failures':[r for r in checks if not r['ok']]}
  (out/'VALIDATION.json').write_text(json.dumps(result,indent=2)+'\n');(out/'DISPLAY_COVERAGE.json').write_text(json.dumps(coverage,indent=2)+'\n');(out/'DIMENSION_RESULTS.json').write_text(json.dumps(dimchecks,indent=2)+'\n');print(json.dumps({'counts':result['counts'],'failures':result['failures']}))

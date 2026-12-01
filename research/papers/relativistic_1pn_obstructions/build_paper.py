@@ -13,6 +13,8 @@ def main():
  pdf=out/'manuscript.pdf';shutil.copyfile(pdf,root/'manuscript.pdf');info=subprocess.check_output(['pdfinfo',str(pdf)],text=True);(out/'pdfinfo.txt').write_text(info)
  subprocess.run(['pdftotext','-layout',str(pdf),str(out/'manuscript-extracted.txt')],check=True)
  if a.render:
-  (out/'pages').mkdir(exist_ok=True);subprocess.run(['pdftoppm','-r','95','-png',str(pdf),str(out/'pages'/'page')],check=True)
+  (out/'pages').mkdir(exist_ok=True)
+  for oldpage in (out/'pages').glob('page-*.png'):oldpage.unlink()
+  subprocess.run(['pdftoppm','-r','95','-png',str(pdf),str(out/'pages'/'page')],check=True)
  result={'commands':commands,'pdf_sha256':hashlib.sha256(pdf.read_bytes()).hexdigest(),'pdfinfo':info,'build_script_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest()};(out/'BUILD_RESULT.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({'pdf_sha256':result['pdf_sha256']}))
 if __name__=='__main__':main()

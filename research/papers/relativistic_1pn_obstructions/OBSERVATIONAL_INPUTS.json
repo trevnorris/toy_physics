@@ -13,7 +13,19 @@
     "alpha2-pulsar": "1.6e-9",
     "B1913-published-mass1": "1.438",
     "B1913-published-mass2": "1.390",
-    "B1913-budget-percent": "0.2"
+    "B1913-budget-percent": "0.2",
+    "alpha2-solar": "2.4e-7",
+    "Shapiro-lower": "-2.6e-7",
+    "Shapiro-upper": "1.2e-6",
+    "Delva-mean": "1.9e-6",
+    "Delva-sigma": "2.48e-5",
+    "Filzinger-mean": "-2.4e-9",
+    "Filzinger-sigma": "3.0e-9",
+    "rho-critical": "8.5e-27",
+    "sensitivity-example": "0.2",
+    "unplotted-T3b-scale": "1e10",
+    "unplotted-T3a-min-mm": "1",
+    "unplotted-T3a-max": "1e5"
   },
   "sources": {
     "J1738": {
@@ -41,6 +53,53 @@
       "url": "https://arxiv.org/abs/1606.02744",
       "locator": "Abstract",
       "qualification": "Published updated masses differ from frozen illustrative masses."
+    },
+    "alpha1": {
+      "url": "https://link.springer.com/article/10.12942/lrr-2014-4",
+      "locator": "Preferred-frame tests / lunar laser ranging",
+      "qualification": "Order-of-magnitude weak-field benchmark, not a new observational fit."
+    },
+    "alpha2-solar": {
+      "url": "https://adsabs.harvard.edu/pdf/1987ApJ...320..871N",
+      "locator": "Nordtvedt Eq.(A2), printed bound; Freire & Wex 2024 Sec.5.4.2 footnote 32, normalization; Manchester 2015 PDF p.19, converted solar bound.",
+      "qualification": "Nordtvedt uses alpha2_N = alpha2_standard/2; multiply his printed 1.2e-7 by two to obtain the 2.4e-7 limit in Will standard PPN convention alpha2=chi-1. Assumes long-term initial solar spin alignment and preferred frame. Original scan retrieval previously timed out; source-indexed original text checked. Freire-Wex full-text footnote and Manchester PDF passage directly inspected for this correction.",
+      "normalization_urls": [
+        "https://arxiv.org/html/2407.16540v1#S5.SS4.SSS2",
+        "https://arxiv.org/pdf/1502.05474"
+      ],
+      "printed_bound": "1.2e-7",
+      "standard_ppn_conversion_factor": "2"
+    },
+    "Shapiro": {
+      "url": "https://arxiv.org/pdf/1710.05834",
+      "locator": "Section 4.3, Eq.(4), PDF p.7",
+      "qualification": "Signed gamma_GW-gamma_EM endpoints; conservative Milky-Way model outside 100 kpc and the paper's emission-time interval. Separate from a uniform speed offset, not model-independent."
+    },
+    "Delva": {
+      "url": "https://arxiv.org/abs/1812.03711",
+      "locator": "Abstract",
+      "qualification": "Fractional redshift anomaly (+0.19 +/- 2.48)*1e-5 at one sigma; both values converted to absolute dimensionless form."
+    },
+    "Filzinger": {
+      "url": "https://arxiv.org/pdf/2301.03433",
+      "locator": "Eq.(10), PDF p.5",
+      "qualification": "Dimensionless d ln alpha / d(U/c^2) = (-2.4 +/- 3.0)*1e-9; not the distinct temporal-drift result."
+    },
+    "rho-critical": {
+      "url": "https://arxiv.org/abs/1807.06209",
+      "locator": "Abstract H0=67.4 km/s/Mpc in base LambdaCDM",
+      "qualification": "Rounded contextual critical-density scale 8.5e-27 kg/m^3, not a quoted directly measured density or an additional statistical limit."
+    },
+    "sensitivity-example": {
+      "url": "https://arxiv.org/abs/1801.08999",
+      "locator": "Sections 1-2 sensitivity definitions; manuscript illustrative choice",
+      "qualification": "Delta s=0.2 is an explicitly chosen Brans-Dicke-like example, not calculated for J1738 or inferred from this reference."
+    },
+    "unplotted-ranges": {
+      "url": "https://arxiv.org/abs/hep-ph/0307284",
+      "additional_url": "https://arxiv.org/abs/1207.2442",
+      "locator": "Range-dependent inverse-square and EP test context",
+      "qualification": "Rounded plot-orientation ranges chosen for discussion; not numerical exclusion boundaries imported from these reviews."
     }
   }
 }

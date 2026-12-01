@@ -1,7 +1,7 @@
 {
   "inputs": {
-    "calculations/results/verification_summary.json": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
-    "PARAMETER_LEDGER.json": "cbfeeb9fd16dcbbfd9107b5c946f21d6a7ffe2432a82265048c73397dcd2936d",
+    "calculations/results/verification_summary.json": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+    "PARAMETER_LEDGER.json": "ddafecf18d8a3dc90ff9704e8f4f979148d8034ce892dd4bbda8f8b694117148",
     "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_summary.json": "5bbd138b8e5ad9fed0249b451bb626b3271e47302597affe338ddd69685549f9",
     "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_strength_summary.json": "c284fda7dba5668b87498871219dc46e1d9374ee930c48d693ae09e220ea4af9",
     "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
@@ -13,12 +13,12 @@
   "figures": [
     {
       "file": "figures/trilogy_ledger.pdf",
-      "sha256": "b8c2a42fa29a11ef17ff86a44f66ce8a8f65c1f279d1299a5b2949fb0fc55e9e",
+      "sha256": "a8e545e4362e0362f2443b79e4d9759efa5b5436bcc07904cb34e854fa9bdf84",
       "scope": "Diagram of stipulated inputs, conditional consequences and unclosed fixed-action handoff; not a derivation across dashed links."
     },
     {
       "file": "figures/orbits.pdf",
-      "sha256": "22bfce466ea3aeac514fa1f3e59435e8a48b6538b400e249839193573f9743ba",
+      "sha256": "8f45e515cc43970e60d9938370df111abb0fd3b7f408f1511e5b7fbc8e168f99",
       "scope": "Saved Hamiltonian-truncated orbits and strength controls; residuals are not physical 2PN predictions."
     },
     {
@@ -33,8 +33,8 @@
     },
     {
       "file": "figures/quadrupole.pdf",
-      "sha256": "167cea658e4f7f5822898f4c2cce0690f768b8bdcf460777e606111555dd7d54",
-      "scope": "Saved 95-cubed quadrupole run compared to pinned continuum values and source-width factors; no PDE replay or convergence claim."
+      "sha256": "3814c69ea73e5fda8d48be8910ea7bf0377383f5db1ae3635b6f9046fd4d3935",
+      "scope": "Computed 95-cubed quadrupole run compared to pinned continuum values and source-width factors; no PDE replay or convergence claim."
     },
     {
       "file": "figures/binary_harmonics.pdf",
@@ -42,6 +42,6 @@
       "scope": "Reweighted saved harmonics at fixed charges/orbits. Universal quadrupole separate; no static Yukawa double suppression and no strong-field inference."
     }
   ],
-  "renderer_sha256": "c3a90fcbcf1e2b197fbf696db5c9b803e2072ac77a90fc274a7e719b44ce02f6",
+  "renderer_sha256": "41a113318563ee65866122e803457574ce6fc8e7ba65f0e25bc2f54e904324b7",
   "policy": "No raster data or historical simulation replay; analytic plotting is labeled."
 }

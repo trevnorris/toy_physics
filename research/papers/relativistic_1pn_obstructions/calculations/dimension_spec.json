@@ -3706,6 +3706,90 @@
       "rhs": "hslab"
     },
     {
+      "id": "path1_ppn.1",
+      "equation": "path1_ppn",
+      "lhs": "kappa-1",
+      "rhs": "gammaPPN"
+    },
+    {
+      "id": "path1_ppn.2",
+      "equation": "path1_ppn",
+      "lhs": "kappa+1",
+      "rhs": "alpha1"
+    },
+    {
+      "id": "path1_ppn.3",
+      "equation": "path1_ppn",
+      "lhs": "c**2/cs**2-1",
+      "rhs": "alpha2"
+    },
+    {
+      "id": "path1_ppn.4",
+      "equation": "path1_ppn",
+      "lhs": "2*alpha1-alpha2",
+      "rhs": "unitless"
+    },
+    {
+      "id": "path1_ppn.5",
+      "equation": "path1_ppn",
+      "lhs": "(2+2*gammaPPN-betaPPN)/3+(2*alpha1-alpha2)*nu/6",
+      "rhs": "unitless"
+    },
+    {
+      "id": "path1_slab.1",
+      "equation": "path1_slab",
+      "lhs": "unitless*TH",
+      "rhs": "TH"
+    },
+    {
+      "id": "path1_slab.2",
+      "equation": "path1_slab",
+      "lhs": "unitless*V",
+      "rhs": "V"
+    },
+    {
+      "id": "path1_slab.3",
+      "equation": "path1_slab",
+      "lhs": "unitless*lambdaH",
+      "rhs": "lambdaH"
+    },
+    {
+      "id": "path1_slab.4",
+      "equation": "path1_slab",
+      "lhs": "betaT/alphaH**2",
+      "rhs": "unitless"
+    },
+    {
+      "id": "path1_optics.1",
+      "equation": "path1_optics",
+      "lhs": "(G*M/(r*c**2))**2",
+      "rhs": "unitless"
+    },
+    {
+      "id": "path1_density.1",
+      "equation": "path1_density",
+      "lhs": "(v/c)**2",
+      "rhs": "qtol*u**2"
+    },
+    {
+      "id": "path1_density.2",
+      "equation": "path1_density",
+      "lhs": "Lmed**2/r**2",
+      "rhs": "qtol"
+    },
+    {
+      "id": "path1_density.3",
+      "equation": "path1_density",
+      "lhs": "rho3/rho",
+      "rhs": "unitless"
+    },
+    {
+      "id": "path1_density.4",
+      "equation": "path1_density",
+      "lhs": "rho3*c**2",
+      "rhs": "V"
+    },
+    {
       "id": "density_floor.1",
       "equation": "density_floor",
       "lhs": "c/(G*rho3)**(1/2)",

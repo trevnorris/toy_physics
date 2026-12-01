@@ -513,6 +513,84 @@
       "full_literal": "3.7855338197350954",
       "display_tex": "3.78553"
     },
+    "rho-AU-q1": {
+      "key": "rho-AU-q1",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        17,
+        "rho3_min_kg_m3"
+      ],
+      "format": ".4g",
+      "units": "kg/m^3",
+      "scale": "1",
+      "scope": "Conditional saved drain-to-mass normalization, including 4pi; not a measured density",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "4788.2298980396545",
+      "display_tex": "4788"
+    },
+    "rho-AU-q001": {
+      "key": "rho-AU-q001",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        18,
+        "rho3_min_kg_m3"
+      ],
+      "format": ".4g",
+      "units": "kg/m^3",
+      "scale": "1",
+      "scope": "Conditional saved drain-to-mass normalization, including 4pi; not a measured density",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "478822.9898039654",
+      "display_tex": "4.788\\times10^{5}"
+    },
+    "density-qtol-tight": {
+      "key": "density-qtol-tight",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_algebra.json",
+      "pointer": [
+        "rows",
+        18,
+        "tolerance_times_u2"
+      ],
+      "format": ".2g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "990734919dae56da587f11d246e8c43b379a4640ec22ee2ca40f536600ae8ddc",
+      "full_literal": "0.01",
+      "display_tex": "0.01"
+    },
+    "T1-modulus-ratio": {
+      "key": "T1-modulus-ratio",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_quadrupole.json",
+      "pointer": [
+        "config",
+        "K_div_over_K"
+      ],
+      "format": ".2g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "0e69cf60cb2e7446eb25cee58d388f671de38c81ac178c5be2a1490c79b5e175",
+      "full_literal": "0.3",
+      "display_tex": "0.3"
+    },
+    "MICROSCOPE-altitude-km": {
+      "key": "MICROSCOPE-altitude-km",
+      "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_bounds.json",
+      "pointer": [
+        "config",
+        "altitude_m"
+      ],
+      "format": ".0f",
+      "units": "km",
+      "scale": ".001",
+      "scope": "Saved conditional preparation; not a measurement of a microscopic medium",
+      "source_sha256": "b7f274555d22b72884c661f4e6a6322df94d3e1e339fca2fffad009a600fcd61",
+      "full_literal": "710000.0",
+      "display_tex": "710"
+    },
     "linear-index": {
       "key": "linear-index",
       "source": "evidence/research/pde_ledger_v3/_measurements/unified_1pn_stage1_preflight.json",
@@ -2107,7 +2185,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "1.9",
       "display_tex": "1.9"
     },
@@ -2122,7 +2200,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "3.8",
       "display_tex": "3.8"
     },
@@ -2137,7 +2215,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "3.7",
       "display_tex": "3.7"
     },
@@ -2152,7 +2230,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "27.7",
       "display_tex": "27.7"
     },
@@ -2167,7 +2245,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "-3e-15",
       "display_tex": "-3\\times10^{-15}"
     },
@@ -2182,7 +2260,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "7e-16",
       "display_tex": "7\\times10^{-16}"
     },
@@ -2197,7 +2275,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "2e-15",
       "display_tex": "2\\times10^{-15}"
     },
@@ -2212,7 +2290,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "1e-15",
       "display_tex": "1\\times10^{-15}"
     },
@@ -2227,7 +2305,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "1e-4",
       "display_tex": "1\\times10^{-4}"
     },
@@ -2242,7 +2320,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "1.6e-9",
       "display_tex": "1.6\\times10^{-9}"
     },
@@ -2257,7 +2335,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "1.438",
       "display_tex": "1.438"
     },
@@ -2272,7 +2350,7 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "1.390",
       "display_tex": "1.39"
     },
@@ -2287,9 +2365,189 @@
       "units": "see primary-source record",
       "scale": "1",
       "scope": "Explicit literature input or labeled comparator; see source record",
-      "source_sha256": "915c775cf6bb1b2a3c2624232e60461245111651a19da5d803d56ef50162645b",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
       "full_literal": "0.2",
       "display_tex": "0.2"
+    },
+    "alpha2-solar": {
+      "key": "alpha2-solar",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "alpha2-solar"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "2.4e-7",
+      "display_tex": "2.4\\times10^{-7}"
+    },
+    "Shapiro-lower": {
+      "key": "Shapiro-lower",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Shapiro-lower"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "-2.6e-7",
+      "display_tex": "-2.6\\times10^{-7}"
+    },
+    "Shapiro-upper": {
+      "key": "Shapiro-upper",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Shapiro-upper"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "1.2e-6",
+      "display_tex": "1.2\\times10^{-6}"
+    },
+    "Delva-mean": {
+      "key": "Delva-mean",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Delva-mean"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "1.9e-6",
+      "display_tex": "1.9\\times10^{-6}"
+    },
+    "Delva-sigma": {
+      "key": "Delva-sigma",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Delva-sigma"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "2.48e-5",
+      "display_tex": "2.48\\times10^{-5}"
+    },
+    "Filzinger-mean": {
+      "key": "Filzinger-mean",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Filzinger-mean"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "-2.4e-9",
+      "display_tex": "-2.4\\times10^{-9}"
+    },
+    "Filzinger-sigma": {
+      "key": "Filzinger-sigma",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "Filzinger-sigma"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "3.0e-9",
+      "display_tex": "3\\times10^{-9}"
+    },
+    "rho-critical": {
+      "key": "rho-critical",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "rho-critical"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "8.5e-27",
+      "display_tex": "8.5\\times10^{-27}"
+    },
+    "sensitivity-example": {
+      "key": "sensitivity-example",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "sensitivity-example"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "0.2",
+      "display_tex": "0.2"
+    },
+    "unplotted-T3b-scale": {
+      "key": "unplotted-T3b-scale",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "unplotted-T3b-scale"
+      ],
+      "format": ".0e",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "1e10",
+      "display_tex": "1\\times10^{10}"
+    },
+    "unplotted-T3a-min-mm": {
+      "key": "unplotted-T3a-min-mm",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "unplotted-T3a-min-mm"
+      ],
+      "format": ".6g",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "1",
+      "display_tex": "1"
+    },
+    "unplotted-T3a-max": {
+      "key": "unplotted-T3a-max",
+      "source": "OBSERVATIONAL_INPUTS.json",
+      "pointer": [
+        "values",
+        "unplotted-T3a-max"
+      ],
+      "format": ".0e",
+      "units": "see primary-source record",
+      "scale": "1",
+      "scope": "Explicit literature input or labeled comparator; see source record",
+      "source_sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa",
+      "full_literal": "1e5",
+      "display_tex": "1\\times10^{5}"
     },
     "FP-heavy": {
       "key": "FP-heavy",
@@ -2304,7 +2562,7 @@
       "units": "dimensionless",
       "scale": "1",
       "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
-      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
       "full_literal": "14",
       "display_tex": "14"
     },
@@ -2321,7 +2579,7 @@
       "units": "dimensionless",
       "scale": "1",
       "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
-      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
       "full_literal": "-16",
       "display_tex": "-16"
     },
@@ -2330,7 +2588,7 @@
       "source": "calculations/results/verification_summary.json",
       "pointer": [
         "checks",
-        2508,
+        2682,
         "sympy"
       ],
       "record_id": "display.c13_chosen_lower",
@@ -2338,7 +2596,7 @@
       "units": "dimensionless",
       "scale": "1",
       "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
-      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
       "full_literal": "-1/500000000000000",
       "display_tex": "-2\\times10^{-15}"
     },
@@ -2347,7 +2605,7 @@
       "source": "calculations/results/verification_summary.json",
       "pointer": [
         "checks",
-        2510,
+        2684,
         "sympy"
       ],
       "record_id": "display.c13_upper",
@@ -2355,7 +2613,7 @@
       "units": "dimensionless",
       "scale": "1",
       "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
-      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
       "full_literal": "7/5000000000000000",
       "display_tex": "1.4\\times10^{-15}"
     },
@@ -2364,7 +2622,7 @@
       "source": "calculations/results/verification_summary.json",
       "pointer": [
         "checks",
-        2509,
+        2683,
         "sympy"
       ],
       "record_id": "display.c13_published_lower",
@@ -2372,7 +2630,7 @@
       "units": "dimensionless",
       "scale": "1",
       "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
-      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
       "full_literal": "-1/250000000000000",
       "display_tex": "-4\\times10^{-15}"
     },
@@ -2381,7 +2639,7 @@
       "source": "calculations/results/verification_summary.json",
       "pointer": [
         "checks",
-        2503,
+        2661,
         "sympy"
       ],
       "record_id": "display.J1738_symmetric",
@@ -2389,7 +2647,7 @@
       "units": "dimensionless",
       "scale": "1",
       "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
-      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
       "full_literal": "2337/6925",
       "display_tex": "0.337473"
     },
@@ -2398,7 +2656,7 @@
       "source": "calculations/results/verification_summary.json",
       "pointer": [
         "checks",
-        2502,
+        2659,
         "sympy"
       ],
       "record_id": "display.J1738_loss",
@@ -2406,9 +2664,145 @@
       "units": "dimensionless",
       "scale": "1",
       "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
-      "source_sha256": "99de4781a2cd47f7c4515d2d94df4dca0cc0eac9a35982a195777acee25e8cb1",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
       "full_literal": "1338/6925",
       "display_tex": "0.193213"
+    },
+    "S2-alpha1-fit": {
+      "key": "S2-alpha1-fit",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        373,
+        "sympy"
+      ],
+      "record_id": "s2.ppn_alpha1_fitted",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "-7",
+      "display_tex": "-7"
+    },
+    "slab-soft-scale": {
+      "key": "slab-soft-scale",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2720,
+        "sympy"
+      ],
+      "record_id": "display.slab_soft_scale",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "440262770354010912601963263889/25000000000000000000000000000000",
+      "display_tex": "0.0176105"
+    },
+    "slab-Cassini-beta": {
+      "key": "slab-Cassini-beta",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2718,
+        "sympy"
+      ],
+      "record_id": "display.slab_Cassini_beta_upper",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "181828524156206506904610827986157/312500000000000000000000000000000000000",
+      "display_tex": "5.81851\\times10^{-7}"
+    },
+    "J1738-sensitivity-example": {
+      "key": "J1738-sensitivity-example",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2660,
+        "sympy"
+      ],
+      "record_id": "display.J1738_sensitivity_example",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "11425296739516367/200000000000000000000",
+      "display_tex": "5.71265\\times10^{-5}"
+    },
+    "rho-ratio-q1": {
+      "key": "rho-ratio-q1",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2690,
+        "sympy"
+      ],
+      "record_id": "display.density_critical_ratio_q1",
+      "format": ".1g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "9576459796079309000000000000000/17",
+      "display_tex": "6\\times10^{29}"
+    },
+    "rho-ratio-q001": {
+      "key": "rho-ratio-q001",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2689,
+        "sympy"
+      ],
+      "record_id": "display.density_critical_ratio_q001",
+      "format": ".1g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "957645979607930800000000000000000/17",
+      "display_tex": "6\\times10^{31}"
+    },
+    "Shapiro-flat-difference": {
+      "key": "Shapiro-flat-difference",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2714,
+        "sympy"
+      ],
+      "record_id": "display.shapiro_difference",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "-2",
+      "display_tex": "-2"
+    },
+    "Shapiro-flat-magnitude": {
+      "key": "Shapiro-flat-magnitude",
+      "source": "calculations/results/verification_summary.json",
+      "pointer": [
+        "checks",
+        2717,
+        "sympy"
+      ],
+      "record_id": "display.shapiro_magnitude",
+      "format": ".6g",
+      "units": "dimensionless",
+      "scale": "1",
+      "scope": "Computed paired algebra; exact action pole or declared single-observable envelope/linear speed conversion",
+      "source_sha256": "f93cd462aeaa1fb2151c2be33a4ac168a09b1634f900291ae555f3413c13c4ad",
+      "full_literal": "2",
+      "display_tex": "2"
     },
     "FP-low": {
       "key": "FP-low",
@@ -2422,7 +2816,7 @@
       "units": "declared natural tensor units",
       "scale": "1",
       "scope": "Ablation preparation, not observational input",
-      "source_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "source_sha256": "8e6ec0c88238f7df50bb49cde5b5dfae451917614a6b519202ab68a25d47689b",
       "full_literal": "9/10",
       "display_tex": "0.9"
     },
@@ -2438,7 +2832,7 @@
       "units": "declared natural tensor units",
       "scale": "1",
       "scope": "Ablation preparation, not observational input",
-      "source_sha256": "047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+      "source_sha256": "8e6ec0c88238f7df50bb49cde5b5dfae451917614a6b519202ab68a25d47689b",
       "full_literal": "11/10",
       "display_tex": "1.1"
     },
@@ -2570,15 +2964,15 @@
     },
     "paired-derived-algebra": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "214",
-      "display_tex": "214",
+      "full_literal": "254",
+      "display_tex": "254",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
     "paired-dimensional-component": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "2060",
-      "display_tex": "2060",
+      "full_literal": "2200",
+      "display_tex": "2200",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
@@ -2591,8 +2985,8 @@
     },
     "paired-shared-formula-evaluation": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "83",
-      "display_tex": "83",
+      "full_literal": "92",
+      "display_tex": "92",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
@@ -2605,43 +2999,43 @@
     },
     "paired-layer-core": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "405",
-      "display_tex": "405",
+      "full_literal": "422",
+      "display_tex": "422",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
     "paired-layer-supplement": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "2097",
-      "display_tex": "2097",
+      "full_literal": "2237",
+      "display_tex": "2237",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
     "paired-layer-display": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "34",
-      "display_tex": "34",
+      "full_literal": "66",
+      "display_tex": "66",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
     "paired-derived-and-numerical": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "346",
-      "display_tex": "346",
+      "full_literal": "386",
+      "display_tex": "386",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
     "paired-count": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "2536",
-      "display_tex": "2536",
+      "full_literal": "2725",
+      "display_tex": "2725",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
     "paired-agree": {
       "source": "calculations/results/verification_summary.json",
-      "full_literal": "2536",
-      "display_tex": "2536",
+      "full_literal": "2725",
+      "display_tex": "2725",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
     },
@@ -2651,6 +3045,38 @@
       "display_tex": "339",
       "units": "metadata count",
       "scope": "Serialization/coverage count, not independent proofs"
+    },
+    "dimension-positive": {
+      "source": "calculations/dimension_spec.json",
+      "source_sha256": "ab974ea1226fd94223c6a2c1252e800b89b621e6614a9b776dc815b3a09f2248",
+      "full_literal": "162",
+      "display_tex": "162",
+      "units": "metadata count",
+      "scope": "Dimensional coverage count, not independent physical proofs"
+    },
+    "dimension-invalid": {
+      "source": "calculations/dimension_spec.json",
+      "source_sha256": "ab974ea1226fd94223c6a2c1252e800b89b621e6614a9b776dc815b3a09f2248",
+      "full_literal": "3",
+      "display_tex": "3",
+      "units": "metadata count",
+      "scope": "Dimensional coverage count, not independent physical proofs"
+    },
+    "dimension-inherited": {
+      "source": "calculations/dimension_spec.json",
+      "source_sha256": "ab974ea1226fd94223c6a2c1252e800b89b621e6614a9b776dc815b3a09f2248",
+      "full_literal": "110",
+      "display_tex": "110",
+      "units": "metadata count",
+      "scope": "Dimensional coverage count, not independent physical proofs"
+    },
+    "dimension-symbols": {
+      "source": "calculations/dimension_spec.json",
+      "source_sha256": "ab974ea1226fd94223c6a2c1252e800b89b621e6614a9b776dc815b3a09f2248",
+      "full_literal": "330",
+      "display_tex": "330",
+      "units": "metadata count",
+      "scope": "Dimensional coverage count, not independent physical proofs"
     }
   },
   "formatting": "Decimal rounding of original literals; scale changes explicitly declared. Exact integers in equations are algebra, not empirical numbers."

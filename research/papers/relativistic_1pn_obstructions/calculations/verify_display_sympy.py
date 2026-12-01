@@ -61,5 +61,48 @@ def main():
  emit('display.J1738_loss',(audit['z']*audit['J1738_minus']-audit['J1738_mean'])/audit['J1738_GR'])
  ds,c13=s.symbols('ds c13');inverse=s.solve(1/(1-c13)-(1+ds)**2,c13)[0];linear=s.diff(inverse,ds).subs(ds,0)*ds
  for key,speedshift in [('c13_upper',audit['GW_upper']),('c13_chosen_lower',-audit['Cherenkov_chosen']),('c13_published_lower',-audit['Cherenkov_published'])]:emit('display.'+key,linear.subs(ds,speedshift))
+ # Exact zero-PPN surface: distinguish endpoint substitution from its path limit.
+ c13=c1+c3;c14=c1+c4;c123=c1+c2+c3
+ q=s.Symbol('q');z4=s.solve(al1,c4)[0];z2=s.solve(compact.subs(c4,z4),c2)[0]
+ surface={c3:q-c1,c4:z4.subs(c3,q-c1),c2:z2.subs(c3,q-c1)}
+ for name,expr in [('c3',c3),('c4',c4),('c2',c2),('c14',c14),('c123',c123)]:
+  wired=s.factor(expr.subs(surface,simultaneous=True));emit('display.aether_path_'+name,wired);emit('display.aether_endpoint_'+name,wired.subs(q,0))
+ vnum=2*c1-c1*c1+c3*c3;vden=2*c14*(1-c13)
+ snum=c123*(2-c14);sden=c14*(1-c13)*(2+c13+3*c2)
+ vpath=s.factor((vnum/vden).subs(surface,simultaneous=True));spath=s.factor((snum/sden).subs(surface,simultaneous=True))
+ emit('display.aether_vector_path',vpath);emit('display.aether_vector_pole_coefficient',s.limit(q*vpath,q,0))
+ emit('display.aether_scalar_path',spath);emit('display.aether_scalar_path_limit',s.limit(spath,q,0))
+ emit('display.aether_scalar_endpoint_numerator',snum.subs(surface,simultaneous=True).subs(q,0))
+ emit('display.aether_scalar_endpoint_denominator',sden.subs(surface,simultaneous=True).subs(q,0))
+ # Central optical ray: y=b/r, n=1+a1o*g*y+a2o*g^2*y^2, g=GM/(bc^2).
+ # The ray first integral gives y''+[1-(a1o^2+2a2o)g^2]y=a1o*g.
+ a1o,a2o,g,d1,d2,theta=s.symbols('a1o a2o g d1 d2 theta')
+ qq=s.sqrt(1-(a1o**2+2*a2o)*g**2)
+ ray=s.sin(qq*theta)/qq+a1o*g*(1-s.cos(qq*theta))/qq**2
+ emit('display.optics_ray_ode_residual',s.diff(ray,theta,2)+qq**2*ray-a1o*g)
+ endpoint=s.series(ray.subs(theta,s.pi+d1*g+d2*g*g),g,0,3).removeO()
+ deflect=s.solve([endpoint.coeff(g),endpoint.coeff(g,2)],[d1,d2],dict=True)[0]
+ emit('display.optics_deflection1',deflect[d1]);emit('display.optics_deflection2',deflect[d2])
+ emit('display.optics_GR_deflection2',deflect[d2].subs({a1o:2,a2o:s.Rational(7,4)}))
+ # A flat GW coordinate cone has zero first-order index slope (1+gamma_GW).
+ gwgamma,emgamma=s.symbols('gwgamma emgamma')
+ gw=s.solve(1+gwgamma,gwgamma)[0];em=s.solve(1+emgamma-2,emgamma)[0]
+ emit('display.shapiro_gamma_GW',gw);emit('display.shapiro_gamma_EM',em)
+ emit('display.shapiro_difference',gw-em);emit('display.shapiro_magnitude',abs(gw-em))
+ # Numerical translations of immutable inputs or explicitly declared contextual examples.
+ revision={k:s.Rational(v) for k,v in cfg['path1_inputs'].items()}
+ emit('display.slab_soft_scale',revision['alphaH']**2/4)
+ emit('display.slab_Cassini_beta_upper',revision['alphaH']**2/4*revision['Cassini_gamma_budget']/2)
+ emit('display.J1738_sensitivity_example',revision['J1738_f_ds2']/revision['sensitivity_example']**2)
+ emit('display.density_critical_ratio_q1',revision['rho_AU_q1']/revision['rho_critical_reference'])
+ emit('display.density_critical_ratio_q001',revision['rho_AU_q001']/revision['rho_critical_reference'])
+ # Conditional radial drain normalization used in the saved density-floor calculation.
+ dmass,mass,rad,grav,rhob,light,uu,qtol,med=s.symbols('dmass mass rad grav rhob light uu qtol med',positive=True)
+ flow=dmass/(4*s.pi*rhob*rad**2)
+ normalized=(flow/light)**2
+ normalized=s.simplify(normalized.subs(dmass,mass*s.sqrt(4*s.pi*rhob*grav)).subs(mass,uu*rad*light**2/grav))
+ emit('display.density_flow2',normalized)
+ emit('display.density_flow_length_residual',normalized.subs(rhob,light**2/(4*s.pi*grav*med**2))-uu**2*(med/rad)**2)
+ emit('display.density_qtol_floor',s.solve(normalized-qtol*uu**2,rhob)[0])
  out={'engine':'SymPy','version':s.__version__,'source_sha256':hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),'input_sha256':hashlib.sha256(Path(a.input).read_bytes()).hexdigest(),'complete':True,'rows':rows};Path(a.output).write_text(json.dumps(out,indent=2)+'\n');print(len(rows))
 if __name__=='__main__':main()

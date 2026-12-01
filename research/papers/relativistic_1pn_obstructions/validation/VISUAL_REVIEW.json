@@ -1,157 +1,165 @@
 {
-  "role": "Author visual inspection, not scientific independent review",
-  "pdf_sha256": "1927c3d98f9127b5c1b2d820408831061dd4b38068334d89ada7e74103773629",
-  "method": "Inspected all 23 post-Round-2 Poppler-rendered pages at page scale, including all six figures and both tables. After the final float/notation-spacing adjustment, inspected the affected pages again. The review is tied to this exact PDF hash.",
+  "role": "Author visual inspection, not scientific peer review",
+  "pdf_sha256": "8c643d4670aa63f1add841e711d805da4fb6c7a64b33ec8ce9e0a248173be556",
+  "method": "Inspected all 25 rendered pages in page-scale contact sheets after the three requested corrections. After the final ledger-label cleanup, compared all page-render bytes: only page 22 changed, and inspected that final page separately. All six figure PDFs are byte-identical to the previously inspected Path 1 figures and their placement was inspected again in the manuscript.",
   "findings_resolved": [
-    "Figure 1 sits at a paragraph boundary with separated arrowheads",
-    "Figure 2 gives S1 a distinct color from S2, matching S1 across panels; linear beta has the PPN subscript",
-    "Figure 3 legend clears the data-driven clock bars and the Atomic/Unmatched zero has a visible marker and label",
-    "Figure 4 is shorter and shares page 9 with following text, with legible plus-polarization labels and point estimators",
-    "Figure 5 annotation and legend clear both bounds curves",
-    "Eq. 33 uses two lines with a centered tag; Eq. 34 model labels are upright; published Eot-Wash crossing retains 38.6 precision",
-    "Figure 6 uses mathematical legends and harmonic-power axis labels",
-    "Ledger class/calibration/test columns readable with no single-row orphan continuation",
-    "Notation uses math varphi and disambiguated symbols; no orphan final table row"
+    "AI-review endorsements, commit IDs, internal review verdicts and paused/blind-run status removed from manuscript appendices and generated ledger",
+    "Standard-PPN solar bound and factor-of-two conversion visible in both affected paragraphs",
+    "Density-ratio precision reduced while retaining clear mathematical typography",
+    "New Freire-Wex bibliography entry and shifted citation numbers resolved",
+    "All six figures, both tables and equation tags remain legible with no clipping or overlap"
   ],
   "remaining_visual_findings": [],
   "pages": [
     {
       "page": 1,
       "reviewed": true,
-      "rendered_sha256": "e86c5b7da6423d29ce54b01a76ac18f1a11be94436180233b417fccfd7cd79f7",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "fb69b6000b11d1534b305a4ee3e24b0aac043f9213db4d20ba35e58b3822cdbc",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 2,
       "reviewed": true,
-      "rendered_sha256": "16aabb2ceed0836cfbe8d00586950e539e282e0c82c6d993988d4e592e9965ef",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "7be32b9ea699914d803d91b4468c92c4de0faf7b97954fca7566f771c331495d",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 3,
       "reviewed": true,
-      "rendered_sha256": "11a940dac38d1b86e98e92833816e3fb64b5029dec3472715dfe501277543aa2",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "52242b85adfd8b623600ce96a2133cd3f47686a3166c7b117349f3422ee30956",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 4,
       "reviewed": true,
-      "rendered_sha256": "06acc23f421b2efbf8ecf2984a3d53716e4293ddc91964bf0238c1f81c5ece0d",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "9b1ab174b9644da717fcdce884dd89af113c7bbf8298fb10ba540884b152bdda",
+      "observation": "Standard-PPN solar bound and factor-of-two explanation are legible with resolved citations."
     },
     {
       "page": 5,
       "reviewed": true,
-      "rendered_sha256": "1c1c8753431b2db481aef1c24315429288b87cbc90ea97aee594227ab7fdaaa5",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "9df838c62b9f90d835890185f727b56a7e7894a396c79279c1eeef5cae78708d",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 6,
       "reviewed": true,
-      "rendered_sha256": "a42f91d45520c4529e09cf2fed6ad92fa106cb626821fb5c709f31661efdd683",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "77fc42b55c044678e194533845c1c0eddd71f0ae69b2835bf6ece16c9bd90cf4",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 7,
       "reviewed": true,
-      "rendered_sha256": "a1b418cd9d7d6b421087ec4e35684cc9dc367b0e73ce58bf0d34f69e2792b33b",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "ac566ee6b573bdab288587fe766febac54094ddb4d2fd6288f233e7b5162e576",
+      "observation": "Density ratios read about 6 times 10^29 and 6 times 10^31; surrounding figures and text are clear."
     },
     {
       "page": 8,
       "reviewed": true,
-      "rendered_sha256": "bee66c46bfe8bfebd98d6a4cf8d874fc5cb9fac48009d59b8e5ce37897c0376b",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "e116ea763dbd17f8ae97e3fa33c562ded10f11b267a9ecd2487d7d1bb5c764c6",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 9,
       "reviewed": true,
-      "rendered_sha256": "e344454a04b31c3963ece427d6969c01c38cf222fd9a39285bb57aedcca35123",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "0f40fec3b816e22462b70d4f4af2dde0eac095755bd904826b1208afb265a5da",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 10,
       "reviewed": true,
-      "rendered_sha256": "b8c8046470dbab4eabf1844e4c6c1d49da375e8daf1b2d64da785296c7614d72",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "3e4b983f17bdf887a6ea6a8cc8a1045e14803ec9ee854bb9c367bd911062e0f9",
+      "observation": "Aether paragraph uses corrected solar bound and explicit normalization."
     },
     {
       "page": 11,
       "reviewed": true,
-      "rendered_sha256": "43f6ec6d952a451e4c979ee24b559bf9b62c73ad7b6c20e201382eaa67924a23",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "d45010a3958b8479c196686f130282f53b4111b23c4916253efea81d1fb123d8",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 12,
       "reviewed": true,
-      "rendered_sha256": "60b8778c25d50a8dc4c3eefb0ba87a2b2de7f7684fb5f11cc014c93cf3ebf756",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "d87b8c77deb78e08c598537b74ca5b0f11a98b11e4fec615a28d21d1e15de186",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 13,
       "reviewed": true,
-      "rendered_sha256": "d00aeadd93d51d62615be2ff2979d9076da8603ab55cfb6ae159a4074d9e992f",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "f0908f6a7b4c085d98040bc3acae6389a42abf245396a90db2c3a153130297b1",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 14,
       "reviewed": true,
-      "rendered_sha256": "54cedb8a03b64ef78445d3e63da49f5352d7a8cbe9606c3ef3c36adb85753bfd",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "ca15d368a8762954205b31e50fb1c9a89b7a5ee873feca5225f9f2e4457cf248",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 15,
       "reviewed": true,
-      "rendered_sha256": "d91c617cee6594f1b601c7b3e30e600b66bcc2bdde224f47d55fa1cf507cecab",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "845818d77f6392448280aa69ef0a08f697c376ff97096fe1058d8f80b4de114e",
+      "observation": "Appendix A has a concise reproduction/source pointer and no review endorsement or internal status."
     },
     {
       "page": 16,
       "reviewed": true,
-      "rendered_sha256": "7eb39a957caebb703ac18bb2531e11367bd51cd6c8cae08858ad816a490c4f6d",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "e0b4cf3609fa2f307ab984b311840fa192fc7fe84e643a298558921ea8b8dbb9",
+      "observation": "Verification limitations and subsequent appendices have clean pagination."
     },
     {
       "page": 17,
       "reviewed": true,
-      "rendered_sha256": "7f1c25a532a5874c5e3934f87f9f23ac4c3ac6226cc93f49a7b23cec11ede3e6",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "4e9d25a6cd994acaa934efea7664685c28174a00bfbeded075a592862feef61f",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 18,
       "reviewed": true,
-      "rendered_sha256": "ed1b829e39025fc90a16459d6401a728ade53b0dadaf4273c2e267de7cb07cb5",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "797d5334f51932f4a4b5f2be6a0459a39078f3c6f263143c8604fe9e49e49cf5",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 19,
       "reviewed": true,
-      "rendered_sha256": "9d9d99b65ae7d7c65d89c2b72138c15725230464e44ad70a07bf4a18a976d6d7",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "a3da0a1c8376642d799c00353dadc7720f66cfe1426ecc1d57be67812909200e",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 20,
       "reviewed": true,
-      "rendered_sha256": "28e01bd23c1eb95e12c6a6be3584fa50b85be1c54c493cae5bc09f5190fe6eb8",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "4a09ac04596fdf3689aba133843c2f6eafa8577a618cc02db88acf9a5182c128",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 21,
       "reviewed": true,
-      "rendered_sha256": "56832d850a9aa5554737d8a61aa11257b65b03164021871c16509481b9658783",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "1929f7479da736df945ef7c899aa27f1e5df7f4582375e55d2de455f485e2d5a",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     },
     {
       "page": 22,
       "reviewed": true,
-      "rendered_sha256": "37d8fb36cfcf5c05eaefce1e21caf825122239d85381e1e568499e01ee5f2b20",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "097a00840897c21343ba2d38b71e03e3df1f238b4973e51a7b5daebd0a49828c",
+      "observation": "Final held-out-test wording removes the internal R3 label; table, reproduction section and first reference fit cleanly."
     },
     {
       "page": 23,
       "reviewed": true,
-      "rendered_sha256": "b4b931544f2942688d72eca02d297abdae15eec3273c4624a1ddfd73fac73069",
-      "observation": "Text, equations, tables, captions and figure content legible; no clipping or overlapping typeset content observed."
+      "rendered_sha256": "2e6f19c879f615e686819c3991facfc54a9dda37b899f156767b9e663107c108",
+      "observation": "Freire and Wex reference has resolved author, journal, DOI and URL text."
+    },
+    {
+      "page": 24,
+      "reviewed": true,
+      "rendered_sha256": "9dc3bd604ac23700c5717defaddbbca09bf9bfeb07bc27fc69ad29fa0d71efd5",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
+    },
+    {
+      "page": 25,
+      "reviewed": true,
+      "rendered_sha256": "026bd7e02d711abe5c495b05dc81697d1e1b3957253013cefd70d156456f5159",
+      "observation": "Text, equations, tables, captions and figures legible; no clipping or overlapping typeset content observed."
     }
   ]
 }

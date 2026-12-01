@@ -37,7 +37,11 @@ def classify_record(key, kind, expression):
     if key.startswith(('dim.','inherited.')):
         return 'dimensional_component','One exponent of one side/vector; not a separate dimensional identity.'
     shared={'aether.s2','aether.alpha1','aether.alpha2','display.aether_original_alpha2',
-            'display.aether_vector_speed','display.aether_scalar_speed','laue.trace_boost',
+            'display.aether_vector_speed','display.aether_scalar_speed','display.slab_soft_scale',
+            'display.slab_Cassini_beta_upper','display.J1738_sensitivity_example',
+            'display.density_critical_ratio_q1','display.density_critical_ratio_q001',
+            'display.shapiro_gamma_GW','display.shapiro_gamma_EM','display.shapiro_difference',
+            'display.shapiro_magnitude','laue.trace_boost',
             'laue.energy_boost','tt.polar_kernel','density.Lmed','bounds.alphaY','bounds.effective','bounds.gamma'}
     if key in shared or key.startswith(('kepler.threshold','radiation.phase')) or '.bessel.' in key:
         return 'shared_formula_evaluation','Evaluation of a declared/shared formula; no independent derivation implied.'

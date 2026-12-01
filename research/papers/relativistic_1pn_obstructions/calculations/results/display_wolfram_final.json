@@ -1,8 +1,8 @@
 {
 	"engine":"Wolfram",
 	"version":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
-	"source_sha256":"97b5ca3e444e46e3f4c246bf9d8e9090d06df0acfd4dcf44306bafc0e427e987",
-	"input_sha256":"047da249b78cb1366928120f2164f18ea2a220261c0251c53a58af210c6fbd0a",
+	"source_sha256":"97528229136168656842049c18e2053b20f782ad1eae4009f61482e9c208c5a6",
+	"input_sha256":"8e6ec0c88238f7df50bb49cde5b5dfae451917614a6b519202ab68a25d47689b",
 	"complete":true,
 	"rows":[
 		{
@@ -174,6 +174,166 @@
 			"id":"display.c13_published_lower",
 			"kind":"exact",
 			"expression":"-1\/250000000000000"
+		},
+		{
+			"id":"display.aether_path_c3",
+			"kind":"exact",
+			"expression":"-c1 + q"
+		},
+		{
+			"id":"display.aether_endpoint_c3",
+			"kind":"exact",
+			"expression":"-c1"
+		},
+		{
+			"id":"display.aether_path_c4",
+			"kind":"exact",
+			"expression":"-((c1 - q)^2\/c1)"
+		},
+		{
+			"id":"display.aether_endpoint_c4",
+			"kind":"exact",
+			"expression":"-c1"
+		},
+		{
+			"id":"display.aether_path_c2",
+			"kind":"exact",
+			"expression":"(q*(-3*c1 + q))\/(3*c1)"
+		},
+		{
+			"id":"display.aether_endpoint_c2",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.aether_path_c14",
+			"kind":"exact",
+			"expression":"q*(2 - q\/c1)"
+		},
+		{
+			"id":"display.aether_endpoint_c14",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.aether_path_c123",
+			"kind":"exact",
+			"expression":"q^2\/(3*c1)"
+		},
+		{
+			"id":"display.aether_endpoint_c123",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.aether_vector_path",
+			"kind":"exact",
+			"expression":"(c1*(-2*c1*(-1 + q) + q^2))\/(2*(-1 + q)*q*(-2*c1 + q))"
+		},
+		{
+			"id":"display.aether_vector_pole_coefficient",
+			"kind":"exact",
+			"expression":"c1\/2"
+		},
+		{
+			"id":"display.aether_scalar_path",
+			"kind":"exact",
+			"expression":"q\/(3*(-1 + q)*(-2*c1 + q))"
+		},
+		{
+			"id":"display.aether_scalar_path_limit",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.aether_scalar_endpoint_numerator",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.aether_scalar_endpoint_denominator",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.optics_ray_ode_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.optics_deflection1",
+			"kind":"exact",
+			"expression":"2*a1o"
+		},
+		{
+			"id":"display.optics_deflection2",
+			"kind":"exact",
+			"expression":"((a1o^2 + 2*a2o)*Pi)\/2"
+		},
+		{
+			"id":"display.optics_GR_deflection2",
+			"kind":"exact",
+			"expression":"(15*Pi)\/4"
+		},
+		{
+			"id":"display.shapiro_gamma_GW",
+			"kind":"exact",
+			"expression":"-1"
+		},
+		{
+			"id":"display.shapiro_gamma_EM",
+			"kind":"exact",
+			"expression":"1"
+		},
+		{
+			"id":"display.shapiro_difference",
+			"kind":"exact",
+			"expression":"-2"
+		},
+		{
+			"id":"display.shapiro_magnitude",
+			"kind":"exact",
+			"expression":"2"
+		},
+		{
+			"id":"display.slab_soft_scale",
+			"kind":"exact",
+			"expression":"440262770354010912601963263889\/25000000000000000000000000000000"
+		},
+		{
+			"id":"display.slab_Cassini_beta_upper",
+			"kind":"exact",
+			"expression":"181828524156206506904610827986157\/312500000000000000000000000000000000000"
+		},
+		{
+			"id":"display.J1738_sensitivity_example",
+			"kind":"exact",
+			"expression":"11425296739516367\/200000000000000000000"
+		},
+		{
+			"id":"display.density_critical_ratio_q1",
+			"kind":"exact",
+			"expression":"9576459796079309000000000000000\/17"
+		},
+		{
+			"id":"display.density_critical_ratio_q001",
+			"kind":"exact",
+			"expression":"957645979607930800000000000000000\/17"
+		},
+		{
+			"id":"display.density_flow2",
+			"kind":"exact",
+			"expression":"(light^2*uu^2)\/(4*grav*Pi*rad^2*rhob)"
+		},
+		{
+			"id":"display.density_flow_length_residual",
+			"kind":"exact",
+			"expression":"0"
+		},
+		{
+			"id":"display.density_qtol_floor",
+			"kind":"exact",
+			"expression":"light^2\/(4*grav*Pi*qtol*rad^2)"
 		}
 	]
 }

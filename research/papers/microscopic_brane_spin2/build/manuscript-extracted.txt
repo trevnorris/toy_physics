@@ -1,0 +1,1886 @@
+       Microscopic Brane Architectures for Emergent Spin-2 Gravity,
+               Speed-Locking, and Throat-Metric Coupling:
+    Preferred-Frame Obstructions, Trapped-Wave Mechanics, and Relativistic Effective-Theory
+                                          Frontiers
+
+
+
+
+                                                    Abstract
+           A microscopic common medium must explain tensor gravity, electromagnetic propagation and
+       material clocks with the same interactions. We compare 5 fixed classes (A–E) of brane architectures
+       using preregistered gates M1–M7 for helicity, universal coupling, nonlinear consistency, common
+       propagation, electromagnetic compatibility, vacuum equilibrium and radiative stability. Flat-bulk
+       embedding and elastic branes lack tensor helicities; spatially dispersive induced metrics transmit
+       ultraviolet Lorentz violation to infrared kinetic terms; scalar-charge tensor gauge fields have the
+       wrong source conservation and static kernel; spatial-diffeomorphism models permit a tuned linear
+       gravitational sector but do not protect its speeds or preferred-frame parameters; and a barotropic
+       superfluid with Lie-dragged optical fields does not turn resting matter into universal gravitational
+       sources. Relativistic braneworlds provide useful benchmarks but import bulk spin-two gravity and
+       retain tension or radion problems. Covariant induced gravity gives a conditional low-energy Einstein
+       theory. Its positive Weyl-squared coefficient produces a tachyonic negative-residue pole in the local
+       derivative truncation, while a nondynamical four-form vacuum variable does not relax vacuum shifts
+       at fixed integration constant. Neither fact determines the spectrum of the full nonlocal determinant.
+       A separate confined-wave probe confirms mechanical refraction under stipulated coordinate inertia
+       and identifies the covariant rim-scaling locus required for universal clock response. These results
+       define complementary tests of ultraviolet completion and low-energy relativistic defect dynamics.
+
+
+1     Introduction
+A Newtonian-looking force is an incomplete criterion for microscopic gravity. The same source must
+bend light, shift the frequency of internal clocks, couple to binding energy, carry transverse tensor
+radiation and produce the correct velocity-dependent interaction. These requirements become especially
+restrictive when matter is modeled as localized structures in a finite-thickness brane coupled to a bulk
+medium. The material law that produces a static force cannot be chosen independently of the laws that
+set optical propagation and inertia.
+    The preceding papers establish the starting point [1, 2, 3]. Paper I studies conditional leading-order
+free fall and inertia for mobile conversion profiles and virial support. Paper II develops the two-sided
+charge and electromagnetic sector, including sharp-interface and nonlocal response. Paper III tests
+relativistic completions and identifies obstructions at first post-Newtonian order. None establishes that
+the parameters of its effective construction arise from one microscopic action. The present paper asks
+which candidate architectures can satisfy those obligations together, without changing their parents
+after observing their failures.
+    The comparison covers classes A–E. Class A contains a thin embedding brane and an elastic/Cosserat
+medium. Class B tests induced gravity with explicit ultraviolet spatial dispersion. Class C distinguishes
+scalar-charge tensor gauge symmetry from spatial diffeomorphisms. Class D combines a barotropic
+fluid, dual electromagnetic curl light and massive scalar matter. Class E uses fundamentally relativistic
+
+                                                        1
+bulk or induced-metric dynamics. A confined-wave cavity is a conditional probe of coupling, not an
+additional complete gravitational parent.
+     The principal outcome is a set of obstructions for every tested preferred-frame parent in A–D,
+together with conditional relativistic effective theories. The induced covariant theory E2 survives below
+its matching scale, provided the induced Einstein coefficient is positive and a flat vacuum sector has
+been selected. It does not yet provide a microscopic ultraviolet completion or vacuum relaxation. The
+warped braneworld E1b supplies a viability benchmark, while the trapped-wave probe exposes what a
+localized defect must derive rather than assume.
+     This distinction also fixes the interpretation of the calculations. An imported premise specifies a
+field representation, covariance, coupling or source preparation. A derived consequence follows from that
+parent with its parameters held fixed. A conditional probe relation follows after additional assumptions
+about a cavity or source. An open frontier is not supplied by an algebraic agreement. We retain these
+distinctions throughout.
+
+
+2     Preregistered gates, time and the unified comparison
+2.1   The gates and observational conventions
+The fixed-parent protocol evaluates the following gates before any proposed repair. M1 requires a
+protected, positive-energy gapless helicity-±2 sector with linear infrared dispersion and no unacceptable
+additional radiation. M2 requires universal coupling to the complete stress tensor, including rest, kinetic
+and electromagnetic binding energy. M3 requires consistent nonlinear self-coupling; a linear success does
+not settle it. M4 requires a common effective cone and common potential coupling for gravity, light and
+matter. M5 requires compatibility with the sharp/nonlocal interface and compact dual electromagnetic
+sector. M6 requires background vacuum stress to decouple while localized excitations gravitate. M7
+requires both an explicit escape from the applicable Weinberg–Witten premises and radiative protection
+against ultraviolet preferred-frame effects.
+    We use standard PPN conventions [4, 5, 6]. The solar spin-alignment limit on α2 includes its
+historical normalization conversion; it assumes an initial alignment and a preferred-frame interpretation.
+The adopted comparison scales are
+
+                   |α1 | ≲ 1 × 10−4 ,    |α2 | ≲ 2.4 × 10−7 ,    |γ − 1| ≲ 2.3 × 10−5 ,
+                                                                                                        (1)
+             −3 × 10−15 ≤ ∆c ≤ 7 × 10−16 ,        −2.6 × 10−7 ≤ γGW − γEM ≤ 1.2 × 10−6 .
+
+The GW speed and differential Shapiro intervals come from the multimessenger interpretation of
+GW170817 [7]. Their emission-time and propagation-potential assumptions are retained; the differential
+Shapiro interval is not a model-independent bound on a constant speed offset. The Cassini comparison
+uses the quoted uncertainty as an absolute benchmark, rather than redefining the original nonzero
+central value or claiming a new confidence interval [8].
+    At gravitational-strength Yukawa amplitude |αY | = 1, the Eöt-Wash reference range is 38.6 µm [9].
+Paper III’s long-range scalar templates remain distinct: the MICROSCOPE missing-binding translation
+[10] T3a is 3.44 × 10−12 , while the Cassini translation T3b is 3.30 × 10−5 . These are conditional model
+translations, not raw experimental measurements. T3b uses its inherited envelope and need not equal
+the separate confined-wave drain bound derived below.
+
+2.2   Global evolution time does not select a rest frame
+All equations evolve in one global coordinate time t. Operational clock time τ is inferred from the
+phase of a physical oscillator. Writing a relativistic initial-value problem in coordinates (t, x) does not
+introduce a physical preferred rest frame: boosts relate equivalent solutions when the parent has Lorentz
+
+                                                    2
+symmetry. A material velocity, a unit timelike vector or anisotropic ultraviolet dispersion introduces
+extra physical structure. Replacing t by a position-dependent clock reading inside a parent equation
+would change that equation; deriving a local clock frequency from its solutions does not.
+   We use x0 = ct when a common relativistic reference speed is appropriate. The weak metric
+convention is
+
+              ds2 = c2 (1 + 2Φ)dt2 − (1 − 2Ψ)δij (dxi + N i dt)(dxj + N j dt) − hTT   i  j
+                                                                                 ij dx dx .            (2)
+
+Terms are retained only to the stated weak-field order. For the GR-like static background, Φ = Ψ = −U
+with U = GM/(c2 r) > 0. Frequencies and ray speeds quoted in coordinates are not local measurements
+made with an operational clock and ruler.
+
+2.3   Spin geometry and the sign of current exchange
+For propagation along an axis, an isotropic breathing coordinate is scalar, transverse displacement is
+vector, and in-plane stretch and squeeze is tensor. The tensor pair transforms as (hxx − hyy , 2hxy ) under
+twice the rotation angle. Merely drawing a deformable cell does not create a protected tensor gauge
+sector: the internal tensor coordinates, their kinetic energy and the constraints removing unwanted
+components must be part of the action. Point displacements and Cosserat rotations in A2 remain
+scalar/vector representations.
+    There is also a sign obstruction to substituting a propagating vector for gravitational frame dragging.
+With a positive kinetic coefficient and a static transverse inverse kernel K > 0, eliminating a vector
+from −AKA/2 + jA gives Leff = +jK −1 j/2. Like parallel currents attract in the usual vector theory.
+The gravitational shift constraint instead produces the opposite mass-current interaction. Making
+that constraint into a Maxwell-like propagating field with the same exchange sign reverses the kinetic
+sign. This is the even/odd-spin exchange distinction for the stated linear, positive-norm, universally
+coupled sources; it is not a theorem about arbitrary nonlinear forces or unrelated charge assignments.
+A nondynamical ADM shift can have the gravitational sign without being a propagating ghost.
+
+2.4   Unified scorecard
+Table 1 distinguishes failure, conditional linear success and questions not established. A failed gate
+retires the specified parent; absence of a calculation is not a pass. M3 and M5 are especially easy to
+overstate: finite Ward contractions do not prove a full microscopic nonlinear theory, and local Maxwell
+propagation does not construct a compact charged defect.
+    The extended parameter ledger contains the 34 inherited rows and explicit rows for all new premises
+and consequences. Its summary is in Appendix E. No calibration is silently promoted into an out-of-
+sample prediction.
+
+
+
+
+                                                    3
+Table 1: Unified gate comparison. F: fails the specified requirement; C: conditional or tuned agreement;
+L: checked linear or finite-order consequence; H: protection or structure imported with the relativistic
+parent; O: not established; P: partial background decoupling without universal excitation gravity; –:
+not a gravitational parent. C2 M7 denotes absent protection, not a calculated loop beta function. E2
+M1 is restricted to the low-energy Einstein regime. E1a M3 is not established by the principal ghost
+diagnostic; E1c M2 remains open with its unstabilized radion; cavity compatibility alone does not
+establish E-probe M5.
+                 Parent     M1       M2   M3   M4   M5       M6    M7     Scope
+                 A1          F       F    O    C    O         O     O     Embedding scalar
+                 A2          F       F    O    F    O         O     F     Generic photoelasticity
+                 B           O       O    O    F    O         O     F     UV spatial dispersion
+                 C1          F       F    O    O    O         F     O     Scalar-charge symmetry
+                 C2          C       C    O    F    O         F     F     Tuned linear locus only
+                 D1          F       F    O    F    O         P     F     Canonical optical sector
+                 E1a         F       F    O    H    O         F     H     Unscreened linear DGP
+                 E1b         L       L    H    H    O         F     H     Imported bulk gravity
+                 E1c         F       O    H    H    O         F     H     Unstabilized radion
+                 E2          C       C    L    H    O         F     H     Below matching scale
+                 E-probe     –       C    –    C    O         –     –     Stipulated inertia
+
+
+
+
+Linear field content                                        Decisive obstruction
+
+
+ A      Embedding scalar; displacement
+        and microrotation fields
+                                                            No tensor helicities;
+                                                            isotropic exterior cancellation
+
+
+
+
+ B      Auxiliary metric with
+        spatially dispersive loops
+                                                            PV-mass dependence;
+                                                            broken gauge kernel
+
+
+
+
+ C      Scalar-charge tensor /
+        spatial-diffeomorphism ADM
+                                                            Wrong source conservation /
+                                                            unprotected preferred frame
+
+
+
+
+ D      Phonon, scalar matter,
+        transverse curl light
+                                                            No resting-matter drain;
+                                                            cutoff-dependent probe speeds
+
+
+
+
+Figure 1: The tested preferred-frame architectures fail for different reasons. This qualitative synopsis
+summarizes the linear field content in the left panel; the right panel summarizes the first decisive
+obstructions. A tensor doublet alone does not establish universal coupling or radiative protection.
+
+
+
+
+                                                        4
+3     Class A: embedding and elastic branes
+3.1     A1: one embedding coordinate is not tensor gravity
+A thin codimension-one brane in flat bulk has induced metric gµν = ηµν − ∂µ w∂ν w. Its tension and
+curvature-square terms produce, about a constant tilt s,
+
+        ω2    2
+                    k∥2                             2
+                                        σb qw + κK qw                       1         1
+                                                                                               
+                                                                                                    1        1
+                                                                                                                      
+    qw = 2 − k⊥ −        ,          Kw = √            ,                             =                 −                   . (3)
+         cb       1 + s2                     1 + s2                               2
+                                                                      σb qw + κK qw   σb           qw   qw + σb /κK
+At vanishing curvature rigidity there is one healthy embedding scalar. Positive κK introduces an
+opposite-residue branch, tachyonic at sufficiently low momentum. There are no helicity-±2 fields.
+A tilted background also breaks generic rotational symmetry; the scalar designation refers to the
+embedding representation, not an isotropic helicity decomposition on every tilt.
+    Scalar and Maxwell probes share the induced cone, but their coupling to a flat embedding begins
+quadratically in w. The linear coupling on a constant tilt is a boundary term for conserved stress. The
+stationary ansatz w = αt t + f (r) has
+
+                   gtt = c2b − αt2 ,        gtr = −αt f ′ ,        grr = −1 − f ′2 ,       R0i0j = 0.                       (4)
+
+The stationary Killing norm is constant on the nondegenerate timelike branch. Spatial curvature does
+not supply the missing Newtonian lapse. A time-coordinate change can remove the radial cross term
+but cannot manufacture a redshift. Flat vacuum stationarity for arbitrary tension is therefore not a
+solution of universal excitation gravity.
+
+3.2     A2: elastic response, clocks and loops
+The elastic/Cosserat parent contains displacement ui , microrotation θi , the finite material Jacobian,
+Euler–Almansi strain and scalar/curl probes. Its positive-kinetic mechanical sector has transverse
+acoustic and gapped doublets plus longitudinal acoustic and gapped modes. With
+
+                            Ak = µel k 2 + µel ℓ2lat k 4 + κc k 2 /4,     Bk = κc + Krot k 2 ,
+                                                         s                               
+                                                                               2
+                                 1 Ak    Bk                       Ak    Bk            κ2 k 2                                (5)
+                              2
+                             ω± =     +      ±                       −             + c ,
+                                 2 ρel   Irot                     ρel   Irot         ρel Irot
+
+the remaining longitudinal roots are [(λel + 2µel )k 2 + µel ℓ2lat k 4 ]/ρel and (κc + Kdiv,θ k 2 )/Irot . The
+representations contain helicities 0, ±1, not a tensor doublet.
+    A prescribed spherical packet has integrated stress P δij . Far outside its support and material
+dispersion lengths,
+                                  P ni                             P (δij − 3ni nj )
+                     ui =                     ,         eij =                        ,     tr e = 0.                        (6)
+                            4π(λel + 2µel )r2                     4π(λel + 2µel )r3
+The leading exterior interaction of two isotropic packets therefore cancels. Gaussian overlap and
+finite-length screened terms remain. An anisotropic curl packet instead has a directional R−3 interaction
+energy, with both signs depending on orientation; its force scales as R−4 . Neither construction gives
+universal Newtonian attraction. The prescribed packets have not been shown to be autonomous stable
+particles.
+     At a local strain and propagation along z, the transverse optical squared-speed correction is
+
+                          δc2γ
+                                                                                               !
+                                       2ezz + p1 tr e + p2 eyy        −p2 exy
+                                =                                                      .                                    (7)
+                          c2γ,0               −p2 exy          2ezz + p1 tr e + p2 exx
+
+                                                              5
+Generic p2 and anisotropic strain produce birefringence. Under isotropic strain the resting scalar
+frequency remains exactly ωψ , because the same Jacobian multiplies its temporal and mass terms. A
+ray-speed change alone is not a clock redshift.
+    Cubic and quartic vertices of the fixed parent generate infrared loop coefficients of order ℏΛ4 /(ρel cT ).
+At the pure material-pullback point p1 = p2 = 0, the massless scalar and optical corrections cancel at
+the tested order, even with unequal input speeds. This cancellation does not equalize those speeds.
+Generic photoelasticity splits them. The reported massive-scalar coefficients are derivatives at zero
+Euclidean external momentum, not on-shell massive pole speeds; the loop calculation also uses κc = 0.
+Class A fails M1 and M2 independently of these qualifications and is retired without modifying its
+parent.
+
+
+4     Class B: ultraviolet dispersion in induced gravity
+4.1    The photon PV scan
+The induced-metric parent has no bare Einstein term. Its scalar dispersion is ν 2 + q 2 + µ2 + αs q 4 /Λ2 ,
+and its scalar-QED sector includes the gauge-covariant higher spatial derivative |D2 Φ|2 . A normalized
+preferred vector supplies the spatial projector. Gauge invariance of the bare charged action does not by
+itself impose Lorentz invariance on the regulated determinant.
+    For the photon loop, the two heavy charged-scalar Pauli–Villars masses have the same spatial
+dispersion as the physical charged scalar. Their weights obey
+                                                                    M22 − µ2             µ2 − M12
+            1 + c1 + c2 = 0,    µ2 + c1 M12 + c2 M22 = 0,    c1 =             ,   c2 =             .       (8)
+                                                                    M12 − M22            M12 − M22
+The displayed coefficients are the derivative combination δc2γ /c2 = Πk2 − Πω2 divided by αQED /π.
+Masses and radial momentum are expressed in Λ units; αΦ is the charged scalar’s spatial-dispersion
+coefficient. Exact frequency and angular integration yields
+                                                                        √
+                             q 4 (1 + 2αΦ q 2 )2                       4 αΦ
+                 ft (q) =                          ,  lim (fs − ft ) =      (αΦ > 0).           (9)
+                          6(q 2 + µ2 + αΦ q 4 )5/2   q→∞                15
+The full radial difference is given in Appendix B. The PV sum cancels      p the single-determinant linear
+cutoff term. It leaves a mass-dependent contribution: rescaling q = M1 /Λ x at fixed M2 /M1 gives
+asymptotic square-root growth. Convergence as the integration cutoff increases at fixed PV masses is
+not regulator removal.
+    Case 2b fixes (αΦ , αA , µ/Λ) = (1, 1, 0.2), and Case 5 fixes (αΦ , αA , µ/Λ) = (2, 0.5, 0.2). Here αA is
+the bare photon spatial-dispersion coefficient. The covariant control fixes (αΦ , αA , µ/Λ) = (0, 0, 0.2),
+with heavy-mass pairs (10, 20) and (40, 80) in Λ units. Its radial cutoffs run from 320 to 1280 and from
+1280 to 5120, respectively. All determinants in a preparation use the same dispersion. The regulator
+scan increases (M1 , M2 )/Λ from (5, 10) to (640, 1280). Case 2b grows from 0.159031 to 5.620911; Case
+5 grows from 0.237894 to 6.783750. The covariant dispersion control decays to 4.342 × 10−9 . These are
+regulator-specific kinetic coefficients, not universal speed predictions. Figure 2 shows the scan. The
+mechanism is a concrete instance of radiative transmission of ultraviolet Lorentz violation to infrared
+operators [11].
+
+4.2    Metric kernels and the covariant reference
+Both normalized preferred-vector prescriptions are retained:
+                                              δµ                     g µ0
+                                   uµcoord = √ 0 ,        uµnormal = p 00 .                               (10)
+                                               g00                     g
+
+                                                      6
+                                  Dispersive PV scan                                                        Covariant control: αΦ = 0
+                      7
+                          Case 2b                                                           10−6                                   Masses (10, 20)
+                          Case 5                                                                                                   Masses (40, 80)
+                      6
+                          √ M1 /Λ guide
+
+
+                      5
+
+
+
+
+                                                                        Absolute residual
+(δcγ2/c 2)/(αQED/π)
+
+
+
+
+                      4                                                                     10−7
+
+                      3
+
+                      2
+
+                      1                                                                     10−8
+
+
+                      0
+                          101                    102                                                                103
+                                          M1/Λ                                                                  Cutoff Q (in Λ units)
+
+
+Figure 2: Photon squared-speed derivative coefficients in units of αQED /π. Positive spatial dispersion
+produces PV-mass growth; a converged integration cutoff does not remove the regulator dependence.
+The reference square-root line is normalized to the last scan point and is only an asymptotic guide.
+
+
+The determinant uses the covariant scalar measure and keeps derivatives of the metric, measure and
+spatial projector inside the operator. The prescriptions agree in the TT block but differ in divergent
+shift contacts. A spatial cutoff with an unbounded Euclidean frequency integral leaves polynomial
+frequency contacts; an undefined full integral is not zero or a finite renormalized coefficient.
+                                                   (2)  (2)
+    At positive scalar dispersion, the TT ratio Zs /Zt increases as 1.6629 → 7.2706 → 82.5149 over
+the sampled cutoffs. Its asymptotic behavior is proportional to αs Q2 . The full derivative kernel lacks
+the covariant gauge null structure. This is stronger than a mismatch between two fitted propagation
+speeds: a finite complete constrained metric theory has not been obtained from the stated regulator
+and parent.
+    The charged scalar’s zero-momentum coefficients require a separate qualification. They were
+evaluated off shell in Coulomb gauge. A substantial scalar shift persists even under a covariant regulator,
+and the particular instantaneous-Coulomb subtraction adds another regulator effect. Those numbers
+are not an on-shell matter-light cone measurement. The photon PV scan and the metric divergence
+suffice for the ultraviolet-dispersive obstruction without that stronger attribution.
+    At α = 0, covariant proper-time regularization instead gives the scalar heat coefficient R/6 and
+
+                                                            Ns ℏcΛ2                                  12πc3
+                                                       A=           ,                       Gind =          .                                  (11)
+                                                            192π 2                                   Ns ℏΛ2
+The covariant quadratic metric kernel has the gauge null directions. This retains a conditional reference
+for E2; it neither establishes an emergent origin of covariance nor settles the vacuum or Weinberg–Witten
+requirements. The four-form relation ρq = ε − qε′ is likewise retained conditionally, with its dynamics
+examined in Section 9.
+
+
+
+
+                                                                          7
+5     Class C: tensor gauge symmetry and spatial diffeomorphisms
+5.1    C1: scalar charge is not ordinary stress-energy
+The symmetric potential Aij and scalar potential ϕg transform as δAij = ∂i ∂j χ, δϕg = χ̇. Their
+gauge-invariant electric tensor is Eij = Ȧij − ∂i ∂j ϕg . The source coupling enforces ρ̇src + ∂i ∂j Jij = 0,
+including dipole conservation under suitable boundary conditions. This is not the continuity law of
+ordinary freely moving mass coupled to T µν .
+    For generic nonsingular coefficients the mode frequencies are
+
+                             KB (1 + γB ) 2 KRic 4
+                       ω22 =             k +       k ,
+                                  ρE          4ρE
+                             KB 2
+                       ω12 =     k ,                                                                           (12)
+                             2ρE
+                                λE − 1                          3
+                                                                    
+                         2
+                       ω0 =                KB (1 − γB )k + 2KR + KRic k 4 .
+                                                        2
+                             ρE (3λE − 1)                       4
+
+There are tensor and vector doublets and a scalar. Positive reduced kinetic energy requires λE < 1/3
+or λE > 1; infrared gradient conditions impose further inequalities. With KB = 0, vectors have zero
+stiffness, while the tensor modes are Lifshitz-like when KRic > 0. A zero-frequency coordinate is not
+automatically a new gauge redundancy. Singular trace-coupling loci must be treated with the unreduced
+constraint block.
+     The static equation and finite separation part of its Green function are
+                                                                              1             r
+               ρE (1 − λE )∇4 ϕg = κg ρsrc ,             G4 (r; kmin ) =               −      + O(kmin r2 ).   (13)
+                                                                           2π 2 kmin       8π
+The infrared-divergent constant remains in the monopole potential; it is not subtracted without
+specifying an ensemble. The finite term gives a constant force, not an inverse-square force. Neutral
+dipoles have an orientation-dependent inverse-distance interaction. A uniform scalar charge adds the
+tadpole −κg ρvac . These facts retire C1 under M1, M2 and M6.
+
+5.2    C2: the complete linear spectrum
+The ADM parent has all lapse, shift and spatial metric components. Constructing its full Hessian before
+eliminating constraints is essential: transverse shifts are nondynamical, and scalar degeneracies cannot
+be classified from a singular Schur complement. Within this section only, λ = λHL and α = αHL ; this α
+is unrelated to αΦ or αQED . Define b = (8β1 + 3β2 )/Λ2HL . The generic reduced spectrum is
+                                                 !
+                                        β2 k 2                           λ−1 2−α 2
+                                                                                                  
+                      ω22 = c22 k 2   1+ 2           ,      ω02 = c22            k + bk 4 .                    (14)
+                                        ΛHL                             3λ − 1 α
+
+                                     2 ; the scalar coefficient is M 2 (3λ − 1)/(λ − 1). On the generic
+The tensor kinetic coefficient is Meff                               eff
+branch, positivity requires λ < 1/3 or λ > 1 and, for positive acoustic gradients, 0 < α < 2. The
+curvature polynomials must also remain nonnegative over the claimed momentum range.
+    At α = 0 the lapse removes the source-free scalar curvature, leaving the tensor waves. At λ = 1, α = 0
+an additional linear time-gauge direction appears. The distinct trace-degenerate locus must not be
+identified with that symmetry. None of these quadratic degeneracies proves nonlinear stability or
+resolves strong coupling. The full component calculation establishes the linear statement only.
+
+
+
+
+                                                              8
+5.3     Static, optical and shift response
+For a resting source, the exact kernels are
+
+                 φN            1 − bk 2                      hiso               1
+                    =−   2 c2 k 2 (2 − α + αbk 2 ) ,              = 2 2 2                     .           (15)
+                  E    2Meff 2                                E    Meff c2 k (2 − α + αbk 2 )
+
+At b = 0, hiso = −2φN and GN = c4 /[8πMeff       2 c2 (2 − α)]. This normalization assumes source and
+                                                    2
+target rest speeds equal to c; a different assigned particle speed changes the interaction normalization.
+Universal ADM couplings and particle inertias are premises here.
+    For 0 < α < 2 and b > 0, let m2Y = (2 − α)/(αb) and u = GN M/(c2 r). Then
+
+                                        2 −mY r
+                                                   
+                            φN = −u 1 −   e     ,     hiso = 2u(1 − e−mY r ),
+                                        α
+                                                                                                          (16)
+                               4GN M      2GN M       2
+                                                       
+                             θ= 2      −          1 +     mY K1 (mY bimp ).
+                                c bimp      c2        α
+
+The deflection follows by differentiating the integrated optical index. At α = 0 a contact term remains
+in the lapse kernel; it cannot be discarded by taking a pointwise Yukawa limit. A negative m2Y requires
+an oscillatory Green-function prescription, not a decaying Yukawa interpretation.
+    The scalar and photon cones coincide only when their assigned speeds do. Their local frequencies
+obey (ω + N · k)2 = N 2 (c2a γ ij ki kj + ωψ2 ), with no rest term for photons. At b = 0 this gives clock shift
+−u and ray-speed shift −2u.
+    A spin source and a translating source probe different shift components:
+
+                                                              PijT
+                                                               "                    #
+                                 J×r                      m
+                      Nspin = −    2 r3 ,         Ni (k) = 2 − 2 + CL (k)PijL wj ,                        (17)
+                                8πMeff                    k   Meff
+                                                     "                         #
+                                            1      1        λc2m
+                              CL (k) = 2             − 2                 .                                (18)
+                                      Meff (λ − 1) 2 c2 (2 − α + αbk 2 )
+The longitudinal expression is given in transverse spatial gauge, not as a gauge-invariant observable. A
+moving source requires its moving lapse and spatial fields as well; freezing an inconsistent longitudinal
+current changes the problem.
+
+5.4     Boosted pairs and preferred-frame tuning
+At zero curvature-square coefficients, the exact co-moving pair reduction has
+
+                               m1 m2 c4m                        Bv
+                                                                                  
+                                                              2            2
+                L12 (r) =      2 c2 (2 − α)r 1 + (Av + Bv /2)w − 2 (w · r̂)  + O(w4 ),                    (19)
+                            8πMeff 2
+
+where
+                        2(α − 2)c22 + 3c2m
+                   Av =                     ,
+                               c4m
+                                                                                                          (20)
+                          (α − 2)2 c42 (2λ − 1) + 2(α − 2)c22 c2m (3λ − 1) + 2c4m (3λ − 1)
+                   Bv = −                                                                  .
+                                                c22 c4m (α − 2)(λ − 1)
+The sources are expanded from the particle action before solving, including the frequency ω = k · w.
+TT exchange begins beyond the retained velocity order for this preparation; transverse shift and scalar
+constraints supply the terms shown.
+
+
+
+                                                         9
+                                   C2 illustration: cm = c2 = 1, λ = 2                                                           D1 loop splitting
+                     1.0                                                                                   101         D1-i
+                                                                                                                       D1-ii
+                                                                                                                       D1-iii
+                                                                                                           100
+
+
+
+
+                                                                                (δcW/cW − δcψ/cψ)/εloop
+                     0.5
+Boost coefficient
+
+
+
+
+                                                                                                          10−1
+                                                                         Av
+                     0.0
+                                                                         Bv
+                                                                                                          10−2
+
+                    −0.5
+                                                                                                          10−3
+
+
+                    −1.0                                                                                     0
+
+                           −0.04       −0.02      0.00      0.02         0.04                                    100                                     101
+                                                  αHL                                                                           Cutoff Q (in ΛQ units)
+
+
+Figure 3: C2 boosted-pair coefficients and D1 optical/scalar loop shifts. The preferred-frame response
+is a parameter probe, not an exclusion fit. Loop coefficients retain their cutoff dependence; equality in
+selected cases is not an all-sector symmetry.
+
+
+                    The standard PPN comparison gives
+
+                                                    (2 − α)c22 − 2c2m
+                                                δ=                    ,     α1 = −2c2m Av − 2 = 8δ,
+                                                           2c2m                                                                                                (21)
+                                               α2 = c2m Bv − 1 = δ + O(δ 2 ),    α1 cm =c2 = −4αHL .
+
+The expansion assumes a nonsingular fixed λ; it is not uniform near a strong-coupling degeneracy.
+The tuned curve c2m = (1 − α/2)c22 yields Av = −1/c2m , Bv = 1/c2m wherever the expressions or their
+compatible limits are defined. Spatial diffeomorphisms do not select this curve.
+   On the equal-speed slice, the solar bound requires |αHL | ≲ 4.8 × 10−7 , conventionally rounded to
+about 5 × 10−7 , while we choose |ca − c2 |/c2 ≲ 1 × 10−15 as a propagation benchmark. The galactic
+gravitational-Cherenkov constraint is instead the one-sided bound (c − cg )/c < 2 × 10−15 under its
+cosmic-ray source assumptions [12]; the chosen benchmark is not that published limit. These are
+                                                                                     √
+independent restrictions on unprotected parameters. The vacuum term −Λvac N γ adds lapse and
+spatial tadpoles −Λvac and −Λvac /2. C2 is retired as an unprotected spatial-diffeomorphism architecture,
+despite its useful tuned linear locus. Its loops and full nonlinear completion remain open.
+
+
+6                    Class D: a fluid with Lie-dragged curl light
+6.1                    Unprojected theory and canonical restriction
+The D1 parent contains a barotropic density ρ, potential flow v = ∇ϕflow , the optical one-form Wi and
+a massive scalar. Its unprojected spectrum has a phonon, transverse optical modes, scalar matter and a
+zero-stiffness longitudinal optical coordinate. There are no tensor helicities.
+    Let Π = µEM DtLie W, BW = ∇ × W and G = ∇ · Π. The exact local Legendre identity and transport
+
+
+
+
+                                                                              10
+law are
+                             Π2      B2
+                   HW =           + W − v · (Π × BW ) + G(W · v) − ∇ · [Π(W · v)],
+                           2µEM 2εEM                                                                            (22)
+                           ∂t G + ∇ · (vG) = 0.
+Consequently G = 0 is dynamically invariant. With periodic or decaying fields, or with the boundary
+flux retained, its integrated Hamiltonian is independent of WL . Selecting this canonical sector does not
+remove WL from the original configuration-space kinetic term or derive a microscopic Gauss constraint.
+    At locally frozen coefficients, scalar and optical frequencies obey (ω −v·k)2 = c2a k 2 +ωψ2 , omitting the
+mass term for light. The phonon additionally has κQ k 4 . Global cone agreement requires equal reference
+speeds and compatible density  q exponents, not merely a common numerical unit. The resting scalar
+packet has frequency ωψ (ρ) 1 − v 2 /c2ψ on the subsonic WKB branch. This is not yet an autonomous
+bound clock.
+
+6.2    Fixed drains, point cores and the bending power
+The fixed-source ensemble has ρ0 ∇2 ϕflow = −σsink . A point drain gives vr = −D/(4πρ0 r2 ) and
+
+                                  D1 D2                                  v2             ρ − ρ0
+                        U12 = −          ,       (c2s,0 − κQ ∇2 )δ = −      ,     δ=           .                (23)
+                                  4πρ0 R                                 2                ρ0
+The positive field-energy cross term is reversed by the source term in the fixed-drain Hamiltonian. A
+free mouth with derived inertia and recoil has not been supplied, so this attractive potential is not a
+derivation of universal free fall.
+    At vanishing κQ , a point drain gives δ ∝ −r−4 and clock shifts of that power. For v 2 = Av r−m ,
+leading weak-flow ray deflections are
+
+                                                    c2a,0
+                                                            !                                      !
+                            3πAv                                            Av      2    na
+                   θm=4 =                    5 + 4na 2          ,   θm=1 =             + 2             .        (24)
+                          16b4imp c2a,0             cs,0                   bimp     2
+                                                                                   ca,0 cs,0
+
+Here Av is a flow amplitude, unrelated to the boosted-pair coefficient in the preceding section. For
+the m p
+      = 1 profile, Av = 2αv . The desired inverse-impact-parameter bending needs a prescribed
+vr = − 2αv /r, whose continuity equation requires
+                                                     3 √
+                                               σreq = ρ0 2αv r−3/2 .                                            (25)
+                                                     2
+This is distributed empty-space intake, not a compact source. Direct Hamilton-ray integrations confirm
+the weak-flow powers; they do not derive the required distributed source.
+                                                       √
+    Positive quantum pressure introduces ξQ = κQ /cs,0 . The point-drain exterior series contains
+successive coefficients 1, 12, 360 multiplying r−4 , ξQ
+                                                      2 r −6 , ξ 4 r −8 . Its literal point-core convolution diverges
+                                                                Q
+as the inverse core radius. An undetermined Yukawa homogeneous term cannot be replaced by an
+assumed microscopic core. Resting scalar matter instead sources a contact density response at zero
+quantum pressure or a Yukawa response at positive quantum pressure. A divergence-free spin current
+does not source the single-valued potential flow. These are failures of universal matter gravity, not just
+a short-distance correction to it.
+
+6.3    Loop splitting and background ensemble
+Let q = k/ΛQ and Q = Qphys /ΛQ denote dimensionless loop momentum and cutoff at the reference
+inverse length ΛQ . In this subsection E and e are dimensionless phonon and probe energies in units of
+cs,0 ΛQ , rather than total rest energy. Define c = cψ,0 /cs,0 = cW,0 /cs,0 , κ = κQ Λ2Q /c2s,0 , and a = nρψ = nµ .
+
+                                                            11
+The preparations satisfy nρψ + 2ncψ = nϵ = 0; thus ncψ = −a/2. We label them D1-i, D1-ii and D1-iii,
+with (a, c, κ) = (0, 1.0, 1.0), (1, 1.0, 1.0) and (0, 1.5,p
+                                                          1.0), respectively. Their kinetic and spatial vertices
+are kept fixed across the cutoff scan. With E = q 1 + κq 2 and e = cq, the parent-derived frequency
+residues are
+                              q 2 (E + ae)2                 Ee                a(a + 1)q 2
+                         I=                  ,    K=               ,    T =               .                 (26)
+                              2Ee(E + e)                 2(E + e)                 4E
+After radial integration with measure q 2 dq/(2π 2 ), the fractional speed shifts are
+
+             δcψ   ϵloop       K                      δcW   ϵloop    2I  2K                                 ℏΛ4Q
+                                                                                      
+                 =       T −I − 2 ,                       =       T−    − 2                  ,    ϵloop =           .    (27)
+             cψ      2         3c                     cW      2       3  3c                                 ρ0 cs,0
+
+The leading common ultraviolet term is −ϵloop Q4 /(24π 2 c). The additional splitting in D1-ii is
++ϵloop Q3 /(36π 2 ). D1-i and D1-iii have a = 0 and the exact identity I = K/c2 , giving equality of
+the optical and scalar shifts at this order. The phonon self-energy δcs was not computed, so this equality
+does not imply a common renormalized phonon cone.
+    The plotted and quoted speed shifts are one-particle-irreducible coefficients evaluated at fixed
+background density.     At fixed chemical potential, the phonon zero-point energy also shifts the equilibrium
+density by −ϵloop q 4 dq/(8π 2 E); other-sector vacuum loops are excluded. In D1-ii the corresponding
+                     R
+
+background speed shift is common to both probes and leaves their difference unchanged.1
+    The unprojected    longitudinal diagnostic contains a higher-derivative infrared singularity proportional
+to ω 2 ki kj dν/ν 2 . Its transverse contraction vanishes; it is not subtracted from the leading transverse
+            R
+
+coefficients. D1 fails M1, M2, M4 and M7. Its uniform additive internal energy decouples trivially in
+flat rest because the parent has no universal gravitational metric.
+
+
+7       Trapped waves, virial co-scaling and equivalence
+7.1     Energy accounting forbids a second dominant drain force
+For an adiabatically confined mode, energy and clock frequency scale together: E = Jω, with J = ℏ
+for a single quantum. A gravitational redshift that lowers the total rest energy already produces the
+mechanical force −∇Erest . If a separate non-metric fluid force is added, its contribution must be
+included in the orbital potential used to normalize the clock and optical tests.
+    The live-radius probe has
+                                                       clocal                  qJαmode c 1−s
+ E(R, z) = σ0 z s Rp +Jαmode czR−q ,             z=           ,      p+q
+                                                                    Req  =              z ,           pErim = qEmode . (28)
+                                                         c                       pσ0
+For positive p, q this is a stable radial minimum. More generally a positive real radius, p/q > 0, p + q ̸= 0
+and p(p + q) > 0 are needed. Differentiating after minimizing gives
+                     d ln Erest    p + qs                 1                    1−f
+              aE =               =        ,     γopt =      − 1,      γeff =       − 1,          ηclock = 1 − f.         (29)
+                     d ln clocal   p+q                   aE                     aE
+Here f is the fraction of the mechanical orbital potential supplied by a separate non-metric force. These
+relations use the stipulated coordinate inertia mcoord = Erest /c2local . The point of the probe is to test its
+mechanical consequences, not to declare that inertia derived.
+    On the covariant locus aE = 1/2, Eq. (29) gives γeff = 1 − 2f . For a nonnegative additional drain
+contribution, the adopted Cassini benchmark gives f ≲ 1.2 × 10−5 . Thus a separate non-metric drain
+    1
+                                                                                                  p
+    At D1-ii’s physical cutoff Qphys = ΛQ (dimensionless upper limit unity), with E = q 1 + q 2 , the equality of the
+                                                          R1
+optical coefficient and fixed-µ density shift follows from 0 (E − q − 2q 3 + 2q 4 /E) dq = 0; the integrands are not pointwise
+equal.
+
+
+                                                              12
+cannot supply most of the observed attraction while the same confined waves supply the gravitational
+redshift. This argument assumes the shared energy and clock interpretation and does not exclude every
+screened or canceled residual interaction.
+
+7.2   Mechanical bouncing rays and the covariant rim locus
+A ray with Hamiltonian H = c(x)|p|, c(x) = 1 + gx, reflects between fixed coordinate walls. Summing
+the wall impulses and including the prescribed rim force reproduces the minimized energy-gradient
+acceleration under the stipulated inertia. In the linear-rim case, the exact force ratio is
+                                                    2g                       2
+                        R(g) =                                          = 1 + g 2 + O(g 4 ).          (30)
+                                 (1 − g 2 ) ln[(1 + g)/(1 − g)]              3
+
+The DOP853 integration result changes from 1.000000667 to 1.000000167 as the gradient changes
+from 0.001 to 0.0005. The finite-gradient correction agrees with the closed form. The walls are not
+independently evolved massive defects, so the result establishes radiation-pressure consistency rather
+than a microscopic translational action.
+    The rim exponent is constrained when the background is genuinely metric. A constant proper
+                                                      √           p
+tension on a p-dimensional rim has coordinate energy g00 σprop Rprop  . In the isotropic weak field this
+scales as 1 + (p − 1)U , while z = 1 − 2U . Hence
+                        1        q−p                              1−p
+                 aE =     ⇐⇒ s =     ,                   scov =           (metric proper tension).    (31)
+                        2         2q                               2
+The energy-slope locus and the metric proper-tension locus coincide at q = 1. The linear rim p = 1, s = 0
+is the covariant one-dimensional point, not an arbitrary successful exponent fit. At that locus every rim
+type has the same rest-energy and clock scaling, constant proper equilibrium size and mcoord ∝ 1 + 3U
+to leading order. If s is independently assigned away from this locus, throat types generally violate
+the weak equivalence principle. A low-energy defect theory must derive its support stress and inertia
+together.
+
+7.3   Common cones, Sagnac response and tensor cavity splitting
+Minimal scalar and Maxwell fields in the same weak metric obey
+                                                  1
+                                                                          
+                              ω = c|k| 1 + Φ + Ψ − hTT ni nj − N · k.                                 (32)
+                                                  2 ij
+The two photon polarizations share the local cone. A rigid coordinate cavity has a uniform potential
+shift δω/ω = Φ + Ψ; it is distinct from the radius-relaxed virial cavity. A constant shift cancels between
+opposite legs of a standing mode at first order, while a closed path measures
+                                 2                                         4πn
+                                      I                                             I
+                          ∆T =            N · dl,         ω+ − ω− = −                   N · dl.       (33)
+                                 c2                                        L2path
+
+These are coordinate time and frequency differences derived from the propagation law.
+    For the degenerate cubic-cavity modes obtained by permuting the indices (2, 1, 1), exact boundary
+integrals give fractional TT eigenvalues per unit amplitude
+
+                                   +                                ×
+            Dirichlet scalar {−1/4, 0, 1/4}           {−32/(27π 2 ), 0, 32/(27π 2 )}                  (34)
+            PEC Maxwell {−1/4, −1/4, 0, 0, 1/4, 1/4} {±68/(27π 2 ), ±32/(27π 2 ), 0, 0}
+
+
+                                                            13
+                      Wall-impulse check                       Covariant rim: q = 1                            TT boundary spectra
+                          Linear rim                     0.2
+             0.6          Area rim                                                                    0.2
+                                                         0.0
+             0.5                                                                                      0.1
+106( − 1)
+
+
+
+
+                                                        −0.2
+
+
+
+
+                                                                                          (δω/ω)/h
+                                                 scov
+             0.4                                        −0.4                                          0.0
+
+             0.3                                        −0.6                                         −0.1
+
+                                                        −0.8
+             0.2                                                                                     −0.2
+                                                        −1.0
+                   0.25   0.50     0.75   1.00                   1       2            3
+
+
+
+
+                                                                                                                                                s
+                                                                                                                           s
+
+
+                                                                                                                                 +
+                                                                                                              +
+
+
+
+
+                                                                                                                                              os
+                                                                                                                        os
+                              106g 2                             Rim exponent p
+
+
+
+
+                                                                                                                                  l
+                                                                                                            ar
+
+
+
+
+                                                                                                                               el
+
+
+
+                                                                                                                                            cr
+                                                                                                                      cr
+                                                                                                          al
+
+
+
+
+                                                                                                                             w
+
+
+
+                                                                                                                                           l
+                                                                                                                  ar
+                                                                                                       Sc
+
+
+
+
+                                                                                                                           ax
+
+
+
+                                                                                                                                        el
+                                                                                                                  al
+
+
+
+
+                                                                                                                                        w
+                                                                                                                          M
+                                                                                                                 Sc
+
+
+
+
+                                                                                                                                      ax
+                                                                                                                                 M
+Figure 4: Bouncing-ray ratios and cavity spectra, with the covariant rim relation evaluated analytically.
+Finite-gradient wall-pressure corrections are visible. The scalar and Maxwell boundary spectra differ
+while their local characteristic cones agree.
+
+
+Cross polarization mixes degenerate boundary modes. Different scalar and electromagnetic boundary
+spectra do not constitute local vacuum birefringence. The calculation assumes long gravitational
+wavelength across the cavity and slow evolution, not parametric resonance.
+    A localized trapped-wave defect can remain compatible with Paper II’s two-sided orientation and
+dual electromagnetic charge and magnetism without continuous mass drainage. This compatibility
+does not itself derive charge quantization, confinement or a common nonlinear parent. It removes a
+requirement for perpetual intake from this particular mechanics picture and identifies a concrete free-fall
+test: derive the translational inertia and covariant rim response of one closed defect from its field action.
+
+
+
+8             Relativistic braneworld viability benchmarks
+8.1                The variational domain is part of the action
+E1 imports bulk Einstein gravity. It is a benchmark for localization and coupling, not a derivation of
+spin-two gravity from nongravitating constituents. Its coefficient is A5 = c4 /(16πG5 ); a brane Einstein
+coefficient is A4 = c4 /(16πGbr
+                             4 ). The full reflected covering space includes the distributional curvature
+jumps and one action at each fixed brane. It differs from a bare interval action lacking boundary terms
+[13].
+    For the warped metric, the curvature and an endpoint variation are
+                                                    2
+                        12H 2 8a′′      a′                                                                  16πA5
+                                                                         h                 iH5
+                   R5 =      −     − 12                  ,     δSinterval = −8A5 a3 δa′               =           ,     δScover = 0.           (35)
+                         a2    a        a                                                       0             H5
+The displayed δS is the first-variation coefficient per unit amplitude ϵ and unit coordinate four-volume.
+The test uses a = 1 + ϵ sin(πy/H5 ) with fixed endpoint values at a flat zero-tension background. The
+interval result is not an instability of the consistently defined cover. The cover’s junction condition is
+                                                                         1 total
+                                             2A5 (Kµν − Kgµν ) − A4 G(4)
+                                                                     µν = Tµν .                                                                (36)
+                                                                         2
+
+                                                                     14
+We use the curvature convention with negative AdS scalar curvature and positive Einstein tensor kinetic
+energy. This convention is fixed before continuation or pole interpretation.
+
+8.2   E1a: flat-bulk DGP
+For a decaying bulk TT profile, the brane kernel is A4 p2 +2A5 p and rc = A4 /(2A5 ). The conserved-source
+trace weight is the bulk value −1/3 [14]. The linear static response is
+
+                            4Gbr                                                            e−xu
+                                                                                     Z ∞
+                              4 M                             Φ                  2
+                    Φ=−            F (r/rc ),           Ψ=      ,      F (x) =                    du.              (37)
+                             3c2 r                            2                  π   0     1 + u2
+Equivalently F = (2/π){sin x Ci(x) + cos x[π/2 − Si(x)]}. Since F (0) = 1 and xF (x) → 2/π, the
+potential crosses from inverse distance to inverse distance squared. No nonlinear Vainshtein recovery is
+inferred from this unscreened linear calculation.
+    The de Sitter branch obeys
+                 ϵH     σb                             3A4 β                                          3Hrc − 1
+         H2 −        =     ,          Lπ,principal =         (∂π)2 ,   β = 1 − 2ϵHrc ,         m2 =            .   (38)
+                  rc   6A4                               2                                              rc2
+
+On the zero-tension self-accelerating branch, ϵ = 1, Hrc = 1, β < 0 and m2 = 2H 2 . The normalizable
+TT profile and brane bending mix at this degeneracy. The negative principal kinetic direction diagnoses
+a ghost; it is not a globally diagonal scalar action at arbitrary momentum [15]. Flat Minkowski requires
+vanishing brane tension. E1a therefore does not clear the linear gates as specified.
+
+8.3   E1b: warped RS-II
+For a warped single brane, flatness requires σflat = 12A5 kw . The normalizable zero mode gives
+G4 = kw G5 . The Bessel identity and brane bending combine to restore the Einstein trace weight [16]:
+
+                    kw        1                        K0 (p/kw )         1
+                                                                                        
+           hµν = −     2
+                         Tµν − ηµν T               −                 Tµν − ηµν T               + gauge terms.      (39)
+                   A5 p       2                      2A5 pK1 (p/kw )      3
+Omitting the normal displacement would retain the wrong zero-mode trace weight. The exact continuum
+kernel yields the asymptotic Garriga–Tanaka corrections
+                       G4 M        2                                    G4 M        1
+                                                                                                     
+                 Φ=−         1+          + ··· ,                 Ψ=−          1+          + ··· .                  (40)
+                        c2 r    3(kw r)2                                 c2 r    3(kw r)2
+
+The exact relative Φ corrections at kw r = 5, 10, 20, 50 are 0.021365691, 0.0060743619, 0.0016108518 and
+0.00026460252, respectively. Finite-distance values are not replaced by their asymptotic leading terms.
+    The healthy zero mode and shared relativistic coupling clear the corresponding linear requirements
+by imported bulk symmetry. Vacuum tuning remains: with σb = 12A5 kw + ∆σb ,
+
+                                                    ∆σb (24A5 kw + ∆σb )
+                                            H2 =                         .                                         (41)
+                                                           144A25
+
+This is not a mechanism for selecting flatness after an arbitrary tension shift.
+
+8.4   E1c: thickness becomes a radion
+For an unstabilized two-face geometry with live proper separation d(x), the Jordan action has
+
+                 A5                                                                      3F ′2   12A5 kw
+       F (d) =      (1 − e−2kw d ),     KJ (d) = 6A5 kw e−2kw d ,      Zd = 2KJ +              = 2kw d    > 0.     (42)
+                 kw                                                                       F     e      −1
+
+                                                            15
+                 E1a: DGP crossover                                           E1b: RS-II                            E1c: massless radion
+           100                                                                                δΦ
+                                                                                                          1.0
+                                                                        −2                    δΨ
+                                                                   10
+
+
+
+
+                                            Continuum correction
+                                                                                                          0.9
+
+                                                                                                          0.8
+F(r/rc)
+
+
+
+
+          10−1
+
+
+
+
+                                                                                                    Ψ/Φ
+                                                                   10−3                                   0.7
+
+                                                                                                          0.6
+
+          10−2
+                                                                                                          0.5
+
+                  10−1          101                                          101                                0        1          2      3
+                         r/rc                                                       kw r                                     kwH5
+
+
+Figure 5: Exact DGP crossover and RS-II continuum corrections, together with the two-derivative
+radion relation. These are distinct preparations. The single-brane benchmark imports bulk Einstein
+gravity; the two-face scalar is unstabilized.
+
+
+At background separation d = H5 , bulk, curvature jumps and opposite tensions cancel the potential
+identically. The radion is massless rather than stabilized by this cancellation. Its scalar exchange
+strength is e−2kw H5 /3, so
+
+                                      Ψ   3 − e−2kw H5                             3
+                                        =              ,                      ωBD = (e2kw H5 − 1).                                      (43)
+                                      Φ   3 + e−2kw H5                             2
+These are long-distance, two-derivative radion relations, not the complete finite-distance KK response.
+Suppressing the scalar requires a sufficiently large separation in warp units or a new stabilizing sector.
+The latter is absent from the specified parent.
+    Three structural tensions remain for a common-medium interpretation. First, brane thickness is a
+scalar radion that needs control rather than the tensor carrier. Second, a free bulk gauge zero mode
+is not automatically localized in the warped geometry; brane-intrinsic electromagnetism or a Dvali–
+Shifman-type localization sector requires its own material realization [17]. Flat-bulk electromagnetic
+estimates apply locally only when warping across the relevant thickness is small. Third, a geometric
+traversable wormhole with the usual flare-out condition invokes null-energy-condition violations in
+Einstein gravity [18]. A localized field defect trapping waves need not be such a wormhole. Conflating
+these objects would import an unproved throat stress tensor.
+
+
+9          Covariant induced gravity and four-form vacuum dynamics
+9.1          Spectral heat coefficients
+E2 removes ultraviolet spatial dispersion and assumes fundamental covariance, a metric/tetrad coupling
+for all species and zero bare Einstein action. These are premises. For a Laplace-type operator
+P = −∇2 + E, define the heat coefficients by (4πs)−2 (a0 + sa1 + s2 a2 + · · · ). The coefficient called a2
+here is often indexed as a4 by derivative order [19].
+    Scalar spherical spectra give
+
+                                          s   s2                                                    29s2
+                           KS 2 = 1 +       +    + ··· ,                          KS 4 = 1 + 2s +        + ··· .                        (44)
+                                          3 15                                                       15
+
+
+                                                                             16
+The eigenvalues are l(l + 1) and l(l + 3), with degeneracies 2l + 1 and (l + 1)(l + 2)(2l + 3)/6. Combining
+S 4 , S 2 × R2 and S 2 × S 2 determines the coefficients of R2 , Rab
+                                                                  2 and R2
+                                                                           abcd . A separate inhomogeneous
+conformal insertion is needed for □R; homogeneous spectra alone cannot determine it. For a scalar
+coupling ξs ,
+                                                    2
+                                                   Rabcd    2
+                                                         − Rab  1
+        a0 = 1,   a1 = (1/6 − ξs )R,       a2 =                + (ξs − 1/6)2 R2 + (1/30 − ξs /6)□R.   (45)
+                                                       180      2
+Dirac and vector bundle contractions use E = R/4 and E a b = Ra b , respectively; Maxwell includes
+its ghost subtraction. Retaining the Euler invariant separately and discarding only integrated total
+derivatives gives
+                       A0 = N0 − 4N1/2 + 2N1 ,
+                               X
+                        A1 =       (1/6 − ξs ) + N1/2 /3 − 2N1 /3,
+                               s                                                                      (46)
+                               1X                                 N0    N1/2 N1
+                        bR =           (ξs − 1/6)2 ,         bW =     +     +    > 0.
+                               2   s                              120    20   10
+The strict inequality requires a nonempty ordinary nonnegative population. It does not assert A1 > 0
+for every population; that is a separate condition for a healthy induced Einstein term. Nor must bR be
+strictly positive: the scalaron is absent when B = 0.
+    With common matching logarithm ℓ = ln(Λ2 /µ2 ) > 0,
+
+                       ℏcΛ2 A1                 ℏcℓbR                   ℏcℓbW               ℏΛ2 A1
+                  A=           ,         B=          ,           C=           ,   G−1
+                                                                                   ind =          .   (47)
+                        32π 2                  32π 2                    32π 2               2πc3
+Massive thresholds replace the leading powers and logarithms by proper-time integrals given in the
+appendix. A massless determinant needs an infrared matching prescription for a local logarithmic
+coefficient and contains nonlocal curvature form factors. The absolute vacuum constant is regulator
+dependent; the relative curvature signs below are fixed by continuation, not by resetting that constant.
+
+9.2   Wick rotation and the local truncation poles
+                         √
+The Lorentzian action is −g(AR + BR2 + CCabcd C abcd ). In signature (+ − −−), t = −iτ gives
+the metric flip gL → −gE . With the opposite-standard Lorentzian curvature convention used here,
+RL → +RE ; squared curvature invariants also retain their signs. Thus
+
+                                                       eiSL = e−ΓE ,
+                                                   √
+                                               Z
+                                                                   2
+                                   ΓE = −              gE (ARE + BRE + CCE2 ),                        (48)
+                                                   √
+                                               Z
+                                        ℏc
+                         Γloop
+                          E    =−                      gE [Λ2 A1 RE + ℓ(bR RE
+                                                                            2
+                                                                              + bW CE2 )].
+                                       32π 2
+Consequently the positive-Einstein, nonzero scalar-curvature and Weyl coefficients share the same sign.
+Reversing only the quadratic-curvature coefficients would be inconsistent with the determinant and the
+Wick rotation.
+   For z = p2 , projection of the complete quadratic metric Hessian gives
+
+                              K2 = z(A/2 + Cz), K0s = z(−A + 6Bz),
+                             A                2           A            1
+                    m22 = −    < 0, Res2 = − ,     m20 =    > 0, Res0 = ,                             (49)
+                            2C                A          6B            A
+                                          m22     A1
+                                              =−       .
+                                           Λ2    2bW ℓ
+
+                                                            17
+                            Every ordinary species has positive weight                                       Truncation diagnostic
+                     0.12                                                                        1
+                                                                                            10                                    Minimal real scalar
+                                                                                                                                  Dirac
+                     0.10
+Contribution to bW
+
+
+
+
+                     0.08
+
+
+
+
+                                                                             Local |m2|/Λ
+                     0.06
+                                                                                            100
+                     0.04
+
+
+                     0.02
+
+
+                     0.00
+                              Real scalar       Dirac         Maxwell                                10−1       100               101             102
+                                                                                                                          2   2
+                                                                                                                   ℓ = ln(Λ /μ )
+
+
+Figure 6: Positive heat-kernel Weyl weights and the local pole scale from the analytic coefficients. The
+displayed matching-log dependence is a derivative-truncation diagnostic, not a computed ultraviolet
+spectrum or a demonstrated stability boundary for the full determinant.
+
+
+The scalaron is healthy when B > 0, while the extra local spin-two pole is tachyonic and has negative
+residue. The massless scalar projector is a constraint contribution, not another physical massless scalar.
+Assigning a stable decaying Yukawa potential to negative m22 would be incorrect.           √
+    These are poles of a local derivative truncation. Their generic scale is |m2 | ∼ Λ/ ℓ, with the
+population ratio explicit in Eq. (49). No uniform claim that this scale always equals the cutoff is
+warranted, especially for tuned populations or large logarithms. Approaching it requires the full nonlocal
+determinant and a specified matching regime. The local calculation neither proves nor excludes a
+particular ultraviolet pole spectrum, including possible complex poles. It rules out removing the Weyl
+term merely by choosing a nonempty ordinary positive-norm matter population while retaining the
+specified local action.
+
+9.3                     Nonlinear consistency and the stress-tensor premise
+The quadratic Einstein kernel annihilates its gauge directions. Expanding the Einstein action to cubic
+order also gives δ0 S3 + δ1 S2 = 0 in the tested exact momentum contractions. This verifies the finite
+cubic construction, rather than proving an arbitrary-background microscopic completion.
+   The Weinberg–Witten theorem assumes an appropriate Lorentz-covariant conserved stress tensor
+whose integral generates momentum [20]. Gravitational energy in the effective metric theory is not a
+separately gauge-invariant local tensor. For the flat coordinate transformation x0new = x0 + ϵxy, the full
+Einstein tensor vanishes, whereas
+
+                                        G(2) [h1 ](0) = diag(1, 0, 0, −1),                  G(1) [h2 ](0) = −G(2) [h1 ](0).                       (50)
+
+This exhibits the coordinate dependence of the isolated quadratic source. It identifies the effective
+gravitational premise escape; it is not a proof that an underlying theory with a covariant local physical
+stress tensor can evade the theorem. The covariance and gauge structure remain imported assumptions
+of E2.
+
+
+
+
+                                                                         18
+9.4   The vacuum variable does not dynamically relax
+For the four-form vacuum law, variation gives ∂µ ε′ (q) = 0 [21]. With the nondegenerate quadratic
+susceptibility χ−1
+                q and fixed integration constant µq ,
+
+                          µq                       χ−1
+                                                    q    2               ∂ρq
+            q = qmin +       ,    ρq = ε0 + ∆ε +       (qmin − q 2 ),           = 1,         q̇ = 0.   (51)
+                         χ−1
+                           q                        2                    ∂∆ε µq
+Selecting another integration constant can select another equilibrium sector when real roots exist, but
+no local equation in this parent carries the system between sectors. A constant metric-proportional
+vacuum stress also cannot cancel arbitrary localized stress or a regulator-induced anisotropic tadpole.
+    In flat FLRW, varying the lapse before fixing it gives
+                          h                              i                    a′              d
+             6AH2 + B 216H2 H′ + 72HH′′ − 36(H′ )2 − ρq = 0,             H=      ,   ′
+                                                                                         =       .     (52)
+                                                                              a              dx0
+The Weyl term vanishes on this conformally flat background. Constant H gives Htime    2  = c2 ρq /(6A), but
+generic initial data retain the differential constraint. There is no unique algebraic Hubble rate for every
+solution. The flat-space spectrum presupposes a selected ρq = 0 background. E2’s vacuum frontier is
+therefore dynamical, not a missing algebraic equilibrium root.
+
+
+10     Synthesis and the next discriminating tests
+The five-class comparison separates three logically different outcomes. The specified A–D preferred-frame
+parents fail one or more necessary gates: absent tensor modes, incompatible source conservation, wrong
+static kernels, unprotected kinetic splitting or vacuum tadpoles. These are scoped obstructions, not a
+classification of every possible condensed-matter theory. E1b demonstrates a viable linear gravitational
+sector when bulk Einstein gravity and its symmetry are imported, with an unresolved vacuum tuning.
+E2 demonstrates a conditional covariant induced low-energy sector while exposing the nonlocal-spectrum
+and vacuum-relaxation frontiers.
+    The trapped-wave result connects directly to the leading free-fall question. A shared redshift of
+total confined-wave energy already carries a mechanical force. A separate drain cannot be assigned the
+same observed force budget again. Yet the cavity calculation stipulates inertia and confinement. It
+supplies a discriminating relation for a defect model, not an independent microscopic derivation of the
+inertial mass of two freely falling mouths.
+    Two research paths follow without conflating their deliverables. Path A keeps the E2 population,
+regulator and metric coupling fixed, computes the full nonlocal one-loop form factors beyond the local
+expansion, and tests a separately specified dynamical vacuum-relaxation law. Its observables are the
+spectral response and the evolution of vacuum stress at fixed initial data. A local polynomial pole
+cannot substitute for that calculation.
+    Path B works at energies E/(ℏc) ≪ Λ with a relativistic trapped-wave defect and dual electro-
+magnetic PDE. It must derive confinement, translational inertia, support stress and scov from the
+same action, then vary throat geometry and electromagnetic binding content without retuning. A
+positive result would provide the missing independent input for leading-order free fall. Failure of
+universal coupling across those preparations would reject the defect law even if one family reproduces a
+Newtonian-looking orbit.
+    Calibration is restricted to the leading Newtonian, electromagnetic/light and first-post-Newtonian
+sectors. Second-post-Newtonian optical, precession and delay tests, together with the held-out third-
+radius throat configuration (R3), remain held out. They must be predictions at fixed parameters. A
+failure retires the candidate rather than authorizing a fitted correction. Neither forward path has been
+executed here.
+
+                                                    19
+A     Parent definitions and retained approximations
+The comparison holds each parent fixed across its preparations. The following definitions specify the
+interactions used in the main text. They do not add a term to repair a failed gate. Positive kinetic
+normalizations, nondegenerate metrics and the stated branch conditions are assumed. Source packets
+and externally maintained drains are distinguished from autonomous particles.
+
+A.1    Embedding and elastic parents
+The embedding parent is
+                                           κK µν         1                   1          1 µα νβ
+          Z          q                                                                                   
+  SA1 = dt d x   3
+                         − det g/c2b
+                                  −σb +       K Kµν + g µν ∂µ ψ∂ν ψ − µ2ψ ψ 2 −            g g Fµν Fαβ ,
+                                            2            2                   2         4µ0
+                                                                          q                                (53)
+                                    2                                              2 2          2
+where g = η − dw ⊗ dw, η = diag(cb , −1, −1, −1) and Kµν = ∂µ ∂ν w/ 1 − ẇ /cb + |∇w| . The Maxwell
+potential in this equation is distinct from the embedding field.
+   For A2 define Xi = xi −ui , Fij = δij −∂j ui , J = det F , vel = F −1 u̇, e = (I −F T F )/2, CF = F −1 F −T ,
+and DtLie Wi = Ẇi + vj ∂j Wi + Wj ∂i vj . The mechanical, matter and optical pieces are
+
+                       ρel J            λel                          µel ℓ2lat 2 2
+               Lmech =       |vel |2 −       (tr e)2 − µel tr(e2 ) −          |∇ u|
+                        2                2                             2
+                                                                                              2
+                           Irot 2 Krot                       Kdiv,θ              κc     1
+                       +        |θ̇| −          |∇ × θ|2 −          (∇ · θ)2 −      θ− ∇×u ,
+                             2              2                  2                  2     2
+                       ρψ J
+                  Lψ =       [(ψ̇ + vel · ∇ψ)2 − c2ψ,0 CFij ∂i ψ∂j ψ − ωψ2 ψ 2 ],                             (54)
+                        2
+                       µEM,0 J ij Lie
+                  LW =            CF (Dt W )i (DtLie W )j
+                           2
+                               1
+                       −             [J −1 (F T F )ij + p1 tr(e)δij + p2 eij ](∇ × W)i (∇ × W)j .
+                           2εEM,0
+
+Angles are dimensionless radians. A scalar normalization in one parent need not equal that of a scalar
+bearing the same symbol in another parent.
+
+A.2    Induced metric and charged dispersion
+Class B uses an auxiliary tetrad metric, a normalized preferred vector and γ µν = −g µν + uµ uν . Its
+                                       √
+spatial operator is ∆⊥ = −(−g)−1/2 ∂µ [ −gγ µν ∂ν ]. With ∂0 = c−1 ∂t ,
+
+                                1             √ X µν
+                                    Z
+                       Sind =           dtd3 x −g [g ∂µ ϕs ∂ν ϕs − µ2s ϕ2s − αs (∆⊥ ϕs )2 /Λ2 ],
+                                2                     s
+                                                             αΦ 2 2
+                     LSQED = |D0 Φ| − |DΦ| − µ2Φ |Φ|2 −
+                                            2     2
+                                                                 |D Φ|
+                                                             Λ2                                               (55)
+                                   1                                   αA
+                                                                                   
+                                                      2           2               2
+                               +        |∂0 A − ∇A0̄ | − |∇ × A| − 2 |∇ × (∇ × A)| ,
+                                  2µ0                                  Λ
+                         Dµ̄ = ∂µ̄ + iech Aµ̄ /ℏ,    Aµ̄ = (A0 /c, A).
+                                R√                                           √
+The four-form sector is Sq = −     −gε(q)dtd3 x, with q = −ϵ̃µνρσ Fµνρσ /(24 −g) and F = dC3 . The
+susceptibility benchmark is ε = ε0 + χ−1            2
+                                       q (q − qmin ) /2. No bare Einstein term, curvature counterterm
+or dynamical preferred-vector sector is added.
+
+
+
+
+                                                           20
+A.3    Tensor and ADM parents
+                                           (3)
+For C1 let Bij = ϵikl ∂k Alj and let Rij [A] be the linearized spatial Ricci tensor of the symmetric field.
+Then
+                              ρE                           KB
+                       LC1 =     [Eij Eij − λE (tr E)2 ] −    (Bij Bij + γB Bij Bji )
+                               2                            2                                         (56)
+                                 KR (3) 2 KRic (3) (3)
+                               −     (R ) −          Rij Rij − κg ρsrc ϕg + κg Jij Aij .
+                                   2              2
+For C2 define Kij = (ḣij − ∂i Nj − ∂j Ni )/2 and
+           (2)
+         VEH = 41 [∂k hij ∂k hij − 2∂j hij ∂k hik + 2∂i hkk ∂j hij − ∂k hkk ∂k hll ],
+                        h
+                                                     (2)
+        Lgrav  2                  2   2        2
+         C2 = Meff Kij Kij − λHL K − c2 VEH + c2 (φN R
+                                                       (3)
+                                                           + αHL |∇φN |2 )
+                         c22                    (3) (3)
+                                                        i                                                 (57)
+                    −     2  {β1 (R(3) )2 + β2 Rij Rij } ,
+                        ΛHL
+                                                                    q
+         Lext = −EφN + ji Ni + 12 Tij hij ,          Lpp = −mc2m N 2 − γij (wi + N i )(wj + N j )/c2m .
+
+Here N = 1 + φN , γij = δij + hij . Scalar and Maxwell probes use the corresponding minimal
+ADM action but retain their own input limiting speeds. In the electromagnetic action the electric
+combination is E − N × B. Its sign agrees with the scalar shift in Eq. (32). The vacuum probe is
+        √
+−Λvac N γ. The gravitational parent is quadratic, so the source calculations do not amount to a
+nonlinear Einstein–Infeld–Hoffmann derivation.
+
+A.4    Fluid parent and density laws
+The fixed D1 action is
+                                                                            κQ
+                 LD1 = − ρ ϕ̇flow + 12 |∇ϕflow |2 − u(ρ) + µchem ρ −             |∇ρ|2 + σsink ϕflow
+                                                                              2ρ
+                              µEM (ρ) Lie           |∇ × W|2
+                            +          |Dt W|2 −                                                          (58)
+                                  2                  2εEM (ρ)
+                              ρψ (ρ)
+                            +        [(ψ̇ + v · ∇ψ)2 − c2ψ (ρ)|∇ψ|2 − ωψ2 (ρ)ψ 2 ].
+                                2
+The power-law constitutive coefficients are defined relative to ρ0 with exponents nµ , nε , nρψ , ncψ , nω .
+In particular nc = −(nµ + nε )/2. The barotropic family has c2s = ρu′′ = c2s,0 (ρ/ρ0 )γp −1 and arbitrary
+additive u0 . Uniform rest requires µchem = u′ (ρ0 ). The loops use the specified γp = 2 preparation
+and massless probe derivative coefficients; this does not identify all parent frequencies with a physical
+universal speed.
+
+A.5    Relativistic parents
+The braneworld action integrates A5 (R5 − 2Λ5 ) over the full reflected bulk and includes brane terms
+A4 R4 − σb + Lbrane . Flat DGP uses Λ5 = 0 and an induced brane term. RS-II uses Λ5 = −6kw    2 and its
+
+single positive-tension brane. The unstabilized two-face benchmark has opposite tuned tensions on the
+reflected compact cover. The induced-gravity parent E2 contains covariant real scalars with nonminimal
+couplings, Dirac fields, Maxwell fields and the four-form vacuum law, with no bare Einstein term. The
+metric is an auxiliary/composite variable at the specified starting point; covariance and its universal
+coupling are assumed, not derived from an elastic lattice.
+
+
+
+                                                           21
+B     Integral and algebraic details
+B.1       Photon radial density and regulator limits
+With Eq2 = q 2 + µ2 + αΦ q 4 , the full difference density is
+
+                           q 4  4 10      3 2 6     3 8      2 4 2      2 2 4     2 6
+              fs − ft =         4αΦ q + 36αΦ µ q + 8αΦ q − 48αΦ µ q + 16αΦ µ q − 3αΦ q
+                          15Eq7                                                                                   (59)
+                                                4          2 2          4       2
+                                 − 20αΦ µ + 13αΦ µ q − 2αΦ q + 5µ .
+
+The regulated coefficient is 2j=0 cj 0Q (fs − ft )(q, Mj )dq, with M0 = µ, c0 = 1. The physical and heavy
+                                P           R
+
+determinants share their vertices. The sharp-cutoff photon mass surface term is 2Q3 (1 + 2αΦ Q2 )/(3EQ )
+in the same coupling units. A speed-difference coefficient and a photon mass term are distinct observables.
+Finite-cutoff subtraction residuals are not silently treated as gauge-invariant photon masses.
+
+B.2       Fluid frequency residues
+Before frequency integration, the density and advection vertices give
+
+                     q 2 (E 2 + a2 e2 + 2aν 2 )                      E 2 e2                     a(a + 1)q 2
+              Iν =                              ,    Kν =                            ,   Tν =                 .   (60)
+                       (ν 2 + E 2 )(ν 2 + e2 )               (ν 2 + E 2 )(ν 2 + e2 )            2(ν 2 + E 2 )
+
+The upper-half-plane residues with measure dν/(2π) give Eq. (26). Angular averages are 1/3 for the
+scalar spatial vertex and 2/3 for each transverse optical contraction. The exchange cumulant is negative
+and the tadpole positive. At the retained derivative order the mixed momentum-coordinate self-energy
+has an odd angular contraction and vanishes; its next contribution lies at higher external derivative
+order. No frequency cutoff is imposed.
+
+B.3       Braneworld integral representations
+The RS-II continuum correction can also be written as a positive spectral integral,
+
+                                                    e−xz
+                                     Z ∞
+                               8                                                               1
+                   δΦ (x) =                                       dz,       x = kw r,      δΨ = δΦ .              (61)
+                              3π 2      0   z[J1 (z)2 + Y1 (z)2 ]                              2
+
+This is equivalent to the exact Macdonald-function brane kernel, with the zero mode already separated.
+Its small-z density gives the asymptotic coefficients in Eq. (40). Comparing a positive continuum integral
+with the sine-transform response tests the same Green function using different integral representations.
+
+B.4       Heat-kernel inverse problem and thresholds
+The curvature-invariant matrix and scalar coefficient vector are
+                                               
+        144 36 24    aR 2      29/15
+       4   2 4   aRic2  =  1/15  ,                     (aR2 , aRic2 , aRiem2 ) = (1/72, −1/180, 1/180).     (62)
+                                
+        16 4 8      aRiem2     11/45
+
+Multiplication by e−sξs R supplies the scalar endomorphism dependence. The signed Dirac and Maxwell
+vectors are (−11/15, 1/15, 1/45) and (−62/15, 2/15, −38/45), respectively. Reexpressing them in Weyl,
+Euler and scalar-curvature invariants produces Eq. (46). The connection-curvature weight follows from
+the expansion of z/ sinh z. Sphere spectra are mathematical inputs; their heat expansion and invariant
+conversion are consequences, not microscopic matter measurements.
+
+                                                             22
+     For x = µ2 /Λ2 , the exact proper-time threshold functions are
+                  1
+              I0 = [Λ4 e−x − µ2 Λ2 e−x + µ4 E1 (x)],        I1 = Λ2 e−x − µ2 E1 (x),   I2 = E1 (x).        (63)
+                  2
+                                                       2
+They are integrals of s−3 , s−2 and s−1 against e−µ s above Λ−2 . The vacuum term follows the stated
+proper-time subtraction convention. The logarithmic terms require matching to the nonlocal response
+when the local expansion ceases to be valid.
+
+
+C      Notation, dimensions and equation coverage
+Dimensions use (M, L, T, Q) with dimensionless angles. A Lagrangian density on the brane has dimension
+M L−1 T −2 ; a bulk density has M L−2 T −2 ; a point-particle Lagrangian has M L2 T −2 . The volume factor
+between the last two brane quantities is not a dimensional error. The notation registry distinguishes
+reused symbols and the inverse-length ultraviolet scale from a physical energy. Natural-unit expressions
+are restored with ℏc where necessary.
+
+                      Table 2: Notation and unit conventions. Reused symbols are local
+                      to the stated parent.
+
+ Symbol                 Dimensions               Meaning
+ t                      T                        Global evolution coordinate
+ τ                      T                        Operational clock reading; not an independent PDE time
+ x0                     L                        ct
+ Φ, Ψ                   1                        Dimensionless potentials; g00 = 1 + 2Φ, gij = −(1 − 2Ψ)δij
+ U                      1                        Positive GM/(c2 r); Φ = Ψ = −U in GR
+ Ni                     L/T                      ADM shift, with dxi + N i dt
+ Λ                      1/L                      Inverse-length ultraviolet scale; low energy means
+                                                 E/(ℏc) ≪ Λ
+ Q                      1                        Dimensionless loop cutoff in Λ or ΛQ units; not electric
+                                                 charge
+ q                      M/L3                     Four-form vacuum variable in the vacuum sector; see the
+                                                 separately listed loop momentum and cavity exponent
+ p, q, s                1                        Cavity power-law exponents
+ A, B, C                M L/T 2 ; M L3 /T 2 ;    Lorentzian coefficients of R, R2 , Weyl squared
+                        M L3 /T 2
+ A5                     M/T 2                    c4 /(16πG5 )
+ H5 , kw                L; 1/L                   Proper separation and warp scale
+ H                      1/L                      Hubble rate with derivative in x0 = ct; Htime = cH
+ Wi                     Q/L                      Dual-EM optical one-form
+ Πi                     M/(QT )                  Canonical optical momentum
+ ρ0                     M/L3                     Reference fluid density
+ D                      M/T                      Prescribed drain rate
+ αv                     L3 /T 2                  Inverse-radius flow: vr2 = 2αv /r; Av = 2αv for m = 1
+ κQ                     L4 /T 2                  Quantum-pressure stiffness
+ αHL , λHL              1                        ADM couplings; distinct from PPN α1 , α2
+ b                      L2                       (8β1 + 3β2 )/Λ2HL
+ bimp                   L                        Ray impact parameter
+ αQED                   1                        Electromagnetic fine-structure coupling
+ αΦ , αs                1                        UV spatial dispersion coefficients
+ ℓ                      1                        ln(Λ2 /µ2 ), a matching logarithm
+                                                                                       Continued on next page
+
+
+
+
+                                                       23
+  Symbol                Dimensions                 Meaning
+  qloop                 1                          Locally written q in loop formulas; momentum divided by
+                                                   Λ (B) or ΛQ (D), distinct from vacuum q and cavity
+                                                   exponent q
+  E, e                  1                          Dimensionless phonon and probe energies in D loop
+                                                   integrals; unrelated to total rest energy
+  Erest                 M L2 /T 2                  Total confined-mode and rim rest energy in the virial
+                                                   probe
+  a                     1                          Density exponent in D loops; warp profile a(y) in the
+                                                   braneworld section
+  κ                     1                          κQ Λ2Q /c2s,0 in D loop units
+
+
+    The equation coverage map below identifies the kind of result and its domain. Algebraic identities,
+numerical quadratures, structural premise checks and dimensional checks answer different questions.
+Agreement between implementations of the same construction is not a second independent physical
+derivation. Parent definitions are inputs; a dimensional check does not validate their physical applicability.
+The full map includes all numbered displays and the distinctions between supplied actions, finite checks
+and unproved extensions.
+
+                      Table 3: Algebraic and dimensional coverage of the numbered
+                      equations. Result types, assumptions and domains are distinguished
+                      explicitly.
+
+  Eq.      Coverage and domain                                                   Dimensions
+  (1)      Imported observational comparison conventions                         dimensionless
+  (2)      Definition of weak metric and shift sign                              length squared
+  (3)      Parent Hessian; partial fractions checked                             inverse propagator
+  (4)      Stationary geometry from full calculation; no new Killing-closure     metric components
+           proof counted
+  (5)      Transverse determinant roots; longitudinal roots from Hessian         frequency squared
+  (6)      Exterior isotropic trace cancellation; fixed source preparation       displacement L; strain 1
+  (7)      Local optical eigenvalues and supplied material couplings; no         dimensionless
+           arithmetic checks counted
+  (8)      PV cancellation conditions                                            dimensionless weights
+  (9)      Asymptotic radial integrand and finite regulated quadratures          dimensionless cutoff units
+  (10)     Imported normalized prescriptions; response for both                  unit vector in x0 coordinates
+  (11)     Covariant scalar reference and induced coefficient                    G : L3 /(M T 2 )
+  (12)     Constrained kernels; independently checked dispersion substitutions   frequency squared
+  (13)     Biharmonic Green function away from source; conservation premise      Green function L; continuity
+                                                                                 density/T
+  (14)     Full axial Hessian rank and reduced dispersion roots                  frequency squared
+  (15)     Partial fractions; source normalization from parent response          dimensionless potentials
+  (16)     Yukawa denominator and Bessel derivative; line-of-sight               angle 1
+           normalization
+  (17)     Constrained source solution; constrained transverse source        shift L/T
+  (18)     Zero-curvature limit of finite-curvature longitudinal response    inverse ADM kinetic
+                                                                             coefficient
+  (19)     Source reduction; tuned pair-coefficient checks                   energy
+  (20)     Exact coefficient mapping on generic nonsingular branch           inverse speed squared
+  (21)     Exact α1 and small-delta α2 relation                              dimensionless
+  (22)     Local integration-by-parts identity and transported constraint    brane energy density
+  (23)     Fixed-source ensemble; source/core normalization from calculation energy; dimensionless density
+                                                                                      Continued on next page
+
+
+                                                      24
+Eq.    Coverage and domain                                                   Dimensions
+(24)   Independent straight-ray integrals and impact-parameter derivatives   angle 1
+(25)   Radial divergence of stipulated inverse-square-root flow              M/(L3 T )
+(26)   Frequency residues; remaining derivative combination and              reference loop units
+       ultraviolet limits
+(27)   Finite quadratures, fixed-density ensemble, no phonon self energy     dimensionless
+(28)   Minimization; derivative and covariance consequences                  energy
+       independently checked
+(29)   Conditional coordinate inertia and shared energy-clock                dimensionless
+       interpretation
+(30)   Flight-time quadrature and closed form against DOP853 trajectory      dimensionless
+(31)   Metric proper-tension scaling and virial locus                        dimensionless
+(32)   First-order inverse-metric null cone                                  frequency
+(33)   Opposite-leg first-order travel time; loop topology supplied          time; frequency
+(34)   Independent Dirichlet and PEC boundary integrals and                  dimensionless fractional shift
+       characteristic polynomials
+(35)   Smooth interval plus actual reflected derivative jumps on periodic    boundary action density
+       cover
+(36)   Full junction variation; DGP scalar projection independently          brane stress
+       checked
+(37)   Two integral representations at separations; trace weight imported    dimensionless potentials
+(38)   Branch substitution and mass degeneracy; ghost principal operator     inverse length squared
+       supplied
+(39)   Bessel response and bending derivation; no trace-arithmetic check     dimensionless metric
+       counted
+(40)   Positive Bessel spectral quadrature vs Macdonald response             dimensionless potentials
+(41)   Warped junction result; finite tension shift                          inverse length squared
+(42)   Jordan-to-Einstein normalization; potential cancellation from         F : M L/T 2 ; Z : M/(LT 2 )
+       parent
+(43)   Scalar-strength to long-distance PPN conversion                       dimensionless
+(44)   Full truncated Euler–Maclaurin residuals including fractional         dimensionless heat density
+       powers; integer coefficient rows are dependent diagnostics
+(45)   Spectral and endomorphism coefficients; total derivative from         a0 : 1; a1 : L−2 ; a2 : L−4
+       inhomogeneous insertion
+(46)   Independent invariant conversion; nonnegative population premise      dimensionless invariant
+                                                                             weights
+(47)   Proper-time matching definitions and independently checked            A : M L/T 2 ; B, C : M L3 /T 2
+       thresholds
+(48)   Sign convention argument in text; no trivial CAS multiplier check     action
+       counted
+(49)   Zeros and residues of supplied local projectors; no full nonlocal     inverse length squared
+       spectrum
+(50)   Full flat pullback and compensating linear Einstein tensor         curvature in normalized
+                                                                          coordinate jets
+(51)   Fixed integration constant; nondegenerate susceptibility           vacuum density M L−1 T −2
+(52)   Independent lapse Euler–Lagrange variation before gauge fixing     brane energy density
+(53)   Imported fixed parent; canonical field normalizations retained     action M L2 /T
+(54)   Imported nonlinear material action; representative term dimensions brane energy density
+(55)   Imported charged dispersion and determinant measure                brane energy density
+(56)   Imported scalar-charge parent; supplied axial Hessian              brane energy density
+(57)   Imported quadratic ADM action; does not assert nonlinear           brane energy density
+       completion
+(58)   Imported fluid action and constitutive exponents                   brane energy density
+                                                                                  Continued on next page
+
+
+                                                 25
+ Eq.         Coverage and domain                                                    Dimensions
+ (59)        Full density identity for the radial difference and paired             dimensionless cutoff units
+             quadratures; the ultraviolet limit tests only the leading asymptote
+ (60)        Direct residue sums of rational frequency kernels                reference loop units
+ (61)        Positive continuum integral vs oscillatory transform             dimensionless correction
+ (62)        Independent spectral inverse and curvature-basis conversion      normalized unit-radius
+                                                                              coefficients
+ (63)        Derivative at proper-time lower endpoint; matching domain stated I0 : L−4 ; I1 : L−2 ; I2 : 1
+
+
+
+D       Literature and observational interpretation
+The primary literature fixes external comparison conventions and established benchmark mechanisms.
+Collins and collaborators establish the radiative Lorentz-violation concern; the present scalar-QED
+scan is a specific fixed-regulator calculation, not a quoted coefficient from that work. Lalak and
+Matyszkiewicz distinguish interval and orbifold variational formulations. DGP, Garriga–Tanaka and the
+self-accelerating-branch ghost analysis provide braneworld comparisons. Heat-kernel conventions are
+compared with Vassilevich, while the four-form vacuum interpretation is compared with Klinkhamer
+and Volovik. The present fixed-µq dynamical statement applies to the stated nondegenerate four-form
+parent, not to every later model called q theory.
+    The solar spin-alignment normalization is the Will convention, with the historical factor explained
+by Freire and Wex. Strong-field hatted pulsar parameters are not silently substituted for weak-field
+PPN parameters. GW propagation bounds retain their emission and potential assumptions. The
+Eöt-Wash gravitational-strength range is not the minimum apparatus separation. MICROSCOPE is an
+equivalence-principle measurement; T3a is a theory-dependent missing-binding translation. The Cassini
+uncertainty benchmark, inherited T3b envelope and E-probe drain fraction have different definitions
+and remain separately identified.
+
+
+E       Extended premise and prediction ledger
+The following table summarizes all inherited and new rows. A stipulated action or matching condition
+remains an input even if its consequences are verified. The complete ledger additionally records
+independent tests, calibration inputs and out-of-sample obligations for every row. New rows neither
+reclassify the earlier papers nor assert that their separate phenomenological parameters already arise
+from the same medium.
+                       Table 4: Extended Papers I–IV ledger. Class labels denote input,
+                       conditional deduction, exclusion or open obligation. Each inherited
+                       row retains its original classification; independent tests, calibration
+                       and held-out obligations are recorded separately in the complete
+                       ledger.
+
+ Ledger ID        Class            Premise                               Consequence
+ P1-A             Deduction        Linear carrier action; density,       Far-field kernel, carrier momentum and
+                                   carrier speed and imposed             reactive inertia follow within that action
+                                   conversion drop
+ P1-B             Input            Mobile Gaussian conversion profile    The chosen profile supplies its
+                                   and capacity-equivalent width         self-capacitance and the tested gliding
+                                                                         response
+                                                                                           Continued on next page
+
+
+
+                                                         26
+Ledger ID   Class       Premise                               Consequence
+P1-C        Deduction   Linear perimeter opening energy       Homogeneity makes the intake-to-inertia
+                        and common rim parameter ζ            ratio independent of family radius
+P1-D        Input       Neutral confined mode, conserved      Radial virial balance and a support
+                        action and inverse-radius support     contribution to inertia
+                        energy
+P1-E        Input       Equal carrier, rim and                Closed stationary stress gives the
+                        confined-mode speeds in the           combined energy-inertia relation
+                        reference family
+P1-F        Deduction   Common constitutive parameters        Conditional leading Newtonian free fall
+                        across mouths; reciprocal response    within that family
+                        coefficient
+P1-G        Input       Fixed-drop rather than                Shielding, velocity-dependent intake and
+                        fixed-discharge ensemble;             the retained scalar monopole follow in
+                        prescribed receiving-stream           that ensemble
+                        accounting
+P1-H        Input       Periodic return prescription,         Saved experiments test dressing,
+                        specified forcing and fixed-width     momentum balance and impedance
+                        numerical probes
+P2-A        Deduction   Isotropic angular curl law, face      Registered face variables map to the
+                        registration and independent          dual Maxwell blocks
+                        angular/charge normalizations
+P2-B        Input       Compact flux spacing, allowed         Conditional charged-sector ordering and
+                        sectors and shared handedness         selected sign
+P2-C        Deduction   History sheet and                     Charge continuity and the standard
+                        endpoint-completed coupling           electromagnetic force under the
+                                                              completed action
+P2-D        Exclusion   Mechanical attachment law and         Stiffness attachment can force a
+                        force projector                       longitudinal magnetic error;
+                                                              fixed-operator offsets avoid that
+                                                              particular obstruction
+P2-E        Deduction   Gaussian charge cloud, body           Field inertia, magnetic startup and
+                        inertia and assigned support          Maxwell conservation are tested
+                        stresses
+P2-F        Deduction   Positive bulk reference inertia and   Added inertia produces guided light and
+                        reversible relaxation with zero       its linked dispersion/damping slopes
+                        static shear
+P2-G        Exclusion   Local transition law, interface       Continuous zero/pole grading encounters
+                        width and face traction matching      the conditional critical-layer obstruction
+P2-H        Input       Photon and astronomical               Conditional width, loss and dispersion
+                        identifications; Planck constant      targets
+                        and SI scales imported
+P3-S1       Exclusion   Universal conformal Nordstrom-II      Stationary trace WEP survives;
+                        matter law with closed supports       retrograde perihelion and zero scalar
+                                                              bending exclude standalone relativistic
+                                                              gravity
+P3-S2       Exclusion   Reciprocal substrate-frame velocity Exact semi-conservative orbital PPN
+                        intake κsub and carrier speed         mapping; test-mass calibration yields
+                                                              excluded preferred-frame coefficients
+P3-S3       Deduction   Finite elastic two-end toy, specified Adiabatic loading leaves little ringing;
+                        impulse and crossing speed            relativistic mass assignment is
+                                                              conditional
+                                                                              Continued on next page
+
+
+
+
+                                             27
+Ledger ID   Class       Premise                             Consequence
+P3-C        Input       Bohr clock ansatz, fixed charge       Five matter responses must be chosen to
+                        and ℏ, five thickness exponents       match local clocks, rulers, coordinate
+                                                              mass and impedance
+P3-H        Deduction   Slab gradient tension, ambient        Matching fixes coupling per stiffness;
+                        potential, logarithmic matter         overall softening preserves profile and
+                        coupling and optical slope            range while reducing reciprocal force
+P3-N        Input       Added positive global thickness       Isotropic optical matching and
+                        ansatz matched through quadratic positivity; the nonlinear cross term is
+                        optical order                         not a two-body GR test
+P3-D        Deduction   Specified drain-to-mass and           Conditional density floor with fixed
+                        push-to-drain identifications;        solid-angle normalization, far above the
+                        prescribed flow budget                cosmological density scale
+P3-T1       Exclusion   Unconstrained STF tensor              Five positive-kinetic gapless modes; no
+                        elasticity with common                static dust force and order-one extra
+                        kinetic/source normalization          radiation
+P3-FP       Input       Fierz-Pauli kinetic ratios, universal Reference two-helicity propagation and
+                        metric coupling and imposed           metric optics; detunings reveal extra
+                        spatial TT projection                 scalar/vector or ghost poles
+P3-EH       Input       Declared Einstein-Hilbert/Deser       GR reference perihelion by construction;
+                        self-coupling and standard EIH        the naive beta-zero control differs
+                        reference action
+P3-AE       Deduction   Einstein-aether comparator with       Preferred-frame coefficients and cone
+                        universal metric matter and four      speeds; exact zero-PPN cone limit is
+                        coefficients                          degenerate
+P3-T3a      Exclusion   Missing electromagnetic-binding       Severe conditional composition bound
+                        scalar drain and approximate          on a long-range scalar fraction
+                        composition contrast
+P3-T3b      Deduction   Closed-stress tensor-scalar           Trace WEP avoids the missing-binding
+                        reference with linear                 bound; Cassini and orbital constraints
+                        Einstein-frame matter factor          remain
+P3-R        Deduction   Prescribed Kepler orbit, radiative Multi-harmonic monopole/dipole
+                        monopole coefficient and body         diagnostics and separate power
+                        sensitivity contrasts                 envelopes
+P3-Y        Deduction   Yukawa range, uniform Earth           Separate range-strength comparisons for
+                        MICROSCOPE transfer and               laboratory and solar observables
+                        separate solar Cassini force
+                        calibration
+P4          Open        One local parent action with          Protected tensor constraints, universal
+                        constants fixed only from allowed stress coupling, nonlinear completion,
+                        leading, electromagnetic/light and common cones and residual-scalar
+                        first-post-Newtonian inputs           control
+P4-VAC      Open        Dense equilibrium substrate under Background gravitational decoupling
+                        the conditional drain-to-mass         must coexist with universal gravity of
+                        normalization                         localized energy
+P4-IR       Open        Emergent massless tensor sector in Name the relaxed Weinberg-Witten
+                        a substrate with a fundamental        premise and protect low-energy Lorentz
+                        preferred frame                       symmetry against radiative corrections
+P4-A1       Exclusion   One codimension-one embedding         No tensor helicities; curvature-square
+                        field in flat bulk; tension and       branch has negative residue; stationary
+                        curvature-square parent               Killing norm is constant
+P4-A2       Exclusion   Elastic displacement, Cosserat        Exterior isotropic elastic interaction
+                        rotation and specified scalar/curl cancels; generic photoelasticity splits
+                        couplings                             cones
+                                                                             Continued on next page
+
+                                            28
+Ledger ID      Class       Premise                                 Consequence
+P4-B-PV        Exclusion   Spatially dispersive scalar QED         Photon derivative coefficient depends on
+                           with specified two-mass                 regulator mass and grows asymptotically
+                           Pauli-Villars determinants              as its square root
+P4-B-metric    Exclusion   Zero bare EH and dispersive scalar      TT speed ratio grows with spatial cutoff;
+                           determinant; two normalized             lapse/shift contacts are divergent and
+                           preferred-vector prescriptions          gauge kernel is broken
+P4-C1          Exclusion   Scalar-charge rank-two gauge            Generic five modes; biharmonic
+                           symmetry and fixed                      monopole, dipole continuity and vacuum
+                           electric/magnetic/curvature             tadpole obstruct universal gravity
+                           stiffnesses
+P4-C2          Exclusion   Spatial-diffeomorphism ADM              Tuned tensor/Newtonian locus exists;
+                           quadratic action with assigned          exact co-moving coefficients expose
+                           probe couplings                         preferred-frame tuning
+P4-D-          Input       Restriction to the dynamically          Well-defined transverse Legendre
+canonical                  invariant ∇·Π = 0 canonical sector      reduction; the unprojected longitudinal
+                                                                   coordinate persists
+P4-D-force     Exclusion   Fixed external drains in a              Attractive fixed-source potential;
+                           barotropic medium                       point-drain bending has the wrong
+                                                                   power and core dependence
+P4-D-loop      Exclusion   Phonon loops with fixed density         Cutoff shifts and D1-ii optical/scalar
+                           and cutoff; specified density           splitting; D1-i/iii equality is an algebraic
+                           exponents                               identity
+P4-E1          Input       Fundamental five-dimensional            DGP resonance, RS-II zero mode and
+                           Einstein gravity and full reflected     two-face radion are consequences of
+                           covering-space action                   imported gravity
+P4-E1-         Exclusion   Warped single brane or                  Flat tensions are tuned; the two-face
+vacuum                     unstabilized two-face                   separation is a massless radion
+                           compactification
+P4-E2-EH       Deduction   Fundamental covariance, auxiliary       Heat kernel induces low-energy EH
+                           metric/tetrad, positive-EH matter       action; finite cubic Ward checks and
+                           population and zero bare EH             coordinate-dependent quadratic stress
+P4-E2-UV       Deduction   Ordinary nonnegative matter             Positive Weyl coefficient forces a local
+                           populations and local curvature         tachyonic negative-residue pole
+                           truncation
+P4-E2-q        Exclusion   Nondegenerate four-form vacuum          q is constant and a vacuum shift passes
+                           law with fixed integration constant     into ρq with unit coefficient
+                           µq
+P4-probe-      Input       Adiabatic confined-wave action     Wall impulses agree with the
+inertia                    and coordinate inertia Erest /c2local
+                                                              energy-gradient acceleration
+P4-probe-rim   Deduction   Live virial radius and covariant   Universal clock scaling requires
+                           proper rim tension                 s = (1 − p)/2 at q = 1; a separate drain
+                                                              is bounded
+P4-probe-EM    Deduction   Minimal scalar/Maxwell cavities    Common local cone, Sagnac shift and
+                           and two-sided dual-EM              boundary-dependent TT spectra;
+                           compatibility                      continuous mass drainage unnecessary
+P4-Path-A-     Open        Fixed E2 matter population,        Open: determine the full nonlocal
+form-factor                covariance, regulator and matching one-loop spectrum beyond the local
+                           prescription                       curvature expansion
+P4-Path-A-     Open        A separately specified dynamical   Open: relax additive vacuum shifts at
+vacuum                     relaxation law beyond the          fixed initial data while localized
+                           nondynamical four-form parent      excitations gravitate
+                                                                                    Continued on next page
+
+
+
+
+                                                 29
+ Ledger ID      Class           Premise                           Consequence
+ P4-Path-B-     Open            One low-energy relativistic       Open: derive confinement, translational
+ defect                         trapped-wave defect and dual-EM   inertia and scov from the same field
+                                parent action                     equations
+
+
+
+References
+ [1] A conditional Newtonian continuum of gliding mouths: Virial inertia and causal unequal-body
+     dynamics, 2026. Companion manuscript, Paper I.
+
+ [2] Structural conditions and obstructions for charge transport, electromagnetism, and guided light on
+     a two-sided brane, 2026. Companion manuscript, Paper II.
+
+ [3] Post-Newtonian obstructions and relativistic requirements for effective gravity on a two-sided
+     brane, 2026. Companion manuscript, Paper III.
+
+ [4] Clifford M. Will. The confrontation between general relativity and experiment. Living Reviews in
+     Relativity, 17:4, 2014. https://arxiv.org/abs/1403.7377.
+
+ [5] Paulo C. C. Freire and Norbert Wex. Gravity experiments with radio pulsars. Living Reviews in
+     Relativity, 27:5, 2024. https://arxiv.org/abs/2407.16540.
+
+ [6] Ken Nordtvedt. Probing gravity to the second Post-Newtonian order and to one part in 107 using
+     the spin axis of the sun. Astrophysical Journal, 320:871–874, 1987. https://adsabs.harvard.
+     edu/pdf/1987ApJ...320..871N.
+
+ [7] B. P. Abbott et al. Gravitational waves and gamma-rays from a binary neutron star merger:
+     GW170817 and GRB 170817A. Astrophysical Journal Letters, 848:L13, 2017. https://arxiv.
+     org/abs/1710.05834.
+
+ [8] B. Bertotti, L. Iess, and P. Tortora. A test of general relativity using radio links with the Cassini
+     spacecraft. Nature, 425:374–376, 2003. https://doi.org/10.1038/nature01997.
+
+ [9] J. G. Lee, E. G. Adelberger, T. S. Cook, S. M. Fleischer, and B. R. Heckel. New test of the
+     gravitational 1/r2 law at separations down to 52 micrometers. Physical Review Letters, 124:101101,
+     2020. https://arxiv.org/abs/2002.11761.
+
+[10] P. Touboul et al. MICROSCOPE mission: Final results of the test of the equivalence principle.
+     Physical Review Letters, 129:121102, 2022. https://arxiv.org/abs/2209.15487.
+
+[11] John Collins, Alejandro Perez, Daniel Sudarsky, Luis Urrutia, and Hector Vucetich. Lorentz
+     invariance and quantum gravity: an additional fine-tuning problem? Physical Review Letters,
+     93:191301, 2004. https://arxiv.org/abs/gr-qc/0403053.
+
+[12] Guy D. Moore and Ann E. Nelson. Lower bound on the propagation speed of gravity from
+     gravitational Cherenkov radiation. Journal of High Energy Physics, 09:023, 2001. https://arxiv.
+     org/abs/hep-ph/0106220.
+
+[13] Z. Lalak and R. Matyszkiewicz. Boundary terms in brane worlds. Journal of High Energy Physics,
+     11:027, 2001. https://arxiv.org/abs/hep-th/0110141.
+
+[14] G. Dvali, G. Gabadadze, and M. Porrati. 4D gravity on a brane in 5D Minkowski space. Physics
+     Letters B, 485:208–214, 2000. https://arxiv.org/abs/hep-th/0005016.
+
+                                                   30
+[15] D. Gorbunov, K. Koyama, and S. Sibiryakov. More on ghosts in the DGP model. Physical Review
+     D, 73:044016, 2006. https://arxiv.org/abs/hep-th/0512097.
+
+[16] J. Garriga and T. Tanaka. Gravity in the Randall–Sundrum brane world. Physical Review Letters,
+     84:2778–2781, 2000. https://arxiv.org/abs/hep-th/9911055.
+
+[17] G. Dvali and M. Shifman. Domain walls in strongly coupled theories. Physics Letters B, 396:64–69,
+     1997. Erratum: Physics Letters B 407, 452 (1997). https://arxiv.org/abs/hep-th/9612128.
+
+[18] David Hochberg and Matt Visser. Geometric structure of the generic static traversable wormhole
+     throat. Physical Review D, 56:4745–4755, 1997. https://arxiv.org/abs/gr-qc/9704082.
+
+[19] D. V. Vassilevich. Heat kernel expansion: user’s manual. Physics Reports, 388:279–360, 2003.
+     https://arxiv.org/abs/hep-th/0306138.
+
+[20] Steven Weinberg and Edward Witten. Limits on massless particles. Physics Letters B, 96:59–62,
+     1980. https://doi.org/10.1016/0370-2693(80)90212-9.
+
+[21] F. R. Klinkhamer and G. E. Volovik. Self-tuning vacuum variable and cosmological constant.
+     Physical Review D, 77:085015, 2008. https://arxiv.org/abs/0711.3170.
+
+
+
+
+                                                 31
+

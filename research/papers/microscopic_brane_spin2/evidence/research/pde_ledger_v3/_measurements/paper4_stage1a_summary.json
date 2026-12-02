@@ -1,0 +1,216 @@
+{
+  "base_commit": "54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+  "A1_matter": {
+    "scalar_operator": "-(c_b**2*k_x**2*s_tilt**2 + c_b**2*k_x**2 + c_b**2*k_z**2 + c_b**2*mu_psi**2*s_tilt**2 + c_b**2*mu_psi**2 - omega**2*s_tilt**2 - omega**2)/(c_b**2*sqrt(s_tilt**2 + 1))",
+    "Maxwell_four_component_Hessian": "Matrix([[-sqrt(s_tilt**2 + 1)*(-4*k_x**2/c_b**2 - 4*k_z**2/(c_b**2*(s_tilt**2 + 1)))/(4*mu_0), k_x*omega*sqrt(s_tilt**2 + 1)/(c_b**2*mu_0), 0, k_z*omega/(c_b**2*mu_0*sqrt(s_tilt**2 + 1))], [k_x*omega*sqrt(s_tilt**2 + 1)/(c_b**2*mu_0), -sqrt(s_tilt**2 + 1)*(4*k_z**2/(s_tilt**2 + 1) - 4*omega**2/c_b**2)/(4*mu_0), 0, k_x*k_z/(mu_0*sqrt(s_tilt**2 + 1))], [0, 0, -sqrt(s_tilt**2 + 1)*(4*k_x**2 + 4*k_z**2/(s_tilt**2 + 1) - 4*omega**2/c_b**2)/(4*mu_0), 0], [k_z*omega/(c_b**2*mu_0*sqrt(s_tilt**2 + 1)), k_x*k_z/(mu_0*sqrt(s_tilt**2 + 1)), 0, -sqrt(s_tilt**2 + 1)*(4*k_x**2/(s_tilt**2 + 1) - 4*omega**2/(c_b**2*(s_tilt**2 + 1)))/(4*mu_0)]])",
+    "Maxwell_gauge_null": "Matrix([[0], [0], [0], [0]])",
+    "Maxwell_temporal_gauge_det": "omega**2*(c_b**2*k_x**2*s_tilt**2 + c_b**2*k_x**2 + c_b**2*k_z**2 - omega**2*s_tilt**2 - omega**2)**2/(c_b**6*mu_0**3*(s_tilt**2 + 1)**(3/2))",
+    "induced_inverse_metric": "Matrix([[c_b**(-2), 0, 0, 0], [0, -1, 0, 0], [0, 0, -1, 0], [0, 0, 0, -1/(s_tilt**2 + 1)]])"
+  },
+  "general_vertices": {
+    "J_coefficients": [
+      "1",
+      "-G00 - G11 - G22",
+      "G00*G11 + G00*G22 - G01*G10 - G02*G20 + G11*G22 - G12*G21"
+    ],
+    "A_coefficients": [
+      "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "Matrix([[G00 - G11 - G22, G01 + G10, G02 + G20], [G01 + G10, -G00 + G11 - G22, G12 + G21], [G02 + G20, G12 + G21, -G00 - G11 + G22]])",
+      "Matrix([[G00**2 - G00*G11 - G00*G22 + G01**2 + G01*G10 + G02**2 + G02*G20 + G11*G22 - G12*G21, G00*G10 + G01*G11 - G01*G22 + G02*G12 + G02*G21 - G10*G22 + G12*G20, G00*G20 + G01*G12 + G01*G21 - G02*G11 + G02*G22 + G10*G21 - G11*G20], [G00*G10 + G01*G11 - G01*G22 + G02*G12 + G02*G21 - G10*G22 + G12*G20, -G00*G11 + G00*G22 + G01*G10 - G02*G20 + G10**2 + G11**2 - G11*G22 + G12**2 + G12*G21, -G00*G12 - G00*G21 + G01*G20 + G02*G10 + G10*G20 + G11*G21 + G12*G22], [G00*G20 + G01*G12 + G01*G21 - G02*G11 + G02*G22 + G10*G21 - G11*G20, -G00*G12 - G00*G21 + G01*G20 + G02*G10 + G10*G20 + G11*G21 + G12*G22, G00*G11 - G00*G22 - G01*G10 + G02*G20 - G11*G22 + G12*G21 + G20**2 + G21**2 + G22**2]])"
+    ],
+    "B_coefficients": [
+      "Matrix([[1, 0, 0], [0, 1, 0], [0, 0, 1]])",
+      "Matrix([[G00*p2 - G00 + G11 + G22 + p1*(G00 + G11 + G22), -G01 - G10 + p2*(G01 + G10)/2, -G02 - G20 + p2*(G02 + G20)/2], [-G01 - G10 + p2*(G01 + G10)/2, G00 + G11*p2 - G11 + G22 + p1*(G00 + G11 + G22), -G12 - G21 + p2*(G12 + G21)/2], [-G02 - G20 + p2*(G02 + G20)/2, -G12 - G21 + p2*(G12 + G21)/2, G00 + G11 + G22*p2 - G22 + p1*(G00 + G11 + G22)]])",
+      "Matrix([[G00**2 - G00*G11 - G00*G22 - 2*G00*(G00 + G11 + G22) + G01*G10 + G02*G20 + G10**2 - G11*G22 + G12*G21 + G20**2 - p1*(G00**2 + G01**2 + G02**2 + G10**2 + G11**2 + G12**2 + G20**2 + G21**2 + G22**2)/2 - p2*(G00**2 + G10**2 + G20**2)/2 + (G00 + G11 + G22)**2, G00*G01 + G10*G11 + G20*G21 - p2*(G00*G01 + G10*G11 + G20*G21)/2 - (G01 + G10)*(G00 + G11 + G22), G00*G02 + G10*G12 + G20*G22 - p2*(G00*G02 + G10*G12 + G20*G22)/2 - (G02 + G20)*(G00 + G11 + G22)], [G00*G01 + G10*G11 + G20*G21 - p2*(G00*G01 + G10*G11 + G20*G21)/2 - (G01 + G10)*(G00 + G11 + G22), -G00*G11 - G00*G22 + G01**2 + G01*G10 + G02*G20 + G11**2 - G11*G22 - 2*G11*(G00 + G11 + G22) + G12*G21 + G21**2 - p1*(G00**2 + G01**2 + G02**2 + G10**2 + G11**2 + G12**2 + G20**2 + G21**2 + G22**2)/2 - p2*(G01**2 + G11**2 + G21**2)/2 + (G00 + G11 + G22)**2, G01*G02 + G11*G12 + G21*G22 - p2*(G01*G02 + G11*G12 + G21*G22)/2 - (G12 + G21)*(G00 + G11 + G22)], [G00*G02 + G10*G12 + G20*G22 - p2*(G00*G02 + G10*G12 + G20*G22)/2 - (G02 + G20)*(G00 + G11 + G22), G01*G02 + G11*G12 + G21*G22 - p2*(G01*G02 + G11*G12 + G21*G22)/2 - (G12 + G21)*(G00 + G11 + G22), -G00*G11 - G00*G22 + G01*G10 + G02**2 + G02*G20 - G11*G22 + G12**2 + G12*G21 + G22**2 - 2*G22*(G00 + G11 + G22) - p1*(G00**2 + G01**2 + G02**2 + G10**2 + G11**2 + G12**2 + G20**2 + G21**2 + G22**2)/2 - p2*(G02**2 + G12**2 + G22**2)/2 + (G00 + G11 + G22)**2]])"
+    ],
+    "v_coefficients": [
+      "Matrix([[0], [0], [0]])",
+      "Matrix([[ut0], [ut1], [ut2]])",
+      "Matrix([[G00*ut0 + G01*ut1 + G02*ut2], [G10*ut0 + G11*ut1 + G12*ut2], [G20*ut0 + G21*ut1 + G22*ut2]])"
+    ],
+    "grad_v_coefficients": [
+      "Matrix([[0, 0, 0], [0, 0, 0], [0, 0, 0]])",
+      "Matrix([[utd00, utd01, utd02], [utd10, utd11, utd12], [utd20, utd21, utd22]])",
+      "Matrix([[G00*utd00 + G01*utd10 + G02*utd20 + udd000*ut0 + udd001*ut1 + udd002*ut2, G00*utd01 + G01*utd11 + G02*utd21 + udd001*ut0 + udd011*ut1 + udd012*ut2, G00*utd02 + G01*utd12 + G02*utd22 + udd002*ut0 + udd012*ut1 + udd022*ut2], [G10*utd00 + G11*utd10 + G12*utd20 + udd100*ut0 + udd101*ut1 + udd102*ut2, G10*utd01 + G11*utd11 + G12*utd21 + udd101*ut0 + udd111*ut1 + udd112*ut2, G10*utd02 + G11*utd12 + G12*utd22 + udd102*ut0 + udd112*ut1 + udd122*ut2], [G20*utd00 + G21*utd10 + G22*utd20 + udd200*ut0 + udd201*ut1 + udd202*ut2, G20*utd01 + G21*utd11 + G22*utd21 + udd201*ut0 + udd211*ut1 + udd212*ut2, G20*utd02 + G21*utd12 + G22*utd22 + udd202*ut0 + udd212*ut1 + udd222*ut2]])"
+    ],
+    "scalar_cubic": "rho_psi*(-c_psi**2*(psi_x*(psi_x*(G00 - G11 - G22) + psi_y*(G01 + G10) + psi_z*(G02 + G20)) + psi_y*(psi_x*(G01 + G10) + psi_y*(-G00 + G11 - G22) + psi_z*(G12 + G21)) + psi_z*(psi_x*(G02 + G20) + psi_y*(G12 + G21) + psi_z*(-G00 - G11 + G22))) - omega_psi**2*psi**2*(-G00 - G11 - G22) + psi_t**2*(-G00 - G11 - G22) + psi_t*(2*psi_x*ut0 + 2*psi_y*ut1 + 2*psi_z*ut2))/2",
+    "scalar_quartic": "-rho_psi*(c_psi**2*(psi_x*(psi_x*(G00**2 - G00*G11 - G00*G22 + G01**2 + G01*G10 + G02**2 + G02*G20 + G11*G22 - G12*G21) + psi_y*(G00*G10 + G01*G11 - G01*G22 + G02*G12 + G02*G21 - G10*G22 + G12*G20) + psi_z*(G00*G20 + G01*G12 + G01*G21 - G02*G11 + G02*G22 + G10*G21 - G11*G20)) + psi_y*(psi_x*(G00*G10 + G01*G11 - G01*G22 + G02*G12 + G02*G21 - G10*G22 + G12*G20) + psi_y*(-G00*G11 + G00*G22 + G01*G10 - G02*G20 + G10**2 + G11**2 - G11*G22 + G12**2 + G12*G21) + psi_z*(-G00*G12 - G00*G21 + G01*G20 + G02*G10 + G10*G20 + G11*G21 + G12*G22)) + psi_z*(psi_x*(G00*G20 + G01*G12 + G01*G21 - G02*G11 + G02*G22 + G10*G21 - G11*G20) + psi_y*(-G00*G12 - G00*G21 + G01*G20 + G02*G10 + G10*G20 + G11*G21 + G12*G22) + psi_z*(G00*G11 - G00*G22 - G01*G10 + G02*G20 - G11*G22 + G12*G21 + G20**2 + G21**2 + G22**2))) + omega_psi**2*psi**2*(G00*G11 + G00*G22 - G01*G10 - G02*G20 + G11*G22 - G12*G21) - psi_t**2*(G00*G11 + G00*G22 - G01*G10 - G02*G20 + G11*G22 - G12*G21) + 2*psi_t*(G00 + G11 + G22)*(psi_x*ut0 + psi_y*ut1 + psi_z*ut2) - 2*psi_t*(psi_x*(G00*ut0 + G01*ut1 + G02*ut2) + psi_y*(G10*ut0 + G11*ut1 + G12*ut2) + psi_z*(G20*ut0 + G21*ut1 + G22*ut2)) - (psi_x*ut0 + psi_y*ut1 + psi_z*ut2)**2)/2",
+    "W_cubic": "mu_EM*(Wt0*(W0*utd00 + W1*utd10 + W2*utd20 + Wd00*ut0 + Wd01*ut1 + Wd02*ut2) + Wt0*(W0*utd00 + W1*utd10 + W2*utd20 + Wd00*ut0 + Wd01*ut1 + Wd02*ut2 + Wt0*(G00 - G11 - G22) + Wt1*(G01 + G10) + Wt2*(G02 + G20)) + Wt1*(W0*utd01 + W1*utd11 + W2*utd21 + Wd10*ut0 + Wd11*ut1 + Wd12*ut2) + Wt1*(W0*utd01 + W1*utd11 + W2*utd21 + Wd10*ut0 + Wd11*ut1 + Wd12*ut2 + Wt0*(G01 + G10) + Wt1*(-G00 + G11 - G22) + Wt2*(G12 + G21)) + Wt2*(W0*utd02 + W1*utd12 + W2*utd22 + Wd20*ut0 + Wd21*ut1 + Wd22*ut2) + Wt2*(W0*utd02 + W1*utd12 + W2*utd22 + Wd20*ut0 + Wd21*ut1 + Wd22*ut2 + Wt0*(G02 + G20) + Wt1*(G12 + G21) + Wt2*(-G00 - G11 + G22)))/2 - ((-Wd01 + Wd10)*((-Wd01 + Wd10)*(G00 + G11 + G22*p2 - G22 + p1*(G00 + G11 + G22)) + (Wd02 - Wd20)*(-G12 - G21 + p2*(G12 + G21)/2) + (-Wd12 + Wd21)*(-G02 - G20 + p2*(G02 + G20)/2)) + (Wd02 - Wd20)*((-Wd01 + Wd10)*(-G12 - G21 + p2*(G12 + G21)/2) + (Wd02 - Wd20)*(G00 + G11*p2 - G11 + G22 + p1*(G00 + G11 + G22)) + (-Wd12 + Wd21)*(-G01 - G10 + p2*(G01 + G10)/2)) + (-Wd12 + Wd21)*((-Wd01 + Wd10)*(-G02 - G20 + p2*(G02 + G20)/2) + (Wd02 - Wd20)*(-G01 - G10 + p2*(G01 + G10)/2) + (-Wd12 + Wd21)*(G00*p2 - G00 + G11 + G22 + p1*(G00 + G11 + G22))))/(2*eps_EM)",
+    "W_quartic": "mu_EM*(Wt0*(W0*(G00*utd00 + G01*utd10 + G02*utd20 + udd000*ut0 + udd001*ut1 + udd002*ut2) + W1*(G10*utd00 + G11*utd10 + G12*utd20 + udd100*ut0 + udd101*ut1 + udd102*ut2) + W2*(G20*utd00 + G21*utd10 + G22*utd20 + udd200*ut0 + udd201*ut1 + udd202*ut2) + Wd00*(G00*ut0 + G01*ut1 + G02*ut2) + Wd01*(G10*ut0 + G11*ut1 + G12*ut2) + Wd02*(G20*ut0 + G21*ut1 + G22*ut2)) + Wt0*(W0*(G00*utd00 + G01*utd10 + G02*utd20 + udd000*ut0 + udd001*ut1 + udd002*ut2) + W1*(G10*utd00 + G11*utd10 + G12*utd20 + udd100*ut0 + udd101*ut1 + udd102*ut2) + W2*(G20*utd00 + G21*utd10 + G22*utd20 + udd200*ut0 + udd201*ut1 + udd202*ut2) + Wd00*(G00*ut0 + G01*ut1 + G02*ut2) + Wd01*(G10*ut0 + G11*ut1 + G12*ut2) + Wd02*(G20*ut0 + G21*ut1 + G22*ut2) + Wt0*(G00**2 - G00*G11 - G00*G22 + G01**2 + G01*G10 + G02**2 + G02*G20 + G11*G22 - G12*G21) + Wt1*(G00*G10 + G01*G11 - G01*G22 + G02*G12 + G02*G21 - G10*G22 + G12*G20) + Wt2*(G00*G20 + G01*G12 + G01*G21 - G02*G11 + G02*G22 + G10*G21 - G11*G20) + (G01 + G10)*(W0*utd01 + W1*utd11 + W2*utd21 + Wd10*ut0 + Wd11*ut1 + Wd12*ut2) + (G02 + G20)*(W0*utd02 + W1*utd12 + W2*utd22 + Wd20*ut0 + Wd21*ut1 + Wd22*ut2) + (G00 - G11 - G22)*(W0*utd00 + W1*utd10 + W2*utd20 + Wd00*ut0 + Wd01*ut1 + Wd02*ut2)) + Wt1*(W0*(G00*utd01 + G01*utd11 + G02*utd21 + udd001*ut0 + udd011*ut1 + udd012*ut2) + W1*(G10*utd01 + G11*utd11 + G12*utd21 + udd101*ut0 + udd111*ut1 + udd112*ut2) + W2*(G20*utd01 + G21*utd11 + G22*utd21 + udd201*ut0 + udd211*ut1 + udd212*ut2) + Wd10*(G00*ut0 + G01*ut1 + G02*ut2) + Wd11*(G10*ut0 + G11*ut1 + G12*ut2) + Wd12*(G20*ut0 + G21*ut1 + G22*ut2)) + Wt1*(W0*(G00*utd01 + G01*utd11 + G02*utd21 + udd001*ut0 + udd011*ut1 + udd012*ut2) + W1*(G10*utd01 + G11*utd11 + G12*utd21 + udd101*ut0 + udd111*ut1 + udd112*ut2) + W2*(G20*utd01 + G21*utd11 + G22*utd21 + udd201*ut0 + udd211*ut1 + udd212*ut2) + Wd10*(G00*ut0 + G01*ut1 + G02*ut2) + Wd11*(G10*ut0 + G11*ut1 + G12*ut2) + Wd12*(G20*ut0 + G21*ut1 + G22*ut2) + Wt0*(G00*G10 + G01*G11 - G01*G22 + G02*G12 + G02*G21 - G10*G22 + G12*G20) + Wt1*(-G00*G11 + G00*G22 + G01*G10 - G02*G20 + G10**2 + G11**2 - G11*G22 + G12**2 + G12*G21) + Wt2*(-G00*G12 - G00*G21 + G01*G20 + G02*G10 + G10*G20 + G11*G21 + G12*G22) + (G01 + G10)*(W0*utd00 + W1*utd10 + W2*utd20 + Wd00*ut0 + Wd01*ut1 + Wd02*ut2) + (G12 + G21)*(W0*utd02 + W1*utd12 + W2*utd22 + Wd20*ut0 + Wd21*ut1 + Wd22*ut2) - (G00 - G11 + G22)*(W0*utd01 + W1*utd11 + W2*utd21 + Wd10*ut0 + Wd11*ut1 + Wd12*ut2)) + Wt2*(W0*(G00*utd02 + G01*utd12 + G02*utd22 + udd002*ut0 + udd012*ut1 + udd022*ut2) + W1*(G10*utd02 + G11*utd12 + G12*utd22 + udd102*ut0 + udd112*ut1 + udd122*ut2) + W2*(G20*utd02 + G21*utd12 + G22*utd22 + udd202*ut0 + udd212*ut1 + udd222*ut2) + Wd20*(G00*ut0 + G01*ut1 + G02*ut2) + Wd21*(G10*ut0 + G11*ut1 + G12*ut2) + Wd22*(G20*ut0 + G21*ut1 + G22*ut2)) + Wt2*(W0*(G00*utd02 + G01*utd12 + G02*utd22 + udd002*ut0 + udd012*ut1 + udd022*ut2) + W1*(G10*utd02 + G11*utd12 + G12*utd22 + udd102*ut0 + udd112*ut1 + udd122*ut2) + W2*(G20*utd02 + G21*utd12 + G22*utd22 + udd202*ut0 + udd212*ut1 + udd222*ut2) + Wd20*(G00*ut0 + G01*ut1 + G02*ut2) + Wd21*(G10*ut0 + G11*ut1 + G12*ut2) + Wd22*(G20*ut0 + G21*ut1 + G22*ut2) + Wt0*(G00*G20 + G01*G12 + G01*G21 - G02*G11 + G02*G22 + G10*G21 - G11*G20) + Wt1*(-G00*G12 - G00*G21 + G01*G20 + G02*G10 + G10*G20 + G11*G21 + G12*G22) + Wt2*(G00*G11 - G00*G22 - G01*G10 + G02*G20 - G11*G22 + G12*G21 + G20**2 + G21**2 + G22**2) + (G02 + G20)*(W0*utd00 + W1*utd10 + W2*utd20 + Wd00*ut0 + Wd01*ut1 + Wd02*ut2) + (G12 + G21)*(W0*utd01 + W1*utd11 + W2*utd21 + Wd10*ut0 + Wd11*ut1 + Wd12*ut2) - (G00 + G11 - G22)*(W0*utd02 + W1*utd12 + W2*utd22 + Wd20*ut0 + Wd21*ut1 + Wd22*ut2)) + (W0*utd00 + W1*utd10 + W2*utd20 + Wd00*ut0 + Wd01*ut1 + Wd02*ut2)*(W0*utd00 + W1*utd10 + W2*utd20 + Wd00*ut0 + Wd01*ut1 + Wd02*ut2 + Wt0*(G00 - G11 - G22) + Wt1*(G01 + G10) + Wt2*(G02 + G20)) + (W0*utd01 + W1*utd11 + W2*utd21 + Wd10*ut0 + Wd11*ut1 + Wd12*ut2)*(W0*utd01 + W1*utd11 + W2*utd21 + Wd10*ut0 + Wd11*ut1 + Wd12*ut2 + Wt0*(G01 + G10) - Wt1*(G00 - G11 + G22) + Wt2*(G12 + G21)) + (W0*utd02 + W1*utd12 + W2*utd22 + Wd20*ut0 + Wd21*ut1 + Wd22*ut2)*(W0*utd02 + W1*utd12 + W2*utd22 + Wd20*ut0 + Wd21*ut1 + Wd22*ut2 + Wt0*(G02 + G20) + Wt1*(G12 + G21) - Wt2*(G00 + G11 - G22)))/2 - ((Wd01 - Wd10)*((Wd01 - Wd10)*(-2*G00*G11 - 2*G00*G22 + 2*G01*G10 + 2*G02**2 + 2*G02*G20 - 2*G11*G22 + 2*G12**2 + 2*G12*G21 + 2*G22**2 - 4*G22*(G00 + G11 + G22) - p1*(G00**2 + G01**2 + G02**2 + G10**2 + G11**2 + G12**2 + G20**2 + G21**2 + G22**2) - p2*(G02**2 + G12**2 + G22**2) + 2*(G00 + G11 + G22)**2) - (Wd02 - Wd20)*(2*G01*G02 + 2*G11*G12 + 2*G21*G22 - p2*(G01*G02 + G11*G12 + G21*G22) - 2*(G12 + G21)*(G00 + G11 + G22)) + (Wd12 - Wd21)*(2*G00*G02 + 2*G10*G12 + 2*G20*G22 - p2*(G00*G02 + G10*G12 + G20*G22) - 2*(G02 + G20)*(G00 + G11 + G22))) - (Wd02 - Wd20)*((Wd01 - Wd10)*(2*G01*G02 + 2*G11*G12 + 2*G21*G22 - p2*(G01*G02 + G11*G12 + G21*G22) - 2*(G12 + G21)*(G00 + G11 + G22)) - (Wd02 - Wd20)*(-2*G00*G11 - 2*G00*G22 + 2*G01**2 + 2*G01*G10 + 2*G02*G20 + 2*G11**2 - 2*G11*G22 - 4*G11*(G00 + G11 + G22) + 2*G12*G21 + 2*G21**2 - p1*(G00**2 + G01**2 + G02**2 + G10**2 + G11**2 + G12**2 + G20**2 + G21**2 + G22**2) - p2*(G01**2 + G11**2 + G21**2) + 2*(G00 + G11 + G22)**2) + (Wd12 - Wd21)*(2*G00*G01 + 2*G10*G11 + 2*G20*G21 - p2*(G00*G01 + G10*G11 + G20*G21) - 2*(G01 + G10)*(G00 + G11 + G22))) + (Wd12 - Wd21)*((Wd01 - Wd10)*(2*G00*G02 + 2*G10*G12 + 2*G20*G22 - p2*(G00*G02 + G10*G12 + G20*G22) - 2*(G02 + G20)*(G00 + G11 + G22)) - (Wd02 - Wd20)*(2*G00*G01 + 2*G10*G11 + 2*G20*G21 - p2*(G00*G01 + G10*G11 + G20*G21) - 2*(G01 + G10)*(G00 + G11 + G22)) + (Wd12 - Wd21)*(2*G00**2 - 2*G00*G11 - 2*G00*G22 - 4*G00*(G00 + G11 + G22) + 2*G01*G10 + 2*G02*G20 + 2*G10**2 - 2*G11*G22 + 2*G12*G21 + 2*G20**2 - p1*(G00**2 + G01**2 + G02**2 + G10**2 + G11**2 + G12**2 + G20**2 + G21**2 + G22**2) - p2*(G00**2 + G10**2 + G20**2) + 2*(G00 + G11 + G22)**2)))/(4*eps_EM)"
+  },
+  "general_transverse_cone": {
+    "linear_c2_matrix": "Matrix([[ey*p2 + 2*ez + p1*(ex + ey + ez), -exy*p2], [-exy*p2, ex*p2 + 2*ez + p1*(ex + ey + ez)]])",
+    "eigenvalues": [
+      "ex*p1 + ex*p2/2 + ey*p1 + ey*p2/2 + ez*p1 + 2*ez - p2*sqrt(ex**2 - 2*ex*ey + 4*exy**2 + ey**2)/2",
+      "ex*p1 + ex*p2/2 + ey*p1 + ey*p2/2 + ez*p1 + 2*ez + p2*sqrt(ex**2 - 2*ex*ey + 4*exy**2 + ey**2)/2"
+    ]
+  },
+  "A2_transverse_small_k_coefficients": [
+    {
+      "0": "0",
+      "2": "mu_el/rho_el",
+      "4": "(-I_rot*mu_el + rho_el*(K_rot + 4*ell_lat**2*mu_el))/(4*rho_el**2)"
+    },
+    {
+      "0": "kappa_c/I_rot",
+      "2": "kappa_c/(4*rho_el) + K_rot/I_rot",
+      "4": "(I_rot*mu_el - K_rot*rho_el)/(4*rho_el**2)"
+    }
+  ],
+  "scalar_screened_pair": {
+    "Fourier_kernel_before_Gaussian": "-(B*q2 + P)**2/(L + ell_lat**2*mu_el*q2)",
+    "Yukawa_pole_residue_in_q2": "-(B*L - P*ell_lat**2*mu_el)**2/(ell_lat**6*mu_el**3)",
+    "screening_length_squared": "ell_lat**2*mu_el/L"
+  },
+  "curl_angle_example": {
+    "parameters": "P_perp=-1, P_parallel=3/4, lambda_el=2, mu_el=1; divide physical P by pi^(3/2) W_amp^2 a_p/eps_EM.",
+    "U_R3": "7*(315*cos_theta**4 - 258*cos_theta**2 + 23)/(512*pi)",
+    "values": [
+      {
+        "cos_theta": 0.0,
+        "U_R3": 0.1000935384288873
+      },
+      {
+        "cos_theta": 0.5,
+        "U_R3": -0.0949256655208741
+      },
+      {
+        "cos_theta": 0.7071067811865476,
+        "U_R3": -0.11858908357335561
+      },
+      {
+        "cos_theta": 1.0,
+        "U_R3": 0.34815143801352105
+      }
+    ]
+  },
+  "validation": {
+    "dimension_rows": 20,
+    "dimension_residuals": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "generic_direction_maximum_difference": 3.552713678800501e-15,
+    "maximum_refined_vertex_abs_error": 1.435396579374526e-08,
+    "maximum_loop_quadrature_change": 2.6064884191961957e-11
+  },
+  "source_sha256": "7fb58a03eb2c23946d42768cbd9cdb320ae76064a77b73002c7cc43990a82603"
+}

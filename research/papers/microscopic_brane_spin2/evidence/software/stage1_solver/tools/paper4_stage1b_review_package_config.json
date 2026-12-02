@@ -1,0 +1,49 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "history": "_scratch/s11c/paper4_stage1b_review_fold_input/manifest.json",
+  "review": "_scratch/review_paper4_stage1b/claude_review.txt",
+  "reviewer_sources": ["/tmp/rev1b/gaugetest.py", "/tmp/rev1b/scalar.py"],
+  "updated_reports": [
+    "software/stage1_solver/reports/paper4_stage1b_class_b.md",
+    "software/stage1_solver/reports/paper4_stage1b_class_b_methods.md"
+  ],
+  "previous_packager_pins": {
+    "packaging_script_sha256": "software/stage1_solver/tools/paper4_stage1b_package_v3.py",
+    "packaging_config_sha256": "software/stage1_solver/tools/paper4_stage1b_package_v3_config.json"
+  },
+  "scan": {
+    "guard_directory": "_scratch/s11c/paper4_stage1b_pv_scan",
+    "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-pv-scan --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_pv_scan -- python3 software/stage1_solver/tools/paper4_stage1b_pv_scan.py --input software/stage1_solver/tools/paper4_stage1b_pv_scan_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "inputs": [
+      "software/stage1_solver/tools/paper4_stage1b_pv_scan.py",
+      "software/stage1_solver/tools/paper4_stage1b_pv_scan_config.json",
+      "software/stage1_solver/tools/paper4_stage1b_sqed_v3.py"
+    ],
+    "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json"
+  },
+  "additional_artifacts": [
+    "software/stage1_solver/tools/paper4_stage1b_pv_scan.py",
+    "software/stage1_solver/tools/paper4_stage1b_pv_scan_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "software/stage1_solver/tools/paper4_stage1b_review_package.py",
+    "software/stage1_solver/tools/paper4_stage1b_review_package_config.json"
+  ],
+  "historical_render_note": "The partial_plot PNG d463f964... was overwritten by the previously authorized final PNG a78fd057...; the partial figure survives only as a historical hash, not content. The old run record is preserved verbatim; the final PNG is unchanged by this fold and verified against the starting manifest.",
+  "fold_disposition": {
+    "B1": "New guarded parent-derived PV-mass scan and both reports distinguish finite Q from divergent regulator removal; old summary.scope explicitly superseded only on this interpretation.",
+    "N1": "Off-shell Coulomb-gauge attribution corrected using reviewer-reported controls; on-shell comparison remains open.",
+    "N2": "q cancels only metric-proportional stress with re-selected chemical constant; linear vacuum isotropy remains unestablished.",
+    "N3": "Q=1 cutoff/dispersion mixing separated from Q>=4 z=2 scaling.",
+    "N4": "Unbounded frequency under spatial cutoff explicitly identified; divergent contacts remain unsubtracted.",
+    "N5": "Historical partial figure content loss explicitly acknowledged; hash retained without relabeling.",
+    "N6": "16 dimensional checks include alpha_QED and curvature scale; no preregistration read.",
+    "N7": "Covariant baseline Weinberg-Witten premise escape recorded as unaddressed with primary citation.",
+    "overall": "Working-record fold complete; literal REVISE retained pending orchestrator audit, no new review or clearance."
+  },
+  "open_physical_obligations": [
+    "Regulator-independent photon coefficient is not established: positive-alpha PV photon shift grows as sqrt(M_PV/Lambda).",
+    "On-shell common-cone comparison beyond gauge-dependent off-shell scalar derivatives.",
+    "Vacuum isotropy and regulator/measure-independent treatment of divergent metric contacts.",
+    "Covariant-baseline Weinberg-Witten premise escape remains unaddressed."
+  ]
+}

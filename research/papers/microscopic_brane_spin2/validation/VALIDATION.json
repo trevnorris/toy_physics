@@ -1,0 +1,3090 @@
+{
+  "baseline": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+  "counts": {
+    "checks": 614,
+    "passed": 614,
+    "pdf_pages": 31,
+    "snapshot_files": 211,
+    "equations": 63,
+    "ledger_rows": 54,
+    "numeric_macros": 97,
+    "paired": {
+      "algebraic": 190,
+      "dimensional": 32,
+      "quadrature": 70
+    }
+  },
+  "checks": [
+    {
+      "id": "baseline-pin",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:docs/notes/paper4_microscopic_emergent_spin2_notes_2026-11-30.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:docs/notes/trapped_wave_and_relativistic_brane_pivot_2026-12-01.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/gliding_mouth_0pn/LITERATURE.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/gliding_mouth_0pn/NUMBER_PROVENANCE.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/gliding_mouth_0pn/manuscript.tex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/gliding_mouth_0pn/references.bib",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/CLAIM_EVIDENCE.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/LITERATURE.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/LITERATURE_VERIFICATION.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/NOTATION.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/NUMBER_PROVENANCE.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/PARAMETER_LEDGER.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/appendices.tex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/build_claims.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/build_paper.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/build_tables.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/capture_verification.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/equation_catalog.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/finalize_report.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/manuscript.tex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/pack_release.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/prepare_numbers.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/record_visual_review.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/references.bib",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/render_figures.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/reproduce.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/snapshot_baseline.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/standalone_check.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/relativistic_1pn_obstructions/validate_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/two_sided_charge_light/CLAIM_EVIDENCE.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/two_sided_charge_light/LITERATURE.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/two_sided_charge_light/NUMBER_PROVENANCE.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/two_sided_charge_light/appendices.tex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/two_sided_charge_light/manuscript.tex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/papers/two_sided_charge_light/references.bib",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_checks.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_class_a.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_dimensions.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_loops.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_plot.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_summary.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1a_variations.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_initial_history.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_summary.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1b_v2_history.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1c_class_c.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1c_shift.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1c_special_probes.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1c_summary.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_checks.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_class_d.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_final_summary.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_foundations.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_initial_history.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1d_summary.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_boundary_check.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_checks.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_class_e.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_final_summary.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_foundations.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_induced_metric.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_initial_history.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_junction_variation.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_observables.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:research/pde_ledger_v3/_measurements/paper4_stage1e_summary.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:scripts/s11c_guarded_run.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1a_class_a.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1a_class_a_methods.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1b_class_b.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1b_class_b_methods.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1c_class_c.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1c_class_c_methods.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1d_class_d.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1d_class_d_methods.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1e_class_e.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/reports/paper4_stage1e_class_e_methods.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_a1.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_a1_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_a2.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_a2_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_checks.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_checks_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_closeout.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_closeout_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_dimensions.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_dimensions_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_loops.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_loops_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_plot.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_plot_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_refresh.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_refresh_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_summary.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_summary_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_variations.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1a_variations_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_covariant.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_covariant_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_dispersive_metric.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_dispersive_metric_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_foundations.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_foundations_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_foundations_v2.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_package_v2.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_package_v2_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_package_v3.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_package_v3_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_partial_plot.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_pv_scan.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_pv_scan_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_review_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_review_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_sqed.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_sqed_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_sqed_v2.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_sqed_v3.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_sqed_v3_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_summary.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1b_summary_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_foundations.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_foundations_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_parent.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_review_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_review_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_shift.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_shift_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_special_probes.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_special_probes_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_static_boost.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_static_boost_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_summary.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_summary_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_tensor.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1c_tensor_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_checks.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_checks_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_classical.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_classical_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_classical_v2.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_classical_v2_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_closeout.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_closeout_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_complete_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_complete_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_final_summary.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_final_summary_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_foundations.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_foundations_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_loops.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_loops_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_summary.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1d_summary_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_boundary_check.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_boundary_check_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_brane.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_brane_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_checks.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_checks_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_closeout.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_closeout_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_complete_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_complete_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_final_summary.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_final_summary_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_foundations.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_foundations_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_heat_kernel.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_heat_kernel_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_induced_metric.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_induced_metric_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_junction_variation.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_junction_variation_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_observables.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_observables_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_package.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_package_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_probe.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_probe_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_summary.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "snapshot:software/stage1_solver/tools/paper4_stage1e_summary_config.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ledger-v2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "inherited-rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "inherited-row-bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "new-ledger-fields",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "new-ledger-ids",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "class-scope-inherited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "open-obligations",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "exclusion-vocabulary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-macros-resolve",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "numeric-source:alpha1-benchmark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:alpha1-benchmark",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:alpha2-solar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:alpha2-solar",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:GW-lower",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:GW-lower",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:GW-upper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:GW-upper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:Shapiro-lower",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:Shapiro-lower",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:Shapiro-upper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:Shapiro-upper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:Cherenkov-chosen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:Cherenkov-chosen",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:Cherenkov-published",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:Cherenkov-published",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:T3a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:T3a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:T3b",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:T3b",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:EotWash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:EotWash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:Cassini",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:Cassini",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-2b-alpha_Phi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-2b-alpha_Phi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-2b-alpha_A",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-2b-alpha_A",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-2b-mu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-2b-mu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-5-alpha_Phi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-5-alpha_Phi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-5-alpha_A",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-5-alpha_A",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-5-mu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-5-mu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-control-alpha_Phi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-control-alpha_Phi",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-control-alpha_A",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-control-alpha_A",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:case-control-mu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:case-control-mu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:control-Q-10-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:control-Q-10-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:control-Q-10-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:control-Q-10-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:control-Q-11-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:control-Q-11-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:control-Q-11-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:control-Q-11-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-i-a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-i-a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-i-c",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-i-c",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-i-kappa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-i-kappa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-ii-a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-ii-a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-ii-c",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-ii-c",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-ii-kappa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-ii-kappa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-iii-a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-iii-a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-iii-c",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-iii-c",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D1-iii-kappa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D1-iii-kappa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-0-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-0-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-0-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-0-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-1-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-1-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-1-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-1-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-2-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-2-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-2-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-2-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-3-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-3-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-3-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-3-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-4-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-4-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-4-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-4-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-5-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-5-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-5-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-5-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-6-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-6-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-6-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-6-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-7",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-7",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-7-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-7-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-7-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-7-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-8-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-8-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-8-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-8-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-9",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-9",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-9-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-9-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-9-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-9-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-10-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-10-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-10-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-10-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-11",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-11",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-11-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-11-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:pv-mass-11-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:pv-mass-11-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:tt-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:tt-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:tt-4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:tt-4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:tt-16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:tt-16",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:bounce-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:bounce-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:gradient-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:gradient-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kk-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kk-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kr-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kr-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:bounce-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:bounce-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:gradient-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:gradient-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kk-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kk-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kr-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kr-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:bounce-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:bounce-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:gradient-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:gradient-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kk-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kk-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kr-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kr-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:bounce-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:bounce-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:gradient-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:gradient-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kk-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kk-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:kr-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:kr-3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:drain-bound",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:drain-bound",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:HL-bound",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:HL-bound",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:nclasses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:nclasses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:inherited-rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:inherited-rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:HL-bound-rounded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:HL-bound-rounded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D-core-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D-core-0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D-core-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D-core-1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-source:D-core-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "numeric-rounding:D-core-2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "standard-alpha2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "no-hardtyped-measured-decimals",
+      "ok": true,
+      "detail": "Measured decimals/exponents must use numeric macros; bibliography identifiers and formatting excluded."
+    },
+    {
+      "id": "scientific-prose-only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "paired-suite-passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "check-counts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "negative-controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "disjoint-verification-counts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "physical-input-controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "comparator-controls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_geometry_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_geometry_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_geometry_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_geometry_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_geometry_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_geometry_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_quadrature_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_quadrature_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_quadrature_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_quadrature_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_quadrature_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_quadrature_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_supplement_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_supplement_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_supplement_sympy.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-source:calculations/verify_supplement_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "verified-dependencies:calculations/verify_supplement_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "guard:calculations/verify_supplement_wolfram.wl",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "all-displays-catalogued",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:bounds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:metric",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:a1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:a1stationary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:a2spectrum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:a2static",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:a2cone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:pvweights",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:pvkernel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:uvectors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:inducedG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c1spectrum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c1static",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2spectrum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2static",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2yukawa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2shift",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2longitudinal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2boost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2AB",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:c2ppn",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:dham",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:ddrain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:drays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:dintake",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:dloops",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:dshifts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:virial",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:probe",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:bounce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:covrim",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:probecone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:sagnac",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:cavity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:cover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:junction",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:dgp",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:dgpghost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:rsresponse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:rspotentials",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:rstension",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:radion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:radionPPN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:sphere",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:scalarheat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:heatpopulation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:heatcoeffs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:wick",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:poles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:pseudotensor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:qvac",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:flrw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:parenta1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:parenta2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:parentb",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:parentc1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:parentc2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:parentd",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:pvfull",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:dfrequency",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:rsspectral",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:heatinverse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "equation:eq:thresholds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "six-vector-figures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-generator-pin",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure:obstructions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:obstructions/omega_squared_roots",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:obstructions/modes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:obstructions/numerical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:obstructions/helicity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:obstructions/characteristics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure:pv_scan",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:pv_scan/rows",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure:preferred_frame_loops",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:preferred_frame_loops/boosted_pair",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:preferred_frame_loops/numerics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure:braneworlds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:braneworlds/DGP_response/quadratures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:braneworlds/RS_response/quadratures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:braneworlds/radion_from_parent/scalar_relative_strength",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:braneworlds/DGP_response/static_F",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure:induced_frontier",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:induced_frontier/multiplet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:induced_frontier/Hessian_off_axis_and_poles/mass2_squared",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure:trapped_waves",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:trapped_waves/bouncing_ray_checks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:trapped_waves/virial_parent/energy_log_slope",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "figure-source:trapped_waves/rigid_coordinate_cavities",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-display-coverage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-bounds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-metric",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-a1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-a1stationary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-a2spectrum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-a2static",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-a2cone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-pvweights",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-pvkernel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-uvectors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-inducedG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c1spectrum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c1static",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2spectrum",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2static",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2yukawa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2shift",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2longitudinal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2boost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2AB",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-c2ppn",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-dham",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-ddrain",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-drays",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-dintake",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-dloops",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-dshifts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-virial",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-probe",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-bounce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-covrim",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-probecone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-sagnac",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-cavity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-cover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-junction",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-dgp",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-dgpghost",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-rsresponse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-rspotentials",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-rstension",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-radion",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-radionPPN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-sphere",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-scalarheat",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-heatpopulation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-heatcoeffs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-wick",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-poles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-pseudotensor",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-qvac",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-flrw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-parenta1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-parenta2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-parentb",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-parentc1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-parentc2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-parentd",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-pvfull",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-dfrequency",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-rsspectral",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-heatinverse",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-thresholds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-A2-loops",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-B-metric",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-B-scalar-gauge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-D-core",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-D-backreaction",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-probe-EM-compatible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-gates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-no-go",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "claim-source:P4-paths",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "literature-coverage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "pdf-current",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "latex-clean",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "id": "visual-current",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,389 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "cover": "Full real line for E1a/b; periodic circle length 2H5 for E1c; one localized action per fixed point; distributional curvature retained.",
+  "backgrounds": {
+    "delta_Einstein_cover": "6*H*branch_sign",
+    "fourD_Einstein_00": "-3*H**2",
+    "DGP_sigma_of_H": "6*H*(A4*H - 2*A5*branch_sign)",
+    "DGP_flat_sigma": "0",
+    "DGP_roots_sigma0": [
+      "2*A5*branch_sign/A4"
+    ],
+    "RS_sigma_flat": "12*A5*k_w",
+    "RS_H_squared": "-k_w**2 + sigma**2/(144*A5**2)",
+    "RS_H_squared_tension_shift": "Delta_sigma*(24*A5*k_w + Delta_sigma)/(144*A5**2)",
+    "circle_face_tensions": [
+      "12*A5*k_w",
+      "-12*A5*k_w"
+    ],
+    "flat_circle_tensions": [
+      "0",
+      "0"
+    ],
+    "H_units": "inverse length; physical Hubble rate is c H",
+    "normalization": {
+      "A5": "c**4/(16*pi*G5)",
+      "A4": "c**4/(16*pi*G4br)",
+      "r_c": "A4/(2*A5)"
+    }
+  },
+  "bulk_parent_tensor_structure": {
+    "parent_GammaGamma_quadratic": "-h0*h4/2 - h0*h7/2 - h0*h9/2 + h1**2/2 + h2**2/2 + h3**2/2 - h4*h7/2 - h4*h9/2 + h5**2/2 + h6**2/2 - h7*h9/2 + h8**2/2",
+    "Hessian_temporal_gauge": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "-1/2"
+      ],
+      [
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "-1/2"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-1/2"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "-1/2",
+        "0",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0",
+        "-1/2",
+        "0",
+        "0"
+      ]
+    ],
+    "inverse_source_response": [
+      [
+        "4*T0/3 - 2*T4/3 - 2*T7/3 - 2*T9/3"
+      ],
+      [
+        "T1"
+      ],
+      [
+        "T2"
+      ],
+      [
+        "T3"
+      ],
+      [
+        "-2*T0/3 + 4*T4/3 - 2*T7/3 - 2*T9/3"
+      ],
+      [
+        "T5"
+      ],
+      [
+        "T6"
+      ],
+      [
+        "-2*T0/3 - 2*T4/3 + 4*T7/3 - 2*T9/3"
+      ],
+      [
+        "T8"
+      ],
+      [
+        "-2*T0/3 - 2*T4/3 - 2*T7/3 + 4*T9/3"
+      ]
+    ],
+    "trace_weight_from_inverse": "-1/3",
+    "scope": "Conserved-source coefficient is obtained by inversion of the 5D EH quadratic form; pure longitudinal gauge pieces are omitted from the brane response."
+  },
+  "TT_parent_operator": {
+    "linearized_Einstein_plus_Lambda_xy": "-2*k_w*Derivative(b(x0, z, y5), y5) + Derivative(b(x0, z, y5), (y5, 2))/2 - Derivative(b(x0, z, y5), (x0, 2))/(2*a(y5)**2) + Derivative(b(x0, z, y5), (z, 2))/(2*a(y5)**2)",
+    "coefficient_b_tt": "-1/(2*a(y5)**2)",
+    "coefficient_b_yy": "1/2",
+    "coefficient_b_y": "-2*k_w"
+  },
+  "DGP_response": {
+    "full_cover_TT_boundary_action_per_amplitude_squared": "p*(A4*p + 2*A5)/2",
+    "TT_boundary_Hessian": "p*(A4*p + 2*A5)",
+    "metric_kernel": "-1/(p*(A4*p + 2*A5))",
+    "trace_weight": "-1/3",
+    "static_F": "2*((-Si(x) + pi/2)*cos(x) + sin(x)*Ci(x))/pi",
+    "small_x_limit": "1",
+    "large_x_xF_limit": "2/pi",
+    "Phi": "-4 G4br M F(r/rc)/(3 c^2 r)",
+    "Psi": "Phi/2",
+    "quadratures": [
+      {
+        "r_over_rc": 0.01,
+        "F_quadrature": 0.9679416696883646,
+        "F_CiSi": 0.9679416696883869,
+        "quad_abs_error": 9.275752588182875e-12,
+        "Phi_over_G4M_c2r": -1.290588892917849,
+        "Psi_over_Phi": 0.5
+      },
+      {
+        "r_over_rc": 0.1,
+        "F_quadrature": 0.8218791362615901,
+        "F_CiSi": 0.8218791362616114,
+        "quad_abs_error": 7.899998468695481e-12,
+        "Phi_over_G4M_c2r": -1.095838848348815,
+        "Psi_over_Phi": 0.5
+      },
+      {
+        "r_over_rc": 1,
+        "F_quadrature": 0.3956271183189144,
+        "F_CiSi": 0.3956271183189225,
+        "quad_abs_error": 3.2465810078241163e-12,
+        "Phi_over_G4M_c2r": -0.52750282442523,
+        "Psi_over_Phi": 0.5
+      },
+      {
+        "r_over_rc": 10,
+        "F_quadrature": 0.06251035435671763,
+        "F_CiSi": 0.06251035435671169,
+        "quad_abs_error": 4.467936316639279e-12,
+        "Phi_over_G4M_c2r": -0.08334713914228226,
+        "Psi_over_Phi": 0.5
+      },
+      {
+        "r_over_rc": 100,
+        "F_quadrature": 0.006364926007456313,
+        "F_CiSi": 0.006364926007460284,
+        "quad_abs_error": 3.2708835666625388e-12,
+        "Phi_over_G4M_c2r": -0.008486568009947045,
+        "Psi_over_Phi": 0.5
+      }
+    ],
+    "linear_scope": "Unscreened linear response only; no nonlinear Vainshtein completion has been evaluated."
+  },
+  "RS_response": {
+    "normal_displacement_trace_equation": "-6*A5*Box_xi - Ttrace/2",
+    "Box_xi": "-Ttrace/(12*A5)",
+    "induced_bending_metric_etaT": "k_w/(6*A5*p**2)",
+    "normalized_bulk_mode": "exp(2*Y*k_w)*besselk(2, p*exp(Y*k_w)/k_w)/besselk(2, p/k_w)",
+    "normal_derivative_at_brane": "-p**2*besselk(1, p/k_w)/(2*k_w*besselk(1, p/k_w) + p*besselk(0, p/k_w))",
+    "TT_brane_kernel": "-k_w/(A5*p**2) - besselk(0, p/k_w)/(2*A5*p*besselk(1, p/k_w))",
+    "zero_mode_kernel": "-k_w/(A5*p**2)",
+    "zero_mode_TT_etaT_coefficient": "k_w/(3*A5*p**2)",
+    "combined_zero_mode_etaT_coefficient": "k_w/(2*A5*p**2)",
+    "combined_etaT_relative_to_T": "-1/2",
+    "zero_mode_EH_coefficient": "A5/k_w",
+    "G4": "c**4*k_w/(16*pi*A5)",
+    "quadratures": [
+      {
+        "kr": 5,
+        "K0_K1_sine_integral": 0.050341723647993844,
+        "quad_abs_error": 1.686644630341182e-11,
+        "delta_Phi": 0.02136569109958502,
+        "delta_Psi": 0.01068284554979251,
+        "leading_delta_Phi": 0.02666666666666667,
+        "leading_delta_Psi": 0.013333333333333334,
+        "Psi_over_Phi": 0.9895406261999152
+      },
+      {
+        "kr": 10,
+        "K0_K1_sine_integral": 0.014312378085374462,
+        "quad_abs_error": 1.0464639997285654e-11,
+        "delta_Phi": 0.006074361919166566,
+        "delta_Psi": 0.003037180959583283,
+        "leading_delta_Phi": 0.006666666666666667,
+        "leading_delta_Psi": 0.0033333333333333335,
+        "Psi_over_Phi": 0.9969811565878792
+      },
+      {
+        "kr": 20,
+        "K0_K1_sine_integral": 0.003795480113913232,
+        "quad_abs_error": 5.782188454653413e-12,
+        "delta_Phi": 0.0016108517907634159,
+        "delta_Psi": 0.0008054258953817079,
+        "leading_delta_Phi": 0.0016666666666666668,
+        "leading_delta_Psi": 0.0008333333333333334,
+        "Psi_over_Phi": 0.9991958694397713
+      },
+      {
+        "kr": 50,
+        "K0_K1_sine_integral": 0.0006234549987805505,
+        "quad_abs_error": 1.855186907880351e-11,
+        "delta_Phi": 0.0002646025196034032,
+        "delta_Psi": 0.0001323012598017016,
+        "leading_delta_Phi": 0.0002666666666666667,
+        "leading_delta_Psi": 0.00013333333333333334,
+        "Psi_over_Phi": 0.9998677337381846
+      }
+    ],
+    "KK_kernel_identity": "Eq(besselk(2, p/k_w), 2*k_w*besselk(1, p/k_w)/p + besselk(0, p/k_w))"
+  },
+  "bending_branches": {
+    "Gauss_linearization": "-6*H*branch_sign*delta_K + delta_R",
+    "traced_junction": "A4*delta_R - 6*A5*delta_K - Ttrace/2",
+    "eliminated_trace": "6*A4*H*branch_sign*delta_K - 6*A5*delta_K - Ttrace/2",
+    "beta_from_geometry": "(-A4*H*branch_sign + A5)/A5",
+    "pi_normalization": "pi=xi/r_c in the principal, short-wavelength boundary reduction",
+    "Zpi_in_half_Zpi_dpi_squared": "3*A4*(-A4*H*branch_sign + A5)/A5",
+    "flat_Zpi": "3*A4",
+    "self_accelerating_Zpi": "-3*A4",
+    "dS_TT_radial_polynomial": "H**2*radial_power*(radial_power + 3) + mass_squared",
+    "dS_TT_boundary_polynomial": "H*radial_power + mass_squared*r_c",
+    "dS_discrete_mass_branches": [
+      "0",
+      "(3*H*r_c - 1)/r_c**2"
+    ],
+    "self_accelerating_discrete_mass": [
+      "0",
+      "2*H**2"
+    ],
+    "qualification": "Zpi is the local principal boundary kinetic coefficient, not an all-momentum isolated scalar action. At H r_c=1 the brane-displacement and spin-2 helicity-0 sectors are degenerate and mix. The negative principal direction diagnoses a ghost; no singular diagonalization is used as a finite normalization."
+  },
+  "radion_from_parent": {
+    "metric": [
+      [
+        "exp(-2*k_w*zeta*d(x0))",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-a4(x0)**2*exp(-2*k_w*zeta*d(x0))",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-a4(x0)**2*exp(-2*k_w*zeta*d(x0))",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "-a4(x0)**2*exp(-2*k_w*zeta*d(x0))",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-d(x0)**2"
+      ]
+    ],
+    "R5_modulus": "6*k_w**2*zeta**2*exp(2*k_w*zeta*d(x0))*Derivative(d(x0), x0)**2 - 20*k_w**2 - 6*k_w*zeta*exp(2*k_w*zeta*d(x0))*Derivative(d(x0), (x0, 2)) - 4*k_w*zeta*exp(2*k_w*zeta*d(x0))*Derivative(d(x0), x0)**2/d(x0) - 18*k_w*zeta*exp(2*k_w*zeta*d(x0))*Derivative(a4(x0), x0)*Derivative(d(x0), x0)/a4(x0) + 2*exp(2*k_w*zeta*d(x0))*Derivative(d(x0), (x0, 2))/d(x0) + 6*exp(2*k_w*zeta*d(x0))*Derivative(a4(x0), (x0, 2))/a4(x0) + 6*exp(2*k_w*zeta*d(x0))*Derivative(a4(x0), x0)*Derivative(d(x0), x0)/(a4(x0)*d(x0)) + 6*exp(2*k_w*zeta*d(x0))*Derivative(a4(x0), x0)**2/a4(x0)**2",
+    "smooth_bulk_derivative_density": "12*A5*k_w**2*zeta**2*a4(x0)**3*d(x0)*exp(-2*k_w*zeta*d(x0))*Derivative(d(x0), x0)**2 - 12*A5*k_w*zeta*a4(x0)**3*d(x0)*exp(-2*k_w*zeta*d(x0))*Derivative(d(x0), (x0, 2)) - 8*A5*k_w*zeta*a4(x0)**3*exp(-2*k_w*zeta*d(x0))*Derivative(d(x0), x0)**2 - 36*A5*k_w*zeta*a4(x0)**2*d(x0)*exp(-2*k_w*zeta*d(x0))*Derivative(a4(x0), x0)*Derivative(d(x0), x0) + 4*A5*a4(x0)**3*exp(-2*k_w*zeta*d(x0))*Derivative(d(x0), (x0, 2)) + 12*A5*a4(x0)**2*d(x0)*exp(-2*k_w*zeta*d(x0))*Derivative(a4(x0), (x0, 2)) + 12*A5*a4(x0)**2*exp(-2*k_w*zeta*d(x0))*Derivative(a4(x0), x0)*Derivative(d(x0), x0) + 12*A5*a4(x0)*d(x0)*exp(-2*k_w*zeta*d(x0))*Derivative(a4(x0), x0)**2",
+    "integrated_derivative_parent": "Piecewise((A5*(-6*k_w**2*a4(x0)**2*d(x0)**2*Derivative(d(x0), x0)**2 + 6*k_w*a4(x0)**2*d(x0)**2*Derivative(d(x0), (x0, 2)) - 2*k_w*a4(x0)**2*d(x0)*Derivative(d(x0), x0)**2 + 18*k_w*a4(x0)*d(x0)**2*Derivative(a4(x0), x0)*Derivative(d(x0), x0) + (-a4(x0)**2*d(x0)*Derivative(d(x0), (x0, 2)) + a4(x0)**2*Derivative(d(x0), x0)**2 + 6*a4(x0)*d(x0)**2*Derivative(a4(x0), (x0, 2)) - 3*a4(x0)*d(x0)*Derivative(a4(x0), x0)*Derivative(d(x0), x0) + 6*d(x0)**2*Derivative(a4(x0), x0)**2)*exp(2*k_w*d(x0)) + a4(x0)**2*d(x0)*Derivative(d(x0), (x0, 2)) - a4(x0)**2*Derivative(d(x0), x0)**2 - 6*a4(x0)*d(x0)**2*Derivative(a4(x0), (x0, 2)) + 3*a4(x0)*d(x0)*Derivative(a4(x0), x0)*Derivative(d(x0), x0) - 6*d(x0)**2*Derivative(a4(x0), x0)**2)*a4(x0)*exp(-2*k_w*d(x0))/(k_w*d(x0)**2), Ne(k_w**3*d(x0)**4, 0)), (2*A5*(2*k_w**2*a4(x0)**2*d(x0)*Derivative(d(x0), x0)**2 - 3*k_w*a4(x0)**2*d(x0)*Derivative(d(x0), (x0, 2)) - 2*k_w*a4(x0)**2*Derivative(d(x0), x0)**2 - 9*k_w*a4(x0)*d(x0)*Derivative(a4(x0), x0)*Derivative(d(x0), x0) + 2*a4(x0)**2*Derivative(d(x0), (x0, 2)) + 6*a4(x0)*d(x0)*Derivative(a4(x0), (x0, 2)) + 6*a4(x0)*Derivative(a4(x0), x0)*Derivative(d(x0), x0) + 6*d(x0)*Derivative(a4(x0), x0)**2)*a4(x0), True))",
+    "first_derivative_parent": "Piecewise((6*A5*(k_w**2*a4(x0)**2*Derivative(d(x0), x0)**2 - 2*k_w*a4(x0)*Derivative(a4(x0), x0)*Derivative(d(x0), x0) - exp(2*k_w*d(x0))*Derivative(a4(x0), x0)**2 + Derivative(a4(x0), x0)**2)*a4(x0)*exp(-2*k_w*d(x0))/k_w, Ne(k_w**3*d(x0)**4, 0)), (2*A5*(2*k_w**2*a4(x0)**2*d(x0)*Derivative(d(x0), x0)**2 + k_w*a4(x0)**2*Derivative(d(x0), x0)**2 - 6*a4(x0)*Derivative(a4(x0), x0)*Derivative(d(x0), x0) - 6*d(x0)*Derivative(a4(x0), x0)**2)*a4(x0), True))",
+    "F_R4": "Piecewise((A5/k_w - A5*exp(-2*k_w*d(x0))/k_w, Ne(k_w**3*d(x0)**4, 0)), (2*A5*d(x0), True))",
+    "Jordan_K_dprime_squared": "Piecewise((6*A5*k_w*exp(-2*k_w*d(x0)), Ne(k_w**3*d(x0)**4, 0)), (2*A5*k_w*(2*k_w*d(x0) + 1), True))",
+    "Einstein_frame_Z_d": "Piecewise((12*A5*k_w/(exp(2*k_w*d(x0)) - 1), Ne(k_w**3*d(x0)**4, 0)), (2*A5*(4*k_w**2*d(x0) + 2*k_w + 3/d(x0)), True))",
+    "trace_coupling_before_canonical_normalization": "Piecewise((k_w/(exp(2*k_w*d(x0)) - 1), Ne(k_w**3*d(x0)**4, 0)), (1/(2*d(x0)), True))",
+    "canonical_trace_coupling": "Piecewise((k_w/(exp(2*k_w*d(x0)) - 1), Ne(k_w**3*d(x0)**4, 0)), (1/(2*d(x0)), True))*Piecewise((sqrt(3)/(6*sqrt(A5)*sqrt(k_w)*sqrt(1/(exp(2*k_w*d(x0)) - 1))), Ne(k_w**3*d(x0)**4, 0)), (sqrt(2)/(2*sqrt(A5)*sqrt(4*k_w**2*d(x0) + 2*k_w + 3/d(x0))), True))",
+    "mass_squared": 0,
+    "mass_reason": "The tuned potential is independent of the modulus; no stabilization potential exists in the supplied action.",
+    "G_tensor": "Piecewise((c**4*k_w*exp(2*k_w*d(x0))/(16*pi*A5*(exp(2*k_w*d(x0)) - 1)), Ne(k_w**3*d(x0)**4, 0)), (c**4/(32*pi*A5*d(x0)), True))",
+    "scalar_relative_strength": "Piecewise((exp(-2*k_w*d(x0))/3, Ne(k_w**3*d(x0)**4, 0)), (1/(2*k_w*(2*k_w*d(x0) + 1)*d(x0) + 3), True))",
+    "Phi_factor": "Piecewise((exp(-2*k_w*d(x0))/3, Ne(k_w**3*d(x0)**4, 0)), (1/(2*k_w*(2*k_w*d(x0) + 1)*d(x0) + 3), True)) + 1",
+    "Psi_factor": "1 - Piecewise((exp(-2*k_w*d(x0))/3, Ne(k_w**3*d(x0)**4, 0)), (1/(2*k_w*(2*k_w*d(x0) + 1)*d(x0) + 3), True))",
+    "Psi_over_Phi": "Piecewise(((3*exp(2*k_w*d(x0)) - 1)/(3*exp(2*k_w*d(x0)) + 1), Ne(k_w**3*d(x0)**4, 0)), ((k_w*(2*k_w*d(x0) + 1)*d(x0) + 1)/(k_w*(2*k_w*d(x0) + 1)*d(x0) + 2), True))",
+    "flat_limit": {
+      "F": "2*A5*H5",
+      "Z_d": "6*A5/H5",
+      "relative_strength": "1/3"
+    },
+    "large_separation_limit_strength": "0",
+    "scope": "Two-derivative massless modulus effective action; static factors describe zero-mode/radion long-range response, not the full massive KK tower at r comparable to the compactification scale."
+  }
+}

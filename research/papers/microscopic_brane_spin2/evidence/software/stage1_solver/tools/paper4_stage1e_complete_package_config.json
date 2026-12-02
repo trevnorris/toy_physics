@@ -1,0 +1,40 @@
+{
+ "base_commit":"3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+ "initial_manifest":"_scratch/paper4_stage1e_preflight_preserved/manifest.json",
+ "initial_history_output":"research/pde_ledger_v3/_measurements/paper4_stage1e_initial_history.json",
+ "archived_reports":{
+  "software/stage1_solver/reports/paper4_stage1e_class_e.md":"_scratch/paper4_stage1e_preflight_preserved/findings.md",
+  "software/stage1_solver/reports/paper4_stage1e_class_e_methods.md":"_scratch/paper4_stage1e_preflight_preserved/methods.md"
+ },
+ "archived_artifact_map":{
+  "software/stage1_solver/reports/figures/paper4_stage1e_class_e.png":"software/stage1_solver/reports/figures/paper4_stage1e_class_e_preflight.png"
+ },
+ "guard_root":"_scratch/s11c",
+ "new_run_ids":["heat_kernel","induced_metric","probe","brane","checks","junction_variation","final_summary","observables"],
+ "source_dependencies":{
+  "induced_metric":["software/stage1_solver/tools/paper4_stage1e_foundations.py"],
+  "probe":["software/stage1_solver/tools/paper4_stage1e_foundations.py"],
+  "brane":["software/stage1_solver/tools/paper4_stage1e_foundations.py"],
+  "checks":["software/stage1_solver/tools/paper4_stage1e_foundations.py","software/stage1_solver/tools/paper4_stage1e_induced_metric.py","software/stage1_solver/tools/paper4_stage1e_brane.py"],
+  "junction_variation":["software/stage1_solver/tools/paper4_stage1e_foundations.py","software/stage1_solver/tools/paper4_stage1e_brane.py"],
+  "final_summary":["software/stage1_solver/tools/paper4_stage1e_foundations.py"],
+  "observables":["software/stage1_solver/tools/paper4_stage1e_foundations.py"]
+ },
+ "artifact_globs":["software/stage1_solver/tools/paper4_stage1e_*.py","software/stage1_solver/tools/paper4_stage1e_*_config.json","research/pde_ledger_v3/_measurements/paper4_stage1e_*.json","software/stage1_solver/reports/paper4_stage1e_class_e*.md","software/stage1_solver/reports/figures/paper4_stage1e_class_e*.png"],
+ "scope":"Fixed E1/E2/E-probe dimensional, background, linear metric, radion, one-loop local heat-kernel/curvature, q-theory, Ward and cavity calculations with the specified full-cover E1 variational definition. No production states or microscopic constitutive completion.",
+ "authorization":"User authorized full Z2 covering real line for E1a/b and full reflected periodic circle length 2H5 for E1c, retaining curvature distributions and one localized action per fixed point. Original literal-interval preflight remains evidence. No added GHY term, stabilizer, counterterm or physical sector.",
+ "limitations":[
+  "DGP linear unscreened response; local principal bending kinetic sign, with self-accelerating helicity-zero mixing and normalizability stated; no Vainshtein calculation.",
+  "Radion is the two-derivative long-range massless sector; no full finite-slab massive KK response or stabilization is claimed.",
+  "E2 pole/residue results concern the local a1+a2 truncation, not the full nonlocal determinant. Massless logarithms retain an explicit IR matching scale; no silent counterterm or vacuum normalization is imposed.",
+  "Generic FLRW retains R2 derivative terms; algebraic Hubble relation is only the constant-curvature branch. q reselection is distinct from dynamical relaxation.",
+  "Virial probe coordinate inertia and rigid cavity walls are explicit inputs. TT cavity response is in the long-wavelength adiabatic limit; mode splitting is not birefringence.",
+  "No Stage 1E review verdict or orchestrator class evaluation is assigned."
+ ],
+ "figure_inspection":{
+  "path":"software/stage1_solver/reports/figures/paper4_stage1e_class_e.png",
+  "visually_inspected":true,
+  "result":"Six legible panels: DGP crossover, exact/asymptotic RS corrections, radion potential ratio, local curvature weights/pole qualification, scalar/Maxwell cavity TT splitting, and refined bouncing-ray comparison. Labels and legends readable; pending-review title visible.",
+  "preserved_initial_figure":"software/stage1_solver/reports/figures/paper4_stage1e_class_e_preflight.png"
+ }
+}

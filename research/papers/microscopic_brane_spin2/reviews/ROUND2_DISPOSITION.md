@@ -1,0 +1,20 @@
+# Round 2 disposition
+
+Baseline: `185ad1a739e1005c70c2924758ba561adf6e4a87`. The user supplied the independent non-author Claude Opus review and orchestrator-audit summary: zero physics errors, zero number drift, clean hashes/PDF/standalone/figures, B2/B3 and eight non-blocking notes closed, and literal verdict **REVISE** on the half-integer spectral blind spot. The full review text was not supplied. These were **AI-assisted independent technical reviews, not external peer review**. This author response does not upgrade the verdict; the reviewed archive was preserved before revision.
+
+| Item | Applied revision |
+|---|---|
+| B1 | Five full truncated-series residuals test S2, S4, S2xR2, S2xS2 and S4xi including fractional powers. S4 and S2 offset-degeneracy controls retain and emit nonzero half-integer residuals. Leading-coefficient sensitivity is claimed only for the doubled-normalization controls. |
+| N1 | Algebraic/structural/quadrature coverage IDs are disjoint from dimensional IDs; the q-susceptibility and W-sector prefixes no longer match unrelated terms. |
+| N2 | Selected vacuous checks were removed earlier; dependent coefficient, branch substitution and arithmetic consequence rows remain explicitly described as finite consistency checks, not independent derivations. No blanket claim that all trivial arithmetic was removed remains in the current author report or reproducibility documentation. |
+| N3 | Comparator recomputes acceptance from values, flags and quadrature reference/tolerance fields; it checks fixed per-prefix counts. Twelve protocol controls cover duplicates, category/flag mismatch, false pass/fail flags, off-reference quadratures, dropped rows and empty pairs. |
+| N4 | One new paired identity equates fs minus ft to the full density actually used by quadrature through per-engine hash-pinned helpers. The coverage map restricts the UV check to its leading asymptote. |
+| N5–N6 | Charged-scalar dispersion is defined before Eq. (9); flow amplitude and local loop-q notation are registered; the vacuum q is typeset in Table 4. Post-Newtonian capitalization and the source-selection blueprint note are corrected. |
+
+The completed paired suite passes **334 rows**: **292 positive finite checks** (190 algebraic, 70 quadrature, 32 dimensional), **two structural diagnostics**, and **40 negative controls**. All **12 comparator protocol controls** pass. These are finite, partly dependent consistency checks, not 334 independent physical proofs.
+
+The offset-degeneracy witnesses, after dividing the coefficient of the square-root heat term by sqrt(pi), are exactly **-1/2 for S4** and **1 for S2** in both engines. The full emitted residuals retain the square-root, three-halves and five-halves terms. Wolfram uses ll = x - 3/2 or x - 1/2 on the corresponding shifted half-line, the exact erfc Gaussian primitive and integration-by-parts moment recurrence, then ht = heatRoot squared before a fifth-order root series. Generic symbolic Gaussian integration exhausted kernel allocation; the user authorized continuation under AGENTS.md. The failed attempts and diagnostic trace remain preserved in ignored scratch storage. Seven completed guarded outputs were reused by matching script/input/dependency/output hashes; only the failed supplement was rerun before the comparator.
+
+The successful resource attestations retain 2 GiB, zero swap, 64 tasks, no deadlines and sequential Wolfram kernels. Current results are in `calculations/results/verification_summary.json` and `VERIFICATION_RUNS.json`; build/layout/package checks are in `validation/`. The refreshed archive's byte-identical rebuild and fresh eight-program suite are the final handoff gate in the accompanying `release/STANDALONE_RESULT.json`.
+
+No historical Stage 1 replay, held-out calculation, immutable evidence edit, inherited ledger-row edit, commit or push occurred. Baseline remains `185ad1a7`. Stop uncommitted for orchestrator audit and fresh Round 3 non-author clearance review; the literal Round 2 verdict remains **REVISE** pending that review.

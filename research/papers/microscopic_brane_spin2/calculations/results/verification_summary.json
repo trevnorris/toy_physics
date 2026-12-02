@@ -1,0 +1,3586 @@
+{
+  "scope": "Disjoint counts: falsifiable positive finite checks (including dependent and arithmetic consequences), structural diagnostics and physical-input negative controls. Acceptance is recomputed from values and quadrature references/tolerances. Paired implementations are not independent physics proofs.",
+  "expected_pair_counts": {
+    "verify": 93,
+    "verify_geometry": 85,
+    "verify_quadrature": 70,
+    "verify_supplement": 86
+  },
+  "counts": {
+    "algebraic": 190,
+    "dimensional": 32,
+    "quadrature": 70
+  },
+  "all_counts": {
+    "algebraic": 190,
+    "mutation": 8,
+    "dimensional": 64,
+    "quadrature": 70,
+    "structural": 2
+  },
+  "total": 334,
+  "falsifiable_positive_checks": 292,
+  "structural_checks": 2,
+  "negative_controls": 40,
+  "negative_control_counts": {
+    "mutation": 8,
+    "dimensional": 32
+  },
+  "protocol_controls": [
+    {
+      "id": "duplicate-SymPy",
+      "rejected": true
+    },
+    {
+      "id": "duplicate-Wolfram",
+      "rejected": true
+    },
+    {
+      "id": "negative-flag-mismatch",
+      "rejected": true
+    },
+    {
+      "id": "category-mismatch",
+      "rejected": true
+    },
+    {
+      "id": "false-positive-algebraic",
+      "rejected": true
+    },
+    {
+      "id": "false-positive-control",
+      "rejected": true
+    },
+    {
+      "id": "off-reference-quadrature",
+      "rejected": true
+    },
+    {
+      "id": "off-zero-quadrature",
+      "rejected": true
+    },
+    {
+      "id": "dropped-pair",
+      "rejected": true
+    },
+    {
+      "id": "empty-pair",
+      "rejected": true
+    },
+    {
+      "id": "false-negative-flag",
+      "rejected": true
+    },
+    {
+      "id": "duplicate-across-pairs",
+      "rejected": true
+    }
+  ],
+  "checks": [
+    {
+      "id": "A1-pole-split",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "A1-ghost-residue",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "A2-exterior-trace",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "A2-transverse-root-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "A2-transverse-root-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "B-PV-sum",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "B-PV-mass",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "B-PV-density",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "B-PV-UV",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "B-PV-covariant-decay",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C1-biharmonic",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-alpha1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-alpha2-linear",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-alpha1-equal-speeds",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-boost-tuned-A",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-boost-tuned-B",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-Yukawa-spatial",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-Yukawa-lapse",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-longitudinal-zero-b",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-tadpole-lapse",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-tadpole-xx",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-tadpole-yy",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-tadpole-zz",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-Legendre",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-distributed-intake",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-laplacian12",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-laplacian360",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-bounded-Yukawa",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-residue-I",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-residue-K",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-residue-T",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-a0-equality",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-coincidence",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-UV-common",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-UV-splitting",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-covariant-locus",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-optical-ratio",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-mixed-drain",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-proper-rim",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-coordinate-inertia",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-bounce-series",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-Sagnac",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-interval-endpoint",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-cover-reflection",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-cover-periodic-values",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-cover-bulk-nonzero",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-cover-jump",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-cover-cancel",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "control-cover-reflection",
+      "category": "mutation",
+      "sympy": "2",
+      "wolfram": "2",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Replace reflected left profile by right profile; reflection residual at y=H/2"
+    },
+    {
+      "id": "control-cover-jump",
+      "category": "mutation",
+      "sympy": "1/2",
+      "wolfram": "1/2",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Halve the Z2 distributional jump coefficient with smooth bulk fixed"
+    },
+    {
+      "id": "E1-DGP-junction",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-DGP-ghost",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-DGP-mass",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-RS-zero-mode",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-radion-normalization",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-radion-strength",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E1-radion-BD",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-scalar-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-scalar-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-scalar-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-Dirac-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-Dirac-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-Dirac-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-Maxwell-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-Maxwell-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-heat-Maxwell-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-connection",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pole-tensor",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pole-scalar",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-residue-tensor",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-residue-scalar",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-q-response",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-FLRW",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-loop",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-loop",
+      "category": "dimensional",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "hbar",
+      "original_dimensions": [
+        1,
+        2,
+        -1,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        2,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "dim-EH",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-EH",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "A",
+      "original_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        3,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-R2",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-R2",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "B",
+      "original_dimensions": [
+        1,
+        3,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-bulk",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-bulk",
+      "category": "dimensional",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "A5",
+      "original_dimensions": [
+        1,
+        0,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -2,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-drain",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-drain",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "D",
+      "original_dimensions": [
+        1,
+        0,
+        -1,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        2,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-optical-time",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-optical-time",
+      "category": "dimensional",
+      "sympy": "24",
+      "wolfram": "24",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "W",
+      "original_dimensions": [
+        0,
+        -1,
+        0,
+        1
+      ],
+      "mutated_dimensions": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-optical-space",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-optical-space",
+      "category": "dimensional",
+      "sympy": "40",
+      "wolfram": "40",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "epsEM",
+      "original_dimensions": [
+        -1,
+        -3,
+        2,
+        2
+      ],
+      "mutated_dimensions": [
+        1,
+        1,
+        0,
+        -2
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-healing",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-healing",
+      "category": "dimensional",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "kappaQ",
+      "original_dimensions": [
+        0,
+        4,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        0,
+        2,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "dim-tensor-mass",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-tensor-mass",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "B",
+      "original_dimensions": [
+        1,
+        3,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        0,
+        -2,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "dim-speed",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-negative-speed",
+      "category": "dimensional",
+      "sympy": "40",
+      "wolfram": "40",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "muEM",
+      "original_dimensions": [
+        1,
+        1,
+        0,
+        -2
+      ],
+      "mutated_dimensions": [
+        -1,
+        -3,
+        2,
+        2
+      ],
+      "target_dimensions": [
+        0,
+        2,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "E2-Hessian-gauge-0-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-4",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-5",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-6",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-7",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-8",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-0-9",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-4",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-5",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-6",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-7",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-8",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-1-9",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-4",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-5",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-6",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-7",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-8",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-2-9",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-4",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-5",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-6",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-7",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-8",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-gauge-3-9",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-Hessian-rank",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-0-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-0-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-0-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-0-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-1-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-1-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-1-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-cubic-Ward-1-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-4",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-5",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-6",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-7",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-8",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-9",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-10",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-11",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-12",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-13",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-14",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pullback-flat-15",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-3",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-4",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-5",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-6",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-7",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-8",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-9",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-10",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-11",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-12",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-13",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-14",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-pseudotensor-15",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-scalar-spectrum-plus",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-scalar-spectrum-cross",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-Maxwell-spectrum-plus",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-Maxwell-spectrum-cross",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "PV-0",
+      "category": "quadrature",
+      "sympy": "0.15903122866089358413198118189110150332",
+      "wolfram": "0.1590312286608935841319811818911015033253996259757985866282`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.15903122866089298",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-1",
+      "category": "quadrature",
+      "sympy": "0.33871584601158748877673146162390208815",
+      "wolfram": "0.3387158460115874887767314616239020881506511066244003232686`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.3387158460115863",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-2",
+      "category": "quadrature",
+      "sympy": "1.0489619541957402604474238672632509443",
+      "wolfram": "1.0489619541957402604474238672632509443418687204173968912437`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "1.0489619541957362",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-3",
+      "category": "quadrature",
+      "sympy": "2.5575517230192562601530067856551719659",
+      "wolfram": "2.5575517230192562601530067856551719658865904306780847291107`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "2.557551723019246",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-4",
+      "category": "quadrature",
+      "sympy": "5.6209111141525244845697012383026407901",
+      "wolfram": "5.620911114152524484569701238302640790247066819065625245699`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "5.620911114152501",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-5",
+      "category": "quadrature",
+      "sympy": "0.23789436636252316318971040757060898528",
+      "wolfram": "0.2378943663625231631897104075706089852858470772637675631404`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.2378943663625225",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-6",
+      "category": "quadrature",
+      "sympy": "0.46608587409615219088287861483048878625",
+      "wolfram": "0.4660858740961521908828786148304887862544932887954277942098`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.4660858740961508",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-7",
+      "category": "quadrature",
+      "sympy": "1.3306802704805274243020653811329945723",
+      "wolfram": "1.3306802704805274243020653811329945722817424581838080461445`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "1.330680270480523",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-8",
+      "category": "quadrature",
+      "sympy": "3.135363441775023203995434360418231744",
+      "wolfram": "3.1353634417750232039954343604182317438810705776036485318907`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "3.135363441775011",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-9",
+      "category": "quadrature",
+      "sympy": "6.7837502452839205062947075142199922704",
+      "wolfram": "6.7837502452839205062947075142199922705325134520835838964162`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "6.783750245283891",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-10",
+      "category": "quadrature",
+      "sympy": "0.0000000043420111194028623107370021454220824476",
+      "wolfram": "4.3420111194028623107370021454220824853611863954641`38.*^-9",
+      "ok": true,
+      "negative_control": false,
+      "reference": "4.342010866412039E-9",
+      "relative_tolerance": "1E-7",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "PV-11",
+      "category": "quadrature",
+      "sympy": "0.0000000043440474312597018331957551742568876415",
+      "wolfram": "4.3440474312597018331957551742568872602237246750275`38.*^-9",
+      "ok": true,
+      "negative_control": false,
+      "reference": "4.3440471727823474E-9",
+      "relative_tolerance": "1E-7",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-1-psi",
+      "category": "quadrature",
+      "sympy": "-0.0023730145951233125422033992036245556031",
+      "wolfram": "-0.0023730145951233125422033992036245556031446644504838252956`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0023730145951232967",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-1-W",
+      "category": "quadrature",
+      "sympy": "-0.0023730145951233125422033992036245556031",
+      "wolfram": "-0.0023730145951233125422033992036245556031446644504838252956`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0023730145951232967",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-1-rho",
+      "category": "quadrature",
+      "sympy": "-0.0024730239675827698821368913140112027091",
+      "wolfram": "-0.0024730239675827698821368913140112027090598453403096828321`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0024730239675827574",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-3-psi",
+      "category": "quadrature",
+      "sympy": "-0.82693399065544034590764658753003846168",
+      "wolfram": "-0.8269339906554403459076465875300384616809395403398517513993`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.8269339906554347",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-3-W",
+      "category": "quadrature",
+      "sympy": "-0.82693399065544034590764658753003846168",
+      "wolfram": "-0.8269339906554403459076465875300384616809395403398517513993`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.8269339906554347",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-3-rho",
+      "category": "quadrature",
+      "sympy": "-0.25213556496100653604625188951645493718",
+      "wolfram": "-0.2521355649610065360462518895164549371828269308057265786445`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.25213556496100564",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-5-psi",
+      "category": "quadrature",
+      "sympy": "-255.65010135069951252220819561854385976",
+      "wolfram": "-255.6501013506995125222081956185438597588381838685505509554827`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-255.65010135069784",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-5-W",
+      "category": "quadrature",
+      "sympy": "-255.65010135069951252220819561854385976",
+      "wolfram": "-255.6501013506995125222081956185438597588381838685505509554827`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-255.65010135069784",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-5-rho",
+      "category": "quadrature",
+      "sympy": "-17.198974405314118207346360863692914637",
+      "wolfram": "-17.1989744053141182073463608636929146374699575667579104467942`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-17.19897440531406",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-7-psi",
+      "category": "quadrature",
+      "sympy": "-0.0021108579925487035717474888168693258105",
+      "wolfram": "-0.0021108579925487035717474888168693258105074744723384697676`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.00211085799254869",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-7-W",
+      "category": "quadrature",
+      "sympy": "-0.0021108579925487035717474888168693258105",
+      "wolfram": "-0.0021108579925487035717474888168693258105074744723384697676`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.00211085799254869",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-7-rho",
+      "category": "quadrature",
+      "sympy": "-0.0031662869888230553576212332253039887158",
+      "wolfram": "-0.0031662869888230553576212332253039887157612117085077046514`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0031662869888230355",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-9-psi",
+      "category": "quadrature",
+      "sympy": "-0.0037595406376038834931720830262101276165",
+      "wolfram": "-0.0037595406376038834931720830262101276165473778211286609753`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0037595406376038604",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-9-W",
+      "category": "quadrature",
+      "sympy": "-0.0024730239675827698821368913140112027091",
+      "wolfram": "-0.0024730239675827698821368913140112027090598582508104881379`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.002473023967582753",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-9-rho",
+      "category": "quadrature",
+      "sympy": "-0.0024730239675827698821368913140112027091",
+      "wolfram": "-0.0024730239675827698821368913140112027090598453403096828321`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0024730239675827574",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-11-psi",
+      "category": "quadrature",
+      "sympy": "-1.0173029668025622580279473525603307267",
+      "wolfram": "-1.0173029668025622580279473525603307266551050824629353286137`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-1.017302966802556",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-11-W",
+      "category": "quadrature",
+      "sympy": "-0.86980145309985277530576313437808165927",
+      "wolfram": "-0.8698014530998527753057631343780816592694409248199986099938`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.8698014530998469",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-11-rho",
+      "category": "quadrature",
+      "sympy": "-0.25213556496100653604625188951645493718",
+      "wolfram": "-0.2521355649610065360462518895164549371828269308057265786445`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.25213556496100564",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-13-psi",
+      "category": "quadrature",
+      "sympy": "-271.41830943718263404761718955815816942",
+      "wolfram": "-271.4183094371826340476171895581581694158363164958985697743602`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-271.41830943718094",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-13-W",
+      "category": "quadrature",
+      "sympy": "-260.42924860658355413669873795705576132",
+      "wolfram": "-260.4292486065835541366987379570557613176802867878949199304732`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-260.42924860658184",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-13-rho",
+      "category": "quadrature",
+      "sympy": "-17.198974405314118207346360863692914637",
+      "wolfram": "-17.1989744053141182073463608636929146374699575667579104467942`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-17.19897440531406",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-15-psi",
+      "category": "quadrature",
+      "sympy": "-0.0036940014869602312505581054295213201684",
+      "wolfram": "-0.0036940014869602312505581054295213201683880803265923220933`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.003694001486960208",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-15-W",
+      "category": "quadrature",
+      "sympy": "-0.0021108579925487035717474888168693258105",
+      "wolfram": "-0.0021108579925487035717474888168693258105074744723384697676`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0021108579925486898",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-15-rho",
+      "category": "quadrature",
+      "sympy": "-0.0031662869888230553576212332253039887158",
+      "wolfram": "-0.0031662869888230553576212332253039887157612117085077046514`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0031662869888230355",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-17-psi",
+      "category": "quadrature",
+      "sympy": "-0.0012982430338077591699392380779398045682",
+      "wolfram": "-0.0012982430338077591699392380779398045682324533041300601343`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0012982430338077501",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-17-W",
+      "category": "quadrature",
+      "sympy": "-0.0012982430338077591699392380779398045682",
+      "wolfram": "-0.0012982430338077591699392380779398045682324533041300601343`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0012982430338077501",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-17-rho",
+      "category": "quadrature",
+      "sympy": "-0.0024730239675827698821368913140112027091",
+      "wolfram": "-0.0024730239675827698821368913140112027090598453403096828321`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0024730239675827574",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-19-psi",
+      "category": "quadrature",
+      "sympy": "-0.49396973708894969074639155766968984433",
+      "wolfram": "-0.4939697370889496907463915576696898443308178251029169716842`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.4939697370889462",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-19-W",
+      "category": "quadrature",
+      "sympy": "-0.49396973708894969074639155766968984433",
+      "wolfram": "-0.4939697370889496907463915576696898443308178251029169716842`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.4939697370889462",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-19-rho",
+      "category": "quadrature",
+      "sympy": "-0.25213556496100653604625188951645493718",
+      "wolfram": "-0.2521355649610065360462518895164549371828269308057265786445`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.25213556496100564",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-21-psi",
+      "category": "quadrature",
+      "sympy": "-164.2504495459625840042314532629073016",
+      "wolfram": "-164.2504495459625840042314532629073016021704588224874417156549`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-164.2504495459615",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-21-W",
+      "category": "quadrature",
+      "sympy": "-164.2504495459625840042314532629073016",
+      "wolfram": "-164.2504495459625840042314532629073016021704588224874417156549`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-164.2504495459615",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-21-rho",
+      "category": "quadrature",
+      "sympy": "-17.198974405314118207346360863692914637",
+      "wolfram": "-17.1989744053141182073463608636929146374699575667579104467942`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-17.19897440531406",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-23-psi",
+      "category": "quadrature",
+      "sympy": "-0.0011257909293593085715986607023303070989",
+      "wolfram": "-0.0011257909293593085715986607023303070989373197185805172094`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0011257909293593015",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-23-W",
+      "category": "quadrature",
+      "sympy": "-0.0011257909293593085715986607023303070989",
+      "wolfram": "-0.0011257909293593085715986607023303070989373197185805172094`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0011257909293593015",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "D1-23-rho",
+      "category": "quadrature",
+      "sympy": "-0.0031662869888230553576212332253039887158",
+      "wolfram": "-0.0031662869888230553576212332253039887157612117085077046514`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "-0.0031662869888230355",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "RS-0",
+      "category": "quadrature",
+      "sympy": "0.021365691099552377944836424895534500321",
+      "wolfram": "0.0213656910995523779448364248955345003205242604084005288329`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.02136569109958502",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "RS-1",
+      "category": "quadrature",
+      "sympy": "0.0060743619191502811961596786746657542871",
+      "wolfram": "0.0060743619191502811961596786746657542871450659461720242053`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.006074361919166566",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "RS-2",
+      "category": "quadrature",
+      "sympy": "0.0016108517907547601624380492318891142625",
+      "wolfram": "0.0016108517907547601624380492318891142624529782789468663634`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.0016108517907634159",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "RS-3",
+      "category": "quadrature",
+      "sympy": "0.00026460251959996984212398752988871530599",
+      "wolfram": "0.0002646025195999698421239875298887153059712857776174019856`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.0002646025196034032",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "DGP-0",
+      "category": "quadrature",
+      "sympy": "0.96794166968838689077185054623176444629",
+      "wolfram": "0.9679416696883868907718505462317644462939843431064415142366`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.9679416696883646",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "DGP-identity-0",
+      "category": "quadrature",
+      "sympy": "-2.2958874039497802890014385492621985895e-41",
+      "wolfram": "0``39.7131208177877",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "DGP-1",
+      "category": "quadrature",
+      "sympy": "0.82187913626161121073849280488902719781",
+      "wolfram": "0.8218791362616112107384928048890271978110940778559281217783`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.8218791362615901",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "DGP-identity-1",
+      "category": "quadrature",
+      "sympy": "0.0",
+      "wolfram": "0``39.78416204849186",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "DGP-2",
+      "category": "quadrature",
+      "sympy": "0.39562711831892246150525065945027215666",
+      "wolfram": "0.3956271183189224615052506594502721566568059456298999838003`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.3956271183189144",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "DGP-identity-2",
+      "category": "quadrature",
+      "sympy": "0.0",
+      "wolfram": "-5.733967237522099041`0.860139158777287*^-40",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "DGP-3",
+      "category": "quadrature",
+      "sympy": "0.062510354356711743027311325163843472491",
+      "wolfram": "0.062510354356711743027311325163843472490855645883239468602`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.06251035435671763",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "DGP-identity-3",
+      "category": "quadrature",
+      "sympy": "-2.8698592549372253612517981865777482369e-42",
+      "wolfram": "0``40.90301804351147",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "DGP-4",
+      "category": "quadrature",
+      "sympy": "0.0063649260074603100770688813508102156172",
+      "wolfram": "0.0063649260074603100770688813508102156198415822285211087888`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0.006364926007456313",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "DGP-identity-4",
+      "category": "quadrature",
+      "sympy": "4.4841550858394146269559346665277316201e-43",
+      "wolfram": "2.5946326668059355174`3.3092525266265707*^-39",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "bounce-0",
+      "category": "quadrature",
+      "sympy": "1.0000006666672444449756618766847825776",
+      "wolfram": "1.0000006666672444449756618766847825775561272255497935960746`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "1.0000006666672723",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "bounce-identity-0",
+      "category": "quadrature",
+      "sympy": "-5.4412531473609792849334093617514106571e-39",
+      "wolfram": "0``39.69896971480621",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "bounce-1",
+      "category": "quadrature",
+      "sympy": "1.0000001666667027777860780442851636073",
+      "wolfram": "1.000000166666702777786078044285163607324180293581185664746`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "1.0000001666665508",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "bounce-identity-1",
+      "category": "quadrature",
+      "sympy": "1.6530389308438418080810357554687829844e-39",
+      "wolfram": "0``39.6989699319536",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "bounce-2",
+      "category": "quadrature",
+      "sympy": "1.0000005925931061733116994459420289578",
+      "wolfram": "1.0000005925931061733116994459420289578276686449331498631774`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "1.0000005925931803",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "bounce-identity-2",
+      "category": "quadrature",
+      "sympy": "-5.4412531473609792849334093617514106571e-39",
+      "wolfram": "0``39.69896971480621",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "bounce-3",
+      "category": "quadrature",
+      "sympy": "1.0000001481481802469209582615868120954",
+      "wolfram": "1.0000001481481802469209582615868120953992713720721650353298`38.",
+      "ok": true,
+      "negative_control": false,
+      "reference": "1.0000001481479461",
+      "relative_tolerance": "2E-10",
+      "absolute_tolerance": null
+    },
+    {
+      "id": "bounce-identity-3",
+      "category": "quadrature",
+      "sympy": "1.6530389308438418080810357554687829844e-39",
+      "wolfram": "0``39.6989699319536",
+      "ok": true,
+      "negative_control": false,
+      "reference": "0",
+      "relative_tolerance": null,
+      "absolute_tolerance": "1E-32"
+    },
+    {
+      "id": "C1-saved-kernel-tensor_doublet",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C1-saved-kernel-vector_doublet",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C1-saved-kernel-scalar",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C1-full-rank",
+      "category": "structural",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-saved-kernel-tensor_doublet",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-saved-kernel-scalar",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-full-rank",
+      "category": "structural",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "C2-Bessel-deflection",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-ray-four",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "D1-ray-one",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "probe-common-cone",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "sign-vector-elimination",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "sign-shift-elimination",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-threshold-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-threshold-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-threshold-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2-full",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4-full",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xR2-full",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xR2-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xR2-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xR2-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xS2-full",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xS2-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xS2-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S2xS2-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4xi-full",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4xi-0",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4xi-1",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "E2-spectrum-S4xi-2",
+      "category": "algebraic",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "control-S4-degeneracy-0",
+      "category": "mutation",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Double S4 degeneracy before integrating the spectral density"
+    },
+    {
+      "id": "control-S4-degeneracy-1",
+      "category": "mutation",
+      "sympy": "2",
+      "wolfram": "2",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Double S4 degeneracy before integrating the spectral density"
+    },
+    {
+      "id": "control-S4-eigenvalue-0",
+      "category": "mutation",
+      "sympy": "-3/4",
+      "wolfram": "-3/4",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Double S4 eigenvalue before integrating the spectral density"
+    },
+    {
+      "id": "control-S4-eigenvalue-1",
+      "category": "mutation",
+      "sympy": "-1",
+      "wolfram": "-1",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Double S4 eigenvalue before integrating the spectral density"
+    },
+    {
+      "id": "control-S4-half-integer",
+      "category": "mutation",
+      "sympy": "-1/2",
+      "wolfram": "-1/2",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Offset S4 degeneracy linear factor by two",
+      "witness": "coefficient of heat_t^(1/2), divided by sqrt(pi)",
+      "sympy_full_series_residual": "-45*sqrt(pi)*heat_t**(5/2)/64 - 7*sqrt(pi)*heat_t**(3/2)/8 - sqrt(pi)*sqrt(heat_t)/2",
+      "wolfram_full_series_residual": "-1/2*(Sqrt[ht]*Sqrt[Pi]) - (7*ht^(3/2)*Sqrt[Pi])/8 - (45*ht^(5/2)*Sqrt[Pi])/64"
+    },
+    {
+      "id": "control-S2-half-integer",
+      "category": "mutation",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corruption": "Offset S2 degeneracy linear factor by two",
+      "witness": "coefficient of heat_t^(1/2), divided by sqrt(pi)",
+      "sympy_full_series_residual": "sqrt(pi)*heat_t**(5/2)/32 + sqrt(pi)*heat_t**(3/2)/4 + sqrt(pi)*sqrt(heat_t)",
+      "wolfram_full_series_residual": "Sqrt[ht]*Sqrt[Pi] + (ht^(3/2)*Sqrt[Pi])/4 + (ht^(5/2)*Sqrt[Pi])/32"
+    },
+    {
+      "id": "dim-parent-elastic-kinetic",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-elastic-kinetic",
+      "category": "dimensional",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "rho",
+      "original_dimensions": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -2,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-elastic-strain",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-elastic-strain",
+      "category": "dimensional",
+      "sympy": "9",
+      "wolfram": "9",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "elastic",
+      "original_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        2,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-Cosserat-time",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-Cosserat-time",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "Irot",
+      "original_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-Cosserat-space",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-Cosserat-space",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "Krot",
+      "original_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-scalar-time",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-scalar-time",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "rhopsi",
+      "original_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-scalar-space",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-scalar-space",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "rhopsi",
+      "original_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-scalar-mass",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-scalar-mass",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "rhopsi",
+      "original_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-W-time",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-W-time",
+      "category": "dimensional",
+      "sympy": "40",
+      "wolfram": "40",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "muEM",
+      "original_dimensions": [
+        1,
+        1,
+        0,
+        -2
+      ],
+      "mutated_dimensions": [
+        -1,
+        -3,
+        2,
+        2
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-W-space",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-W-space",
+      "category": "dimensional",
+      "sympy": "40",
+      "wolfram": "40",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "epsEM",
+      "original_dimensions": [
+        -1,
+        -3,
+        2,
+        2
+      ],
+      "mutated_dimensions": [
+        1,
+        1,
+        0,
+        -2
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-C1-electric",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-C1-electric",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "rhoE",
+      "original_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-C1-magnetic",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-C1-magnetic",
+      "category": "dimensional",
+      "sympy": "8",
+      "wolfram": "8",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "KB",
+      "original_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-C1-curvature",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-C1-curvature",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "KR",
+      "original_dimensions": [
+        1,
+        3,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-C2-kinetic",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-C2-kinetic",
+      "category": "dimensional",
+      "sympy": "5",
+      "wolfram": "5",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "Me",
+      "original_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        0,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-C2-gradient",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-C2-gradient",
+      "category": "dimensional",
+      "sympy": "5",
+      "wolfram": "5",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "Me",
+      "original_dimensions": [
+        1,
+        -1,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        0,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-fluid-symplectic",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-fluid-symplectic",
+      "category": "dimensional",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "rho",
+      "original_dimensions": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -2,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-fluid-source",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-fluid-source",
+      "category": "dimensional",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "sigma",
+      "original_dimensions": [
+        1,
+        -3,
+        -1,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -3,
+        0,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-quantum-pressure",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-quantum-pressure",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "kappaQ",
+      "original_dimensions": [
+        0,
+        4,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        0,
+        2,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-Hamilton-Pi",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-Hamilton-Pi",
+      "category": "dimensional",
+      "sympy": "60",
+      "wolfram": "60",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "Pi",
+      "original_dimensions": [
+        1,
+        0,
+        -1,
+        -1
+      ],
+      "mutated_dimensions": [
+        0,
+        -3,
+        0,
+        1
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-Hamilton-advection",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-Hamilton-advection",
+      "category": "dimensional",
+      "sympy": "1",
+      "wolfram": "1",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "v",
+      "original_dimensions": [
+        0,
+        1,
+        -1,
+        0
+      ],
+      "mutated_dimensions": [
+        0,
+        1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-EH",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-EH",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "A",
+      "original_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        3,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-Weyl",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-Weyl",
+      "category": "dimensional",
+      "sympy": "4",
+      "wolfram": "4",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "B",
+      "original_dimensions": [
+        1,
+        3,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        1,
+        -2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dim-parent-q-susceptibility",
+      "category": "dimensional",
+      "sympy": "0",
+      "wolfram": "0",
+      "ok": true,
+      "negative_control": false
+    },
+    {
+      "id": "dim-parent-negative-q-susceptibility",
+      "category": "dimensional",
+      "sympy": "120",
+      "wolfram": "120",
+      "ok": true,
+      "negative_control": true,
+      "corrupted_input": "chi",
+      "original_dimensions": [
+        -1,
+        5,
+        -2,
+        0
+      ],
+      "mutated_dimensions": [
+        1,
+        -5,
+        2,
+        0
+      ],
+      "target_dimensions": [
+        1,
+        -1,
+        -2,
+        0
+      ]
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-02",
+  "baseline": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+  "scope": "Primary-source checks. Full-text access is separated from abstract/metadata access. Bibliographic identifiers are labels, not model measurements. Observational arithmetic is sourced separately through NUMBER_PROVENANCE.json.",
+  "records": [
+    {
+      "id": "will",
+      "urls": [
+        "https://arxiv.org/abs/1403.7377"
+      ],
+      "locator": "Living Reviews 17, 4 (2014); PPN conventions",
+      "checked": "Standard weak-field PPN definitions; inherited Paper 3 observational selections retain their original locators.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "freirewex",
+      "urls": [
+        "https://arxiv.org/html/2407.16540v1#S5.SS4.SSS2"
+      ],
+      "locator": "Section 5.4.2, Eq. (62), footnote 32",
+      "checked": "Nordtvedt alpha2 is half the standard PPN alpha2; weak-field solar and strong-field hatted pulsar parameters are distinct.",
+      "access": "Relevant full text inspected. Solar 2.4e-7 inherits Paper 3 original Nordtvedt 1.2e-7 source plus this normalization conversion."
+    },
+    {
+      "id": "gw",
+      "urls": [
+        "https://arxiv.org/pdf/1710.05834"
+      ],
+      "locator": "Abstract; Section 4.3, Eq. (4), PDF p.7",
+      "checked": "Speed interval [-3e-15,7e-16] and differential Shapiro interval [-2.6e-7,1.2e-6], with emission-time and potential assumptions.",
+      "access": "Relevant primary full text inspected; no new likelihood or simultaneous fit constructed."
+    },
+    {
+      "id": "cassini",
+      "urls": [
+        "https://doi.org/10.1038/nature01997"
+      ],
+      "locator": "Publisher abstract; Nature 425, 374-376 (2003)",
+      "checked": "Original central value (2.1 +/- 2.3)e-5. The requested absolute 2.3e-5 comparison is the adopted uncertainty benchmark.",
+      "access": "Primary publisher abstract inspected. It does not establish a zero-centered new confidence interval."
+    },
+    {
+      "id": "eotwash",
+      "urls": [
+        "https://arxiv.org/abs/2002.11761"
+      ],
+      "locator": "Author abstract; PRL 124, 101101 (2020)",
+      "checked": "Gravitational-strength Yukawa range 38.6 micrometres; distinguish the 52 micrometre minimum separation.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "microscope",
+      "urls": [
+        "https://arxiv.org/abs/2209.15487"
+      ],
+      "locator": "Author abstract; PRL 129, 121102 (2022)",
+      "checked": "Equivalence-principle experiment; T3a is the inherited Paper 3 model-dependent missing-binding translation, not a reported experimental number.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "collins",
+      "urls": [
+        "https://arxiv.org/abs/gr-qc/0403053"
+      ],
+      "locator": "Author abstract; PRL 93, 191301 (2004)",
+      "checked": "Radiative transmission of microscopic Lorentz violation; the Paper 4 PV numbers are its own fixed-parent saved results.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "lalak",
+      "urls": [
+        "https://arxiv.org/abs/hep-th/0110141"
+      ],
+      "locator": "Author abstract; JHEP 11, 027 (2001)",
+      "checked": "Boundary terms distinguish interval and orbifold formulations. The specific sine endpoint test is computed locally.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "dgp",
+      "urls": [
+        "https://arxiv.org/abs/hep-th/0005016"
+      ],
+      "locator": "Author abstract; PLB 485, 208-214 (2000)",
+      "checked": "Brane gravity in flat five-dimensional bulk and crossover; fixed source response is independently checked locally.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "dgpghost",
+      "urls": [
+        "https://arxiv.org/abs/hep-th/0512097"
+      ],
+      "locator": "Author abstract; PRD 73, 044016 (2006)",
+      "checked": "Self-accelerating DGP instability; the beta principal kinetic expression is imported benchmark structure, not a fresh global diagonalization.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "garrigatanaka",
+      "urls": [
+        "https://arxiv.org/abs/hep-th/9911055"
+      ],
+      "locator": "Author abstract; PRL 84, 2778-2781 (2000)",
+      "checked": "Single-brane Einstein response, KK correction and two-brane Brans-Dicke response. Exact coefficients in this manuscript come from pinned parent calculations and fresh quadratures.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "dvalishifman",
+      "urls": [
+        "https://arxiv.org/abs/hep-th/9612128v2"
+      ],
+      "locator": "Author abstract; PLB 396, 64-69 (1997); erratum B407,452",
+      "checked": "Gauge localization on a wall with a confining non-Abelian bulk; applicability to this warped common medium remains a frontier.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "hochbergvisser",
+      "urls": [
+        "https://arxiv.org/abs/gr-qc/9704082"
+      ],
+      "locator": "Author abstract; PRD 56, 4745-4755 (1997)",
+      "checked": "Static throat flare-out and null-energy violations; this does not equate every trapped-wave defect with a geometric wormhole.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "vassilevich",
+      "urls": [
+        "https://arxiv.org/pdf/hep-th/0306138"
+      ],
+      "locator": "Eqs. (4.26)-(4.28), PDF p.40; free-field discussion and Table 1, PDF pp.41-42",
+      "checked": "a0,a2,a4 convention, scalar endomorphism sign, bundle curvature and ghost counting. Our a2 corresponds to derivative-order a4.",
+      "access": "Relevant primary full text inspected. P=-(nabla squared + E) there means E=-xi R in our convention; fermion determinant weighting is kept explicit."
+    },
+    {
+      "id": "weinbergwitten",
+      "urls": [
+        "https://doi.org/10.1016/0370-2693(80)90212-9",
+        "https://hep.physics.uoc.gr/Erasmus-IP-2013/files/lectures/chiral-symmetry/Weinberg-Witten.pdf"
+      ],
+      "locator": "Original article pp.60-61, Theorem 2 and footnote 4",
+      "checked": "Conserved Lorentz-covariant energy-momentum tensor premise and gravitational pseudotensor exception; induced gravity with a basic gravitational field is explicitly distinguished.",
+      "access": "Publisher access failed; original primary article at university mirror inspected. No emergent-covariance theorem follows."
+    },
+    {
+      "id": "qtheory",
+      "urls": [
+        "https://arxiv.org/abs/0711.3170"
+      ],
+      "locator": "Author abstract; PRD 77, 085015 (2008)",
+      "checked": "Vacuum variable and equilibrium interpretation. Fixed-mu failure of relaxation belongs to the specified nondynamical four-form parent, not all later q theories.",
+      "access": "Primary author abstract and publication metadata inspected; no full-text rederivation claimed."
+    },
+    {
+      "id": "paper1",
+      "urls": [
+        "evidence/research/papers/gliding_mouth_0pn/manuscript.tex"
+      ],
+      "locator": "Companion manuscript, snapshotted at baseline",
+      "checked": "Prior sector scope and inherited conventions.",
+      "access": "Local pinned full manuscript available; unpublished companion work, not external peer review."
+    },
+    {
+      "id": "paper2",
+      "urls": [
+        "evidence/research/papers/two_sided_charge_light/manuscript.tex"
+      ],
+      "locator": "Companion manuscript, snapshotted at baseline",
+      "checked": "Prior sector scope and inherited conventions.",
+      "access": "Local pinned full manuscript available; unpublished companion work, not external peer review."
+    },
+    {
+      "id": "paper3",
+      "urls": [
+        "evidence/research/papers/relativistic_1pn_obstructions/manuscript.tex"
+      ],
+      "locator": "Companion manuscript, snapshotted at baseline",
+      "checked": "Prior sector scope and inherited conventions.",
+      "access": "Local pinned full manuscript available; unpublished companion work, not external peer review."
+    },
+    {
+      "id": "nordtvedt",
+      "urls": [
+        "https://adsabs.harvard.edu/pdf/1987ApJ...320..871N"
+      ],
+      "locator": "ApJ 320, 871-874 (1987), Eq. (14) p.872 and Appendix p.874",
+      "checked": "Original 1.2e-7 in Nordtvedt normalization; standard PPN comparison is 2.4e-7 using the Freire-Wex footnote-32 conversion, with initial alignment and spin-history assumptions.",
+      "access": "Relevant primary full text inspected via ADS; no new confidence interval."
+    },
+    {
+      "id": "moorenelson",
+      "urls": [
+        "https://arxiv.org/abs/hep-ph/0106220",
+        "https://iopscience.iop.org/article/10.1088/1126-6708/2001/09/023/pdf"
+      ],
+      "locator": "Primary abstract; JHEP 09 (2001) 023",
+      "checked": "Galactic cosmic-ray assumption gives (c-c_g)/c < 2e-15, a one-sided subluminal-gravity bound. The 1e-15 value used here is a chosen propagation benchmark.",
+      "access": "Primary abstract and publication metadata inspected; no cosmic-ray likelihood recomputation."
+    }
+  ],
+  "inherited_verification": "evidence/research/papers/relativistic_1pn_obstructions/LITERATURE_VERIFICATION.json"
+}

@@ -1,0 +1,172 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "spectral_heat_kernels": {
+    "2": {
+      "eigenvalue": "l*(l + 1)",
+      "degeneracy": "2*l + 1",
+      "integral": "1/t",
+      "normalized_HK": "t**2/15 + t/3 + 1"
+    },
+    "4": {
+      "eigenvalue": "l*(l + 3)",
+      "degeneracy": "l**3/3 + 3*l**2/2 + 13*l/6 + 1",
+      "integral": "(2*t + 1)/(6*t**2)",
+      "normalized_HK": "29*t**2/15 + 2*t + 1"
+    }
+  },
+  "curved_background_inverse_problem": {
+    "backgrounds": [
+      {
+        "name": "S4",
+        "R": "12",
+        "Ricci_squared": "36",
+        "Riemann_squared": "24",
+        "scalar_a1": "2",
+        "scalar_a2": "29/15",
+        "Dirac_signed_a1": "4",
+        "Maxwell_with_ghost_a1": "-8",
+        "Dirac_Omega_squared_trace": "-12",
+        "vector_Omega_squared_trace": "-24",
+        "Dirac_signed_a2": "-11/15",
+        "Maxwell_ghost_a2": "-62/15"
+      },
+      {
+        "name": "S2_R2",
+        "R": "2",
+        "Ricci_squared": "2",
+        "Riemann_squared": "4",
+        "scalar_a1": "1/3",
+        "scalar_a2": "1/15",
+        "Dirac_signed_a1": "2/3",
+        "Maxwell_with_ghost_a1": "-4/3",
+        "Dirac_Omega_squared_trace": "-2",
+        "vector_Omega_squared_trace": "-4",
+        "Dirac_signed_a2": "1/15",
+        "Maxwell_ghost_a2": "2/15"
+      },
+      {
+        "name": "S2_S2",
+        "R": "4",
+        "Ricci_squared": "4",
+        "Riemann_squared": "8",
+        "scalar_a1": "2/3",
+        "scalar_a2": "11/45",
+        "Dirac_signed_a1": "4/3",
+        "Maxwell_with_ghost_a1": "-8/3",
+        "Dirac_Omega_squared_trace": "-4",
+        "vector_Omega_squared_trace": "-8",
+        "Dirac_signed_a2": "1/45",
+        "Maxwell_ghost_a2": "-38/45"
+      }
+    ],
+    "invariant_matrix": [
+      [
+        "144",
+        "36",
+        "24"
+      ],
+      [
+        "4",
+        "2",
+        "4"
+      ],
+      [
+        "16",
+        "4",
+        "8"
+      ]
+    ],
+    "determinant": "768",
+    "scalar_solved_weights": [
+      [
+        "1/72"
+      ],
+      [
+        "-1/180"
+      ],
+      [
+        "1/180"
+      ]
+    ],
+    "Dirac_signed_weights": [
+      [
+        "-1/72"
+      ],
+      [
+        "1/45"
+      ],
+      [
+        "7/360"
+      ]
+    ],
+    "Maxwell_ghost_weights": [
+      [
+        "-5/36"
+      ],
+      [
+        "22/45"
+      ],
+      [
+        "-13/180"
+      ]
+    ],
+    "constant_connection_HK": "1 - z**2/6",
+    "Omega2_weight_from_magnetic_kernel": "1/12",
+    "scalar_a2": "R**2*xi**2/2 - R**2*xi/6 + R**2/72 - Ricci2/180 + Riemann2/180",
+    "scalar_BoxR_coefficient": "1/30 - xi/6",
+    "conformal_heat_insertion": "Xmom**2*xi - Xmom**2/5 - 6*Xmom*xi + Xmom",
+    "scalar_C_E_R_basis": "C2/120 - Euler4/360 + R**2*xi**2/2 - R**2*xi/6 + R**2/72",
+    "Dirac_C_E_R_basis": "C2/20 - 11*Euler4/360",
+    "Maxwell_C_E_R_basis": "C2/10 - 31*Euler4/180"
+  },
+  "multiplet": {
+    "signed_a0": "N0 + 2*N1 - 4*Nhalf",
+    "a1_R_coefficient": "-N0*xi + N0/6 - 2*N1/3 + Nhalf/3",
+    "a2_local": "C2*N0/120 + C2*N1/10 + C2*Nhalf/20 - Euler4*N0/360 - 31*Euler4*N1/180 - 11*Euler4*Nhalf/360 + N0*R**2*xi**2/2 - N0*R**2*xi/6 + N0*R**2/72",
+    "a2_C2_coefficient": "N0/120 + N1/10 + Nhalf/20",
+    "a2_R2_coefficient": "N0*xi**2/2 - N0*xi/6 + N0/72",
+    "R2_zero_xi_roots": [
+      "1/6"
+    ],
+    "C2_weights": [
+      "1/120",
+      "1/20",
+      "1/10"
+    ],
+    "G_inverse_leading": "Lambda**2*hbar*(-6*N0*xi + N0 - 4*N1 + 2*Nhalf)/(12*pi*c**3)",
+    "Lorentz_EH_A": "Lambda**2*c*hbar*(-N0*xi + N0/6 - 2*N1/3 + Nhalf/3)/(32*pi**2)",
+    "Lorentz_cR_local": "c*hbar*(N0*xi**2/2 - N0*xi/6 + N0/72)*log(Lambda**2/mu**2)/(32*pi**2)",
+    "Lorentz_cW_local": "c*hbar*(N0/120 + N1/10 + Nhalf/20)*log(Lambda**2/mu**2)/(32*pi**2)",
+    "Euclidean_determinant_convention": "Gamma_E=+hbar/2 Tr log P for a real scalar, log P=-integral ds exp(-sP)/s; additive vacuum constant not reset.",
+    "vacuum_density_in_this_propertime_convention": "-Lambda**4*c*hbar*(N0 + 2*N1 - 4*Nhalf)/(64*pi**2)",
+    "proper_time_mass_integrals": {
+      "I0": "Lambda**4*exp(-mu**2/Lambda**2)/2 - Lambda**2*mu**2*exp(-mu**2/Lambda**2)/2 + mu**4*expint(1, mu**2/Lambda**2)/2",
+      "I1": "Lambda**2*exp(-mu**2/Lambda**2) - mu**2*expint(1, mu**2/Lambda**2)",
+      "I2": "expint(1, mu**2/Lambda**2)"
+    },
+    "massless_gauge_IR": "I2(0) diverges. The displayed local logarithm is a matching-scale expression; the full massless determinant contains nonlocal curvature logarithms, not a unique finite local cW without an IR scale."
+  },
+  "numerical_spectral_checks": [
+    {
+      "t": 0.01,
+      "S2_exact_sum": 1.0033400127302747,
+      "S2_a0_a1_a2": 1.0033400000000001,
+      "S4_exact_sum": 1.0201945126769776,
+      "S4_a0_a1_a2": 1.0201933333333333
+    },
+    {
+      "t": 0.005,
+      "S2_exact_sum": 1.0016683349226225,
+      "S2_a0_a1_a2": 1.0016683333333334,
+      "S4_exact_sum": 1.0100484804546876,
+      "S4_a0_a1_a2": 1.0100483333333334
+    },
+    {
+      "t": 0.001,
+      "S2_exact_sum": 1.0003334000127018,
+      "S2_a0_a1_a2": 1.0003334,
+      "S4_exact_sum": 1.0020019345084095,
+      "S4_a0_a1_a2": 1.0020019333333334
+    }
+  ]
+}

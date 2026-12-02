@@ -1,0 +1,584 @@
+{
+  "alpha1-benchmark": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/alpha1-benchmark",
+    "format": ".0e",
+    "scale": "1"
+  },
+  "alpha2-solar": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/alpha2-solar",
+    "format": ".1e",
+    "scale": "1"
+  },
+  "GW-lower": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/GW-lower",
+    "format": ".0e",
+    "scale": "1"
+  },
+  "GW-upper": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/GW-upper",
+    "format": ".0e",
+    "scale": "1"
+  },
+  "Shapiro-lower": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/Shapiro-lower",
+    "format": ".1e",
+    "scale": "1"
+  },
+  "Shapiro-upper": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/Shapiro-upper",
+    "format": ".1e",
+    "scale": "1"
+  },
+  "Cherenkov-chosen": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/Cherenkov-chosen",
+    "format": ".0e",
+    "scale": "1"
+  },
+  "Cherenkov-published": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+    "pointer": "/values/Cherenkov-published",
+    "format": ".0e",
+    "scale": "1"
+  },
+  "T3a": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/NUMBER_PROVENANCE.json",
+    "pointer": "/numbers/T3a-bound/full_literal",
+    "format": ".2e",
+    "scale": "1"
+  },
+  "T3b": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/NUMBER_PROVENANCE.json",
+    "pointer": "/numbers/Cassini-bound/full_literal",
+    "format": ".2e",
+    "scale": "1"
+  },
+  "EotWash": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/NUMBER_PROVENANCE.json",
+    "pointer": "/numbers/EotWash-published_alpha1_lambda_m/full_literal",
+    "format": ".3g",
+    "scale": "1000000"
+  },
+  "Cassini": {
+    "source": "evidence/research/papers/relativistic_1pn_obstructions/NUMBER_PROVENANCE.json",
+    "pointer": "/numbers/obs-Cassini_sigma/full_literal",
+    "format": ".1e",
+    "scale": "1"
+  },
+  "case-2b-alpha_Phi": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/0/alpha_Phi",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-2b-alpha_A": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/0/alpha_A",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-2b-mu": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/0/mu",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-5-alpha_Phi": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/5/alpha_Phi",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-5-alpha_A": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/5/alpha_A",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-5-mu": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/5/mu",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-control-alpha_Phi": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/alpha_Phi",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-control-alpha_A": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/alpha_A",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "case-control-mu": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/mu",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "control-Q-10-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/cutoffs/0/Q",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "control-Q-10-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/cutoffs/1/Q",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "control-Q-11-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/11/cutoffs/0/Q",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "control-Q-11-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/11/cutoffs/1/Q",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "D1-i-a": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/1/a",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-i-c": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/1/speed_ratio",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-i-kappa": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/1/kappa_reference_units",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-ii-a": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/9/a",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-ii-c": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/9/speed_ratio",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-ii-kappa": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/9/kappa_reference_units",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-iii-a": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/17/a",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-iii-c": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/17/speed_ratio",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "D1-iii-kappa": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+    "pointer": "/numerics/17/kappa_reference_units",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "pv-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/0/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-0-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/0/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-0-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/0/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/1/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-1-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/1/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-1-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/1/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-2": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/2/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-2-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/2/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-2-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/2/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-3": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/3/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-3-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/3/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-3-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/3/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-4": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/4/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-4-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/4/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-4-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/4/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-5": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/5/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-5-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/5/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-5-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/5/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-6": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/6/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-6-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/6/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-6-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/6/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-7": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/7/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-7-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/7/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-7-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/7/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-8": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/8/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-8-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/8/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-8-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/8/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-9": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/9/cutoffs/1/refined/shift",
+    "format": ".6f",
+    "scale": "1"
+  },
+  "pv-mass-9-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/9/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-9-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/9/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-10": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/cutoffs/1/refined/shift",
+    "format": ".4g",
+    "scale": "1"
+  },
+  "pv-mass-10-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-10-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/10/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-11": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/11/cutoffs/1/refined/shift",
+    "format": ".4g",
+    "scale": "1"
+  },
+  "pv-mass-11-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/11/PV_masses/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "pv-mass-11-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+    "pointer": "/rows/11/PV_masses/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "tt-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+    "pointer": "/numerical/6/refined/coordinate/TT_speed_squared_ratio",
+    "format": ".4f",
+    "scale": "1"
+  },
+  "tt-4": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+    "pointer": "/numerical/7/refined/coordinate/TT_speed_squared_ratio",
+    "format": ".4f",
+    "scale": "1"
+  },
+  "tt-16": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+    "pointer": "/numerical/8/refined/coordinate/TT_speed_squared_ratio",
+    "format": ".4f",
+    "scale": "1"
+  },
+  "bounce-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/0/ratio",
+    "format": ".9f",
+    "scale": "1"
+  },
+  "gradient-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/0/gradient",
+    "format": ".1g",
+    "scale": "1"
+  },
+  "kk-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/0/delta_Phi",
+    "format": ".8g",
+    "scale": "1"
+  },
+  "kr-0": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/0/kr",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "bounce-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/1/ratio",
+    "format": ".9f",
+    "scale": "1"
+  },
+  "gradient-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/1/gradient",
+    "format": ".1g",
+    "scale": "1"
+  },
+  "kk-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/1/delta_Phi",
+    "format": ".8g",
+    "scale": "1"
+  },
+  "kr-1": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/1/kr",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "bounce-2": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/2/ratio",
+    "format": ".9f",
+    "scale": "1"
+  },
+  "gradient-2": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/2/gradient",
+    "format": ".1g",
+    "scale": "1"
+  },
+  "kk-2": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/2/delta_Phi",
+    "format": ".8g",
+    "scale": "1"
+  },
+  "kr-2": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/2/kr",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "bounce-3": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/3/ratio",
+    "format": ".9f",
+    "scale": "1"
+  },
+  "gradient-3": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+    "pointer": "/bouncing_ray_checks/3/gradient",
+    "format": ".1g",
+    "scale": "1"
+  },
+  "kk-3": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/3/delta_Phi",
+    "format": ".8g",
+    "scale": "1"
+  },
+  "kr-3": {
+    "source": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+    "pointer": "/RS_response/quadratures/3/kr",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "drain-bound": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/drain-bound",
+    "format": ".1e",
+    "scale": "1"
+  },
+  "HL-bound": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/HL-bound",
+    "format": ".2g",
+    "scale": "1"
+  },
+  "nclasses": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/nclasses",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "inherited-rows": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/inherited-rows",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "HL-bound-rounded": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/HL-bound",
+    "format": ".1g",
+    "scale": "1"
+  },
+  "D-core-0": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/exterior_coefficients/0",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "D-core-1": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/exterior_coefficients/1",
+    "format": ".0f",
+    "scale": "1"
+  },
+  "D-core-2": {
+    "source": "calculations/derived_numbers.json",
+    "pointer": "/exterior_coefficients/2",
+    "format": ".0f",
+    "scale": "1"
+  }
+}

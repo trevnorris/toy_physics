@@ -1,0 +1,57 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "scalar_vertices": [
+    {
+      "polarization": "Matrix([[1], [0], [0], [0]])",
+      "cubic": "nu + 2*w",
+      "quartic": "2"
+    },
+    {
+      "polarization": "Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])",
+      "cubic": "-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)",
+      "quartic": "-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)"
+    },
+    {
+      "polarization": "Matrix([[0], [0], [1], [0]])",
+      "cubic": "0",
+      "quartic": "2*(2*alpha_Phi*k**2 + 1)"
+    }
+  ],
+  "photon_vertex": "-2*q*sqrt(-(z - 1)*(z + 1))*(-alpha_Phi*k**2 - 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2*z**2*sin(phi_q)**2 + 2*alpha_Phi*q**2*z**2*cos(phi_q)**2 - 2*alpha_Phi*q**2*z**2 - 2*alpha_Phi*q**2*sin(phi_q)**2 - 2*alpha_Phi*q**2*cos(phi_q)**2 - 1)*cos(phi_q)",
+  "photon_seagull": "-2*(2*alpha_Phi*q**2*z**2*sin(phi_q)**2 + 6*alpha_Phi*q**2*z**2*cos(phi_q)**2 - 2*alpha_Phi*q**2*z**2 - 2*alpha_Phi*q**2*sin(phi_q)**2 - 6*alpha_Phi*q**2*cos(phi_q)**2 - 1)",
+  "azimuth": {
+    "loop": "Matrix([[nu], [q*sqrt(1 - z**2)*cos(phi_q)], [q*sqrt(1 - z**2)*sin(phi_q)], [q*z]])",
+    "averaged_cubic_square": "-2*q**2*(z - 1)*(z + 1)*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)**2",
+    "averaged_quartic": "-2*(2*alpha_Phi*q**2*z**2 - 4*alpha_Phi*q**2 - 1)",
+    "two_polarization_cubic_square_residual": "0",
+    "two_polarization_quartic_residual": "0"
+  },
+  "kernels": {
+    "Phi": {
+      "mass": "2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))",
+      "omega2": "-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)",
+      "k2": "2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)"
+    },
+    "A": {
+      "mass": "4*(2*alpha_Phi**2*q**6 + 10*alpha_Phi*m**2*q**2 + 10*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 3*m**2 + 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)",
+      "omega2": "8*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)",
+      "k2": "8*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)"
+    }
+  },
+  "large_frequency_limits": {
+    "Phi": {
+      "mass": "0",
+      "omega2": "0",
+      "k2": "0"
+    },
+    "A": {
+      "mass": "0",
+      "omega2": "0",
+      "k2": "0"
+    }
+  },
+  "photon_zero_momentum_surface_normalized": "2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))",
+  "measure": "Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.",
+  "routing": "Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.",
+  "source_sha256": "531819cd6f94e41a15a8f8e84599c458c497c38917fd223e91b6f69500642473"
+}

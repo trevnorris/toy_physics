@@ -1,0 +1,350 @@
+{
+  "baseline": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+  "scope": "Release outputs and author inputs, excluding this self-referential index and release directory. Immutable evidence hashes are in SOURCE_MANIFEST.json.",
+  "files": [
+    {
+      "path": "AUTHOR_REPORT.md",
+      "sha256": "b6772b4de6dc3bb394ee332c9b4d9c754b7f0ca3f5c96c69c35e306b4b649e7f"
+    },
+    {
+      "path": "CLAIM_EVIDENCE.json",
+      "sha256": "388aa034d7ce59f32100a3f2af8e8554791a7c765323ad1ec9de113104b80d35"
+    },
+    {
+      "path": "CLAIM_EVIDENCE.md",
+      "sha256": "24b3dfb1ef7beb6931c45ec5e2a5db0f0c9d67afca495a6d19ebf35f176bebf0"
+    },
+    {
+      "path": "EQUATIONS.json",
+      "sha256": "653f5c754444eab90bceba080f1946bb06ca4d16230bc6a887ce62c03f2b83fd"
+    },
+    {
+      "path": "LITERATURE.md",
+      "sha256": "036fb32aa75986bbcc34dc44f04f65dc98640cfac4feab31f683abd048743172"
+    },
+    {
+      "path": "LITERATURE_VERIFICATION.json",
+      "sha256": "4337a712b7e4acac8dcf8ca417a88adfbed88925e2093302aa5f0a3b5535d51b"
+    },
+    {
+      "path": "NOTATION.json",
+      "sha256": "cb11e6754aea2d509f6b2c20965f00269f4906c59fe76eeab6563862526381f6"
+    },
+    {
+      "path": "NUMBER_PROVENANCE.json",
+      "sha256": "550a7103f16fc2769342a09bf94fba3f06e7ed2227668c800ac29ed07e959bff"
+    },
+    {
+      "path": "OBSERVATIONAL_INPUTS.json",
+      "sha256": "6218b61deec73949584f2cb53f41aaa0523b0ab9736de7949d9e8317648f06ab"
+    },
+    {
+      "path": "OUTLINE.md",
+      "sha256": "77d1edef19834876dcb2e3e7d410d1c4285b836c8cdf5cddb6055bf279dc7cf4"
+    },
+    {
+      "path": "PARAMETER_LEDGER.json",
+      "sha256": "e1b7c6ce3ffa523c64b69c064776bc356661079055baca86aa08d119293e264d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0c3a45973c957282e2e208e8aec6e7cc32c07428a1b93b859ad63896830013b5"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "sha256": "db76d75c1e7e21381f6f20968344ae1d940d608071a16346ea85562d7ce52124"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "7161726e0b5b0be485e1a067d5a432f948fd7af4b6dc4a3a50cb33c90f7373d4"
+    },
+    {
+      "path": "SOURCE_SELECTION.json",
+      "sha256": "7161726e0b5b0be485e1a067d5a432f948fd7af4b6dc4a3a50cb33c90f7373d4"
+    },
+    {
+      "path": "appendices.tex",
+      "sha256": "8ddf21cf473ebb4fa4cc76521539dca16475a6fc4734177744ca08fb7bcd3f16"
+    },
+    {
+      "path": "build/BUILD_RESULT.json",
+      "sha256": "1f0bd8c1dbee96496c3f202d78c4de81975cd9a64894240295257436f5e14225"
+    },
+    {
+      "path": "build/manuscript-extracted.txt",
+      "sha256": "d42aa987f4b9ffb78a49ac52ab9e4de03080d1a5fbb36708fb630249511311db"
+    },
+    {
+      "path": "build/manuscript.log",
+      "sha256": "aaa32cbe4cc287e797bd5e9f71f3d43fc61f86ea44d47b3cdbf43b57e789464d"
+    },
+    {
+      "path": "build/pdfinfo.txt",
+      "sha256": "904b9ec784e5ac6ff1d154413e0835647d67020fda7a239102e85e24f101540e"
+    },
+    {
+      "path": "build_claims.py",
+      "sha256": "cc7c22feb0710177c13670de482a863c60c28d117fe17ee5a38743a6ff63b801"
+    },
+    {
+      "path": "build_metadata.py",
+      "sha256": "b127ee83a90572fe28044bf83ba9accc79168b6e535cda3f7e0d29340b67e619"
+    },
+    {
+      "path": "build_paper.py",
+      "sha256": "e53dd62db08cef7625cdab114024516dbfc208e533b3cb320b2c2b7bffc8e981"
+    },
+    {
+      "path": "build_tables.py",
+      "sha256": "50d3f549ca9b56ef5720c385eaef5ce1c295fa4652553e4417bb13a779b7d944"
+    },
+    {
+      "path": "calculations/README.md",
+      "sha256": "8f197e2ca58cbff5f9ff663346653cd11ec4864dc57be489b4d8e68f2b35d205"
+    },
+    {
+      "path": "calculations/compare_engines.py",
+      "sha256": "b861d2f3113b7cbe6d2af8df68699edfe6ad95e12e1690c014daabfbc5fb71c7"
+    },
+    {
+      "path": "calculations/derived_numbers.json",
+      "sha256": "6be5807abcb2af6c7c753e1c15f608c8bb09812906b9a356304fcaa65140d264"
+    },
+    {
+      "path": "calculations/prepare_inputs.py",
+      "sha256": "d5ec0cd3bacce20dc5bf884cc555c367e9798574c547cb5a79be6be728839200"
+    },
+    {
+      "path": "calculations/pv_density.py",
+      "sha256": "6ca929e07bbed5ec16eddc622ae2c58e124869c16d41fb2585291c6666d33a5c"
+    },
+    {
+      "path": "calculations/pv_density.wl",
+      "sha256": "4da879f977f4476a1fd200e8a382b98064b66f47d955a2b2959bc38debd9f302"
+    },
+    {
+      "path": "calculations/results/VERIFICATION_RUNS.json",
+      "sha256": "acc792f3225594864e431702dc8ced6487437b1dc50c61f10f672ae80564fbf2"
+    },
+    {
+      "path": "calculations/results/verification_summary.json",
+      "sha256": "b3e5ef3cfb93ad8e1ff28bbf3ded145a002b14f1be5f4b714a3963fa20017f80"
+    },
+    {
+      "path": "calculations/results/verify_geometry_sympy.json",
+      "sha256": "77956106e834a00f40e5b0c0e3815c138eda49c8917cebc87075889b1b98535e"
+    },
+    {
+      "path": "calculations/results/verify_geometry_wolfram.json",
+      "sha256": "d0d8a23e6e90db76453456d7a17a58142695c159e2f225b3d0b4a089218d03cf"
+    },
+    {
+      "path": "calculations/results/verify_quadrature_sympy.json",
+      "sha256": "a31bae4b155a754e2a5c496533f8dd215e8b76bc23d74caa3d0daa6c2fe9c02d"
+    },
+    {
+      "path": "calculations/results/verify_quadrature_wolfram.json",
+      "sha256": "bbedc6cd459bf2f8c0bd3b284d93bcfda2200ea988f48a5e5a8087d70b84af1d"
+    },
+    {
+      "path": "calculations/results/verify_supplement_sympy.json",
+      "sha256": "d3fbea1e9161ebc4f59378674d33c41f2b3fbaf48494cbddc5c68698e3afc4bd"
+    },
+    {
+      "path": "calculations/results/verify_supplement_wolfram.json",
+      "sha256": "dbbbf8a5161ad2b6f55c0119037ad4d56d6155cecacd3005f93cfc0675994da8"
+    },
+    {
+      "path": "calculations/results/verify_sympy.json",
+      "sha256": "34068bc962721835cb30be30f29c6532202b3baaf2d5e615553ab2c75f97156c"
+    },
+    {
+      "path": "calculations/results/verify_wolfram.json",
+      "sha256": "465124d540ff9940dfb10a9de9782e87e104913dd6eb3400ef963b60089a9f5e"
+    },
+    {
+      "path": "calculations/run_verification.py",
+      "sha256": "4e48523f401d775d154c2218386130c56f60ba0e893bbe744c60bf2b76730ce9"
+    },
+    {
+      "path": "calculations/verification_inputs.json",
+      "sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543"
+    },
+    {
+      "path": "calculations/verify_geometry_sympy.py",
+      "sha256": "2c923acf54263fbe761102af2b746c62296d779141d4b471b7908ea6dfa4efa1"
+    },
+    {
+      "path": "calculations/verify_geometry_wolfram.wl",
+      "sha256": "2ea528055e40690dec15facdfe80f5f4b2858d95ccccce85faca1c61376212ca"
+    },
+    {
+      "path": "calculations/verify_quadrature_sympy.py",
+      "sha256": "fdbf59b7ecd75b051b4aca86b063340e88a876c18ccdeb4c1e77022717854210"
+    },
+    {
+      "path": "calculations/verify_quadrature_wolfram.wl",
+      "sha256": "c321c700c5899a703e074ee3d79016f3a837108d87296c32d7b3fa2092a8c03d"
+    },
+    {
+      "path": "calculations/verify_supplement_sympy.py",
+      "sha256": "531547ccf7f3fc00f4867ca587f9320b0b84be26db1f16e0974133528468c5b0"
+    },
+    {
+      "path": "calculations/verify_supplement_wolfram.wl",
+      "sha256": "416ad3f1e9cf41b29cb19d5f5df02f986fd61775afacaa3657bb8dfee070a312"
+    },
+    {
+      "path": "calculations/verify_sympy.py",
+      "sha256": "3652de8cf79671fd540c3ad394bc65bf44c8c6e5c53c4c2579da27701d81cf88"
+    },
+    {
+      "path": "calculations/verify_wolfram.wl",
+      "sha256": "ad45e191d877d53b2015444cfa959e634ec327dc03fbd3d8d92093bcc7bbaf55"
+    },
+    {
+      "path": "capture_verification.py",
+      "sha256": "ff8311166d42fbb3d0c086ad325dba9c62d35ddd45348da3d88bc756d7b02865"
+    },
+    {
+      "path": "common.py",
+      "sha256": "471add8bb64438e859c020d3a4aea71a126cb9d41244ec2e680b51f7afe2946b"
+    },
+    {
+      "path": "equation_catalog.py",
+      "sha256": "8730c9a404a267dc0588f545ac2576036fc90fde7494439eb6df4adecb7705fb"
+    },
+    {
+      "path": "figures/FIGURE_MANIFEST.json",
+      "sha256": "e0cc1a89ad2a0f75340ebe37be4e4c34f5b1436553097f6a5d607f9e15cd6353"
+    },
+    {
+      "path": "figures/braneworlds.pdf",
+      "sha256": "f94cf3eb6bd312321110df7c6d1f60645e5f489899894093f53ae7a298c6c650"
+    },
+    {
+      "path": "figures/induced_frontier.pdf",
+      "sha256": "78cc9e67c9d160b972064f62b1cae678211cfeddda5916030ff6254775554761"
+    },
+    {
+      "path": "figures/obstructions.pdf",
+      "sha256": "725bb55d0f5e4c561fe0a689c00f0172517ca8993a88e02a52dfe45a29756ccd"
+    },
+    {
+      "path": "figures/preferred_frame_loops.pdf",
+      "sha256": "02373fc2b13c081fadea7f8111ed25a5a0d6e1539cf493241b98c8bc665341c8"
+    },
+    {
+      "path": "figures/pv_scan.pdf",
+      "sha256": "8a31b218415bcd788186fc8c3179b22baf36599b25569f7e2ce659164bc5b825"
+    },
+    {
+      "path": "figures/trapped_waves.pdf",
+      "sha256": "39c4b96c464b72cb28f821b417b8ed9cdf0c51f58952dedbefef586b9777f3b3"
+    },
+    {
+      "path": "finalize_report.py",
+      "sha256": "1df12d12b768eb3010cf35b693d875c7722094f3dd667904621593e3e41d3447"
+    },
+    {
+      "path": "manuscript.pdf",
+      "sha256": "69c4fe8eb1855e1c7e35e68c1a09ff7260bf02b13a423a4b3ec0ca1363316011"
+    },
+    {
+      "path": "manuscript.tex",
+      "sha256": "07a8baeb27dba2d07697d1f721cd8259dcd3cd6b6759850362e1b9308c663a77"
+    },
+    {
+      "path": "number_selection.json",
+      "sha256": "0b8a500cde979629b8d3f059cdf3eed66af55c9fbc6a7c5099c0a1c164e64131"
+    },
+    {
+      "path": "numbers.tex",
+      "sha256": "031f6b52258bcecc4b776ef6a2df308f539ff1ed1b2c65db73cab8dbb9c2d32b"
+    },
+    {
+      "path": "pack_release.py",
+      "sha256": "97a66ed9dbd3b555f156540693da8e0e93694bfd43ff06288fde064fbe68b3f6"
+    },
+    {
+      "path": "prepare_numbers.py",
+      "sha256": "0b2c36772a2e83aba5af6034e044dae4661504c3e166941fec7861c3589cc359"
+    },
+    {
+      "path": "record_visual_review.py",
+      "sha256": "5930aec6d8ca2f55dee6ce3772d211f75c9960415b47a6c2e9860c1897e84088"
+    },
+    {
+      "path": "references.bib",
+      "sha256": "2b6867e191644ccac74dd00c910a6ff634a442937067b76b010e837a586ed78e"
+    },
+    {
+      "path": "render_figures.py",
+      "sha256": "5106e16353392378bf88dae5e98c2910da22ded00fcb7b040a75e7c64659cbc0"
+    },
+    {
+      "path": "render_review.py",
+      "sha256": "3f51304e668ed023ef50951d1cc2dc2d6734e22ced4959912bf4820db35a69f6"
+    },
+    {
+      "path": "reproduce.py",
+      "sha256": "af1c75d1db1b52d679973fc2f450f0d0c73138673d2abd6c7fb187b7a7770b64"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "982676fab4a58e99ee64bb3f288906ae154ad0ccff40e4149e73a551623219c3"
+    },
+    {
+      "path": "reviews/ROUND1_DISPOSITION.md",
+      "sha256": "416389579b586804c88a60912e29c718b8ca65ac0b4429af28b275a453aa2f96"
+    },
+    {
+      "path": "reviews/ROUND2_DISPOSITION.md",
+      "sha256": "a716b0529636f9283749f14bc8b629c47ec44daeebeaa4a3d2ff6b02d6202d78"
+    },
+    {
+      "path": "scripts/s11c_guarded_run.py",
+      "sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b"
+    },
+    {
+      "path": "snapshot_baseline.py",
+      "sha256": "1ebfb7fd678ed42180e784c9c4edef739d96c24f06493de982c2ced6f0a3a388"
+    },
+    {
+      "path": "standalone_check.py",
+      "sha256": "8331422a4c7c431f9ef3bead001e5ab61986455ed88e6534f0318d9dd5a6b720"
+    },
+    {
+      "path": "tables/coverage.tex",
+      "sha256": "7ca06d93b4f8a07b932d4f7a2486d618fba3e90450fdf25151e3017d3330fa1d"
+    },
+    {
+      "path": "tables/gates.tex",
+      "sha256": "e69380c192c7915a1575fbb85aa07d16efce83073235f3205160a7a8e4bc8523"
+    },
+    {
+      "path": "tables/ledger.tex",
+      "sha256": "1bd12c61336ea3a48da7922a66418f8449080bae62303d5d663180d167b5f1a5"
+    },
+    {
+      "path": "tables/notation.tex",
+      "sha256": "8e65de0a56af1d914a8bc2cdb21a81728c922457b870a46595507a2eeb6dacca"
+    },
+    {
+      "path": "validate_package.py",
+      "sha256": "2094b4f46de2911786b0ed0a4a6976da65da808b43a06ca6e1bc78cb6f7a13da"
+    },
+    {
+      "path": "validation/ENVIRONMENT.json",
+      "sha256": "adff5c7f60e8c3712f6daa6a7fea71b29a0620b60d43660eedbd1f2451dd139b"
+    },
+    {
+      "path": "validation/VALIDATION.json",
+      "sha256": "4a3ad15e347fbc84d36a2d1b62b8580ec020b5fb1fabfab1b1abee845ffb384b"
+    },
+    {
+      "path": "validation/VISUAL_REVIEW.json",
+      "sha256": "9f144eaddb6de468a380e8299c2cb9d7068050e08e5769d8cb79c9ea498467d2"
+    }
+  ]
+}

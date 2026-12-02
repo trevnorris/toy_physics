@@ -1,0 +1,167 @@
+{
+  "base_dimensions": [
+    "M",
+    "L",
+    "T",
+    "Q"
+  ],
+  "signature": "+---; +---- in bulk",
+  "curvature": "R = minus the standard (+---) convention, with positive spherical Euclidean curvature",
+  "symbols": [
+    [
+      "t",
+      "Global evolution coordinate",
+      "T"
+    ],
+    [
+      "tau",
+      "Operational clock reading; not an independent PDE time",
+      "T"
+    ],
+    [
+      "x0",
+      "ct",
+      "L"
+    ],
+    [
+      "Phi,Psi",
+      "Dimensionless metric potentials; g00=1+2Phi, gij=-(1-2Psi)deltaij",
+      "1"
+    ],
+    [
+      "U",
+      "Positive GM/(c squared r); Phi=Psi=-U in GR",
+      "1"
+    ],
+    [
+      "N_i",
+      "ADM shift, with dx^i+N^i dt",
+      "L/T"
+    ],
+    [
+      "Lambda",
+      "Inverse-length ultraviolet scale; E<<Lambda abbreviates E/(hbar c)<<Lambda",
+      "1/L"
+    ],
+    [
+      "Q",
+      "Dimensionless loop cutoff in Lambda or Lambda_Q units; not electric charge",
+      "1"
+    ],
+    [
+      "q",
+      "Four-form vacuum variable in the vacuum sector; see the separately listed loop momentum and cavity exponent",
+      "M/L^3"
+    ],
+    [
+      "p,q,s",
+      "Cavity power-law exponents",
+      "1"
+    ],
+    [
+      "A,B,C",
+      "Lorentzian coefficients of R,R squared,Weyl squared",
+      "ML/T^2; ML^3/T^2; ML^3/T^2"
+    ],
+    [
+      "A5",
+      "c^4/(16 pi G5)",
+      "M/T^2"
+    ],
+    [
+      "H5,k_w",
+      "Proper separation and warp scale",
+      "L;1/L"
+    ],
+    [
+      "H",
+      "Hubble rate with derivative in x0=ct; time-based rate is H_time=c H",
+      "1/L"
+    ],
+    [
+      "W_i",
+      "Dual-EM optical one-form",
+      "Q/L"
+    ],
+    [
+      "Pi_i",
+      "Canonical optical momentum",
+      "M/(QT)"
+    ],
+    [
+      "rho0",
+      "Reference fluid density",
+      "M/L^3"
+    ],
+    [
+      "D",
+      "Prescribed drain rate",
+      "M/T"
+    ],
+    [
+      "alpha_v",
+      "Inverse-radius flow amplitude: v_r squared = 2 alpha_v/r; A_v=2 alpha_v for m=1",
+      "L^3/T^2"
+    ],
+    [
+      "kappa_Q",
+      "Quantum-pressure stiffness",
+      "L^4/T^2"
+    ],
+    [
+      "alpha_HL,lambda_HL",
+      "ADM dimensionless couplings; distinct from PPN alpha1,alpha2",
+      "1"
+    ],
+    [
+      "b",
+      "(8 beta1+3 beta2)/Lambda_HL squared",
+      "L^2"
+    ],
+    [
+      "b_imp",
+      "Ray impact parameter",
+      "L"
+    ],
+    [
+      "alpha_QED",
+      "Electromagnetic fine-structure coupling",
+      "1"
+    ],
+    [
+      "alpha_Phi,alpha_s",
+      "UV spatial dispersion coefficients",
+      "1"
+    ],
+    [
+      "ell",
+      "log(Lambda squared/mu squared), a matching logarithm",
+      "1"
+    ],
+    [
+      "q_loop",
+      "Locally written q in loop formulas; q_loop distinguishes dimensionless radial loop momentum from the four-form vacuum variable and the cavity exponent",
+      "1"
+    ],
+    [
+      "E,e",
+      "Dimensionless phonon and probe energies in D loop integrals; unrelated to total rest energy",
+      "1"
+    ],
+    [
+      "E_rest",
+      "Total confined-mode and rim rest energy in the virial probe",
+      "ML^2/T^2"
+    ],
+    [
+      "a",
+      "Density exponent in D loops; warp profile a(y) in the braneworld section",
+      "1"
+    ],
+    [
+      "kappa",
+      "Dimensionless quantum-pressure parameter kappa_Q Lambda_Q squared/c_s0 squared in D loops",
+      "1"
+    ]
+  ]
+}

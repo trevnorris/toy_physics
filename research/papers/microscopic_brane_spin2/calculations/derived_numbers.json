@@ -1,0 +1,26 @@
+{
+  "drain-bound": "0.0000115",
+  "HL-bound": "4.8E-7",
+  "nclasses": 5,
+  "inherited-rows": 34,
+  "operands": {
+    "Cassini": "0.000023",
+    "alpha2": "2.4E-7"
+  },
+  "formulas": {
+    "drain-bound": "Cassini/2 from gamma_eff=1-2f; displayed rounded upper envelope",
+    "HL-bound": "2*alpha2 on equal-speed locus, leading order; 4.8e-7 rounded to about 5e-7"
+  },
+  "qualifications": "Neither bound is a joint observational fit; alpha2 expansion assumes nonsingular lambda and small delta.",
+  "exterior_coefficients": [
+    1,
+    12,
+    360
+  ],
+  "exterior_source": {
+    "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+    "pointer": "/static_flow/point_quantum_pressure_exterior",
+    "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22",
+    "selection": "constant term in the exterior bracket, followed by positive xi_Q coefficients"
+  }
+}

@@ -1,0 +1,1500 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "scalar_vertices": [
+    {
+      "polarization": "Matrix([[1], [0], [0], [0]])",
+      "cubic": "nu + 2*w",
+      "quartic": "2"
+    },
+    {
+      "polarization": "Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])",
+      "cubic": "-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)",
+      "quartic": "-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)"
+    },
+    {
+      "polarization": "Matrix([[0], [0], [1], [0]])",
+      "cubic": "0",
+      "quartic": "2*(2*alpha_Phi*k**2 + 1)"
+    }
+  ],
+  "photon_vertex": "2*q*sqrt(-(z - 1)*(z + 1))*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)",
+  "photon_seagull": "-2*(4*alpha_Phi*q**2*z**2 - 6*alpha_Phi*q**2 - 1)",
+  "kernels": {
+    "Phi": {
+      "mass": "2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))",
+      "omega2": "-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)",
+      "k2": "2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)"
+    },
+    "A": {
+      "mass": "-4*(2*alpha_Phi**2*q**6 - 14*alpha_Phi*m**2*q**2 - 14*alpha_Phi*nu**2*q**2 - alpha_Phi*q**4 - 3*m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)",
+      "omega2": "16*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)",
+      "k2": "16*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)"
+    }
+  },
+  "large_frequency_limits": {
+    "Phi": {
+      "mass": "0",
+      "omega2": "0",
+      "k2": "0"
+    },
+    "A": {
+      "mass": "0",
+      "omega2": "0",
+      "k2": "0"
+    }
+  },
+  "photon_zero_momentum_surface_normalized": "2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))",
+  "measure": "Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.",
+  "routing": "Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.",
+  "source_sha256": "2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf",
+  "numerical": [
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.5561456310571065,
+          "omega2": -2.3124383412727747,
+          "k2": -1.4887085671179863
+        },
+        "A": {
+          "mass": 0.3801345318535794,
+          "omega2": 0.3391896624919237,
+          "k2": 0.46006992330194885
+        },
+        "delta_cPhi2": 0.8237297741547884,
+        "delta_cA2": 0.12088026081002512,
+        "difference": 0.7028495133447633,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.5561494587674702,
+          "omega2": -2.3124383412727534,
+          "k2": -1.488836157463578
+        },
+        "A": {
+          "mass": 0.38013453185358,
+          "omega2": 0.3391896624919224,
+          "k2": 0.460069923301947
+        },
+        "delta_cPhi2": 0.8236021838091754,
+        "delta_cA2": 0.12088026081002462,
+        "difference": 0.7027219229991508,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00012759034561304894,
+        "delta_cA2": 4.996003610813204e-16,
+        "difference": 0.00012759034561249383
+      },
+      "photon_mass_surface_residual": -0.27358591860703335
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 6.069934287200201,
+          "omega2": -2.9982229502980036,
+          "k2": -2.1671986026526646
+        },
+        "A": {
+          "mass": 1.4068436840168348,
+          "omega2": 0.5582635492691533,
+          "k2": 0.6883210194792628
+        },
+        "delta_cPhi2": 0.831024347645339,
+        "delta_cA2": 0.1300574702101095,
+        "difference": 0.7009668774352295,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "refined": {
+        "Phi": {
+          "mass": 6.0699383338686115,
+          "omega2": -2.998222950297973,
+          "k2": -2.1673334916001927
+        },
+        "A": {
+          "mass": 1.4068436840168381,
+          "omega2": 0.5582635492691514,
+          "k2": 0.6883210194792603
+        },
+        "delta_cPhi2": 0.8308894586977802,
+        "delta_cA2": 0.13005747021010883,
+        "difference": 0.7008319884876714,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00013488894755875336,
+        "delta_cA2": 6.661338147750939e-16,
+        "difference": 0.00013488894755808722
+      },
+      "photon_mass_surface_residual": -1.2465888232097995
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 24.08377631728133,
+          "omega2": -3.6895038689889823,
+          "k2": -2.8565440291938877
+        },
+        "A": {
+          "mass": 5.434309201886222,
+          "omega2": 0.786221433964368,
+          "k2": 0.9187250661735922
+        },
+        "delta_cPhi2": 0.8329598397950946,
+        "delta_cA2": 0.13250363220922412,
+        "difference": 0.7004562075858705,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "refined": {
+        "Phi": {
+          "mass": 24.08378252652918,
+          "omega2": -3.689503868988915,
+          "k2": -2.8567510041244937
+        },
+        "A": {
+          "mass": 5.434309201886281,
+          "omega2": 0.7862214339629997,
+          "k2": 0.9187250661713028
+        },
+        "delta_cPhi2": 0.8327528648644211,
+        "delta_cA2": 0.13250363220830308,
+        "difference": 0.700249232656118,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00020697493067345363,
+        "delta_cA2": 9.210410212290299e-13,
+        "difference": 0.0002069749297524126
+      },
+      "photon_mass_surface_residual": -5.219049079477395
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 96.09763729093771,
+          "omega2": -4.38218284805907,
+          "k2": -3.548845574933117
+        },
+        "A": {
+          "mass": 21.461969598361332,
+          "omega2": 1.0164913653835332,
+          "k2": 1.1496165632000264
+        },
+        "delta_cPhi2": 0.8333372731259532,
+        "delta_cA2": 0.13312519781649312,
+        "difference": 0.7002120753094601,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "refined": {
+        "Phi": {
+          "mass": 96.09764022696159,
+          "omega2": -4.382182848065522,
+          "k2": -3.54894344153076
+        },
+        "A": {
+          "mass": 21.461969598106247,
+          "omega2": 1.016491374787102,
+          "k2": 1.1496166024382448
+        },
+        "delta_cPhi2": 0.8332394065347621,
+        "delta_cA2": 0.13312522765114276,
+        "difference": 0.7001141788836194,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 9.786659119104257e-05,
+        "delta_cA2": 2.983464963968174e-08,
+        "difference": 9.789642584068226e-05
+      },
+      "photon_mass_surface_residual": -21.191369981973654
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 384.111503399497,
+          "omega2": -5.075212867253008,
+          "k2": -4.241903510808418
+        },
+        "A": {
+          "mass": 85.48967921939058,
+          "omega2": 1.2473422027863788,
+          "k2": 1.3806183956497529
+        },
+        "delta_cPhi2": 0.8333093564445893,
+        "delta_cA2": 0.1332761928633741,
+        "difference": 0.7000331635812151,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "refined": {
+        "Phi": {
+          "mass": 384.11150273473453,
+          "omega2": -5.075212875445298,
+          "k2": -4.241880861720839
+        },
+        "A": {
+          "mass": 85.48967908746653,
+          "omega2": 1.2473452559025213,
+          "k2": 1.3806265201417718
+        },
+        "delta_cPhi2": 0.8333320137244593,
+        "delta_cA2": 0.13328126423925046,
+        "difference": 0.7000507494852088,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.265727987005306e-05,
+        "delta_cA2": 5.071375876353201e-06,
+        "difference": 1.758590399369986e-05
+      },
+      "photon_mass_surface_residual": -85.16365580816336
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.4429067380139915,
+          "omega2": -3.5058855919399434,
+          "k2": 0.00079103291126148
+        },
+        "A": {
+          "mass": 1.2254268400055301,
+          "omega2": 0.9419773977790967,
+          "k2": 1.0491194763651743
+        },
+        "delta_cPhi2": 3.506676624851205,
+        "delta_cA2": 0.1071420785860776,
+        "difference": 3.3995345462651274,
+        "photon_mass_surface": 1.4133305066751467
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.4429071260916522,
+          "omega2": -3.5058855919398786,
+          "k2": 0.0005853515479610216
+        },
+        "A": {
+          "mass": 1.225426840005532,
+          "omega2": 0.9419773977777264,
+          "k2": 1.049119476362618
+        },
+        "delta_cPhi2": 3.5064709434878396,
+        "delta_cA2": 0.10714207858489155,
+        "difference": 3.399328864902948,
+        "photon_mass_surface": 1.4133305066751467
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00020568136336551746,
+        "delta_cA2": 1.1860512572070547e-12,
+        "difference": 0.00020568136217935518
+      },
+      "photon_mass_surface_residual": -0.18790366666961478
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 5.871086792868023,
+          "omega2": -3.9059383530818135,
+          "k2": 4.849527015510711
+        },
+        "A": {
+          "mass": 10.373151526178244,
+          "omega2": 1.3054471692171647,
+          "k2": 1.6519815725799936
+        },
+        "delta_cPhi2": 8.755465368592525,
+        "delta_cA2": 0.3465344033628288,
+        "difference": 8.408930965229695,
+        "photon_mass_surface": 10.732455534488603
+      },
+      "refined": {
+        "Phi": {
+          "mass": 5.871086976368457,
+          "omega2": -3.905938353082303,
+          "k2": 4.849429760664281
+        },
+        "A": {
+          "mass": 10.373151526162712,
+          "omega2": 1.3054471785560224,
+          "k2": 1.6519816119652877
+        },
+        "delta_cPhi2": 8.755368113746584,
+        "delta_cA2": 0.34653443340926526,
+        "difference": 8.408833680337318,
+        "photon_mass_surface": 10.732455534488603
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 9.725484594014233e-05,
+        "delta_cA2": 3.004643644999305e-08,
+        "difference": 9.728489237659232e-05
+      },
+      "photon_mass_surface_residual": -0.35930400832589093
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 29.282939787490463,
+          "omega2": -4.139677810119132,
+          "k2": 16.601083018851327
+        },
+        "A": {
+          "mass": 84.87776613850362,
+          "omega2": 1.5796507036007221,
+          "k2": 2.8024917585851314
+        },
+        "delta_cPhi2": 20.74076082897046,
+        "delta_cA2": 1.2228410549844093,
+        "difference": 19.517919773986048,
+        "photon_mass_surface": 85.37214767845322
+      },
+      "refined": {
+        "Phi": {
+          "mass": 29.28293974594196,
+          "omega2": -4.139677815200199,
+          "k2": 16.601105527428697
+        },
+        "A": {
+          "mass": 84.87776613040761,
+          "omega2": 1.5796537514222477,
+          "k2": 2.802499943371097
+        },
+        "delta_cPhi2": 20.740783342628895,
+        "delta_cA2": 1.2228461919488491,
+        "difference": 19.517937150680044,
+        "photon_mass_surface": 85.37214767845322
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.2513658436196238e-05,
+        "delta_cA2": 5.136964439822478e-06,
+        "difference": 1.7376693996595804e-05
+      },
+      "photon_mass_surface_residual": -0.4943815480456095
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 188.47938354480942,
+          "omega2": -4.2625006584996665,
+          "k2": 41.445959415457025
+        },
+        "A": {
+          "mass": 682.1143816167395,
+          "omega2": 1.737668501221389,
+          "k2": 4.994060662062858
+        },
+        "delta_cPhi2": 45.708460073956694,
+        "delta_cA2": 3.256392160841469,
+        "difference": 42.45206791311522,
+        "photon_mass_surface": 682.6869740447271
+      },
+      "refined": {
+        "Phi": {
+          "mass": 188.47938354458847,
+          "omega2": -4.262467308580383,
+          "k2": 41.446007811229855
+        },
+        "A": {
+          "mass": 682.114382328019,
+          "omega2": 1.7377099492575137,
+          "k2": 4.994529078459769
+        },
+        "delta_cPhi2": 45.70847511981024,
+        "delta_cA2": 3.2568191292022557,
+        "difference": 42.45165599060798,
+        "photon_mass_surface": 682.6869740447271
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.504585354439314e-05,
+        "delta_cA2": 0.00042696836078670586,
+        "difference": 0.00041192250724009227
+      },
+      "photon_mass_surface_residual": -0.5725917167080752
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1403.0762746738228,
+          "omega2": -4.323725331361889,
+          "k2": 91.86586710100897
+        },
+        "A": {
+          "mass": 5460.730334548985,
+          "omega2": 1.821065077114358,
+          "k2": 9.299008714670325
+        },
+        "delta_cPhi2": 96.18959243237086,
+        "delta_cA2": 7.477943637555967,
+        "difference": 88.71164879481489,
+        "photon_mass_surface": 5461.343605696823
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1403.0762744505369,
+          "omega2": -4.324684642878378,
+          "k2": 91.86415598389848
+        },
+        "A": {
+          "mass": 5460.730320747789,
+          "omega2": 1.8199171513821895,
+          "k2": 9.29345082522017
+        },
+        "delta_cPhi2": 96.18884062677687,
+        "delta_cA2": 7.47353367383798,
+        "difference": 88.71530695293889,
+        "photon_mass_surface": 5461.343605696823
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.0007518055939925716,
+        "delta_cA2": 0.004409963717987075,
+        "difference": 0.0036581581239971683
+      },
+      "photon_mass_surface_residual": -0.6132849490340959
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.4907018005289319,
+          "omega2": -2.159411158054522,
+          "k2": 1.3520444394356554
+        },
+        "A": {
+          "mass": 1.2685483221717446,
+          "omega2": 0.4765707550437299,
+          "k2": 0.575924353125485
+        },
+        "delta_cPhi2": 3.511455597490177,
+        "delta_cA2": 0.09935359808175503,
+        "difference": 3.412101999408422,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.4907056281038826,
+          "omega2": -2.159411158054502,
+          "k2": 1.3519296085230077
+        },
+        "A": {
+          "mass": 1.2685483221717435,
+          "omega2": 0.47657075504372803,
+          "k2": 0.5759243531254825
+        },
+        "delta_cPhi2": 3.5113407665775096,
+        "delta_cA2": 0.09935359808175448,
+        "difference": 3.411987168495755,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00011483091266750733,
+        "delta_cA2": 5.551115123125783e-16,
+        "difference": 0.00011483091266706325
+      },
+      "photon_mass_surface_residual": -0.13173176185626634
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 5.926367230233668,
+          "omega2": -2.557843192765392,
+          "k2": 6.209683680213094
+        },
+        "A": {
+          "mass": 10.446868190966981,
+          "omega2": 0.8332003579964987,
+          "k2": 1.1812596527140626
+        },
+        "delta_cPhi2": 8.767526872978486,
+        "delta_cA2": 0.3480592947175639,
+        "difference": 8.419467578260923,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "refined": {
+        "Phi": {
+          "mass": 5.926371276759285,
+          "omega2": -2.5578431927653646,
+          "k2": 6.209562281053798
+        },
+        "A": {
+          "mass": 10.446868190966976,
+          "omega2": 0.8332003579964958,
+          "k2": 1.1812596527140578
+        },
+        "delta_cPhi2": 8.767405473819164,
+        "delta_cA2": 0.3480592947175619,
+        "difference": 8.419346179101602,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00012139915932252165,
+        "delta_cA2": 1.9984014443252818e-15,
+        "difference": 0.0001213991593207453
+      },
+      "photon_mass_surface_residual": -0.27554104764351095
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 29.34259951741806,
+          "omega2": -2.79149421066868,
+          "k2": 17.962859840498666
+        },
+        "A": {
+          "mass": 84.97623710468515,
+          "omega2": 1.1069033468377802,
+          "k2": 2.3337791637703464
+        },
+        "delta_cPhi2": 20.754354051167347,
+        "delta_cA2": 1.2268758169325662,
+        "difference": 19.52747823423478,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "refined": {
+        "Phi": {
+          "mass": 29.342605726581404,
+          "omega2": -2.7914942106686325,
+          "k2": 17.962673562380843
+        },
+        "A": {
+          "mass": 84.97623710468517,
+          "omega2": 1.1069033468364926,
+          "k2": 2.333779163765022
+        },
+        "delta_cPhi2": 20.754167773049474,
+        "delta_cA2": 1.2268758169285292,
+        "difference": 19.527291956120944,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00018627811787297333,
+        "delta_cA2": 4.036992962141994e-12,
+        "difference": 0.0001862781138370906
+      },
+      "photon_mass_surface_residual": -0.39002620773068486
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 188.54134823704996,
+          "omega2": -2.914280385983309,
+          "k2": 42.807907812494534
+        },
+        "A": {
+          "mass": 682.2275160344027,
+          "omega2": 1.2649383772890956,
+          "k2": 4.526225216469562
+        },
+        "delta_cPhi2": 45.722188198477845,
+        "delta_cA2": 3.2612868391804666,
+        "difference": 42.46090135929738,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "refined": {
+        "Phi": {
+          "mass": 188.54135117280265,
+          "omega2": -2.914280385905544,
+          "k2": 42.8078197330645
+        },
+        "A": {
+          "mass": 682.2275160342497,
+          "omega2": 1.2649383854211103,
+          "k2": 4.526225255848101
+        },
+        "delta_cPhi2": 45.72210011897004,
+        "delta_cA2": 3.261286870426991,
+        "difference": 42.46081324854305,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 8.807950780465035e-05,
+        "delta_cA2": 3.124652447894505e-08,
+        "difference": 8.811075433357018e-05
+      },
+      "photon_mass_surface_residual": -0.4563810185229613
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1403.1394100483078,
+          "omega2": -2.976497674288272,
+          "k2": 93.22595368279767
+        },
+        "A": {
+          "mass": 5460.851140932029,
+          "omega2": 1.3471452156766701,
+          "k2": 8.825205901999091
+        },
+        "delta_cPhi2": 96.20245135708593,
+        "delta_cA2": 7.47806068632242,
+        "difference": 88.72439067076351,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1403.1394093833107,
+          "omega2": -2.9764976353134545,
+          "k2": 93.22597407819383
+        },
+        "A": {
+          "mass": 5460.8511408378545,
+          "omega2": 1.3471481327877626,
+          "k2": 8.825214695204952
+        },
+        "delta_cPhi2": 96.20247171350728,
+        "delta_cA2": 7.478066562417189,
+        "difference": 88.7244051510901,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.0356421345013587e-05,
+        "delta_cA2": 5.876094768986206e-06,
+        "difference": 1.4480326584020986e-05
+      },
+      "photon_mass_surface_residual": -0.4909084365326635
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.6622746756386493,
+          "omega2": -2.159411158054522,
+          "k2": 1.4089521963302993
+        },
+        "A": {
+          "mass": 1.268548322171744,
+          "omega2": 0.4765707550437299,
+          "k2": 0.575924353125485
+        },
+        "delta_cPhi2": 3.568363354384821,
+        "delta_cA2": 0.09935359808175503,
+        "difference": 3.469009756303066,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.662278503349166,
+          "omega2": -2.159411158054502,
+          "k2": 1.408837361351851
+        },
+        "A": {
+          "mass": 1.2685483221717437,
+          "omega2": 0.47657075504372803,
+          "k2": 0.5759243531254825
+        },
+        "delta_cPhi2": 3.568248519406353,
+        "delta_cA2": 0.09935359808175448,
+        "difference": 3.4688949213245985,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00011483497846809243,
+        "delta_cA2": 5.551115123125783e-16,
+        "difference": 0.00011483497846764834
+      },
+      "photon_mass_surface_residual": -0.13173176185626612
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 7.454231275082664,
+          "omega2": -2.5578431927653926,
+          "k2": 8.663732919890613
+        },
+        "A": {
+          "mass": 10.446868190966962,
+          "omega2": 0.8332003579964986,
+          "k2": 1.181259652714063
+        },
+        "delta_cPhi2": 11.221576112656006,
+        "delta_cA2": 0.34805929471756447,
+        "difference": 10.873516817938441,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "refined": {
+        "Phi": {
+          "mass": 7.454235321751226,
+          "omega2": -2.5578431927653646,
+          "k2": 8.663611516444167
+        },
+        "A": {
+          "mass": 10.446868190966974,
+          "omega2": 0.8332003579964957,
+          "k2": 1.181259652714058
+        },
+        "delta_cPhi2": 11.221454709209532,
+        "delta_cA2": 0.34805929471756225,
+        "difference": 10.87339541449197,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00012140344647448842,
+        "delta_cA2": 2.220446049250313e-15,
+        "difference": 0.0001214034464709357
+      },
+      "photon_mass_surface_residual": -0.2755410476435127
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 39.096388266089235,
+          "omega2": -2.791494210668681,
+          "k2": 37.09147266769515
+        },
+        "A": {
+          "mass": 84.97623710468487,
+          "omega2": 1.1069033468377798,
+          "k2": 2.333779163770347
+        },
+        "delta_cPhi2": 39.88296687836383,
+        "delta_cA2": 1.226875816932567,
+        "difference": 38.65609106143126,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "refined": {
+        "Phi": {
+          "mass": 39.096394475337185,
+          "omega2": -2.7914942106686325,
+          "k2": 37.091286387039915
+        },
+        "A": {
+          "mass": 84.97623710468517,
+          "omega2": 1.1069033468364924,
+          "k2": 2.3337791637650227
+        },
+        "delta_cPhi2": 39.882780597708546,
+        "delta_cA2": 1.2268758169285303,
+        "difference": 38.65590478078001,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00018628065528503157,
+        "delta_cA2": 4.036770917537069e-12,
+        "difference": 0.00018628065124914883
+      },
+      "photon_mass_surface_residual": -0.39002620773068486
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 238.41683255304736,
+          "omega2": -2.91428038598331,
+          "k2": 144.50509264203941
+        },
+        "A": {
+          "mass": 682.2275160343992,
+          "omega2": 1.2649383772890954,
+          "k2": 4.526225216469564
+        },
+        "delta_cPhi2": 147.41937302802273,
+        "delta_cA2": 3.261286839180469,
+        "difference": 144.15808618884228,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "refined": {
+        "Phi": {
+          "mass": 238.4168356762001,
+          "omega2": -2.914280385905544,
+          "k2": 144.505004919955
+        },
+        "A": {
+          "mass": 682.2275160342497,
+          "omega2": 1.2649383854211098,
+          "k2": 4.526225255848105
+        },
+        "delta_cPhi2": 147.41928530586057,
+        "delta_cA2": 3.2612868704269946,
+        "difference": 144.15799843543357,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 8.772216216357265e-05,
+        "delta_cA2": 3.124652581121268e-08,
+        "difference": 8.775340870670334e-05
+      },
+      "photon_mass_surface_residual": -0.4563810185229613
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1629.0711393560082,
+          "omega2": -2.976497674288274,
+          "k2": 554.3653895177931
+        },
+        "A": {
+          "mass": 5460.851140931996,
+          "omega2": 1.34714521567667,
+          "k2": 8.825205901999094
+        },
+        "delta_cPhi2": 557.3418871920813,
+        "delta_cA2": 7.478060686322425,
+        "difference": 549.8638265057589,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1629.0769700720657,
+          "omega2": -2.9764976353134545,
+          "k2": 554.3770001361195
+        },
+        "A": {
+          "mass": 5460.851140837853,
+          "omega2": 1.3471481327877624,
+          "k2": 8.825214695204961
+        },
+        "delta_cPhi2": 557.3534977714329,
+        "delta_cA2": 7.478066562417199,
+        "difference": 549.8754312090157,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.011610579351554406,
+        "delta_cA2": 5.876094774315277e-06,
+        "difference": 0.011604703256807625
+      },
+      "photon_mass_surface_residual": -0.49090843653448246
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.3845727559473893,
+          "omega2": -2.3124383412727743,
+          "k2": -1.1711766660311735
+        },
+        "A": {
+          "mass": 0.38013453185357965,
+          "omega2": 0.3391896624919237,
+          "k2": 0.46006992330194885
+        },
+        "delta_cPhi2": 1.1412616752416007,
+        "delta_cA2": 0.12088026081002512,
+        "difference": 1.0203814144315757,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.3845765835221866,
+          "omega2": -2.312438341272754,
+          "k2": -1.1713042518595564
+        },
+        "A": {
+          "mass": 0.38013453185358004,
+          "omega2": 0.3391896624919224,
+          "k2": 0.460069923301947
+        },
+        "delta_cPhi2": 1.1411340894131974,
+        "delta_cA2": 0.12088026081002462,
+        "difference": 1.0202538286031728,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00012758582840333155,
+        "delta_cA2": 4.996003610813204e-16,
+        "difference": 0.00012758582840288746
+      },
+      "photon_mass_surface_residual": -0.2735859186070333
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 4.542070242351206,
+          "omega2": -2.9982229502980022,
+          "k2": -1.3272192406260583
+        },
+        "A": {
+          "mass": 1.4068436840168377,
+          "omega2": 0.5582635492691534,
+          "k2": 0.6883210194792627
+        },
+        "delta_cPhi2": 1.671003709671944,
+        "delta_cA2": 0.13005747021010927,
+        "difference": 1.5409462394618347,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "refined": {
+        "Phi": {
+          "mass": 4.5420742888766705,
+          "omega2": -2.998222950297973,
+          "k2": -1.3273541248104468
+        },
+        "A": {
+          "mass": 1.4068436840168381,
+          "omega2": 0.5582635492691514,
+          "k2": 0.6883210194792603
+        },
+        "delta_cPhi2": 1.6708688254875261,
+        "delta_cA2": 0.13005747021010883,
+        "difference": 1.5408113552774174,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00013488418441776062,
+        "delta_cA2": 4.440892098500626e-16,
+        "difference": 0.00013488418441731653
+      },
+      "photon_mass_surface_residual": -1.2465888232097995
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 14.32998756861011,
+          "omega2": -3.6895038689885045,
+          "k2": -1.2553830371682264
+        },
+        "A": {
+          "mass": 5.434309201886728,
+          "omega2": 0.7862214339577027,
+          "k2": 0.9187250661747983
+        },
+        "delta_cPhi2": 2.434120831820278,
+        "delta_cA2": 0.1325036322170956,
+        "difference": 2.3016171996031822,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "refined": {
+        "Phi": {
+          "mass": 14.3299937777734,
+          "omega2": -3.689503868988915,
+          "k2": -1.255590009279706
+        },
+        "A": {
+          "mass": 5.434309201886281,
+          "omega2": 0.7862214339629998,
+          "k2": 0.9187250661713027
+        },
+        "delta_cPhi2": 2.4339138597092087,
+        "delta_cA2": 0.13250363220830286,
+        "difference": 2.301410227500906,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00020697211106934787,
+        "delta_cA2": 8.792744310426315e-12,
+        "difference": 0.00020697210227638152
+      },
+      "photon_mass_surface_residual": -5.219049079477395
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 46.222152694775545,
+          "omega2": -4.382182484462616,
+          "k2": -1.0749704996066964
+        },
+        "A": {
+          "mass": 21.46197190458253,
+          "omega2": 1.0164885906271839,
+          "k2": 1.1496170247624233
+        },
+        "delta_cPhi2": 3.3072119848559196,
+        "delta_cA2": 0.13312843413523945,
+        "difference": 3.17408355072068,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "refined": {
+        "Phi": {
+          "mass": 46.22215572356413,
+          "omega2": -4.382182848065512,
+          "k2": -1.0750682776384035
+        },
+        "A": {
+          "mass": 21.46196959810628,
+          "omega2": 1.0164913747869568,
+          "k2": 1.1496166024382717
+        },
+        "delta_cPhi2": 3.3071145704271085,
+        "delta_cA2": 0.13312522765131485,
+        "difference": 3.1739893427757937,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 9.74144288110601e-05,
+        "delta_cA2": 3.206483924600434e-06,
+        "difference": 9.420794488645967e-05
+      },
+      "photon_mass_surface_residual": -21.191369981973622
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 158.17102910024707,
+          "omega2": -5.0741512051145845,
+          "k2": -0.8583399174114256
+        },
+        "A": {
+          "mass": 85.52820487328398,
+          "omega2": 1.2431508385053593,
+          "k2": 1.381190697085149
+        },
+        "delta_cPhi2": 4.215811287703159,
+        "delta_cA2": 0.13803985857978973,
+        "difference": 4.077771429123369,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "refined": {
+        "Phi": {
+          "mass": 158.17394170495817,
+          "omega2": -5.075212755361928,
+          "k2": -0.85815451145915
+        },
+        "A": {
+          "mass": 85.48968205509564,
+          "omega2": 1.2473442862733313,
+          "k2": 1.3806266832646534
+        },
+        "delta_cPhi2": 4.217058243902779,
+        "delta_cA2": 0.13328239699132216,
+        "difference": 4.083775846911457,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.0012469561996200085,
+        "delta_cA2": 0.004757461588467571,
+        "difference": 0.006004417788087579
+      },
+      "photon_mass_surface_residual": -85.16365284053424
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.6489747664760221,
+          "omega2": -2.0610931121668967,
+          "k2": 3.9044209120978204
+        },
+        "A": {
+          "mass": 1.8364771456079332,
+          "omega2": 0.5387253070959434,
+          "k2": 0.7035217731551844
+        },
+        "delta_cPhi2": 5.965514024264717,
+        "delta_cA2": 0.16479646605924103,
+        "difference": 5.800717558205476,
+        "photon_mass_surface": 1.9117977822546814
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.6489785941189057,
+          "omega2": -2.0610931121668767,
+          "k2": 3.904318834294708
+        },
+        "A": {
+          "mass": 1.8364771456079327,
+          "omega2": 0.5387253070959412,
+          "k2": 0.7035217731551813
+        },
+        "delta_cPhi2": 5.965411946461584,
+        "delta_cA2": 0.16479646605924003,
+        "difference": 5.800615480402344,
+        "photon_mass_surface": 1.9117977822546814
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00010207780313287174,
+        "delta_cA2": 9.992007221626409e-16,
+        "difference": 0.00010207780313198356
+      },
+      "photon_mass_surface_residual": -0.0753206366467487
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 7.318402370515768,
+          "omega2": -2.3721366202193757,
+          "k2": 14.73417583295365
+        },
+        "A": {
+          "mass": 14.97252531829598,
+          "omega2": 0.8651100092812698,
+          "k2": 1.5462811970709356
+        },
+        "delta_cPhi2": 17.106312453173025,
+        "delta_cA2": 0.6811711877896658,
+        "difference": 16.42514126538336,
+        "photon_mass_surface": 15.10272303879611
+      },
+      "refined": {
+        "Phi": {
+          "mass": 7.318406417113011,
+          "omega2": -2.3721366202193495,
+          "k2": 14.734067916914878
+        },
+        "A": {
+          "mass": 14.972525318295997,
+          "omega2": 0.8651100092812669,
+          "k2": 1.5462811970709294
+        },
+        "delta_cPhi2": 17.10620453713423,
+        "delta_cA2": 0.6811711877896625,
+        "difference": 16.425033349344567,
+        "photon_mass_surface": 15.10272303879611
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.00010791603879667377,
+        "delta_cA2": 3.3306690738754696e-15,
+        "difference": 0.00010791603879312106
+      },
+      "photon_mass_surface_residual": -0.1301977205001137
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 39.488705196509784,
+          "omega2": -2.542803951766728,
+          "k2": 42.062619803169916
+        },
+        "A": {
+          "mass": 120.52299773701964,
+          "omega2": 1.0775081726468654,
+          "k2": 3.1304905001829213
+        },
+        "delta_cPhi2": 44.605423754936645,
+        "delta_cA2": 2.052982327536056,
+        "difference": 42.55244142740059,
+        "photon_mass_surface": 120.68926998593949
+      },
+      "refined": {
+        "Phi": {
+          "mass": 39.48871140571553,
+          "omega2": -2.5428039517666914,
+          "k2": 42.06245421791882
+        },
+        "A": {
+          "mass": 120.52299773701986,
+          "omega2": 1.077508172645845,
+          "k2": 3.1304905001769843
+        },
+        "delta_cPhi2": 44.60525816968551,
+        "delta_cA2": 2.052982327531139,
+        "difference": 42.55227584215437,
+        "photon_mass_surface": 120.68926998593949
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 0.0001655852511319722,
+        "delta_cA2": 4.916955731459893e-12,
+        "difference": 0.00016558524621501647
+      },
+      "photon_mass_surface_residual": -0.16627224891962555
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 263.0666746978327,
+          "omega2": -2.630397692182064,
+          "k2": 101.23616951104799
+        },
+        "A": {
+          "mass": 965.255656285488,
+          "omega2": 1.1922203605177542,
+          "k2": 6.191998766572267
+        },
+        "delta_cPhi2": 103.86656720323005,
+        "delta_cA2": 4.999778406054513,
+        "difference": 98.86678879717553,
+        "photon_mass_surface": 965.4414283892734
+      },
+      "refined": {
+        "Phi": {
+          "mass": 263.06667763372076,
+          "omega2": -2.63039769204716,
+          "k2": 101.23609120611331
+        },
+        "A": {
+          "mass": 965.2556562854248,
+          "omega2": 1.1922203668973335,
+          "k2": 6.191998801590768
+        },
+        "delta_cPhi2": 103.86648889816047,
+        "delta_cA2": 4.999778434693434,
+        "difference": 98.86671046346703,
+        "photon_mass_surface": 965.4414283892734
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 7.83050695787324e-05,
+        "delta_cA2": 2.863892145654745e-08,
+        "difference": 7.833370850107713e-05
+      },
+      "photon_mass_surface_residual": -0.18577210384853515
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1977.8600508691434,
+          "omega2": -2.674491590856479,
+          "k2": 222.24180562480944
+        },
+        "A": {
+          "mass": 7723.298446766872,
+          "omega2": 1.25074312864922,
+          "k2": 12.2491997216814
+        },
+        "delta_cPhi2": 224.91629721566594,
+        "delta_cA2": 10.99845659303218,
+        "difference": 213.91784062263375,
+        "photon_mass_surface": 7723.494168093867
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1977.8600502041281,
+          "omega2": -2.6744915116562047,
+          "k2": 222.24182372344592
+        },
+        "A": {
+          "mass": 7723.29844670865,
+          "omega2": 1.2507457850137187,
+          "k2": 12.249208499095335
+        },
+        "delta_cPhi2": 224.91631523510213,
+        "delta_cA2": 10.998462714081617,
+        "difference": 213.9178525210205,
+        "photon_mass_surface": 7723.494168093867
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.801943619739177e-05,
+        "delta_cA2": 6.121049436202952e-06,
+        "difference": 1.189838675941246e-05
+      },
+      "photon_mass_surface_residual": -0.1957213852174391
+    }
+  ],
+  "direct_parent_vertex_checks": [
+    {
+      "step": 0.001,
+      "direct_parent": [
+        9.6064,
+        3.0400001439998547,
+        1.4575111286774245
+      ],
+      "symbolic_parent_coefficients": [
+        9.6064,
+        3.04,
+        1.4575111111111112
+      ],
+      "absolute_residuals": [
+        0.0,
+        1.4399985470703314e-07,
+        1.7566313292860514e-08
+      ]
+    },
+    {
+      "step": 0.0005,
+      "direct_parent": [
+        9.6064,
+        3.0400000360000234,
+        1.4575111180192835
+      ],
+      "symbolic_parent_coefficients": [
+        9.6064,
+        3.04,
+        1.4575111111111112
+      ],
+      "absolute_residuals": [
+        0.0,
+        3.600002340675701e-08,
+        6.908172256459011e-09
+      ]
+    }
+  ]
+}

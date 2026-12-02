@@ -1,0 +1,278 @@
+{
+  "baseline": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+  "independence": "Each pair independently implements one mathematical construction; no multiplication of proof counts by engine.",
+  "runs": [
+    {
+      "script": "calculations/verify_sympy.py",
+      "dependencies": {
+        "calculations/pv_density.py": "6ca929e07bbed5ec16eddc622ae2c58e124869c16d41fb2585291c6666d33a5c"
+      },
+      "script_sha256": "3652de8cf79671fd540c3ad394bc65bf44c8c6e5c53c4c2579da27701d81cf88",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_sympy.json",
+      "result_sha256": "34068bc962721835cb30be30f29c6532202b3baaf2d5e615553ab2c75f97156c",
+      "engine": "SymPy",
+      "version": "1.14.0",
+      "exit_code": 0,
+      "started_epoch": 1796235844.5604553,
+      "ended_epoch": 1796235847.1474793,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 181641216,
+        "sampled_task_peak": 25,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Finite symbolic reductions, not independent proof of parent emergence or historical simulations."
+    },
+    {
+      "script": "calculations/verify_wolfram.wl",
+      "dependencies": {
+        "calculations/pv_density.wl": "4da879f977f4476a1fd200e8a382b98064b66f47d955a2b2959bc38debd9f302"
+      },
+      "script_sha256": "ad45e191d877d53b2015444cfa959e634ec327dc03fbd3d8d92093bcc7bbaf55",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_wolfram.json",
+      "result_sha256": "465124d540ff9940dfb10a9de9782e87e104913dd6eb3400ef963b60089a9f5e",
+      "engine": "Wolfram",
+      "version": "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+      "exit_code": 0,
+      "started_epoch": 1796235847.1647434,
+      "ended_epoch": 1796235851.5696054,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 181641216,
+        "sampled_task_peak": 25,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Independent implementation of finite symbolic reductions; shared mathematical constructions are not independent proofs."
+    },
+    {
+      "script": "calculations/verify_geometry_sympy.py",
+      "dependencies": {},
+      "script_sha256": "2c923acf54263fbe761102af2b746c62296d779141d4b471b7908ea6dfa4efa1",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_geometry_sympy.json",
+      "result_sha256": "77956106e834a00f40e5b0c0e3815c138eda49c8917cebc87075889b1b98535e",
+      "engine": "SymPy",
+      "version": "1.14.0",
+      "exit_code": 0,
+      "started_epoch": 1796235851.5701034,
+      "ended_epoch": 1796235858.1156955,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 181641216,
+        "sampled_task_peak": 25,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Exact finite momentum Ward contractions, full flat Hessian, pullback curvature, and cavity boundary integrals. Not an all-background nonlinear proof."
+    },
+    {
+      "script": "calculations/verify_geometry_wolfram.wl",
+      "dependencies": {},
+      "script_sha256": "2ea528055e40690dec15facdfe80f5f4b2858d95ccccce85faca1c61376212ca",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_geometry_wolfram.json",
+      "result_sha256": "d0d8a23e6e90db76453456d7a17a58142695c159e2f225b3d0b4a089218d03cf",
+      "engine": "Wolfram",
+      "version": "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+      "exit_code": 0,
+      "started_epoch": 1796235858.1325083,
+      "ended_epoch": 1796235861.0279477,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 181641216,
+        "sampled_task_peak": 25,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Finite exact tensor contractions and cavity integrals; no all-background nonlinear claim."
+    },
+    {
+      "script": "calculations/verify_quadrature_sympy.py",
+      "dependencies": {
+        "calculations/pv_density.py": "6ca929e07bbed5ec16eddc622ae2c58e124869c16d41fb2585291c6666d33a5c"
+      },
+      "script_sha256": "fdbf59b7ecd75b051b4aca86b063340e88a876c18ccdeb4c1e77022717854210",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_quadrature_sympy.json",
+      "result_sha256": "a31bae4b155a754e2a5c496533f8dd215e8b76bc23d74caa3d0daa6c2fe9c02d",
+      "engine": "SymPy/mpmath",
+      "version": "1.3.0",
+      "exit_code": 0,
+      "started_epoch": 1796235861.0285404,
+      "ended_epoch": 1796235873.0330002,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 181641216,
+        "sampled_task_peak": 25,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Finite quadrature of saved-parent reductions; historical trajectories are not replayed."
+    },
+    {
+      "script": "calculations/verify_quadrature_wolfram.wl",
+      "dependencies": {
+        "calculations/pv_density.wl": "4da879f977f4476a1fd200e8a382b98064b66f47d955a2b2959bc38debd9f302"
+      },
+      "script_sha256": "c321c700c5899a703e074ee3d79016f3a837108d87296c32d7b3fa2092a8c03d",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_quadrature_wolfram.json",
+      "result_sha256": "bbedc6cd459bf2f8c0bd3b284d93bcfda2200ea988f48a5e5a8087d70b84af1d",
+      "engine": "Wolfram",
+      "version": "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+      "exit_code": 0,
+      "started_epoch": 1796235873.050349,
+      "ended_epoch": 1796235877.5755713,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 181641216,
+        "sampled_task_peak": 25,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Finite quadrature of saved-parent reductions; historical trajectories are not replayed."
+    },
+    {
+      "script": "calculations/verify_supplement_sympy.py",
+      "dependencies": {},
+      "script_sha256": "531547ccf7f3fc00f4867ca587f9320b0b84be26db1f16e0974133528468c5b0",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_supplement_sympy.json",
+      "result_sha256": "d3fbea1e9161ebc4f59378674d33c41f2b3fbaf48494cbddc5c68698e3afc4bd",
+      "engine": "SymPy",
+      "version": "1.14.0",
+      "exit_code": 0,
+      "started_epoch": 1796235955.0494425,
+      "ended_epoch": 1796235966.0476825,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 281300992,
+        "sampled_task_peak": 33,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Saved Hessian kernels are inputs; independently evaluated spectra, analytic transforms and term dimensions."
+    },
+    {
+      "script": "calculations/verify_supplement_wolfram.wl",
+      "dependencies": {},
+      "script_sha256": "416ad3f1e9cf41b29cb19d5f5df02f986fd61775afacaa3657bb8dfee070a312",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4384ed3f26c0b7d3d57b17545b3a35cd8c1ae6e4ee64328860d07974d8ac1543",
+      "result": "verify_supplement_wolfram.json",
+      "result_sha256": "dbbbf8a5161ad2b6f55c0119037ad4d56d6155cecacd3005f93cfc0675994da8",
+      "engine": "Wolfram",
+      "version": "15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+      "exit_code": 0,
+      "started_epoch": 1796236825.306414,
+      "ended_epoch": 1796236830.0762646,
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "sampled_memory_peak_bytes": 279408640,
+        "sampled_task_peak": 32,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "guard_sha256": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+        "kernel_policy": "Sequential kernel launches; refuse a new kernel if any Wolfram kernel is already live."
+      },
+      "scope": "Saved Hessian inputs, independently computed consequences; shared dimensional specification."
+    }
+  ]
+}

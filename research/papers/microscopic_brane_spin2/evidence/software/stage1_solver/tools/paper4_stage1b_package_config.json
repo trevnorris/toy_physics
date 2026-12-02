@@ -1,0 +1,38 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "preferred_vector_decision": "User authorized both normalized choices: coordinate-stationary and slice-normal. Comparison not yet executed.",
+  "runs": [
+    {
+      "id": "foundations_attempt1",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_foundations",
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+      "inputs": ["software/stage1_solver/tools/paper4_stage1b_foundations.py", "software/stage1_solver/tools/paper4_stage1b_foundations_config.json"],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-foundations --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_foundations -- python3 software/stage1_solver/tools/paper4_stage1b_foundations.py --input software/stage1_solver/tools/paper4_stage1b_foundations_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+      "disposition": "Exit 1: SymPy rank recursion; no raw measurement emitted. Source unchanged."
+    },
+    {
+      "id": "sqed_attempt1",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_sqed",
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "inputs": ["software/stage1_solver/tools/paper4_stage1b_sqed.py", "software/stage1_solver/tools/paper4_stage1b_sqed_config.json"],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-sqed --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_sqed -- python3 software/stage1_solver/tools/paper4_stage1b_sqed.py --input software/stage1_solver/tools/paper4_stage1b_sqed_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "disposition": "Exit 0 but photon loop lacks azimuthal averaging. Raw results retained and unvalidated; no replay."
+    }
+  ],
+  "artifacts": [
+    "software/stage1_solver/reports/paper4_stage1b_class_b.md",
+    "software/stage1_solver/reports/paper4_stage1b_class_b_methods.md",
+    "software/stage1_solver/tools/paper4_stage1b_foundations.py",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_config.json",
+    "software/stage1_solver/tools/paper4_stage1b_sqed.py",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json"
+  ],
+  "pending": [
+    "Foundations correction and first successful emission",
+    "Scalar-QED angular correction and validation",
+    "Covariant proper-time induced action",
+    "Dispersive TT polarization and both normalized scalar/shift metric prescriptions",
+    "Validated scientific summary figure and completed B1 report"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "base_commit":"3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+ "measurements":{"foundation":"research/pde_ledger_v3/_measurements/paper4_stage1e_foundations.json","heat":"research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json","metric":"research/pde_ledger_v3/_measurements/paper4_stage1e_induced_metric.json","brane":"research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json","probe":"research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json","checks":"research/pde_ledger_v3/_measurements/paper4_stage1e_checks.json","junction":"research/pde_ledger_v3/_measurements/paper4_stage1e_junction_variation.json"},
+ "figure":"software/stage1_solver/reports/figures/paper4_stage1e_class_e.png",
+ "coverage_and_limits":{
+  "E1a":"Linear DGP response and principal boundary bending sign; no Vainshtein calculation. Self-accelerating mixing/normalizability retained, no singular isolated scalar diagonalization.",
+  "E1b":"Full-cover tuned background, zero mode plus brane bending, exact Bessel static transform and large-distance KK comparison.",
+  "E1c":"Two-derivative massless radion and long-range static contribution; no added stabilization and no massive finite-slab KK response claimed.",
+  "E2":"Covariant proper-time local expansion through a2, full local ten-component Hessian and Ward tests; local pole interpretation qualified by nonlocal/IR limits. Generic FLRW retains the R2 derivative constraint; algebraic H2 is the constant-curvature branch only.",
+  "Eprobe":"Virial rest energy and stipulated coordinate inertia; rigid-coordinate scalar/PEC Maxwell cavities; long-wavelength adiabatic TT perturbations and leading shift/Sagnac response; direct ray impulses plus separate rim-energy force.",
+  "review":"Pending orchestrator audit and independent review; no new clearance verdict.",
+  "scope_connection":"Common metric coupling in E1 supplies conditional universal matter coupling as an input. Cavity force does not independently derive gliding-mouth inertia or drain strength. No production throat conclusion."
+ }
+}

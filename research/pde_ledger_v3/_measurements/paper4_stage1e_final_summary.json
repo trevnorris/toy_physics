@@ -1,0 +1,393 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "status": "AUTHORIZED_COVER_CONTINUATION_COMPLETE_PENDING_REVIEW",
+  "bundle_coefficient_dependency": {
+    "input_background": "S4",
+    "a1_over_R_from_saved_spectrum": "1/6",
+    "constant_potential_product": "t**2*(E**2/2 - E*R/6) + t*(-E + R/6) + 1",
+    "E_squared_weight": "1/2",
+    "R_E_weight": "-1/6"
+  },
+  "dimensions": {
+    "count": 30,
+    "raw_residuals": {
+      "E1_bulk_R": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E1_bulk_Lambda": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E1_brane_R": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E1_tension": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E1_brane_matter": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E1_crossover": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E1_Hlength": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E1_Htime": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_vacuum": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_q": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_chi_q_term": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_phi_gradient": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_phi_mass": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_xi_Rphi2": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_a0_scale": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_a1_scale": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "E2_a2_scale": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "probe_shift_N": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "probe_hTT": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "probe_rim": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "probe_mode_frequency": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "probe_mode_energy": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "Dirac_kinetic": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "Dirac_mass": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "Maxwell": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "scalar_ghost_determinant_normalization": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "radion_Z_dprime2": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "radion_trace_coupling": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "C2_density": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "R2_density": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    "density_energy_and_scale_targets_separate": true
+  },
+  "numerical_comparisons": {
+    "DGP_max_transform_absolute_difference": 2.2315482794965646e-14,
+    "RS_rows": [
+      {
+        "kr": 5,
+        "K0_K1_sine_integral": 0.050341723647993844,
+        "quad_abs_error": 1.686644630341182e-11,
+        "delta_Phi": 0.02136569109958502,
+        "delta_Psi": 0.01068284554979251,
+        "leading_delta_Phi": 0.02666666666666667,
+        "leading_delta_Psi": 0.013333333333333334,
+        "Psi_over_Phi": 0.9895406261999152
+      },
+      {
+        "kr": 10,
+        "K0_K1_sine_integral": 0.014312378085374462,
+        "quad_abs_error": 1.0464639997285654e-11,
+        "delta_Phi": 0.006074361919166566,
+        "delta_Psi": 0.003037180959583283,
+        "leading_delta_Phi": 0.006666666666666667,
+        "leading_delta_Psi": 0.0033333333333333335,
+        "Psi_over_Phi": 0.9969811565878792
+      },
+      {
+        "kr": 20,
+        "K0_K1_sine_integral": 0.003795480113913232,
+        "quad_abs_error": 5.782188454653413e-12,
+        "delta_Phi": 0.0016108517907634159,
+        "delta_Psi": 0.0008054258953817079,
+        "leading_delta_Phi": 0.0016666666666666668,
+        "leading_delta_Psi": 0.0008333333333333334,
+        "Psi_over_Phi": 0.9991958694397713
+      },
+      {
+        "kr": 50,
+        "K0_K1_sine_integral": 0.0006234549987805505,
+        "quad_abs_error": 1.855186907880351e-11,
+        "delta_Phi": 0.0002646025196034032,
+        "delta_Psi": 0.0001323012598017016,
+        "leading_delta_Phi": 0.0002666666666666667,
+        "leading_delta_Psi": 0.00013333333333333334,
+        "Psi_over_Phi": 0.9998677337381846
+      }
+    ],
+    "Hessian_finite_difference_rows": [
+      {
+        "step": 0.001,
+        "max_abs_Hessian_difference": 2.4604958070995053e-09,
+        "max_abs_Hessian": 114.74322169059012
+      },
+      {
+        "step": 0.0005,
+        "max_abs_Hessian_difference": 1.077158628959296e-08,
+        "max_abs_Hessian": 114.74322169059012
+      }
+    ],
+    "cubic_Ward_residuals": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "photon_degeneracy_residual": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "ray_rows": [
+      {
+        "p": 1,
+        "q": 1,
+        "s": 0,
+        "gradient": 0.001,
+        "legs": 20,
+        "wave_energy": 1.0,
+        "rim_energy": 1.0,
+        "elapsed_substrate_t": 40.000013333341315,
+        "wall_impulse": -0.04000004000004109,
+        "wave_force": -0.0010000006666672722,
+        "rim_force_from_parent": 0.0,
+        "measured_acceleration_with_stipulated_inertia": -0.0005000003333336361,
+        "parent_energy_gradient_prediction": -0.0005,
+        "ratio": 1.0000006666672723,
+        "max_ray_Hamiltonian_error": 4.440892098500626e-16
+      },
+      {
+        "p": 1,
+        "q": 1,
+        "s": 0,
+        "gradient": 0.0005,
+        "legs": 20,
+        "wave_energy": 1.0,
+        "rim_energy": 1.0,
+        "elapsed_substrate_t": 40.00000333333384,
+        "wall_impulse": -0.02000000499999821,
+        "wave_force": -0.0005000000833332754,
+        "rim_force_from_parent": 0.0,
+        "measured_acceleration_with_stipulated_inertia": -0.0002500000416666377,
+        "parent_energy_gradient_prediction": -0.00025,
+        "ratio": 1.0000001666665508,
+        "max_ray_Hamiltonian_error": 4.440892098500626e-16
+      },
+      {
+        "p": 2,
+        "q": 1,
+        "s": 0.25,
+        "gradient": 0.001,
+        "legs": 20,
+        "wave_energy": 2.0,
+        "rim_energy": 1.0,
+        "elapsed_substrate_t": 40.000013333341315,
+        "wall_impulse": -0.08000008000008663,
+        "wave_force": -0.0020000013333346554,
+        "rim_force_from_parent": -0.00025,
+        "measured_acceleration_with_stipulated_inertia": -0.0007500004444448852,
+        "parent_energy_gradient_prediction": -0.00075,
+        "ratio": 1.0000005925931803,
+        "max_ray_Hamiltonian_error": 4.884981308350689e-15
+      },
+      {
+        "p": 2,
+        "q": 1,
+        "s": 0.25,
+        "gradient": 0.0005,
+        "legs": 20,
+        "wave_energy": 2.0,
+        "rim_energy": 1.0,
+        "elapsed_substrate_t": 40.000003333333844,
+        "wall_impulse": -0.04000000999999198,
+        "wave_force": -0.0010000001666664396,
+        "rim_force_from_parent": -0.000125,
+        "measured_acceleration_with_stipulated_inertia": -0.0003750000555554798,
+        "parent_energy_gradient_prediction": -0.000375,
+        "ratio": 1.0000001481479461,
+        "max_ray_Hamiltonian_error": 5.10702591327572e-15
+      }
+    ],
+    "max_ray_Hamiltonian_error": 5.10702591327572e-15,
+    "preflight_replays": 0
+  },
+  "probe_examples": [
+    {
+      "p": 1,
+      "q": 1,
+      "s": 0,
+      "f": 0,
+      "gamma_opt": 1.0,
+      "gamma_eff": 1.0,
+      "eta_clock": 1.0
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "s": 0,
+      "f": 0.1,
+      "gamma_opt": 1.0,
+      "gamma_eff": 0.8,
+      "eta_clock": 0.9
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "s": 0.25,
+      "f": 0,
+      "gamma_opt": 0.3333333333333333,
+      "gamma_eff": 0.3333333333333333,
+      "eta_clock": 1.0
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "s": 0.25,
+      "f": 0.1,
+      "gamma_opt": 0.3333333333333333,
+      "gamma_eff": 0.19999999999999996,
+      "eta_clock": 0.9
+    }
+  ],
+  "coverage_and_limits": {
+    "E1a": "Linear DGP response and principal boundary bending sign; no Vainshtein calculation. Self-accelerating mixing/normalizability retained, no singular isolated scalar diagonalization.",
+    "E1b": "Full-cover tuned background, zero mode plus brane bending, exact Bessel static transform and large-distance KK comparison.",
+    "E1c": "Two-derivative massless radion and long-range static contribution; no added stabilization and no massive finite-slab KK response claimed.",
+    "E2": "Covariant proper-time local expansion through a2, full local ten-component Hessian and Ward tests; local pole interpretation qualified by nonlocal/IR limits. Generic FLRW retains the R2 derivative constraint; algebraic H2 is the constant-curvature branch only.",
+    "Eprobe": "Virial rest energy and stipulated coordinate inertia; rigid-coordinate scalar/PEC Maxwell cavities; long-wavelength adiabatic TT perturbations and leading shift/Sagnac response; direct ray impulses plus separate rim-energy force.",
+    "review": "Pending orchestrator audit and independent review; no new clearance verdict.",
+    "scope_connection": "Common metric coupling in E1 supplies conditional universal matter coupling as an input. Cavity force does not independently derive gliding-mouth inertia or drain strength. No production throat conclusion."
+  }
+}

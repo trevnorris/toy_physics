@@ -1,0 +1,55 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "preparation": "Flat slices, Lambda5=0, zero face tension, endpoint-preserving warp variation; not a new physical sector.",
+  "variation": "epsilon*sin(pi*y/H) + 1",
+  "endpoint_delta_a": [
+    "0",
+    "0"
+  ],
+  "curvature_from_saved_parent": "(-8*a(y)*Derivative(a(y), (y, 2)) - 12*Derivative(a(y), y)**2)/a(y)**2",
+  "interval_integrand": "4*pi**2*A5*epsilon*(epsilon*sin(pi*y/H) + 1)**2*(5*epsilon*sin(pi*y/H)**2 - 3*epsilon + 2*sin(pi*y/H))/H**2",
+  "interval_first_variation": "16*pi*A5/H",
+  "cover_jump0": "2*pi*epsilon/H",
+  "cover_jumpH": "2*pi*epsilon/H",
+  "cover_distribution_action": "-32*pi*A5*epsilon/H",
+  "cover_first_variation": "0",
+  "numeric_rows": [
+    {
+      "epsilon": 0.01,
+      "S_plus": 0.508627000741544,
+      "S_minus": -0.4967831793721047,
+      "central_difference_interval": 50.27050900568244,
+      "central_difference_cover": 0.010053096491480229,
+      "quad_error_plus": 5.6485708646089e-15,
+      "quad_error_minus": 5.515401239853998e-15
+    },
+    {
+      "epsilon": 0.001,
+      "S_plus": 0.050324750364130096,
+      "S_minus": -0.05020631508170821,
+      "central_difference_interval": 50.265532722919154,
+      "central_difference_cover": 0.00010053096492074198,
+      "quad_error_plus": 5.587169656277046e-16,
+      "quad_error_minus": 5.57402069852977e-16
+    },
+    {
+      "epsilon": 0.0001,
+      "S_plus": 0.005027140472274697,
+      "S_minus": -0.005025956119743607,
+      "central_difference_interval": 50.26548296009152,
+      "central_difference_cover": 1.0053096636403192e-06,
+      "quad_error_plus": 5.581247100344352e-17,
+      "quad_error_minus": 5.579932204895063e-17
+    },
+    {
+      "epsilon": 1e-05,
+      "S_plus": 0.0005026607463872733,
+      "S_minus": -0.0005026489028619916,
+      "central_difference_interval": 50.26548246246324,
+      "central_difference_cover": 1.0053102014045967e-08,
+      "quad_error_plus": 5.580655342144173e-18,
+      "quad_error_minus": 5.580523852599568e-18
+    }
+  ],
+  "interpretation_scope": "Compare the two boundary definitions only. Neither definition is selected as the governing E1c action."
+}

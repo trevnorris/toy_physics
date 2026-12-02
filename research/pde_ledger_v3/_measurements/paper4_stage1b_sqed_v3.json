@@ -1,0 +1,3422 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "scalar_vertices": [
+    {
+      "polarization": "Matrix([[1], [0], [0], [0]])",
+      "cubic": "nu + 2*w",
+      "quartic": "2"
+    },
+    {
+      "polarization": "Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])",
+      "cubic": "-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)",
+      "quartic": "-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)"
+    },
+    {
+      "polarization": "Matrix([[0], [0], [1], [0]])",
+      "cubic": "0",
+      "quartic": "2*(2*alpha_Phi*k**2 + 1)"
+    }
+  ],
+  "photon_vertex": "-2*q*sqrt(-(z - 1)*(z + 1))*(-alpha_Phi*k**2 - 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2*z**2*sin(phi_q)**2 + 2*alpha_Phi*q**2*z**2*cos(phi_q)**2 - 2*alpha_Phi*q**2*z**2 - 2*alpha_Phi*q**2*sin(phi_q)**2 - 2*alpha_Phi*q**2*cos(phi_q)**2 - 1)*cos(phi_q)",
+  "photon_seagull": "-2*(2*alpha_Phi*q**2*z**2*sin(phi_q)**2 + 6*alpha_Phi*q**2*z**2*cos(phi_q)**2 - 2*alpha_Phi*q**2*z**2 - 2*alpha_Phi*q**2*sin(phi_q)**2 - 6*alpha_Phi*q**2*cos(phi_q)**2 - 1)",
+  "azimuth": {
+    "loop": "Matrix([[nu], [q*sqrt(1 - z**2)*cos(phi_q)], [q*sqrt(1 - z**2)*sin(phi_q)], [q*z]])",
+    "averaged_cubic_square": "-2*q**2*(z - 1)*(z + 1)*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)**2",
+    "averaged_quartic": "-2*(2*alpha_Phi*q**2*z**2 - 4*alpha_Phi*q**2 - 1)",
+    "two_polarization_cubic_square_residual": "0",
+    "two_polarization_quartic_residual": "0"
+  },
+  "kernels": {
+    "Phi": {
+      "mass": "2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))",
+      "omega2": "-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)",
+      "k2": "2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)"
+    },
+    "A": {
+      "mass": "4*(2*alpha_Phi**2*q**6 + 10*alpha_Phi*m**2*q**2 + 10*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 3*m**2 + 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)",
+      "omega2": "8*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)",
+      "k2": "8*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)"
+    },
+    "Phi_PV": {
+      "mass": "2*M_PV_A**2*(M_PV_A**2*alpha_A*alpha_Phi*q**8 + M_PV_A**2*alpha_A*m**2*q**4 + M_PV_A**2*alpha_A*q**6 + M_PV_A**2*alpha_Phi*nu**2*q**4 + 3*M_PV_A**2*alpha_Phi*q**6 + M_PV_A**2*m**2*nu**2 + 3*M_PV_A**2*m**2*q**2 + 3*M_PV_A**2*nu**2*q**2 + 3*M_PV_A**2*q**4 + alpha_A**2*alpha_Phi*q**12 + alpha_A**2*m**2*q**8 + alpha_A**2*q**10 + 2*alpha_A*alpha_Phi*nu**2*q**8 + 2*alpha_A*alpha_Phi*q**10 + 2*alpha_A*m**2*nu**2*q**4 + 2*alpha_A*m**2*q**6 + 2*alpha_A*nu**2*q**6 + 2*alpha_A*q**8 + alpha_Phi*nu**4*q**4 + 2*alpha_Phi*nu**2*q**6 + 3*alpha_Phi*q**8 + m**2*nu**4 + 2*m**2*nu**2*q**2 + 3*m**2*q**4 + nu**4*q**2 + 4*nu**2*q**4 + 3*q**6)/(q**2*(M_PV_A**2 + q**2)*(alpha_A*q**4 + nu**2 + q**2)*(M_PV_A**2 + alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))",
+      "omega2": "-2*M_PV_A**2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(M_PV_A**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)",
+      "k2": "2*M_PV_A**2*(-6*M_PV_A**2*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*M_PV_A**2*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*M_PV_A**2*alpha_A*alpha_Phi*nu**4*q**6 - 3*M_PV_A**2*alpha_A*alpha_Phi*nu**2*q**8 + 3*M_PV_A**2*alpha_A*m**2*nu**2*q**4 + 3*M_PV_A**2*alpha_A*nu**4*q**4 - M_PV_A**2*alpha_A*nu**2*q**6 + 12*M_PV_A**2*alpha_Phi**4*q**14 + 44*M_PV_A**2*alpha_Phi**3*m**2*q**10 + 44*M_PV_A**2*alpha_Phi**3*nu**2*q**10 + 28*M_PV_A**2*alpha_Phi**3*q**12 + 52*M_PV_A**2*alpha_Phi**2*m**4*q**6 + 104*M_PV_A**2*alpha_Phi**2*m**2*nu**2*q**6 + 72*M_PV_A**2*alpha_Phi**2*m**2*q**8 + 46*M_PV_A**2*alpha_Phi**2*nu**4*q**6 + 66*M_PV_A**2*alpha_Phi**2*nu**2*q**8 + 12*M_PV_A**2*alpha_Phi**2*q**10 + 20*M_PV_A**2*alpha_Phi*m**6*q**2 + 60*M_PV_A**2*alpha_Phi*m**4*nu**2*q**2 + 44*M_PV_A**2*alpha_Phi*m**4*q**4 + 70*M_PV_A**2*alpha_Phi*m**2*nu**4*q**2 + 98*M_PV_A**2*alpha_Phi*m**2*nu**2*q**4 + 12*M_PV_A**2*alpha_Phi*m**2*q**6 + 30*M_PV_A**2*alpha_Phi*nu**6*q**2 + 51*M_PV_A**2*alpha_Phi*nu**4*q**4 + 9*M_PV_A**2*alpha_Phi*nu**2*q**6 - 12*M_PV_A**2*alpha_Phi*q**8 - 8*M_PV_A**2*m**4*q**2 + 3*M_PV_A**2*m**2*nu**4 - 13*M_PV_A**2*m**2*nu**2*q**2 - 16*M_PV_A**2*m**2*q**4 + 3*M_PV_A**2*nu**6 - 6*M_PV_A**2*nu**4*q**2 - 17*M_PV_A**2*nu**2*q**4 - 8*M_PV_A**2*q**6 - 6*alpha_A**2*alpha_Phi**2*nu**2*q**14 + 10*alpha_A**2*alpha_Phi*m**2*nu**2*q**10 + 10*alpha_A**2*alpha_Phi*nu**4*q**10 - 3*alpha_A**2*alpha_Phi*nu**2*q**12 + 3*alpha_A**2*m**2*nu**2*q**8 + 3*alpha_A**2*nu**4*q**8 - alpha_A**2*nu**2*q**10 - 12*alpha_A*alpha_Phi**2*nu**4*q**10 - 12*alpha_A*alpha_Phi**2*nu**2*q**12 + 20*alpha_A*alpha_Phi*m**2*nu**4*q**6 + 20*alpha_A*alpha_Phi*m**2*nu**2*q**8 + 20*alpha_A*alpha_Phi*nu**6*q**6 + 14*alpha_A*alpha_Phi*nu**4*q**8 - 6*alpha_A*alpha_Phi*nu**2*q**10 + 6*alpha_A*m**2*nu**4*q**4 + 6*alpha_A*m**2*nu**2*q**6 + 6*alpha_A*nu**6*q**4 + 4*alpha_A*nu**4*q**6 - 2*alpha_A*nu**2*q**8 + 12*alpha_Phi**4*q**16 + 44*alpha_Phi**3*m**2*q**12 + 44*alpha_Phi**3*nu**2*q**12 + 28*alpha_Phi**3*q**14 + 52*alpha_Phi**2*m**4*q**8 + 104*alpha_Phi**2*m**2*nu**2*q**8 + 72*alpha_Phi**2*m**2*q**10 - 6*alpha_Phi**2*nu**6*q**6 + 40*alpha_Phi**2*nu**4*q**8 + 66*alpha_Phi**2*nu**2*q**10 + 12*alpha_Phi**2*q**12 + 20*alpha_Phi*m**6*q**4 + 60*alpha_Phi*m**4*nu**2*q**4 + 44*alpha_Phi*m**4*q**6 + 10*alpha_Phi*m**2*nu**6*q**2 + 80*alpha_Phi*m**2*nu**4*q**4 + 98*alpha_Phi*m**2*nu**2*q**6 + 12*alpha_Phi*m**2*q**8 + 10*alpha_Phi*nu**8*q**2 + 37*alpha_Phi*nu**6*q**4 + 48*alpha_Phi*nu**4*q**6 + 9*alpha_Phi*nu**2*q**8 - 12*alpha_Phi*q**10 - 8*m**4*q**4 + 3*m**2*nu**6 + 6*m**2*nu**4*q**2 - 13*m**2*nu**2*q**4 - 16*m**2*q**6 + 3*nu**8 + 5*nu**6*q**2 - 7*nu**4*q**4 - 17*nu**2*q**6 - 8*q**8)/(3*q**2*(M_PV_A**2 + q**2)*(alpha_A*q**4 + nu**2 + q**2)*(M_PV_A**2 + alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)"
+    }
+  },
+  "large_frequency_limits": {
+    "Phi": {
+      "mass": "0",
+      "omega2": "0",
+      "k2": "0"
+    },
+    "A": {
+      "mass": "0",
+      "omega2": "0",
+      "k2": "0"
+    },
+    "Phi_PV": {
+      "mass": "0",
+      "omega2": "0",
+      "k2": "0"
+    }
+  },
+  "photon_zero_momentum_surface_normalized": "2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))",
+  "measure": "Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.",
+  "routing": "Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.",
+  "source_sha256": "9e19c38e054767d7d3f165760acf5b4535a88aa7ac9ba6257cca2d1240ebc4e4",
+  "numerical": [
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.5561507181757863,
+          "omega2": -2.3124383412727325,
+          "k2": -1.4888781377414588
+        },
+        "A": {
+          "mass": 0.6537204504606052,
+          "omega2": 0.16959483124596048,
+          "k2": 0.23003496165097276
+        },
+        "Phi_PV": {
+          "mass": 1.4871041420574316,
+          "omega2": -2.3078257528412034,
+          "k2": -1.479021744149651
+        },
+        "delta_cPhi2": 0.8235602035312737,
+        "delta_cA2": 0.06044013040501228,
+        "difference": 0.7631200731262614,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.5561507181841783,
+          "omega2": -2.312438341272612,
+          "k2": -1.488878138020316
+        },
+        "A": {
+          "mass": 0.6537204504606218,
+          "omega2": 0.16959483124595737,
+          "k2": 0.23003496165096807
+        },
+        "Phi_PV": {
+          "mass": 1.4871041420658049,
+          "omega2": -2.307825752841083,
+          "k2": -1.4790217444285074
+        },
+        "delta_cPhi2": 0.8235602032522962,
+        "delta_cA2": 0.0604401304050107,
+        "difference": 0.7631200728472854,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.789775077616241e-10,
+        "delta_cA2": 1.582067810090848e-15,
+        "difference": 2.7897595344938964e-10
+      },
+      "photon_mass_surface_residual": 8.43769498715119e-15
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 6.069939583222451,
+          "omega2": -2.9982229502979463,
+          "k2": -2.1673751367316934
+        },
+        "A": {
+          "mass": 2.6534325072265954,
+          "omega2": 0.27913177463457506,
+          "k2": 0.34416050973962936
+        },
+        "Phi_PV": {
+          "mass": 5.503521472561543,
+          "omega2": -2.979108708861329,
+          "k2": -2.1288881544735228
+        },
+        "delta_cPhi2": 0.8308478135662529,
+        "delta_cA2": 0.0650287351050543,
+        "difference": 0.7658190784611987,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "refined": {
+        "Phi": {
+          "mass": 6.069939583229678,
+          "omega2": -2.9982229502977953,
+          "k2": -2.167375136968497
+        },
+        "A": {
+          "mass": 2.6534325072266753,
+          "omega2": 0.2791317746345694,
+          "k2": 0.344160509739622
+        },
+        "Phi_PV": {
+          "mass": 5.503521472568682,
+          "omega2": -2.9791087088611783,
+          "k2": -2.1288881547103267
+        },
+        "delta_cPhi2": 0.8308478133292985,
+        "delta_cA2": 0.06502873510505258,
+        "difference": 0.7658190782242459,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.369544560565373e-10,
+        "delta_cA2": 1.7208456881689926e-15,
+        "difference": 2.3695279072200037e-10
+      },
+      "photon_mass_surface_residual": 3.774758283725532e-14
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 24.083783835173257,
+          "omega2": -3.6895038689888797,
+          "k2": -2.8567946256109225
+        },
+        "A": {
+          "mass": 10.653358281363465,
+          "omega2": 0.39311071698149924,
+          "k2": 0.4593625330856507
+        },
+        "Phi_PV": {
+          "mass": 19.425520142899103,
+          "omega2": -3.6159171696276298,
+          "k2": -2.72417353131127
+        },
+        "delta_cPhi2": 0.8327092433779573,
+        "delta_cA2": 0.06625181610415148,
+        "difference": 0.7664574272738058,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "refined": {
+        "Phi": {
+          "mass": 24.083783835179773,
+          "omega2": -3.689503868988698,
+          "k2": -2.856794625808307
+        },
+        "A": {
+          "mass": 10.653358281363838,
+          "omega2": 0.3931107169814909,
+          "k2": 0.45936253308564057
+        },
+        "Phi_PV": {
+          "mass": 19.425520142905178,
+          "omega2": -3.6159171696274495,
+          "k2": -2.7241735315086575
+        },
+        "delta_cPhi2": 0.8327092431803913,
+        "delta_cA2": 0.06625181610414965,
+        "difference": 0.7664574270762416,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.97565963588886e-10,
+        "delta_cA2": 1.8318679906315083e-15,
+        "difference": 1.975641872320466e-10
+      },
+      "photon_mass_surface_residual": 1.616484723854228e-13
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 96.09764209494165,
+          "omega2": -4.382182848065469,
+          "k2": -3.5490057076176007
+        },
+        "A": {
+          "mass": 42.65333958007885,
+          "omega2": 0.5082456873935508,
+          "k2": 0.5748083012191226
+        },
+        "Phi_PV": {
+          "mass": 59.64435280110264,
+          "omega2": -4.135561922879692,
+          "k2": -3.1690829241589724
+        },
+        "delta_cPhi2": 0.8331771404478681,
+        "delta_cA2": 0.06656261382557183,
+        "difference": 0.7666145266222962,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "refined": {
+        "Phi": {
+          "mass": 96.09764209494939,
+          "omega2": -4.3821828480652565,
+          "k2": -3.549005707780375
+        },
+        "A": {
+          "mass": 42.65333958008057,
+          "omega2": 0.5082456873935399,
+          "k2": 0.5748083012191099
+        },
+        "Phi_PV": {
+          "mass": 59.64435280110792,
+          "omega2": -4.135561922879485,
+          "k2": -3.1690829243217533
+        },
+        "delta_cPhi2": 0.8331771402848815,
+        "delta_cA2": 0.06656261382556994,
+        "difference": 0.7666145264593116,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.6298651317470103e-10,
+        "delta_cA2": 1.887379141862766e-15,
+        "difference": 1.6298462579555917e-10
+      },
+      "photon_mass_surface_residual": 6.679101716144942e-13
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 384.11150386689803,
+          "omega2": -5.075212875445175,
+          "k2": -4.2419186009092975
+        },
+        "A": {
+          "mass": 170.65333489562485,
+          "omega2": 0.6236726279502962,
+          "k2": 0.6903132600693959
+        },
+        "Phi_PV": {
+          "mass": 142.59777845160772,
+          "omega2": -4.441120904937786,
+          "k2": -3.4020524820566296
+        },
+        "delta_cPhi2": 0.8332942745358771,
+        "delta_cA2": 0.06664063211909965,
+        "difference": 0.7666536424167775,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "refined": {
+        "Phi": {
+          "mass": 384.11150386691554,
+          "omega2": -5.075212875444933,
+          "k2": -4.241918601042743
+        },
+        "A": {
+          "mass": 170.65333489563264,
+          "omega2": 0.6236726279502827,
+          "k2": 0.6903132600693801
+        },
+        "Phi_PV": {
+          "mass": 142.597778451612,
+          "omega2": -4.441120904937559,
+          "k2": -3.402052482190097
+        },
+        "delta_cPhi2": 0.8332942744021903,
+        "delta_cA2": 0.06664063211909743,
+        "difference": 0.7666536422830929,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.3368683937642345e-10,
+        "delta_cA2": 2.220446049250313e-15,
+        "difference": 1.336846189303742e-10
+      },
+      "photon_mass_surface_residual": 2.7569058147491887e-12
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.4429072078822371,
+          "omega2": -3.5058855919398453,
+          "k2": 0.0005420025145271845
+        },
+        "A": {
+          "mass": 1.4133305066751172,
+          "omega2": 0.4709886988888626,
+          "k2": 0.524559738181308
+        },
+        "Phi_PV": {
+          "mass": 1.3733777846691404,
+          "omega2": -3.5017968200399756,
+          "k2": -0.2016611086747545
+        },
+        "delta_cPhi2": 3.5064275944543724,
+        "delta_cA2": 0.05357103929244539,
+        "difference": 3.452856555161927,
+        "photon_mass_surface": 1.4133305066751467
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.442907207882299,
+          "omega2": -3.5058855919396703,
+          "k2": 0.00054200249337635
+        },
+        "A": {
+          "mass": 1.4133305066751678,
+          "omega2": 0.47098869888885253,
+          "k2": 0.5245597381812969
+        },
+        "Phi_PV": {
+          "mass": 1.3733777846691864,
+          "omega2": -3.5017968200398024,
+          "k2": -0.20166110869595733
+        },
+        "delta_cPhi2": 3.5064275944330467,
+        "delta_cA2": 0.053571039292444333,
+        "difference": 3.4528565551406025,
+        "photon_mass_surface": 1.4133305066751467
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.1325607946209857e-11,
+        "delta_cA2": 1.0547118733938987e-15,
+        "difference": 2.1324275678580307e-11
+      },
+      "photon_mass_surface_residual": 2.1094237467877974e-14
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 5.87108709311754,
+          "omega2": -3.9059383530822545,
+          "k2": 4.849367883577019
+        },
+        "A": {
+          "mass": 10.732455534488302,
+          "omega2": 0.6527235892780114,
+          "k2": 0.8259908059826413
+        },
+        "Phi_PV": {
+          "mass": 5.286484986988504,
+          "omega2": -3.893823818723137,
+          "k2": 3.3282602248720936
+        },
+        "delta_cPhi2": 8.755306236659273,
+        "delta_cA2": 0.17326721670462986,
+        "difference": 8.582039019954642,
+        "photon_mass_surface": 10.732455534488603
+      },
+      "refined": {
+        "Phi": {
+          "mass": 5.871087093117687,
+          "omega2": -3.9059383530820604,
+          "k2": 4.849367883566941
+        },
+        "A": {
+          "mass": 10.732455534488798,
+          "omega2": 0.6527235892779968,
+          "k2": 0.8259908059826259
+        },
+        "Phi_PV": {
+          "mass": 5.286484986988592,
+          "omega2": -3.8938238187229444,
+          "k2": 3.328260224861835
+        },
+        "delta_cPhi2": 8.755306236649002,
+        "delta_cA2": 0.17326721670462908,
+        "difference": 8.582039019944373,
+        "photon_mass_surface": 10.732455534488603
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.0270895245412248e-11,
+        "delta_cA2": 7.771561172376096e-16,
+        "difference": 1.0269118888572848e-11
+      },
+      "photon_mass_surface_residual": 1.9539925233402755e-13
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 29.28293981670226,
+          "omega2": -4.139677815200083,
+          "k2": 16.601068023980098
+        },
+        "A": {
+          "mass": 85.37214767845032,
+          "omega2": 0.7898268757101601,
+          "k2": 1.4012499716838587
+        },
+        "Phi_PV": {
+          "mass": 24.305460804834464,
+          "omega2": -4.110298362588736,
+          "k2": 7.993041119754066
+        },
+        "delta_cPhi2": 20.74074583918018,
+        "delta_cA2": 0.6114230959736986,
+        "difference": 20.129322743206483,
+        "photon_mass_surface": 85.37214767845322
+      },
+      "refined": {
+        "Phi": {
+          "mass": 29.28293981670327,
+          "omega2": -4.139677815199878,
+          "k2": 16.601068023975568
+        },
+        "A": {
+          "mass": 85.37214767845505,
+          "omega2": 0.7898268757101409,
+          "k2": 1.4012499716838367
+        },
+        "Phi_PV": {
+          "mass": 24.305460804835178,
+          "omega2": -4.110298362588534,
+          "k2": 7.993041119749053
+        },
+        "delta_cPhi2": 20.740745839175446,
+        "delta_cA2": 0.6114230959736958,
+        "difference": 20.12932274320175,
+        "photon_mass_surface": 85.37214767845322
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 4.735767333841068e-12,
+        "delta_cA2": 2.7755575615628914e-15,
+        "difference": 4.732214620162267e-12
+      },
+      "photon_mass_surface_residual": 1.8332002582610585e-12
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 188.47938355036405,
+          "omega2": -4.262467308600965,
+          "k2": 41.44600474704335
+        },
+        "A": {
+          "mass": 682.6869740446987,
+          "omega2": 0.8688549801059342,
+          "k2": 2.497264560476226
+        },
+        "Phi_PV": {
+          "mass": 131.9109182599284,
+          "omega2": -4.2041292788674,
+          "k2": 11.812786101794062
+        },
+        "delta_cPhi2": 45.708472055644314,
+        "delta_cA2": 1.6284095803702916,
+        "difference": 44.080062475274026,
+        "photon_mass_surface": 682.6869740447271
+      },
+      "refined": {
+        "Phi": {
+          "mass": 188.47938355037294,
+          "omega2": -4.262467308600755,
+          "k2": 41.446004747042004
+        },
+        "A": {
+          "mass": 682.6869740447426,
+          "omega2": 0.868854980105912,
+          "k2": 2.4972645604761925
+        },
+        "Phi_PV": {
+          "mass": 131.91091825993325,
+          "omega2": -4.204129278867191,
+          "k2": 11.812786101791708
+        },
+        "delta_cPhi2": 45.70847205564276,
+        "delta_cA2": 1.6284095803702805,
+        "difference": 44.08006247527248,
+        "photon_mass_surface": 682.6869740447271
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.5560885913146194e-12,
+        "delta_cA2": 1.1102230246251565e-14,
+        "difference": 1.5489831639570184e-12
+      },
+      "photon_mass_surface_residual": 1.546140993013978e-11
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1403.0762744505403,
+          "omega2": -4.324684667000711,
+          "k2": 91.8641564624207
+        },
+        "A": {
+          "mass": 5461.343605696554,
+          "omega2": 0.9099602130069488,
+          "k2": 4.646729384083741
+        },
+        "Phi_PV": {
+          "mass": 596.1941945473554,
+          "omega2": -4.232743757400485,
+          "k2": 15.316562204503601
+        },
+        "delta_cPhi2": 96.1888411294214,
+        "delta_cA2": 3.7367691710767925,
+        "difference": 92.45207195834462,
+        "photon_mass_surface": 5461.343605696823
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1403.0762744506217,
+          "omega2": -4.324684667000497,
+          "k2": 91.86415646242203
+        },
+        "A": {
+          "mass": 5461.343605696953,
+          "omega2": 0.9099602130069252,
+          "k2": 4.646729384083695
+        },
+        "Phi_PV": {
+          "mass": 596.1941945473751,
+          "omega2": -4.232743757400275,
+          "k2": 15.316562204502658
+        },
+        "delta_cPhi2": 96.18884112942253,
+        "delta_cA2": 3.73676917107677,
+        "difference": 92.45207195834575,
+        "photon_mass_surface": 5461.343605696823
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.1226575225009583e-12,
+        "delta_cA2": 2.2648549702353193e-14,
+        "difference": 1.1368683772161603e-12
+      },
+      "photon_mass_surface_residual": 1.3005774235352874e-10
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.4907068875036757,
+          "omega2": -2.159411158054484,
+          "k2": 1.3518918263014459
+        },
+        "A": {
+          "mass": 1.40028008402798,
+          "omega2": 0.23828537752186263,
+          "k2": 0.28796217656273937
+        },
+        "Phi_PV": {
+          "mass": 1.4211034239730556,
+          "omega2": -2.155572037813123,
+          "k2": 1.1487486059509315
+        },
+        "delta_cPhi2": 3.51130298435593,
+        "delta_cA2": 0.04967679904087674,
+        "difference": 3.461626185315053,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.4907068875120666,
+          "omega2": -2.1594111580543687,
+          "k2": 1.3518918260505384
+        },
+        "A": {
+          "mass": 1.4002800840280303,
+          "omega2": 0.23828537752185872,
+          "k2": 0.28796217656273465
+        },
+        "Phi_PV": {
+          "mass": 1.4211034239814309,
+          "omega2": -2.1555720378130077,
+          "k2": 1.148748605699973
+        },
+        "delta_cPhi2": 3.511302984104907,
+        "delta_cA2": 0.049676799040875935,
+        "difference": 3.461626185064031,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.5102275813537744e-10,
+        "delta_cA2": 8.049116928532385e-16,
+        "difference": 2.5102186995695774e-10
+      },
+      "photon_mass_surface_residual": 2.042810365310288e-14
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 5.926372526104638,
+          "omega2": -2.557843192765345,
+          "k2": 6.209524800460029
+        },
+        "A": {
+          "mass": 10.722409238610187,
+          "omega2": 0.41660017899824703,
+          "k2": 0.5906298263570245
+        },
+        "Phi_PV": {
+          "mass": 5.341546137352021,
+          "omega2": -2.546003929364952,
+          "k2": 4.686931553975027
+        },
+        "delta_cPhi2": 8.767367993225374,
+        "delta_cA2": 0.17402964735877752,
+        "difference": 8.593338345866597,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "refined": {
+        "Phi": {
+          "mass": 5.926372526111876,
+          "omega2": -2.5578431927652088,
+          "k2": 6.209524800247087
+        },
+        "A": {
+          "mass": 10.722409238610682,
+          "omega2": 0.41660017899823854,
+          "k2": 0.5906298263570158
+        },
+        "Phi_PV": {
+          "mass": 5.341546137359201,
+          "omega2": -2.5460039293648165,
+          "k2": 4.686931553761906
+        },
+        "delta_cPhi2": 8.767367993012297,
+        "delta_cA2": 0.17402964735877724,
+        "difference": 8.59333834565352,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.1307755559973884e-10,
+        "delta_cA2": 2.7755575615628914e-16,
+        "difference": 2.1307755559973884e-10
+      },
+      "photon_mass_surface_residual": 1.9539925233402755e-13
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 29.34260703521623,
+          "omega2": -2.7914942106686076,
+          "k2": 17.9626343031003
+        },
+        "A": {
+          "mass": 85.36626331241294,
+          "omega2": 0.5534516734182466,
+          "k2": 1.1668895818825016
+        },
+        "Phi_PV": {
+          "mass": 24.364580071248334,
+          "omega2": -2.7623951201747965,
+          "k2": 9.352624228903071
+        },
+        "delta_cPhi2": 20.754128513768908,
+        "delta_cA2": 0.6134379084642549,
+        "difference": 20.140690605304652,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "refined": {
+        "Phi": {
+          "mass": 29.34260703522315,
+          "omega2": -2.7914942106684597,
+          "k2": 17.962634302923107
+        },
+        "A": {
+          "mass": 85.36626331241769,
+          "omega2": 0.5534516734182336,
+          "k2": 1.1668895818824856
+        },
+        "Phi_PV": {
+          "mass": 24.36458007125497,
+          "omega2": -2.762395120174649,
+          "k2": 9.352624228725396
+        },
+        "delta_cPhi2": 20.754128513591567,
+        "delta_cA2": 0.613437908464252,
+        "difference": 20.140690605127315,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.773408087046846e-10,
+        "delta_cA2": 2.9976021664879227e-15,
+        "difference": 1.773372559910058e-10
+      },
+      "photon_mass_surface_residual": 1.8332002582610585e-12
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 188.54135304077198,
+          "omega2": -2.914280385905504,
+          "k2": 42.80776369354005
+        },
+        "A": {
+          "mass": 682.6838970527442,
+          "omega2": 0.6324691927105568,
+          "k2": 2.263112627924029
+        },
+        "Phi_PV": {
+          "mass": 131.971796830864,
+          "omega2": -2.856223352818645,
+          "k2": 13.172410038144381
+        },
+        "delta_cPhi2": 45.72204407944556,
+        "delta_cA2": 1.630643435213472,
+        "difference": 44.09140064423209,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "refined": {
+        "Phi": {
+          "mass": 188.5413530407857,
+          "omega2": -2.91428038590535,
+          "k2": 42.80776369339462
+        },
+        "A": {
+          "mass": 682.6838970527881,
+          "omega2": 0.6324691927105409,
+          "k2": 2.2631126279240026
+        },
+        "Phi_PV": {
+          "mass": 131.97179683087376,
+          "omega2": -2.856223352818492,
+          "k2": 13.172410037997931
+        },
+        "delta_cPhi2": 45.72204407929997,
+        "delta_cA2": 1.6306434352134618,
+        "difference": 44.091400644086505,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.4559020655724453e-10,
+        "delta_cA2": 1.021405182655144e-14,
+        "difference": 1.4558310112988693e-10
+      },
+      "photon_mass_surface_residual": 1.546140993013978e-11
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1403.1394105153972,
+          "omega2": -2.976497635313368,
+          "k2": 93.22594011296957
+        },
+        "A": {
+          "mass": 5461.342049274117,
+          "omega2": 0.6735740663929723,
+          "k2": 4.412607347598722
+        },
+        "Phi_PV": {
+          "mass": 596.2556096392306,
+          "omega2": -2.884837774399863,
+          "k2": 16.676188051965624
+        },
+        "delta_cPhi2": 96.20243774828293,
+        "delta_cA2": 3.7390332812057494,
+        "difference": 92.46340446707718,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1403.1394105154827,
+          "omega2": -2.9764976353132084,
+          "k2": 93.22594011285189
+        },
+        "A": {
+          "mass": 5461.342049274517,
+          "omega2": 0.673574066392955,
+          "k2": 4.412607347598682
+        },
+        "Phi_PV": {
+          "mass": 596.2556096392542,
+          "omega2": -2.8848377743997085,
+          "k2": 16.676188051845678
+        },
+        "delta_cPhi2": 96.2024377481651,
+        "delta_cA2": 3.7390332812057268,
+        "difference": 92.46340446695937,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.1783640729845501e-10,
+        "delta_cA2": 2.2648549702353193e-14,
+        "difference": 1.178079855890246e-10
+      },
+      "photon_mass_surface_residual": 1.3005774235352874e-10
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.6622797627574808,
+          "omega2": -2.1594111580544837,
+          "k2": 1.408799578874505
+        },
+        "A": {
+          "mass": 1.400280084027981,
+          "omega2": 0.23828537752186263,
+          "k2": 0.2879621765627394
+        },
+        "Phi_PV": {
+          "mass": 1.5925357554697541,
+          "omega2": -2.155572037813123,
+          "k2": 1.205272152611858
+        },
+        "delta_cPhi2": 3.5682107369289886,
+        "delta_cA2": 0.049676799040876796,
+        "difference": 3.5185339378881118,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.6622797627658763,
+          "omega2": -2.1594111580543656,
+          "k2": 1.4087995786236145
+        },
+        "A": {
+          "mass": 1.4002800840280365,
+          "omega2": 0.23828537752185874,
+          "k2": 0.2879621765627346
+        },
+        "Phi_PV": {
+          "mass": 1.5925357554781325,
+          "omega2": -2.1555720378130054,
+          "k2": 1.2052721523609116
+        },
+        "delta_cPhi2": 3.56821073667798,
+        "delta_cA2": 0.04967679904087585,
+        "difference": 3.518533937637104,
+        "photon_mass_surface": 1.4002800840280099
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.5100854728066224e-10,
+        "delta_cA2": 9.43689570931383e-16,
+        "difference": 2.5100765910224254e-10
+      },
+      "photon_mass_surface_residual": 2.6645352591003757e-14
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 7.454236571105016,
+          "omega2": -2.557843192765344,
+          "k2": 8.663574035595882
+        },
+        "A": {
+          "mass": 10.722409238610211,
+          "omega2": 0.4166001789982471,
+          "k2": 0.5906298263570245
+        },
+        "Phi_PV": {
+          "mass": 6.8531198415575965,
+          "omega2": -2.546003929364951,
+          "k2": 7.099384179884428
+        },
+        "delta_cPhi2": 11.221417228361226,
+        "delta_cA2": 0.17402964735877746,
+        "difference": 11.047387581002448,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "refined": {
+        "Phi": {
+          "mass": 7.454236571112306,
+          "omega2": -2.5578431927652034,
+          "k2": 8.663574035383059
+        },
+        "A": {
+          "mass": 10.722409238610824,
+          "omega2": 0.41660017899823876,
+          "k2": 0.5906298263570152
+        },
+        "Phi_PV": {
+          "mass": 6.853119841564816,
+          "omega2": -2.5460039293648116,
+          "k2": 7.099384179671382
+        },
+        "delta_cPhi2": 11.221417228148262,
+        "delta_cA2": 0.17402964735877646,
+        "difference": 11.047387580789485,
+        "photon_mass_surface": 10.722409238610487
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.1296386876201723e-10,
+        "delta_cA2": 9.992007221626409e-16,
+        "difference": 2.1296386876201723e-10
+      },
+      "photon_mass_surface_residual": 3.375077994860476e-13
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 39.09639578398068,
+          "omega2": -2.791494210668606,
+          "k2": 37.0912471274918
+        },
+        "A": {
+          "mass": 85.3662633124134,
+          "omega2": 0.553451673418247,
+          "k2": 1.1668895818825016
+        },
+        "Phi_PV": {
+          "mass": 33.08444054100309,
+          "omega2": -2.762395120174795,
+          "k2": 26.12573395163114
+        },
+        "delta_cPhi2": 39.8827413381604,
+        "delta_cA2": 0.6134379084642546,
+        "difference": 39.269303429696144,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "refined": {
+        "Phi": {
+          "mass": 39.09639578398815,
+          "omega2": -2.791494210668451,
+          "k2": 37.091247127315235
+        },
+        "A": {
+          "mass": 85.36626331242034,
+          "omega2": 0.5534516734182341,
+          "k2": 1.1668895818824825
+        },
+        "Phi_PV": {
+          "mass": 33.084440541010096,
+          "omega2": -2.76239512017464,
+          "k2": 26.125733951453718
+        },
+        "delta_cPhi2": 39.88274133798369,
+        "delta_cA2": 0.6134379084642484,
+        "difference": 39.26930342951944,
+        "photon_mass_surface": 85.36626331241585
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.7671197838353692e-10,
+        "delta_cA2": 6.217248937900877e-15,
+        "difference": 1.7670487295617932e-10
+      },
+      "photon_mass_surface_residual": 4.490630090003833e-12
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 238.41683754417426,
+          "omega2": -2.9142803859055024,
+          "k2": 144.5049488802639
+        },
+        "A": {
+          "mass": 682.6838970527514,
+          "omega2": 0.6324691927105572,
+          "k2": 2.263112627924028
+        },
+        "Phi_PV": {
+          "mass": 163.20582136532227,
+          "omega2": -2.8562233528186427,
+          "k2": 75.11460215400704
+        },
+        "delta_cPhi2": 147.4192292661694,
+        "delta_cA2": 1.6306434352134707,
+        "difference": 145.78858583095592,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "refined": {
+        "Phi": {
+          "mass": 238.41683754419418,
+          "omega2": -2.914280385905335,
+          "k2": 144.5049488801214
+        },
+        "A": {
+          "mass": 682.6838970528286,
+          "omega2": 0.6324691927105415,
+          "k2": 2.263112627923989
+        },
+        "Phi_PV": {
+          "mass": 163.20582136533568,
+          "omega2": -2.8562233528184797,
+          "k2": 75.11460215386094
+        },
+        "delta_cPhi2": 147.41922926602672,
+        "delta_cA2": 1.6306434352134473,
+        "difference": 145.78858583081328,
+        "photon_mass_surface": 682.6838970527726
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.4267698134062812e-10,
+        "delta_cA2": 2.3314683517128287e-14,
+        "difference": 1.4264855963119771e-10
+      },
+      "photon_mass_surface_residual": 5.5933924159035087e-11
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1629.0769714316405,
+          "omega2": -2.9764976353133634,
+          "k2": 554.3769666226807
+        },
+        "A": {
+          "mass": 5461.342049274219,
+          "omega2": 0.6735740663929729,
+          "k2": 4.412607347598724
+        },
+        "Phi_PV": {
+          "mass": 671.6281267452099,
+          "omega2": -2.8848377743998608,
+          "k2": 166.93118524805078
+        },
+        "delta_cPhi2": 557.353464257994,
+        "delta_cA2": 3.7390332812057516,
+        "difference": 553.6144309767883,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1629.0769714317992,
+          "omega2": -2.976497635313192,
+          "k2": 554.3769666225762
+        },
+        "A": {
+          "mass": 5461.342049275061,
+          "omega2": 0.6735740663929554,
+          "k2": 4.412607347598654
+        },
+        "Phi_PV": {
+          "mass": 671.6281267452603,
+          "omega2": -2.8848377743996947,
+          "k2": 166.9311852479305
+        },
+        "delta_cPhi2": 557.3534642578894,
+        "delta_cA2": 3.7390332812056988,
+        "difference": 553.6144309766837,
+        "photon_mass_surface": 5461.342049274387
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.0459189070388675e-10,
+        "delta_cA2": 5.284661597215745e-14,
+        "difference": 1.0459189070388675e-10
+      },
+      "photon_mass_surface_residual": 6.739355740137398e-10
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.3845778429219813,
+          "omega2": -2.312438341272733,
+          "k2": -1.1713462318532486
+        },
+        "A": {
+          "mass": 0.6537204504606048,
+          "omega2": 0.16959483124596045,
+          "k2": 0.23003496165097276
+        },
+        "Phi_PV": {
+          "mass": 1.3156718105607332,
+          "omega2": -2.3078257528412043,
+          "k2": -1.1615271594565522
+        },
+        "delta_cPhi2": 1.1410921094194844,
+        "delta_cA2": 0.06044013040501231,
+        "difference": 1.080651979014472,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.3845778429303688,
+          "omega2": -2.312438341272614,
+          "k2": -1.1713462321321104
+        },
+        "A": {
+          "mass": 0.6537204504606197,
+          "omega2": 0.1695948312459573,
+          "k2": 0.23003496165096807
+        },
+        "Phi_PV": {
+          "mass": 1.3156718105691037,
+          "omega2": -2.3078257528410853,
+          "k2": -1.1615271597354142
+        },
+        "delta_cPhi2": 1.1410921091405035,
+        "delta_cA2": 0.060440130405010756,
+        "difference": 1.0806519787354927,
+        "photon_mass_surface": 0.6537204504606133
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.78980838430698e-10,
+        "delta_cA2": 1.5543122344752192e-15,
+        "difference": 2.789792841184635e-10
+      },
+      "photon_mass_surface_residual": 6.328271240363392e-15
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 4.5420755382220745,
+          "omega2": -2.998222950297948,
+          "k2": -1.3273957696592604
+        },
+        "A": {
+          "mass": 2.653432507226592,
+          "omega2": 0.279131774634575,
+          "k2": 0.3441605097396294
+        },
+        "Phi_PV": {
+          "mass": 3.9919477683559705,
+          "omega2": -2.97910870886133,
+          "k2": -1.2908558757137232
+        },
+        "delta_cPhi2": 1.6708271806386876,
+        "delta_cA2": 0.06502873510505441,
+        "difference": 1.6057984455336332,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "refined": {
+        "Phi": {
+          "mass": 4.5420755382292555,
+          "omega2": -2.9982229502978024,
+          "k2": -1.3273957698960805
+        },
+        "A": {
+          "mass": 2.6534325072266536,
+          "omega2": 0.27913177463456934,
+          "k2": 0.344160509739622
+        },
+        "Phi_PV": {
+          "mass": 3.9919477683630835,
+          "omega2": -2.979108708861184,
+          "k2": -1.2908558759505442
+        },
+        "delta_cPhi2": 1.6708271804017218,
+        "delta_cA2": 0.06502873510505264,
+        "difference": 1.6057984452966692,
+        "photon_mass_surface": 2.6534325072266376
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.369657803313885e-10,
+        "delta_cA2": 1.7763568394002505e-15,
+        "difference": 2.369640039745491e-10
+      },
+      "photon_mass_surface_residual": 1.5987211554602254e-14
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 14.329995086408857,
+          "omega2": -3.689503868988882,
+          "k2": -1.255633630469481
+        },
+        "A": {
+          "mass": 10.653358281363444,
+          "omega2": 0.39311071698149913,
+          "k2": 0.4593625330856508
+        },
+        "Phi_PV": {
+          "mass": 10.705659673144408,
+          "omega2": -3.615917169627632,
+          "k2": -1.170913360692222
+        },
+        "delta_cPhi2": 2.433870238519401,
+        "delta_cA2": 0.06625181610415165,
+        "difference": 2.3676184224152492,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "refined": {
+        "Phi": {
+          "mass": 14.329995086415064,
+          "omega2": -3.6895038689887123,
+          "k2": -1.255633630666905
+        },
+        "A": {
+          "mass": 10.653358281363687,
+          "omega2": 0.39311071698149086,
+          "k2": 0.4593625330856407
+        },
+        "Phi_PV": {
+          "mass": 10.70565967315037,
+          "omega2": -3.6159171696274623,
+          "k2": -1.1709133608896478
+        },
+        "delta_cPhi2": 2.4338702383218074,
+        "delta_cA2": 0.06625181610414982,
+        "difference": 2.3676184222176575,
+        "photon_mass_surface": 10.653358281363676
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.975934971198967e-10,
+        "delta_cA2": 1.8318679906315083e-15,
+        "difference": 1.975917207630573e-10
+      },
+      "photon_mass_surface_residual": 1.0658141036401503e-14
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 46.222157591540274,
+          "omega2": -4.382182848065472,
+          "k2": -1.0751305435436274
+        },
+        "A": {
+          "mass": 42.65333958007873,
+          "omega2": 0.5082456873935507,
+          "k2": 0.5748083012191226
+        },
+        "Phi_PV": {
+          "mass": 28.41032826664505,
+          "omega2": -4.135561922879696,
+          "k2": -1.0037005693782513
+        },
+        "delta_cPhi2": 3.3070523045218447,
+        "delta_cA2": 0.06656261382557194,
+        "difference": 3.240489690696273,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "refined": {
+        "Phi": {
+          "mass": 46.22215759154624,
+          "omega2": -4.3821828480652805,
+          "k2": -1.0751305437064678
+        },
+        "A": {
+          "mass": 42.65333958007972,
+          "omega2": 0.5082456873935396,
+          "k2": 0.5748083012191101
+        },
+        "Phi_PV": {
+          "mass": 28.41032826665009,
+          "omega2": -4.135561922879505,
+          "k2": -1.0037005695410983
+        },
+        "delta_cPhi2": 3.3070523043588125,
+        "delta_cA2": 0.0665626138255705,
+        "difference": 3.240489690533242,
+        "photon_mass_surface": 42.6533395800799
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.630322543633156e-10,
+        "delta_cA2": 1.4432899320127035e-15,
+        "difference": 1.6303092209568604e-10
+      },
+      "photon_mass_surface_residual": -1.8474111129762605e-13
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 158.17394295066845,
+          "omega2": -5.07521287544518,
+          "k2": -0.8581922232221317
+        },
+        "A": {
+          "mass": 170.65333489562425,
+          "omega2": 0.6236726279502961,
+          "k2": 0.690313260069396
+        },
+        "Phi_PV": {
+          "mass": 67.225261345634,
+          "omega2": -4.441120904937788,
+          "k2": -0.9019670631103048
+        },
+        "delta_cPhi2": 4.217020652223049,
+        "delta_cA2": 0.06664063211909987,
+        "difference": 4.150380020103949,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "refined": {
+        "Phi": {
+          "mass": 158.1739429506767,
+          "omega2": -5.075212875444967,
+          "k2": -0.8581922233556767
+        },
+        "A": {
+          "mass": 170.65333489562846,
+          "omega2": 0.6236726279502821,
+          "k2": 0.6903132600693802
+        },
+        "Phi_PV": {
+          "mass": 67.22526134563799,
+          "omega2": -4.441120904937585,
+          "k2": -0.901967063243857
+        },
+        "delta_cPhi2": 4.21702065208929,
+        "delta_cA2": 0.0666406321190981,
+        "difference": 4.150380019970192,
+        "photon_mass_surface": 170.65333489562988
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.3375878182841916e-10,
+        "delta_cA2": 1.7763568394002505e-15,
+        "difference": 1.3375700547157976e-10
+      },
+      "photon_mass_surface_residual": -1.4210854715202004e-12
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 1,
+      "coarse": {
+        "Phi": {
+          "mass": 1.6489798535229594,
+          "omega2": -2.06109311216686,
+          "k2": 3.904285249731605
+        },
+        "A": {
+          "mass": 1.9117977822546406,
+          "omega2": 0.26936265354796934,
+          "k2": 0.3517608865775879
+        },
+        "Phi_PV": {
+          "mass": 1.5787411827135431,
+          "omega2": -2.05769376722912,
+          "k2": 3.4903034572335683
+        },
+        "delta_cPhi2": 5.965378361898464,
+        "delta_cA2": 0.08239823302961857,
+        "difference": 5.882980128868846,
+        "photon_mass_surface": 1.9117977822546814
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1.6489798535313551,
+          "omega2": -2.061093112166746,
+          "k2": 3.904285249508653
+        },
+        "A": {
+          "mass": 1.9117977822547203,
+          "omega2": 0.2693626535479646,
+          "k2": 0.35176088657758264
+        },
+        "Phi_PV": {
+          "mass": 1.5787411827219238,
+          "omega2": -2.057693767229006,
+          "k2": 3.490303457010516
+        },
+        "delta_cPhi2": 5.965378361675399,
+        "delta_cA2": 0.08239823302961802,
+        "difference": 5.882980128645781,
+        "photon_mass_surface": 1.9117977822546814
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 2.2306512192926675e-10,
+        "delta_cA2": 5.551115123125783e-16,
+        "difference": 2.2306512192926675e-10
+      },
+      "photon_mass_surface_residual": 3.885780586188048e-14
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 2,
+      "coarse": {
+        "Phi": {
+          "mass": 7.318407666462566,
+          "omega2": -2.37213662021933,
+          "k2": 14.734034600463051
+        },
+        "A": {
+          "mass": 15.102723038795713,
+          "omega2": 0.43255500464063323,
+          "k2": 0.7731405985354588
+        },
+        "Phi_PV": {
+          "mass": 6.702957629098278,
+          "omega2": -2.3625568905928533,
+          "k2": 11.673196168054975
+        },
+        "delta_cPhi2": 17.10617122068238,
+        "delta_cA2": 0.34058559389482557,
+        "difference": 16.765585626787555,
+        "photon_mass_surface": 15.10272303879611
+      },
+      "refined": {
+        "Phi": {
+          "mass": 7.318407666469861,
+          "omega2": -2.372136620219198,
+          "k2": 14.73403460027399
+        },
+        "A": {
+          "mass": 15.102723038796553,
+          "omega2": 0.43255500464062396,
+          "k2": 0.7731405985354469
+        },
+        "Phi_PV": {
+          "mass": 6.702957629105513,
+          "omega2": -2.362556890592722,
+          "k2": 11.67319616786556
+        },
+        "delta_cPhi2": 17.106171220493188,
+        "delta_cA2": 0.34058559389482296,
+        "difference": 16.765585626598366,
+        "photon_mass_surface": 15.10272303879611
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.8919266153716308e-10,
+        "delta_cA2": 2.609024107869118e-15,
+        "difference": 1.8918910882348428e-10
+      },
+      "photon_mass_surface_residual": 4.4231285301066237e-13
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 4,
+      "coarse": {
+        "Phi": {
+          "mass": 39.48871271435449,
+          "omega2": -2.542803951766667,
+          "k2": 42.062419320428745
+        },
+        "A": {
+          "mass": 120.68926998593565,
+          "omega2": 0.5387540863229235,
+          "k2": 1.5652452500884793
+        },
+        "Phi_PV": {
+          "mass": 33.40579325069795,
+          "omega2": -2.5206668742460177,
+          "k2": 23.704787631257993
+        },
+        "delta_cPhi2": 44.60522327219541,
+        "delta_cA2": 1.0264911637655558,
+        "difference": 43.578732108429854,
+        "photon_mass_surface": 120.68926998593949
+      },
+      "refined": {
+        "Phi": {
+          "mass": 39.488712714362,
+          "omega2": -2.5428039517665253,
+          "k2": 42.062419320271765
+        },
+        "A": {
+          "mass": 120.68926998594385,
+          "omega2": 0.5387540863229107,
+          "k2": 1.5652452500884557
+        },
+        "Phi_PV": {
+          "mass": 33.40579325070508,
+          "omega2": -2.520666874245877,
+          "k2": 23.704787631100004
+        },
+        "delta_cPhi2": 44.60522327203829,
+        "delta_cA2": 1.0264911637655452,
+        "difference": 43.578732108272746,
+        "photon_mass_surface": 120.68926998593949
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.5712231515863095e-10,
+        "delta_cA2": 1.0658141036401503e-14,
+        "difference": 1.5710810430391575e-10
+      },
+      "photon_mass_surface_residual": 4.362732397567015e-12
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 8,
+      "coarse": {
+        "Phi": {
+          "mass": 263.06667950169,
+          "omega2": -2.6303976920471195,
+          "k2": 101.23604139289675
+        },
+        "A": {
+          "mass": 965.4414283892359,
+          "omega2": 0.5961101834486688,
+          "k2": 3.0959994007953533
+        },
+        "Phi_PV": {
+          "mass": 184.94737645841764,
+          "omega2": -2.5876219466962826,
+          "k2": 31.851866335487262
+        },
+        "delta_cPhi2": 103.86643908494388,
+        "delta_cA2": 2.4998892173466842,
+        "difference": 101.3665498675972,
+        "photon_mass_surface": 965.4414283892734
+      },
+      "refined": {
+        "Phi": {
+          "mass": 263.0666795017092,
+          "omega2": -2.630397692046971,
+          "k2": 101.23604139276867
+        },
+        "A": {
+          "mass": 965.441428389311,
+          "omega2": 0.5961101834486541,
+          "k2": 3.095999400795311
+        },
+        "Phi_PV": {
+          "mass": 184.94737645843082,
+          "omega2": -2.5876219466961374,
+          "k2": 31.851866335357062
+        },
+        "delta_cPhi2": 103.86643908481564,
+        "delta_cA2": 2.499889217346657,
+        "difference": 101.36654986746898,
+        "photon_mass_surface": 965.4414283892734
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.2823875294998288e-10,
+        "delta_cA2": 2.708944180085382e-14,
+        "difference": 1.2822454209526768e-10
+      },
+      "photon_mass_surface_residual": 3.7630343285854906e-11
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "coarse": {
+        "Phi": {
+          "mass": 1977.8600513361966,
+          "omega2": -2.67449151165613,
+          "k2": 222.24179353138865
+        },
+        "A": {
+          "mass": 7723.494168093507,
+          "omega2": 0.625372892506138,
+          "k2": 6.12460424954339
+        },
+        "Phi_PV": {
+          "mass": 840.4291152315768,
+          "omega2": -2.60790468349698,
+          "k2": 37.283120124589765
+        },
+        "delta_cPhi2": 224.91628504304478,
+        "delta_cA2": 5.499231357037252,
+        "difference": 219.41705368600753,
+        "photon_mass_surface": 7723.494168093867
+      },
+      "refined": {
+        "Phi": {
+          "mass": 1977.8600513363317,
+          "omega2": -2.674491511655981,
+          "k2": 222.24179353128667
+        },
+        "A": {
+          "mass": 7723.494168094182,
+          "omega2": 0.6253728925061223,
+          "k2": 6.124604249543317
+        },
+        "Phi_PV": {
+          "mass": 840.4291152316156,
+          "omega2": -2.607904683496833,
+          "k2": 37.2831201244833
+        },
+        "delta_cPhi2": 224.91628504294266,
+        "delta_cA2": 5.499231357037195,
+        "difference": 219.41705368590547,
+        "photon_mass_surface": 7723.494168093867
+      },
+      "shift_refinement_abs_change": {
+        "delta_cPhi2": 1.021192019834416e-10,
+        "delta_cA2": 5.684341886080802e-14,
+        "difference": 1.0206235856458079e-10
+      },
+      "photon_mass_surface_residual": 3.1468516681343317e-10
+    }
+  ],
+  "pv_photon_determinants": [
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 13.22989825700423,
+        "omega2": 0.5812227621593825,
+        "k2": 0.611002302226572,
+        "delta_cA2": 0.029779540067189525,
+        "boundary_surface": 13.229898257003903
+      },
+      "refined": {
+        "mass": 13.229898257004344,
+        "omega2": 0.5812227621593683,
+        "k2": 0.6110023022265557,
+        "delta_cA2": 0.029779540067187416,
+        "boundary_surface": 13.229898257003903
+      },
+      "mass_surface_residual": 4.405364961712621e-13,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 142.59777845160772,
+            "omega2": -4.441120904937786,
+            "k2": -3.4020524820566296,
+            "delta_cPhi2": 1.0390684228811562,
+            "delta_cA2": 0.029779540067189525,
+            "difference": 1.0092888828139666,
+            "Pi_A_zero": 13.22989825700423
+          },
+          "refined": {
+            "mass": 142.597778451612,
+            "omega2": -4.441120904937559,
+            "k2": -3.402052482190097,
+            "delta_cPhi2": 1.0390684227474623,
+            "delta_cA2": 0.029779540067187416,
+            "difference": 1.0092888826802748,
+            "Pi_A_zero": 13.229898257004344
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.3369394480378105e-10,
+            "delta_cA2": 2.1094237467877974e-15,
+            "difference": 1.336917243577318e-10
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 238.31315878321243,
+            "omega2": -4.828081164659748,
+            "k2": -3.8606988077019286,
+            "delta_cPhi2": 0.9673823569578195,
+            "delta_cA2": 0.029779540067189525,
+            "difference": 0.93760281689063,
+            "Pi_A_zero": 13.22989825700423
+          },
+          "refined": {
+            "mass": 238.31315878321885,
+            "omega2": -4.828081164659509,
+            "k2": -3.86069880783538,
+            "delta_cPhi2": 0.9673823568241291,
+            "delta_cA2": 0.029779540067187416,
+            "difference": 0.9376028167569417,
+            "Pi_A_zero": 13.229898257004344
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.3369039209010225e-10,
+            "delta_cA2": 2.1094237467877974e-15,
+            "difference": 1.3368828266635546e-10
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 64,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 2.2123929806608658,
+        "omega2": 0.6131246076079805,
+        "k2": 0.6137082636475386,
+        "delta_cA2": 0.0005836560395581225,
+        "boundary_surface": 2.212392980660752
+      },
+      "refined": {
+        "mass": 2.2123929806605247,
+        "omega2": 0.6131246076079644,
+        "k2": 0.6137082636475222,
+        "delta_cA2": 0.0005836560395577894,
+        "boundary_surface": 2.212392980660752
+      },
+      "mass_surface_residual": -2.2737367544323206e-13,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 392.7885717822618,
+            "omega2": -4.593931089342688,
+            "k2": -3.5082968508375916,
+            "delta_cPhi2": 1.0856342385050968,
+            "delta_cA2": 0.0005836560395581225,
+            "difference": 1.0850505824655388,
+            "Pi_A_zero": 2.2123929806608658
+          },
+          "refined": {
+            "mass": 392.788571782262,
+            "omega2": -4.59393108934245,
+            "k2": -3.5082968509267403,
+            "delta_cPhi2": 1.08563423841571,
+            "delta_cA2": 0.0005836560395577894,
+            "difference": 1.0850505823761523,
+            "Pi_A_zero": 2.2123929806605247
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.938672024783045e-11,
+            "delta_cA2": 3.3306690738754696e-16,
+            "difference": 8.938649820322553e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 1040.6142585068474,
+            "omega2": -5.251968799646994,
+            "k2": -4.176642419387094,
+            "delta_cPhi2": 1.0753263802598996,
+            "delta_cA2": 0.0005836560395581225,
+            "difference": 1.0747427242203416,
+            "Pi_A_zero": 2.2123929806608658
+          },
+          "refined": {
+            "mass": 1040.614258506848,
+            "omega2": -5.251968799646727,
+            "k2": -4.176642419476211,
+            "delta_cPhi2": 1.075326380170516,
+            "delta_cA2": 0.0005836560395577894,
+            "difference": 1.0747427241309582,
+            "Pi_A_zero": 2.2123929806605247
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.93836116233615e-11,
+            "delta_cA2": 3.3306690738754696e-16,
+            "difference": 8.938338957875658e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "1",
+        "alpha_Phi": 0,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 256,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 0.15154729040114034,
+        "omega2": 0.6135093767984204,
+        "k2": 0.6135120609963086,
+        "delta_cA2": 2.6841978881808615e-06,
+        "boundary_surface": 0.15154729038476944
+      },
+      "refined": {
+        "mass": 0.15154729039932135,
+        "omega2": 0.6135093767984042,
+        "k2": 0.6135120609962923,
+        "delta_cA2": 2.684197888069839e-06,
+        "boundary_surface": 0.15154729038476944
+      },
+      "mass_surface_residual": 1.4551915228366852e-11,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 668.0687051300117,
+            "omega2": -4.60522910356362,
+            "k2": -3.515852927528692,
+            "delta_cPhi2": 1.0893761760349285,
+            "delta_cA2": 2.6841978881808615e-06,
+            "difference": 1.0893734918370404,
+            "Pi_A_zero": 0.15154729040114034
+          },
+          "refined": {
+            "mass": 668.0687051300073,
+            "omega2": -4.605229103563384,
+            "k2": -3.5158529275882553,
+            "delta_cPhi2": 1.0893761759751288,
+            "delta_cA2": 2.684197888069839e-06,
+            "difference": 1.0893734917772409,
+            "Pi_A_zero": 0.15154729039932135
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 5.979972073077988e-11,
+            "delta_cA2": 1.1102230246251565e-16,
+            "difference": 5.979949868617496e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 2119.061117203265,
+            "omega2": -5.2955148182530385,
+            "k2": -4.206030352340547,
+            "delta_cPhi2": 1.0894844659124914,
+            "delta_cA2": 2.6841978881808615e-06,
+            "difference": 1.0894817817146032,
+            "Pi_A_zero": 0.15154729040114034
+          },
+          "refined": {
+            "mass": 2119.0611172032513,
+            "omega2": -5.2955148182527685,
+            "k2": -4.206030352400078,
+            "delta_cPhi2": 1.0894844658526903,
+            "delta_cA2": 2.684197888069839e-06,
+            "difference": 1.0894817816548024,
+            "Pi_A_zero": 0.15154729039932135
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 5.980105299840943e-11,
+            "delta_cA2": 1.1102230246251565e-16,
+            "difference": 5.980083095380451e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "masses": [
+        0.05,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.333325,
+        0.333325
+      ],
+      "coarse": {
+        "mass": 0.018805600646601306,
+        "omega2": 0.7766908074038285,
+        "k2": 1.1132930346322016,
+        "delta_cA2": 0.3366022272283732,
+        "boundary_surface": 0.0188056006475108
+      },
+      "refined": {
+        "mass": 0.01880560064682868,
+        "omega2": 0.7766908074038078,
+        "k2": 1.1132930346321732,
+        "delta_cA2": 0.3366022272283654,
+        "boundary_surface": 0.0188056006475108
+      },
+      "mass_surface_residual": -6.821210263296962e-13,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 596.1941945473554,
+            "omega2": -4.232743757400485,
+            "k2": 15.316562204503601,
+            "delta_cPhi2": 19.549305961904086,
+            "delta_cA2": 0.3366022272283732,
+            "difference": 19.212703734675713,
+            "Pi_A_zero": 0.018805600646601306
+          },
+          "refined": {
+            "mass": 596.1941945473751,
+            "omega2": -4.232743757400275,
+            "k2": 15.316562204502658,
+            "delta_cPhi2": 19.54930596190293,
+            "delta_cA2": 0.3366022272283654,
+            "difference": 19.212703734674566,
+            "Pi_A_zero": 0.01880560064682868
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.1546319456101628e-12,
+            "delta_cA2": 7.771561172376096e-15,
+            "difference": 1.1475265182525618e-12
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 1014.2551045282105,
+            "omega2": -4.293340385712603,
+            "k2": 23.861460932438533,
+            "delta_cPhi2": 28.154801318151137,
+            "delta_cA2": 0.3366022272283732,
+            "difference": 27.818199090922764,
+            "Pi_A_zero": 0.018805600646601306
+          },
+          "refined": {
+            "mass": 1014.2551045282569,
+            "omega2": -4.293340385712392,
+            "k2": 23.861460932437705,
+            "delta_cPhi2": 28.1548013181501,
+            "delta_cA2": 0.3366022272283654,
+            "difference": 27.818199090921734,
+            "Pi_A_zero": 0.01880560064682868
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.0373923942097463e-12,
+            "delta_cA2": 7.771561172376096e-15,
+            "difference": 1.0302869668521453e-12
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 64,
+      "masses": [
+        0.05,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.333325,
+        0.333325
+      ],
+      "coarse": {
+        "mass": 1.8616250599734485e-05,
+        "omega2": 0.7766909924770811,
+        "k2": 1.113095999874803,
+        "delta_cA2": 0.33640500739772183,
+        "boundary_surface": 1.861619239207357e-05
+      },
+      "refined": {
+        "mass": 1.8616177840158343e-05,
+        "omega2": 0.7766909924770609,
+        "k2": 1.1130959998747745,
+        "delta_cA2": 0.3364050073977136,
+        "boundary_surface": 1.861619239207357e-05
+      },
+      "mass_surface_residual": -1.4551915228366852e-11,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 4994.616807143075,
+            "omega2": -4.2392510347124785,
+            "k2": 19.37118512601097,
+            "delta_cPhi2": 23.61043616072345,
+            "delta_cA2": 0.33640500739772183,
+            "difference": 23.274031153325726,
+            "Pi_A_zero": 1.8616250599734485e-05
+          },
+          "refined": {
+            "mass": 4994.616807143196,
+            "omega2": -4.239251034712271,
+            "k2": 19.37118512601114,
+            "delta_cPhi2": 23.610436160723413,
+            "delta_cA2": 0.3364050073977136,
+            "difference": 23.2740311533257,
+            "Pi_A_zero": 1.8616177840158343e-05
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 3.552713678800501e-14,
+            "delta_cA2": 8.215650382226158e-15,
+            "difference": 2.4868995751603507e-14
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 15474.852418223141,
+            "omega2": -4.310538362667817,
+            "k2": 35.79915588368331,
+            "delta_cPhi2": 40.109694246351125,
+            "delta_cA2": 0.33640500739772183,
+            "difference": 39.7732892389534,
+            "Pi_A_zero": 1.8616250599734485e-05
+          },
+          "refined": {
+            "mass": 15474.852418223623,
+            "omega2": -4.3105383626676055,
+            "k2": 35.799155883683895,
+            "delta_cPhi2": 40.1096942463515,
+            "delta_cA2": 0.3364050073977136,
+            "difference": 39.77328923895379,
+            "Pi_A_zero": 1.8616177840158343e-05
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 3.765876499528531e-13,
+            "delta_cA2": 8.215650382226158e-15,
+            "difference": 3.836930773104541e-13
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "2a",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.05
+      },
+      "Lambda_cut_over_Lambda": 256,
+      "masses": [
+        0.05,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.333325,
+        0.333325
+      ],
+      "coarse": {
+        "mass": 1.5832483768463135e-08,
+        "omega2": 0.7766909924778004,
+        "k2": 1.1130959875431863,
+        "delta_cA2": 0.3364049950653859,
+        "boundary_surface": 1.30385160446167e-08
+      },
+      "refined": {
+        "mass": 1.30385160446167e-08,
+        "omega2": 0.7766909924777796,
+        "k2": 1.1130959875431614,
+        "delta_cA2": 0.3364049950653818,
+        "boundary_surface": 1.30385160446167e-08
+      },
+      "mass_surface_residual": 0.0,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 24079.242595513013,
+            "omega2": -4.239374366372034,
+            "k2": 20.53101802344468,
+            "delta_cPhi2": 24.770392389816713,
+            "delta_cA2": 0.3364049950653859,
+            "difference": 24.433987394751327,
+            "Pi_A_zero": 1.5832483768463135e-08
+          },
+          "refined": {
+            "mass": 24079.242595513613,
+            "omega2": -4.239374366371831,
+            "k2": 20.531018023445167,
+            "delta_cPhi2": 24.770392389816998,
+            "delta_cA2": 0.3364049950653818,
+            "difference": 24.433987394751615,
+            "Pi_A_zero": 1.30385160446167e-08
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 2.8421709430404007e-13,
+            "delta_cA2": 4.107825191113079e-15,
+            "difference": 2.877698079828406e-13
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 90477.75616627341,
+            "omega2": -4.311011166144226,
+            "k2": 40.298688479191085,
+            "delta_cPhi2": 44.60969964533531,
+            "delta_cA2": 0.3364049950653859,
+            "difference": 44.273294650269925,
+            "Pi_A_zero": 1.5832483768463135e-08
+          },
+          "refined": {
+            "mass": 90477.75616627584,
+            "omega2": -4.311011166144019,
+            "k2": 40.2986884791921,
+            "delta_cPhi2": 44.60969964533612,
+            "delta_cA2": 0.3364049950653818,
+            "difference": 44.27329465027074,
+            "Pi_A_zero": 1.30385160446167e-08
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.100187187665142e-13,
+            "delta_cA2": 4.107825191113079e-15,
+            "difference": 8.171241461241152e-13
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 0.018796777070974713,
+        "omega2": 0.5403103541152847,
+        "k2": 0.879223339645034,
+        "delta_cA2": 0.33891298552974924,
+        "boundary_surface": 0.018796777071884208
+      },
+      "refined": {
+        "mass": 0.01879677707211158,
+        "omega2": 0.5403103541152704,
+        "k2": 0.8792233396450105,
+        "delta_cA2": 0.33891298552974014,
+        "boundary_surface": 0.018796777071884208
+      },
+      "mass_surface_residual": 2.2737367544323206e-13,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 596.2556096392306,
+            "omega2": -2.884837774399863,
+            "k2": 16.676188051965624,
+            "delta_cPhi2": 19.561025826365487,
+            "delta_cA2": 0.33891298552974924,
+            "difference": 19.222112840835738,
+            "Pi_A_zero": 0.018796777070974713
+          },
+          "refined": {
+            "mass": 596.2556096392542,
+            "omega2": -2.8848377743997085,
+            "k2": 16.676188051845678,
+            "delta_cPhi2": 19.561025826245388,
+            "delta_cA2": 0.33891298552974014,
+            "difference": 19.222112840715646,
+            "Pi_A_zero": 0.01879677707211158
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.2009948591185093e-10,
+            "delta_cA2": 9.103828801926284e-15,
+            "difference": 1.2009238048449333e-10
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 1014.3176536202177,
+            "omega2": -2.9452238965548343,
+            "k2": 25.22252925807661,
+            "delta_cPhi2": 28.16775315463144,
+            "delta_cA2": 0.33891298552974924,
+            "difference": 27.828840169101692,
+            "Pi_A_zero": 0.018796777070974713
+          },
+          "refined": {
+            "mass": 1014.3176536202681,
+            "omega2": -2.945223896554677,
+            "k2": 25.222529257956776,
+            "delta_cPhi2": 28.167753154511452,
+            "delta_cA2": 0.33891298552974014,
+            "difference": 27.828840168981714,
+            "Pi_A_zero": 0.01879677707211158
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.1998935178780812e-10,
+            "delta_cA2": 9.103828801926284e-15,
+            "difference": 1.1997869364677172e-10
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 64,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 1.8607621314004064e-05,
+        "omega2": 0.5403105391016794,
+        "k2": 0.8790263974405743,
+        "delta_cA2": 0.33871585833889495,
+        "boundary_surface": 1.8607621314004064e-05
+      },
+      "refined": {
+        "mass": 1.860747579485178e-05,
+        "omega2": 0.5403105391016652,
+        "k2": 0.8790263974405566,
+        "delta_cA2": 0.3387158583388914,
+        "boundary_surface": 1.8607621314004064e-05
+      },
+      "mass_surface_residual": -1.4551915228366852e-10,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 4994.678344246393,
+            "omega2": -2.891345050947742,
+            "k2": 20.730811067829748,
+            "delta_cPhi2": 23.62215611877749,
+            "delta_cA2": 0.33871585833889495,
+            "difference": 23.283440260438596,
+            "Pi_A_zero": 1.8607621314004064e-05
+          },
+          "refined": {
+            "mass": 4994.678344246518,
+            "omega2": -2.8913450509475873,
+            "k2": 20.730811067749805,
+            "delta_cPhi2": 23.622156118697394,
+            "delta_cA2": 0.3387158583388914,
+            "difference": 23.283440260358503,
+            "Pi_A_zero": 1.860747579485178e-05
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.009592988855729e-11,
+            "delta_cA2": 3.552713678800501e-15,
+            "difference": 8.009237717487849e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 15474.915289777204,
+            "omega2": -2.962421871682855,
+            "k2": 37.16022444572539,
+            "delta_cPhi2": 40.12264631740825,
+            "delta_cA2": 0.33871585833889495,
+            "difference": 39.78393045906935,
+            "Pi_A_zero": 1.8607621314004064e-05
+          },
+          "refined": {
+            "mass": 15474.915289777688,
+            "omega2": -2.9624218716826984,
+            "k2": 37.16022444564587,
+            "delta_cPhi2": 40.122646317328574,
+            "delta_cA2": 0.3387158583388914,
+            "difference": 39.78393045898968,
+            "Pi_A_zero": 1.860747579485178e-05
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 7.967315696078003e-11,
+            "delta_cA2": 3.552713678800501e-15,
+            "difference": 7.967315696078003e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "2b",
+        "alpha_Phi": 1,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 256,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 2.0489096641540527e-08,
+        "omega2": 0.5403105391023985,
+        "k2": 0.8790263851147451,
+        "delta_cA2": 0.3387158460123466,
+        "boundary_surface": 1.7695128917694092e-08
+      },
+      "refined": {
+        "mass": 1.3969838619232178e-08,
+        "omega2": 0.5403105391023839,
+        "k2": 0.8790263851147202,
+        "delta_cA2": 0.3387158460123363,
+        "boundary_surface": 1.7695128917694092e-08
+      },
+      "mass_surface_residual": -3.725290298461914e-09,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 24079.304134928803,
+            "omega2": -2.8914683826072403,
+            "k2": 21.890643965349714,
+            "delta_cPhi2": 24.782112347956954,
+            "delta_cA2": 0.3387158460123466,
+            "difference": 24.44339650194461,
+            "Pi_A_zero": 2.0489096641540527e-08
+          },
+          "refined": {
+            "mass": 24079.304134929404,
+            "omega2": -2.8914683826070857,
+            "k2": 21.890643965296437,
+            "delta_cPhi2": 24.782112347903524,
+            "delta_cA2": 0.3387158460123363,
+            "difference": 24.443396501891186,
+            "Pi_A_zero": 1.3969838619232178e-08
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 5.3429261015480733e-11,
+            "delta_cA2": 1.0325074129013956e-14,
+            "difference": 5.342215558812313e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 90477.81904669253,
+            "omega2": -2.962894675159041,
+            "k2": 41.65975704164027,
+            "delta_cPhi2": 44.62265171679931,
+            "delta_cA2": 0.3387158460123466,
+            "difference": 44.28393587078696,
+            "Pi_A_zero": 2.0489096641540527e-08
+          },
+          "refined": {
+            "mass": 90477.81904669496,
+            "omega2": -2.9628946751588834,
+            "k2": 41.659757041587504,
+            "delta_cPhi2": 44.62265171674639,
+            "delta_cA2": 0.3387158460123363,
+            "difference": 44.283935870734055,
+            "Pi_A_zero": 1.3969838619232178e-08
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 5.292122295941226e-11,
+            "delta_cA2": 1.0325074129013956e-14,
+            "difference": 5.290701210469706e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 0.018796777072793702,
+        "omega2": 0.540310354115285,
+        "k2": 0.8792233396450321,
+        "delta_cA2": 0.338912985529747,
+        "boundary_surface": 0.018796777071884208
+      },
+      "refined": {
+        "mass": 0.018796777072338955,
+        "omega2": 0.540310354115271,
+        "k2": 0.8792233396450081,
+        "delta_cA2": 0.33891298552973714,
+        "boundary_surface": 0.018796777071884208
+      },
+      "mass_surface_residual": 4.547473508864641e-13,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 671.6281267452099,
+            "omega2": -2.8848377743998608,
+            "k2": 166.93118524805078,
+            "delta_cPhi2": 169.81602302245065,
+            "delta_cA2": 0.338912985529747,
+            "difference": 169.4771100369209,
+            "Pi_A_zero": 0.018796777072793702
+          },
+          "refined": {
+            "mass": 671.6281267452603,
+            "omega2": -2.8848377743996947,
+            "k2": 166.9311852479305,
+            "delta_cPhi2": 169.8160230223302,
+            "delta_cA2": 0.33891298552973714,
+            "difference": 169.47711003680047,
+            "Pi_A_zero": 0.018796777072338955
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.2045120456605218e-10,
+            "delta_cA2": 9.880984919163893e-15,
+            "difference": 1.2042278285662178e-10
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 1147.834133169443,
+            "omega2": -2.945223896554831,
+            "k2": 293.0450511288402,
+            "delta_cPhi2": 295.990275025395,
+            "delta_cA2": 0.338912985529747,
+            "difference": 295.65136203986526,
+            "Pi_A_zero": 0.018796777072793702
+          },
+          "refined": {
+            "mass": 1147.8341331695422,
+            "omega2": -2.9452238965546598,
+            "k2": 293.04505112872187,
+            "delta_cPhi2": 295.9902750252765,
+            "delta_cA2": 0.33891298552973714,
+            "difference": 295.65136203974674,
+            "Pi_A_zero": 0.018796777072338955
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.185185283247847e-10,
+            "delta_cA2": 9.880984919163893e-15,
+            "difference": 1.185185283247847e-10
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 64,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 1.8607635865919292e-05,
+        "omega2": 0.5403105391016798,
+        "k2": 0.8790263974405788,
+        "delta_cA2": 0.33871585833889895,
+        "boundary_surface": 1.8607621314004064e-05
+      },
+      "refined": {
+        "mass": 1.860765041783452e-05,
+        "omega2": 0.5403105391016658,
+        "k2": 0.8790263974405557,
+        "delta_cA2": 0.33871585833888984,
+        "boundary_surface": 1.8607621314004064e-05
+      },
+      "mass_surface_residual": 2.9103830456733704e-11,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 5196.882808062073,
+            "omega2": -2.8913450509477383,
+            "k2": 424.64736616145507,
+            "delta_cPhi2": 427.5387112124028,
+            "delta_cA2": 0.33871585833889895,
+            "difference": 427.1999953540639,
+            "Pi_A_zero": 1.8607635865919292e-05
+          },
+          "refined": {
+            "mass": 5196.882808062682,
+            "omega2": -2.8913450509475727,
+            "k2": 424.6473661613704,
+            "delta_cPhi2": 427.538711212318,
+            "delta_cA2": 0.33871585833888984,
+            "difference": 427.1999953539791,
+            "Pi_A_zero": 1.860765041783452e-05
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.481038094032556e-11,
+            "delta_cA2": 9.103828801926284e-15,
+            "difference": 8.481038094032556e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 16025.736004264347,
+            "omega2": -2.962421871682851,
+            "k2": 1139.7019227869628,
+            "delta_cPhi2": 1142.6643446586456,
+            "delta_cA2": 0.33871585833889895,
+            "difference": 1142.3256288003067,
+            "Pi_A_zero": 1.8607635865919292e-05
+          },
+          "refined": {
+            "mass": 16025.736004266424,
+            "omega2": -2.962421871682679,
+            "k2": 1139.701922786874,
+            "delta_cPhi2": 1142.6643446585567,
+            "delta_cA2": 0.33871585833888984,
+            "difference": 1142.3256288002178,
+            "Pi_A_zero": 1.860765041783452e-05
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.890310709830374e-11,
+            "delta_cA2": 9.103828801926284e-15,
+            "difference": 8.890310709830374e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "3",
+        "alpha_Phi": 1,
+        "alpha_A": 0,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 256,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 1.862645149230957e-08,
+        "omega2": 0.5403105391023987,
+        "k2": 0.8790263851147557,
+        "delta_cA2": 0.33871584601235705,
+        "boundary_surface": 1.7695128917694092e-08
+      },
+      "refined": {
+        "mass": 2.421438694000244e-08,
+        "omega2": 0.5403105391023842,
+        "k2": 0.8790263851147273,
+        "delta_cA2": 0.33871584601234306,
+        "boundary_surface": 1.7695128917694092e-08
+      },
+      "mass_surface_residual": 6.51925802230835e-09,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 24419.288749222305,
+            "omega2": -2.8914683826072376,
+            "k2": 701.3672278596197,
+            "delta_cPhi2": 704.258696242227,
+            "delta_cA2": 0.33871584601235705,
+            "difference": 703.9199803962146,
+            "Pi_A_zero": 1.862645149230957e-08
+          },
+          "refined": {
+            "mass": 24419.288749227526,
+            "omega2": -2.891468382607071,
+            "k2": 701.3672278595556,
+            "delta_cPhi2": 704.2586962421626,
+            "delta_cA2": 0.33871584601234306,
+            "difference": 703.9199803961503,
+            "Pi_A_zero": 2.421438694000244e-08
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 6.434675015043467e-11,
+            "delta_cA2": 1.3988810110276972e-14,
+            "difference": 6.423306331271306e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 91569.98595599482,
+            "omega2": -2.962894675159037,
+            "k2": 2226.8938536216347,
+            "delta_cPhi2": 2229.8567482967937,
+            "delta_cA2": 0.33871584601235705,
+            "difference": 2229.5180324507814,
+            "Pi_A_zero": 1.862645149230957e-08
+          },
+          "refined": {
+            "mass": 91569.98595601511,
+            "omega2": -2.9628946751588656,
+            "k2": 2226.8938536215496,
+            "delta_cPhi2": 2229.8567482967087,
+            "delta_cA2": 0.33871584601234306,
+            "difference": 2229.5180324506964,
+            "Pi_A_zero": 2.421438694000244e-08
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.503775461576879e-11,
+            "delta_cA2": 1.3988810110276972e-14,
+            "difference": 8.503775461576879e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 13.229898257004116,
+        "omega2": 0.5812227621593825,
+        "k2": 0.6110023022265721,
+        "delta_cA2": 0.029779540067189636,
+        "boundary_surface": 13.229898257003903
+      },
+      "refined": {
+        "mass": 13.229898257003903,
+        "omega2": 0.5812227621593677,
+        "k2": 0.6110023022265558,
+        "delta_cA2": 0.02977954006718808,
+        "boundary_surface": 13.229898257003903
+      },
+      "mass_surface_residual": 0.0,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 67.225261345634,
+            "omega2": -4.441120904937788,
+            "k2": -0.9019670631103048,
+            "delta_cPhi2": 3.5391538418274835,
+            "delta_cA2": 0.029779540067189636,
+            "difference": 3.509374301760294,
+            "Pi_A_zero": 13.229898257004116
+          },
+          "refined": {
+            "mass": 67.22526134563799,
+            "omega2": -4.441120904937585,
+            "k2": -0.901967063243857,
+            "delta_cPhi2": 3.539153841693728,
+            "delta_cA2": 0.02977954006718808,
+            "difference": 3.50937430162654,
+            "Pi_A_zero": 13.229898257003903
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.337556732039502e-10,
+            "delta_cA2": 1.5543122344752192e-15,
+            "difference": 1.337538968471108e-10
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 104.79667923399708,
+            "omega2": -4.8280811646597535,
+            "k2": -0.8538469086904598,
+            "delta_cPhi2": 3.974234255969294,
+            "delta_cA2": 0.029779540067189636,
+            "difference": 3.944454715902104,
+            "Pi_A_zero": 13.229898257004116
+          },
+          "refined": {
+            "mass": 104.79667923400204,
+            "omega2": -4.82808116465954,
+            "k2": -0.8538469088240086,
+            "delta_cPhi2": 3.9742342558355315,
+            "delta_cA2": 0.02977954006718808,
+            "difference": 3.9444547157683436,
+            "Pi_A_zero": 13.229898257003903
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.3376233454209796e-10,
+            "delta_cA2": 1.5543122344752192e-15,
+            "difference": 1.3376055818525856e-10
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 64,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 2.2123929806606384,
+        "omega2": 0.6131246076079804,
+        "k2": 0.6137082636475387,
+        "delta_cA2": 0.0005836560395583446,
+        "boundary_surface": 2.212392980660752
+      },
+      "refined": {
+        "mass": 2.2123929806606384,
+        "omega2": 0.613124607607964,
+        "k2": 0.6137082636475223,
+        "delta_cA2": 0.0005836560395583446,
+        "boundary_surface": 2.212392980660752
+      },
+      "mass_surface_residual": -1.1368683772161603e-13,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 190.5841079666956,
+            "omega2": -4.593931089342693,
+            "k2": -0.8510307498552258,
+            "delta_cPhi2": 3.742900339487467,
+            "delta_cA2": 0.0005836560395583446,
+            "difference": 3.7423166834479087,
+            "Pi_A_zero": 2.2123929806606384
+          },
+          "refined": {
+            "mass": 190.58410796669617,
+            "omega2": -4.59393108934248,
+            "k2": -0.8510307499444694,
+            "delta_cPhi2": 3.7429003393980103,
+            "delta_cA2": 0.0005836560395583446,
+            "difference": 3.742316683358452,
+            "Pi_A_zero": 2.2123929806606384
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.945688634298676e-11,
+            "delta_cA2": 0.0,
+            "difference": 8.945688634298676e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 489.7935440200798,
+            "omega2": -5.251968799647,
+            "k2": -0.7125555985258658,
+            "delta_cPhi2": 4.539413201121134,
+            "delta_cA2": 0.0005836560395583446,
+            "difference": 4.538829545081575,
+            "Pi_A_zero": 2.2123929806606384
+          },
+          "refined": {
+            "mass": 489.7935440200794,
+            "omega2": -5.251968799646767,
+            "k2": -0.7125555986151076,
+            "delta_cPhi2": 4.5394132010316595,
+            "delta_cA2": 0.0005836560395583446,
+            "difference": 4.538829544992101,
+            "Pi_A_zero": 2.2123929806606384
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 8.947420582217092e-11,
+            "delta_cA2": 0.0,
+            "difference": 8.947420582217092e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "4",
+        "alpha_Phi": 0,
+        "alpha_A": 1,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 256,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 0.1515472903938644,
+        "omega2": 0.6135093767984203,
+        "k2": 0.6135120609963085,
+        "delta_cA2": 2.6841978881808615e-06,
+        "boundary_surface": 0.15154729038476944
+      },
+      "refined": {
+        "mass": 0.15154729040295933,
+        "omega2": 0.6135093767984036,
+        "k2": 0.6135120609962923,
+        "delta_cA2": 2.684197888735973e-06,
+        "boundary_surface": 0.15154729038476944
+      },
+      "mass_surface_residual": 1.8189894035458565e-11,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 328.08409083782,
+            "omega2": -4.605229103563626,
+            "k2": -0.8472647360436033,
+            "delta_cPhi2": 3.7579643675200223,
+            "delta_cA2": 2.6841978881808615e-06,
+            "difference": 3.757961683322134,
+            "Pi_A_zero": 0.1515472903938644
+          },
+          "refined": {
+            "mass": 328.0840908378165,
+            "omega2": -4.6052291035634125,
+            "k2": -0.8472647361032627,
+            "delta_cPhi2": 3.7579643674601497,
+            "delta_cA2": 2.684197888735973e-06,
+            "difference": 3.757961683262261,
+            "Pi_A_zero": 0.15154729040295933
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 5.987255136119529e-11,
+            "delta_cA2": 5.551115123125783e-16,
+            "difference": 5.987299545040514e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 1026.894207906077,
+            "omega2": -5.295514818253045,
+            "k2": -0.6980402243861832,
+            "delta_cPhi2": 4.5974745938668615,
+            "delta_cA2": 2.6841978881808615e-06,
+            "difference": 4.597471909668974,
+            "Pi_A_zero": 0.1515472903938644
+          },
+          "refined": {
+            "mass": 1026.8942079060641,
+            "omega2": -5.295514818252808,
+            "k2": -0.6980402244458421,
+            "delta_cPhi2": 4.597474593806965,
+            "delta_cA2": 2.684197888735973e-06,
+            "difference": 4.597471909609077,
+            "Pi_A_zero": 0.15154729040295933
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 5.989608808931735e-11,
+            "delta_cA2": 5.551115123125783e-16,
+            "difference": 5.989697626773705e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 16,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 0.006692632315662195,
+        "omega2": 0.5068413989361614,
+        "k2": 0.9729978467333167,
+        "delta_cA2": 0.46615644779715526,
+        "boundary_surface": 0.006692632317026437
+      },
+      "refined": {
+        "mass": 0.006692632317026437,
+        "omega2": 0.5068413989361484,
+        "k2": 0.972997846733288,
+        "delta_cA2": 0.4661564477971396,
+        "boundary_surface": 0.006692632317026437
+      },
+      "mass_surface_residual": 0.0,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 840.4291152315768,
+            "omega2": -2.60790468349698,
+            "k2": 37.283120124589765,
+            "delta_cPhi2": 39.89102480808675,
+            "delta_cA2": 0.46615644779715526,
+            "difference": 39.424868360289594,
+            "Pi_A_zero": 0.006692632315662195
+          },
+          "refined": {
+            "mass": 840.4291152316156,
+            "omega2": -2.607904683496833,
+            "k2": 37.2831201244833,
+            "delta_cPhi2": 39.89102480798013,
+            "delta_cA2": 0.4661564477971396,
+            "difference": 39.42486836018299,
+            "Pi_A_zero": 0.006692632317026437
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.0661693750080303e-10,
+            "delta_cA2": 1.5654144647214707e-14,
+            "difference": 1.0660272664608783e-10
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 1430.955807858053,
+            "omega2": -2.65190946358632,
+            "k2": 57.85852981698889,
+            "delta_cPhi2": 60.51043928057521,
+            "delta_cA2": 0.46615644779715526,
+            "difference": 60.04428283277806,
+            "Pi_A_zero": 0.006692632315662195
+          },
+          "refined": {
+            "mass": 1430.9558078581347,
+            "omega2": -2.651909463586171,
+            "k2": 57.85852981688251,
+            "delta_cPhi2": 60.51043928046868,
+            "delta_cA2": 0.4661564477971396,
+            "difference": 60.04428283267154,
+            "Pi_A_zero": 0.006692632317026437
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 1.0653167237251182e-10,
+            "delta_cA2": 1.5654144647214707e-14,
+            "difference": 1.0651746151779662e-10
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 64,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 6.580434273928404e-06,
+        "omega2": 0.5068414319494952,
+        "k2": 0.9729273104057192,
+        "delta_cA2": 0.46608587845622407,
+        "boundary_surface": 6.5805797930806875e-06
+      },
+      "refined": {
+        "mass": 6.580463377758861e-06,
+        "omega2": 0.5068414319494818,
+        "k2": 0.9729273104056899,
+        "delta_cA2": 0.4660858784562081,
+        "boundary_surface": 6.5805797930806875e-06
+      },
+      "mass_surface_residual": -1.1641532182693481e-10,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 7059.323211775833,
+            "omega2": -2.6125086598353677,
+            "k2": 43.08743866581696,
+            "delta_cPhi2": 45.69994732565233,
+            "delta_cA2": 0.46608587845622407,
+            "difference": 45.233861447196105,
+            "Pi_A_zero": 6.580434273928404e-06
+          },
+          "refined": {
+            "mass": 7059.323211776067,
+            "omega2": -2.612508659835222,
+            "k2": 43.0874386657463,
+            "delta_cPhi2": 45.69994732558152,
+            "delta_cA2": 0.4660858784562081,
+            "difference": 45.233861447125314,
+            "Pi_A_zero": 6.580463377758861e-06
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 7.081268904585158e-11,
+            "delta_cA2": 1.5987211554602254e-14,
+            "difference": 7.079137276377878e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 21877.181363596435,
+            "omega2": -2.664076802361813,
+            "k2": 75.02088888829444,
+            "delta_cPhi2": 77.68496569065626,
+            "delta_cA2": 0.46608587845622407,
+            "difference": 77.21887981220003,
+            "Pi_A_zero": 6.580434273928404e-06
+          },
+          "refined": {
+            "mass": 21877.181363597305,
+            "omega2": -2.6640768023616626,
+            "k2": 75.02088888822458,
+            "delta_cPhi2": 77.68496569058624,
+            "delta_cA2": 0.4660858784562081,
+            "difference": 77.21887981213003,
+            "Pi_A_zero": 6.580463377758861e-06
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 7.001688118180027e-11,
+            "delta_cA2": 1.5987211554602254e-14,
+            "difference": 7.000267032708507e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    },
+    {
+      "parameters": {
+        "label": "5",
+        "alpha_Phi": 2,
+        "alpha_A": 0.5,
+        "m": 0.2
+      },
+      "Lambda_cut_over_Lambda": 256,
+      "masses": [
+        0.2,
+        10,
+        20
+      ],
+      "weights": [
+        1.0,
+        -1.3332,
+        0.3332
+      ],
+      "coarse": {
+        "mass": 1.1175870895385742e-08,
+        "omega2": 0.5068414319496222,
+        "k2": 0.9729273060460564,
+        "delta_cA2": 0.4660858740964342,
+        "boundary_surface": 9.313225746154785e-09
+      },
+      "refined": {
+        "mass": 9.313225746154785e-09,
+        "omega2": 0.5068414319496091,
+        "k2": 0.9729273060459995,
+        "delta_cA2": 0.46608587409639046,
+        "boundary_surface": 9.313225746154785e-09
+      },
+      "mass_surface_residual": 0.0,
+      "scalar_regulators": [
+        {
+          "M_PV_A_over_Lambda": 10,
+          "coarse": {
+            "mass": 34048.65006965528,
+            "omega2": -2.6125958717206816,
+            "k2": 44.72879746272361,
+            "delta_cPhi2": 47.34139333444429,
+            "delta_cA2": 0.4660858740964342,
+            "difference": 46.875307460347855,
+            "Pi_A_zero": 1.1175870895385742e-08
+          },
+          "refined": {
+            "mass": 34048.65006965643,
+            "omega2": -2.612595871720536,
+            "k2": 44.72879746267672,
+            "delta_cPhi2": 47.34139333439725,
+            "delta_cA2": 0.46608587409639046,
+            "difference": 46.87530746030086,
+            "Pi_A_zero": 9.313225746154785e-09
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 4.703792910731863e-11,
+            "delta_cA2": 4.374278717023117e-14,
+            "difference": 4.6995296543173026e-11
+          }
+        },
+        {
+          "M_PV_A_over_Lambda": 20,
+          "coarse": {
+            "mass": 127945.71542547722,
+            "omega2": -2.6644111372076624,
+            "k2": 81.3886183825675,
+            "delta_cPhi2": 84.05302951977517,
+            "delta_cA2": 0.4660858740964342,
+            "difference": 83.58694364567873,
+            "Pi_A_zero": 1.1175870895385742e-08
+          },
+          "refined": {
+            "mass": 127945.71542548179,
+            "omega2": -2.664411137207513,
+            "k2": 81.38861838252168,
+            "delta_cPhi2": 84.0530295197292,
+            "delta_cA2": 0.46608587409639046,
+            "difference": 83.5869436456328,
+            "Pi_A_zero": 9.313225746154785e-09
+          },
+          "shift_refinement_abs_change": {
+            "delta_cPhi2": 4.597211500367848e-11,
+            "delta_cA2": 4.374278717023117e-14,
+            "difference": 4.5929482439532876e-11
+          }
+        }
+      ],
+      "scalar_regulation": "User-specified massive transverse and instantaneous Coulomb propagator differences. Parent vertices unchanged."
+    }
+  ],
+  "direct_parent_vertex_checks": [
+    {
+      "step": 0.001,
+      "direct_parent": [
+        9.6064,
+        3.0400001439998547,
+        1.4575111286774245
+      ],
+      "symbolic_parent_coefficients": [
+        9.6064,
+        3.04,
+        1.4575111111111112
+      ],
+      "absolute_residuals": [
+        0.0,
+        1.4399985470703314e-07,
+        1.7566313292860514e-08
+      ]
+    },
+    {
+      "step": 0.0005,
+      "direct_parent": [
+        9.6064,
+        3.0400000360000234,
+        1.4575111180192835
+      ],
+      "symbolic_parent_coefficients": [
+        9.6064,
+        3.04,
+        1.4575111111111112
+      ],
+      "absolute_residuals": [
+        0.0,
+        3.600002340675701e-08,
+        6.908172256459011e-09
+      ]
+    }
+  ],
+  "regulator_scope": "Sharp cutoff is not covariant, including alpha_Phi=alpha_A=0. PV photon polarization uses two heavy charged-scalar determinants. Scalar self-energy uses precisely the specified transverse and instantaneous Coulomb propagator differences; no claim that these alone equal a Lorentz-covariant massive vector action. No zero-mass subtraction is applied."
+}

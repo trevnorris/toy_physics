@@ -1,0 +1,1405 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "status": "STOPPED_INCOMPLETE_SQED_V2_SERIALIZATION_FAILURE",
+  "review_status": "No Stage 1B formal review launched; no scientific clearance claimed.",
+  "preferred_vector_decision": "Both coordinate-stationary and slice-normal choices authorized; not yet computed.",
+  "runs": [
+    {
+      "id": "foundations_attempt1",
+      "disposition": "Exit 1: SymPy rank recursion; no raw measurement emitted. Source unchanged.",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-foundations --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_foundations -- python3 software/stage1_solver/tools/paper4_stage1b_foundations.py --input software/stage1_solver/tools/paper4_stage1b_foundations_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/paper4_stage1b_foundations.py",
+          "--input",
+          "software/stage1_solver/tools/paper4_stage1b_foundations_config.json",
+          "--output",
+          "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-6816000a118e",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T23:54:48.759674+00:00",
+        "pool": "paper4-stage1b-foundations",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_foundations",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 54680195072,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 158858,
+          "startTicks": "343943797",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 1.9895620183087885,
+        "unit": "s11c-guard-6816000a118e",
+        "stderrBytes": 7049,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 1.9194528763182461,
+          "childPid": 158864
+        }
+      },
+      "startedUtc": "2026-12-01T23:54:48.759674+00:00",
+      "wallSeconds": 1.9895620183087885,
+      "exitCode": 1,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-6816000a118e.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limit_validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-6816000a118e.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "duration_validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "peak_sampled_bytes": 8998912,
+      "kernel_peak_sampled_bytes": 76541952,
+      "maximum_sampled_swap_bytes": 0,
+      "resource_sample_count": 2,
+      "resource_samples_sha256": "c3cb6b6dee4779d041dcab5103cc68a64205b8debfa26ee5c65866bedf2b6687",
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/paper4_stage1b_foundations.py\", line 63, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/paper4_stage1b_foundations.py\", line 37, in main\n    out['four_form']={'q_from_C':str(qfield),'C_EL':list(map(str,cel)),'time_hessian':str(time_hessian),'time_hessian_rank':time_hessian.rank(),\n                                                                                                                            ^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/matrixbase.py\", line 3115, in rank\n    return _rank(self, iszerofunc=iszerofunc, simplify=simplify)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/reductions.py\", line 242, in _rank\n    _, pivots, _ = _row_reduce(mat, iszerofunc, simpfunc, normalize_last=True,\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/reductions.py\", line 127, in _row_reduce\n    mat, pivot_cols, swaps = _row_reduce_list(list(M), M.rows, M.cols, M.one,\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/reductions.py\", line 68, in _row_reduce_list\n    assumed_nonzero, newly_determined = _find_reasonable_pivot(\n                                        ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/determinant.py\", line 104, in _find_reasonable_pivot\n    if x.equals(S.Zero):\n       ^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 797, in equals\n    fac_zero = [fac.equals(0) for fac in factors]\n                ^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 801, in equals\n    constant = diff.is_constant(simplify=False, failing_number=True)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 724, in is_constant\n    b = expr._random(None, -1, 0, 1, 0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 562, in _random\n    nmag = abs(self.evalf(2, subs=reps))\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2312, in evalf\n    return self.doit().evalf(prec, **options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2312, in evalf\n    return self.doit().evalf(prec, **options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2312, in evalf\n    return self.doit().evalf(prec, **options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  [Previous line repeated 968 more times]\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2307, in doit\n    if hints.get('deep', True) and rv != self:\n                                   ^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2357, in __ne__\n    return not(self == other)\n               ^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2354, in __eq__\n    return self._hashable_content() == other._hashable_content()\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2363, in _hashable_content\n    return (self._expr.xreplace(self.canonical_variables),\n                                ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 808, in canonical_variables\n    names = {i.name for i in self.free_symbols - set(bound)} # type: ignore\n                             ^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2336, in free_symbols\n    set(self.point.free_symbols))\n        ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 1696, in free_symbols\n    ret = self.expr.free_symbols\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/symbol.py\", line 448, in free_symbols\n    return {self}\n           ^^^^^^\nRecursionError: maximum recursion depth exceeded\n",
+      "input_sha256": {
+        "software/stage1_solver/tools/paper4_stage1b_foundations.py": "66f22622f847b65cbc5010d1d3a49a6f016f1ffdea55641e79b6318ac3055530",
+        "software/stage1_solver/tools/paper4_stage1b_foundations_config.json": "e59ce1c02f5c9cf191249d761555da47b026be74263d3e9c3b7123640b241747"
+      },
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+      "measurement_exists": false,
+      "measurement_sha256": null
+    },
+    {
+      "id": "sqed_attempt1",
+      "disposition": "Exit 0 but photon loop lacks azimuthal averaging. Raw results retained and unvalidated; no replay.",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-sqed --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_sqed -- python3 software/stage1_solver/tools/paper4_stage1b_sqed.py --input software/stage1_solver/tools/paper4_stage1b_sqed_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/paper4_stage1b_sqed.py",
+          "--input",
+          "software/stage1_solver/tools/paper4_stage1b_sqed_config.json",
+          "--output",
+          "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-83e07fee8239",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-01T23:57:48.500534+00:00",
+        "pool": "paper4-stage1b-sqed",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_sqed",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 54755549184,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 160614,
+          "startTicks": "343961769",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 9.550293860957026,
+        "unit": "s11c-guard-83e07fee8239",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 9.471092037856579,
+          "childPid": 160620
+        }
+      },
+      "startedUtc": "2026-12-01T23:57:48.500534+00:00",
+      "wallSeconds": 9.550293860957026,
+      "exitCode": 0,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-83e07fee8239.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limit_validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-83e07fee8239.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "duration_validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "peak_sampled_bytes": 70877184,
+      "kernel_peak_sampled_bytes": 74432512,
+      "maximum_sampled_swap_bytes": 0,
+      "resource_sample_count": 6,
+      "resource_samples_sha256": "4960c5d167e0bfedf0ea9358b04b317d5c40bce71ac1aae992bc555f0dec0121",
+      "stdout": "{\"base_commit\": \"3d680d19127c654d2527563582b4f13b24d7aef6\", \"kernels\": {\"A\": {\"k2\": \"16*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\", \"mass\": \"-4*(2*alpha_Phi**2*q**6 - 14*alpha_Phi*m**2*q**2 - 14*alpha_Phi*nu**2*q**2 - alpha_Phi*q**4 - 3*m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)\", \"omega2\": \"16*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\"}, \"Phi\": {\"k2\": \"2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\", \"mass\": \"2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))\", \"omega2\": \"-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\"}}, \"large_frequency_limits\": {\"A\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}, \"Phi\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}}, \"measure\": \"Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.\", \"photon_seagull\": \"-2*(4*alpha_Phi*q**2*z**2 - 6*alpha_Phi*q**2 - 1)\", \"photon_vertex\": \"2*q*sqrt(-(z - 1)*(z + 1))*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)\", \"photon_zero_momentum_surface_normalized\": \"2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))\", \"routing\": \"Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.\", \"scalar_vertices\": [{\"cubic\": \"nu + 2*w\", \"polarization\": \"Matrix([[1], [0], [0], [0]])\", \"quartic\": \"2\"}, {\"cubic\": \"-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)\", \"polarization\": \"Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])\", \"quartic\": \"-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)\"}, {\"cubic\": \"0\", \"polarization\": \"Matrix([[0], [0], [1], [0]])\", \"quartic\": \"2*(2*alpha_Phi*k**2 + 1)\"}], \"source_sha256\": \"2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf\"}\n{\"base_commit\": \"3d680d19127c654d2527563582b4f13b24d7aef6\", \"direct_parent_vertex_checks\": [{\"absolute_residuals\": [0.0, 1.4399985470703314e-07, 1.7566313292860514e-08], \"direct_parent\": [9.6064, 3.0400001439998547, 1.4575111286774245], \"step\": 0.001, \"symbolic_parent_coefficients\": [9.6064, 3.04, 1.4575111111111112]}, {\"absolute_residuals\": [0.0, 3.600002340675701e-08, 6.908172256459011e-09], \"direct_parent\": [9.6064, 3.0400000360000234, 1.4575111180192835], \"step\": 0.0005, \"symbolic_parent_coefficients\": [9.6064, 3.04, 1.4575111111111112]}], \"kernels\": {\"A\": {\"k2\": \"16*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\", \"mass\": \"-4*(2*alpha_Phi**2*q**6 - 14*alpha_Phi*m**2*q**2 - 14*alpha_Phi*nu**2*q**2 - alpha_Phi*q**4 - 3*m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)\", \"omega2\": \"16*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\"}, \"Phi\": {\"k2\": \"2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\", \"mass\": \"2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))\", \"omega2\": \"-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\"}}, \"large_frequency_limits\": {\"A\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}, \"Phi\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}}, \"measure\": \"Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.\", \"numerical\": [{\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.46006992330194885, \"mass\": 0.3801345318535794, \"omega2\": 0.3391896624919237}, \"Phi\": {\"k2\": -1.4887085671179863, \"mass\": 1.5561456310571065, \"omega2\": -2.3124383412727747}, \"delta_cA2\": 0.12088026081002512, \"delta_cPhi2\": 0.8237297741547884, \"difference\": 0.7028495133447633, \"photon_mass_surface\": 0.6537204504606133}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.27358591860703335, \"refined\": {\"A\": {\"k2\": 0.460069923301947, \"mass\": 0.38013453185358, \"omega2\": 0.3391896624919224}, \"Phi\": {\"k2\": -1.488836157463578, \"mass\": 1.5561494587674702, \"omega2\": -2.3124383412727534}, \"delta_cA2\": 0.12088026081002462, \"delta_cPhi2\": 0.8236021838091754, \"difference\": 0.7027219229991508, \"photon_mass_surface\": 0.6537204504606133}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.996003610813204e-16, \"delta_cPhi2\": 0.00012759034561304894, \"difference\": 0.00012759034561249383}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 0.6883210194792628, \"mass\": 1.4068436840168348, \"omega2\": 0.5582635492691533}, \"Phi\": {\"k2\": -2.1671986026526646, \"mass\": 6.069934287200201, \"omega2\": -2.9982229502980036}, \"delta_cA2\": 0.1300574702101095, \"delta_cPhi2\": 0.831024347645339, \"difference\": 0.7009668774352295, \"photon_mass_surface\": 2.6534325072266376}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -1.2465888232097995, \"refined\": {\"A\": {\"k2\": 0.6883210194792603, \"mass\": 1.4068436840168381, \"omega2\": 0.5582635492691514}, \"Phi\": {\"k2\": -2.1673334916001927, \"mass\": 6.0699383338686115, \"omega2\": -2.998222950297973}, \"delta_cA2\": 0.13005747021010883, \"delta_cPhi2\": 0.8308894586977802, \"difference\": 0.7008319884876714, \"photon_mass_surface\": 2.6534325072266376}, \"shift_refinement_abs_change\": {\"delta_cA2\": 6.661338147750939e-16, \"delta_cPhi2\": 0.00013488894755875336, \"difference\": 0.00013488894755808722}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 0.9187250661735922, \"mass\": 5.434309201886222, \"omega2\": 0.786221433964368}, \"Phi\": {\"k2\": -2.8565440291938877, \"mass\": 24.08377631728133, \"omega2\": -3.6895038689889823}, \"delta_cA2\": 0.13250363220922412, \"delta_cPhi2\": 0.8329598397950946, \"difference\": 0.7004562075858705, \"photon_mass_surface\": 10.653358281363676}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -5.219049079477395, \"refined\": {\"A\": {\"k2\": 0.9187250661713028, \"mass\": 5.434309201886281, \"omega2\": 0.7862214339629997}, \"Phi\": {\"k2\": -2.8567510041244937, \"mass\": 24.08378252652918, \"omega2\": -3.689503868988915}, \"delta_cA2\": 0.13250363220830308, \"delta_cPhi2\": 0.8327528648644211, \"difference\": 0.700249232656118, \"photon_mass_surface\": 10.653358281363676}, \"shift_refinement_abs_change\": {\"delta_cA2\": 9.210410212290299e-13, \"delta_cPhi2\": 0.00020697493067345363, \"difference\": 0.0002069749297524126}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 1.1496165632000264, \"mass\": 21.461969598361332, \"omega2\": 1.0164913653835332}, \"Phi\": {\"k2\": -3.548845574933117, \"mass\": 96.09763729093771, \"omega2\": -4.38218284805907}, \"delta_cA2\": 0.13312519781649312, \"delta_cPhi2\": 0.8333372731259532, \"difference\": 0.7002120753094601, \"photon_mass_surface\": 42.6533395800799}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -21.191369981973654, \"refined\": {\"A\": {\"k2\": 1.1496166024382448, \"mass\": 21.461969598106247, \"omega2\": 1.016491374787102}, \"Phi\": {\"k2\": -3.54894344153076, \"mass\": 96.09764022696159, \"omega2\": -4.382182848065522}, \"delta_cA2\": 0.13312522765114276, \"delta_cPhi2\": 0.8332394065347621, \"difference\": 0.7001141788836194, \"photon_mass_surface\": 42.6533395800799}, \"shift_refinement_abs_change\": {\"delta_cA2\": 2.983464963968174e-08, \"delta_cPhi2\": 9.786659119104257e-05, \"difference\": 9.789642584068226e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 1.3806183956497529, \"mass\": 85.48967921939058, \"omega2\": 1.2473422027863788}, \"Phi\": {\"k2\": -4.241903510808418, \"mass\": 384.111503399497, \"omega2\": -5.075212867253008}, \"delta_cA2\": 0.1332761928633741, \"delta_cPhi2\": 0.8333093564445893, \"difference\": 0.7000331635812151, \"photon_mass_surface\": 170.65333489562988}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -85.16365580816336, \"refined\": {\"A\": {\"k2\": 1.3806265201417718, \"mass\": 85.48967908746653, \"omega2\": 1.2473452559025213}, \"Phi\": {\"k2\": -4.241880861720839, \"mass\": 384.11150273473453, \"omega2\": -5.075212875445298}, \"delta_cA2\": 0.13328126423925046, \"delta_cPhi2\": 0.8333320137244593, \"difference\": 0.7000507494852088, \"photon_mass_surface\": 170.65333489562988}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.071375876353201e-06, \"delta_cPhi2\": 2.265727987005306e-05, \"difference\": 1.758590399369986e-05}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 1.0491194763651743, \"mass\": 1.2254268400055301, \"omega2\": 0.9419773977790967}, \"Phi\": {\"k2\": 0.00079103291126148, \"mass\": 1.4429067380139915, \"omega2\": -3.5058855919399434}, \"delta_cA2\": 0.1071420785860776, \"delta_cPhi2\": 3.506676624851205, \"difference\": 3.3995345462651274, \"photon_mass_surface\": 1.4133305066751467}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.18790366666961478, \"refined\": {\"A\": {\"k2\": 1.049119476362618, \"mass\": 1.225426840005532, \"omega2\": 0.9419773977777264}, \"Phi\": {\"k2\": 0.0005853515479610216, \"mass\": 1.4429071260916522, \"omega2\": -3.5058855919398786}, \"delta_cA2\": 0.10714207858489155, \"delta_cPhi2\": 3.5064709434878396, \"difference\": 3.399328864902948, \"photon_mass_surface\": 1.4133305066751467}, \"shift_refinement_abs_change\": {\"delta_cA2\": 1.1860512572070547e-12, \"delta_cPhi2\": 0.00020568136336551746, \"difference\": 0.00020568136217935518}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.6519815725799936, \"mass\": 10.373151526178244, \"omega2\": 1.3054471692171647}, \"Phi\": {\"k2\": 4.849527015510711, \"mass\": 5.871086792868023, \"omega2\": -3.9059383530818135}, \"delta_cA2\": 0.3465344033628288, \"delta_cPhi2\": 8.755465368592525, \"difference\": 8.408930965229695, \"photon_mass_surface\": 10.732455534488603}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.35930400832589093, \"refined\": {\"A\": {\"k2\": 1.6519816119652877, \"mass\": 10.373151526162712, \"omega2\": 1.3054471785560224}, \"Phi\": {\"k2\": 4.849429760664281, \"mass\": 5.871086976368457, \"omega2\": -3.905938353082303}, \"delta_cA2\": 0.34653443340926526, \"delta_cPhi2\": 8.755368113746584, \"difference\": 8.408833680337318, \"photon_mass_surface\": 10.732455534488603}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.004643644999305e-08, \"delta_cPhi2\": 9.725484594014233e-05, \"difference\": 9.728489237659232e-05}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 2.8024917585851314, \"mass\": 84.87776613850362, \"omega2\": 1.5796507036007221}, \"Phi\": {\"k2\": 16.601083018851327, \"mass\": 29.282939787490463, \"omega2\": -4.139677810119132}, \"delta_cA2\": 1.2228410549844093, \"delta_cPhi2\": 20.74076082897046, \"difference\": 19.517919773986048, \"photon_mass_surface\": 85.37214767845322}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.4943815480456095, \"refined\": {\"A\": {\"k2\": 2.802499943371097, \"mass\": 84.87776613040761, \"omega2\": 1.5796537514222477}, \"Phi\": {\"k2\": 16.601105527428697, \"mass\": 29.28293974594196, \"omega2\": -4.139677815200199}, \"delta_cA2\": 1.2228461919488491, \"delta_cPhi2\": 20.740783342628895, \"difference\": 19.517937150680044, \"photon_mass_surface\": 85.37214767845322}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.136964439822478e-06, \"delta_cPhi2\": 2.2513658436196238e-05, \"difference\": 1.7376693996595804e-05}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 4.994060662062858, \"mass\": 682.1143816167395, \"omega2\": 1.737668501221389}, \"Phi\": {\"k2\": 41.445959415457025, \"mass\": 188.47938354480942, \"omega2\": -4.2625006584996665}, \"delta_cA2\": 3.256392160841469, \"delta_cPhi2\": 45.708460073956694, \"difference\": 42.45206791311522, \"photon_mass_surface\": 682.6869740447271}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.5725917167080752, \"refined\": {\"A\": {\"k2\": 4.994529078459769, \"mass\": 682.114382328019, \"omega2\": 1.7377099492575137}, \"Phi\": {\"k2\": 41.446007811229855, \"mass\": 188.47938354458847, \"omega2\": -4.262467308580383}, \"delta_cA2\": 3.2568191292022557, \"delta_cPhi2\": 45.70847511981024, \"difference\": 42.45165599060798, \"photon_mass_surface\": 682.6869740447271}, \"shift_refinement_abs_change\": {\"delta_cA2\": 0.00042696836078670586, \"delta_cPhi2\": 1.504585354439314e-05, \"difference\": 0.00041192250724009227}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 9.299008714670325, \"mass\": 5460.730334548985, \"omega2\": 1.821065077114358}, \"Phi\": {\"k2\": 91.86586710100897, \"mass\": 1403.0762746738228, \"omega2\": -4.323725331361889}, \"delta_cA2\": 7.477943637555967, \"delta_cPhi2\": 96.18959243237086, \"difference\": 88.71164879481489, \"photon_mass_surface\": 5461.343605696823}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.6132849490340959, \"refined\": {\"A\": {\"k2\": 9.29345082522017, \"mass\": 5460.730320747789, \"omega2\": 1.8199171513821895}, \"Phi\": {\"k2\": 91.86415598389848, \"mass\": 1403.0762744505369, \"omega2\": -4.324684642878378}, \"delta_cA2\": 7.47353367383798, \"delta_cPhi2\": 96.18884062677687, \"difference\": 88.71530695293889, \"photon_mass_surface\": 5461.343605696823}, \"shift_refinement_abs_change\": {\"delta_cA2\": 0.004409963717987075, \"delta_cPhi2\": 0.0007518055939925716, \"difference\": 0.0036581581239971683}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.575924353125485, \"mass\": 1.2685483221717446, \"omega2\": 0.4765707550437299}, \"Phi\": {\"k2\": 1.3520444394356554, \"mass\": 1.4907018005289319, \"omega2\": -2.159411158054522}, \"delta_cA2\": 0.09935359808175503, \"delta_cPhi2\": 3.511455597490177, \"difference\": 3.412101999408422, \"photon_mass_surface\": 1.4002800840280099}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.13173176185626634, \"refined\": {\"A\": {\"k2\": 0.5759243531254825, \"mass\": 1.2685483221717435, \"omega2\": 0.47657075504372803}, \"Phi\": {\"k2\": 1.3519296085230077, \"mass\": 1.4907056281038826, \"omega2\": -2.159411158054502}, \"delta_cA2\": 0.09935359808175448, \"delta_cPhi2\": 3.5113407665775096, \"difference\": 3.411987168495755, \"photon_mass_surface\": 1.4002800840280099}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.551115123125783e-16, \"delta_cPhi2\": 0.00011483091266750733, \"difference\": 0.00011483091266706325}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.1812596527140626, \"mass\": 10.446868190966981, \"omega2\": 0.8332003579964987}, \"Phi\": {\"k2\": 6.209683680213094, \"mass\": 5.926367230233668, \"omega2\": -2.557843192765392}, \"delta_cA2\": 0.3480592947175639, \"delta_cPhi2\": 8.767526872978486, \"difference\": 8.419467578260923, \"photon_mass_surface\": 10.722409238610487}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.27554104764351095, \"refined\": {\"A\": {\"k2\": 1.1812596527140578, \"mass\": 10.446868190966976, \"omega2\": 0.8332003579964958}, \"Phi\": {\"k2\": 6.209562281053798, \"mass\": 5.926371276759285, \"omega2\": -2.5578431927653646}, \"delta_cA2\": 0.3480592947175619, \"delta_cPhi2\": 8.767405473819164, \"difference\": 8.419346179101602, \"photon_mass_surface\": 10.722409238610487}, \"shift_refinement_abs_change\": {\"delta_cA2\": 1.9984014443252818e-15, \"delta_cPhi2\": 0.00012139915932252165, \"difference\": 0.0001213991593207453}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 2.3337791637703464, \"mass\": 84.97623710468515, \"omega2\": 1.1069033468377802}, \"Phi\": {\"k2\": 17.962859840498666, \"mass\": 29.34259951741806, \"omega2\": -2.79149421066868}, \"delta_cA2\": 1.2268758169325662, \"delta_cPhi2\": 20.754354051167347, \"difference\": 19.52747823423478, \"photon_mass_surface\": 85.36626331241585}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.39002620773068486, \"refined\": {\"A\": {\"k2\": 2.333779163765022, \"mass\": 84.97623710468517, \"omega2\": 1.1069033468364926}, \"Phi\": {\"k2\": 17.962673562380843, \"mass\": 29.342605726581404, \"omega2\": -2.7914942106686325}, \"delta_cA2\": 1.2268758169285292, \"delta_cPhi2\": 20.754167773049474, \"difference\": 19.527291956120944, \"photon_mass_surface\": 85.36626331241585}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.036992962141994e-12, \"delta_cPhi2\": 0.00018627811787297333, \"difference\": 0.0001862781138370906}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 4.526225216469562, \"mass\": 682.2275160344027, \"omega2\": 1.2649383772890956}, \"Phi\": {\"k2\": 42.807907812494534, \"mass\": 188.54134823704996, \"omega2\": -2.914280385983309}, \"delta_cA2\": 3.2612868391804666, \"delta_cPhi2\": 45.722188198477845, \"difference\": 42.46090135929738, \"photon_mass_surface\": 682.6838970527726}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.4563810185229613, \"refined\": {\"A\": {\"k2\": 4.526225255848101, \"mass\": 682.2275160342497, \"omega2\": 1.2649383854211103}, \"Phi\": {\"k2\": 42.8078197330645, \"mass\": 188.54135117280265, \"omega2\": -2.914280385905544}, \"delta_cA2\": 3.261286870426991, \"delta_cPhi2\": 45.72210011897004, \"difference\": 42.46081324854305, \"photon_mass_surface\": 682.6838970527726}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.124652447894505e-08, \"delta_cPhi2\": 8.807950780465035e-05, \"difference\": 8.811075433357018e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 8.825205901999091, \"mass\": 5460.851140932029, \"omega2\": 1.3471452156766701}, \"Phi\": {\"k2\": 93.22595368279767, \"mass\": 1403.1394100483078, \"omega2\": -2.976497674288272}, \"delta_cA2\": 7.47806068632242, \"delta_cPhi2\": 96.20245135708593, \"difference\": 88.72439067076351, \"photon_mass_surface\": 5461.342049274387}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.4909084365326635, \"refined\": {\"A\": {\"k2\": 8.825214695204952, \"mass\": 5460.8511408378545, \"omega2\": 1.3471481327877626}, \"Phi\": {\"k2\": 93.22597407819383, \"mass\": 1403.1394093833107, \"omega2\": -2.9764976353134545}, \"delta_cA2\": 7.478066562417189, \"delta_cPhi2\": 96.20247171350728, \"difference\": 88.7244051510901, \"photon_mass_surface\": 5461.342049274387}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.876094768986206e-06, \"delta_cPhi2\": 2.0356421345013587e-05, \"difference\": 1.4480326584020986e-05}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.575924353125485, \"mass\": 1.268548322171744, \"omega2\": 0.4765707550437299}, \"Phi\": {\"k2\": 1.4089521963302993, \"mass\": 1.6622746756386493, \"omega2\": -2.159411158054522}, \"delta_cA2\": 0.09935359808175503, \"delta_cPhi2\": 3.568363354384821, \"difference\": 3.469009756303066, \"photon_mass_surface\": 1.4002800840280099}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.13173176185626612, \"refined\": {\"A\": {\"k2\": 0.5759243531254825, \"mass\": 1.2685483221717437, \"omega2\": 0.47657075504372803}, \"Phi\": {\"k2\": 1.408837361351851, \"mass\": 1.662278503349166, \"omega2\": -2.159411158054502}, \"delta_cA2\": 0.09935359808175448, \"delta_cPhi2\": 3.568248519406353, \"difference\": 3.4688949213245985, \"photon_mass_surface\": 1.4002800840280099}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.551115123125783e-16, \"delta_cPhi2\": 0.00011483497846809243, \"difference\": 0.00011483497846764834}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.181259652714063, \"mass\": 10.446868190966962, \"omega2\": 0.8332003579964986}, \"Phi\": {\"k2\": 8.663732919890613, \"mass\": 7.454231275082664, \"omega2\": -2.5578431927653926}, \"delta_cA2\": 0.34805929471756447, \"delta_cPhi2\": 11.221576112656006, \"difference\": 10.873516817938441, \"photon_mass_surface\": 10.722409238610487}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.2755410476435127, \"refined\": {\"A\": {\"k2\": 1.181259652714058, \"mass\": 10.446868190966974, \"omega2\": 0.8332003579964957}, \"Phi\": {\"k2\": 8.663611516444167, \"mass\": 7.454235321751226, \"omega2\": -2.5578431927653646}, \"delta_cA2\": 0.34805929471756225, \"delta_cPhi2\": 11.221454709209532, \"difference\": 10.87339541449197, \"photon_mass_surface\": 10.722409238610487}, \"shift_refinement_abs_change\": {\"delta_cA2\": 2.220446049250313e-15, \"delta_cPhi2\": 0.00012140344647448842, \"difference\": 0.0001214034464709357}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 2.333779163770347, \"mass\": 84.97623710468487, \"omega2\": 1.1069033468377798}, \"Phi\": {\"k2\": 37.09147266769515, \"mass\": 39.096388266089235, \"omega2\": -2.791494210668681}, \"delta_cA2\": 1.226875816932567, \"delta_cPhi2\": 39.88296687836383, \"difference\": 38.65609106143126, \"photon_mass_surface\": 85.36626331241585}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.39002620773068486, \"refined\": {\"A\": {\"k2\": 2.3337791637650227, \"mass\": 84.97623710468517, \"omega2\": 1.1069033468364924}, \"Phi\": {\"k2\": 37.091286387039915, \"mass\": 39.096394475337185, \"omega2\": -2.7914942106686325}, \"delta_cA2\": 1.2268758169285303, \"delta_cPhi2\": 39.882780597708546, \"difference\": 38.65590478078001, \"photon_mass_surface\": 85.36626331241585}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.036770917537069e-12, \"delta_cPhi2\": 0.00018628065528503157, \"difference\": 0.00018628065124914883}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 4.526225216469564, \"mass\": 682.2275160343992, \"omega2\": 1.2649383772890954}, \"Phi\": {\"k2\": 144.50509264203941, \"mass\": 238.41683255304736, \"omega2\": -2.91428038598331}, \"delta_cA2\": 3.261286839180469, \"delta_cPhi2\": 147.41937302802273, \"difference\": 144.15808618884228, \"photon_mass_surface\": 682.6838970527726}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.4563810185229613, \"refined\": {\"A\": {\"k2\": 4.526225255848105, \"mass\": 682.2275160342497, \"omega2\": 1.2649383854211098}, \"Phi\": {\"k2\": 144.505004919955, \"mass\": 238.4168356762001, \"omega2\": -2.914280385905544}, \"delta_cA2\": 3.2612868704269946, \"delta_cPhi2\": 147.41928530586057, \"difference\": 144.15799843543357, \"photon_mass_surface\": 682.6838970527726}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.124652581121268e-08, \"delta_cPhi2\": 8.772216216357265e-05, \"difference\": 8.775340870670334e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 8.825205901999094, \"mass\": 5460.851140931996, \"omega2\": 1.34714521567667}, \"Phi\": {\"k2\": 554.3653895177931, \"mass\": 1629.0711393560082, \"omega2\": -2.976497674288274}, \"delta_cA2\": 7.478060686322425, \"delta_cPhi2\": 557.3418871920813, \"difference\": 549.8638265057589, \"photon_mass_surface\": 5461.342049274387}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.49090843653448246, \"refined\": {\"A\": {\"k2\": 8.825214695204961, \"mass\": 5460.851140837853, \"omega2\": 1.3471481327877624}, \"Phi\": {\"k2\": 554.3770001361195, \"mass\": 1629.0769700720657, \"omega2\": -2.9764976353134545}, \"delta_cA2\": 7.478066562417199, \"delta_cPhi2\": 557.3534977714329, \"difference\": 549.8754312090157, \"photon_mass_surface\": 5461.342049274387}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.876094774315277e-06, \"delta_cPhi2\": 0.011610579351554406, \"difference\": 0.011604703256807625}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.46006992330194885, \"mass\": 0.38013453185357965, \"omega2\": 0.3391896624919237}, \"Phi\": {\"k2\": -1.1711766660311735, \"mass\": 1.3845727559473893, \"omega2\": -2.3124383412727743}, \"delta_cA2\": 0.12088026081002512, \"delta_cPhi2\": 1.1412616752416007, \"difference\": 1.0203814144315757, \"photon_mass_surface\": 0.6537204504606133}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.2735859186070333, \"refined\": {\"A\": {\"k2\": 0.460069923301947, \"mass\": 0.38013453185358004, \"omega2\": 0.3391896624919224}, \"Phi\": {\"k2\": -1.1713042518595564, \"mass\": 1.3845765835221866, \"omega2\": -2.312438341272754}, \"delta_cA2\": 0.12088026081002462, \"delta_cPhi2\": 1.1411340894131974, \"difference\": 1.0202538286031728, \"photon_mass_surface\": 0.6537204504606133}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.996003610813204e-16, \"delta_cPhi2\": 0.00012758582840333155, \"difference\": 0.00012758582840288746}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 0.6883210194792627, \"mass\": 1.4068436840168377, \"omega2\": 0.5582635492691534}, \"Phi\": {\"k2\": -1.3272192406260583, \"mass\": 4.542070242351206, \"omega2\": -2.9982229502980022}, \"delta_cA2\": 0.13005747021010927, \"delta_cPhi2\": 1.671003709671944, \"difference\": 1.5409462394618347, \"photon_mass_surface\": 2.6534325072266376}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -1.2465888232097995, \"refined\": {\"A\": {\"k2\": 0.6883210194792603, \"mass\": 1.4068436840168381, \"omega2\": 0.5582635492691514}, \"Phi\": {\"k2\": -1.3273541248104468, \"mass\": 4.5420742888766705, \"omega2\": -2.998222950297973}, \"delta_cA2\": 0.13005747021010883, \"delta_cPhi2\": 1.6708688254875261, \"difference\": 1.5408113552774174, \"photon_mass_surface\": 2.6534325072266376}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.440892098500626e-16, \"delta_cPhi2\": 0.00013488418441776062, \"difference\": 0.00013488418441731653}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 0.9187250661747983, \"mass\": 5.434309201886728, \"omega2\": 0.7862214339577027}, \"Phi\": {\"k2\": -1.2553830371682264, \"mass\": 14.32998756861011, \"omega2\": -3.6895038689885045}, \"delta_cA2\": 0.1325036322170956, \"delta_cPhi2\": 2.434120831820278, \"difference\": 2.3016171996031822, \"photon_mass_surface\": 10.653358281363676}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -5.219049079477395, \"refined\": {\"A\": {\"k2\": 0.9187250661713027, \"mass\": 5.434309201886281, \"omega2\": 0.7862214339629998}, \"Phi\": {\"k2\": -1.255590009279706, \"mass\": 14.3299937777734, \"omega2\": -3.689503868988915}, \"delta_cA2\": 0.13250363220830286, \"delta_cPhi2\": 2.4339138597092087, \"difference\": 2.301410227500906, \"photon_mass_surface\": 10.653358281363676}, \"shift_refinement_abs_change\": {\"delta_cA2\": 8.792744310426315e-12, \"delta_cPhi2\": 0.00020697211106934787, \"difference\": 0.00020697210227638152}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 1.1496170247624233, \"mass\": 21.46197190458253, \"omega2\": 1.0164885906271839}, \"Phi\": {\"k2\": -1.0749704996066964, \"mass\": 46.222152694775545, \"omega2\": -4.382182484462616}, \"delta_cA2\": 0.13312843413523945, \"delta_cPhi2\": 3.3072119848559196, \"difference\": 3.17408355072068, \"photon_mass_surface\": 42.6533395800799}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -21.191369981973622, \"refined\": {\"A\": {\"k2\": 1.1496166024382717, \"mass\": 21.46196959810628, \"omega2\": 1.0164913747869568}, \"Phi\": {\"k2\": -1.0750682776384035, \"mass\": 46.22215572356413, \"omega2\": -4.382182848065512}, \"delta_cA2\": 0.13312522765131485, \"delta_cPhi2\": 3.3071145704271085, \"difference\": 3.1739893427757937, \"photon_mass_surface\": 42.6533395800799}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.206483924600434e-06, \"delta_cPhi2\": 9.74144288110601e-05, \"difference\": 9.420794488645967e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 1.381190697085149, \"mass\": 85.52820487328398, \"omega2\": 1.2431508385053593}, \"Phi\": {\"k2\": -0.8583399174114256, \"mass\": 158.17102910024707, \"omega2\": -5.0741512051145845}, \"delta_cA2\": 0.13803985857978973, \"delta_cPhi2\": 4.215811287703159, \"difference\": 4.077771429123369, \"photon_mass_surface\": 170.65333489562988}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -85.16365284053424, \"refined\": {\"A\": {\"k2\": 1.3806266832646534, \"mass\": 85.48968205509564, \"omega2\": 1.2473442862733313}, \"Phi\": {\"k2\": -0.85815451145915, \"mass\": 158.17394170495817, \"omega2\": -5.075212755361928}, \"delta_cA2\": 0.13328239699132216, \"delta_cPhi2\": 4.217058243902779, \"difference\": 4.083775846911457, \"photon_mass_surface\": 170.65333489562988}, \"shift_refinement_abs_change\": {\"delta_cA2\": 0.004757461588467571, \"delta_cPhi2\": 0.0012469561996200085, \"difference\": 0.006004417788087579}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.7035217731551844, \"mass\": 1.8364771456079332, \"omega2\": 0.5387253070959434}, \"Phi\": {\"k2\": 3.9044209120978204, \"mass\": 1.6489747664760221, \"omega2\": -2.0610931121668967}, \"delta_cA2\": 0.16479646605924103, \"delta_cPhi2\": 5.965514024264717, \"difference\": 5.800717558205476, \"photon_mass_surface\": 1.9117977822546814}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.0753206366467487, \"refined\": {\"A\": {\"k2\": 0.7035217731551813, \"mass\": 1.8364771456079327, \"omega2\": 0.5387253070959412}, \"Phi\": {\"k2\": 3.904318834294708, \"mass\": 1.6489785941189057, \"omega2\": -2.0610931121668767}, \"delta_cA2\": 0.16479646605924003, \"delta_cPhi2\": 5.965411946461584, \"difference\": 5.800615480402344, \"photon_mass_surface\": 1.9117977822546814}, \"shift_refinement_abs_change\": {\"delta_cA2\": 9.992007221626409e-16, \"delta_cPhi2\": 0.00010207780313287174, \"difference\": 0.00010207780313198356}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.5462811970709356, \"mass\": 14.97252531829598, \"omega2\": 0.8651100092812698}, \"Phi\": {\"k2\": 14.73417583295365, \"mass\": 7.318402370515768, \"omega2\": -2.3721366202193757}, \"delta_cA2\": 0.6811711877896658, \"delta_cPhi2\": 17.106312453173025, \"difference\": 16.42514126538336, \"photon_mass_surface\": 15.10272303879611}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.1301977205001137, \"refined\": {\"A\": {\"k2\": 1.5462811970709294, \"mass\": 14.972525318295997, \"omega2\": 0.8651100092812669}, \"Phi\": {\"k2\": 14.734067916914878, \"mass\": 7.318406417113011, \"omega2\": -2.3721366202193495}, \"delta_cA2\": 0.6811711877896625, \"delta_cPhi2\": 17.10620453713423, \"difference\": 16.425033349344567, \"photon_mass_surface\": 15.10272303879611}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.3306690738754696e-15, \"delta_cPhi2\": 0.00010791603879667377, \"difference\": 0.00010791603879312106}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 3.1304905001829213, \"mass\": 120.52299773701964, \"omega2\": 1.0775081726468654}, \"Phi\": {\"k2\": 42.062619803169916, \"mass\": 39.488705196509784, \"omega2\": -2.542803951766728}, \"delta_cA2\": 2.052982327536056, \"delta_cPhi2\": 44.605423754936645, \"difference\": 42.55244142740059, \"photon_mass_surface\": 120.68926998593949}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.16627224891962555, \"refined\": {\"A\": {\"k2\": 3.1304905001769843, \"mass\": 120.52299773701986, \"omega2\": 1.077508172645845}, \"Phi\": {\"k2\": 42.06245421791882, \"mass\": 39.48871140571553, \"omega2\": -2.5428039517666914}, \"delta_cA2\": 2.052982327531139, \"delta_cPhi2\": 44.60525816968551, \"difference\": 42.55227584215437, \"photon_mass_surface\": 120.68926998593949}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.916955731459893e-12, \"delta_cPhi2\": 0.0001655852511319722, \"difference\": 0.00016558524621501647}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 6.191998766572267, \"mass\": 965.255656285488, \"omega2\": 1.1922203605177542}, \"Phi\": {\"k2\": 101.23616951104799, \"mass\": 263.0666746978327, \"omega2\": -2.630397692182064}, \"delta_cA2\": 4.999778406054513, \"delta_cPhi2\": 103.86656720323005, \"difference\": 98.86678879717553, \"photon_mass_surface\": 965.4414283892734}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.18577210384853515, \"refined\": {\"A\": {\"k2\": 6.191998801590768, \"mass\": 965.2556562854248, \"omega2\": 1.1922203668973335}, \"Phi\": {\"k2\": 101.23609120611331, \"mass\": 263.06667763372076, \"omega2\": -2.63039769204716}, \"delta_cA2\": 4.999778434693434, \"delta_cPhi2\": 103.86648889816047, \"difference\": 98.86671046346703, \"photon_mass_surface\": 965.4414283892734}, \"shift_refinement_abs_change\": {\"delta_cA2\": 2.863892145654745e-08, \"delta_cPhi2\": 7.83050695787324e-05, \"difference\": 7.833370850107713e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 12.2491997216814, \"mass\": 7723.298446766872, \"omega2\": 1.25074312864922}, \"Phi\": {\"k2\": 222.24180562480944, \"mass\": 1977.8600508691434, \"omega2\": -2.674491590856479}, \"delta_cA2\": 10.99845659303218, \"delta_cPhi2\": 224.91629721566594, \"difference\": 213.91784062263375, \"photon_mass_surface\": 7723.494168093867}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.1957213852174391, \"refined\": {\"A\": {\"k2\": 12.249208499095335, \"mass\": 7723.29844670865, \"omega2\": 1.2507457850137187}, \"Phi\": {\"k2\": 222.24182372344592, \"mass\": 1977.8600502041281, \"omega2\": -2.6744915116562047}, \"delta_cA2\": 10.998462714081617, \"delta_cPhi2\": 224.91631523510213, \"difference\": 213.9178525210205, \"photon_mass_surface\": 7723.494168093867}, \"shift_refinement_abs_change\": {\"delta_cA2\": 6.121049436202952e-06, \"delta_cPhi2\": 1.801943619739177e-05, \"difference\": 1.189838675941246e-05}}], \"photon_seagull\": \"-2*(4*alpha_Phi*q**2*z**2 - 6*alpha_Phi*q**2 - 1)\", \"photon_vertex\": \"2*q*sqrt(-(z - 1)*(z + 1))*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)\", \"photon_zero_momentum_surface_normalized\": \"2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))\", \"routing\": \"Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.\", \"scalar_vertices\": [{\"cubic\": \"nu + 2*w\", \"polarization\": \"Matrix([[1], [0], [0], [0]])\", \"quartic\": \"2\"}, {\"cubic\": \"-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)\", \"polarization\": \"Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])\", \"quartic\": \"-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)\"}, {\"cubic\": \"0\", \"polarization\": \"Matrix([[0], [0], [1], [0]])\", \"quartic\": \"2*(2*alpha_Phi*k**2 + 1)\"}], \"source_sha256\": \"2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf\"}\n",
+      "stderr": "",
+      "input_sha256": {
+        "software/stage1_solver/tools/paper4_stage1b_sqed.py": "2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf",
+        "software/stage1_solver/tools/paper4_stage1b_sqed_config.json": "b66cf82e8b7e16d65ca56f1478d9046a25c7b80dc176353f02b8be0404576088"
+      },
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "measurement_exists": true,
+      "measurement_sha256": "174c52e4afc64a254fdf5734b0cb132b4f086de1a8201b72fb10b21ddea79ff0"
+    },
+    {
+      "id": "foundations_v2",
+      "disposition": "Exit 0: authorized Hessian correction; saved dimensional, four-form and bare gauge results.",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-foundations-v2 --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_foundations_v2 -- python3 software/stage1_solver/tools/paper4_stage1b_foundations_v2.py --input software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/paper4_stage1b_foundations_v2.py",
+          "--input",
+          "software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json",
+          "--output",
+          "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-a488726d8a60",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-02T00:12:41.075939+00:00",
+        "pool": "paper4-stage1b-foundations-v2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_foundations_v2",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 54353211392,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 170291,
+          "startTicks": "344051028",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.668247278779745,
+        "unit": "s11c-guard-a488726d8a60",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.5195583528839052,
+          "childPid": 170297
+        }
+      },
+      "startedUtc": "2026-12-02T00:12:41.075939+00:00",
+      "wallSeconds": 1.668247278779745,
+      "exitCode": 0,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-a488726d8a60.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limit_validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-a488726d8a60.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "duration_validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "peak_sampled_bytes": 8704000,
+      "kernel_peak_sampled_bytes": 57544704,
+      "maximum_sampled_swap_bytes": 0,
+      "resource_sample_count": 2,
+      "resource_samples_sha256": "dc1f4a4b36a99db9b41abaf4f2b7c2f96d74868983f27bcf40fbc5852d8c8dd5",
+      "stdout": "{\"base_commit\": \"3d680d19127c654d2527563582b4f13b24d7aef6\", \"dimensions\": {\"basis\": [\"M\", \"L\", \"T\", \"Q\"], \"registry\": {\"Abar\": [1, 1, -1, -1], \"C3\": [1, -2, 0, 0], \"L\": [0, 1, 0, 0], \"Lambda\": [0, -1, 0, 0], \"R\": [0, -2, 0, 0], \"c\": [0, 1, -1, 0], \"chi_inverse\": [-1, 5, -2, 0], \"e_ch\": [0, 0, 0, 1], \"epsilon_vac0\": [1, -1, -2, 0], \"hbar\": [1, 2, -1, 0], \"mu\": [0, -1, 0, 0], \"mu0\": [1, 1, 0, -2], \"phi\": [\"1/2\", \"1/2\", -1, 0], \"q\": [1, -3, 0, 0]}, \"terms\": [{\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"vacuum constant\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"quadratic four-form energy\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"ind scalar derivatives\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"ind scalar mass\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"ind UV dispersion\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"sqed scalar derivatives\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"sqed gauge cubic\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"sqed gauge quartic\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"sqed UV quadratic\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"sqed UV cubic\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"sqed UV quartic\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"Maxwell electric and magnetic\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"photon UV dispersion\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"loop vacuum scale\"}, {\"dimension\": [\"1\", \"-1\", \"-2\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"induced curvature scale\"}, {\"dimension\": [\"0\", \"0\", \"0\", \"0\"], \"residual\": [\"0\", \"0\", \"0\", \"0\"], \"term\": \"alpha_QED\"}]}, \"four_form\": {\"C_EL\": [\"-((Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))*Derivative(volume(x0, x, y, z), z)/volume(x0, x, y, z) - Derivative(C012(x0, x, y, z), (z, 2)) + Derivative(C013(x0, x, y, z), y, z) - Derivative(C023(x0, x, y, z), x, z) + Derivative(C123(x0, x, y, z), x0, z))*Subs(Derivative(epsilon(_xi_1), (_xi_1, 2)), _xi_1, (Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))/volume(x0, x, y, z))/volume(x0, x, y, z)\", \"((Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))*Derivative(volume(x0, x, y, z), y)/volume(x0, x, y, z) + Derivative(C013(x0, x, y, z), (y, 2)) - Derivative(C012(x0, x, y, z), y, z) - Derivative(C023(x0, x, y, z), x, y) + Derivative(C123(x0, x, y, z), x0, y))*Subs(Derivative(epsilon(_xi_1), (_xi_1, 2)), _xi_1, (Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))/volume(x0, x, y, z))/volume(x0, x, y, z)\", \"-((Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))*Derivative(volume(x0, x, y, z), x)/volume(x0, x, y, z) - Derivative(C023(x0, x, y, z), (x, 2)) - Derivative(C012(x0, x, y, z), x, z) + Derivative(C013(x0, x, y, z), x, y) + Derivative(C123(x0, x, y, z), x, x0))*Subs(Derivative(epsilon(_xi_1), (_xi_1, 2)), _xi_1, (Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))/volume(x0, x, y, z))/volume(x0, x, y, z)\", \"((Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))*Derivative(volume(x0, x, y, z), x0)/volume(x0, x, y, z) + Derivative(C123(x0, x, y, z), (x0, 2)) - Derivative(C012(x0, x, y, z), x0, z) + Derivative(C013(x0, x, y, z), x0, y) - Derivative(C023(x0, x, y, z), x, x0))*Subs(Derivative(epsilon(_xi_1), (_xi_1, 2)), _xi_1, (Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))/volume(x0, x, y, z))/volume(x0, x, y, z)\"], \"T00_from_metric_variation\": \"flux*sqrt(g11minusinv)*sqrt(g22minusinv)*sqrt(g33minusinv)*Subs(Derivative(epsilon(_xi_1), _xi_1), _xi_1, -flux*sqrt(g00inv)*sqrt(g11minusinv)*sqrt(g22minusinv)*sqrt(g33minusinv))/sqrt(g00inv) + epsilon(-flux*sqrt(g00inv)*sqrt(g11minusinv)*sqrt(g22minusinv)*sqrt(g33minusinv))/g00inv\", \"benchmark_rho_grav\": \"-chi_q_inverse*q**2/2 + chi_q_inverse*q_min**2/2 + epsilon_vac0\", \"change_in_rho_at_fixed_chemical_constant\": \"Delta_epsilon_loop\", \"epsilon_second_derivative\": \"chi_q_inverse\", \"equilibrium_roots\": [\"-sqrt(q_min**2 + 2*epsilon_vac0/chi_q_inverse)\", \"sqrt(q_min**2 + 2*epsilon_vac0/chi_q_inverse)\"], \"hessian_degenerate\": \"Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]])\", \"hessian_generic\": \"Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, -epsilon_second/volume(x0, x, y, z)]])\", \"matter_addition\": \"No C-dependent matter coupling is present; the C Euler equation remains the emitted equation. Constant-q stress is proportional to g_mu_nu.\", \"q_at_fixed_chemical_constant\": \"q_min + mu_q/chi_q_inverse\", \"q_from_C\": \"(Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))/volume(x0, x, y, z)\", \"rank_degenerate\": 0, \"rank_jet_substitution\": {\"Subs(Derivative(epsilon(_xi_1), (_xi_1, 2)), _xi_1, (Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))/volume(x0, x, y, z))\": \"epsilon_second\"}, \"rho_grav\": \"-q*Derivative(epsilon(q), q) + epsilon(q)\", \"shifted_equilibrium_roots\": [\"-sqrt((2*Delta_epsilon_loop + chi_q_inverse*q_min**2 + 2*epsilon_vac0)/chi_q_inverse)\", \"sqrt((2*Delta_epsilon_loop + chi_q_inverse*q_min**2 + 2*epsilon_vac0)/chi_q_inverse)\"], \"time_hessian\": \"Matrix([[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, -Subs(Derivative(epsilon(_xi_1), (_xi_1, 2)), _xi_1, (Derivative(C012(x0, x, y, z), z) - Derivative(C013(x0, x, y, z), y) + Derivative(C023(x0, x, y, z), x) - Derivative(C123(x0, x, y, z), x0))/volume(x0, x, y, z))/volume(x0, x, y, z)]])\", \"time_hessian_rank\": 1}, \"source_sha256\": \"b838eec2bf35b531d0e38709506e0cc498a57567496545aed76d48d18b367ffb\", \"sqed_parent\": {\"D_spatial_squared\": \"-g_charge**2*A1(x0, x, y, z)**2*Phi(x0, x, y, z) - g_charge**2*A2(x0, x, y, z)**2*Phi(x0, x, y, z) - g_charge**2*A3(x0, x, y, z)**2*Phi(x0, x, y, z) + 2*I*g_charge*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x) + 2*I*g_charge*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y) + 2*I*g_charge*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z) + I*g_charge*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x) + I*g_charge*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y) + I*g_charge*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z) + Derivative(Phi(x0, x, y, z), (x, 2)) + Derivative(Phi(x0, x, y, z), (y, 2)) + Derivative(Phi(x0, x, y, z), (z, 2))\", \"Euclidean_scalar_parent\": \"mu_Phi**2*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z) + (I*g_charge*A0(x0, x, y, z)*Phi(x0, x, y, z) + Derivative(Phi(x0, x, y, z), x0))*(-I*g_charge*A0(x0, x, y, z)*Phi_bar(x0, x, y, z) + Derivative(Phi_bar(x0, x, y, z), x0)) + (I*g_charge*A1(x0, x, y, z)*Phi(x0, x, y, z) + Derivative(Phi(x0, x, y, z), x))*(-I*g_charge*A1(x0, x, y, z)*Phi_bar(x0, x, y, z) + Derivative(Phi_bar(x0, x, y, z), x)) + (I*g_charge*A2(x0, x, y, z)*Phi(x0, x, y, z) + Derivative(Phi(x0, x, y, z), y))*(-I*g_charge*A2(x0, x, y, z)*Phi_bar(x0, x, y, z) + Derivative(Phi_bar(x0, x, y, z), y)) + (I*g_charge*A3(x0, x, y, z)*Phi(x0, x, y, z) + Derivative(Phi(x0, x, y, z), z))*(-I*g_charge*A3(x0, x, y, z)*Phi_bar(x0, x, y, z) + Derivative(Phi_bar(x0, x, y, z), z)) + alpha_Phi*(I*g_charge*(I*g_charge*A1(x0, x, y, z)*Phi(x0, x, y, z) + Derivative(Phi(x0, x, y, z), x))*A1(x0, x, y, z) + I*g_charge*(I*g_charge*A2(x0, x, y, z)*Phi(x0, x, y, z) + Derivative(Phi(x0, x, y, z), y))*A2(x0, x, y, z) + I*g_charge*(I*g_charge*A3(x0, x, y, z)*Phi(x0, x, y, z) + Derivative(Phi(x0, x, y, z), z))*A3(x0, x, y, z) + I*g_charge*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x) + I*g_charge*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y) + I*g_charge*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z) + I*g_charge*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x) + I*g_charge*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y) + I*g_charge*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z) + Derivative(Phi(x0, x, y, z), (x, 2)) + Derivative(Phi(x0, x, y, z), (y, 2)) + Derivative(Phi(x0, x, y, z), (z, 2)))*(-I*g_charge*(-I*g_charge*A1(x0, x, y, z)*Phi_bar(x0, x, y, z) + Derivative(Phi_bar(x0, x, y, z), x))*A1(x0, x, y, z) - I*g_charge*(-I*g_charge*A2(x0, x, y, z)*Phi_bar(x0, x, y, z) + Derivative(Phi_bar(x0, x, y, z), y))*A2(x0, x, y, z) - I*g_charge*(-I*g_charge*A3(x0, x, y, z)*Phi_bar(x0, x, y, z) + Derivative(Phi_bar(x0, x, y, z), z))*A3(x0, x, y, z) - I*g_charge*A1(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), x) - I*g_charge*A2(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), y) - I*g_charge*A3(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), z) - I*g_charge*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x) - I*g_charge*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y) - I*g_charge*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z) + Derivative(Phi_bar(x0, x, y, z), (x, 2)) + Derivative(Phi_bar(x0, x, y, z), (y, 2)) + Derivative(Phi_bar(x0, x, y, z), (z, 2)))/Lambda**2\", \"F_gauge_residuals\": [\"0\", \"0\", \"0\", \"0\", \"0\", \"0\"], \"covariant_derivative_gauge_residuals\": [\"0\", \"0\", \"0\", \"0\"], \"cubic_coefficient_of_g_charge\": \"I*A0(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), x0) - I*A0(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x0) + I*A1(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), x) - I*A1(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x) + I*A2(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), y) - I*A2(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y) + I*A3(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), z) - I*A3(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z) + 2*I*alpha_Phi*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 + 2*I*alpha_Phi*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 + 2*I*alpha_Phi*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 - 2*I*alpha_Phi*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (x, 2))*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 - 2*I*alpha_Phi*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (y, 2))*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 - 2*I*alpha_Phi*A1(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (z, 2))*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 - 2*I*alpha_Phi*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (x, 2))*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 + 2*I*alpha_Phi*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 + 2*I*alpha_Phi*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 + 2*I*alpha_Phi*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 - 2*I*alpha_Phi*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (y, 2))*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 - 2*I*alpha_Phi*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (z, 2))*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 - 2*I*alpha_Phi*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (x, 2))*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 - 2*I*alpha_Phi*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (y, 2))*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + 2*I*alpha_Phi*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 + 2*I*alpha_Phi*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 + 2*I*alpha_Phi*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 - 2*I*alpha_Phi*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (z, 2))*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 + I*alpha_Phi*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi(x0, x, y, z), (x, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi(x0, x, y, z), (y, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi(x0, x, y, z), (z, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi(x0, x, y, z), (x, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi(x0, x, y, z), (y, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi(x0, x, y, z), (z, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi(x0, x, y, z), (x, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi(x0, x, y, z), (y, 2))/Lambda**2 - I*alpha_Phi*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi(x0, x, y, z), (z, 2))/Lambda**2\", \"higher_charge_orders\": [\"0\", \"1\", \"2\", \"3\", \"4\"], \"normalization\": \"g_charge=e_ch/hbar in SI. Canonical loop units later use e_eff^2=4 pi alpha_QED; c=Lambda=hbar=1.\", \"quartic_coefficient_of_g_charge_squared\": \"A0(x0, x, y, z)**2*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z) + A1(x0, x, y, z)**2*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z) + A2(x0, x, y, z)**2*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z) + A3(x0, x, y, z)**2*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z) - alpha_Phi*A1(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 - alpha_Phi*A1(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 - alpha_Phi*A1(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 - alpha_Phi*A1(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (x, 2))/Lambda**2 - alpha_Phi*A1(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (y, 2))/Lambda**2 - alpha_Phi*A1(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (z, 2))/Lambda**2 + 4*alpha_Phi*A1(x0, x, y, z)**2*Derivative(Phi(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 + 4*alpha_Phi*A1(x0, x, y, z)*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 + 4*alpha_Phi*A1(x0, x, y, z)*A2(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 + 4*alpha_Phi*A1(x0, x, y, z)*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + 4*alpha_Phi*A1(x0, x, y, z)*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 + 2*alpha_Phi*A1(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 + 2*alpha_Phi*A1(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 + 2*alpha_Phi*A1(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), x)/Lambda**2 + 2*alpha_Phi*A1(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi(x0, x, y, z), x)/Lambda**2 + 2*alpha_Phi*A1(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi(x0, x, y, z), x)/Lambda**2 + 2*alpha_Phi*A1(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi(x0, x, y, z), x)/Lambda**2 - alpha_Phi*A2(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 - alpha_Phi*A2(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 - alpha_Phi*A2(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 - alpha_Phi*A2(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (x, 2))/Lambda**2 - alpha_Phi*A2(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (y, 2))/Lambda**2 - alpha_Phi*A2(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (z, 2))/Lambda**2 + 4*alpha_Phi*A2(x0, x, y, z)**2*Derivative(Phi(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 + 4*alpha_Phi*A2(x0, x, y, z)*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + 4*alpha_Phi*A2(x0, x, y, z)*A3(x0, x, y, z)*Derivative(Phi(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 + 2*alpha_Phi*A2(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 + 2*alpha_Phi*A2(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 + 2*alpha_Phi*A2(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), y)/Lambda**2 + 2*alpha_Phi*A2(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi(x0, x, y, z), y)/Lambda**2 + 2*alpha_Phi*A2(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi(x0, x, y, z), y)/Lambda**2 + 2*alpha_Phi*A2(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi(x0, x, y, z), y)/Lambda**2 - alpha_Phi*A3(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (x, 2))/Lambda**2 - alpha_Phi*A3(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (y, 2))/Lambda**2 - alpha_Phi*A3(x0, x, y, z)**2*Phi(x0, x, y, z)*Derivative(Phi_bar(x0, x, y, z), (z, 2))/Lambda**2 - alpha_Phi*A3(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (x, 2))/Lambda**2 - alpha_Phi*A3(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (y, 2))/Lambda**2 - alpha_Phi*A3(x0, x, y, z)**2*Phi_bar(x0, x, y, z)*Derivative(Phi(x0, x, y, z), (z, 2))/Lambda**2 + 4*alpha_Phi*A3(x0, x, y, z)**2*Derivative(Phi(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + 2*alpha_Phi*A3(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + 2*alpha_Phi*A3(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + 2*alpha_Phi*A3(x0, x, y, z)*Phi(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi_bar(x0, x, y, z), z)/Lambda**2 + 2*alpha_Phi*A3(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(Phi(x0, x, y, z), z)/Lambda**2 + 2*alpha_Phi*A3(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(Phi(x0, x, y, z), z)/Lambda**2 + 2*alpha_Phi*A3(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)*Derivative(Phi(x0, x, y, z), z)/Lambda**2 + alpha_Phi*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)**2/Lambda**2 + 2*alpha_Phi*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(A2(x0, x, y, z), y)/Lambda**2 + 2*alpha_Phi*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A1(x0, x, y, z), x)*Derivative(A3(x0, x, y, z), z)/Lambda**2 + alpha_Phi*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)**2/Lambda**2 + 2*alpha_Phi*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A2(x0, x, y, z), y)*Derivative(A3(x0, x, y, z), z)/Lambda**2 + alpha_Phi*Phi(x0, x, y, z)*Phi_bar(x0, x, y, z)*Derivative(A3(x0, x, y, z), z)**2/Lambda**2\", \"spatial_D2_gauge_residual\": \"0\"}, \"sympy\": \"1.14.0\"}\n",
+      "stderr": "",
+      "input_sha256": {
+        "software/stage1_solver/tools/paper4_stage1b_foundations_v2.py": "b838eec2bf35b531d0e38709506e0cc498a57567496545aed76d48d18b367ffb",
+        "software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json": "e59ce1c02f5c9cf191249d761555da47b026be74263d3e9c3b7123640b241747"
+      },
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+      "measurement_exists": true,
+      "measurement_sha256": "cd5602dbf51110a3527b8a3e7060f37a18d5412516a381be6c5860eeb9400ece"
+    },
+    {
+      "id": "covariant",
+      "disposition": "Exit 0: covariant proper-time heat kernel and metric derivative Hessian.",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-covariant --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_covariant -- python3 software/stage1_solver/tools/paper4_stage1b_covariant.py --input software/stage1_solver/tools/paper4_stage1b_covariant_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/paper4_stage1b_covariant.py",
+          "--input",
+          "software/stage1_solver/tools/paper4_stage1b_covariant_config.json",
+          "--output",
+          "research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-36bfc6d8c9e9",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-02T00:14:51.560198+00:00",
+        "pool": "paper4-stage1b-covariant",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_covariant",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 54502563840,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 171954,
+          "startTicks": "344064077",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.390603177715093,
+        "unit": "s11c-guard-36bfc6d8c9e9",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.3179010949097574,
+          "childPid": 171960
+        }
+      },
+      "startedUtc": "2026-12-02T00:14:51.560198+00:00",
+      "wallSeconds": 1.390603177715093,
+      "exitCode": 0,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-36bfc6d8c9e9.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limit_validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-36bfc6d8c9e9.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "duration_validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "peak_sampled_bytes": 8912896,
+      "kernel_peak_sampled_bytes": 59641856,
+      "maximum_sampled_swap_bytes": 0,
+      "resource_sample_count": 2,
+      "resource_samples_sha256": "2c0e74401a765657c28242b47aa2afd223afd06c91013b67357f0a4708ebc6a0",
+      "stdout": "{\"base_commit\": \"3d680d19127c654d2527563582b4f13b24d7aef6\", \"heat_kernel\": {\"RNC_metric\": \"Matrix([[-K*(x1**2 + x2**2 + x3**2)/3 + 1, K*x0*x1/3, K*x0*x2/3, K*x0*x3/3], [K*x0*x1/3, -K*(x0**2 + x2**2 + x3**2)/3 + 1, K*x1*x2/3, K*x1*x3/3], [K*x0*x2/3, K*x1*x2/3, -K*(x0**2 + x1**2 + x3**2)/3 + 1, K*x2*x3/3], [K*x0*x3/3, K*x1*x3/3, K*x2*x3/3, -K*(x0**2 + x1**2 + x2**2)/3 + 1]])\", \"bridge_expectation\": \"-2\", \"bridge_variance\": \"2*tau*(heat - tau)/heat\", \"curvature_coefficient\": \"1/6\", \"curvature_from_Christoffels\": \"12*K\", \"flat_measure_operator_first_variation_divided_by_free_kernel\": \"-2\", \"heat_diagonal_response_per_K\": \"2*heat\"}, \"proper_time\": {\"coefficient_R_massive\": \"-Lambda**2*N_s*c*hbar*expint(2, mu**2/Lambda**2)/(192*pi**2)\", \"coefficient_R_massless\": \"-Lambda**2*N_s*c*hbar/(192*pi**2)\", \"definition\": \"W_E=-(hbar c/2) integral_{Lambda^-2}^infinity ds/s Tr(exp(-s D)); covariant scalar measure.\", \"induced_G_massless\": \"12*pi*c**3/(Lambda**2*N_s*hbar)\", \"vacuum_density_massive\": \"-Lambda**4*N_s*c*hbar*expint(3, mu**2/Lambda**2)/(32*pi**2)\", \"vacuum_density_massless\": \"-Lambda**4*N_s*c*hbar/(64*pi**2)\", \"vacuum_warning\": \"The determinant includes a cosmological density. Its metric Hessian is not a Fierz-Pauli graviton mass around a stationary flat vacuum unless the total vacuum stress is first zero.\"}, \"quadratic_metric\": {\"components\": [\"h00\", \"h01\", \"h02\", \"h03\", \"h11\", \"h12\", \"h13\", \"h22\", \"h23\", \"h33\"], \"cosmological_quadratic_density\": \"Lambda**4*N_s*c*h00**2*hbar/(512*pi**2) - Lambda**4*N_s*c*h00*h11*hbar/(256*pi**2) - Lambda**4*N_s*c*h00*h22*hbar/(256*pi**2) - Lambda**4*N_s*c*h00*h33*hbar/(256*pi**2) + Lambda**4*N_s*c*h01**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h02**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h03**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h11**2*hbar/(512*pi**2) - Lambda**4*N_s*c*h11*h22*hbar/(256*pi**2) - Lambda**4*N_s*c*h11*h33*hbar/(256*pi**2) + Lambda**4*N_s*c*h12**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h13**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h22**2*hbar/(512*pi**2) - Lambda**4*N_s*c*h22*h33*hbar/(256*pi**2) + Lambda**4*N_s*c*h23**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h33**2*hbar/(512*pi**2)\", \"covariant_two_derivative_operator\": \"-Lambda**2*N_s*c*h00*h11*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h00*h22*hbar*k**2/(384*pi**2) + Lambda**2*N_s*c*h01**2*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h01*h13*hbar*k*omega_E/(192*pi**2) + Lambda**2*N_s*c*h02**2*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h02*h23*hbar*k*omega_E/(192*pi**2) + Lambda**2*N_s*c*h03*h11*hbar*k*omega_E/(192*pi**2) + Lambda**2*N_s*c*h03*h22*hbar*k*omega_E/(192*pi**2) - Lambda**2*N_s*c*h11*h22*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h11*h22*hbar*omega_E**2/(384*pi**2) - Lambda**2*N_s*c*h11*h33*hbar*omega_E**2/(384*pi**2) + Lambda**2*N_s*c*h12**2*hbar*k**2/(384*pi**2) + Lambda**2*N_s*c*h12**2*hbar*omega_E**2/(384*pi**2) + Lambda**2*N_s*c*h13**2*hbar*omega_E**2/(384*pi**2) - Lambda**2*N_s*c*h22*h33*hbar*omega_E**2/(384*pi**2) + Lambda**2*N_s*c*h23**2*hbar*omega_E**2/(384*pi**2)\", \"fitted_coefficients\": {\"a1\": \"-1/4\", \"a2\": \"1/2\", \"a3\": \"-1/2\", \"a4\": \"1/4\"}, \"flat_equilibrium_requirement\": \"The unrenormalized induced vacuum density must be included in the four-form equilibrium equation; zero bare EH does not mean zero induced cosmological tadpole.\", \"hessian_axis\": [[\"0\", \"0\", \"0\", \"0\", \"k**2/2\", \"0\", \"0\", \"k**2/2\", \"0\", \"0\"], [\"0\", \"-k**2\", \"0\", \"0\", \"0\", \"0\", \"k*omega_E\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"-k**2\", \"0\", \"0\", \"0\", \"0\", \"0\", \"k*omega_E\", \"0\"], [\"0\", \"0\", \"0\", \"0\", \"-k*omega_E\", \"0\", \"0\", \"-k*omega_E\", \"0\", \"0\"], [\"k**2/2\", \"0\", \"0\", \"-k*omega_E\", \"0\", \"0\", \"0\", \"k**2/2 + omega_E**2/2\", \"0\", \"omega_E**2/2\"], [\"0\", \"0\", \"0\", \"0\", \"0\", \"-k**2 - omega_E**2\", \"0\", \"0\", \"0\", \"0\"], [\"0\", \"k*omega_E\", \"0\", \"0\", \"0\", \"0\", \"-omega_E**2\", \"0\", \"0\", \"0\"], [\"k**2/2\", \"0\", \"0\", \"-k*omega_E\", \"k**2/2 + omega_E**2/2\", \"0\", \"0\", \"0\", \"0\", \"omega_E**2/2\"], [\"0\", \"0\", \"k*omega_E\", \"0\", \"0\", \"0\", \"0\", \"0\", \"-omega_E**2\", \"0\"], [\"0\", \"0\", \"0\", \"0\", \"omega_E**2/2\", \"0\", \"0\", \"omega_E**2/2\", \"0\", \"0\"]], \"invariant_basis\": [\"(p0**2 + p1**2 + p2**2 + p3**2)*(h00**2 + 2*h01**2 + 2*h02**2 + 2*h03**2 + h11**2 + 2*h12**2 + 2*h13**2 + h22**2 + 2*h23**2 + h33**2)\", \"(h00*p0 + h01*p1 + h02*p2 + h03*p3)**2 + (h01*p0 + h11*p1 + h12*p2 + h13*p3)**2 + (h02*p0 + h12*p1 + h22*p2 + h23*p3)**2 + (h03*p0 + h13*p1 + h23*p2 + h33*p3)**2\", \"(h00 + h11 + h22 + h33)*(p0*(h00*p0 + h01*p1 + h02*p2 + h03*p3) + p1*(h01*p0 + h11*p1 + h12*p2 + h13*p3) + p2*(h02*p0 + h12*p1 + h22*p2 + h23*p3) + p3*(h03*p0 + h13*p1 + h23*p2 + h33*p3))\", \"(h00 + h11 + h22 + h33)**2*(p0**2 + p1**2 + p2**2 + p3**2)\"], \"linearized_gauge_kernel_residual\": [[\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\"]], \"sqrt_g_R_GammaGamma\": \"h00*h11*p2**2/2 + h00*h11*p3**2/2 - h00*h12*p1*p2 - h00*h13*p1*p3 + h00*h22*p1**2/2 + h00*h22*p3**2/2 - h00*h23*p2*p3 + h00*h33*p1**2/2 + h00*h33*p2**2/2 - h01**2*p2**2/2 - h01**2*p3**2/2 + h01*h02*p1*p2 + h01*h03*p1*p3 + h01*h12*p0*p2 + h01*h13*p0*p3 - h01*h22*p0*p1 - h01*h33*p0*p1 - h02**2*p1**2/2 - h02**2*p3**2/2 + h02*h03*p2*p3 - h02*h11*p0*p2 + h02*h12*p0*p1 + h02*h23*p0*p3 - h02*h33*p0*p2 - h03**2*p1**2/2 - h03**2*p2**2/2 - h03*h11*p0*p3 + h03*h13*p0*p1 - h03*h22*p0*p3 + h03*h23*p0*p2 + h11*h22*p0**2/2 + h11*h22*p3**2/2 - h11*h23*p2*p3 + h11*h33*p0**2/2 + h11*h33*p2**2/2 - h12**2*p0**2/2 - h12**2*p3**2/2 + h12*h13*p2*p3 + h12*h23*p1*p3 - h12*h33*p1*p2 - h13**2*p0**2/2 - h13**2*p2**2/2 - h13*h22*p1*p3 + h13*h23*p1*p2 + h22*h33*p0**2/2 + h22*h33*p1**2/2 - h23**2*p0**2/2 - h23**2*p1**2/2\"}, \"source_sha256\": \"f60e2daa85d4b14bb6fe93449164cf16176c11052907e55320bf2ad1f04b0639\"}\n",
+      "stderr": "",
+      "input_sha256": {
+        "software/stage1_solver/tools/paper4_stage1b_covariant.py": "f60e2daa85d4b14bb6fe93449164cf16176c11052907e55320bf2ad1f04b0639",
+        "software/stage1_solver/tools/paper4_stage1b_covariant_config.json": "3b7fb1dd8cfc29997769f7ca0ff9e2babdd37b0cd718eed20427eef4b2e0acb8"
+      },
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+      "measurement_exists": true,
+      "measurement_sha256": "f2146c22a7f902cd4b62dbce17f49d436abbd9d587358ed8f363dfce8e3dd94c"
+    },
+    {
+      "id": "sqed_v2",
+      "disposition": "Exit 1 during final JSON serialization: pv result list overwritten by polarization matrix. Symbolic checkpoint preserved; numerical tables absent.",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-sqed-v2 --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_sqed_v2 -- python3 software/stage1_solver/tools/paper4_stage1b_sqed_v2.py --input software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/paper4_stage1b_sqed_v2.py",
+          "--input",
+          "software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json",
+          "--output",
+          "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-f00e5194ea27",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-02T00:13:40.308656+00:00",
+        "pool": "paper4-stage1b-sqed-v2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_sqed_v2",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 54365609984,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 171060,
+          "startTicks": "344056948",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 18.385493028908968,
+        "unit": "s11c-guard-f00e5194ea27",
+        "stderrBytes": 1251,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 18.272588095627725,
+          "childPid": 171066
+        }
+      },
+      "startedUtc": "2026-12-02T00:13:40.308656+00:00",
+      "wallSeconds": 18.385493028908968,
+      "exitCode": 1,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-f00e5194ea27.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limit_validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-f00e5194ea27.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "duration_validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "peak_sampled_bytes": 80007168,
+      "kernel_peak_sampled_bytes": 89526272,
+      "maximum_sampled_swap_bytes": 0,
+      "resource_sample_count": 11,
+      "resource_samples_sha256": "7f67d28f2d83a1f940437a6850f0ea75a33888a29ac9abd8e2015296cb55a0bb",
+      "stdout": "{\"azimuth\": {\"averaged_cubic_square\": \"-2*q**2*(z - 1)*(z + 1)*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)**2\", \"averaged_quartic\": \"-2*(2*alpha_Phi*q**2*z**2 - 4*alpha_Phi*q**2 - 1)\", \"loop\": \"Matrix([[nu], [q*sqrt(1 - z**2)*cos(phi_q)], [q*sqrt(1 - z**2)*sin(phi_q)], [q*z]])\", \"two_polarization_cubic_square_residual\": \"0\", \"two_polarization_quartic_residual\": \"0\"}, \"base_commit\": \"3d680d19127c654d2527563582b4f13b24d7aef6\", \"kernels\": {\"A\": {\"k2\": \"8*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\", \"mass\": \"4*(2*alpha_Phi**2*q**6 + 10*alpha_Phi*m**2*q**2 + 10*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 3*m**2 + 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)\", \"omega2\": \"8*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\"}, \"Phi\": {\"k2\": \"2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\", \"mass\": \"2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))\", \"omega2\": \"-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\"}}, \"large_frequency_limits\": {\"A\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}, \"Phi\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}}, \"measure\": \"Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.\", \"photon_seagull\": \"-2*(2*alpha_Phi*q**2*z**2*sin(phi_q)**2 + 6*alpha_Phi*q**2*z**2*cos(phi_q)**2 - 2*alpha_Phi*q**2*z**2 - 2*alpha_Phi*q**2*sin(phi_q)**2 - 6*alpha_Phi*q**2*cos(phi_q)**2 - 1)\", \"photon_vertex\": \"-2*q*sqrt(-(z - 1)*(z + 1))*(-alpha_Phi*k**2 - 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2*z**2*sin(phi_q)**2 + 2*alpha_Phi*q**2*z**2*cos(phi_q)**2 - 2*alpha_Phi*q**2*z**2 - 2*alpha_Phi*q**2*sin(phi_q)**2 - 2*alpha_Phi*q**2*cos(phi_q)**2 - 1)*cos(phi_q)\", \"photon_zero_momentum_surface_normalized\": \"2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))\", \"routing\": \"Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.\", \"scalar_vertices\": [{\"cubic\": \"nu + 2*w\", \"polarization\": \"Matrix([[1], [0], [0], [0]])\", \"quartic\": \"2\"}, {\"cubic\": \"-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)\", \"polarization\": \"Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])\", \"quartic\": \"-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)\"}, {\"cubic\": \"0\", \"polarization\": \"Matrix([[0], [0], [1], [0]])\", \"quartic\": \"2*(2*alpha_Phi*k**2 + 1)\"}], \"source_sha256\": \"531819cd6f94e41a15a8f8e84599c458c497c38917fd223e91b6f69500642473\"}\n",
+      "stderr": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/paper4_stage1b_sqed_v2.py\", line 143, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/paper4_stage1b_sqed_v2.py\", line 139, in main\n    args.output.write_text(json.dumps(raw,indent=2)+'\\n');print(json.dumps(raw,sort_keys=True),flush=True)\n                           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 202, in encode\n    chunks = list(chunks)\n             ^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 432, in _iterencode\n    yield from _iterencode_dict(o, _current_indent_level)\n  File \"/usr/lib/python3.12/json/encoder.py\", line 406, in _iterencode_dict\n    yield from chunks\n  File \"/usr/lib/python3.12/json/encoder.py\", line 439, in _iterencode\n    o = _default(o)\n        ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 180, in default\n    raise TypeError(f'Object of type {o.__class__.__name__} '\nTypeError: Object of type MutableDenseMatrix is not JSON serializable\n",
+      "input_sha256": {
+        "software/stage1_solver/tools/paper4_stage1b_sqed_v2.py": "531819cd6f94e41a15a8f8e84599c458c497c38917fd223e91b6f69500642473",
+        "software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json": "9486cdec10dafb06d7a254f3f6b850c784a6c8210f4fd225db0500a4535c50a7"
+      },
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+      "measurement_exists": true,
+      "measurement_sha256": "644374139d7c72d0e9f5f74e6abce6e1c88ab25de7cbd2590828e70464ff0c8c"
+    },
+    {
+      "id": "partial_plot",
+      "disposition": "Exit 0: partial evidence figure, no scientific replay.",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-partial-plot --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_partial_plot -- python3 software/stage1_solver/tools/paper4_stage1b_partial_plot.py --input software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json --output software/stage1_solver/reports/figures/paper4_stage1b_class_b.png",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/paper4_stage1b_partial_plot.py",
+          "--input",
+          "software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json",
+          "--output",
+          "software/stage1_solver/reports/figures/paper4_stage1b_class_b.png"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-2e30be8a082d",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-02T00:21:03.857955+00:00",
+        "pool": "paper4-stage1b-partial-plot",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_partial_plot",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 54741876736,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 175413,
+          "startTicks": "344101306",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.7928040269762278,
+        "unit": "s11c-guard-2e30be8a082d",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.716973050031811,
+          "childPid": 175419
+        }
+      },
+      "startedUtc": "2026-12-02T00:21:03.857955+00:00",
+      "wallSeconds": 0.7928040269762278,
+      "exitCode": 0,
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-2e30be8a082d.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limit_validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-2e30be8a082d.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "duration_validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "peak_sampled_bytes": 8974336,
+      "kernel_peak_sampled_bytes": 69271552,
+      "maximum_sampled_swap_bytes": 0,
+      "resource_sample_count": 2,
+      "resource_samples_sha256": "96a65add48a458f6dfbc48604b4d3c09c5d46313cbf717342ba79e79e9571384",
+      "stdout": "{\"azimuth_residuals\": [\"0\", \"0\"], \"curvature_coefficient\": \"1/6\", \"degenerate_rank\": 0, \"numerical_tables_present\": false, \"vacuum_rank\": 1}\n",
+      "stderr": "",
+      "input_sha256": {
+        "software/stage1_solver/tools/paper4_stage1b_partial_plot.py": "6e97edbacc80dd3886af8e856c2a1386f9e75ac627f9fe1275c14b67f63e99ed",
+        "software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json": "2991ce5c830463bed2ee228a6086a01b37bb8c5b8bdd647b535a73db15f046b9"
+      },
+      "measurement": "software/stage1_solver/reports/figures/paper4_stage1b_class_b.png",
+      "measurement_exists": true,
+      "measurement_sha256": "d463f964dc2fbd74978addc14e40b632cf370e69ccef6a15a46c4c38334e212e"
+    }
+  ],
+  "artifact_sha256": {
+    "software/stage1_solver/reports/paper4_stage1b_class_b.md": "f08536cb511b18835516b068a77089e328828df02c8825b262fb6436aeb099ff",
+    "software/stage1_solver/reports/paper4_stage1b_class_b_methods.md": "f0782f73693784598dffebbde2a588b8171d407a87984a9fa4096a27445f74e6",
+    "software/stage1_solver/tools/paper4_stage1b_foundations.py": "66f22622f847b65cbc5010d1d3a49a6f016f1ffdea55641e79b6318ac3055530",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_config.json": "e59ce1c02f5c9cf191249d761555da47b026be74263d3e9c3b7123640b241747",
+    "software/stage1_solver/tools/paper4_stage1b_sqed.py": "2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_config.json": "b66cf82e8b7e16d65ca56f1478d9046a25c7b80dc176353f02b8be0404576088",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json": "174c52e4afc64a254fdf5734b0cb132b4f086de1a8201b72fb10b21ddea79ff0",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_v2.py": "b838eec2bf35b531d0e38709506e0cc498a57567496545aed76d48d18b367ffb",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json": "e59ce1c02f5c9cf191249d761555da47b026be74263d3e9c3b7123640b241747",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json": "cd5602dbf51110a3527b8a3e7060f37a18d5412516a381be6c5860eeb9400ece",
+    "software/stage1_solver/tools/paper4_stage1b_covariant.py": "f60e2daa85d4b14bb6fe93449164cf16176c11052907e55320bf2ad1f04b0639",
+    "software/stage1_solver/tools/paper4_stage1b_covariant_config.json": "3b7fb1dd8cfc29997769f7ca0ff9e2babdd37b0cd718eed20427eef4b2e0acb8",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json": "f2146c22a7f902cd4b62dbce17f49d436abbd9d587358ed8f363dfce8e3dd94c",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v2.py": "531819cd6f94e41a15a8f8e84599c458c497c38917fd223e91b6f69500642473",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json": "9486cdec10dafb06d7a254f3f6b850c784a6c8210f4fd225db0500a4535c50a7",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json": "644374139d7c72d0e9f5f74e6abce6e1c88ab25de7cbd2590828e70464ff0c8c",
+    "software/stage1_solver/tools/paper4_stage1b_partial_plot.py": "6e97edbacc80dd3886af8e856c2a1386f9e75ac627f9fe1275c14b67f63e99ed",
+    "software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json": "2991ce5c830463bed2ee228a6086a01b37bb8c5b8bdd647b535a73db15f046b9",
+    "software/stage1_solver/reports/figures/paper4_stage1b_class_b.png": "d463f964dc2fbd74978addc14e40b632cf370e69ccef6a15a46c4c38334e212e",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_initial_history.json": "6e6716b2be0b46b9b418bb0d2661fe26e1f6d902849175b41cae5c9fe87ac136"
+  },
+  "packaging_script_sha256": "6597b29520b7da7689f2f6bb518dc509f7338f49d97b216106942a8695fc6230",
+  "packaging_config_sha256": "f7ab0099e28b0970f56eee04836453e609d601cbea8e19175d72a2f4dfa1c84b",
+  "pending": [
+    "Serialization-only SQED correction in new source; retain failed v2 symbolic checkpoint",
+    "Scalar-only PV regulator scope decision for light scalar self-energy",
+    "Dispersive TT and scalar/shift metric blocks for both normalized u prescriptions",
+    "Full B1 numerical synthesis and independent review"
+  ],
+  "packager_execution": {
+    "invocation": {
+      "command": [
+        "python3",
+        "software/stage1_solver/tools/paper4_stage1b_package_v2.py",
+        "--input",
+        "software/stage1_solver/tools/paper4_stage1b_package_v2_config.json",
+        "--output",
+        "research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json"
+      ],
+      "cwd": "/var/projects/toy_physics",
+      "unit": "s11c-guard-18f11a1d09a8",
+      "seconds": 0,
+      "requestedSecondsArgumentIgnored": 0,
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpu": 7,
+      "memoryMax": 2147483648,
+      "swapMax": 0,
+      "tasksMax": 32,
+      "minimumHostAvailableBytes": 0,
+      "startedUtc": "2026-12-02T00:21:28.103786+00:00",
+      "pool": "paper4-stage1b-package-v2",
+      "priorityPolicy": "desktop-managed",
+      "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_package_v2",
+      "affinityEnforcement": "systemd-and-inherited-process",
+      "reservedBeforeBytes": 0,
+      "outstandingHeadroomBytes": 0,
+      "hostAvailableBytes": 54571696128,
+      "poolMemoryMax": 66571993088,
+      "poolMaxJobs": 8,
+      "activeUnits": [],
+      "owner": {
+        "pid": 175859,
+        "startTicks": "344103731",
+        "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+      }
+    },
+    "outcome": {
+      "exitCode": 0,
+      "wallSeconds": 0.161273879930377,
+      "unit": "s11c-guard-18f11a1d09a8",
+      "stderrBytes": 0,
+      "limitsVerified": true,
+      "childOutcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 0.06630836334079504,
+        "childPid": 175865
+      }
+    },
+    "effective_limits": {
+      "memory.max": "2147483648",
+      "memory.swap.max": "0",
+      "pids.max": "32",
+      "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-18f11a1d09a8.service",
+      "nice": 0,
+      "affinity": [
+        7
+      ],
+      "threads": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "nativeAddressSpaceBytes": [
+        2147483648,
+        2147483648
+      ],
+      "systemd.CPUAffinity": "7",
+      "affinityEnforcement": "systemd-and-inherited-process"
+    },
+    "limit_validation": {
+      "verified": true,
+      "actual": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-18f11a1d09a8.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      }
+    },
+    "duration_validation": {
+      "verified": true,
+      "actual": {
+        "RuntimeMaxUSec": "infinity",
+        "Restart": "no"
+      },
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null
+    },
+    "samples": [
+      {
+        "utc": "2026-12-02T00:21:28.196962+00:00",
+        "hostAvailableBytes": 54567731200,
+        "memory.current": "8912896",
+        "memory.peak": "9695232",
+        "memory.swap.current": "0",
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+        "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pids.current": "1"
+      },
+      {
+        "utc": "2026-12-02T00:21:28.262776+00:00",
+        "hostAvailableBytes": 54559178752,
+        "memory.current": "9019392",
+        "memory.peak": "16850944",
+        "memory.swap.current": "0",
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+        "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+        "pids.current": "1"
+      }
+    ],
+    "stdout": "{\"manifest\": \"research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json\", \"runs\": [{\"exitCode\": 1, \"id\": \"foundations_attempt1\", \"kernel_peak_sampled_bytes\": 76541952, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": false, \"peak_sampled_bytes\": 8998912, \"wallSeconds\": 1.9895620183087885}, {\"exitCode\": 0, \"id\": \"sqed_attempt1\", \"kernel_peak_sampled_bytes\": 74432512, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": true, \"peak_sampled_bytes\": 70877184, \"wallSeconds\": 9.550293860957026}, {\"exitCode\": 0, \"id\": \"foundations_v2\", \"kernel_peak_sampled_bytes\": 57544704, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": true, \"peak_sampled_bytes\": 8704000, \"wallSeconds\": 1.668247278779745}, {\"exitCode\": 0, \"id\": \"covariant\", \"kernel_peak_sampled_bytes\": 59641856, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": true, \"peak_sampled_bytes\": 8912896, \"wallSeconds\": 1.390603177715093}, {\"exitCode\": 1, \"id\": \"sqed_v2\", \"kernel_peak_sampled_bytes\": 89526272, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": true, \"peak_sampled_bytes\": 80007168, \"wallSeconds\": 18.385493028908968}, {\"exitCode\": 0, \"id\": \"partial_plot\", \"kernel_peak_sampled_bytes\": 69271552, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": true, \"peak_sampled_bytes\": 8974336, \"wallSeconds\": 0.7928040269762278}], \"status\": \"STOPPED_INCOMPLETE_SQED_V2_SERIALIZATION_FAILURE\"}\n",
+    "stderr": "",
+    "startedUtc": "2026-12-02T00:21:28.103786+00:00",
+    "wallSeconds": 0.161273879930377,
+    "exitCode": 0,
+    "peak_sampled_bytes": 9019392,
+    "kernel_peak_sampled_bytes": 16850944,
+    "role": "Read-only metadata packaging; no scientific replay."
+  },
+  "initial_history": {
+    "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+    "status": "STOPPED_INCOMPLETE_TWO_METHOD_FAILURES",
+    "review_status": "No Stage 1B formal review launched; no scientific clearance claimed.",
+    "preferred_vector_decision": "User authorized both normalized choices: coordinate-stationary and slice-normal. Comparison not yet executed.",
+    "runs": [
+      {
+        "id": "foundations_attempt1",
+        "disposition": "Exit 1: SymPy rank recursion; no raw measurement emitted. Source unchanged.",
+        "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-foundations --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_foundations -- python3 software/stage1_solver/tools/paper4_stage1b_foundations.py --input software/stage1_solver/tools/paper4_stage1b_foundations_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+        "invocation": {
+          "command": [
+            "python3",
+            "software/stage1_solver/tools/paper4_stage1b_foundations.py",
+            "--input",
+            "software/stage1_solver/tools/paper4_stage1b_foundations_config.json",
+            "--output",
+            "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json"
+          ],
+          "cwd": "/var/projects/toy_physics",
+          "unit": "s11c-guard-6816000a118e",
+          "seconds": 0,
+          "requestedSecondsArgumentIgnored": 0,
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null,
+          "cpu": 7,
+          "memoryMax": 2147483648,
+          "swapMax": 0,
+          "tasksMax": 32,
+          "minimumHostAvailableBytes": 0,
+          "startedUtc": "2026-12-01T23:54:48.759674+00:00",
+          "pool": "paper4-stage1b-foundations",
+          "priorityPolicy": "desktop-managed",
+          "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_foundations",
+          "affinityEnforcement": "systemd-and-inherited-process",
+          "reservedBeforeBytes": 0,
+          "outstandingHeadroomBytes": 0,
+          "hostAvailableBytes": 54680195072,
+          "poolMemoryMax": 66571993088,
+          "poolMaxJobs": 8,
+          "activeUnits": [],
+          "owner": {
+            "pid": 158858,
+            "startTicks": "343943797",
+            "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+          }
+        },
+        "outcome": {
+          "exitCode": 1,
+          "wallSeconds": 1.9895620183087885,
+          "unit": "s11c-guard-6816000a118e",
+          "stderrBytes": 7049,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 1,
+            "guardReason": null,
+            "wallSeconds": 1.9194528763182461,
+            "childPid": 158864
+          }
+        },
+        "startedUtc": "2026-12-01T23:54:48.759674+00:00",
+        "wallSeconds": 1.9895620183087885,
+        "exitCode": 1,
+        "effective_limits": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-6816000a118e.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        },
+        "limit_validation": {
+          "verified": true,
+          "actual": {
+            "memory.max": "2147483648",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-6816000a118e.service",
+            "nice": 0,
+            "affinity": [
+              7
+            ],
+            "threads": {
+              "OPENBLAS_NUM_THREADS": "1",
+              "OMP_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1",
+              "VECLIB_MAXIMUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1"
+            },
+            "nativeAddressSpaceBytes": [
+              2147483648,
+              2147483648
+            ],
+            "systemd.CPUAffinity": "7",
+            "affinityEnforcement": "systemd-and-inherited-process"
+          }
+        },
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "peak_sampled_bytes": 8998912,
+        "kernel_peak_sampled_bytes": 76541952,
+        "maximum_sampled_swap_bytes": 0,
+        "resource_sample_count": 2,
+        "resource_samples_sha256": "c3cb6b6dee4779d041dcab5103cc68a64205b8debfa26ee5c65866bedf2b6687",
+        "stdout": "",
+        "stderr": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/paper4_stage1b_foundations.py\", line 63, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/paper4_stage1b_foundations.py\", line 37, in main\n    out['four_form']={'q_from_C':str(qfield),'C_EL':list(map(str,cel)),'time_hessian':str(time_hessian),'time_hessian_rank':time_hessian.rank(),\n                                                                                                                            ^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/matrixbase.py\", line 3115, in rank\n    return _rank(self, iszerofunc=iszerofunc, simplify=simplify)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/reductions.py\", line 242, in _rank\n    _, pivots, _ = _row_reduce(mat, iszerofunc, simpfunc, normalize_last=True,\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/reductions.py\", line 127, in _row_reduce\n    mat, pivot_cols, swaps = _row_reduce_list(list(M), M.rows, M.cols, M.one,\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/reductions.py\", line 68, in _row_reduce_list\n    assumed_nonzero, newly_determined = _find_reasonable_pivot(\n                                        ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/matrices/determinant.py\", line 104, in _find_reasonable_pivot\n    if x.equals(S.Zero):\n       ^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 797, in equals\n    fac_zero = [fac.equals(0) for fac in factors]\n                ^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 801, in equals\n    constant = diff.is_constant(simplify=False, failing_number=True)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 724, in is_constant\n    b = expr._random(None, -1, 0, 1, 0)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/expr.py\", line 562, in _random\n    nmag = abs(self.evalf(2, subs=reps))\n               ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2312, in evalf\n    return self.doit().evalf(prec, **options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2312, in evalf\n    return self.doit().evalf(prec, **options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2312, in evalf\n    return self.doit().evalf(prec, **options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  [Previous line repeated 968 more times]\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2307, in doit\n    if hints.get('deep', True) and rv != self:\n                                   ^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2357, in __ne__\n    return not(self == other)\n               ^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2354, in __eq__\n    return self._hashable_content() == other._hashable_content()\n           ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2363, in _hashable_content\n    return (self._expr.xreplace(self.canonical_variables),\n                                ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 808, in canonical_variables\n    names = {i.name for i in self.free_symbols - set(bound)} # type: ignore\n                             ^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 2336, in free_symbols\n    set(self.point.free_symbols))\n        ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/function.py\", line 1696, in free_symbols\n    ret = self.expr.free_symbols\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in free_symbols\n    return empty.union(*(a.free_symbols for a in self.args))\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/basic.py\", line 725, in <genexpr>\n    return empty.union(*(a.free_symbols for a in self.args))\n                         ^^^^^^^^^^^^^^\n  File \"/home/trevnorris/.local/lib/python3.12/site-packages/sympy/core/symbol.py\", line 448, in free_symbols\n    return {self}\n           ^^^^^^\nRecursionError: maximum recursion depth exceeded\n",
+        "input_sha256": {
+          "software/stage1_solver/tools/paper4_stage1b_foundations.py": "66f22622f847b65cbc5010d1d3a49a6f016f1ffdea55641e79b6318ac3055530",
+          "software/stage1_solver/tools/paper4_stage1b_foundations_config.json": "e59ce1c02f5c9cf191249d761555da47b026be74263d3e9c3b7123640b241747"
+        },
+        "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+        "measurement_exists": false,
+        "measurement_sha256": null
+      },
+      {
+        "id": "sqed_attempt1",
+        "disposition": "Exit 0 but photon loop lacks azimuthal averaging. Raw results retained and unvalidated; no replay.",
+        "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-sqed --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_sqed -- python3 software/stage1_solver/tools/paper4_stage1b_sqed.py --input software/stage1_solver/tools/paper4_stage1b_sqed_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+        "invocation": {
+          "command": [
+            "python3",
+            "software/stage1_solver/tools/paper4_stage1b_sqed.py",
+            "--input",
+            "software/stage1_solver/tools/paper4_stage1b_sqed_config.json",
+            "--output",
+            "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json"
+          ],
+          "cwd": "/var/projects/toy_physics",
+          "unit": "s11c-guard-83e07fee8239",
+          "seconds": 0,
+          "requestedSecondsArgumentIgnored": 0,
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null,
+          "cpu": 7,
+          "memoryMax": 2147483648,
+          "swapMax": 0,
+          "tasksMax": 32,
+          "minimumHostAvailableBytes": 0,
+          "startedUtc": "2026-12-01T23:57:48.500534+00:00",
+          "pool": "paper4-stage1b-sqed",
+          "priorityPolicy": "desktop-managed",
+          "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_sqed",
+          "affinityEnforcement": "systemd-and-inherited-process",
+          "reservedBeforeBytes": 0,
+          "outstandingHeadroomBytes": 0,
+          "hostAvailableBytes": 54755549184,
+          "poolMemoryMax": 66571993088,
+          "poolMaxJobs": 8,
+          "activeUnits": [],
+          "owner": {
+            "pid": 160614,
+            "startTicks": "343961769",
+            "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+          }
+        },
+        "outcome": {
+          "exitCode": 0,
+          "wallSeconds": 9.550293860957026,
+          "unit": "s11c-guard-83e07fee8239",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 9.471092037856579,
+            "childPid": 160620
+          }
+        },
+        "startedUtc": "2026-12-01T23:57:48.500534+00:00",
+        "wallSeconds": 9.550293860957026,
+        "exitCode": 0,
+        "effective_limits": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-83e07fee8239.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        },
+        "limit_validation": {
+          "verified": true,
+          "actual": {
+            "memory.max": "2147483648",
+            "memory.swap.max": "0",
+            "pids.max": "32",
+            "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-83e07fee8239.service",
+            "nice": 0,
+            "affinity": [
+              7
+            ],
+            "threads": {
+              "OPENBLAS_NUM_THREADS": "1",
+              "OMP_NUM_THREADS": "1",
+              "MKL_NUM_THREADS": "1",
+              "NUMEXPR_NUM_THREADS": "1",
+              "VECLIB_MAXIMUM_THREADS": "1",
+              "BLIS_NUM_THREADS": "1"
+            },
+            "nativeAddressSpaceBytes": [
+              2147483648,
+              2147483648
+            ],
+            "systemd.CPUAffinity": "7",
+            "affinityEnforcement": "systemd-and-inherited-process"
+          }
+        },
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "peak_sampled_bytes": 70877184,
+        "kernel_peak_sampled_bytes": 74432512,
+        "maximum_sampled_swap_bytes": 0,
+        "resource_sample_count": 6,
+        "resource_samples_sha256": "4960c5d167e0bfedf0ea9358b04b317d5c40bce71ac1aae992bc555f0dec0121",
+        "stdout": "{\"base_commit\": \"3d680d19127c654d2527563582b4f13b24d7aef6\", \"kernels\": {\"A\": {\"k2\": \"16*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\", \"mass\": \"-4*(2*alpha_Phi**2*q**6 - 14*alpha_Phi*m**2*q**2 - 14*alpha_Phi*nu**2*q**2 - alpha_Phi*q**4 - 3*m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)\", \"omega2\": \"16*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\"}, \"Phi\": {\"k2\": \"2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\", \"mass\": \"2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))\", \"omega2\": \"-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\"}}, \"large_frequency_limits\": {\"A\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}, \"Phi\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}}, \"measure\": \"Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.\", \"photon_seagull\": \"-2*(4*alpha_Phi*q**2*z**2 - 6*alpha_Phi*q**2 - 1)\", \"photon_vertex\": \"2*q*sqrt(-(z - 1)*(z + 1))*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)\", \"photon_zero_momentum_surface_normalized\": \"2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))\", \"routing\": \"Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.\", \"scalar_vertices\": [{\"cubic\": \"nu + 2*w\", \"polarization\": \"Matrix([[1], [0], [0], [0]])\", \"quartic\": \"2\"}, {\"cubic\": \"-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)\", \"polarization\": \"Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])\", \"quartic\": \"-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)\"}, {\"cubic\": \"0\", \"polarization\": \"Matrix([[0], [0], [1], [0]])\", \"quartic\": \"2*(2*alpha_Phi*k**2 + 1)\"}], \"source_sha256\": \"2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf\"}\n{\"base_commit\": \"3d680d19127c654d2527563582b4f13b24d7aef6\", \"direct_parent_vertex_checks\": [{\"absolute_residuals\": [0.0, 1.4399985470703314e-07, 1.7566313292860514e-08], \"direct_parent\": [9.6064, 3.0400001439998547, 1.4575111286774245], \"step\": 0.001, \"symbolic_parent_coefficients\": [9.6064, 3.04, 1.4575111111111112]}, {\"absolute_residuals\": [0.0, 3.600002340675701e-08, 6.908172256459011e-09], \"direct_parent\": [9.6064, 3.0400000360000234, 1.4575111180192835], \"step\": 0.0005, \"symbolic_parent_coefficients\": [9.6064, 3.04, 1.4575111111111112]}], \"kernels\": {\"A\": {\"k2\": \"16*q**2*(40*alpha_Phi**3*m**2*q**6 + 40*alpha_Phi**3*nu**2*q**6 + 10*alpha_Phi**3*q**8 - 24*alpha_Phi**2*m**4*q**2 - 48*alpha_Phi**2*m**2*nu**2*q**2 + 40*alpha_Phi**2*m**2*q**4 - 24*alpha_Phi**2*nu**4*q**2 + 40*alpha_Phi**2*nu**2*q**4 + 10*alpha_Phi**2*q**6 - 10*alpha_Phi*m**4 - 20*alpha_Phi*m**2*nu**2 + 22*alpha_Phi*m**2*q**2 - 10*alpha_Phi*nu**4 + 22*alpha_Phi*nu**2*q**2 + 5*alpha_Phi*q**4 + 5*m**2 + 5*nu**2 + q**2)/(15*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\", \"mass\": \"-4*(2*alpha_Phi**2*q**6 - 14*alpha_Phi*m**2*q**2 - 14*alpha_Phi*nu**2*q**2 - alpha_Phi*q**4 - 3*m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**2)\", \"omega2\": \"16*q**2*(2*alpha_Phi*q**2 + 1)**2*(alpha_Phi*q**4 + m**2 - 3*nu**2 + q**2)/(3*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**4)\"}, \"Phi\": {\"k2\": \"2*(-6*alpha_A*alpha_Phi**2*nu**2*q**10 + 10*alpha_A*alpha_Phi*m**2*nu**2*q**6 + 10*alpha_A*alpha_Phi*nu**4*q**6 - 3*alpha_A*alpha_Phi*nu**2*q**8 + 3*alpha_A*m**2*nu**2*q**4 + 3*alpha_A*nu**4*q**4 - alpha_A*nu**2*q**6 + 12*alpha_Phi**4*q**14 + 44*alpha_Phi**3*m**2*q**10 + 44*alpha_Phi**3*nu**2*q**10 + 28*alpha_Phi**3*q**12 + 52*alpha_Phi**2*m**4*q**6 + 104*alpha_Phi**2*m**2*nu**2*q**6 + 72*alpha_Phi**2*m**2*q**8 + 46*alpha_Phi**2*nu**4*q**6 + 66*alpha_Phi**2*nu**2*q**8 + 12*alpha_Phi**2*q**10 + 20*alpha_Phi*m**6*q**2 + 60*alpha_Phi*m**4*nu**2*q**2 + 44*alpha_Phi*m**4*q**4 + 70*alpha_Phi*m**2*nu**4*q**2 + 98*alpha_Phi*m**2*nu**2*q**4 + 12*alpha_Phi*m**2*q**6 + 30*alpha_Phi*nu**6*q**2 + 51*alpha_Phi*nu**4*q**4 + 9*alpha_Phi*nu**2*q**6 - 12*alpha_Phi*q**8 - 8*m**4*q**2 + 3*m**2*nu**4 - 13*m**2*nu**2*q**2 - 16*m**2*q**4 + 3*nu**6 - 6*nu**4*q**2 - 17*nu**2*q**4 - 8*q**6)/(3*q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\", \"mass\": \"2*(alpha_A*alpha_Phi*q**8 + alpha_A*m**2*q**4 + alpha_A*q**6 + alpha_Phi*nu**2*q**4 + 3*alpha_Phi*q**6 + m**2*nu**2 + 3*m**2*q**2 + 3*nu**2*q**2 + 3*q**4)/(q**2*(alpha_A*q**4 + nu**2 + q**2)*(alpha_Phi*q**4 + m**2 + nu**2 + q**2))\", \"omega2\": \"-2*(4*alpha_Phi**2*q**8 + 8*alpha_Phi*m**2*q**4 - alpha_Phi*nu**2*q**4 + 8*alpha_Phi*q**6 + 4*m**4 - m**2*nu**2 + 8*m**2*q**2 - nu**4 - nu**2*q**2 + 4*q**4)/(q**2*(alpha_Phi*q**4 + m**2 + nu**2 + q**2)**3)\"}}, \"large_frequency_limits\": {\"A\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}, \"Phi\": {\"k2\": \"0\", \"mass\": \"0\", \"omega2\": \"0\"}}, \"measure\": \"Already angle-integrated kernels; normalized by alpha_QED/pi, integrate q^2 dq dnu/(2 pi). c=Lambda=hbar=1.\", \"numerical\": [{\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.46006992330194885, \"mass\": 0.3801345318535794, \"omega2\": 0.3391896624919237}, \"Phi\": {\"k2\": -1.4887085671179863, \"mass\": 1.5561456310571065, \"omega2\": -2.3124383412727747}, \"delta_cA2\": 0.12088026081002512, \"delta_cPhi2\": 0.8237297741547884, \"difference\": 0.7028495133447633, \"photon_mass_surface\": 0.6537204504606133}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.27358591860703335, \"refined\": {\"A\": {\"k2\": 0.460069923301947, \"mass\": 0.38013453185358, \"omega2\": 0.3391896624919224}, \"Phi\": {\"k2\": -1.488836157463578, \"mass\": 1.5561494587674702, \"omega2\": -2.3124383412727534}, \"delta_cA2\": 0.12088026081002462, \"delta_cPhi2\": 0.8236021838091754, \"difference\": 0.7027219229991508, \"photon_mass_surface\": 0.6537204504606133}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.996003610813204e-16, \"delta_cPhi2\": 0.00012759034561304894, \"difference\": 0.00012759034561249383}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 0.6883210194792628, \"mass\": 1.4068436840168348, \"omega2\": 0.5582635492691533}, \"Phi\": {\"k2\": -2.1671986026526646, \"mass\": 6.069934287200201, \"omega2\": -2.9982229502980036}, \"delta_cA2\": 0.1300574702101095, \"delta_cPhi2\": 0.831024347645339, \"difference\": 0.7009668774352295, \"photon_mass_surface\": 2.6534325072266376}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -1.2465888232097995, \"refined\": {\"A\": {\"k2\": 0.6883210194792603, \"mass\": 1.4068436840168381, \"omega2\": 0.5582635492691514}, \"Phi\": {\"k2\": -2.1673334916001927, \"mass\": 6.0699383338686115, \"omega2\": -2.998222950297973}, \"delta_cA2\": 0.13005747021010883, \"delta_cPhi2\": 0.8308894586977802, \"difference\": 0.7008319884876714, \"photon_mass_surface\": 2.6534325072266376}, \"shift_refinement_abs_change\": {\"delta_cA2\": 6.661338147750939e-16, \"delta_cPhi2\": 0.00013488894755875336, \"difference\": 0.00013488894755808722}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 0.9187250661735922, \"mass\": 5.434309201886222, \"omega2\": 0.786221433964368}, \"Phi\": {\"k2\": -2.8565440291938877, \"mass\": 24.08377631728133, \"omega2\": -3.6895038689889823}, \"delta_cA2\": 0.13250363220922412, \"delta_cPhi2\": 0.8329598397950946, \"difference\": 0.7004562075858705, \"photon_mass_surface\": 10.653358281363676}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -5.219049079477395, \"refined\": {\"A\": {\"k2\": 0.9187250661713028, \"mass\": 5.434309201886281, \"omega2\": 0.7862214339629997}, \"Phi\": {\"k2\": -2.8567510041244937, \"mass\": 24.08378252652918, \"omega2\": -3.689503868988915}, \"delta_cA2\": 0.13250363220830308, \"delta_cPhi2\": 0.8327528648644211, \"difference\": 0.700249232656118, \"photon_mass_surface\": 10.653358281363676}, \"shift_refinement_abs_change\": {\"delta_cA2\": 9.210410212290299e-13, \"delta_cPhi2\": 0.00020697493067345363, \"difference\": 0.0002069749297524126}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 1.1496165632000264, \"mass\": 21.461969598361332, \"omega2\": 1.0164913653835332}, \"Phi\": {\"k2\": -3.548845574933117, \"mass\": 96.09763729093771, \"omega2\": -4.38218284805907}, \"delta_cA2\": 0.13312519781649312, \"delta_cPhi2\": 0.8333372731259532, \"difference\": 0.7002120753094601, \"photon_mass_surface\": 42.6533395800799}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -21.191369981973654, \"refined\": {\"A\": {\"k2\": 1.1496166024382448, \"mass\": 21.461969598106247, \"omega2\": 1.016491374787102}, \"Phi\": {\"k2\": -3.54894344153076, \"mass\": 96.09764022696159, \"omega2\": -4.382182848065522}, \"delta_cA2\": 0.13312522765114276, \"delta_cPhi2\": 0.8332394065347621, \"difference\": 0.7001141788836194, \"photon_mass_surface\": 42.6533395800799}, \"shift_refinement_abs_change\": {\"delta_cA2\": 2.983464963968174e-08, \"delta_cPhi2\": 9.786659119104257e-05, \"difference\": 9.789642584068226e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 1.3806183956497529, \"mass\": 85.48967921939058, \"omega2\": 1.2473422027863788}, \"Phi\": {\"k2\": -4.241903510808418, \"mass\": 384.111503399497, \"omega2\": -5.075212867253008}, \"delta_cA2\": 0.1332761928633741, \"delta_cPhi2\": 0.8333093564445893, \"difference\": 0.7000331635812151, \"photon_mass_surface\": 170.65333489562988}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 0, \"label\": \"1\", \"m\": 0.2}, \"photon_mass_surface_residual\": -85.16365580816336, \"refined\": {\"A\": {\"k2\": 1.3806265201417718, \"mass\": 85.48967908746653, \"omega2\": 1.2473452559025213}, \"Phi\": {\"k2\": -4.241880861720839, \"mass\": 384.11150273473453, \"omega2\": -5.075212875445298}, \"delta_cA2\": 0.13328126423925046, \"delta_cPhi2\": 0.8333320137244593, \"difference\": 0.7000507494852088, \"photon_mass_surface\": 170.65333489562988}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.071375876353201e-06, \"delta_cPhi2\": 2.265727987005306e-05, \"difference\": 1.758590399369986e-05}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 1.0491194763651743, \"mass\": 1.2254268400055301, \"omega2\": 0.9419773977790967}, \"Phi\": {\"k2\": 0.00079103291126148, \"mass\": 1.4429067380139915, \"omega2\": -3.5058855919399434}, \"delta_cA2\": 0.1071420785860776, \"delta_cPhi2\": 3.506676624851205, \"difference\": 3.3995345462651274, \"photon_mass_surface\": 1.4133305066751467}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.18790366666961478, \"refined\": {\"A\": {\"k2\": 1.049119476362618, \"mass\": 1.225426840005532, \"omega2\": 0.9419773977777264}, \"Phi\": {\"k2\": 0.0005853515479610216, \"mass\": 1.4429071260916522, \"omega2\": -3.5058855919398786}, \"delta_cA2\": 0.10714207858489155, \"delta_cPhi2\": 3.5064709434878396, \"difference\": 3.399328864902948, \"photon_mass_surface\": 1.4133305066751467}, \"shift_refinement_abs_change\": {\"delta_cA2\": 1.1860512572070547e-12, \"delta_cPhi2\": 0.00020568136336551746, \"difference\": 0.00020568136217935518}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.6519815725799936, \"mass\": 10.373151526178244, \"omega2\": 1.3054471692171647}, \"Phi\": {\"k2\": 4.849527015510711, \"mass\": 5.871086792868023, \"omega2\": -3.9059383530818135}, \"delta_cA2\": 0.3465344033628288, \"delta_cPhi2\": 8.755465368592525, \"difference\": 8.408930965229695, \"photon_mass_surface\": 10.732455534488603}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.35930400832589093, \"refined\": {\"A\": {\"k2\": 1.6519816119652877, \"mass\": 10.373151526162712, \"omega2\": 1.3054471785560224}, \"Phi\": {\"k2\": 4.849429760664281, \"mass\": 5.871086976368457, \"omega2\": -3.905938353082303}, \"delta_cA2\": 0.34653443340926526, \"delta_cPhi2\": 8.755368113746584, \"difference\": 8.408833680337318, \"photon_mass_surface\": 10.732455534488603}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.004643644999305e-08, \"delta_cPhi2\": 9.725484594014233e-05, \"difference\": 9.728489237659232e-05}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 2.8024917585851314, \"mass\": 84.87776613850362, \"omega2\": 1.5796507036007221}, \"Phi\": {\"k2\": 16.601083018851327, \"mass\": 29.282939787490463, \"omega2\": -4.139677810119132}, \"delta_cA2\": 1.2228410549844093, \"delta_cPhi2\": 20.74076082897046, \"difference\": 19.517919773986048, \"photon_mass_surface\": 85.37214767845322}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.4943815480456095, \"refined\": {\"A\": {\"k2\": 2.802499943371097, \"mass\": 84.87776613040761, \"omega2\": 1.5796537514222477}, \"Phi\": {\"k2\": 16.601105527428697, \"mass\": 29.28293974594196, \"omega2\": -4.139677815200199}, \"delta_cA2\": 1.2228461919488491, \"delta_cPhi2\": 20.740783342628895, \"difference\": 19.517937150680044, \"photon_mass_surface\": 85.37214767845322}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.136964439822478e-06, \"delta_cPhi2\": 2.2513658436196238e-05, \"difference\": 1.7376693996595804e-05}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 4.994060662062858, \"mass\": 682.1143816167395, \"omega2\": 1.737668501221389}, \"Phi\": {\"k2\": 41.445959415457025, \"mass\": 188.47938354480942, \"omega2\": -4.2625006584996665}, \"delta_cA2\": 3.256392160841469, \"delta_cPhi2\": 45.708460073956694, \"difference\": 42.45206791311522, \"photon_mass_surface\": 682.6869740447271}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.5725917167080752, \"refined\": {\"A\": {\"k2\": 4.994529078459769, \"mass\": 682.114382328019, \"omega2\": 1.7377099492575137}, \"Phi\": {\"k2\": 41.446007811229855, \"mass\": 188.47938354458847, \"omega2\": -4.262467308580383}, \"delta_cA2\": 3.2568191292022557, \"delta_cPhi2\": 45.70847511981024, \"difference\": 42.45165599060798, \"photon_mass_surface\": 682.6869740447271}, \"shift_refinement_abs_change\": {\"delta_cA2\": 0.00042696836078670586, \"delta_cPhi2\": 1.504585354439314e-05, \"difference\": 0.00041192250724009227}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 9.299008714670325, \"mass\": 5460.730334548985, \"omega2\": 1.821065077114358}, \"Phi\": {\"k2\": 91.86586710100897, \"mass\": 1403.0762746738228, \"omega2\": -4.323725331361889}, \"delta_cA2\": 7.477943637555967, \"delta_cPhi2\": 96.18959243237086, \"difference\": 88.71164879481489, \"photon_mass_surface\": 5461.343605696823}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2a\", \"m\": 0.05}, \"photon_mass_surface_residual\": -0.6132849490340959, \"refined\": {\"A\": {\"k2\": 9.29345082522017, \"mass\": 5460.730320747789, \"omega2\": 1.8199171513821895}, \"Phi\": {\"k2\": 91.86415598389848, \"mass\": 1403.0762744505369, \"omega2\": -4.324684642878378}, \"delta_cA2\": 7.47353367383798, \"delta_cPhi2\": 96.18884062677687, \"difference\": 88.71530695293889, \"photon_mass_surface\": 5461.343605696823}, \"shift_refinement_abs_change\": {\"delta_cA2\": 0.004409963717987075, \"delta_cPhi2\": 0.0007518055939925716, \"difference\": 0.0036581581239971683}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.575924353125485, \"mass\": 1.2685483221717446, \"omega2\": 0.4765707550437299}, \"Phi\": {\"k2\": 1.3520444394356554, \"mass\": 1.4907018005289319, \"omega2\": -2.159411158054522}, \"delta_cA2\": 0.09935359808175503, \"delta_cPhi2\": 3.511455597490177, \"difference\": 3.412101999408422, \"photon_mass_surface\": 1.4002800840280099}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.13173176185626634, \"refined\": {\"A\": {\"k2\": 0.5759243531254825, \"mass\": 1.2685483221717435, \"omega2\": 0.47657075504372803}, \"Phi\": {\"k2\": 1.3519296085230077, \"mass\": 1.4907056281038826, \"omega2\": -2.159411158054502}, \"delta_cA2\": 0.09935359808175448, \"delta_cPhi2\": 3.5113407665775096, \"difference\": 3.411987168495755, \"photon_mass_surface\": 1.4002800840280099}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.551115123125783e-16, \"delta_cPhi2\": 0.00011483091266750733, \"difference\": 0.00011483091266706325}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.1812596527140626, \"mass\": 10.446868190966981, \"omega2\": 0.8332003579964987}, \"Phi\": {\"k2\": 6.209683680213094, \"mass\": 5.926367230233668, \"omega2\": -2.557843192765392}, \"delta_cA2\": 0.3480592947175639, \"delta_cPhi2\": 8.767526872978486, \"difference\": 8.419467578260923, \"photon_mass_surface\": 10.722409238610487}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.27554104764351095, \"refined\": {\"A\": {\"k2\": 1.1812596527140578, \"mass\": 10.446868190966976, \"omega2\": 0.8332003579964958}, \"Phi\": {\"k2\": 6.209562281053798, \"mass\": 5.926371276759285, \"omega2\": -2.5578431927653646}, \"delta_cA2\": 0.3480592947175619, \"delta_cPhi2\": 8.767405473819164, \"difference\": 8.419346179101602, \"photon_mass_surface\": 10.722409238610487}, \"shift_refinement_abs_change\": {\"delta_cA2\": 1.9984014443252818e-15, \"delta_cPhi2\": 0.00012139915932252165, \"difference\": 0.0001213991593207453}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 2.3337791637703464, \"mass\": 84.97623710468515, \"omega2\": 1.1069033468377802}, \"Phi\": {\"k2\": 17.962859840498666, \"mass\": 29.34259951741806, \"omega2\": -2.79149421066868}, \"delta_cA2\": 1.2268758169325662, \"delta_cPhi2\": 20.754354051167347, \"difference\": 19.52747823423478, \"photon_mass_surface\": 85.36626331241585}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.39002620773068486, \"refined\": {\"A\": {\"k2\": 2.333779163765022, \"mass\": 84.97623710468517, \"omega2\": 1.1069033468364926}, \"Phi\": {\"k2\": 17.962673562380843, \"mass\": 29.342605726581404, \"omega2\": -2.7914942106686325}, \"delta_cA2\": 1.2268758169285292, \"delta_cPhi2\": 20.754167773049474, \"difference\": 19.527291956120944, \"photon_mass_surface\": 85.36626331241585}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.036992962141994e-12, \"delta_cPhi2\": 0.00018627811787297333, \"difference\": 0.0001862781138370906}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 4.526225216469562, \"mass\": 682.2275160344027, \"omega2\": 1.2649383772890956}, \"Phi\": {\"k2\": 42.807907812494534, \"mass\": 188.54134823704996, \"omega2\": -2.914280385983309}, \"delta_cA2\": 3.2612868391804666, \"delta_cPhi2\": 45.722188198477845, \"difference\": 42.46090135929738, \"photon_mass_surface\": 682.6838970527726}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.4563810185229613, \"refined\": {\"A\": {\"k2\": 4.526225255848101, \"mass\": 682.2275160342497, \"omega2\": 1.2649383854211103}, \"Phi\": {\"k2\": 42.8078197330645, \"mass\": 188.54135117280265, \"omega2\": -2.914280385905544}, \"delta_cA2\": 3.261286870426991, \"delta_cPhi2\": 45.72210011897004, \"difference\": 42.46081324854305, \"photon_mass_surface\": 682.6838970527726}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.124652447894505e-08, \"delta_cPhi2\": 8.807950780465035e-05, \"difference\": 8.811075433357018e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 8.825205901999091, \"mass\": 5460.851140932029, \"omega2\": 1.3471452156766701}, \"Phi\": {\"k2\": 93.22595368279767, \"mass\": 1403.1394100483078, \"omega2\": -2.976497674288272}, \"delta_cA2\": 7.47806068632242, \"delta_cPhi2\": 96.20245135708593, \"difference\": 88.72439067076351, \"photon_mass_surface\": 5461.342049274387}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 1, \"label\": \"2b\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.4909084365326635, \"refined\": {\"A\": {\"k2\": 8.825214695204952, \"mass\": 5460.8511408378545, \"omega2\": 1.3471481327877626}, \"Phi\": {\"k2\": 93.22597407819383, \"mass\": 1403.1394093833107, \"omega2\": -2.9764976353134545}, \"delta_cA2\": 7.478066562417189, \"delta_cPhi2\": 96.20247171350728, \"difference\": 88.7244051510901, \"photon_mass_surface\": 5461.342049274387}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.876094768986206e-06, \"delta_cPhi2\": 2.0356421345013587e-05, \"difference\": 1.4480326584020986e-05}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.575924353125485, \"mass\": 1.268548322171744, \"omega2\": 0.4765707550437299}, \"Phi\": {\"k2\": 1.4089521963302993, \"mass\": 1.6622746756386493, \"omega2\": -2.159411158054522}, \"delta_cA2\": 0.09935359808175503, \"delta_cPhi2\": 3.568363354384821, \"difference\": 3.469009756303066, \"photon_mass_surface\": 1.4002800840280099}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.13173176185626612, \"refined\": {\"A\": {\"k2\": 0.5759243531254825, \"mass\": 1.2685483221717437, \"omega2\": 0.47657075504372803}, \"Phi\": {\"k2\": 1.408837361351851, \"mass\": 1.662278503349166, \"omega2\": -2.159411158054502}, \"delta_cA2\": 0.09935359808175448, \"delta_cPhi2\": 3.568248519406353, \"difference\": 3.4688949213245985, \"photon_mass_surface\": 1.4002800840280099}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.551115123125783e-16, \"delta_cPhi2\": 0.00011483497846809243, \"difference\": 0.00011483497846764834}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.181259652714063, \"mass\": 10.446868190966962, \"omega2\": 0.8332003579964986}, \"Phi\": {\"k2\": 8.663732919890613, \"mass\": 7.454231275082664, \"omega2\": -2.5578431927653926}, \"delta_cA2\": 0.34805929471756447, \"delta_cPhi2\": 11.221576112656006, \"difference\": 10.873516817938441, \"photon_mass_surface\": 10.722409238610487}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.2755410476435127, \"refined\": {\"A\": {\"k2\": 1.181259652714058, \"mass\": 10.446868190966974, \"omega2\": 0.8332003579964957}, \"Phi\": {\"k2\": 8.663611516444167, \"mass\": 7.454235321751226, \"omega2\": -2.5578431927653646}, \"delta_cA2\": 0.34805929471756225, \"delta_cPhi2\": 11.221454709209532, \"difference\": 10.87339541449197, \"photon_mass_surface\": 10.722409238610487}, \"shift_refinement_abs_change\": {\"delta_cA2\": 2.220446049250313e-15, \"delta_cPhi2\": 0.00012140344647448842, \"difference\": 0.0001214034464709357}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 2.333779163770347, \"mass\": 84.97623710468487, \"omega2\": 1.1069033468377798}, \"Phi\": {\"k2\": 37.09147266769515, \"mass\": 39.096388266089235, \"omega2\": -2.791494210668681}, \"delta_cA2\": 1.226875816932567, \"delta_cPhi2\": 39.88296687836383, \"difference\": 38.65609106143126, \"photon_mass_surface\": 85.36626331241585}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.39002620773068486, \"refined\": {\"A\": {\"k2\": 2.3337791637650227, \"mass\": 84.97623710468517, \"omega2\": 1.1069033468364924}, \"Phi\": {\"k2\": 37.091286387039915, \"mass\": 39.096394475337185, \"omega2\": -2.7914942106686325}, \"delta_cA2\": 1.2268758169285303, \"delta_cPhi2\": 39.882780597708546, \"difference\": 38.65590478078001, \"photon_mass_surface\": 85.36626331241585}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.036770917537069e-12, \"delta_cPhi2\": 0.00018628065528503157, \"difference\": 0.00018628065124914883}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 4.526225216469564, \"mass\": 682.2275160343992, \"omega2\": 1.2649383772890954}, \"Phi\": {\"k2\": 144.50509264203941, \"mass\": 238.41683255304736, \"omega2\": -2.91428038598331}, \"delta_cA2\": 3.261286839180469, \"delta_cPhi2\": 147.41937302802273, \"difference\": 144.15808618884228, \"photon_mass_surface\": 682.6838970527726}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.4563810185229613, \"refined\": {\"A\": {\"k2\": 4.526225255848105, \"mass\": 682.2275160342497, \"omega2\": 1.2649383854211098}, \"Phi\": {\"k2\": 144.505004919955, \"mass\": 238.4168356762001, \"omega2\": -2.914280385905544}, \"delta_cA2\": 3.2612868704269946, \"delta_cPhi2\": 147.41928530586057, \"difference\": 144.15799843543357, \"photon_mass_surface\": 682.6838970527726}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.124652581121268e-08, \"delta_cPhi2\": 8.772216216357265e-05, \"difference\": 8.775340870670334e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 8.825205901999094, \"mass\": 5460.851140931996, \"omega2\": 1.34714521567667}, \"Phi\": {\"k2\": 554.3653895177931, \"mass\": 1629.0711393560082, \"omega2\": -2.976497674288274}, \"delta_cA2\": 7.478060686322425, \"delta_cPhi2\": 557.3418871920813, \"difference\": 549.8638265057589, \"photon_mass_surface\": 5461.342049274387}, \"parameters\": {\"alpha_A\": 0, \"alpha_Phi\": 1, \"label\": \"3\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.49090843653448246, \"refined\": {\"A\": {\"k2\": 8.825214695204961, \"mass\": 5460.851140837853, \"omega2\": 1.3471481327877624}, \"Phi\": {\"k2\": 554.3770001361195, \"mass\": 1629.0769700720657, \"omega2\": -2.9764976353134545}, \"delta_cA2\": 7.478066562417199, \"delta_cPhi2\": 557.3534977714329, \"difference\": 549.8754312090157, \"photon_mass_surface\": 5461.342049274387}, \"shift_refinement_abs_change\": {\"delta_cA2\": 5.876094774315277e-06, \"delta_cPhi2\": 0.011610579351554406, \"difference\": 0.011604703256807625}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.46006992330194885, \"mass\": 0.38013453185357965, \"omega2\": 0.3391896624919237}, \"Phi\": {\"k2\": -1.1711766660311735, \"mass\": 1.3845727559473893, \"omega2\": -2.3124383412727743}, \"delta_cA2\": 0.12088026081002512, \"delta_cPhi2\": 1.1412616752416007, \"difference\": 1.0203814144315757, \"photon_mass_surface\": 0.6537204504606133}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.2735859186070333, \"refined\": {\"A\": {\"k2\": 0.460069923301947, \"mass\": 0.38013453185358004, \"omega2\": 0.3391896624919224}, \"Phi\": {\"k2\": -1.1713042518595564, \"mass\": 1.3845765835221866, \"omega2\": -2.312438341272754}, \"delta_cA2\": 0.12088026081002462, \"delta_cPhi2\": 1.1411340894131974, \"difference\": 1.0202538286031728, \"photon_mass_surface\": 0.6537204504606133}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.996003610813204e-16, \"delta_cPhi2\": 0.00012758582840333155, \"difference\": 0.00012758582840288746}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 0.6883210194792627, \"mass\": 1.4068436840168377, \"omega2\": 0.5582635492691534}, \"Phi\": {\"k2\": -1.3272192406260583, \"mass\": 4.542070242351206, \"omega2\": -2.9982229502980022}, \"delta_cA2\": 0.13005747021010927, \"delta_cPhi2\": 1.671003709671944, \"difference\": 1.5409462394618347, \"photon_mass_surface\": 2.6534325072266376}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -1.2465888232097995, \"refined\": {\"A\": {\"k2\": 0.6883210194792603, \"mass\": 1.4068436840168381, \"omega2\": 0.5582635492691514}, \"Phi\": {\"k2\": -1.3273541248104468, \"mass\": 4.5420742888766705, \"omega2\": -2.998222950297973}, \"delta_cA2\": 0.13005747021010883, \"delta_cPhi2\": 1.6708688254875261, \"difference\": 1.5408113552774174, \"photon_mass_surface\": 2.6534325072266376}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.440892098500626e-16, \"delta_cPhi2\": 0.00013488418441776062, \"difference\": 0.00013488418441731653}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 0.9187250661747983, \"mass\": 5.434309201886728, \"omega2\": 0.7862214339577027}, \"Phi\": {\"k2\": -1.2553830371682264, \"mass\": 14.32998756861011, \"omega2\": -3.6895038689885045}, \"delta_cA2\": 0.1325036322170956, \"delta_cPhi2\": 2.434120831820278, \"difference\": 2.3016171996031822, \"photon_mass_surface\": 10.653358281363676}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -5.219049079477395, \"refined\": {\"A\": {\"k2\": 0.9187250661713027, \"mass\": 5.434309201886281, \"omega2\": 0.7862214339629998}, \"Phi\": {\"k2\": -1.255590009279706, \"mass\": 14.3299937777734, \"omega2\": -3.689503868988915}, \"delta_cA2\": 0.13250363220830286, \"delta_cPhi2\": 2.4339138597092087, \"difference\": 2.301410227500906, \"photon_mass_surface\": 10.653358281363676}, \"shift_refinement_abs_change\": {\"delta_cA2\": 8.792744310426315e-12, \"delta_cPhi2\": 0.00020697211106934787, \"difference\": 0.00020697210227638152}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 1.1496170247624233, \"mass\": 21.46197190458253, \"omega2\": 1.0164885906271839}, \"Phi\": {\"k2\": -1.0749704996066964, \"mass\": 46.222152694775545, \"omega2\": -4.382182484462616}, \"delta_cA2\": 0.13312843413523945, \"delta_cPhi2\": 3.3072119848559196, \"difference\": 3.17408355072068, \"photon_mass_surface\": 42.6533395800799}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -21.191369981973622, \"refined\": {\"A\": {\"k2\": 1.1496166024382717, \"mass\": 21.46196959810628, \"omega2\": 1.0164913747869568}, \"Phi\": {\"k2\": -1.0750682776384035, \"mass\": 46.22215572356413, \"omega2\": -4.382182848065512}, \"delta_cA2\": 0.13312522765131485, \"delta_cPhi2\": 3.3071145704271085, \"difference\": 3.1739893427757937, \"photon_mass_surface\": 42.6533395800799}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.206483924600434e-06, \"delta_cPhi2\": 9.74144288110601e-05, \"difference\": 9.420794488645967e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 1.381190697085149, \"mass\": 85.52820487328398, \"omega2\": 1.2431508385053593}, \"Phi\": {\"k2\": -0.8583399174114256, \"mass\": 158.17102910024707, \"omega2\": -5.0741512051145845}, \"delta_cA2\": 0.13803985857978973, \"delta_cPhi2\": 4.215811287703159, \"difference\": 4.077771429123369, \"photon_mass_surface\": 170.65333489562988}, \"parameters\": {\"alpha_A\": 1, \"alpha_Phi\": 0, \"label\": \"4\", \"m\": 0.2}, \"photon_mass_surface_residual\": -85.16365284053424, \"refined\": {\"A\": {\"k2\": 1.3806266832646534, \"mass\": 85.48968205509564, \"omega2\": 1.2473442862733313}, \"Phi\": {\"k2\": -0.85815451145915, \"mass\": 158.17394170495817, \"omega2\": -5.075212755361928}, \"delta_cA2\": 0.13328239699132216, \"delta_cPhi2\": 4.217058243902779, \"difference\": 4.083775846911457, \"photon_mass_surface\": 170.65333489562988}, \"shift_refinement_abs_change\": {\"delta_cA2\": 0.004757461588467571, \"delta_cPhi2\": 0.0012469561996200085, \"difference\": 0.006004417788087579}}, {\"Lambda_cut_over_Lambda\": 1, \"coarse\": {\"A\": {\"k2\": 0.7035217731551844, \"mass\": 1.8364771456079332, \"omega2\": 0.5387253070959434}, \"Phi\": {\"k2\": 3.9044209120978204, \"mass\": 1.6489747664760221, \"omega2\": -2.0610931121668967}, \"delta_cA2\": 0.16479646605924103, \"delta_cPhi2\": 5.965514024264717, \"difference\": 5.800717558205476, \"photon_mass_surface\": 1.9117977822546814}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.0753206366467487, \"refined\": {\"A\": {\"k2\": 0.7035217731551813, \"mass\": 1.8364771456079327, \"omega2\": 0.5387253070959412}, \"Phi\": {\"k2\": 3.904318834294708, \"mass\": 1.6489785941189057, \"omega2\": -2.0610931121668767}, \"delta_cA2\": 0.16479646605924003, \"delta_cPhi2\": 5.965411946461584, \"difference\": 5.800615480402344, \"photon_mass_surface\": 1.9117977822546814}, \"shift_refinement_abs_change\": {\"delta_cA2\": 9.992007221626409e-16, \"delta_cPhi2\": 0.00010207780313287174, \"difference\": 0.00010207780313198356}}, {\"Lambda_cut_over_Lambda\": 2, \"coarse\": {\"A\": {\"k2\": 1.5462811970709356, \"mass\": 14.97252531829598, \"omega2\": 0.8651100092812698}, \"Phi\": {\"k2\": 14.73417583295365, \"mass\": 7.318402370515768, \"omega2\": -2.3721366202193757}, \"delta_cA2\": 0.6811711877896658, \"delta_cPhi2\": 17.106312453173025, \"difference\": 16.42514126538336, \"photon_mass_surface\": 15.10272303879611}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.1301977205001137, \"refined\": {\"A\": {\"k2\": 1.5462811970709294, \"mass\": 14.972525318295997, \"omega2\": 0.8651100092812669}, \"Phi\": {\"k2\": 14.734067916914878, \"mass\": 7.318406417113011, \"omega2\": -2.3721366202193495}, \"delta_cA2\": 0.6811711877896625, \"delta_cPhi2\": 17.10620453713423, \"difference\": 16.425033349344567, \"photon_mass_surface\": 15.10272303879611}, \"shift_refinement_abs_change\": {\"delta_cA2\": 3.3306690738754696e-15, \"delta_cPhi2\": 0.00010791603879667377, \"difference\": 0.00010791603879312106}}, {\"Lambda_cut_over_Lambda\": 4, \"coarse\": {\"A\": {\"k2\": 3.1304905001829213, \"mass\": 120.52299773701964, \"omega2\": 1.0775081726468654}, \"Phi\": {\"k2\": 42.062619803169916, \"mass\": 39.488705196509784, \"omega2\": -2.542803951766728}, \"delta_cA2\": 2.052982327536056, \"delta_cPhi2\": 44.605423754936645, \"difference\": 42.55244142740059, \"photon_mass_surface\": 120.68926998593949}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.16627224891962555, \"refined\": {\"A\": {\"k2\": 3.1304905001769843, \"mass\": 120.52299773701986, \"omega2\": 1.077508172645845}, \"Phi\": {\"k2\": 42.06245421791882, \"mass\": 39.48871140571553, \"omega2\": -2.5428039517666914}, \"delta_cA2\": 2.052982327531139, \"delta_cPhi2\": 44.60525816968551, \"difference\": 42.55227584215437, \"photon_mass_surface\": 120.68926998593949}, \"shift_refinement_abs_change\": {\"delta_cA2\": 4.916955731459893e-12, \"delta_cPhi2\": 0.0001655852511319722, \"difference\": 0.00016558524621501647}}, {\"Lambda_cut_over_Lambda\": 8, \"coarse\": {\"A\": {\"k2\": 6.191998766572267, \"mass\": 965.255656285488, \"omega2\": 1.1922203605177542}, \"Phi\": {\"k2\": 101.23616951104799, \"mass\": 263.0666746978327, \"omega2\": -2.630397692182064}, \"delta_cA2\": 4.999778406054513, \"delta_cPhi2\": 103.86656720323005, \"difference\": 98.86678879717553, \"photon_mass_surface\": 965.4414283892734}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.18577210384853515, \"refined\": {\"A\": {\"k2\": 6.191998801590768, \"mass\": 965.2556562854248, \"omega2\": 1.1922203668973335}, \"Phi\": {\"k2\": 101.23609120611331, \"mass\": 263.06667763372076, \"omega2\": -2.63039769204716}, \"delta_cA2\": 4.999778434693434, \"delta_cPhi2\": 103.86648889816047, \"difference\": 98.86671046346703, \"photon_mass_surface\": 965.4414283892734}, \"shift_refinement_abs_change\": {\"delta_cA2\": 2.863892145654745e-08, \"delta_cPhi2\": 7.83050695787324e-05, \"difference\": 7.833370850107713e-05}}, {\"Lambda_cut_over_Lambda\": 16, \"coarse\": {\"A\": {\"k2\": 12.2491997216814, \"mass\": 7723.298446766872, \"omega2\": 1.25074312864922}, \"Phi\": {\"k2\": 222.24180562480944, \"mass\": 1977.8600508691434, \"omega2\": -2.674491590856479}, \"delta_cA2\": 10.99845659303218, \"delta_cPhi2\": 224.91629721566594, \"difference\": 213.91784062263375, \"photon_mass_surface\": 7723.494168093867}, \"parameters\": {\"alpha_A\": 0.5, \"alpha_Phi\": 2, \"label\": \"5\", \"m\": 0.2}, \"photon_mass_surface_residual\": -0.1957213852174391, \"refined\": {\"A\": {\"k2\": 12.249208499095335, \"mass\": 7723.29844670865, \"omega2\": 1.2507457850137187}, \"Phi\": {\"k2\": 222.24182372344592, \"mass\": 1977.8600502041281, \"omega2\": -2.6744915116562047}, \"delta_cA2\": 10.998462714081617, \"delta_cPhi2\": 224.91631523510213, \"difference\": 213.9178525210205, \"photon_mass_surface\": 7723.494168093867}, \"shift_refinement_abs_change\": {\"delta_cA2\": 6.121049436202952e-06, \"delta_cPhi2\": 1.801943619739177e-05, \"difference\": 1.189838675941246e-05}}], \"photon_seagull\": \"-2*(4*alpha_Phi*q**2*z**2 - 6*alpha_Phi*q**2 - 1)\", \"photon_vertex\": \"2*q*sqrt(-(z - 1)*(z + 1))*(alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + 2*alpha_Phi*q**2 + 1)\", \"photon_zero_momentum_surface_normalized\": \"2*Q**3*(2*Q**2*alpha_Phi + 1)/(3*sqrt(Q**4*alpha_Phi + Q**2 + m**2))\", \"routing\": \"Photon loop uses charged-scalar q; charged-scalar loop uses photon q. Fixed coordinate |q| cutoff; no shifts of integration domain.\", \"scalar_vertices\": [{\"cubic\": \"nu + 2*w\", \"polarization\": \"Matrix([[1], [0], [0], [0]])\", \"quartic\": \"2\"}, {\"cubic\": \"-2*k*sqrt(-(z - 1)*(z + 1))*(2*alpha_Phi*k**2 + 2*alpha_Phi*k*q*z + alpha_Phi*q**2 + 1)\", \"polarization\": \"Matrix([[0], [z], [0], [-sqrt(1 - z**2)]])\", \"quartic\": \"-2*(4*alpha_Phi*k**2*z**2 - 6*alpha_Phi*k**2 - 1)\"}, {\"cubic\": \"0\", \"polarization\": \"Matrix([[0], [0], [1], [0]])\", \"quartic\": \"2*(2*alpha_Phi*k**2 + 1)\"}], \"source_sha256\": \"2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf\"}\n",
+        "stderr": "",
+        "input_sha256": {
+          "software/stage1_solver/tools/paper4_stage1b_sqed.py": "2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf",
+          "software/stage1_solver/tools/paper4_stage1b_sqed_config.json": "b66cf82e8b7e16d65ca56f1478d9046a25c7b80dc176353f02b8be0404576088"
+        },
+        "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+        "measurement_exists": true,
+        "measurement_sha256": "174c52e4afc64a254fdf5734b0cb132b4f086de1a8201b72fb10b21ddea79ff0"
+      }
+    ],
+    "artifact_sha256": {
+      "software/stage1_solver/reports/paper4_stage1b_class_b.md": "4bbd7f3270f5a2e980ac79575f4812e20972aafbe49f2f3cb096fa690818dcc3",
+      "software/stage1_solver/reports/paper4_stage1b_class_b_methods.md": "70a1c39b8732368e74747e7de8282dc13bab723e0ef02fb4c63d9a4d62209901",
+      "software/stage1_solver/tools/paper4_stage1b_foundations.py": "66f22622f847b65cbc5010d1d3a49a6f016f1ffdea55641e79b6318ac3055530",
+      "software/stage1_solver/tools/paper4_stage1b_foundations_config.json": "e59ce1c02f5c9cf191249d761555da47b026be74263d3e9c3b7123640b241747",
+      "software/stage1_solver/tools/paper4_stage1b_sqed.py": "2b45cf498421472e4e973b249fa13b2e7ed882a7ebb0d8ca92eb35854c86deaf",
+      "software/stage1_solver/tools/paper4_stage1b_sqed_config.json": "b66cf82e8b7e16d65ca56f1478d9046a25c7b80dc176353f02b8be0404576088",
+      "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json": "174c52e4afc64a254fdf5734b0cb132b4f086de1a8201b72fb10b21ddea79ff0"
+    },
+    "packaging_script_sha256": "7c04ad570586e7a9cfa553941dc741ffb4d79fe464042bfd0c606327ee74b985",
+    "packaging_config_sha256": "6fd99e3b58c0e5493ccac207b67984bb8aefb4d6559a618c75892568046933b1",
+    "pending": [
+      "Foundations correction and first successful emission",
+      "Scalar-QED angular correction and validation",
+      "Covariant proper-time induced action",
+      "Dispersive TT polarization and both normalized scalar/shift metric prescriptions",
+      "Validated scientific summary figure and completed B1 report"
+    ],
+    "packager_execution": {
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/paper4_stage1b_package.py",
+          "--input",
+          "software/stage1_solver/tools/paper4_stage1b_package_config.json",
+          "--output",
+          "research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-5cc2a18b303b",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-02T00:03:15.115567+00:00",
+        "pool": "paper4-stage1b-package",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/paper4_stage1b_package",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 54696247296,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 163966,
+          "startTicks": "343994429",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.1353455982170999,
+        "unit": "s11c-guard-5cc2a18b303b",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.06600650399923325,
+          "childPid": 163974
+        }
+      },
+      "effective_limits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-5cc2a18b303b.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limit_validation": {
+        "verified": true,
+        "actual": {
+          "memory.max": "2147483648",
+          "memory.swap.max": "0",
+          "pids.max": "32",
+          "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-5cc2a18b303b.service",
+          "nice": 0,
+          "affinity": [
+            7
+          ],
+          "threads": {
+            "OPENBLAS_NUM_THREADS": "1",
+            "OMP_NUM_THREADS": "1",
+            "MKL_NUM_THREADS": "1",
+            "NUMEXPR_NUM_THREADS": "1",
+            "VECLIB_MAXIMUM_THREADS": "1",
+            "BLIS_NUM_THREADS": "1"
+          },
+          "nativeAddressSpaceBytes": [
+            2147483648,
+            2147483648
+          ],
+          "systemd.CPUAffinity": "7",
+          "affinityEnforcement": "systemd-and-inherited-process"
+        }
+      },
+      "duration_validation": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "samples": [
+        {
+          "utc": "2026-12-02T00:03:15.184995+00:00",
+          "hostAvailableBytes": 54696255488,
+          "memory.current": "8912896",
+          "memory.peak": "9695232",
+          "memory.swap.current": "0",
+          "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+          "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pids.current": "1"
+        },
+        {
+          "utc": "2026-12-02T00:03:15.250520+00:00",
+          "hostAvailableBytes": 54696304640,
+          "memory.current": "8933376",
+          "memory.peak": "16252928",
+          "memory.swap.current": "0",
+          "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0",
+          "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=0\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=0",
+          "pids.current": "1"
+        }
+      ],
+      "stdout": "{\"manifest\": \"research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json\", \"runs\": [{\"exitCode\": 1, \"id\": \"foundations_attempt1\", \"kernel_peak_sampled_bytes\": 76541952, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": false, \"peak_sampled_bytes\": 8998912, \"wallSeconds\": 1.9895620183087885}, {\"exitCode\": 0, \"id\": \"sqed_attempt1\", \"kernel_peak_sampled_bytes\": 74432512, \"maximum_sampled_swap_bytes\": 0, \"measurement_exists\": true, \"peak_sampled_bytes\": 70877184, \"wallSeconds\": 9.550293860957026}], \"status\": \"STOPPED_INCOMPLETE_TWO_METHOD_FAILURES\"}\n",
+      "stderr": "",
+      "startedUtc": "2026-12-02T00:03:15.115567+00:00",
+      "wallSeconds": 0.1353455982170999,
+      "exitCode": 0,
+      "peak_sampled_bytes": 8933376,
+      "kernel_peak_sampled_bytes": 16252928,
+      "role": "Read-only metadata packaging; no scientific computation."
+    }
+  },
+  "initial_history_sha256": "6e6716b2be0b46b9b418bb0d2661fe26e1f6d902849175b41cae5c9fe87ac136"
+}

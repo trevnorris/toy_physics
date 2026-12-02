@@ -1,0 +1,10 @@
+{
+  "base_commit":"3d680d19127c654d2527563582b4f13b24d7aef6",
+  "quadrature_orders":[96,192],
+  "cases":[
+    {"alpha":0,"mu":0.2,"cut":1},{"alpha":0,"mu":0.2,"cut":4},{"alpha":0,"mu":0.2,"cut":16},
+    {"alpha":0.5,"mu":0.2,"cut":1},{"alpha":0.5,"mu":0.2,"cut":4},{"alpha":0.5,"mu":0.2,"cut":16},
+    {"alpha":1,"mu":0.2,"cut":1},{"alpha":1,"mu":0.2,"cut":4},{"alpha":1,"mu":0.2,"cut":16},
+    {"alpha":2,"mu":0.2,"cut":1},{"alpha":2,"mu":0.2,"cut":4},{"alpha":2,"mu":0.2,"cut":16}
+  ]
+}

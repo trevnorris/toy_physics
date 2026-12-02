@@ -1,0 +1,1208 @@
+{
+  "base_commit": "8c95845bae352351589b8f7888d3b8630ed8a9cf",
+  "parent_expansion": {
+    "scalar_configuration_parent": "(delta + 1)**n_rhopsi*(-c**2*(delta + 1)**(2*n_cpsi)*(psi_d0**2 + psi_d1**2 + psi_d2**2) + (psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t)**2)/2",
+    "scalar_Legendre_solution": "p/(delta + 1)**n_rhopsi - psi_d0*v0 - psi_d1*v1 - psi_d2*v2",
+    "scalar_exact_H": "(c**2*(delta + 1)**(2*n_cpsi + 2*n_rhopsi)*(psi_d0**2 + psi_d1**2 + psi_d2**2) - p**2 - 2*p*(-p + (delta + 1)**n_rhopsi*(psi_d0*v0 + psi_d1*v1 + psi_d2*v2)))/(2*(delta + 1)**n_rhopsi)",
+    "scalar_H_cubic": "c**2*delta*n_cpsi*psi_d0**2 + c**2*delta*n_cpsi*psi_d1**2 + c**2*delta*n_cpsi*psi_d2**2 + c**2*delta*n_rhopsi*psi_d0**2/2 + c**2*delta*n_rhopsi*psi_d1**2/2 + c**2*delta*n_rhopsi*psi_d2**2/2 - delta*n_rhopsi*p**2/2 - p*psi_d0*v0 - p*psi_d1*v1 - p*psi_d2*v2",
+    "scalar_H_quartic": "c**2*delta**2*n_cpsi**2*psi_d0**2 + c**2*delta**2*n_cpsi**2*psi_d1**2 + c**2*delta**2*n_cpsi**2*psi_d2**2 + c**2*delta**2*n_cpsi*n_rhopsi*psi_d0**2 + c**2*delta**2*n_cpsi*n_rhopsi*psi_d1**2 + c**2*delta**2*n_cpsi*n_rhopsi*psi_d2**2 - c**2*delta**2*n_cpsi*psi_d0**2/2 - c**2*delta**2*n_cpsi*psi_d1**2/2 - c**2*delta**2*n_cpsi*psi_d2**2/2 + c**2*delta**2*n_rhopsi**2*psi_d0**2/4 + c**2*delta**2*n_rhopsi**2*psi_d1**2/4 + c**2*delta**2*n_rhopsi**2*psi_d2**2/4 - c**2*delta**2*n_rhopsi*psi_d0**2/4 - c**2*delta**2*n_rhopsi*psi_d1**2/4 - c**2*delta**2*n_rhopsi*psi_d2**2/4 + delta**2*n_rhopsi**2*p**2/4 + delta**2*n_rhopsi*p**2/4",
+    "optical_exact_reduced_H": "c**2*(curlW0**2 + curlW1**2 + curlW2**2)/(2*(delta + 1)**n_eps) - v0*(Pi1*curlW2 - Pi2*curlW1) - v1*(-Pi0*curlW2 + Pi2*curlW0) - v2*(Pi0*curlW1 - Pi1*curlW0) + (Pi0**2 + Pi1**2 + Pi2**2)/(2*(delta + 1)**n_mu)",
+    "optical_H_cubic": "-Pi0**2*delta*n_mu/2 - Pi0*curlW1*v2 + Pi0*curlW2*v1 - Pi1**2*delta*n_mu/2 + Pi1*curlW0*v2 - Pi1*curlW2*v0 - Pi2**2*delta*n_mu/2 - Pi2*curlW0*v1 + Pi2*curlW1*v0 - c**2*curlW0**2*delta*n_eps/2 - c**2*curlW1**2*delta*n_eps/2 - c**2*curlW2**2*delta*n_eps/2",
+    "optical_H_quartic": "Pi0**2*delta**2*n_mu**2/4 + Pi0**2*delta**2*n_mu/4 + Pi1**2*delta**2*n_mu**2/4 + Pi1**2*delta**2*n_mu/4 + Pi2**2*delta**2*n_mu**2/4 + Pi2**2*delta**2*n_mu/4 + c**2*curlW0**2*delta**2*n_eps**2/4 + c**2*curlW0**2*delta**2*n_eps/4 + c**2*curlW1**2*delta**2*n_eps**2/4 + c**2*curlW1**2*delta**2*n_eps/4 + c**2*curlW2**2*delta**2*n_eps**2/4 + c**2*curlW2**2*delta**2*n_eps/4",
+    "phonon_parent_H_gamma_p_2": "delta**2/2 + kappa*(delta_d0**2 + delta_d1**2 + delta_d2**2)/(2*delta + 2) + (delta + 1)*(phi_d0**2 + phi_d1**2 + phi_d2**2)/2",
+    "phonon_expansion": "delta**2*delta_d0**2*kappa*s**4/2 + delta**2*delta_d1**2*kappa*s**4/2 + delta**2*delta_d2**2*kappa*s**4/2 + delta**2*s**2/2 - delta*delta_d0**2*kappa*s**3/2 - delta*delta_d1**2*kappa*s**3/2 - delta*delta_d2**2*kappa*s**3/2 + delta*phi_d0**2*s**3/2 + delta*phi_d1**2*s**3/2 + delta*phi_d2**2*s**3/2 + delta_d0**2*kappa*s**2/2 + delta_d1**2*kappa*s**2/2 + delta_d2**2*kappa*s**2/2 + phi_d0**2*s**2/2 + phi_d1**2*s**2/2 + phi_d2**2*s**2/2",
+    "canonical_convention": "L_ph=-delta dot(phi)-H_ph; L_probe=p dot(psi)-H_psi or Pi_T dot(W_T)-H_W. Background rho0=cs0=Lambda_reference=1, hbar=eps_loop.",
+    "case_reduction": "For all requested cases b=n_rhopsi+2 n_cpsi=-n_eps=0. Scalar a=n_rhopsi and optical a=n_mu. General density vertices above are not discarded before expansion."
+  },
+  "free_propagators": {
+    "phonon_kernel": [
+      [
+        "kappa*q**2 + 1",
+        "-nu"
+      ],
+      [
+        "nu",
+        "q**2"
+      ]
+    ],
+    "phonon_covariance": [
+      [
+        "q**2/(kappa*q**4 + nu**2 + q**2)",
+        "nu/(kappa*q**4 + nu**2 + q**2)"
+      ],
+      [
+        "-nu/(kappa*q**4 + nu**2 + q**2)",
+        "(kappa*q**2 + 1)/(kappa*q**4 + nu**2 + q**2)"
+      ]
+    ],
+    "probe_kernel_p_psi": [
+      [
+        "1",
+        "nu"
+      ],
+      [
+        "-nu",
+        "c**2*q**2"
+      ]
+    ],
+    "probe_covariance": [
+      [
+        "c**2*q**2/(c**2*q**2 + nu**2)",
+        "-nu/(c**2*q**2 + nu**2)"
+      ],
+      [
+        "nu/(c**2*q**2 + nu**2)",
+        "1/(c**2*q**2 + nu**2)"
+      ]
+    ],
+    "optical_transverse": "Each spatial covariance is multiplied by P_T(q). Regular transverse denominator nu^2+c_gamma0^2 q^2. No W_L propagator in the authorized G=0 sector."
+  },
+  "loop_integrands": {
+    "external_p_parent_vertex": "-a*delta_amp*p_int - phi_amp*psi_int*q**2",
+    "coupling_matrix": [
+      [
+        "-a",
+        "0"
+      ],
+      [
+        "0",
+        "-q**2"
+      ]
+    ],
+    "scalar_external_gradient_vertex": "external_k*p_int*phi_amp*q*z",
+    "optical_external_gradient_vertex": "external_k*phi_amp*q*(Pint0*z - Pint2*sqrt(1 - z**2)*cos(az))",
+    "azimuthal_W_p_weight": "z**2/2 + 1/2",
+    "azimuthal_W_gradient_weight": "z**2/2 + 1/2",
+    "azimuthal_scalar_gradient_weight": "z**2",
+    "solid_angle_averaged_weights": {
+      "W_p": "2/3",
+      "W_gradient": "2/3",
+      "psi_gradient": "1/3"
+    },
+    "pp_exchange_frequency": "q**2*(E**2 + a**2*e**2 + 2*a*nu**2)/((E**2 + nu**2)*(e**2 + nu**2))",
+    "gradient_exchange_frequency_before_angle": "E**2*e**2/((E**2 + nu**2)*(e**2 + nu**2))",
+    "pp_tadpole_frequency": "a*q**2*(a + 1)/(2*(E**2 + nu**2))",
+    "pp_exchange_residue": "q**2*(E + a*e)**2/(2*E*e*(E + e))",
+    "gradient_exchange_residue_before_angle": "E*e/(2*(E + e))",
+    "pp_tadpole_residue": "a*q**2*(a + 1)/(4*E)",
+    "measure": "integral_0^Q q^2 dq/(2 pi^2) integral_-infty^infty dnu/(2 pi); E=q sqrt(1+kappa q^2), e=c_probe q.",
+    "effective_action_signs": "Gamma_pp=1+tadpole-exchange; Gamma_qq=c^2 k^2-weight*gradient_exchange*k^2. delta Z_omega=-delta Gamma_pp, delta Z_k=delta Gamma_qq/(c^2 k^2); delta c/c=(delta Z_k-delta Z_omega)/2."
+  },
+  "unprojected_IR": {
+    "original_parent_zero_internal_frequency_cubic": "-I*Wext0*Wint_amp*omega_ext*phi_amp*(-px*(px*(-kx - px) + py*(-ky - py) + pz*(-kz - pz))/sqrt(px**2 + py**2 + pz**2) - (-kx - px)*(px*(-kx - px)/sqrt(px**2 + py**2 + pz**2) + py*(-ky - py)/sqrt(px**2 + py**2 + pz**2) + pz*(-kz - pz)/sqrt(px**2 + py**2 + pz**2))) - I*Wext1*Wint_amp*omega_ext*phi_amp*(-py*(px*(-kx - px) + py*(-ky - py) + pz*(-kz - pz))/sqrt(px**2 + py**2 + pz**2) - (-ky - py)*(px*(-kx - px)/sqrt(px**2 + py**2 + pz**2) + py*(-ky - py)/sqrt(px**2 + py**2 + pz**2) + pz*(-kz - pz)/sqrt(px**2 + py**2 + pz**2))) - I*Wext2*Wint_amp*omega_ext*phi_amp*(-pz*(px*(-kx - px) + py*(-ky - py) + pz*(-kz - pz))/sqrt(px**2 + py**2 + pz**2) - (-kz - pz)*(px*(-kx - px)/sqrt(px**2 + py**2 + pz**2) + py*(-ky - py)/sqrt(px**2 + py**2 + pz**2) + pz*(-kz - pz)/sqrt(px**2 + py**2 + pz**2)))",
+    "longitudinal_vertex_vector": [
+      [
+        "-kx*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))/sqrt(px**2 + py**2 + pz**2)"
+      ],
+      [
+        "-ky*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))/sqrt(px**2 + py**2 + pz**2)"
+      ],
+      [
+        "-kz*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))/sqrt(px**2 + py**2 + pz**2)"
+      ]
+    ],
+    "squared_vertex_tensor": [
+      [
+        "kx**2*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)",
+        "kx*ky*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)",
+        "kx*kz*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)"
+      ],
+      [
+        "kx*ky*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)",
+        "ky**2*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)",
+        "ky*kz*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)"
+      ],
+      [
+        "kx*kz*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)",
+        "ky*kz*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)",
+        "kz**2*(px*(kx + px) + py*(ky + py) + pz*(kz + pz))**2/(px**2 + py**2 + pz**2)"
+      ]
+    ],
+    "transverse_contraction_residual": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "example_tensor": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "29929/412500"
+      ]
+    ],
+    "frequency_behavior": "The internal W_L propagator is 1/(mu nu^2). At finite external omega,k the nonzero longitudinal tensor multiplies a finite phonon propagator at nu=0, giving an unregulated integral dnu/nu^2. No cutoff assigned.",
+    "scope": "This singular tensor is proportional to omega_ext^2 k_i k_j (four external derivatives); its transverse contraction vanishes. Do not mistake it for a divergence in the leading transverse two-derivative coefficients."
+  },
+  "numerics": [
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 1,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 0.0035595218926849693,
+      "gradient_exchange_before_angle": 0.0035595218926849693,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.003559521892684969,
+        "gradient": 0.003559521892684969,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 4.336808689942018e-19,
+        "gradient": 4.336808689942018e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.0035595218926849693,
+          "delta_Gamma_qq_over_k2": -0.0011865072975616564,
+          "delta_Z_omega": 0.0035595218926849693,
+          "delta_Z_k": -0.0011865072975616564,
+          "delta_c_over_c": -0.0023730145951233127
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0023730145951233127,
+          "delta_Gamma_qq_over_k2": -0.0023730145951233127,
+          "delta_Z_omega": 0.0023730145951233127,
+          "delta_Z_k": -0.0023730145951233127,
+          "delta_c_over_c": -0.0023730145951233127
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.00247302396758277,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 1,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 0.003559521892684945,
+      "gradient_exchange_before_angle": 0.0035595218926849446,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.0035595218926849454,
+        "gradient": 0.0035595218926849454,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": -4.336808689942018e-19,
+        "gradient": -8.673617379884035e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.003559521892684945,
+          "delta_Gamma_qq_over_k2": -0.0011865072975616481,
+          "delta_Z_omega": 0.003559521892684945,
+          "delta_Z_k": -0.0011865072975616481,
+          "delta_c_over_c": -0.0023730145951232967
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0023730145951232967,
+          "delta_Gamma_qq_over_k2": -0.0023730145951232962,
+          "delta_Z_omega": 0.0023730145951232967,
+          "delta_Z_k": -0.0023730145951232962,
+          "delta_c_over_c": -0.0023730145951232967
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.0024730239675827574,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 4,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 1.2404009859831606,
+      "gradient_exchange_before_angle": 1.2404009859831606,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 1.240400985983159,
+        "gradient": 1.240400985983159,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 1.5543122344752192e-15,
+        "gradient": 1.5543122344752192e-15,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -1.2404009859831606,
+          "delta_Gamma_qq_over_k2": -0.4134669953277202,
+          "delta_Z_omega": 1.2404009859831606,
+          "delta_Z_k": -0.4134669953277202,
+          "delta_c_over_c": -0.8269339906554404
+        },
+        "W": {
+          "delta_Gamma_pp": -0.8269339906554404,
+          "delta_Gamma_qq_over_k2": -0.8269339906554404,
+          "delta_Z_omega": 0.8269339906554404,
+          "delta_Z_k": -0.8269339906554404,
+          "delta_c_over_c": -0.8269339906554404
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.2521355649610066,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 4,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 1.2404009859831522,
+      "gradient_exchange_before_angle": 1.2404009859831522,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 1.2404009859831522,
+        "gradient": 1.2404009859831522,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": 0.0,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -1.2404009859831522,
+          "delta_Gamma_qq_over_k2": -0.41346699532771736,
+          "delta_Z_omega": 1.2404009859831522,
+          "delta_Z_k": -0.41346699532771736,
+          "delta_c_over_c": -0.8269339906554347
+        },
+        "W": {
+          "delta_Gamma_pp": -0.8269339906554347,
+          "delta_Gamma_qq_over_k2": -0.8269339906554347,
+          "delta_Z_omega": 0.8269339906554347,
+          "delta_Z_k": -0.8269339906554347,
+          "delta_c_over_c": -0.8269339906554347
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.25213556496100564,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 16,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 383.4751520260493,
+      "gradient_exchange_before_angle": 383.4751520260494,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 383.4751520260471,
+        "gradient": 383.4751520260471,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 2.1600499167107046e-12,
+        "gradient": 2.2737367544323206e-12,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -383.4751520260493,
+          "delta_Gamma_qq_over_k2": -127.82505067534979,
+          "delta_Z_omega": 383.4751520260493,
+          "delta_Z_k": -127.82505067534979,
+          "delta_c_over_c": -255.65010135069952
+        },
+        "W": {
+          "delta_Gamma_pp": -255.65010135069952,
+          "delta_Gamma_qq_over_k2": -255.65010135069957,
+          "delta_Z_omega": 255.65010135069952,
+          "delta_Z_k": -255.65010135069957,
+          "delta_c_over_c": -255.65010135069954
+        },
+        "difference_W_minus_psi": -2.842170943040401e-14
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -17.19897440531412,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 16,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 383.47515202604677,
+      "gradient_exchange_before_angle": 383.47515202604677,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 383.4751520260469,
+        "gradient": 383.4751520260469,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": -1.1368683772161603e-13,
+        "gradient": -1.1368683772161603e-13,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -383.47515202604677,
+          "delta_Gamma_qq_over_k2": -127.82505067534892,
+          "delta_Z_omega": 383.47515202604677,
+          "delta_Z_k": -127.82505067534892,
+          "delta_c_over_c": -255.65010135069784
+        },
+        "W": {
+          "delta_Gamma_pp": -255.65010135069784,
+          "delta_Gamma_qq_over_k2": -255.65010135069784,
+          "delta_Z_omega": 255.65010135069784,
+          "delta_Z_k": -255.65010135069784,
+          "delta_c_over_c": -255.65010135069784
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -17.19897440531406,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 0.0,
+      "Q": 1.0,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 0.0031662869888230555,
+      "gradient_exchange_before_angle": 0.003166286988823056,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.0031662869888230555,
+        "gradient": 0.0031662869888230555,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": 4.336808689942018e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.0031662869888230555,
+          "delta_Gamma_qq_over_k2": -0.0010554289962743518,
+          "delta_Z_omega": 0.0031662869888230555,
+          "delta_Z_k": -0.0010554289962743518,
+          "delta_c_over_c": -0.0021108579925487037
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0021108579925487037,
+          "delta_Gamma_qq_over_k2": -0.0021108579925487037,
+          "delta_Z_omega": 0.0021108579925487037,
+          "delta_Z_k": -0.0021108579925487037,
+          "delta_c_over_c": -0.0021108579925487037
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.003166286988823056,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "A",
+      "speed_ratio": 1.0,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 0.0,
+      "Q": 1.0,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 0.0031662869888230355,
+      "gradient_exchange_before_angle": 0.0031662869888230355,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.003166286988823036,
+        "gradient": 0.003166286988823036,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": -4.336808689942018e-19,
+        "gradient": -4.336808689942018e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.0031662869888230355,
+          "delta_Gamma_qq_over_k2": -0.001055428996274345,
+          "delta_Z_omega": 0.0031662869888230355,
+          "delta_Z_k": -0.001055428996274345,
+          "delta_c_over_c": -0.00211085799254869
+        },
+        "W": {
+          "delta_Gamma_pp": -0.00211085799254869,
+          "delta_Gamma_qq_over_k2": -0.00211085799254869,
+          "delta_Z_omega": 0.00211085799254869,
+          "delta_Z_k": -0.00211085799254869,
+          "delta_c_over_c": -0.00211085799254869
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.0031662869888230355,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 1,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 0.011278621912811652,
+      "gradient_exchange_before_angle": 0.0035595218926849693,
+      "pp_tadpole": 0.004946047935165541,
+      "direct_2D": {
+        "pp": 0.011278621912811652,
+        "gradient": 0.003559521892684969,
+        "tadpole": 0.004946047935165539
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": 4.336808689942018e-19,
+        "tadpole": 1.734723475976807e-18
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.006332573977646111,
+          "delta_Gamma_qq_over_k2": -0.0011865072975616564,
+          "delta_Z_omega": 0.006332573977646111,
+          "delta_Z_k": -0.0011865072975616564,
+          "delta_c_over_c": -0.0037595406376038838
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0025730333400422268,
+          "delta_Gamma_qq_over_k2": -0.0023730145951233127,
+          "delta_Z_omega": 0.0025730333400422268,
+          "delta_Z_k": -0.0023730145951233127,
+          "delta_c_over_c": -0.0024730239675827695
+        },
+        "difference_W_minus_psi": 0.0012865166700211142
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.00247302396758277,
+      "additional_common_speed_shift_if_fixed_mu": 0.001236511983791385
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 1,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 0.011278621912811588,
+      "gradient_exchange_before_angle": 0.0035595218926849446,
+      "pp_tadpole": 0.004946047935165515,
+      "direct_2D": {
+        "pp": 0.011278621912811586,
+        "gradient": 0.0035595218926849454,
+        "tadpole": 0.004946047935165515
+      },
+      "residue_minus_direct": {
+        "pp": 1.734723475976807e-18,
+        "gradient": -8.673617379884035e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.006332573977646073,
+          "delta_Gamma_qq_over_k2": -0.0011865072975616481,
+          "delta_Z_omega": 0.006332573977646073,
+          "delta_Z_k": -0.0011865072975616481,
+          "delta_c_over_c": -0.0037595406376038604
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0025730333400422103,
+          "delta_Gamma_qq_over_k2": -0.0023730145951232962,
+          "delta_Z_omega": 0.0025730333400422103,
+          "delta_Z_k": -0.0023730145951232962,
+          "delta_c_over_c": -0.002473023967582753
+        },
+        "difference_W_minus_psi": 0.0012865166700211073
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.0024730239675827574,
+      "additional_common_speed_shift_if_fixed_mu": 0.0012365119837913787
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 4,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 2.1254100681994177,
+      "gradient_exchange_before_angle": 1.2404009859831606,
+      "pp_tadpole": 0.5042711299220132,
+      "direct_2D": {
+        "pp": 2.1254100681994155,
+        "gradient": 1.240400985983159,
+        "tadpole": 0.5042711299220126
+      },
+      "residue_minus_direct": {
+        "pp": 2.220446049250313e-15,
+        "gradient": 1.5543122344752192e-15,
+        "tadpole": 5.551115123125783e-16
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -1.6211389382774044,
+          "delta_Gamma_qq_over_k2": -0.4134669953277202,
+          "delta_Z_omega": 1.6211389382774044,
+          "delta_Z_k": -0.4134669953277202,
+          "delta_c_over_c": -1.0173029668025624
+        },
+        "W": {
+          "delta_Gamma_pp": -0.9126689155442652,
+          "delta_Gamma_qq_over_k2": -0.8269339906554404,
+          "delta_Z_omega": 0.9126689155442652,
+          "delta_Z_k": -0.8269339906554404,
+          "delta_c_over_c": -0.8698014530998528
+        },
+        "difference_W_minus_psi": 0.14750151370270959
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.2521355649610066,
+      "additional_common_speed_shift_if_fixed_mu": 0.1260677824805033
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 4,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 2.1254100681994057,
+      "gradient_exchange_before_angle": 1.2404009859831522,
+      "pp_tadpole": 0.5042711299220113,
+      "direct_2D": {
+        "pp": 2.1254100681994057,
+        "gradient": 1.2404009859831522,
+        "tadpole": 0.5042711299220113
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": 0.0,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -1.6211389382773944,
+          "delta_Gamma_qq_over_k2": -0.41346699532771736,
+          "delta_Z_omega": 1.6211389382773944,
+          "delta_Z_k": -0.41346699532771736,
+          "delta_c_over_c": -1.017302966802556
+        },
+        "W": {
+          "delta_Gamma_pp": -0.9126689155442591,
+          "delta_Gamma_qq_over_k2": -0.8269339906554347,
+          "delta_Z_omega": 0.9126689155442591,
+          "delta_Z_k": -0.8269339906554347,
+          "delta_c_over_c": -0.8698014530998469
+        },
+        "difference_W_minus_psi": 0.14750151370270903
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.25213556496100564,
+      "additional_common_speed_shift_if_fixed_mu": 0.12606778248050282
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 16,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 449.40951700964376,
+      "gradient_exchange_before_angle": 383.4751520260494,
+      "pp_tadpole": 34.39794881062824,
+      "direct_2D": {
+        "pp": 449.40951700964126,
+        "gradient": 383.4751520260471,
+        "tadpole": 34.39794881062806
+      },
+      "residue_minus_direct": {
+        "pp": 2.5011104298755527e-12,
+        "gradient": 2.2737367544323206e-12,
+        "tadpole": 1.8474111129762605e-13
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -415.0115681990155,
+          "delta_Gamma_qq_over_k2": -127.82505067534979,
+          "delta_Z_omega": 415.0115681990155,
+          "delta_Z_k": -127.82505067534979,
+          "delta_c_over_c": -271.41830943718264
+        },
+        "W": {
+          "delta_Gamma_pp": -265.20839586246757,
+          "delta_Gamma_qq_over_k2": -255.65010135069957,
+          "delta_Z_omega": 265.20839586246757,
+          "delta_Z_k": -255.65010135069957,
+          "delta_c_over_c": -260.42924860658354
+        },
+        "difference_W_minus_psi": 10.9890608305991
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -17.19897440531412,
+      "additional_common_speed_shift_if_fixed_mu": 8.59948720265706
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 16,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 449.40951700964104,
+      "gradient_exchange_before_angle": 383.47515202604677,
+      "pp_tadpole": 34.39794881062812,
+      "direct_2D": {
+        "pp": 449.40951700964115,
+        "gradient": 383.4751520260469,
+        "tadpole": 34.39794881062812
+      },
+      "residue_minus_direct": {
+        "pp": -1.1368683772161603e-13,
+        "gradient": -1.1368683772161603e-13,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -415.0115681990129,
+          "delta_Gamma_qq_over_k2": -127.82505067534892,
+          "delta_Z_omega": 415.0115681990129,
+          "delta_Z_k": -127.82505067534892,
+          "delta_c_over_c": -271.41830943718094
+        },
+        "W": {
+          "delta_Gamma_pp": -265.20839586246586,
+          "delta_Gamma_qq_over_k2": -255.65010135069784,
+          "delta_Z_omega": 265.20839586246586,
+          "delta_Z_k": -255.65010135069784,
+          "delta_c_over_c": -260.42924860658184
+        },
+        "difference_W_minus_psi": 10.9890608305991
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -17.19897440531406,
+      "additional_common_speed_shift_if_fixed_mu": 8.59948720265703
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 0.0,
+      "Q": 1.0,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 0.012665147955292222,
+      "gradient_exchange_before_angle": 0.003166286988823056,
+      "pp_tadpole": 0.006332573977646112,
+      "direct_2D": {
+        "pp": 0.012665147955292222,
+        "gradient": 0.0031662869888230555,
+        "tadpole": 0.006332573977646111
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": 4.336808689942018e-19,
+        "tadpole": 8.673617379884035e-19
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.00633257397764611,
+          "delta_Gamma_qq_over_k2": -0.0010554289962743518,
+          "delta_Z_omega": 0.00633257397764611,
+          "delta_Z_k": -0.0010554289962743518,
+          "delta_c_over_c": -0.003694001486960231
+        },
+        "W": {
+          "delta_Gamma_pp": -0.002110857992548703,
+          "delta_Gamma_qq_over_k2": -0.0021108579925487037,
+          "delta_Z_omega": 0.002110857992548703,
+          "delta_Z_k": -0.0021108579925487037,
+          "delta_c_over_c": -0.0021108579925487032
+        },
+        "difference_W_minus_psi": 0.0015831434944115277
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.003166286988823056,
+      "additional_common_speed_shift_if_fixed_mu": 0.001583143494411528
+    },
+    {
+      "case": "B",
+      "speed_ratio": 1.0,
+      "a": 1,
+      "b": 0,
+      "kappa_reference_units": 0.0,
+      "Q": 1.0,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 0.012665147955292142,
+      "gradient_exchange_before_angle": 0.0031662869888230355,
+      "pp_tadpole": 0.006332573977646071,
+      "direct_2D": {
+        "pp": 0.012665147955292142,
+        "gradient": 0.003166286988823036,
+        "tadpole": 0.006332573977646071
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": -4.336808689942018e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.006332573977646071,
+          "delta_Gamma_qq_over_k2": -0.001055428996274345,
+          "delta_Z_omega": 0.006332573977646071,
+          "delta_Z_k": -0.001055428996274345,
+          "delta_c_over_c": -0.003694001486960208
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0021108579925486898,
+          "delta_Gamma_qq_over_k2": -0.00211085799254869,
+          "delta_Z_omega": 0.0021108579925486898,
+          "delta_Z_k": -0.00211085799254869,
+          "delta_c_over_c": -0.0021108579925486898
+        },
+        "difference_W_minus_psi": 0.0015831434944115182
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.0031662869888230355,
+      "additional_common_speed_shift_if_fixed_mu": 0.0015831434944115178
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 1,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 0.001947364550711639,
+      "gradient_exchange_before_angle": 0.004381570239101188,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.0019473645507116387,
+        "gradient": 0.004381570239101188,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 4.336808689942018e-19,
+        "gradient": 0.0,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.001947364550711639,
+          "delta_Gamma_qq_over_k2": -0.0014605234130337292,
+          "delta_Z_omega": 0.001947364550711639,
+          "delta_Z_k": -0.0006491215169038796,
+          "delta_c_over_c": -0.0012982430338077592
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0012982430338077592,
+          "delta_Gamma_qq_over_k2": -0.0029210468260674584,
+          "delta_Z_omega": 0.0012982430338077592,
+          "delta_Z_k": -0.0012982430338077592,
+          "delta_c_over_c": -0.0012982430338077592
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.00247302396758277,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 1,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 0.0019473645507116254,
+      "gradient_exchange_before_angle": 0.004381570239101157,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.0019473645507116254,
+        "gradient": 0.004381570239101158,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": -8.673617379884035e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.0019473645507116254,
+          "delta_Gamma_qq_over_k2": -0.0014605234130337188,
+          "delta_Z_omega": 0.0019473645507116254,
+          "delta_Z_k": -0.0006491215169038751,
+          "delta_c_over_c": -0.0012982430338077501
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0012982430338077501,
+          "delta_Gamma_qq_over_k2": -0.0029210468260674376,
+          "delta_Z_omega": 0.0012982430338077501,
+          "delta_Z_k": -0.0012982430338077501,
+          "delta_c_over_c": -0.0012982430338077501
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.0024730239675827574,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 4,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 0.7409546056334246,
+      "gradient_exchange_before_angle": 1.6671478626752054,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.7409546056334242,
+        "gradient": 1.6671478626752045,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 4.440892098500626e-16,
+        "gradient": 8.881784197001252e-16,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.7409546056334246,
+          "delta_Gamma_qq_over_k2": -0.5557159542250685,
+          "delta_Z_omega": 0.7409546056334246,
+          "delta_Z_k": -0.24698486854447488,
+          "delta_c_over_c": -0.49396973708894976
+        },
+        "W": {
+          "delta_Gamma_pp": -0.49396973708894976,
+          "delta_Gamma_qq_over_k2": -1.111431908450137,
+          "delta_Z_omega": 0.49396973708894976,
+          "delta_Z_k": -0.49396973708894976,
+          "delta_c_over_c": -0.49396973708894976
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.2521355649610066,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 4,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 0.7409546056334193,
+      "gradient_exchange_before_angle": 1.6671478626751934,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.7409546056334193,
+        "gradient": 1.6671478626751934,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 0.0,
+        "gradient": 0.0,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.7409546056334193,
+          "delta_Gamma_qq_over_k2": -0.5557159542250645,
+          "delta_Z_omega": 0.7409546056334193,
+          "delta_Z_k": -0.2469848685444731,
+          "delta_c_over_c": -0.4939697370889462
+        },
+        "W": {
+          "delta_Gamma_pp": -0.4939697370889462,
+          "delta_Gamma_qq_over_k2": -1.111431908450129,
+          "delta_Z_omega": 0.4939697370889462,
+          "delta_Z_k": -0.4939697370889462,
+          "delta_c_over_c": -0.4939697370889462
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.25213556496100564,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 16,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 246.3756743189439,
+      "gradient_exchange_before_angle": 554.3452672176238,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 246.37567431894297,
+        "gradient": 554.3452672176217,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 9.379164112033322e-13,
+        "gradient": 2.1600499167107046e-12,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -246.3756743189439,
+          "delta_Gamma_qq_over_k2": -184.78175573920794,
+          "delta_Z_omega": 246.3756743189439,
+          "delta_Z_k": -82.12522477298131,
+          "delta_c_over_c": -164.25044954596262
+        },
+        "W": {
+          "delta_Gamma_pp": -164.2504495459626,
+          "delta_Gamma_qq_over_k2": -369.5635114784159,
+          "delta_Z_omega": 164.2504495459626,
+          "delta_Z_k": -164.25044954596262,
+          "delta_c_over_c": -164.25044954596262
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -17.19897440531412,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 1.0,
+      "Q": 16,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 246.37567431894223,
+      "gradient_exchange_before_angle": 554.3452672176202,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 246.3756743189423,
+        "gradient": 554.3452672176202,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": -5.684341886080802e-14,
+        "gradient": 0.0,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -246.37567431894223,
+          "delta_Gamma_qq_over_k2": -184.78175573920672,
+          "delta_Z_omega": 246.37567431894223,
+          "delta_Z_k": -82.12522477298076,
+          "delta_c_over_c": -164.2504495459615
+        },
+        "W": {
+          "delta_Gamma_pp": -164.2504495459615,
+          "delta_Gamma_qq_over_k2": -369.56351147841343,
+          "delta_Z_omega": 164.2504495459615,
+          "delta_Z_k": -164.25044954596152,
+          "delta_c_over_c": -164.2504495459615
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -17.19897440531406,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 0.0,
+      "Q": 1.0,
+      "radial_order": 64,
+      "nu_order": 128,
+      "pp_exchange": 0.001688686394038963,
+      "gradient_exchange_before_angle": 0.0037995443865876666,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.0016886863940389627,
+        "gradient": 0.0037995443865876666,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": 2.168404344971009e-19,
+        "gradient": 0.0,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.001688686394038963,
+          "delta_Gamma_qq_over_k2": -0.0012665147955292222,
+          "delta_Z_omega": 0.001688686394038963,
+          "delta_Z_k": -0.0005628954646796543,
+          "delta_c_over_c": -0.0011257909293593087
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0011257909293593085,
+          "delta_Gamma_qq_over_k2": -0.0025330295910584444,
+          "delta_Z_omega": 0.0011257909293593085,
+          "delta_Z_k": -0.0011257909293593087,
+          "delta_c_over_c": -0.0011257909293593085
+        },
+        "difference_W_minus_psi": 2.168404344971009e-19
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.003166286988823056,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    },
+    {
+      "case": "C",
+      "speed_ratio": 1.5,
+      "a": 0,
+      "b": 0,
+      "kappa_reference_units": 0.0,
+      "Q": 1.0,
+      "radial_order": 128,
+      "nu_order": 256,
+      "pp_exchange": 0.0016886863940389523,
+      "gradient_exchange_before_angle": 0.0037995443865876427,
+      "pp_tadpole": 0.0,
+      "direct_2D": {
+        "pp": 0.0016886863940389525,
+        "gradient": 0.003799544386587643,
+        "tadpole": 0.0
+      },
+      "residue_minus_direct": {
+        "pp": -2.168404344971009e-19,
+        "gradient": -4.336808689942018e-19,
+        "tadpole": 0.0
+      },
+      "coefficients_per_eps_loop": {
+        "psi": {
+          "delta_Gamma_pp": -0.0016886863940389523,
+          "delta_Gamma_qq_over_k2": -0.0012665147955292142,
+          "delta_Z_omega": 0.0016886863940389523,
+          "delta_Z_k": -0.0005628954646796508,
+          "delta_c_over_c": -0.0011257909293593015
+        },
+        "W": {
+          "delta_Gamma_pp": -0.0011257909293593015,
+          "delta_Gamma_qq_over_k2": -0.0025330295910584283,
+          "delta_Z_omega": 0.0011257909293593015,
+          "delta_Z_k": -0.0011257909293593015,
+          "delta_c_over_c": -0.0011257909293593015
+        },
+        "difference_W_minus_psi": 0.0
+      },
+      "phonon_delta_rho_over_rho_fixed_mu_per_eps_loop": -0.0031662869888230355,
+      "additional_common_speed_shift_if_fixed_mu": -0.0
+    }
+  ],
+  "background_and_units": {
+    "phonon_zero_point_density_derivative": "q**2/(4*sqrt(kappa*q**4 + q**2))",
+    "ensemble": "Reported two-point shifts are the 1PI coefficients at specified physical rho0. At fixed classical mu_chem=h0, the phonon one-point term additionally shifts rho0; the raw shift is emitted, not subtracted. Its common n_c delta_rho contribution is displayed separately for the requested equal matter/optical exponents.",
+    "kappa_zero_comparison": "The kappa=0 rows keep the positive-kappa reference Lambda_Q and eps_loop as units before turning off dispersion; no healing length is assigned to kappa=0 itself.",
+    "UV": "No counterterm or mass/frequency subtraction. Hard spatial cutoff with unbounded Euclidean frequency; scaling and perturbative validity must be assessed from the emitted coefficients."
+  },
+  "finite_difference_vertex_controls": [
+    {
+      "a": 0,
+      "step": 0.001,
+      "parent_Hpp_first": 0.0,
+      "symbolic_first": "0",
+      "parent_Hpp_second": 0.0,
+      "symbolic_second": "0"
+    },
+    {
+      "a": 0,
+      "step": 0.0005,
+      "parent_Hpp_first": 0.0,
+      "symbolic_first": "0",
+      "parent_Hpp_second": 0.0,
+      "symbolic_second": "0"
+    },
+    {
+      "a": 1,
+      "step": 0.001,
+      "parent_Hpp_first": -1.0000010000009718,
+      "symbolic_first": "-1",
+      "parent_Hpp_second": 2.0000020002353125,
+      "symbolic_second": "2"
+    },
+    {
+      "a": 1,
+      "step": 0.0005,
+      "parent_Hpp_first": -1.0000002499999106,
+      "symbolic_first": "-1",
+      "parent_Hpp_second": 2.000000499435828,
+      "symbolic_second": "2"
+    }
+  ]
+}

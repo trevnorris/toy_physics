@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-01",
+  "scope": "Author source checks including the final three-item normalization correction; inherited checks remain in LITERATURE.md. Metadata/abstract access is distinguished from full-text verification.",
+  "records": [
+    {
+      "id": "EinsteinFokker1914",
+      "urls": [
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/andp.19143491009"
+      ],
+      "locator": "Publisher metadata, Annalen der Physik 349, 321\u2013328 (1914)",
+      "checked": "Authors, title, year, pages and DOI; geometrical scalar-gravity attribution.",
+      "access": "Publisher metadata accessible; no abstract presented and full historical scan not inspected. S1 action is declared locally."
+    },
+    {
+      "id": "Giulini2008",
+      "urls": [
+        "https://arxiv.org/abs/gr-qc/0611100"
+      ],
+      "locator": "Author abstract and publication metadata, 39, 154\u2013180 (2008)",
+      "checked": "Formal consistency versus experimental failure of scalar gravity; no numeric input imported.",
+      "access": "Author abstract and metadata checked; not a full rederivation of the article."
+    },
+    {
+      "id": "Will2018",
+      "urls": [
+        "https://arxiv.org/pdf/1801.08999",
+        "https://arxiv.org/abs/1801.08999"
+      ],
+      "locator": "Eqs.(8)\u2013(11), PDF pp.5\u20136; CQG 35, 085001",
+      "checked": "Weak-body semi-conservative pair coefficients, nonlinear 2 beta\u22121 term and preferred-frame action convention.",
+      "access": "Full relevant equations inspected. S2 coefficient map is computed locally, not quoted as a metric photon identification."
+    },
+    {
+      "id": "Nordtvedt1987",
+      "urls": [
+        "https://adsabs.harvard.edu/pdf/1987ApJ...320..871N#page=1",
+        "https://adsabs.harvard.edu/pdf/1987ApJ...320..871N#page=4"
+      ],
+      "locator": "Primary scan indexed text, abstract and Eq.(A2), pp.871\u2013874",
+      "checked": "Printed bound 1.2e-7 in Nordtvedt normalization; standard PPN bound is 2.4e-7 after the factor-of-two conversion documented by FreireWex2024. Initial alignment, solar rotation and preferred-frame assumptions apply.",
+      "access": "Direct scan retrieval timed out. Search-indexed text of the primary scan supplies title, abstract and Eq.(A2); no claim of visual inspection of the scan."
+    },
+    {
+      "id": "Oost2018",
+      "urls": [
+        "https://arxiv.org/abs/1802.04303",
+        "https://arxiv.org/pdf/1802.04303"
+      ],
+      "locator": "Abstract, Eqs.(1.2), (4.1) and following discussion; PRD 97, 124023",
+      "checked": "Weak-field versus strong-field constraints and failure of the old exact-zero-PPN approximation at the GW speed precision.",
+      "access": "Relevant full-text discussion checked. The exact path limit in Paper 3 is its own paired computation, not a generic no-go claim for finite-PPN aether models."
+    },
+    {
+      "id": "WeinbergWitten1980",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/0370269380902129",
+        "https://hep.physics.uoc.gr/Erasmus-IP-2013/files/lectures/chiral-symmetry/Weinberg-Witten.pdf"
+      ],
+      "locator": "Original article mirror, p.59 theorem statement; PLB 96, 59\u201362",
+      "checked": "Lorentz-covariant conserved stress-tensor premise of the massless higher-spin energy theorem.",
+      "access": "Publisher direct access denied; original article inspected at university mirror. A preferred frame or emergent gauge structure must specify the relaxed premise; no brane construction proven."
+    },
+    {
+      "id": "Collins2004",
+      "urls": [
+        "https://arxiv.org/abs/gr-qc/0403053"
+      ],
+      "locator": "Author abstract and PRL 93, 191301 metadata",
+      "checked": "Microscopic preferred-frame physics can induce unsuppressed low-energy Lorentz violation; protecting mechanism is an obligation.",
+      "access": "Abstract and metadata checked; no loop calculation for this medium claimed."
+    },
+    {
+      "id": "Carlip2014",
+      "urls": [
+        "https://arxiv.org/abs/1207.2504",
+        "https://escholarship.org/content/qt5kj524xm/qt5kj524xm.pdf",
+        "https://www.sciencedirect.com/science/article/pii/S1355219812000664"
+      ],
+      "locator": "Author abstract, institutional manuscript and publisher metadata, volume 46, 200\u2013208",
+      "checked": "Challenges to emergent gravity; DOI 10.1016/j.shpsb.2012.11.002 and 2014 publication distinguished from 2012 preprint.",
+      "access": "Abstract and bibliographic records checked; contextual theoretical review, no numerical limit imported."
+    },
+    {
+      "id": "Barcelo2011",
+      "urls": [
+        "https://arxiv.org/abs/gr-qc/0505065v3",
+        "https://link.springer.com/content/pdf/10.12942/lrr-2011-3.pdf"
+      ],
+      "locator": "2011 v3 abstract and Living Reviews 14, 3 metadata",
+      "checked": "Analogue-gravity context; an effective metric is not itself a derivation of gravitational dynamics.",
+      "access": "Version pinned to 2011; not the later 2024 arXiv revision. No experimental input imported."
+    },
+    {
+      "id": "Volovik2003",
+      "urls": [
+        "https://research.aalto.fi/en/publications/the-universe-in-a-helium-droplet-the-international-series-of-mono/",
+        "https://academic.oup.com/book/11557",
+        "https://academic.oup.com/book/11557/chapter-abstract/160364879"
+      ],
+      "locator": "Author institution first-edition metadata and publisher abstract/contents, Part VII",
+      "checked": "2003 first edition, ISBN 0-19-850782-8; quantum-vacuum and vacuum-energy analogy.",
+      "access": "Publisher online record includes later paperback. No later-edition DOI assigned to the 2003 edition; full book not inspected. No background cancellation mechanism for the brane is claimed."
+    },
+    {
+      "id": "Adelberger2003",
+      "urls": [
+        "https://arxiv.org/abs/hep-ph/0307284",
+        "https://arxiv.org/pdf/hep-ph/0307284"
+      ],
+      "locator": "Abstract, experimental-test survey and source geometry; Annual Review 53, 77\u2013121",
+      "checked": "Range-dependent inverse-square tests supply context for unplotted ranges.",
+      "access": "Authors' review, not a new experimental data set. No boundary digitized or statistical exclusion imported in this revision."
+    },
+    {
+      "id": "Wagner2012",
+      "urls": [
+        "https://arxiv.org/abs/1207.2442",
+        "https://arxiv.org/pdf/1207.2442"
+      ],
+      "locator": "Abstract and torsion-balance survey; CQG 29, 184002",
+      "checked": "Composition-dependent torsion-balance tests provide additional range-dependent constraints.",
+      "access": "Authors' experimental review inspected; no curve added or charges identified with the brane."
+    },
+    {
+      "id": "Vessot1980",
+      "urls": [
+        "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.45.2081"
+      ],
+      "locator": "Publisher abstract, PRL 45, 2081\u20132084",
+      "checked": "Hydrogen-maser redshift agrees at 70e-6 level; contradicts the zero-slope atomic-clock law.",
+      "access": "Publisher abstract and metadata accessible, full text not used. Manuscript imports no numerical fit from inaccessible text."
+    },
+    {
+      "id": "Delva2018",
+      "urls": [
+        "https://arxiv.org/abs/1812.03711"
+      ],
+      "locator": "Abstract, PRL 121, 231101",
+      "checked": "Fractional redshift anomaly (+0.19 +/- 2.48)e-5 at one sigma.",
+      "access": "Primary author abstract and bibliographic metadata checked; not combined with other clock likelihoods."
+    },
+    {
+      "id": "Filzinger2023",
+      "urls": [
+        "https://arxiv.org/abs/2301.03433",
+        "https://arxiv.org/pdf/2301.03433"
+      ],
+      "locator": "Eq.(10), PDF p.5; PRL 130, 253001",
+      "checked": "c^2 d ln alpha/dPhi = -2.4(3.0)e-9; distinct from temporal drift in Eq.(9).",
+      "access": "Exact equation and publication metadata checked. Same potential-slope normalization as the earlier Lange comparison."
+    },
+    {
+      "id": "FlanaganHughes2005",
+      "urls": [
+        "https://arxiv.org/pdf/gr-qc/0501041",
+        "https://doi.org/10.1088/1367-2630/7/1/204"
+      ],
+      "locator": "Section 2.2, PDF p.12, Eq.(2.70); NJP 7, 204",
+      "checked": "Nonlocal gauge-invariant decomposition and locally observable Riemann combinations.",
+      "access": "Relevant full-text passage and corrected publication metadata inspected. Early projected strain alone does not diagnose a local causality violation."
+    },
+    {
+      "id": "Planck2020",
+      "urls": [
+        "https://arxiv.org/abs/1807.06209"
+      ],
+      "locator": "Abstract H0 and A&A 641, A6 metadata",
+      "checked": "H0=67.4 +/- 0.5 km/s/Mpc in base LambdaCDM motivates a rounded critical-density context of 8.5e-27 kg/m^3.",
+      "access": "Abstract and metadata checked. The rounded density is contextual, not a direct quoted measurement or a new cosmological fit."
+    },
+    {
+      "id": "Abbott2017",
+      "urls": [
+        "https://arxiv.org/pdf/1710.05834"
+      ],
+      "locator": "Section 4.3, Eq.(4), PDF p.7",
+      "checked": "-2.6e-7 <= gamma_GW-gamma_EM <= 1.2e-6, under the stated emission interval and conservative Milky-Way potential model.",
+      "access": "Exact endpoints and adjoining assumptions inspected. This differential-delay constraint is separate from uniform speed-offset modeling, not assumption-free."
+    },
+    {
+      "id": "FreireWex2024",
+      "urls": [
+        "https://arxiv.org/abs/2407.16540",
+        "https://arxiv.org/html/2407.16540v1#S5.SS4.SSS2"
+      ],
+      "locator": "Sec.5.4.2, Eq.(62) and footnote 32; Living Reviews in Relativity 27, 5 (2024), DOI 10.1007/s41114-024-00051-y",
+      "checked": "Authors Paulo C. C. Freire and Norbert Wex, title Gravity experiments with radio pulsars, journal/year/DOI; Nordtvedt alpha2 is half standard PPN alpha2. Conversion of printed 1.2e-7 gives standard 2.4e-7.",
+      "access": "Author abstract/metadata and full relevant HTML subsection directly inspected; factor-of-two is explicit in footnote 32. No new pulsar fit or strong-field translation."
+    },
+    {
+      "id": "Manchester2015",
+      "urls": [
+        "https://arxiv.org/abs/1502.05474",
+        "https://arxiv.org/pdf/1502.05474"
+      ],
+      "locator": "PDF printed p.19 (zero-based page 18); IJMPD 24, 1530018 (2015), DOI 10.1142/S0218271815300189",
+      "checked": "Author R. N. Manchester, title Pulsars and Gravity; passage quotes solar-system |alpha2|<2.4e-7 and its initial-alignment assumption. Corroborates the convention-corrected bound.",
+      "access": "Author abstract/metadata and relevant full PDF passage directly inspected. Supporting normalization check in this literature record; manuscript cites FreireWex2024 and Nordtvedt1987."
+    }
+  ]
+}

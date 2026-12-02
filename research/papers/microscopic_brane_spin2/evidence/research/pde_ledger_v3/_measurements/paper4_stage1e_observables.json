@@ -1,0 +1,67 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "DGP_source_to_observable": {
+    "computed_bulk_trace_weight": "-1/3",
+    "Phi_from_source_contraction": "-F*M*c**2/(12*pi*A4*r)",
+    "Psi_from_source_contraction": "-F*M*c**2/(24*pi*A4*r)",
+    "Phi_in_Newton_units": "-4*F*G4*M/(3*c**2*r)",
+    "Psi_over_Phi": "1/2",
+    "F_positive_Laplace_integrand": "2*exp(-u*x)/(pi*(u**2 + 1))",
+    "small_x_F": "1",
+    "large_x_xF": "2/pi",
+    "far_Phi": "-4*G5*M/(3*pi*c**2*r**2)",
+    "independent_transform_rows": [
+      {
+        "x": 0.01,
+        "positive_Laplace_transform": 0.9679416696883865,
+        "sine_transform": 0.9679416696883646,
+        "difference": 2.1871393585115584e-14,
+        "absolute_error_estimate": 2.5752711015407334e-12
+      },
+      {
+        "x": 0.1,
+        "positive_Laplace_transform": 0.8218791362616111,
+        "sine_transform": 0.8218791362615901,
+        "difference": 2.098321516541546e-14,
+        "absolute_error_estimate": 1.1832955782915676e-13
+      },
+      {
+        "x": 1,
+        "positive_Laplace_transform": 0.3956271183189225,
+        "sine_transform": 0.3956271183189144,
+        "difference": 8.104628079763643e-15,
+        "absolute_error_estimate": 4.75915153903863e-13
+      },
+      {
+        "x": 10,
+        "positive_Laplace_transform": 0.06251035435671175,
+        "sine_transform": 0.06251035435671763,
+        "difference": -5.88418203051333e-15,
+        "absolute_error_estimate": 7.666761588542543e-15
+      },
+      {
+        "x": 100,
+        "positive_Laplace_transform": 0.006364926007460317,
+        "sine_transform": 0.006364926007456313,
+        "difference": 4.003741782554471e-15,
+        "absolute_error_estimate": 2.6142473185587637e-12
+      }
+    ]
+  },
+  "RS_KK_asymptotics_from_kernel": {
+    "small_z_K0_over_K1": "z*(-log(z) - EulerGamma + log(2))",
+    "coefficient_z_logz": "-1",
+    "Mellin_sine_transform": "r**(-s_index - 1)*sin(pi*(s_index/2 + 1/2))*gamma(s_index + 1)",
+    "leading_sine_transform": "pi/(2*k_w*r**2)",
+    "zero_00_kernel": "-k_w/(8*pi*A5*r)",
+    "zero_xx_kernel": "-k_w/(8*pi*A5*r)",
+    "leading_relative_Phi": "2/(3*k_w**2*r**2)",
+    "leading_relative_Psi": "1/(3*k_w**2*r**2)",
+    "spatial_lapse_ratio_at_this_order": "(3*k_w**2*r**2 + 1)/(3*k_w**2*r**2 + 2)",
+    "qualification": "Mellin continuation supplies the large-r noncontact term; local/contact terms are not used to alter the raw finite-r Bessel transform."
+  },
+  "scope": {
+    "source": "Pressureless resting point mass T00=M c^2 delta^3(x), Tii=0",
+    "definitions": "g00=1+2Phi, gij=-(1-2Psi)deltaij; p is Euclidean four-momentum modulus; no nonlinear screened branch inserted."
+  }
+}

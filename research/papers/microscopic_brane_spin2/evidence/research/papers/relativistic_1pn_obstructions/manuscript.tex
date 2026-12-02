@@ -1,0 +1,251 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,mathtools,graphicx,booktabs,longtable,array,adjustbox}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{xcolor}
+\usepackage{caption,float}
+\captionsetup{font=small,labelfont=bf}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{3pt}
+\newcommand{\Eq}[1]{\input{equations/#1.tex}}
+\newcommand{\fig}[4][tbp]{\begin{figure}[#1]\centering\includegraphics[width=\linewidth]{figures/#2.pdf}\caption{#3}\label{fig:#4}\end{figure}}
+\input{numbers.tex}
+\title{Post-Newtonian Obstructions and Relativistic Requirements\\for Effective Gravity on a Two-Sided Brane}
+\author{}
+\date{Author draft for independent review}
+\begin{document}
+\maketitle
+\begin{abstract}
+The tested scalar and elastic dynamics of this medium supply no viable relativistic gravity; general relativity appears only when its constraints and self-coupling are imposed by construction. Universal conformal scalar coupling repairs stationary closed-stress equivalence but gives retrograde perihelion advance and no scalar light bending. Minimal reciprocal substrate-frame intake fails unequal-mass and preferred-frame tests. An unconstrained tensor elastic field has no static dust force and excessive additional radiation. Clock matching requires separate matter laws, and quadratic optical matching requires a nonlinear thickness law. A sufficiently soft slab can reduce its reciprocal force without changing the matched static profile, leaving its stiffness to independent determination. Separate laboratory, solar and binary comparisons exclude Paper 1's scalar drain as the dominant source of macroscopic observed gravity in every tested completion. Its conditional Newtonian free-fall mathematics survives for a subdominant force, alongside field-derived reactive inertia and gliding kinematics. A parameter-versus-observable ledger distinguishes stipulated laws, conditional deductions, exclusions and obligations for a common parent action. Paired symbolic implementations and an isolated rebuild verify the reported construction. All dynamics use substrate time; operational clock rates are outputs. No complete second-post-Newtonian theory or microscopic tensor-gravity candidate is tested.
+\end{abstract}
+
+\section{Question, evidence and scope}
+Paper 1 develops a conditional Newtonian continuum of gliding conversion mouths, with field-derived inertia, prescribed rim and support laws, and a specified receiving-stream response \cite{Paper1}. Paper 2 identifies structural conditions for charge transport, electromagnetism and bulk-loaded guided light \cite{Paper2}. Its gravitational handoff has three parts: universal coupling to complete stress energy, including binding (G1); a common metric and a gapless tensor channel with physically locked optical and tensor speeds (G2); and removal or screening of unwanted scalar drainage (G3). This paper turns those requirements into explicit exclusions and reference tests. It does not infer a microscopic gravitational theory from a successful electromagnetic field map.
+
+G1 is tested by the scalar and closed-stress analysis in Section~\ref{sec:scalar}; G2 by clocks and optics in Section~\ref{sec:optics}, tensor constraints in Section~\ref{sec:tensor}, and common-cone tests in Section~\ref{sec:cone}; G3 by the residual-scalar bounds in Section~\ref{sec:gate}. Appendix~\ref{sec:review} and the accompanying reproducibility record specify the computational baseline and verification scope.
+
+We distinguish three levels of statement throughout: a constitutive or action premise; a consequence within that premise; and an identification with physical gravity or matter that requires additional evidence. Figure~\ref{fig:ledger} uses the solid versus dashed distinction of Paper 2. The complete ledger appears in Table~\ref{tab:ledger}. A negative result excludes its specified preparation and coupling, not every material that might be called a brane.
+
+\begin{figure}[H]\centering\includegraphics[width=.96\linewidth]{figures/trilogy_ledger.pdf}\caption{Model dependencies across Papers 1--3 and the subsequent parent-action requirements. Solid arrows denote consequences of the stated laws. Dashed arrows denote remaining identifications and compatibility requirements. In particular, neither the Maxwell map nor imposed tensor constraints supply the missing local microscopic action. The future action must retain the already tested negative controls, not merely reproduce selected positive examples.}\label{fig:ledger}\end{figure}
+
+\subsection{Time, symbols and normalization}
+All dots denote differentiation with respect to substrate time \(t\). Operational clock time \(\tau\) is obtained from a clock's frequency under an explicit matter law; it never rescales a substrate equation. The sound/carrier speed \(c_s\), optical speed \(c_\gamma\), elastic/rim speed \(c_w\), tensor speed \(c_{\rm gw}\) and reference relativistic speed \(c\) have the same dimensions but are distinct physical responses. Equal values in a control are imposed equalities.
+\Eq{conventions}
+We use \(\gamma_{\rm PPN}\) for spatial curvature, \(\gamma_L\) for the Lorentz factor and \(\gamma_b\) for bulk angular damping. The thickness perturbation \(\eta=H-H_0\) has length dimension and is never a mass ratio or differential-acceleration parameter. We call the latter \(\mathcal E_{\rm WEP}\). Spin-two mass parameters \(m_{h,1}^2,m_{h,2}^2\) have inverse-length-squared dimensions and are not binary masses. Table~\ref{tab:notation} also distinguishes \(\phi_{\rm flow}\,[L^2/T]\), \(\phi,\Phi\,[L^2/T^2]\), \(\phi_E\,[1]\), normalized thickness \(h_{\rm slab}\) and metric perturbation \(h_{\mu\nu}\). A pressure-to-flow-potential conversion requires its own time scale; Bernoulli pressure alone does not supply it.
+
+\section{Corridor I: scalar intake and elastic inertia}\label{sec:scalar}
+\subsection{S1: universal trace coupling repairs closure, not relativistic gravity}
+S1 is the Nordstr\"om-II reference with matter coupled universally to the conformal metric. Its historical antecedents are Nordstr\"om and the Einstein--Fokker geometrical formulation \cite{Nordstrom1913,EinsteinFokker1914}; its point-particle limit and free scalar action are
+\Eq{scalarparent}
+with \(c_s=c\). This is a declared parent action, with the familiar distinction between formal consistency and experimental failure of scalar gravity \cite{Giulini2008}. The paired suite expands the particle action, differentiates it to obtain the scalar source, feeds that source into field elimination and obtains the free quartic term from the same expansion:
+\Eq{sourceweight}
+There is no quadratic particle coupling to \(\phi\) in this parent, and the free scalar field is quadratic. Consequently no arbitrary nonlinear pair term can be added while retaining this action. Point self energies are absorbed into the specified isolated masses.
+
+Stationary closed stress is essential. Conservation and the vanishing surface traction give the von Laue identity
+\Eq{laue}
+The integrated universal trace then includes the energy of electromagnetic binding and its supports, even though the local Maxwell trace vanishes. For a bound Coulomb example the virial relation makes the kinetic contribution to the trace equal the total binding shift. Omitting the confining stresses creates the missing-binding model discussed below; it does not test the closed S1 system. An open drain subsystem must include reservoir momentum and boundary tractions before applying this argument. Under a boost the equal-substrate-time integrated trace scales as \(1/\gamma_L\), whereas total energy scales as \(\gamma_L\). A tensor source contains momentum and stress as well as energy; replacing all of them by an energy-weighted scalar source is a different theory.
+
+The field equation is solved in Fourier space and substituted into the action. The mixed-source derivative fixes the exchange normalization. Its leading and first-retardation coefficients multiply the declared Poisson Green function and the mixed time derivative of the biharmonic Green function, respectively. Thus the expanded inverse kernel is consumed by conservative field elimination, which gives the pair action in Eq.~\eqref{eq:scalarpair} at \(\kappa_{\rm sub}=-1,c_s=c\). The general relative action and its apsidal response are
+\Eq{relative}
+\Eq{delaunay}
+The Delaunay calculation averages the perturbing Hamiltonian over a Kepler ellipse and differentiates with respect to its angular action. The \(D\) term is retained: setting it to zero is a property of the stated scalar parent, not a general rule of post-Newtonian mechanics. Direct substitution gives
+\Eq{s1coeff}
+The computed S1 ratio changes from \(\val{orbit-S1}\) to \(\val{S1-ratio_weak}\) as the orbit is weakened. Its conformally flat metric has \(\gamma_{\rm PPN}=-1\) and \(\beta_{\rm PPN}=1/2\); conformal null propagation gives zero scalar light deflection. Thus repairing stationary closed-stress WEP does not repair either the orbital or optical relativistic test. These are exclusions of S1 as a standalone gravitational completion.
+
+\subsection{S2: reciprocal substrate-frame scooping}
+S2 stipulates the velocity-dependent source \(m[1+\kappa_{\rm sub}v^2/(2c^2)]\), a reciprocal response and the same quadratic carrier kernel. The near-zone kernel is expanded before field elimination; the inverse biharmonic Green function supplies the transverse velocity contraction. Including both source cross terms and the on-shell half factor gives
+\Eq{scalarpair}
+The S1 coincidence holds through the retained post-Newtonian order, not at arbitrary velocity. The free relativistic kinetic term uses \(c\), while the carrier uses \(c_s\); that separation is an additional stipulation. The unequal-mass response is
+\Eq{s2ratio}
+Matching this pair action and its vanishing nonlinear coefficient \(D\) to Will's weak-body semi-conservative PPN Lagrangian, with \(\xi=\zeta_i=\alpha_3=0\), gives \cite{Will2018}
+\Eq{s2ppn}
+Both engines solve the velocity-coefficient matching and reproduce Eq.~\eqref{eq:s2ratio} from the final expression. S2 is semi-conservative in this Lagrangian sense, but its specified matter and photon laws are non-metric: \(\gamma_{\rm eff}\) is the massive-body orbital coefficient, not a photon metric parameter. This matching does not provide the missing internal-structure or clock theory.
+
+At \(c_s=c\), choosing \(\kappa_{\rm sub}=5/2\) fits a test mass but gives \(\val{S2-unequal}\) at \(\nu=4/25\). At that fit, eliminating the mass-ratio term requires \(2\alpha_1=\alpha_2\), or \(\chi=-13\), impossible for positive \(c_s^2\). It also gives \(\alpha_1=\val{S2-alpha1-fit}\), vastly exceeding the order-of-magnitude lunar-laser-ranging benchmark \(|\alpha_1|\lesssim\val{alpha1-benchmark}\) \cite{Will2014}. Unequal carrier and kinetic speeds give \(\alpha_2=\chi-1\). Nordtvedt's weak-field solar spin-alignment argument gives \(|\alpha_2|\lesssim\val{alpha2-solar}\), in the standard PPN convention, twice his printed bound because his parameter is half the standard one \cite{Nordtvedt1987,FreireWex2024}. The argument is conditional on long-term initial alignment and the preferred-frame assumptions; it needs no neutron-star translation. These limits constrain the weak-body action when applied to the corresponding solar-system preparations.
+
+Substituting \(\mathbf v_1=\mathbf w+(m_2/M)\mathbf v\) and \(\mathbf v_2=\mathbf w-(m_1/M)\mathbf v\), then subtracting the S1 and rest-frame pieces, gives
+\Eq{boost}
+The mapped PPN action reproduces this expression identically. Its preferred-frame coefficients vanish exactly only at \(\kappa_{\rm sub}=-1,\chi=1\), the already excluded S1 point; finite experimental limits allow a small neighborhood, not a repaired test-mass fit. The unequal-mass and boost failures are thus two manifestations of the same Lorentz-violating action coefficients. The coordinate control at \(w/c=\val{obs-w_over_c}\), with shifts of order \(w^2/c^2\), remains supporting evidence only: boosting identical coordinate initial data is not a complete transformation of an observation.
+
+\fig{orbits}{Computed orbit ratios and weaker-field controls at $\nu=4/25$ and $\chi=1$. The S2 labels specify $\kappa_{\rm sub}$. S1, EH and the linear control retain the same colors in both panels. The EH curve is a declared GR reference. The linear \(\beta_{\rm PPN}=0\) action is a separate diagnostic and is not uniquely implied by quadratic Fierz--Pauli theory. Absolute offsets from the leading ratios decrease with inverse semimajor axis; these are truncation effects, not predictions at the next post-Newtonian order.}{orbits}
+
+\subsection{S3 and the limits of a ringing interpretation}
+The finite-throat toy contains two elastic ends, a fixed total impulse and a specified crossing speed. The impulsive push lasts \(\val{ring-duration-impulsive}\) crossing times and leaves energy \(\val{ring-impulsive}\); the adiabatic push lasts \(\val{ring-duration-adiabatic}\) crossing times and leaves \(\val{ring-adiabatic}\), in the same solver units. Comparable final center-of-mass motion therefore need not entail comparable ringing. This excludes identifying the required inertial response with a universal large residual ringing energy in this preparation.
+
+The experiment measures Newtonian stored energy. Interpreting its increment as \(\Delta M=\Delta E/c^2\) requires a closed relativistic stress completion; no separate relativistic mass measurement was made. Paper 1's field-derived reactive inertia is not invalidated by this elastic test. The obstruction concerns the proposed relativistic interpretation and the amount of ringing actually generated by slow forcing.
+
+\section{Optics, clocks and the cost of thickness matching}\label{sec:optics}
+\subsection{Identical rays do not determine matter clocks}
+A ray Hamiltonian \(\mathcal H_{\rm ray}=c|\mathbf p|/n_{\rm opt}\) fixes the ray speed and trajectories but not the rates of atomic, cavity or throat clocks. We explicitly adopt fixed \(q_e,\hbar\), a semiclassical atomic clock law, and prescribed cavity and throat lengths. These are external matter assumptions, not an atomic theory of mouths:
+\Eq{clocks}
+Writing each constitutive response as a power of \(h_{\rm slab}\), local isotropic-GR matching requires choosing five independent exponents to match,
+\Eq{clockexponents}
+where \(n_L,n_R\) govern cavity and throat radii, and \(n_m\) governs the substrate-time kinetic mass. The throat clock here uses the declared co-scaled elastic/optical speed; equality of these speeds remains a matter assumption. The solution fixes impedance, fine-structure constant, Bohr length, clock frequencies and the rest-energy scaling at leading order. In the first-order isotropic metric representative,
+\Eq{coordmass}
+The coordinate kinetic mass is not a locally measured invariant rest mass. The operational rate on the right of Eq.~\eqref{eq:coordmass} is an output; the evolution equations on the left of the construction remain in \(t\).
+
+With unmatched inertia loading, fixed permittivity, mass and rulers, the same leading ray bending coexists with clock slopes \((0,2,2)\) and fine-structure slope \(d\ln\alpha_{\rm em}/d(\Phi/c^2)=-2\). The co-scaled solution sets that latter slope to zero. The unmatched atomic slope predicts no gravitational redshift, directly conflicting with Gravity Probe A \cite{Vessot1980} and the eccentric Galileo clock test, whose fractional deviation from GR is \(\val{Delva-mean}\pm\val{Delva-sigma}\) at one standard deviation \cite{Delva2018}. Lange et al. measure a potential slope \(\val{clock-literature-mean}\pm\val{clock-literature-sigma}\) \cite{Lange2021}; Filzinger et al. subsequently find \(\val{Filzinger-mean}\pm\val{Filzinger-sigma}\) for the same dimensionless potential coupling \cite{Filzinger2023}. Across the separately supplied annual potential interval \(\val{annual_potential_interval}\), the unmatched law predicts absolute drift \(\val{unmatched_annual_alpha_drift}\). A slope must be compared with a slope, or both must be multiplied by the same interval. Matching rays alone cannot evade this distinction.
+
+\subsection{The slab functional must supply both source and response}
+We declare a local gradient energy, an ambient potential and a logarithmic matter coupling:
+\Eq{slabfunctional}
+Symbolic variation precedes linearization. With an ambient stationary point, the point-source linear response within its screening length is
+\Eq{slabEL}
+Matching the leading optical thinning amplitude fixes the coupling; reciprocity then fixes its force cost:
+\Eq{slabmatch}
+Here \(F_H/F_N\) uses the specified reference Newtonian force in the denominator. It is not automatically the fractional scalar share of a tensor-plus-scalar total. If that ratio is denoted \(r_H\), the share is \(r_H/(1+r_H)\). This distinction prevents a spurious reuse of the Cassini fraction below.
+
+The static force cost constrains stiffness; it does not establish an unavoidable large force. An overall softening gives
+\Eq{slabscale}
+where the ambient potential, including its curvature, scales with \(T_H\) and \(\lambda_H\). Thus the matched profile and screening length are preserved while the reciprocal force decreases. Negligible force requires \(\beta_{\rm tension}\ll\alpha_H^2/4=\val{slab-soft-scale}\). Taking a residual-force budget of Cassini size, \(\val{Cassini-bound}\), as a benchmark gives \(\beta_{\rm tension}\lesssim\val{slab-Cassini-beta}\). This is a stiffness constraint, not a direct Cassini fit to the optically active slab: the conformal residual model below has a different light coupling. No extra cancellation law is needed for this static softening unless another sector supplies a lower bound on \(T_H\). The series has not supplied that bound, nor does the scaling establish dynamical stability. Quadratic ambient curvature screens the response, a positive quartic minimum has zero linear curvature, and a flat potential does not select a unique thickness.
+
+\subsection{Quadratic optical matching is an added law}
+For the inherited bulk-loaded guide, the optical index and thinning series satisfy
+\Eq{optics}
+At the baseline guide slope \(\alpha_H=\val{alpha_H}\), the required \(\beta_2=\val{beta2}\). Linear thinning instead yields the quadratic index coefficient \(\val{linear-index}\), whereas the isotropic-coordinate GR coefficient is \(7/4\). Identifying substrate coordinates with isotropic coordinates through this order, the central-ray expansion yields
+\Eq{opticaldeflection}
+Here \(b\) is the asymptotic impact parameter. The coordinate identification is part of the optical comparison. One positive global completion is
+\Eq{nonlinear}
+with \(p_H=\val{p}\) and \(c_1^{(H)}=\val{c1}\). It remains positive at finite nonnegative \(u\), but is not derived from the chosen ambient potential. The cross term explicitly breaks two-source linear superposition. GR also breaks linear superposition at quadratic order in \(G\); this term has not been compared with its two-body counterpart and is not itself a further exclusion. This is a matched second-order optical ansatz, not a tested complete 2PN theory, and not an out-of-sample prediction. Figure~\ref{fig:clocks} separates the ray, clock and nonlinear-law choices.
+
+\fig{clocks_optics}{Clock and thickness consequences of declared constitutive laws. The unmatched and co-scaled constructions can share leading rays while disagreeing in clock slopes. The global law is chosen to match the optical Taylor series through quadratic order; its behavior at finite \(u\) is an illustration of that ansatz, not an additional test of GR.}{clocks}
+
+The drain/push identifications also yield a conditional empty-space density requirement. With \(D_{\rm mass}/M=\sqrt{4\pi\rho_3G}\) and \(v_{\rm flow}=D_{\rm mass}/(4\pi\rho_3L^2)\), the declared normalization gives
+\Eq{densityfloor}
+Operationally, \(q_{\rm tol}\) bounds the flow-speed correction relative to \(u^2\), rather than the leading Newtonian potential. At one astronomical unit the previously computed floors are \(\val{rho-AU-q1}\,\mathrm{kg\,m^{-3}}\) for \(q_{\rm tol}=1\) and \(\val{rho-AU-q001}\,\mathrm{kg\,m^{-3}}\) for \(q_{\rm tol}=\val{density-qtol-tight}\). These are conditional on the drain-to-mass conversion, not measurements of substrate density. They exceed the contextual cosmological critical-density scale \(\rho_{\rm crit}\simeq\val{rho-critical}\,\mathrm{kg\,m^{-3}}\) by factors of about \(\val{rho-ratio-q1}\) and \(\val{rho-ratio-q001}\) \cite{Planck2020}. If this background gravitated as ordinary matter, it would be incompatible with that scale. A completion therefore needs gravitational decoupling of the equilibrium substrate density while retaining universal coupling of localized excitations: an equilibrium-vacuum or cosmological-constant obligation, not a mechanism derived here \cite{Volovik2003}.
+
+There are two distinct architectures in this paper. The present section tests Corridor I, where the scalar slab thickness \(H\) supplies optical bending and encounters the clock, orbit and superposition requirements above. Corridor II with Gate 3 instead assigns both matter and light cones to the tensor metric \(h_{\mu\nu}\); the residual Paper 1 drain is a separate conformally coupled scalar and does not bend light. The scalar bounds in Section~\ref{sec:gate} apply to that second architecture.
+
+\section{Corridor II: imposed tensor reference versus medium obligations}\label{sec:tensor}
+\subsection{T1: positive energy and gaplessness are insufficient}
+The minimal material candidate is an unconstrained spatial symmetric trace-free field:
+\Eq{t1}
+The tested modulus ratio is \(K_{\rm div}/K_Q=\val{T1-modulus-ratio}\). For positive inertia and these moduli all five modes are gapless with positive kinetic energy. Static pressureless dust has \(T^{ij}_{\rm STF}=0\), so this coupling produces \emph{zero} Newtonian force on it. The missing force is a source-law obstruction, not a numerical precision issue. Giving the tensor the desired dust coupling would add a new law.
+
+A conserved time-dependent mass-quadrupole source excites both unwanted channels. At the fixed normalization the point-source vector/TT and scalar/TT powers are \(\val{T1-point_channel_ratios-vector}\) and \(\val{T1-point_channel_ratios-scalar}\), totaling \(\val{TT-point_extra_total}\) times TT in additional power. The total including TT is larger by one. Finite source width changes their ratios, not their existence: the Gaussian values are \(\val{wave-T1_vector_power_over_TT}\) and \(\val{wave-T1_scalar_power_over_TT}\). These order-unity channels are incompatible with a gravitational interpretation having an illustrative B1913 positive-excess allowance of only \(\val{B1913-budget-percent}\) percent. The comparison presumes the same source normalization and a gravitational interpretation; it is not a direct fit of this externally prescribed source to a neutron-star binary.
+
+A separately preserved divergence-free stress source excites no vector channel by construction. That absence tests source selection, not elimination of vector degrees of freedom. It has no time-varying ordinary mass quadrupole, so its stress-multipole radiation cannot substitute for the companion mass-quadrupole test.
+
+\subsection{T2\_lin: the full quadratic action and its ablations}
+The Fierz--Pauli reference instead imposes protected constraints. In signature \(+---\), suppressing the overall dimensional prefactor and using \(c_{\rm gw}=1\), the unreduced quadratic Fourier action is
+\Eq{fpaction}
+All ten components enter before the Hessian is formed. The new suite uses a generic spatial wavevector direction \((2,3,6)/7\), then rotates to helicity blocks. This avoids deriving a constraint by prematurely dropping a field. The ordinary and additional massive poles are
+\Eq{fppoles}
+At \(k^2=m_{h,1}^2=1\), detuning \(m_{h,2}^2\) to \(\val{FP-low}\) gives the heavy ghost pole \(\omega^2=\val{FP-heavy}\); detuning it to \(\val{FP-high}\) gives the tachyonic ghost pole \(\omega^2=\val{FP-tachyon}\). Both trace-source residues are negative. The ordinary pole is at two with multiplicity five. Exact mass tuning removes the extra scalar pole.
+
+The massless trace detuning \(a_4=1+\epsilon_{\rm det}\) and the separate vector detuning give
+\Eq{fpdetunings}
+The massless trace inverse uses the $h_{zz}=0$ transverse-diffeomorphism (TDiff) gauge slice after the ten-component Hessian and helicity rotation have been formed. The longitudinal direction is $z$ in that rotated basis; the trace source is invariant under the residual TDiff transformation. This gauge removal is distinct from discarding a physical scalar before variation. Positive trace detuning is ghostly; negative detuning adds a healthy scalar that still fails the two-mode requirement. The vector control has a negative kinetic direction. By contrast, the tuned massive theory's vDVZ limit is a ghost-free discontinuity: conserved-source inversion gives different trace weights, and recalibration to the same Newtonian force leaves only three quarters of GR light bending. These are distinct failures \cite{FierzPauli1939,Alvarez2006,vanDamVeltman1970,Zakharov1970,Hinterbichler2012}. No nonlinear screening calculation is inserted to repair the linear massive reference.
+
+\subsection{T2\_EH: GR reference verification by construction}
+Quadratic constraints alone do not determine a nonlinear gravitational action. T2\_EH explicitly declares Einstein--Hilbert/Deser self-coupling and the standard EIH action \cite{Deser1970,EIH1938}. In the relative notation,
+\Eq{metriccoeff}
+Setting \(\gamma_{\rm PPN}=\beta_{\rm PPN}=1\) gives the GR apsidal ratio. A separately declared naive \(\beta_{\rm PPN}=0\) control gives \(4/3\); it is not the unique nonlinear consequence of T2\_lin. The computed ratios \(\val{orbit-EH}\) and \(\val{orbit-linear}\) approach \(\val{EH-ratio_weak}\) and \(\val{linear-ratio_weak}\) in the weaker-field controls.
+
+T2\_lin plus T2\_EH is therefore \emph{GR reference verification by construction}: Fierz--Pauli constraints, universal metric matter coupling, nonlinear self-coupling and the spatial nonlocal TT projection are imposed. None has been derived from the brane's constitutive equations. The actual microscopic task is to obtain and protect these structures locally, including their constraint algebra under matter loading and nonlinear perturbations. A favorable reference plot is not evidence that the medium has met that task.
+
+\subsection{The quadrupole preparation and exact continuum comparator}
+The companion source is four-conserved by construction:
+\Eq{quadsource}
+Here \(g_\sigma\) is a normalized Gaussian and \(I_{ij}\) is a prescribed oscillating STF moment with a smooth turn-on. It is a signed density perturbation, not a positive-density material binary. The imposed TT evolution and far-zone reference normalization are
+\Eq{wave}
+The periodic odd grid has \(\val{wave-config-N}^3\) points, side \(\val{wave-config-L}\), width \(\val{wave-config-sigma}\), amplitude \(\val{wave-config-I0}\), frequency \(\val{wave-config-omega}\), step \(\val{wave-config-dt}\) and end time \(\val{wave-config-time_end}\). All are solver units. The turn-on lasts \(\val{wave-config-ramp_time}\). Implicit midpoint evolves the Fourier amplitudes. The common TT channel of T1 and T2 is shared, not an independent second evolution. The homogeneous mode is retained in total energy but excluded from radiative helicity ratios.
+
+The work slope gives \(\val{wave-TT_work_over_quad}\) of the reference power; the finite-radius detector gives \(\val{wave-TT_detector_over_quad}\). These are different estimators. The exact infinite-space steady Gaussian TT comparator uses
+\Eq{ttkernels}
+\Eq{ttpolar}
+The spatially nonlocal TT projector supplies the inverse-Laplacian terms; this decomposition should be distinguished from local gauge-invariant observations \cite{FlanaganHughes2005}. Without a fitted normalization, the continuum amplitude exponent is \(\val{TT-continuum_exponent}\), compared with computed \(\val{wave-radius_amplitude_exponent}\); its detector power ratio is \(\val{TT-continuum_angular_power_over_quad}\). The remaining discrepancies are a few tenths of a percent. This explains most of the deviation from a pure far-zone inverse-radius field; it is not a grid-convergence proof.
+
+The angular channel integrals and radial on-shell phase space yield
+\Eq{t1power}
+The Gaussian suppression differs because the channel speeds differ. The point-source and finite-width ratios must therefore not be interchanged. The midpoint wavenumber shift is \(\val{TT-fractional_k_shift}\); its Gaussian power-factor ratio \(\val{TT-form_factor_power_ratio}\) is one part of the numerical correction, not the entire correction.
+
+\fig[!t]{quadrupole}{The conserved-quadrupole preparation and continuum comparator. Detector amplitude, work power and detector power are distinct observables; panel (d) uses points rather than bars on a truncated baseline. The small differences between the continuum and numerical curves are shown without refitting. The early-time panel shows plus-polarization fractions and separates near-side Gaussian arrival from the genuinely early nonlocal TT component.}{quadrupole}
+
+At radii \(\val{TT-radius-0},\val{TT-radius-1},\val{TT-radius-2}\), the plus-polarization maxima before center arrival are \(\val{TT-center-0}\), \(\val{TT-center-1}\), \(\val{TT-center-2}\) percent of fitted amplitude. Most of this is ordinary causal arrival from the near side of the extended Gaussian. Before \(t=r-3\sigma\), the much flatter levels are \(\val{TT-early-0}\), \(\val{TT-early-1}\), \(\val{TT-early-2}\) percent; their approximately inverse-square fractional falloff (relative to the fitted plus amplitude) identifies the genuinely early nonlocal TT precursor. The absolute plus-polarization precursor falls approximately as $r^{\val{TT-absolute-precursor-exponent}}$ from an unweighted log--log fit to these three baseline radii. We reconstruct each fitted plus amplitude from its recorded center-window maximum and fraction, then multiply by the earlier-window fraction. This finite-radius reduction supplies no asymptotic exponent or uncertainty estimate. A Gaussian has tails, so no strict compact-support claim is warranted. Nonlocal projected strain alone is not a local observable proving a causality violation of GR.
+
+\section{Corridor II's preferred-frame and common-cone obligations}\label{sec:cone}
+A material substrate also has to explain why its preferred frame is nearly invisible. Einstein--aether theory \cite{JacobsonMattingly2001,JacobsonMattingly2004} is a declared comparison model with matter universally coupled to its metric, not an identification of the minimal tensor elastic field. With \(c_{13}=c_1+c_3\), \(c_{14}=c_1+c_4\), \(c_{123}=c_1+c_2+c_3\), Foster and Jacobson give \cite{FosterJacobson2006,Will2014}
+\Eq{aether}
+The paired suite checks the compact expression against the original published form and solves the nondegenerate zero-PPN surfaces:
+\Eq{aetherzero}
+At fixed nonzero \(c_1\), approach this exact surface with \(q=c_{13}\to0\). Its endpoint and path limits differ:
+\Eq{aetherlimit}
+Thus \(c_3,c_4\to-c_1\), \(c_2\to0\) and both \(c_{14},c_{123}\to0\). For fixed positive \(c_1\) and \(q\to0^+\), the spin-one speed squared diverges; the raw spin-zero formula is \(0/0\) at the endpoint, although its value along this particular surface tends to zero. This is a degenerate limit, not proof of a healthy GR limit. As emphasized by Oost et al., imposing exact zero PPN coefficients is not interchangeable with exploring the small but finite coefficients allowed after GW170817 \cite{Oost2018}.
+A generic comparison point gives \(\alpha_1=\val{aether-generic-alpha1}\), \(\alpha_2=\val{aether-generic-alpha2}\). A near-cancellation point instead gives \(\val{aether-cancellation-alpha1}\), \(\val{aether-cancellation-alpha2}\), while retaining additional propagating modes with very large speeds. Small PPN coefficients do not establish a two-mode theory, nonlinear stability or absence of strong coupling.
+
+The weak-field comparisons are the \(\alpha_1\) benchmark \(\val{alpha1-benchmark}\) and the conditional solar spin-alignment bound \(|\alpha_2|\lesssim\val{alpha2-solar}\), with the factor-of-two conversion to standard PPN normalization \cite{Will2014,Nordtvedt1987,FreireWex2024}. Shao et al.'s \(\val{alpha2-pulsar}\) limit is on strong-field \(\hat\alpha_2\) at the stated confidence, so applying it directly to weak-field \(\alpha_2\) requires an explicit model-dependent translation \cite{Shao2013}. Local derivative widths of a chosen point are sensitivity measures, not probabilities or global allowed intervals.
+
+GW170817/GRB170817A gives the propagation comparison \(\Delta_c\in[\val{GW-lower},\val{GW-upper}]\) under its emission assumptions \cite{Abbott2017}. The chosen Cherenkov comparison uses a subluminal allowance \(\val{Cherenkov-chosen}\), whereas Moore and Nelson's conservative Galactic-source result is \(\val{Cherenkov-published}\) \cite{MooreNelson2001}. The chosen tighter benchmark gives approximately \(c_{13}\in[\val{c13-chosen-lower},\val{c13-upper}]\). Using the published conservative endpoint changes the lower edge to approximately \(\val{c13-published-lower}\). These are conditional endpoint translations, not a combined likelihood. The additional aether modes require their own energy and Cherenkov checks.
+
+Paper 2 adds a separate common-cone problem. Its bare and bulk-loaded optical speeds are \(\val{lock-bare_speed}\) and \(\val{lock-loaded_speed}\) in common code units: the relative mismatch is \(\val{lock-unlocked_tensor_bare_over_loaded_minus1}\). If the tensor speed stays fixed while only the optical guide follows its thickness response, the chosen speed-locking budget allows fractional thickness variation only \(\val{lock-fixed_tensor_optical_thickness_fraction_for_1e15}\). A shared response could avoid this inference, but must be obtained from the same action. Giving light a separate cone also invalidates direct application of the standard universal-metric aether PPN formulas without specifying additional matter couplings. Equal unit labels do not provide a physical speed lock.
+
+A differential Shapiro delay tests the response to gravitational potentials separately from a uniform speed offset. Abbott et al. obtain \(\val{Shapiro-lower}\le\gamma_{\rm GW}-\gamma_{\rm EM}\le\val{Shapiro-upper}\), using their emission-time bounds and conservative Milky-Way potential model \cite{Abbott2017}. In this delay convention the potential contribution is proportional to \(1+\gamma_{\rm GW}\) or its electromagnetic counterpart. If thickness produces the GR optical delay, \(\gamma_{\rm EM}=1\), while the GW coordinate cone stays flat, \(\gamma_{\rm GW}=-1\), the difference is \(\val{Shapiro-flat-difference}\), of magnitude \(\val{Shapiro-flat-magnitude}\). That scenario fails the published comparison independently of modeling a uniform speed offset, but the observational bound still depends on its potential and emission assumptions.
+
+\section{Gate 3: residual scalar drainage and the status of Paper 1}\label{sec:gate}
+\subsection{T3a and T3b are different charge laws}
+T3a retains a missing electromagnetic-binding contribution to scalar charge. Its composition contrast is modeled by \(\Delta f_{\rm EM}=\val{EM_composition_difference}\). T3b includes closed stresses and universal trace coupling, so that missing-binding contrast vanishes for stationary closed matter. T3b is represented here by EH gravity plus a canonical scalar with a linear Einstein-frame matter factor \cite{DamourEsposito1996}:
+\Eq{t3b}
+The logarithmic derivative of this linear factor has nonzero curvature. Thus the \(f_{\rm sc}^2\) term in \(\beta_{\rm PPN}\) is required. A different curvature of the matter factor changes that relation: the scalar force fraction alone does not determine every PPN parameter in a general completion.
+
+We define \(f_{\rm sc}\) as the unscreened scalar share of tensor-plus-scalar attraction. A uniform spherical source has the Yukawa transfer and local share
+\Eq{yukawa}
+The T3a MICROSCOPE transfer uses a uniform Earth and an orbital altitude of \(\val{MICROSCOPE-altitude-km}\,\mathrm{km}\). The solar template calibrates \(G_N\) with one force measurement at one astronomical unit. The leading single-observable relations are
+\Eq{bounds}
+The Cassini relation reflects scalar conformal light invariance together with the altered force calibration; an actual finite-range radio-link or ephemeris exclusion requires a new observational fit. No such fit is claimed.
+
+MICROSCOPE reports \(\val{obs-MICROSCOPE_mean}\) with statistical and systematic uncertainties \(\val{obs-MICROSCOPE-sigma0}\) and \(\val{obs-MICROSCOPE-sigma1}\) \cite{Touboul2022}. The declared conservative envelope adds the absolute mean to \(\val{obs-z_confidence}\) times the quadrature uncertainty, yielding \(\val{MICROSCOPE_eta_abs_budget}\). Dividing by the stipulated composition contrast gives the long-range T3a contour \(\val{T3a-bound}\). This is not a measured Pt--Ti scalar charge. Applying it to closed-stress T3b would discard the very repair that defines that model.
+
+Cassini reports \(\gamma_{\rm PPN}-1=\val{obs-Cassini_mean}\pm\val{obs-Cassini_sigma}\) \cite{Bertotti2003}. The analogous absolute envelope is \(\val{Cassini_gamma_abs_budget}\), giving a long-range scalar fraction of order \(\val{Cassini-bound}\) in the stated calibration. E\"ot-Wash provides a separate laboratory range-strength comparison \cite{Lee2020}: at unit Yukawa strength, the baseline vector-plot extraction gives \(\val{EotWash-vector_plot_alpha1_lambda_m}\,\mu\mathrm m\), compared with the published \(\val{EotWash-published_alpha1_lambda_m}\,\mu\mathrm m\). The difference is plot precision. The apparatus geometry is already in the published boundary; the curve is used only on its digitized domain. None of these comparisons is multiplied into an invented joint likelihood.
+
+The blank ranges in Figure~\ref{fig:bounds} are not unconstrained parameter space. In particular, T3b below roughly \(\val{unplotted-T3b-scale}\,\mathrm m\), and T3a between approximately \(\val{unplotted-T3a-min-mm}\,\mathrm{mm}\) and \(\val{unplotted-T3a-max}\,\mathrm m\), include ranges probed by lunar laser ranging, planetary ephemerides, laboratory and geophysical inverse-square tests, and rotating torsion-balance equivalence-principle tests \cite{Adelberger2003,Wagner2012}. Those range- and charge-dependent literature constraints are not plotted or refitted here; this statement does not mean every strength in a blank range is excluded.
+
+\fig{scalar_bounds}{Separate scalar range-strength comparisons. The T3a MICROSCOPE curve uses a uniform Earth and \(\val{MICROSCOPE-altitude-km}\,\mathrm{km}\) altitude; stationary closed-stress T3b has no missing-binding curve. The shared Cassini template uses solar force calibration at one astronomical unit. The laboratory boundary is extracted from published vector paths. Blank regions, including T3b below about \(\val{unplotted-T3b-scale}\,\mathrm m\) and T3a from \(\val{unplotted-T3a-min-mm}\,\mathrm{mm}\) to \(\val{unplotted-T3a-max}\,\mathrm m\), have unplotted literature constraints \cite{Adelberger2003,Wagner2012}; they are not an allowed-region claim. Approaching unit scalar fraction denotes loss of sensitivity within a template.}{bounds}
+
+\subsection{Eccentric scalar radiation requires multiple harmonics}
+We prescribe a Newtonian Kepler orbit with fixed \(G_N\), masses and period. Positive-frequency coefficients use mean anomaly \(\Omega t\) and the complex Fourier convention with negative phase in the coefficient integral:
+\Eq{kepler}
+The paired suite compares the Bessel forms with independent eccentric-anomaly quadrature. The baseline binary reduction retains \(\val{binary-N_harm}\) harmonics and \(\val{binary-quadrature_nodes}\) quadrature nodes, with tail estimates saved. The radiative moments and sensitivity convention are
+\Eq{moments}
+\Eq{powers}
+The universal-charge scalar quadrupole is checked against Peters--Mathews \cite{PetersMathews1963}; it does not replace unequal-charge monopoles or dipoles. In T3a, \(b_{\rm mon}=2\zeta-\kappa_{\rm sub}\) represents the retained total-intake channel. A complete PN radiation amplitude must also include finite-wavelength trace terms and their interference. T3b therefore leaves \(b_{\rm mon}\) independent. Its sensitivities, scalarization and refitted masses cannot be obtained from weak-field point particles.
+
+For B1913+16 the computed monopole coefficient per \(f_{\rm sc}b_{\rm mon}^2\) is \(\val{B1913-monopole_over_GR_per_f_bmon2}\); for nearly circular J1738+0333 it is \(\val{J1738-monopole_over_GR_per_f_bmon2}\). The corresponding dipole coefficients per \(f_{\rm sc}\delta_{\rm charge}^2\) are \(\val{B1913-dipole_over_GR_per_f_delta_charge2}\) and \(\val{J1738-dipole_over_GR_per_f_delta_charge2}\). Their large size expresses the familiar inverse-velocity-squared enhancement relative to quadrupole radiation. A useful physical constraint still depends on the actual charge contrast: two similar neutron stars and a neutron-star/white-dwarf pair need not have the same sensitivities.
+
+Weisberg and Huang report a decay ratio \(\val{obs-binary_ratio}\pm\val{obs-binary_sigma}\) \cite{Weisberg2016}. The baseline B1913 budget \(\val{B1913-positive_power_budget}\) is illustrative, and its masses \(\val{B1913-m1_Msun}\), \(\val{B1913-m2_Msun}\) solar masses differ from that paper's updated \(\val{B1913-published-mass1}\), \(\val{B1913-published-mass2}\). Freire et al.'s J1738 dipolar excess after the stated gravitational-constant-drift treatment is \(+\val{J1738-excess}\) with \(+\val{J1738-plus}\), \(-\val{J1738-minus}\) fs/s uncertainty, and GR magnitude \(\val{J1738-GR}\) fs/s \cite{Freire2012}. This positive excess means less decay than GR, whereas added dipolar loss has a negative sign. Our symmetric absolute envelope, $(|\val{J1738-excess}|+\val{obs-z_confidence}\times\val{J1738-plus})/\val{J1738-GR}=\val{J1738-symmetric-envelope}$, is looser than the one-sided excess-loss allowance $(\val{obs-z_confidence}\times\val{J1738-minus}-\val{J1738-excess})/\val{J1738-GR}=\val{J1738-loss-envelope}$. Neither propagates the GR prediction error. The deliberately rounded symmetric envelope used in the baseline comparison is \(\val{J1738-budget}\), not a signed timing likelihood or a claim to the strongest current limit.
+
+At these separate budgets the one-channel constraints on \(f_{\rm sc}\delta_{\rm charge}^2\) are \(\val{B1913-f_delta_charge_squared_upper}\) and \(\val{J1738-f_delta_charge_squared_upper}\). Under the T3b convention they become \(\val{B1913-f_Delta_s_squared_upper_T3b}\) and \(\val{J1738-f_Delta_s_squared_upper_T3b}\) on \(f_{\rm sc}(\Delta s)^2\). Multiple channels cannot each saturate a total-power budget simultaneously. For an illustrative Brans--Dicke-like neutron-star/white-dwarf contrast \(|\Delta s|=\val{sensitivity-example}\), the J1738 envelope gives \(f_{\rm sc}\lesssim\val{J1738-sensitivity-example}\), comparable in scale to Cassini. This sensitivity contrast is an example, not a stellar-structure calculation or a fitted property of J1738; the baseline masses and timing envelope are retained.
+
+For a massive scalar each harmonic has its own threshold,
+\Eq{threshold}
+with exponents \(1/2,3/2,5/2\) for monopole, dipole and quadrupole. A circular orbit has no varying monopole and has quadrupole radiation at twice its orbital frequency; an eccentric monopole contains the fundamental and higher harmonics. Figure~\ref{fig:binary} therefore uses no universal single-frequency cutoff. Static Yukawa suppression is not multiplied into the prescribed radiative charges. Altered orbital motion and altered charges require a separate model.
+
+\fig[!t]{binary_harmonics}{Computed Kepler harmonic coefficients and their massive multipole reweighting. The lower panels normalize each channel by its own massless value. They keep the orbit and charges fixed, and show the distinction between threshold exponents and between eccentric and nearly circular systems. The universal-charge scalar quadrupole remains a separate reference channel.}{binary}
+
+\subsection{What is excluded, and what survives}
+In the tested relativistic completions, a \emph{dominant long-range scalar drain is excluded as macroscopic Newtonian gravity}. For missing-binding T3a the conditional composition contour is severe; closed-stress T3b avoids that contour but not the scalar optical/force-calibration and orbital constraints. The binary comparisons add charge- and harmonic-dependent requirements, with their strong-field limitations stated above. There is no universal theorem that every completion must have a scalar fraction below the T3a contour or a range below a fixed laboratory length.
+
+Paper 1 retains its conditional 0PN scope: field-derived reactive inertia, gliding-defect kinematics, the stipulated homogeneous-family free-fall result and the closed-stress von Laue consistency argument. The free-fall result survives as conditional mathematics for a subdominant force, while reactive inertia remains a distinct useful input to a future theory. The last item is precisely what separates repaired T3b from missing-binding T3a. What cannot be carried forward unchanged is the identification of dominant, unscreened scalar drainage with observed gravity. Its role must be sufficiently weak, canceled or locally screened while another channel supplies the macroscopic relativistic force. This is a concrete restriction on the Newtonian mechanism's interpretation, not a withdrawal of its conditional calculations.
+
+\section{Fixed-parent-action handoff}
+The ledger in Appendix~\ref{sec:ledger} records each stipulated family of laws and its independently testable consequence. In Paper 1 the conversion profile, opening-energy homogeneity, support energy, common speeds and stream accounting are distinct inputs. In Paper 2 the angular curl law, registration, compact sectors, handedness, endpoint coupling, mechanical attachment, support stresses, bulk inertia and interface law are separate inputs. In Paper 3 the scalar source, clock responses, slab potential, tensor constraints, nonlinear self-coupling, common cone and compact-body charges are additional choices. Agreement after setting each independently is not parameter-free emergence from a single material.
+
+The action must also address two deeper consistency obligations. The Weinberg--Witten theorem forbids a massless spin-two particle carrying energy under its Lorentz-covariant conserved stress-tensor premises \cite{WeinbergWitten1980}. A substrate with a fundamental preferred frame relaxes fundamental Lorentz invariance; alternatively an emergent gauge description may lack a covariant local gravitational stress tensor. Naming such a premise escape is necessary but does not construct the desired tensor sector. Restoring approximate Lorentz symmetry only at tree level is insufficient: radiative corrections can transmit microscopic Lorentz violation to low-energy matter unless a protecting mechanism is demonstrated \cite{Collins2004}. These are part of the broader obstacles to emergent gravity discussed by Carlip and in analogue-gravity work \cite{Carlip2014,Barcelo2011}.
+
+The large conditional density floor adds a separate obligation: the equilibrium substrate background must decouple gravitationally without suppressing the universal response to localized energy and stress. Equilibrium-vacuum analogies motivate examining this possibility \cite{Volovik2003}; they do not discharge it for the present brane. The ledger lists background decoupling and radiative Lorentz protection as unperformed Paper 4 tests.
+
+The Paper 4 handoff is therefore an exact methodological restriction. Fix one local parent action, its field content, symmetries, constraint structure, matter couplings and admissible parameter-determination procedures. Use the allowed leading-order, electromagnetic/light and first-post-Newtonian information to set those constants once. Then derive universal closed-stress coupling, a protected gapless tensor sector, its nonlinear self-coupling, physical optical/tensor speed locking and the allowed residual scalar charges from that same action. Retain the S1, S2, T1, detuned-FP and unmatched-clock controls as alternatives that the mechanism must distinguish.
+
+The already fitted quadratic optical ansatz cannot be advertised as an independent success of that future action. Higher-order relativistic observables, including complete 2PN dynamics, must remain out of sample after its calibration protocol is fixed. No microscopic spin-two candidate is evaluated here.
+
+\appendix
+\input{appendices.tex}
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

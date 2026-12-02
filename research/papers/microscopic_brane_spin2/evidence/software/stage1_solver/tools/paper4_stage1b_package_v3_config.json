@@ -1,0 +1,80 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "history": "research/pde_ledger_v3/_measurements/paper4_stage1b_v2_history.json",
+  "runs": [
+    {
+      "id": "sqed_v3",
+      "disposition": "Exit 0. Corrected azimuth; explicit sharp/PV prescriptions; all finite-cutoff tables and finite-difference checks emitted.",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_sqed_v3.py",
+        "software/stage1_solver/tools/paper4_stage1b_sqed_v3_config.json"
+      ],
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_sqed_v3",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-sqed-v3 --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_sqed_v3 -- python3 software/stage1_solver/tools/paper4_stage1b_sqed_v3.py --input software/stage1_solver/tools/paper4_stage1b_sqed_v3_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json"
+    },
+    {
+      "id": "dispersive_metric",
+      "disposition": "Exit 0. Both normalized u prescriptions, TT and full scalar/shift coefficients; divergent contacts explicitly retained.",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_dispersive_metric.py",
+        "software/stage1_solver/tools/paper4_stage1b_dispersive_metric_config.json"
+      ],
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_dispersive_metric",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-dispersive-metric --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_dispersive_metric -- python3 software/stage1_solver/tools/paper4_stage1b_dispersive_metric.py --input software/stage1_solver/tools/paper4_stage1b_dispersive_metric_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json"
+    },
+    {
+      "id": "summary",
+      "disposition": "Exit 0. Saved-data validation, analytical PV boundary asymptotes, rendered and visually inspected scientific figure.",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_summary.py",
+        "software/stage1_solver/tools/paper4_stage1b_summary_config.json",
+        "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+        "research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+        "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json",
+        "research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json"
+      ],
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_summary.json",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_summary",
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-summary --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_summary -- python3 software/stage1_solver/tools/paper4_stage1b_summary.py --input software/stage1_solver/tools/paper4_stage1b_summary_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_summary.json"
+    }
+  ],
+  "artifacts": [
+    "software/stage1_solver/reports/paper4_stage1b_class_b.md",
+    "software/stage1_solver/reports/paper4_stage1b_class_b_methods.md",
+    "software/stage1_solver/tools/paper4_stage1b_foundations.py",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_config.json",
+    "software/stage1_solver/tools/paper4_stage1b_sqed.py",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_v2.py",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+    "software/stage1_solver/tools/paper4_stage1b_covariant.py",
+    "software/stage1_solver/tools/paper4_stage1b_covariant_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v2.py",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+    "software/stage1_solver/tools/paper4_stage1b_partial_plot.py",
+    "software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json",
+    "software/stage1_solver/reports/figures/paper4_stage1b_class_b.png",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_initial_history.json",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v3.py",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v3_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json",
+    "software/stage1_solver/tools/paper4_stage1b_dispersive_metric.py",
+    "software/stage1_solver/tools/paper4_stage1b_dispersive_metric_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+    "software/stage1_solver/tools/paper4_stage1b_summary.py",
+    "software/stage1_solver/tools/paper4_stage1b_summary_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_summary.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_v2_history.json"
+  ],
+  "open_physical_obligations": [
+    "Measure/regulator-independent treatment of local metric contacts and vacuum equilibrium",
+    "Full Lorentzian constraint and on-shell common-cone analysis",
+    "Regulator sensitivity and nonconvergent scalar coefficients are findings, not subtracted away"
+  ]
+}

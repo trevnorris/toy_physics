@@ -1,0 +1,50 @@
+{
+  "base_commit":"48bee99ef779e9902ba946fe47a6c0dfcb45290c",
+  "previous_manifest":"research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json",
+  "scope":"Fixed C1/C2 parent variations, spectra, statics, supplied matter/probe couplings and conservative co-moving-source expansion. No added sector, nonlinear completion, parameter fit or microscopic claim.",
+  "protected_scope":"Locked Papers 1-3, prior stages, status/target/planning files and production states untouched after checkpoint. Neither prohibited notes file opened. R4 step10 preserved, R3 blind; no production state loaded.",
+  "figure_inspection":{"path":"software/stage1_solver/reports/figures/paper4_stage1c_class_c.png","visually_inspected":true,"assessment":"Six panels render legibly, with explicit infrared cutoff, parameter-dependent spectra and boost coefficients, and retained-order verification. No overlap or clipping observed."},
+  "coverage":{
+    "dimensions_and_sources":"foundations: 25 density and 3 kinematic residuals; parent-derived matter stress and Noether identities",
+    "gauge_and_spectra":"tensor + special_probes: full axial/generic Hessians, helicities, singular loci, rotations and finite differences",
+    "statics":"static_boost: C1 regulated monopole/dipole Green functions and C2 static kernels/Yukawa fields with independent quadrature",
+    "clocks_and_optics":"foundations + static_boost + special_probes: rest frequency, both Maxwell polarizations and source-field index/deflection",
+    "gravitomagnetism_and_boost":"static_boost + special_probes + shift: transverse spin, finite-curvature translating-source shift, parent-generated co-moving currents and exact time-gauge-locus control",
+    "vacuum":"foundations + static_boost: explicit source/vacuum tadpoles; zero-field zero-source stationarity",
+    "presentation":"summary: saved-data numerical checks and visually inspected figure"
+  },
+  "runs":[
+    {"stem":"shift","guard_directory":"_scratch/s11c/paper4_stage1c_shift","guarded_command":"python3 scripts/s11c_guarded_run.py --pool paper4-stage1c-shift --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1c_shift -- python3 software/stage1_solver/tools/paper4_stage1c_shift.py --input software/stage1_solver/tools/paper4_stage1c_shift_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1c_shift.json","inputs":["software/stage1_solver/tools/paper4_stage1c_shift.py","software/stage1_solver/tools/paper4_stage1c_shift_config.json","software/stage1_solver/tools/paper4_stage1c_parent.py","software/stage1_solver/tools/paper4_stage1c_tensor.py","research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json"],"measurement":"research/pde_ledger_v3/_measurements/paper4_stage1c_shift.json"},
+    {"stem":"tensor","guard_directory":"_scratch/s11c/paper4_stage1c_tensor","guarded_command":"python3 scripts/s11c_guarded_run.py --pool paper4-stage1c-tensor --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1c_tensor -- python3 software/stage1_solver/tools/paper4_stage1c_tensor.py --input software/stage1_solver/tools/paper4_stage1c_tensor_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json","inputs":["software/stage1_solver/tools/paper4_stage1c_tensor.py","software/stage1_solver/tools/paper4_stage1c_tensor_config.json","software/stage1_solver/tools/paper4_stage1c_parent.py"],"measurement":"research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json"},
+    {"stem":"foundations","guard_directory":"_scratch/s11c/paper4_stage1c_foundations","guarded_command":"python3 scripts/s11c_guarded_run.py --pool paper4-stage1c-foundations --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1c_foundations -- python3 software/stage1_solver/tools/paper4_stage1c_foundations.py --input software/stage1_solver/tools/paper4_stage1c_foundations_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json","inputs":["software/stage1_solver/tools/paper4_stage1c_foundations.py","software/stage1_solver/tools/paper4_stage1c_foundations_config.json","software/stage1_solver/tools/paper4_stage1c_parent.py","software/stage1_solver/tools/paper4_stage1c_tensor.py"],"measurement":"research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json"},
+    {"stem":"static_boost","guard_directory":"_scratch/s11c/paper4_stage1c_static_boost","guarded_command":"python3 scripts/s11c_guarded_run.py --pool paper4-stage1c-static-boost --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1c_static_boost -- python3 software/stage1_solver/tools/paper4_stage1c_static_boost.py --input software/stage1_solver/tools/paper4_stage1c_static_boost_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json","inputs":["software/stage1_solver/tools/paper4_stage1c_static_boost.py","software/stage1_solver/tools/paper4_stage1c_static_boost_config.json","software/stage1_solver/tools/paper4_stage1c_parent.py","software/stage1_solver/tools/paper4_stage1c_tensor.py"],"measurement":"research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json"},
+    {"stem":"special_probes","guard_directory":"_scratch/s11c/paper4_stage1c_special_probes","guarded_command":"python3 scripts/s11c_guarded_run.py --pool paper4-stage1c-special-probes --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1c_special_probes -- python3 software/stage1_solver/tools/paper4_stage1c_special_probes.py --input software/stage1_solver/tools/paper4_stage1c_special_probes_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1c_special_probes.json","inputs":["software/stage1_solver/tools/paper4_stage1c_special_probes.py","software/stage1_solver/tools/paper4_stage1c_special_probes_config.json","software/stage1_solver/tools/paper4_stage1c_parent.py","software/stage1_solver/tools/paper4_stage1c_tensor.py","research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json","research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json"],"measurement":"research/pde_ledger_v3/_measurements/paper4_stage1c_special_probes.json"},
+    {"stem":"summary","guard_directory":"_scratch/s11c/paper4_stage1c_summary","guarded_command":"python3 scripts/s11c_guarded_run.py --pool paper4-stage1c-summary --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1c_summary -- python3 software/stage1_solver/tools/paper4_stage1c_summary.py --input software/stage1_solver/tools/paper4_stage1c_summary_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1c_summary.json","inputs":["software/stage1_solver/tools/paper4_stage1c_summary.py","software/stage1_solver/tools/paper4_stage1c_summary_config.json","research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json","research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json","research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json","research/pde_ledger_v3/_measurements/paper4_stage1c_special_probes.json"],"measurement":"research/pde_ledger_v3/_measurements/paper4_stage1c_summary.json"}
+  ],
+  "artifacts":[
+    "software/stage1_solver/tools/paper4_stage1c_shift.py",
+    "software/stage1_solver/tools/paper4_stage1c_shift_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_shift.json",
+    "software/stage1_solver/tools/paper4_stage1c_parent.py",
+    "software/stage1_solver/tools/paper4_stage1c_tensor.py",
+    "software/stage1_solver/tools/paper4_stage1c_tensor_config.json",
+    "software/stage1_solver/tools/paper4_stage1c_foundations.py",
+    "software/stage1_solver/tools/paper4_stage1c_foundations_config.json",
+    "software/stage1_solver/tools/paper4_stage1c_static_boost.py",
+    "software/stage1_solver/tools/paper4_stage1c_static_boost_config.json",
+    "software/stage1_solver/tools/paper4_stage1c_special_probes.py",
+    "software/stage1_solver/tools/paper4_stage1c_special_probes_config.json",
+    "software/stage1_solver/tools/paper4_stage1c_summary.py",
+    "software/stage1_solver/tools/paper4_stage1c_summary_config.json",
+    "software/stage1_solver/tools/paper4_stage1c_package.py",
+    "software/stage1_solver/tools/paper4_stage1c_package_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_special_probes.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_summary.json",
+    "software/stage1_solver/reports/paper4_stage1c_class_c.md",
+    "software/stage1_solver/reports/paper4_stage1c_class_c_methods.md",
+    "software/stage1_solver/reports/figures/paper4_stage1c_class_c.png"
+  ]
+}

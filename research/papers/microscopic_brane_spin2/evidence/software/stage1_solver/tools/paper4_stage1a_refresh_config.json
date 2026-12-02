@@ -1,0 +1,11 @@
+{
+ "previous_manifest":"_scratch/s11c/paper4_stage1a_plot_completion/manifest_before.json",
+ "mutable_reports":["software/stage1_solver/reports/paper4_stage1a_class_a.md","software/stage1_solver/reports/paper4_stage1a_class_a_methods.md"],
+ "plot_guard_directory":"_scratch/s11c/paper4_stage1a_plot",
+ "plot_guard_command":["python3","scripts/s11c_guarded_run.py","--pool","paper4-stage1a-plot","--memory-gib","2","--log-directory","_scratch/s11c/paper4_stage1a_plot","--","python3","software/stage1_solver/tools/paper4_stage1a_plot.py","--input","software/stage1_solver/tools/paper4_stage1a_plot_config.json","--output","software/stage1_solver/reports/figures/paper4_stage1a_class_a.png"],
+ "figure":"software/stage1_solver/reports/figures/paper4_stage1a_class_a.png",
+ "plot_measurement":"research/pde_ledger_v3/_measurements/paper4_stage1a_plot.json",
+ "plot_artifacts":["software/stage1_solver/tools/paper4_stage1a_plot.py","software/stage1_solver/tools/paper4_stage1a_plot_config.json","research/pde_ledger_v3/_measurements/paper4_stage1a_plot.json","software/stage1_solver/reports/figures/paper4_stage1a_class_a.png"],
+ "new_artifacts":["software/stage1_solver/tools/paper4_stage1a_plot.py","software/stage1_solver/tools/paper4_stage1a_plot_config.json","research/pde_ledger_v3/_measurements/paper4_stage1a_plot.json","software/stage1_solver/reports/figures/paper4_stage1a_class_a.png","software/stage1_solver/tools/paper4_stage1a_refresh.py","software/stage1_solver/tools/paper4_stage1a_refresh_config.json"],
+ "visual_inspection":{"performed":true,"method":"Direct inspection with view_image","findings":"All six panels, axis labels, legends, numerical parameters, mode multiplicities and scope qualifications readable; no clipping; massive loop case qualification visible."}
+}

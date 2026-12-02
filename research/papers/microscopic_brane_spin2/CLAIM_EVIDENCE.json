@@ -1,0 +1,1591 @@
+{
+  "baseline": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+  "claims": [
+    {
+      "id": "P4-bounds",
+      "statement": "Imported observational comparison conventions",
+      "kind": "imported premise",
+      "equations": [
+        "eq:bounds"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+          "pointer": "/values",
+          "sha256": "483d8a611b57ea9baaa7151eda48c45dff307504710ca5aad55976617772daaa"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "saved derivation or imported definition; no additional paired algebra claimed"
+    },
+    {
+      "id": "P4-metric",
+      "statement": "Definition of weak metric and shift sign",
+      "kind": "imported premise",
+      "equations": [
+        "eq:metric"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/shift_and_Sagnac",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-common-cone"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-a1",
+      "statement": "Saved parent Hessian; partial fractions checked",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:a1"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+          "pointer": "/tilt_fourier_operator",
+          "sha256": "6d498d49cc80ae915c82ad146d841d24665d5ebd9fd6e52f12640e020192d0e0"
+        }
+      ],
+      "new_checks": [
+        "A1-pole-split"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-a1stationary",
+      "statement": "Stationary geometry from saved full calculation; no new Killing-closure proof counted",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:a1stationary"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+          "pointer": "/stationary_metric",
+          "sha256": "6d498d49cc80ae915c82ad146d841d24665d5ebd9fd6e52f12640e020192d0e0"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "saved derivation or imported definition; no additional paired algebra claimed"
+    },
+    {
+      "id": "P4-a2spectrum",
+      "statement": "Transverse determinant roots; longitudinal roots from saved Hessian",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:a2spectrum"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+          "pointer": "/modes",
+          "sha256": "3c79bf580632a0516ed7dfd34dc48ec7f2cac0af8629cd6b72c279586abcfb95"
+        }
+      ],
+      "new_checks": [
+        "A2-transverse-root-0",
+        "A2-transverse-root-1"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-a2static",
+      "statement": "Exterior isotropic trace cancellation; fixed source preparation",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:a2static"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+          "pointer": "/far_static",
+          "sha256": "3c79bf580632a0516ed7dfd34dc48ec7f2cac0af8629cd6b72c279586abcfb95"
+        }
+      ],
+      "new_checks": [
+        "A2-exterior-trace"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-a2cone",
+      "statement": "Saved local optical eigenvalues and supplied material couplings; no arithmetic checks counted",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:a2cone"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+          "pointer": "/propagation",
+          "sha256": "3c79bf580632a0516ed7dfd34dc48ec7f2cac0af8629cd6b72c279586abcfb95"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "saved derivation or imported definition; no additional paired algebra claimed"
+    },
+    {
+      "id": "P4-pvweights",
+      "statement": "PV cancellation conditions",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:pvweights"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+          "pointer": "/rows",
+          "sha256": "89b3654053d80303390929919f1ba3076b2ea67cfe063c24ba49e19a3205a87d"
+        }
+      ],
+      "new_checks": [
+        "B-PV-sum",
+        "B-PV-mass"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-pvkernel",
+      "statement": "Asymptotic radial integrand and finite regulated quadratures",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:pvkernel"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+          "pointer": "/rows",
+          "sha256": "89b3654053d80303390929919f1ba3076b2ea67cfe063c24ba49e19a3205a87d"
+        }
+      ],
+      "new_checks": [
+        "B-PV-UV",
+        "B-PV-covariant-decay",
+        "PV-0",
+        "PV-1",
+        "PV-2",
+        "PV-3",
+        "PV-4",
+        "PV-5",
+        "PV-6",
+        "PV-7",
+        "PV-8",
+        "PV-9",
+        "PV-10",
+        "PV-11"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-uvectors",
+      "statement": "Imported normalized prescriptions; saved response for both",
+      "kind": "imported premise",
+      "equations": [
+        "eq:uvectors"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+          "pointer": "/numerical",
+          "sha256": "bb04224650207c9daed7b3d8ce98c00342aabc9627ab08b24dd629468bdd2510"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "saved derivation or imported definition; no additional paired algebra claimed"
+    },
+    {
+      "id": "P4-inducedG",
+      "statement": "Covariant scalar reference and induced coefficient",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:inducedG"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+          "pointer": "",
+          "sha256": "f2146c22a7f902cd4b62dbce17f49d436abbd9d587358ed8f363dfce8e3dd94c"
+        }
+      ],
+      "new_checks": [
+        "E2-heat-scalar-0",
+        "E2-heat-scalar-1",
+        "E2-heat-scalar-2",
+        "E2-heat-Dirac-0",
+        "E2-heat-Dirac-1",
+        "E2-heat-Dirac-2",
+        "E2-heat-Maxwell-0",
+        "E2-heat-Maxwell-1",
+        "E2-heat-Maxwell-2"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c1spectrum",
+      "statement": "Saved constrained kernels; independently checked dispersion substitutions",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c1spectrum"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+          "pointer": "/helicity/C1_modes",
+          "sha256": "2274fdc9fe8bd5c13c17c06d2864d4791acc384f0567a8ee29fb7bf12c635088"
+        }
+      ],
+      "new_checks": [
+        "C1-saved-kernel-tensor_doublet",
+        "C1-saved-kernel-vector_doublet",
+        "C1-saved-kernel-scalar",
+        "C1-full-rank"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c1static",
+      "statement": "Biharmonic Green function away from source; conservation premise",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c1static"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+          "pointer": "",
+          "sha256": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17"
+        }
+      ],
+      "new_checks": [
+        "C1-biharmonic"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2spectrum",
+      "statement": "Full saved axial Hessian rank and reduced dispersion roots",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2spectrum"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+          "pointer": "/helicity/C2_modes",
+          "sha256": "2274fdc9fe8bd5c13c17c06d2864d4791acc384f0567a8ee29fb7bf12c635088"
+        }
+      ],
+      "new_checks": [
+        "C2-saved-kernel-tensor_doublet",
+        "C2-saved-kernel-scalar",
+        "C2-full-rank"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2static",
+      "statement": "Partial fractions; source normalization from saved parent response",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2static"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+          "pointer": "",
+          "sha256": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17"
+        }
+      ],
+      "new_checks": [
+        "C2-Yukawa-spatial",
+        "C2-Yukawa-lapse"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2yukawa",
+      "statement": "Yukawa denominator and Bessel derivative; saved line-of-sight normalization",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2yukawa"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+          "pointer": "",
+          "sha256": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17"
+        }
+      ],
+      "new_checks": [
+        "C2-Yukawa-spatial",
+        "C2-Yukawa-lapse",
+        "C2-Bessel-deflection"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2shift",
+      "statement": "Saved constrained source solution; no new full inversion claimed",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2shift"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_shift.json",
+          "pointer": "",
+          "sha256": "a9511a02cc68a94e057e64ced3f62262762c974829aeecbe3c60203df3755360"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2longitudinal",
+      "statement": "Zero-curvature limit of finite-curvature longitudinal response",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2longitudinal"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_shift.json",
+          "pointer": "",
+          "sha256": "a9511a02cc68a94e057e64ced3f62262762c974829aeecbe3c60203df3755360"
+        }
+      ],
+      "new_checks": [
+        "C2-longitudinal-zero-b"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2boost",
+      "statement": "Saved source reduction; tuned pair-coefficient checks",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2boost"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+          "pointer": "/boosted_pair",
+          "sha256": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17"
+        }
+      ],
+      "new_checks": [
+        "C2-boost-tuned-A",
+        "C2-boost-tuned-B"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2AB",
+      "statement": "Exact coefficient mapping on generic nonsingular branch",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2AB"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+          "pointer": "/boosted_pair",
+          "sha256": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17"
+        }
+      ],
+      "new_checks": [
+        "C2-alpha1",
+        "C2-alpha2-linear",
+        "C2-alpha1-equal-speeds",
+        "C2-boost-tuned-A",
+        "C2-boost-tuned-B"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-c2ppn",
+      "statement": "Exact alpha1 and small-delta alpha2 relation",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:c2ppn"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+          "pointer": "/boosted_pair",
+          "sha256": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17"
+        }
+      ],
+      "new_checks": [
+        "C2-alpha1",
+        "C2-alpha2-linear",
+        "C2-alpha1-equal-speeds"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-dham",
+      "statement": "Local integration-by-parts identity and transported constraint",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:dham"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "/hamiltonian",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "new_checks": [
+        "D1-Legendre"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-ddrain",
+      "statement": "Fixed-source ensemble; source/core normalization from saved calculation",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:ddrain"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "/static_flow",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "new_checks": [
+        "D1-bounded-Yukawa"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-drays",
+      "statement": "Independent straight-ray integrals and impact-parameter derivatives",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:drays"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "/weak_ray_derivation",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "new_checks": [
+        "D1-ray-four",
+        "D1-ray-one"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-dintake",
+      "statement": "Radial divergence of stipulated inverse-square-root flow",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:dintake"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "/static_flow",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "new_checks": [
+        "D1-distributed-intake"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-dloops",
+      "statement": "Frequency residues; remaining derivative combination and ultraviolet limits",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:dloops"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+          "pointer": "/numerics",
+          "sha256": "d81b3538262b7341f6bfd159c82d29093ef20ef5b5c2a67d904ef5cfe3352319"
+        }
+      ],
+      "new_checks": [
+        "D1-Legendre",
+        "D1-distributed-intake",
+        "D1-laplacian12",
+        "D1-laplacian360",
+        "D1-bounded-Yukawa",
+        "D1-residue-I",
+        "D1-residue-K",
+        "D1-residue-T",
+        "D1-a0-equality",
+        "D1-coincidence",
+        "D1-UV-common",
+        "D1-UV-splitting",
+        "D1-1-psi",
+        "D1-1-W",
+        "D1-1-rho",
+        "D1-3-psi",
+        "D1-3-W",
+        "D1-3-rho",
+        "D1-5-psi",
+        "D1-5-W",
+        "D1-5-rho",
+        "D1-7-psi",
+        "D1-7-W",
+        "D1-7-rho",
+        "D1-9-psi",
+        "D1-9-W",
+        "D1-9-rho",
+        "D1-11-psi",
+        "D1-11-W",
+        "D1-11-rho",
+        "D1-13-psi",
+        "D1-13-W",
+        "D1-13-rho",
+        "D1-15-psi",
+        "D1-15-W",
+        "D1-15-rho",
+        "D1-17-psi",
+        "D1-17-W",
+        "D1-17-rho",
+        "D1-19-psi",
+        "D1-19-W",
+        "D1-19-rho",
+        "D1-21-psi",
+        "D1-21-W",
+        "D1-21-rho",
+        "D1-23-psi",
+        "D1-23-W",
+        "D1-23-rho",
+        "D1-ray-four",
+        "D1-ray-one"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-dshifts",
+      "statement": "Finite quadratures, fixed-density ensemble, no phonon self energy",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:dshifts"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+          "pointer": "/numerics",
+          "sha256": "d81b3538262b7341f6bfd159c82d29093ef20ef5b5c2a67d904ef5cfe3352319"
+        }
+      ],
+      "new_checks": [
+        "D1-a0-equality",
+        "D1-UV-common",
+        "D1-UV-splitting"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-virial",
+      "statement": "Saved minimization; derivative and covariance consequences independently checked",
+      "kind": "conditional probe relation",
+      "equations": [
+        "eq:virial"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/virial_parent",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-covariant-locus"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-probe",
+      "statement": "Conditional coordinate inertia and shared energy-clock interpretation",
+      "kind": "conditional probe relation",
+      "equations": [
+        "eq:probe"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/virial_parent",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-optical-ratio",
+        "probe-mixed-drain"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-bounce",
+      "statement": "Flight-time quadrature and closed form against saved DOP853 trajectory",
+      "kind": "conditional probe relation",
+      "equations": [
+        "eq:bounce"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/bouncing_ray_checks",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-bounce-series",
+        "bounce-0",
+        "bounce-identity-0",
+        "bounce-1",
+        "bounce-identity-1",
+        "bounce-2",
+        "bounce-identity-2",
+        "bounce-3",
+        "bounce-identity-3"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-covrim",
+      "statement": "Metric proper-tension scaling and virial locus",
+      "kind": "conditional probe relation",
+      "equations": [
+        "eq:covrim"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/virial_parent",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-covariant-locus",
+        "probe-proper-rim"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-probecone",
+      "statement": "First-order inverse-metric null cone",
+      "kind": "conditional probe relation",
+      "equations": [
+        "eq:probecone"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/shift_and_Sagnac",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-common-cone"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-sagnac",
+      "statement": "Opposite-leg first-order travel time; loop topology supplied",
+      "kind": "conditional probe relation",
+      "equations": [
+        "eq:sagnac"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/shift_and_Sagnac",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-Sagnac"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-cavity",
+      "statement": "Independent Dirichlet and PEC boundary integrals and characteristic polynomials",
+      "kind": "conditional probe relation",
+      "equations": [
+        "eq:cavity"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/rigid_coordinate_cavities",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [
+        "probe-scalar-spectrum-plus",
+        "probe-scalar-spectrum-cross",
+        "probe-Maxwell-spectrum-plus",
+        "probe-Maxwell-spectrum-cross"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-cover",
+      "statement": "Smooth interval plus actual reflected derivative jumps on periodic cover",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:cover"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_boundary_check.json",
+          "pointer": "",
+          "sha256": "3fc2eb419c26b9e56d5d928ecc61d9d6c02aaf748a66580d4b3d85bf178c00bb"
+        }
+      ],
+      "new_checks": [
+        "E1-interval-endpoint",
+        "E1-cover-reflection",
+        "E1-cover-periodic-values",
+        "E1-cover-bulk-nonzero",
+        "E1-cover-jump",
+        "E1-cover-cancel"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-junction",
+      "statement": "Saved full junction variation; DGP scalar projection independently checked",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:junction"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_junction_variation.json",
+          "pointer": "",
+          "sha256": "97bf533d5595af56a49a54ee85b6ccd0da6fd5f3eab6586d36de5359abeb877e"
+        }
+      ],
+      "new_checks": [
+        "E1-DGP-junction"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-dgp",
+      "statement": "Two integral representations at saved separations; trace weight imported",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:dgp"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/DGP_response",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [
+        "DGP-0",
+        "DGP-identity-0",
+        "DGP-1",
+        "DGP-identity-1",
+        "DGP-2",
+        "DGP-identity-2",
+        "DGP-3",
+        "DGP-identity-3",
+        "DGP-4",
+        "DGP-identity-4"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-dgpghost",
+      "statement": "Branch substitution and mass degeneracy; ghost principal operator supplied",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:dgpghost"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/DGP_response",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [
+        "E1-DGP-junction",
+        "E1-DGP-ghost",
+        "E1-DGP-mass"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-rsresponse",
+      "statement": "Saved Bessel response and bending derivation; no trace-arithmetic check counted",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:rsresponse"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/RS_response",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "saved derivation or imported definition; no additional paired algebra claimed"
+    },
+    {
+      "id": "P4-rspotentials",
+      "statement": "Positive Bessel spectral quadrature vs saved Macdonald response",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:rspotentials"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/RS_response",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [
+        "RS-0",
+        "RS-1",
+        "RS-2",
+        "RS-3"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-rstension",
+      "statement": "Saved warped junction result; no new complete warped junction derivation",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:rstension"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [
+        "E1-DGP-junction"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-radion",
+      "statement": "Jordan-to-Einstein normalization; potential cancellation from saved parent",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:radion"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/radion_from_parent",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [
+        "E1-radion-normalization"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-radionPPN",
+      "statement": "Scalar-strength to long-distance PPN conversion",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:radionPPN"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/radion_from_parent",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [
+        "E1-radion-strength",
+        "E1-radion-BD"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-sphere",
+      "statement": "Full truncated Euler--Maclaurin residuals including fractional powers; integer coefficient rows are dependent diagnostics",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:sphere"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/spectral_heat_kernels",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        }
+      ],
+      "new_checks": [
+        "E2-spectrum-S2-full",
+        "E2-spectrum-S2-0",
+        "E2-spectrum-S2-1",
+        "E2-spectrum-S2-2",
+        "E2-spectrum-S4-full",
+        "E2-spectrum-S4-0",
+        "E2-spectrum-S4-1",
+        "E2-spectrum-S4-2",
+        "E2-spectrum-S2xR2-full",
+        "E2-spectrum-S2xR2-0",
+        "E2-spectrum-S2xR2-1",
+        "E2-spectrum-S2xR2-2",
+        "E2-spectrum-S2xS2-full",
+        "E2-spectrum-S2xS2-0",
+        "E2-spectrum-S2xS2-1",
+        "E2-spectrum-S2xS2-2",
+        "E2-spectrum-S4xi-full",
+        "E2-spectrum-S4xi-0",
+        "E2-spectrum-S4xi-1",
+        "E2-spectrum-S4xi-2"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-scalarheat",
+      "statement": "Spectral and endomorphism coefficients; total derivative from saved inhomogeneous insertion",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:scalarheat"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/curved_background_inverse_problem",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        }
+      ],
+      "new_checks": [
+        "E2-heat-scalar-0",
+        "E2-heat-scalar-1",
+        "E2-heat-scalar-2",
+        "E2-spectrum-S4xi-full",
+        "E2-spectrum-S4xi-0",
+        "E2-spectrum-S4xi-1",
+        "E2-spectrum-S4xi-2"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-heatpopulation",
+      "statement": "Independent invariant conversion; nonnegative population premise",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:heatpopulation"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/multiplet",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        }
+      ],
+      "new_checks": [
+        "E2-heat-scalar-0",
+        "E2-heat-scalar-1",
+        "E2-heat-scalar-2",
+        "E2-heat-Dirac-0",
+        "E2-heat-Dirac-1",
+        "E2-heat-Dirac-2",
+        "E2-heat-Maxwell-0",
+        "E2-heat-Maxwell-1",
+        "E2-heat-Maxwell-2"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-heatcoeffs",
+      "statement": "Proper-time matching definitions and independently checked thresholds",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:heatcoeffs"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/multiplet",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        }
+      ],
+      "new_checks": [
+        "E2-threshold-0",
+        "E2-threshold-1",
+        "E2-threshold-2"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-wick",
+      "statement": "Sign convention argument in text; no trivial CAS multiplier check counted",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:wick"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/multiplet",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "saved derivation or imported definition; no additional paired algebra claimed"
+    },
+    {
+      "id": "P4-poles",
+      "statement": "Zeros and residues of supplied local projectors; no full nonlocal spectrum",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:poles"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_induced_metric.json",
+          "pointer": "/Hessian_off_axis_and_poles",
+          "sha256": "4cf048b6c3fbe1d928489ee2957045321923b4ec53537291f41c6c095a19c2f7"
+        }
+      ],
+      "new_checks": [
+        "E2-pole-tensor",
+        "E2-pole-scalar",
+        "E2-residue-tensor",
+        "E2-residue-scalar"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-pseudotensor",
+      "statement": "Full flat pullback and compensating linear Einstein tensor",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:pseudotensor"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_induced_metric.json",
+          "pointer": "/quadratic_source_coordinate_test",
+          "sha256": "4cf048b6c3fbe1d928489ee2957045321923b4ec53537291f41c6c095a19c2f7"
+        }
+      ],
+      "new_checks": [
+        "E2-pullback-flat-0",
+        "E2-pullback-flat-1",
+        "E2-pullback-flat-2",
+        "E2-pullback-flat-3",
+        "E2-pullback-flat-4",
+        "E2-pullback-flat-5",
+        "E2-pullback-flat-6",
+        "E2-pullback-flat-7",
+        "E2-pullback-flat-8",
+        "E2-pullback-flat-9",
+        "E2-pullback-flat-10",
+        "E2-pullback-flat-11",
+        "E2-pullback-flat-12",
+        "E2-pullback-flat-13",
+        "E2-pullback-flat-14",
+        "E2-pullback-flat-15",
+        "E2-pseudotensor-0",
+        "E2-pseudotensor-1",
+        "E2-pseudotensor-2",
+        "E2-pseudotensor-3",
+        "E2-pseudotensor-4",
+        "E2-pseudotensor-5",
+        "E2-pseudotensor-6",
+        "E2-pseudotensor-7",
+        "E2-pseudotensor-8",
+        "E2-pseudotensor-9",
+        "E2-pseudotensor-10",
+        "E2-pseudotensor-11",
+        "E2-pseudotensor-12",
+        "E2-pseudotensor-13",
+        "E2-pseudotensor-14",
+        "E2-pseudotensor-15"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-qvac",
+      "statement": "Fixed integration constant; nondegenerate susceptibility",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:qvac"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_foundations.json",
+          "pointer": "/E2_q_variation",
+          "sha256": "0a9613454572c6a7ba1d33829f95e7a46b6e6969b64832ab3825702481f3320f"
+        }
+      ],
+      "new_checks": [
+        "E2-q-response"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-flrw",
+      "statement": "Independent lapse Euler--Lagrange variation before gauge fixing",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:flrw"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_induced_metric.json",
+          "pointer": "/FLRW_parent_variation",
+          "sha256": "4cf048b6c3fbe1d928489ee2957045321923b4ec53537291f41c6c095a19c2f7"
+        }
+      ],
+      "new_checks": [
+        "E2-FLRW"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-parenta1",
+      "statement": "Imported fixed parent; canonical field normalizations retained",
+      "kind": "imported premise",
+      "equations": [
+        "eq:parenta1"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+          "pointer": "/parent_D",
+          "sha256": "6d498d49cc80ae915c82ad146d841d24665d5ebd9fd6e52f12640e020192d0e0"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-parenta2",
+      "statement": "Imported nonlinear material action; representative term dimensions",
+      "kind": "imported premise",
+      "equations": [
+        "eq:parenta2"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+          "pointer": "/parent_linear_stresses",
+          "sha256": "3c79bf580632a0516ed7dfd34dc48ec7f2cac0af8629cd6b72c279586abcfb95"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-parentb",
+      "statement": "Imported charged dispersion and determinant measure",
+      "kind": "imported premise",
+      "equations": [
+        "eq:parentb"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json",
+          "pointer": "",
+          "sha256": "ae4f93e5315a9d3b9113fa82fa4faf9ffebdbb75bcb7f43574cccab6f3bb458c"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-parentc1",
+      "statement": "Imported scalar-charge parent; saved axial Hessian used as data",
+      "kind": "imported premise",
+      "equations": [
+        "eq:parentc1"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+          "pointer": "/parents_and_axis_hessians",
+          "sha256": "2274fdc9fe8bd5c13c17c06d2864d4791acc384f0567a8ee29fb7bf12c635088"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-parentc2",
+      "statement": "Imported quadratic ADM action; does not assert nonlinear completion",
+      "kind": "imported premise",
+      "equations": [
+        "eq:parentc2"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+          "pointer": "/parents_and_axis_hessians",
+          "sha256": "2274fdc9fe8bd5c13c17c06d2864d4791acc384f0567a8ee29fb7bf12c635088"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-parentd",
+      "statement": "Imported fluid action and constitutive exponents",
+      "kind": "imported premise",
+      "equations": [
+        "eq:parentd"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-pvfull",
+      "statement": "Full density identity from fs minus ft and paired quadratures; B-PV-UV checks only the leading large-q asymptote",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:pvfull"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+          "pointer": "/rows",
+          "sha256": "89b3654053d80303390929919f1ba3076b2ea67cfe063c24ba49e19a3205a87d"
+        }
+      ],
+      "new_checks": [
+        "B-PV-density",
+        "PV-0",
+        "PV-1",
+        "PV-2",
+        "PV-3",
+        "PV-4",
+        "PV-5",
+        "PV-6",
+        "PV-7",
+        "PV-8",
+        "PV-9",
+        "PV-10",
+        "PV-11"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-dfrequency",
+      "statement": "Direct residue sums of rational frequency kernels",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:dfrequency"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+          "pointer": "/numerics",
+          "sha256": "d81b3538262b7341f6bfd159c82d29093ef20ef5b5c2a67d904ef5cfe3352319"
+        }
+      ],
+      "new_checks": [
+        "D1-residue-I",
+        "D1-residue-K",
+        "D1-residue-T"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-rsspectral",
+      "statement": "Positive continuum integral vs saved oscillatory transform",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:rsspectral"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/RS_response",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "new_checks": [
+        "RS-0",
+        "RS-1",
+        "RS-2",
+        "RS-3"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-heatinverse",
+      "statement": "Independent spectral inverse and curvature-basis conversion",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:heatinverse"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/curved_background_inverse_problem",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        }
+      ],
+      "new_checks": [
+        "E2-heat-scalar-0",
+        "E2-heat-scalar-1",
+        "E2-heat-scalar-2",
+        "E2-heat-Dirac-0",
+        "E2-heat-Dirac-1",
+        "E2-heat-Dirac-2",
+        "E2-heat-Maxwell-0",
+        "E2-heat-Maxwell-1",
+        "E2-heat-Maxwell-2",
+        "E2-spectrum-S2-full",
+        "E2-spectrum-S2-0",
+        "E2-spectrum-S2-1",
+        "E2-spectrum-S2-2",
+        "E2-spectrum-S4-full",
+        "E2-spectrum-S4-0",
+        "E2-spectrum-S4-1",
+        "E2-spectrum-S4-2",
+        "E2-spectrum-S2xR2-full",
+        "E2-spectrum-S2xR2-0",
+        "E2-spectrum-S2xR2-1",
+        "E2-spectrum-S2xR2-2",
+        "E2-spectrum-S2xS2-full",
+        "E2-spectrum-S2xS2-0",
+        "E2-spectrum-S2xS2-1",
+        "E2-spectrum-S2xS2-2",
+        "E2-spectrum-S4xi-full",
+        "E2-spectrum-S4xi-0",
+        "E2-spectrum-S4xi-1",
+        "E2-spectrum-S4xi-2"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-thresholds",
+      "statement": "Derivative at proper-time lower endpoint; matching domain stated",
+      "kind": "derived consequence",
+      "equations": [
+        "eq:thresholds"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/multiplet/proper_time_mass_integrals",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        }
+      ],
+      "new_checks": [
+        "E2-threshold-0",
+        "E2-threshold-1",
+        "E2-threshold-2"
+      ],
+      "qualification": "paired finite checks and saved derivation"
+    },
+    {
+      "id": "P4-A2-loops",
+      "statement": "Generic photoelasticity generates cutoff-dependent probe splitting; the pure material-pullback cancellation does not equalize input speeds",
+      "kind": "conditional consequence of saved fixed-parent calculation",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_loops.json",
+          "pointer": "/numerical",
+          "sha256": "8296507e3e9a86dc9115445237631bcfe250308ea0abe459a84ddcdc7224ad17"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Massive scalar derivatives are off-shell at zero external momentum; kappa_c=0 is the loop preparation."
+    },
+    {
+      "id": "P4-B-metric",
+      "statement": "The TT speed ratio grows with cutoff and the gauge kernel fails for the two normalized preferred-vector prescriptions",
+      "kind": "conditional consequence of saved fixed-parent calculation",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+          "pointer": "",
+          "sha256": "bb04224650207c9daed7b3d8ce98c00342aabc9627ab08b24dd629468bdd2510"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Divergent frequency contacts are not assigned finite zeros; no finite constrained nonlinear metric theory established."
+    },
+    {
+      "id": "P4-B-scalar-gauge",
+      "statement": "Coulomb-gauge off-shell scalar derivative coefficients are not an on-shell scalar-light cone measurement",
+      "kind": "conditional consequence of saved fixed-parent calculation",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json",
+          "pointer": "/regulator_scope",
+          "sha256": "ae4f93e5315a9d3b9113fa82fa4faf9ffebdbb75bcb7f43574cccab6f3bb458c"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Photon regulator and instantaneous subtraction choices remain explicit."
+    },
+    {
+      "id": "P4-D-core",
+      "statement": "A literal point drain at positive quantum pressure has core-dependent divergent density response",
+      "kind": "conditional consequence of saved fixed-parent calculation",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "/static_flow",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "The weak exterior expansion does not determine the homogeneous Yukawa coefficient or microscopic core."
+    },
+    {
+      "id": "P4-D-backreaction",
+      "statement": "Resting matter produces contact or Yukawa density response; a divergence-free spin source does not source potential flow",
+      "kind": "conditional consequence of saved fixed-parent calculation",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "/static_backreaction",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Prescribed source reduction, not autonomous mouth motion."
+    },
+    {
+      "id": "P4-probe-EM-compatible",
+      "statement": "Trapped-wave mechanics is compatible with two-sided dual-EM charge and magnetism without continuous mass intake",
+      "kind": "conditional consequence of saved fixed-parent calculation",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/virial_parent",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Conditional compatibility; no new compact charge, stability or microscopic inertia derivation."
+    },
+    {
+      "id": "P4-gates",
+      "statement": "M1-M7 definitions and A-E retirement or conditional retention",
+      "kind": "imported preregistered criteria and derived gate assessment",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+          "locator": "Sections 2-3 and accepted class outcome entries",
+          "sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Gate outcomes rely on saved fixed-parent results. No held-out data accessed."
+    },
+    {
+      "id": "P4-no-go",
+      "statement": "Every specified A-D parent fails necessary gates; no theorem about every preferred-frame theory",
+      "kind": "scoped derived consequence",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+          "locator": "Sections 2-3 and accepted class outcome entries",
+          "sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Gate outcomes rely on saved fixed-parent results. No held-out data accessed."
+    },
+    {
+      "id": "P4-paths",
+      "statement": "Path A nonlocal determinant/vacuum relaxation and Path B relativistic defect inertia/covariant rim are open; 2PN and blind R3 remain held out",
+      "kind": "open frontier",
+      "equations": [],
+      "evidence": [
+        {
+          "path": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+          "locator": "Sections 2-3 and accepted class outcome entries",
+          "sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+        }
+      ],
+      "new_checks": [],
+      "qualification": "Gate outcomes rely on saved fixed-parent results. No held-out data accessed."
+    }
+  ],
+  "numeric_provenance": "NUMBER_PROVENANCE.json",
+  "figure_provenance": "figures/FIGURE_MANIFEST.json",
+  "historical_reviews": [
+    {
+      "stage": "1A",
+      "literal_verdict": "SCOPED CLEAR",
+      "scope": "Historical class-A artifacts and specified loop/source checks",
+      "source": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+      "source_sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+    },
+    {
+      "stage": "1B",
+      "literal_verdict": "REVISE",
+      "scope": "Historical PV claim precision; audited closeout folded corrections without a new review verdict",
+      "source": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+      "source_sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+    },
+    {
+      "stage": "1C",
+      "literal_verdict": "REVISE",
+      "scope": "Historical dimensional prose; audited fold retained the expected point-particle volume offset",
+      "source": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+      "source_sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+    },
+    {
+      "stage": "1D",
+      "literal_verdict": "SCOPED CLEAR",
+      "scope": "Historical fluid, ray, loop and canonical-sector calculations",
+      "source": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+      "source_sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+    },
+    {
+      "stage": "1E",
+      "literal_verdict": "SCOPED CLEAR",
+      "scope": "Historical braneworld, covariant induced gravity and cavity calculations",
+      "source": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+      "source_sha256": "959789796154135ae923fadd1aeeb062259bc1998a075e22400ee1f5900e27f3"
+    }
+  ],
+  "review_label": "AI-assisted independent technical reviews, not external peer review",
+  "new_package_review": "Round 2 literal verdict REVISE, per user-provided independent non-author Claude Opus review and orchestrator-audit summary: zero physics errors or number drift; B2, B3 and eight non-blocking findings closed. Remaining spectral-check repair and supplied polish are recorded in reviews/ROUND2_DISPOSITION.md. Full review text was not supplied here. Fresh orchestrator audit and Round 3 non-author review remain pending."
+}

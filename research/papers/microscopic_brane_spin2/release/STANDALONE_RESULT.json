@@ -1,0 +1,1708 @@
+{
+  "archive_sha256": "738ecb2c8b7152c11399211884ecad15c88bf494ae0eff80bf6762b57d34b0ef",
+  "baseline": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+  "scope": "Fresh extraction and rebuild with no Git or network call, followed by fresh new-paper CAS when explicitly requested. Historical producers remain inert.",
+  "fresh_suite_requested": true,
+  "commands": [
+    [
+      "/usr/bin/python3",
+      "reproduce.py",
+      "--input",
+      ".",
+      "--output",
+      "build"
+    ],
+    [
+      "/usr/bin/python3",
+      "calculations/run_verification.py",
+      "--input",
+      "calculations/verification_inputs.json",
+      "--output",
+      "_scratch/fresh-verification"
+    ],
+    [
+      "/usr/bin/python3",
+      "validate_package.py",
+      "--input",
+      ".",
+      "--output",
+      "validation"
+    ]
+  ],
+  "counts": {
+    "checks": 322,
+    "passed": 322,
+    "fresh_paired": {
+      "counts": {
+        "algebraic": 190,
+        "dimensional": 32,
+        "quadrature": 70
+      },
+      "falsifiable_positive_checks": 292,
+      "structural_checks": 2,
+      "negative_controls": 40,
+      "negative_control_counts": {
+        "mutation": 8,
+        "dimensional": 32
+      },
+      "total": 334
+    }
+  },
+  "checks": [
+    {
+      "file": "AUTHOR_REPORT.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "CLAIM_EVIDENCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "CLAIM_EVIDENCE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "EQUATIONS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "LITERATURE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "LITERATURE_VERIFICATION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "NOTATION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "NUMBER_PROVENANCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "OBSERVATIONAL_INPUTS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "OUTLINE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "OUTPUT_HASHES.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "PARAMETER_LEDGER.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "README.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "REPRODUCIBILITY.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "SOURCE_MANIFEST.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "SOURCE_SELECTION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "appendices.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/BUILD_RESULT.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/manuscript-extracted.txt",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/manuscript.log",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build/pdfinfo.txt",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build_claims.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build_metadata.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build_paper.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "build_tables.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/README.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/compare_engines.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/derived_numbers.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/prepare_inputs.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/pv_density.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/pv_density.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/VERIFICATION_RUNS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verification_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_geometry_sympy.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_geometry_wolfram.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_quadrature_sympy.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_quadrature_wolfram.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_supplement_sympy.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_supplement_wolfram.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_sympy.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/results/verify_wolfram.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/run_verification.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verification_inputs.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_geometry_sympy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_geometry_wolfram.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_quadrature_sympy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_quadrature_wolfram.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_supplement_sympy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_supplement_wolfram.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_sympy.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "calculations/verify_wolfram.wl",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "capture_verification.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "common.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "equation_catalog.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/docs/notes/paper4_microscopic_emergent_spin2_notes_2026-11-30.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/docs/notes/paper4_stage1_preregistration_2026-12-01.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/docs/notes/trapped_wave_and_relativistic_brane_pivot_2026-12-01.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/LITERATURE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/NUMBER_PROVENANCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/manuscript.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/gliding_mouth_0pn/references.bib",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/CLAIM_EVIDENCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/LITERATURE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/LITERATURE_VERIFICATION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/NOTATION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/NUMBER_PROVENANCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/OBSERVATIONAL_INPUTS.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/PARAMETER_LEDGER.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/appendices.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/build_claims.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/build_paper.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/build_tables.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/capture_verification.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/equation_catalog.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/finalize_report.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/manuscript.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/pack_release.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/prepare_numbers.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/record_visual_review.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/references.bib",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/render_figures.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/reproduce.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/snapshot_baseline.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/standalone_check.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/relativistic_1pn_obstructions/validate_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/CLAIM_EVIDENCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/LITERATURE.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/NUMBER_PROVENANCE.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/appendices.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/manuscript.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/papers/two_sided_charge_light/references.bib",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_checks.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_class_a.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_dimensions.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_loops.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_plot.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_variations.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_initial_history.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v3.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_v2_history.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_class_c.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_shift.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_special_probes.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_checks.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_class_d.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_final_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_foundations.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_initial_history.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_boundary_check.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_checks.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_class_e.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_final_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_foundations.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_induced_metric.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_initial_history.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_junction_variation.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_observables.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_summary.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/scripts/s11c_guarded_run.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1a_class_a.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1a_class_a_methods.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1b_class_b.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1b_class_b_methods.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1c_class_c.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1c_class_c_methods.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1d_class_d.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1d_class_d_methods.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1e_class_e.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/reports/paper4_stage1e_class_e_methods.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_a1.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_a1_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_a2.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_a2_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_checks.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_checks_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_closeout.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_closeout_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_dimensions.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_dimensions_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_loops.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_loops_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_plot.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_plot_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_refresh.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_refresh_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_variations.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1a_variations_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_covariant.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_covariant_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_dispersive_metric.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_dispersive_metric_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_foundations.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_foundations_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_foundations_v2.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_package_v2.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_package_v2_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_package_v3.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_package_v3_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_partial_plot.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_pv_scan.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_pv_scan_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_review_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_review_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_sqed.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_sqed_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_sqed_v2.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_sqed_v3.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_sqed_v3_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1b_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_foundations.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_foundations_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_parent.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_review_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_review_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_shift.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_shift_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_special_probes.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_special_probes_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_static_boost.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_static_boost_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_tensor.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1c_tensor_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_checks.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_checks_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_classical.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_classical_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_classical_v2.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_classical_v2_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_closeout.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_closeout_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_complete_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_complete_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_final_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_final_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_foundations.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_foundations_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_loops.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_loops_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1d_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_boundary_check.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_boundary_check_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_brane.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_brane_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_checks.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_checks_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_closeout.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_closeout_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_complete_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_complete_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_final_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_final_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_foundations.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_foundations_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_heat_kernel.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_heat_kernel_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_induced_metric.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_induced_metric_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_junction_variation.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_junction_variation_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_observables.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_observables_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_package_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_probe.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_probe_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_summary.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "evidence/software/stage1_solver/tools/paper4_stage1e_summary_config.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/FIGURE_MANIFEST.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/braneworlds.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/induced_frontier.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/obstructions.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/preferred_frame_loops.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/pv_scan.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "figures/trapped_waves.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "finalize_report.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "manuscript.pdf",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "manuscript.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "number_selection.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "numbers.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "pack_release.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "prepare_numbers.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "record_visual_review.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "references.bib",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "render_figures.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "render_review.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reproduce.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "requirements.txt",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/ROUND1_DISPOSITION.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "reviews/ROUND2_DISPOSITION.md",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "scripts/s11c_guarded_run.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "snapshot_baseline.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "standalone_check.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "tables/coverage.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "tables/gates.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "tables/ledger.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "tables/notation.tex",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validate_package.py",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validation/ENVIRONMENT.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validation/VALIDATION.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "validation/VISUAL_REVIEW.json",
+      "phase": "extracted integrity",
+      "ok": true
+    },
+    {
+      "file": "manuscript.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "69c4fe8eb1855e1c7e35e68c1a09ff7260bf02b13a423a4b3ec0ca1363316011",
+      "actual": "69c4fe8eb1855e1c7e35e68c1a09ff7260bf02b13a423a4b3ec0ca1363316011"
+    },
+    {
+      "file": "numbers.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "031f6b52258bcecc4b776ef6a2df308f539ff1ed1b2c65db73cab8dbb9c2d32b",
+      "actual": "031f6b52258bcecc4b776ef6a2df308f539ff1ed1b2c65db73cab8dbb9c2d32b"
+    },
+    {
+      "file": "NUMBER_PROVENANCE.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "550a7103f16fc2769342a09bf94fba3f06e7ed2227668c800ac29ed07e959bff",
+      "actual": "550a7103f16fc2769342a09bf94fba3f06e7ed2227668c800ac29ed07e959bff"
+    },
+    {
+      "file": "number_selection.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "0b8a500cde979629b8d3f059cdf3eed66af55c9fbc6a7c5099c0a1c164e64131",
+      "actual": "0b8a500cde979629b8d3f059cdf3eed66af55c9fbc6a7c5099c0a1c164e64131"
+    },
+    {
+      "file": "PARAMETER_LEDGER.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "e1b7c6ce3ffa523c64b69c064776bc356661079055baca86aa08d119293e264d",
+      "actual": "e1b7c6ce3ffa523c64b69c064776bc356661079055baca86aa08d119293e264d"
+    },
+    {
+      "file": "NOTATION.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "cb11e6754aea2d509f6b2c20965f00269f4906c59fe76eeab6563862526381f6",
+      "actual": "cb11e6754aea2d509f6b2c20965f00269f4906c59fe76eeab6563862526381f6"
+    },
+    {
+      "file": "OBSERVATIONAL_INPUTS.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "6218b61deec73949584f2cb53f41aaa0523b0ab9736de7949d9e8317648f06ab",
+      "actual": "6218b61deec73949584f2cb53f41aaa0523b0ab9736de7949d9e8317648f06ab"
+    },
+    {
+      "file": "EQUATIONS.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "653f5c754444eab90bceba080f1946bb06ca4d16230bc6a887ce62c03f2b83fd",
+      "actual": "653f5c754444eab90bceba080f1946bb06ca4d16230bc6a887ce62c03f2b83fd"
+    },
+    {
+      "file": "CLAIM_EVIDENCE.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "388aa034d7ce59f32100a3f2af8e8554791a7c765323ad1ec9de113104b80d35",
+      "actual": "388aa034d7ce59f32100a3f2af8e8554791a7c765323ad1ec9de113104b80d35"
+    },
+    {
+      "file": "CLAIM_EVIDENCE.md",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "24b3dfb1ef7beb6931c45ec5e2a5db0f0c9d67afca495a6d19ebf35f176bebf0",
+      "actual": "24b3dfb1ef7beb6931c45ec5e2a5db0f0c9d67afca495a6d19ebf35f176bebf0"
+    },
+    {
+      "file": "calculations/derived_numbers.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "6be5807abcb2af6c7c753e1c15f608c8bb09812906b9a356304fcaa65140d264",
+      "actual": "6be5807abcb2af6c7c753e1c15f608c8bb09812906b9a356304fcaa65140d264"
+    },
+    {
+      "file": "figures/FIGURE_MANIFEST.json",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "e0cc1a89ad2a0f75340ebe37be4e4c34f5b1436553097f6a5d607f9e15cd6353",
+      "actual": "e0cc1a89ad2a0f75340ebe37be4e4c34f5b1436553097f6a5d607f9e15cd6353"
+    },
+    {
+      "file": "figures/braneworlds.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "f94cf3eb6bd312321110df7c6d1f60645e5f489899894093f53ae7a298c6c650",
+      "actual": "f94cf3eb6bd312321110df7c6d1f60645e5f489899894093f53ae7a298c6c650"
+    },
+    {
+      "file": "figures/induced_frontier.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "78cc9e67c9d160b972064f62b1cae678211cfeddda5916030ff6254775554761",
+      "actual": "78cc9e67c9d160b972064f62b1cae678211cfeddda5916030ff6254775554761"
+    },
+    {
+      "file": "figures/obstructions.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "725bb55d0f5e4c561fe0a689c00f0172517ca8993a88e02a52dfe45a29756ccd",
+      "actual": "725bb55d0f5e4c561fe0a689c00f0172517ca8993a88e02a52dfe45a29756ccd"
+    },
+    {
+      "file": "figures/preferred_frame_loops.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "02373fc2b13c081fadea7f8111ed25a5a0d6e1539cf493241b98c8bc665341c8",
+      "actual": "02373fc2b13c081fadea7f8111ed25a5a0d6e1539cf493241b98c8bc665341c8"
+    },
+    {
+      "file": "figures/pv_scan.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "8a31b218415bcd788186fc8c3179b22baf36599b25569f7e2ce659164bc5b825",
+      "actual": "8a31b218415bcd788186fc8c3179b22baf36599b25569f7e2ce659164bc5b825"
+    },
+    {
+      "file": "figures/trapped_waves.pdf",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "39c4b96c464b72cb28f821b417b8ed9cdf0c51f58952dedbefef586b9777f3b3",
+      "actual": "39c4b96c464b72cb28f821b417b8ed9cdf0c51f58952dedbefef586b9777f3b3"
+    },
+    {
+      "file": "tables/coverage.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "7ca06d93b4f8a07b932d4f7a2486d618fba3e90450fdf25151e3017d3330fa1d",
+      "actual": "7ca06d93b4f8a07b932d4f7a2486d618fba3e90450fdf25151e3017d3330fa1d"
+    },
+    {
+      "file": "tables/gates.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "e69380c192c7915a1575fbb85aa07d16efce83073235f3205160a7a8e4bc8523",
+      "actual": "e69380c192c7915a1575fbb85aa07d16efce83073235f3205160a7a8e4bc8523"
+    },
+    {
+      "file": "tables/ledger.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "1bd12c61336ea3a48da7922a66418f8449080bae62303d5d663180d167b5f1a5",
+      "actual": "1bd12c61336ea3a48da7922a66418f8449080bae62303d5d663180d167b5f1a5"
+    },
+    {
+      "file": "tables/notation.tex",
+      "phase": "regenerated byte identity",
+      "ok": true,
+      "expected": "8e65de0a56af1d914a8bc2cdb21a81728c922457b870a46595507a2eeb6dacca",
+      "actual": "8e65de0a56af1d914a8bc2cdb21a81728c922457b870a46595507a2eeb6dacca"
+    },
+    {
+      "file": "paired suite",
+      "phase": "fresh cross-engine suite",
+      "ok": true
+    },
+    {
+      "file": "validation",
+      "phase": "standalone package validation",
+      "ok": true
+    }
+  ],
+  "failures": []
+}

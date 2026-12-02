@@ -1,0 +1,10 @@
+{
+  "base_commit": "54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+  "base_dimensions": ["M", "L", "T", "Q", "Theta"],
+  "dimensions": {
+    "u": [0, 1, 0, 0, 0],
+    "theta": [0, 0, 0, 0, 1],
+    "energy_density": [1, -1, -2, 0, 0]
+  },
+  "figure_output": "software/stage1_solver/reports/figures/paper4_stage1a_dimensions.png"
+}

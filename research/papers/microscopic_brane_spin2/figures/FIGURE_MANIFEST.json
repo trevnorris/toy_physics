@@ -1,0 +1,134 @@
+{
+  "baseline": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+  "renderer_sha256": "5106e16353392378bf88dae5e98c2910da22ded00fcb7b040a75e7c64659cbc0",
+  "figures": [
+    {
+      "name": "obstructions",
+      "sha256": "725bb55d0f5e4c561fe0a689c00f0172517ca8993a88e02a52dfe45a29756ccd",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a1.json",
+          "pointer": "/omega_squared_roots",
+          "sha256": "6d498d49cc80ae915c82ad146d841d24665d5ebd9fd6e52f12640e020192d0e0"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1a_a2.json",
+          "pointer": "/modes",
+          "sha256": "3c79bf580632a0516ed7dfd34dc48ec7f2cac0af8629cd6b72c279586abcfb95"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_dispersive_metric.json",
+          "pointer": "/numerical",
+          "sha256": "bb04224650207c9daed7b3d8ce98c00342aabc9627ab08b24dd629468bdd2510"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json",
+          "pointer": "/helicity",
+          "sha256": "2274fdc9fe8bd5c13c17c06d2864d4791acc384f0567a8ee29fb7bf12c635088"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_classical_v2.json",
+          "pointer": "/characteristics",
+          "sha256": "0b1613f9d240a6e10191f0743223b0f3c092e23212b6b10f043467fcec7c3f22"
+        }
+      ],
+      "scope": "Qualitative summaries of saved fixed-parent mode and response records; no numerical gate score."
+    },
+    {
+      "name": "pv_scan",
+      "sha256": "8a31b218415bcd788186fc8c3179b22baf36599b25569f7e2ce659164bc5b825",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1b_pv_scan.json",
+          "pointer": "/rows",
+          "sha256": "89b3654053d80303390929919f1ba3076b2ea67cfe063c24ba49e19a3205a87d"
+        }
+      ],
+      "scope": "Saved PV-mass and radial-cutoff scans; square-root guide anchored to final Case 5 point."
+    },
+    {
+      "name": "preferred_frame_loops",
+      "sha256": "02373fc2b13c081fadea7f8111ed25a5a0d6e1539cf493241b98c8bc665341c8",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json",
+          "pointer": "/boosted_pair",
+          "sha256": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1d_loops.json",
+          "pointer": "/numerics",
+          "sha256": "d81b3538262b7341f6bfd159c82d29093ef20ef5b5c2a67d904ef5cfe3352319"
+        }
+      ],
+      "scope": "Left evaluates saved exact boost expressions at stated illustrative parameters; right uses saved refined loops only."
+    },
+    {
+      "name": "braneworlds",
+      "sha256": "f94cf3eb6bd312321110df7c6d1f60645e5f489899894093f53ae7a298c6c650",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/DGP_response/quadratures",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/RS_response/quadratures",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/radion_from_parent/scalar_relative_strength",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_brane.json",
+          "pointer": "/DGP_response/static_F",
+          "sha256": "8be0b6eb4de19fbb4123c42bb4bea993df9f3e9f97cdcffb289f6a05aab57959"
+        }
+      ],
+      "scope": "DGP closed-form continuum curve evaluates the saved Ci/Si expression under five saved quadrature markers. RS points are saved quadratures; radion curve evaluates saved scalar strength, with warp scale absorbed into separation."
+    },
+    {
+      "name": "induced_frontier",
+      "sha256": "78cc9e67c9d160b972064f62b1cae678211cfeddda5916030ff6254775554761",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+          "pointer": "/multiplet",
+          "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_induced_metric.json",
+          "pointer": "/Hessian_off_axis_and_poles/mass2_squared",
+          "sha256": "4cf048b6c3fbe1d928489ee2957045321923b4ec53537291f41c6c095a19c2f7"
+        }
+      ],
+      "scope": "Saved heat weights and local mass relation evaluated for two explicitly chosen populations. No full nonlocal spectrum is plotted."
+    },
+    {
+      "name": "trapped_waves",
+      "sha256": "39c4b96c464b72cb28f821b417b8ed9cdf0c51f58952dedbefef586b9777f3b3",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/bouncing_ray_checks",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/virial_parent/energy_log_slope",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/paper4_stage1e_probe.json",
+          "pointer": "/rigid_coordinate_cavities",
+          "sha256": "418c002bc812352ec2c7bb6e6b597568f2506960d8ec37167ea3aefc69582bd9"
+        }
+      ],
+      "scope": "Saved DOP853 results, analytic virial locus at q=1, and saved scalar/PEC eigenvalues including multiplicities."
+    }
+  ],
+  "policy": "Only snapshotted JSON data or explicit evaluations of its analytic expressions; no historical program execution."
+}

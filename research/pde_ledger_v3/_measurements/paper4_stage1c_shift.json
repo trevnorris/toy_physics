@@ -1,0 +1,62 @@
+{
+  "base_commit": "48bee99ef779e9902ba946fe47a6c0dfcb45290c",
+  "scalar_shift_block": [
+    [
+      "-M_eff2*k**2*(-Lambda_HL**2*c_2**2 + 2*Lambda_HL**2*lambda_HL*v_order**2*wz**2 - Lambda_HL**2*v_order**2*wz**2 + 8*beta_1*c_2**2*k**2 + 3*beta_2*c_2**2*k**2)/Lambda_HL**2",
+      "-2*M_eff2*k**2*lambda_HL*v_order*wz",
+      "2*M_eff2*c_2**2*k**2"
+    ],
+    [
+      "-2*M_eff2*k**2*lambda_HL*v_order*wz",
+      "-2*M_eff2*k**2*(lambda_HL - 1)",
+      "0"
+    ],
+    [
+      "2*M_eff2*c_2**2*k**2",
+      "0",
+      "2*M_eff2*alpha_HL*c_2**2*k**2"
+    ]
+  ],
+  "source_per_mass": [
+    [
+      "c_m*v_order**2*wx**2/(2*sqrt(c_m**2 - v_order**2*wx**2 - v_order**2*wz**2))"
+    ],
+    [
+      "c_m*v_order*wz/sqrt(c_m**2 - v_order**2*wx**2 - v_order**2*wz**2)"
+    ],
+    [
+      "-c_m**3/sqrt(c_m**2 - v_order**2*wx**2 - v_order**2*wz**2)"
+    ]
+  ],
+  "solution_first_order": [
+    [
+      "Lambda_HL**2*c_m**2/(M_eff2*c_2**2*k**2*(-Lambda_HL**2*alpha_HL + 2*Lambda_HL**2 + 8*alpha_HL*beta_1*k**2 + 3*alpha_HL*beta_2*k**2))"
+    ],
+    [
+      "v_order*wz*(-Lambda_HL**2*alpha_HL*c_2**2 + 2*Lambda_HL**2*c_2**2 - 2*Lambda_HL**2*c_m**2*lambda_HL + 8*alpha_HL*beta_1*c_2**2*k**2 + 3*alpha_HL*beta_2*c_2**2*k**2)/(2*M_eff2*c_2**2*k**2*(lambda_HL - 1)*(-Lambda_HL**2*alpha_HL + 2*Lambda_HL**2 + 8*alpha_HL*beta_1*k**2 + 3*alpha_HL*beta_2*k**2))"
+    ],
+    [
+      "c_m**2*(-Lambda_HL**2 + 8*beta_1*k**2 + 3*beta_2*k**2)/(2*M_eff2*c_2**2*k**2*(-Lambda_HL**2*alpha_HL + 2*Lambda_HL**2 + 8*alpha_HL*beta_1*k**2 + 3*alpha_HL*beta_2*k**2))"
+    ]
+  ],
+  "C_L_k": "(-Lambda_HL**2*alpha_HL*c_2**2 + 2*Lambda_HL**2*c_2**2 - 2*Lambda_HL**2*c_m**2*lambda_HL + 8*alpha_HL*beta_1*c_2**2*k**2 + 3*alpha_HL*beta_2*c_2**2*k**2)/(2*M_eff2*c_2**2*(lambda_HL - 1)*(-Lambda_HL**2*alpha_HL + 2*Lambda_HL**2 + 8*alpha_HL*beta_1*k**2 + 3*alpha_HL*beta_2*k**2))",
+  "C_L_curvature_notation": "(alpha_HL*b_curv*c_2**2*k**2 - alpha_HL*c_2**2 + 2*c_2**2 - 2*c_m**2*lambda_HL)/(2*M_eff2*c_2**2*(lambda_HL - 1)*(alpha_HL*b_curv*k**2 - alpha_HL + 2))",
+  "C_L_0": "(alpha_HL*c_2**2 - 2*c_2**2 + 2*c_m**2*lambda_HL)/(2*M_eff2*c_2**2*(alpha_HL - 2)*(lambda_HL - 1))",
+  "C_L_infinite_k": "1/(2*M_eff2*(lambda_HL - 1))",
+  "partial_fraction_residual": "0",
+  "radial_generator": "-(alpha_HL**2*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 4*alpha_HL*b_curv*c_m**2*lambda_HL*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 4*alpha_HL*b_curv*c_m**2*lambda_HL - 4*alpha_HL*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 2*alpha_HL*c_m**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 4*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 4*c_m**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)))*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(16*pi*M_eff2*c_2**2*r*(alpha_HL - 2)**2*(lambda_HL - 1))",
+  "position_shift_per_mass_coefficient_v": "-(2*alpha_HL**2*sqrt(b_curv)*c_2**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 3*alpha_HL**2*sqrt(b_curv)*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 4*alpha_HL*b_curv**(3/2)*c_m**2*lambda_HL*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 4*alpha_HL*b_curv**(3/2)*c_m**2*lambda_HL - 8*alpha_HL*sqrt(b_curv)*c_2**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 12*alpha_HL*sqrt(b_curv)*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 2*alpha_HL*sqrt(b_curv)*c_m**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 4*alpha_HL*b_curv*c_m**2*lambda_HL*r*sqrt(-1 + 2/alpha_HL) + 8*sqrt(b_curv)*c_2**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 12*sqrt(b_curv)*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 4*sqrt(b_curv)*c_m**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)))*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(16*pi*M_eff2*sqrt(b_curv)*c_2**2*r**3*(alpha_HL - 2)**2*(lambda_HL - 1))",
+  "position_shift_per_mass_coefficient_vradial_rhat": "-(2*alpha_HL**2*b_curv**(3/2)*c_2**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - alpha_HL**2*b_curv**(3/2)*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 12*alpha_HL*b_curv**(5/2)*c_m**2*lambda_HL*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 12*alpha_HL*b_curv**(5/2)*c_m**2*lambda_HL - 8*alpha_HL*b_curv**(3/2)*c_2**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 4*alpha_HL*b_curv**(3/2)*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 2*alpha_HL*b_curv**(3/2)*c_m**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 4*alpha_HL*b_curv**(3/2)*c_m**2*lambda_HL*r**2 - 12*alpha_HL*b_curv**2*c_m**2*lambda_HL*r*sqrt(-1 + 2/alpha_HL) + 8*b_curv**(3/2)*c_2**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 4*b_curv**(3/2)*c_2**2*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 4*b_curv**(3/2)*c_m**2*lambda_HL*r**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 8*b_curv**(3/2)*c_m**2*lambda_HL*r**2)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(16*pi*M_eff2*b_curv**(3/2)*c_2**2*r**3*(alpha_HL - 2)**2*(lambda_HL - 1))",
+  "first_order_equation_residual": [
+    [
+      "0"
+    ],
+    [
+      "0"
+    ],
+    [
+      "0"
+    ]
+  ],
+  "scope": "Generic lambda!=1, 0<alpha<2, positive b for decaying Yukawa form. N_i(k)=m[-P_T/M_eff2+C_L(k)P_L]w/k^2. Static spin is transverse and unchanged. The separate time-gauge-locus solution is in special_probes."
+}

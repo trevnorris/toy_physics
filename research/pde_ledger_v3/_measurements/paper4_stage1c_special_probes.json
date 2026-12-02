@@ -1,0 +1,593 @@
+{
+  "base_commit": "48bee99ef779e9902ba946fe47a6c0dfcb45290c",
+  "degenerate_scalar_blocks": [
+    {
+      "model": "C1",
+      "lambda": "1/3",
+      "scalar_kernel": [
+        [
+          "-(-12*K_B*gamma_B*k**2 + 12*K_B*k**2 + 24*K_R*k**4 + 9*K_Ric*k**4 - 4*omega**2*rho_E)/6",
+          "-2*I*k**2*omega*rho_E/3"
+        ],
+        [
+          "2*I*k**2*omega*rho_E/3",
+          "2*k**4*rho_E/3"
+        ]
+      ],
+      "determinant": "-k**6*rho_E*(-4*K_B*gamma_B + 4*K_B + 8*K_R*k**2 + 3*K_Ric*k**2)/3",
+      "omega_poles": []
+    },
+    {
+      "model": "C1",
+      "lambda": 1,
+      "scalar_kernel": [
+        [
+          "-(-4*K_B*gamma_B*k**2 + 4*K_B*k**2 + 8*K_R*k**4 + 3*K_Ric*k**4 + 4*omega**2*rho_E)/2",
+          "-2*I*k**2*omega*rho_E"
+        ],
+        [
+          "2*I*k**2*omega*rho_E",
+          "0"
+        ]
+      ],
+      "determinant": "-4*k**4*omega**2*rho_E**2",
+      "omega_poles": [
+        "0"
+      ]
+    },
+    {
+      "model": "C2",
+      "lambda": "1/3",
+      "alpha": "alpha_HL",
+      "scalar_kernel": [
+        [
+          "-M_eff2*(-3*Lambda_HL**2*c_2**2*k**2 - Lambda_HL**2*omega**2 + 24*beta_1*c_2**2*k**4 + 9*beta_2*c_2**2*k**4)/(3*Lambda_HL**2)",
+          "-2*M_eff2*k*omega/3",
+          "2*M_eff2*c_2**2*k**2"
+        ],
+        [
+          "-2*M_eff2*k*omega/3",
+          "4*M_eff2*k**2/3",
+          "0"
+        ],
+        [
+          "2*M_eff2*c_2**2*k**2",
+          "0",
+          "2*M_eff2*alpha_HL*c_2**2*k**2"
+        ]
+      ],
+      "determinant": "-8*M_eff2**3*c_2**4*k**6*(-Lambda_HL**2*alpha_HL + 2*Lambda_HL**2 + 8*alpha_HL*beta_1*k**2 + 3*alpha_HL*beta_2*k**2)/(3*Lambda_HL**2)",
+      "omega_poles": []
+    },
+    {
+      "model": "C2",
+      "lambda": 1,
+      "alpha": "alpha_HL",
+      "scalar_kernel": [
+        [
+          "-M_eff2*(-Lambda_HL**2*c_2**2*k**2 + Lambda_HL**2*omega**2 + 8*beta_1*c_2**2*k**4 + 3*beta_2*c_2**2*k**4)/Lambda_HL**2",
+          "-2*M_eff2*k*omega",
+          "2*M_eff2*c_2**2*k**2"
+        ],
+        [
+          "-2*M_eff2*k*omega",
+          "0",
+          "0"
+        ],
+        [
+          "2*M_eff2*c_2**2*k**2",
+          "0",
+          "2*M_eff2*alpha_HL*c_2**2*k**2"
+        ]
+      ],
+      "determinant": "-8*M_eff2**3*alpha_HL*c_2**2*k**4*omega**2",
+      "omega_poles": [
+        "0"
+      ]
+    },
+    {
+      "model": "C2",
+      "lambda": "lambda_HL",
+      "alpha": 0,
+      "scalar_kernel": [
+        [
+          "-M_eff2*(-Lambda_HL**2*c_2**2*k**2 + 2*Lambda_HL**2*lambda_HL*omega**2 - Lambda_HL**2*omega**2 + 8*beta_1*c_2**2*k**4 + 3*beta_2*c_2**2*k**4)/Lambda_HL**2",
+          "-2*M_eff2*k*lambda_HL*omega",
+          "2*M_eff2*c_2**2*k**2"
+        ],
+        [
+          "-2*M_eff2*k*lambda_HL*omega",
+          "-2*M_eff2*k**2*(lambda_HL - 1)",
+          "0"
+        ],
+        [
+          "2*M_eff2*c_2**2*k**2",
+          "0",
+          "0"
+        ]
+      ],
+      "determinant": "8*M_eff2**3*c_2**4*k**6*(lambda_HL - 1)",
+      "omega_poles": []
+    },
+    {
+      "model": "C2",
+      "lambda": "1/3",
+      "alpha": 2,
+      "scalar_kernel": [
+        [
+          "-M_eff2*(-3*Lambda_HL**2*c_2**2*k**2 - Lambda_HL**2*omega**2 + 24*beta_1*c_2**2*k**4 + 9*beta_2*c_2**2*k**4)/(3*Lambda_HL**2)",
+          "-2*M_eff2*k*omega/3",
+          "2*M_eff2*c_2**2*k**2"
+        ],
+        [
+          "-2*M_eff2*k*omega/3",
+          "4*M_eff2*k**2/3",
+          "0"
+        ],
+        [
+          "2*M_eff2*c_2**2*k**2",
+          "0",
+          "4*M_eff2*c_2**2*k**2"
+        ]
+      ],
+      "determinant": "-16*M_eff2**3*c_2**4*k**8*(8*beta_1 + 3*beta_2)/(3*Lambda_HL**2)",
+      "omega_poles": []
+    }
+  ],
+  "extra_nullities": [
+    {
+      "locus": "C1_trace_Weyl",
+      "nullity": 2,
+      "nullspace": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "10*I/7"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "locus": "C2_anisotropic_Weyl",
+      "nullity": 4,
+      "nullspace": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-10/7"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-10/7"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-20/7"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-2"
+          ],
+          [
+            "-2"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      ]
+    },
+    {
+      "locus": "C2_time_gauge",
+      "nullity": 4,
+      "nullspace": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-10/7"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-10/7"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "-20/7"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "200/49"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "1"
+          ]
+        ]
+      ]
+    }
+  ],
+  "Maxwell_characteristic": {
+    "parent": "(A0**2*g_x**2*g_y**2*g_z*k**2 + 2*A0*Ax*Nx_cov*g_x*g_y**2*g_z*k**2 + 2*A0*Ay*Ny_cov*g_x**2*g_y*g_z*k**2 - 2*A0*Az*g_x**2*g_y**2*g_z*k*omega - Ax**2*N_lapse**2*c_gamma**2*g_x*g_y**2*g_z*k**2 + Ax**2*Nx_cov**2*g_y**2*g_z*k**2 + Ax**2*Nz_cov**2*g_x*g_y**2*k**2 + 2*Ax**2*Nz_cov*g_x*g_y**2*g_z*k*omega + Ax**2*g_x*g_y**2*g_z**2*omega**2 + 2*Ax*Ay*Nx_cov*Ny_cov*g_x*g_y*g_z*k**2 - 2*Ax*Az*Nx_cov*g_x*g_y**2*g_z*k*omega - Ay**2*N_lapse**2*c_gamma**2*g_x**2*g_y*g_z*k**2 + Ay**2*Ny_cov**2*g_x**2*g_z*k**2 + Ay**2*Nz_cov**2*g_x**2*g_y*k**2 + 2*Ay**2*Nz_cov*g_x**2*g_y*g_z*k*omega + Ay**2*g_x**2*g_y*g_z**2*omega**2 - 2*Ay*Az*Ny_cov*g_x**2*g_y*g_z*k*omega + Az**2*g_x**2*g_y**2*g_z*omega**2)/(2*N_lapse*c_gamma**2*g_x**(3/2)*g_y**(3/2)*g_z**(3/2)*mu_0)",
+    "full_H": [
+      [
+        "-sqrt(g_y)*(N_lapse**2*c_gamma**2*g_x*g_z*k**2 - Nx_cov**2*g_z*k**2 - Nz_cov**2*g_x*k**2 - 2*Nz_cov*g_x*g_z*k*omega - g_x*g_z**2*omega**2)/(N_lapse*c_gamma**2*g_x**(3/2)*g_z**(3/2)*mu_0)",
+        "Nx_cov*Ny_cov*k**2/(N_lapse*c_gamma**2*sqrt(g_x)*sqrt(g_y)*sqrt(g_z)*mu_0)",
+        "Nx_cov*sqrt(g_y)*k**2/(N_lapse*c_gamma**2*sqrt(g_x)*sqrt(g_z)*mu_0)",
+        "-Nx_cov*sqrt(g_y)*k*omega/(N_lapse*c_gamma**2*sqrt(g_x)*sqrt(g_z)*mu_0)"
+      ],
+      [
+        "Nx_cov*Ny_cov*k**2/(N_lapse*c_gamma**2*sqrt(g_x)*sqrt(g_y)*sqrt(g_z)*mu_0)",
+        "-sqrt(g_x)*(N_lapse**2*c_gamma**2*g_y*g_z*k**2 - Ny_cov**2*g_z*k**2 - Nz_cov**2*g_y*k**2 - 2*Nz_cov*g_y*g_z*k*omega - g_y*g_z**2*omega**2)/(N_lapse*c_gamma**2*g_y**(3/2)*g_z**(3/2)*mu_0)",
+        "Ny_cov*sqrt(g_x)*k**2/(N_lapse*c_gamma**2*sqrt(g_y)*sqrt(g_z)*mu_0)",
+        "-Ny_cov*sqrt(g_x)*k*omega/(N_lapse*c_gamma**2*sqrt(g_y)*sqrt(g_z)*mu_0)"
+      ],
+      [
+        "Nx_cov*sqrt(g_y)*k**2/(N_lapse*c_gamma**2*sqrt(g_x)*sqrt(g_z)*mu_0)",
+        "Ny_cov*sqrt(g_x)*k**2/(N_lapse*c_gamma**2*sqrt(g_y)*sqrt(g_z)*mu_0)",
+        "sqrt(g_x)*sqrt(g_y)*k**2/(N_lapse*c_gamma**2*sqrt(g_z)*mu_0)",
+        "-sqrt(g_x)*sqrt(g_y)*k*omega/(N_lapse*c_gamma**2*sqrt(g_z)*mu_0)"
+      ],
+      [
+        "-Nx_cov*sqrt(g_y)*k*omega/(N_lapse*c_gamma**2*sqrt(g_x)*sqrt(g_z)*mu_0)",
+        "-Ny_cov*sqrt(g_x)*k*omega/(N_lapse*c_gamma**2*sqrt(g_y)*sqrt(g_z)*mu_0)",
+        "-sqrt(g_x)*sqrt(g_y)*k*omega/(N_lapse*c_gamma**2*sqrt(g_z)*mu_0)",
+        "sqrt(g_x)*sqrt(g_y)*omega**2/(N_lapse*c_gamma**2*sqrt(g_z)*mu_0)"
+      ]
+    ],
+    "Gauss_eliminated_transverse_H": [
+      [
+        "-sqrt(g_y)*(N_lapse**2*c_gamma**2*g_z*k**2 - Nz_cov**2*k**2 - 2*Nz_cov*g_z*k*omega - g_z**2*omega**2)/(N_lapse*c_gamma**2*sqrt(g_x)*g_z**(3/2)*mu_0)",
+        "0"
+      ],
+      [
+        "0",
+        "-sqrt(g_x)*(N_lapse**2*c_gamma**2*g_z*k**2 - Nz_cov**2*k**2 - 2*Nz_cov*g_z*k*omega - g_z**2*omega**2)/(N_lapse*c_gamma**2*sqrt(g_y)*g_z**(3/2)*mu_0)"
+      ]
+    ],
+    "polarization_roots": [
+      [
+        "-k*(N_lapse*c_gamma*g_z + Nz_cov*sqrt(g_z))/g_z**(3/2)",
+        "k*(N_lapse*c_gamma*g_z - Nz_cov*sqrt(g_z))/g_z**(3/2)"
+      ],
+      [
+        "-k*(N_lapse*c_gamma*g_z + Nz_cov*sqrt(g_z))/g_z**(3/2)",
+        "k*(N_lapse*c_gamma*g_z - Nz_cov*sqrt(g_z))/g_z**(3/2)"
+      ]
+    ],
+    "photon_gauge_null": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "scalar_inverse_principal_metric": [
+      [
+        "N_lapse**(-2)",
+        "-Nx_cov/(N_lapse**2*g_x)",
+        "-Ny_cov/(N_lapse**2*g_y)",
+        "-Nz_cov/(N_lapse**2*g_z)"
+      ],
+      [
+        "-Nx_cov/(N_lapse**2*g_x)",
+        "-(N_lapse**2*c_gamma**2*g_x - Nx_cov**2)/(N_lapse**2*g_x**2)",
+        "Nx_cov*Ny_cov/(N_lapse**2*g_x*g_y)",
+        "Nx_cov*Nz_cov/(N_lapse**2*g_x*g_z)"
+      ],
+      [
+        "-Ny_cov/(N_lapse**2*g_y)",
+        "Nx_cov*Ny_cov/(N_lapse**2*g_x*g_y)",
+        "-(N_lapse**2*c_gamma**2*g_y - Ny_cov**2)/(N_lapse**2*g_y**2)",
+        "Ny_cov*Nz_cov/(N_lapse**2*g_y*g_z)"
+      ],
+      [
+        "-Nz_cov/(N_lapse**2*g_z)",
+        "Nx_cov*Nz_cov/(N_lapse**2*g_x*g_z)",
+        "Ny_cov*Nz_cov/(N_lapse**2*g_y*g_z)",
+        "-(N_lapse**2*c_gamma**2*g_z - Nz_cov**2)/(N_lapse**2*g_z**2)"
+      ]
+    ],
+    "qualification": "Scalar principal metric substitutes c_psi for c_gamma. Rest mass changes scalar dispersion, not its characteristic cone."
+  },
+  "time_gauge_locus_pair": {
+    "direct_gauge_fixed": "(c_2 - v_order*wx)*(c_2 + v_order*wx)/(4*M_eff2*k**2)",
+    "generic_limit": "(c_2 - v_order*wx)*(c_2 + v_order*wx)/(4*M_eff2*k**2)",
+    "difference": "0",
+    "pp_spatial_continuity": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "pp_energy_continuity": "0"
+  },
+  "isotropic_EM_speed_squared": "c_gamma**2*(n + 1)**2/(h_iso + 1)",
+  "checks": [
+    {
+      "kind": "static_functional_FD",
+      "step": 0.0001,
+      "solution": [
+        0.011872053337811467,
+        -0.0015871915058070219
+      ],
+      "gradient_residual": [
+        -1.6940658945086007e-17,
+        1.6940658945086007e-17
+      ]
+    },
+    {
+      "kind": "static_functional_FD",
+      "step": 5e-05,
+      "solution": [
+        0.011872053337811467,
+        -0.0015871915058070219
+      ],
+      "gradient_residual": [
+        0.0,
+        3.3881317890172014e-17
+      ]
+    }
+  ]
+}

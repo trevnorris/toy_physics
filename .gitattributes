@@ -2,7 +2,13 @@
 **/.git* annex.largefiles=nothing
 
 # toy_physics annex policy (last-match-wins): keep EVERYTHING in git,
-# EXCEPT the v3 CAS audit transcripts, which live in git-annex (backed by GIN).
+# EXCEPT the v3 CAS audit transcripts and raw measurement *_data directories,
+# which live in git-annex (backed by GIN).
 * annex.largefiles=nothing
 research/pde_ledger_v3/scripts/out/*.out annex.largefiles=anything
 research/pde_ledger_v3/mathematica/out/*.out annex.largefiles=anything
+
+# Permanent guardrail: all measurement raw *_data directories live in git-annex;
+# sealed manifests (.json/.sha256), reports, figures, scripts, papers, and *_exports.py stay in Git.
+research/pde_ledger_v3/_measurements/*_data/** annex.largefiles=anything
+**/*_exports.py annex.largefiles=nothing

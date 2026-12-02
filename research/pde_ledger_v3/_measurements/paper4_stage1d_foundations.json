@@ -1,0 +1,1030 @@
+{
+  "base_commit": "8c95845bae352351589b8f7888d3b8630ed8a9cf",
+  "parent": "fixed D1, no projection or additional field",
+  "dimensions": {
+    "basis": [
+      "M",
+      "L",
+      "T",
+      "Q"
+    ],
+    "field_dimensions": {
+      "rho": [
+        [
+          "1"
+        ],
+        [
+          "-3"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "phi": [
+        [
+          "0"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "v": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "mu_chem": [
+        [
+          "0"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "kappa_Q": [
+        [
+          "0"
+        ],
+        [
+          "4"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "sigma_sink": [
+        [
+          "1"
+        ],
+        [
+          "-3"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "W": [
+        [
+          "0"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "mu_EM": [
+        [
+          "1"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "-2"
+        ]
+      ],
+      "eps_EM": [
+        [
+          "-1"
+        ],
+        [
+          "-3"
+        ],
+        [
+          "2"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "rho_psi": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "psi": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "omega_psi": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "speed": [
+        [
+          "0"
+        ],
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "hbar": [
+        [
+          "1"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ]
+    },
+    "density_terms": {
+      "rho_phi_dot": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho_v_squared": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "u": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "mu_chem_rho": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "quantum_pressure": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "sink": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "W_kinetic": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "W_curl": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "psi_kinetic": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "psi_gradient": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "psi_mass": [
+        [
+          "1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-2"
+        ],
+        [
+          "0"
+        ]
+      ]
+    },
+    "density_residuals": {
+      "rho_phi_dot": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "rho_v_squared": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "u": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "mu_chem_rho": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "quantum_pressure": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "sink": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "W_kinetic": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "W_curl": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "psi_kinetic": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "psi_gradient": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "psi_mass": [
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ],
+        [
+          "0"
+        ]
+      ]
+    },
+    "xi_Q": [
+      [
+        "0"
+      ],
+      [
+        "1"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "Lambda_Q": [
+      [
+        "0"
+      ],
+      [
+        "-1"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "eps_loop": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "Lie_terms": [
+      [
+        [
+          "0"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      [
+        [
+          "0"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "1"
+        ]
+      ],
+      [
+        [
+          "0"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "1"
+        ]
+      ]
+    ]
+  },
+  "parent_variation": {
+    "fluid_parent": "-cs0**2*rho0*(-gamma_p*(rho/rho0 - 1) + (rho/rho0)**gamma_p - 1)/(gamma_p*(gamma_p - 1)) - h0*(rho - rho0) - kappa_Q*(rho_d0**2 + rho_d1**2 + rho_d2**2)/(2*rho) + mu_chem*rho + phi*sigma_sink - rho*(phi_t + v0**2/2 + v1**2/2 + v2**2/2) - u0",
+    "optical_parent": "muEM0*(rho/rho0)**n_mu*((W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0)**2 + (W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1)**2 + (W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2)**2)/2 - ((-W0_d1 + W1_d0)**2 + (W0_d2 - W2_d0)**2 + (-W1_d2 + W2_d1)**2)/(2*epsEM0*(rho/rho0)**n_eps)",
+    "scalar_parent": "rhopsi0*(rho/rho0)**n_rhopsi*(-cp0**2*(rho/rho0)**(2*n_cpsi)*(psi_d0**2 + psi_d1**2 + psi_d2**2) - omega0**2*psi**2*(rho/rho0)**(2*n_omega) + (psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t)**2)/2",
+    "enthalpy_from_u": "(cs0**2*(-rho*rho0**gamma_p + rho**gamma_p*rho0) + h0*rho*rho0**gamma_p*(gamma_p - 1))/(rho*rho0**gamma_p*(gamma_p - 1))",
+    "sound_squared_from_u": "cs0**2*rho**(gamma_p - 1)*rho0**(1 - gamma_p)",
+    "uniform_rho_EL": "-h0 + mu_chem",
+    "u0_derivative_of_rho_EL": "0",
+    "density_local_EL": "-cs0**2*rho0*(-gamma_p/rho0 + gamma_p*(rho/rho0)**gamma_p/rho)/(gamma_p*(gamma_p - 1)) - h0 + kappa_Q*(rho_d0**2 + rho_d1**2 + rho_d2**2)/(2*rho**2) + muEM0*n_mu*(rho/rho0)**n_mu*((W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0)**2 + (W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1)**2 + (W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2)**2)/(2*rho) + mu_chem + n_rhopsi*rhopsi0*(rho/rho0)**n_rhopsi*(-cp0**2*(rho/rho0)**(2*n_cpsi)*(psi_d0**2 + psi_d1**2 + psi_d2**2) - omega0**2*psi**2*(rho/rho0)**(2*n_omega) + (psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t)**2)/(2*rho) - phi_t + rhopsi0*(rho/rho0)**n_rhopsi*(-2*cp0**2*n_cpsi*(rho/rho0)**(2*n_cpsi)*(psi_d0**2 + psi_d1**2 + psi_d2**2)/rho - 2*n_omega*omega0**2*psi**2*(rho/rho0)**(2*n_omega)/rho)/2 - v0**2/2 - v1**2/2 - v2**2/2 + n_eps*((-W0_d1 + W1_d0)**2 + (W0_d2 - W2_d0)**2 + (-W1_d2 + W2_d1)**2)/(2*epsEM0*rho*(rho/rho0)**n_eps)",
+    "density_gradient_momentum": [
+      [
+        "-kappa_Q*rho_d0/rho"
+      ],
+      [
+        "-kappa_Q*rho_d1/rho"
+      ],
+      [
+        "-kappa_Q*rho_d2/rho"
+      ]
+    ],
+    "phi_time_momentum": "-rho",
+    "phi_space_momentum": [
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*W0_d0*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) + 2*W1_d0*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) + 2*W2_d0*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2))/2 + psi_d0*rhopsi0*(rho/rho0)**n_rhopsi*(psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t) - rho*v0"
+      ],
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*W0_d1*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) + 2*W1_d1*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) + 2*W2_d1*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2))/2 + psi_d1*rhopsi0*(rho/rho0)**n_rhopsi*(psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t) - rho*v1"
+      ],
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*W0_d2*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) + 2*W1_d2*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) + 2*W2_d2*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2))/2 + psi_d2*rhopsi0*(rho/rho0)**n_rhopsi*(psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t) - rho*v2"
+      ]
+    ],
+    "phi_second_space_momentum": [
+      [
+        "W0*muEM0*(rho/rho0)**n_mu*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0)",
+        "W0*muEM0*(rho/rho0)**n_mu*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1)",
+        "W0*muEM0*(rho/rho0)**n_mu*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2)"
+      ],
+      [
+        "W1*muEM0*(rho/rho0)**n_mu*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0)",
+        "W1*muEM0*(rho/rho0)**n_mu*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1)",
+        "W1*muEM0*(rho/rho0)**n_mu*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2)"
+      ],
+      [
+        "W2*muEM0*(rho/rho0)**n_mu*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0)",
+        "W2*muEM0*(rho/rho0)**n_mu*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1)",
+        "W2*muEM0*(rho/rho0)**n_mu*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2)"
+      ]
+    ],
+    "W_time_momentum": [
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*W0*v0_d0 + 2*W0_d0*v0 + 2*W0_d1*v1 + 2*W0_d2*v2 + 2*W1*v1_d0 + 2*W2*v2_d0 + 2*Wt0)/2"
+      ],
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*W0*v0_d1 + 2*W1*v1_d1 + 2*W1_d0*v0 + 2*W1_d1*v1 + 2*W1_d2*v2 + 2*W2*v2_d1 + 2*Wt1)/2"
+      ],
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*W0*v0_d2 + 2*W1*v1_d2 + 2*W2*v2_d2 + 2*W2_d0*v0 + 2*W2_d1*v1 + 2*W2_d2*v2 + 2*Wt2)/2"
+      ]
+    ],
+    "W_local_EL": [
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*v0_d0*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) + 2*v0_d1*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) + 2*v0_d2*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2))/2"
+      ],
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*v1_d0*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) + 2*v1_d1*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) + 2*v1_d2*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2))/2"
+      ],
+      [
+        "muEM0*(rho/rho0)**n_mu*(2*v2_d0*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) + 2*v2_d1*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) + 2*v2_d2*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2))/2"
+      ]
+    ],
+    "W_space_momentum": [
+      [
+        "muEM0*v0*(rho/rho0)**n_mu*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0)",
+        "muEM0*v1*(rho/rho0)**n_mu*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) - (2*W0_d1 - 2*W1_d0)/(2*epsEM0*(rho/rho0)**n_eps)",
+        "muEM0*v2*(rho/rho0)**n_mu*(W0*v0_d0 + W0_d0*v0 + W0_d1*v1 + W0_d2*v2 + W1*v1_d0 + W2*v2_d0 + Wt0) - (2*W0_d2 - 2*W2_d0)/(2*epsEM0*(rho/rho0)**n_eps)"
+      ],
+      [
+        "muEM0*v0*(rho/rho0)**n_mu*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) - (-2*W0_d1 + 2*W1_d0)/(2*epsEM0*(rho/rho0)**n_eps)",
+        "muEM0*v1*(rho/rho0)**n_mu*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1)",
+        "muEM0*v2*(rho/rho0)**n_mu*(W0*v0_d1 + W1*v1_d1 + W1_d0*v0 + W1_d1*v1 + W1_d2*v2 + W2*v2_d1 + Wt1) - (2*W1_d2 - 2*W2_d1)/(2*epsEM0*(rho/rho0)**n_eps)"
+      ],
+      [
+        "muEM0*v0*(rho/rho0)**n_mu*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2) - (-2*W0_d2 + 2*W2_d0)/(2*epsEM0*(rho/rho0)**n_eps)",
+        "muEM0*v1*(rho/rho0)**n_mu*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2) - (-2*W1_d2 + 2*W2_d1)/(2*epsEM0*(rho/rho0)**n_eps)",
+        "muEM0*v2*(rho/rho0)**n_mu*(W0*v0_d2 + W1*v1_d2 + W2*v2_d2 + W2_d0*v0 + W2_d1*v1 + W2_d2*v2 + Wt2)"
+      ]
+    ],
+    "psi_local_EL": "-omega0**2*psi*rhopsi0*(rho/rho0)**(2*n_omega)*(rho/rho0)**n_rhopsi",
+    "psi_time_momentum": "rhopsi0*(rho/rho0)**n_rhopsi*(2*psi_d0*v0 + 2*psi_d1*v1 + 2*psi_d2*v2 + 2*psi_t)/2",
+    "psi_space_momentum": [
+      [
+        "rhopsi0*(rho/rho0)**n_rhopsi*(-2*cp0**2*psi_d0*(rho/rho0)**(2*n_cpsi) + 2*v0*(psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t))/2"
+      ],
+      [
+        "rhopsi0*(rho/rho0)**n_rhopsi*(-2*cp0**2*psi_d1*(rho/rho0)**(2*n_cpsi) + 2*v1*(psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t))/2"
+      ],
+      [
+        "rhopsi0*(rho/rho0)**n_rhopsi*(-2*cp0**2*psi_d2*(rho/rho0)**(2*n_cpsi) + 2*v2*(psi_d0*v0 + psi_d1*v1 + psi_d2*v2 + psi_t))/2"
+      ]
+    ],
+    "Euler_operator_convention": "L_f - d_t L_fdot - d_i L_f,i + d_i d_j L_f,ij; dv_ij=d_j d_i phi; both ordered indices summed."
+  },
+  "gauge": {
+    "Lie_gradient_identity_residual": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "kinetic_action_change": "W0*gauge_parameter*grad_Dt_chi0*muEM0*rho**n_mu*v0_d0/rho0**n_mu + W0*gauge_parameter*grad_Dt_chi1*muEM0*rho**n_mu*v0_d1/rho0**n_mu + W0*gauge_parameter*grad_Dt_chi2*muEM0*rho**n_mu*v0_d2/rho0**n_mu + W0_d0*gauge_parameter*grad_Dt_chi0*muEM0*rho**n_mu*v0/rho0**n_mu + W0_d1*gauge_parameter*grad_Dt_chi0*muEM0*rho**n_mu*v1/rho0**n_mu + W0_d2*gauge_parameter*grad_Dt_chi0*muEM0*rho**n_mu*v2/rho0**n_mu + W1*gauge_parameter*grad_Dt_chi0*muEM0*rho**n_mu*v1_d0/rho0**n_mu + W1*gauge_parameter*grad_Dt_chi1*muEM0*rho**n_mu*v1_d1/rho0**n_mu + W1*gauge_parameter*grad_Dt_chi2*muEM0*rho**n_mu*v1_d2/rho0**n_mu + W1_d0*gauge_parameter*grad_Dt_chi1*muEM0*rho**n_mu*v0/rho0**n_mu + W1_d1*gauge_parameter*grad_Dt_chi1*muEM0*rho**n_mu*v1/rho0**n_mu + W1_d2*gauge_parameter*grad_Dt_chi1*muEM0*rho**n_mu*v2/rho0**n_mu + W2*gauge_parameter*grad_Dt_chi0*muEM0*rho**n_mu*v2_d0/rho0**n_mu + W2*gauge_parameter*grad_Dt_chi1*muEM0*rho**n_mu*v2_d1/rho0**n_mu + W2*gauge_parameter*grad_Dt_chi2*muEM0*rho**n_mu*v2_d2/rho0**n_mu + W2_d0*gauge_parameter*grad_Dt_chi2*muEM0*rho**n_mu*v0/rho0**n_mu + W2_d1*gauge_parameter*grad_Dt_chi2*muEM0*rho**n_mu*v1/rho0**n_mu + W2_d2*gauge_parameter*grad_Dt_chi2*muEM0*rho**n_mu*v2/rho0**n_mu + Wt0*gauge_parameter*grad_Dt_chi0*muEM0*rho**n_mu/rho0**n_mu + Wt1*gauge_parameter*grad_Dt_chi1*muEM0*rho**n_mu/rho0**n_mu + Wt2*gauge_parameter*grad_Dt_chi2*muEM0*rho**n_mu/rho0**n_mu + gauge_parameter**2*grad_Dt_chi0**2*muEM0*rho**n_mu/(2*rho0**n_mu) + gauge_parameter**2*grad_Dt_chi1**2*muEM0*rho**n_mu/(2*rho0**n_mu) + gauge_parameter**2*grad_Dt_chi2**2*muEM0*rho**n_mu/(2*rho0**n_mu)",
+    "velocity_Hessian_W": [
+      [
+        "muEM0*(rho/rho0)**n_mu",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "muEM0*(rho/rho0)**n_mu",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "muEM0*(rho/rho0)**n_mu"
+      ]
+    ],
+    "velocity_Hessian_W_determinant": "muEM0**3*rho**(3*n_mu)/rho0**(3*n_mu)",
+    "divergence_EL_plus_transport_of_div_Pi": "0",
+    "test_chi": "t*cos(k*z)",
+    "test_W": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "-k*t*sin(k*z)"
+      ]
+    ],
+    "test_L_W": "k**2*muEM0*sin(k*z)**2/2",
+    "test_div_Pi": "-k**2*muEM0*cos(k*z)",
+    "conserved_quantity": "G=div(Pi), Pi=mu_EM D_t^Lie W; d_t G+div(v G)=0 follows from W EL, without imposing G=0."
+  },
+  "quadratic_spectrum": {
+    "coordinate_order": [
+      "delta_rho",
+      "delta_phi",
+      "Wx",
+      "Wy",
+      "Wz",
+      "psi_amp"
+    ],
+    "Fourier_convention": "exp(i k.x-i omega t)",
+    "matrix_generic": [
+      [
+        "(-cs0**2 - kappa_Q*kx**2 - kappa_Q*ky**2 - kappa_Q*kz**2)/rho0",
+        "I*omega",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-I*omega",
+        "-rho0*(kx**2 + ky**2 + kz**2)",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "(epsEM0*muEM0*omega**2 - ky**2 - kz**2)/epsEM0",
+        "kx*ky/epsEM0",
+        "kx*kz/epsEM0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "kx*ky/epsEM0",
+        "(epsEM0*muEM0*omega**2 - kx**2 - kz**2)/epsEM0",
+        "ky*kz/epsEM0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "kx*kz/epsEM0",
+        "ky*kz/epsEM0",
+        "(epsEM0*muEM0*omega**2 - kx**2 - ky**2)/epsEM0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "rhopsi0*(-cp0**2*kx**2 - cp0**2*ky**2 - cp0**2*kz**2 + omega**2 - omega0**2)"
+      ]
+    ],
+    "matrix_axial": [
+      [
+        "(-cs0**2 - k**2*kappa_Q)/rho0",
+        "I*omega",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "-I*omega",
+        "-k**2*rho0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "(epsEM0*muEM0*omega**2 - k**2)/epsEM0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "(epsEM0*muEM0*omega**2 - k**2)/epsEM0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "muEM0*omega**2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "rhopsi0*(-cp0**2*k**2 + omega**2 - omega0**2)"
+      ]
+    ],
+    "axial_determinant": "-muEM0*omega**2*rhopsi0*(-epsEM0*muEM0*omega**2 + k**2)**2*(cp0**2*k**2 - omega**2 + omega0**2)*(cs0**2*k**2 + k**4*kappa_Q - omega**2)/epsEM0**2",
+    "rho_phi_poles": [
+      "k**2*(cs0**2 + k**2*kappa_Q)"
+    ],
+    "W_longitudinal_entry": "muEM0*omega**2",
+    "W_transverse_poles": [
+      "k**2/(epsEM0*muEM0)"
+    ],
+    "psi_poles": [
+      "cp0**2*k**2 + omega0**2"
+    ],
+    "generic_k_numeric_matrix_real": [
+      [
+        -0.7030000000000001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.9799999999999999,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.49319666666666695,
+        0.05833333333333333,
+        0.11666666666666665,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.05833333333333333,
+        0.580696666666667,
+        0.2333333333333333,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.11666666666666665,
+        0.2333333333333333,
+        0.930696666666667,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.8531999999999996
+      ]
+    ],
+    "generic_k_numeric_matrix_imag": [
+      [
+        0.0,
+        0.91,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -0.91,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "axial_rotation_max_absolute_residual": 1.1102230246251565e-16
+  },
+  "transverse_sector": {
+    "v_initial": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "v_amp*sin(k_v*z)"
+      ]
+    ],
+    "W_initial": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "div_W_initial": "0",
+    "Pi_initial": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "W_dot_initial_from_Pi_zero": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "-k_v*v_amp*cos(k_v*z)"
+      ]
+    ],
+    "time_derivative_div_W": "k_v**2*v_amp*sin(k_v*z)"
+  }
+}

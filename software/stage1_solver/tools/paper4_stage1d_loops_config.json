@@ -1,0 +1,11 @@
+{
+  "base_commit":"8c95845bae352351589b8f7888d3b8630ed8a9cf",
+  "cases":[
+    {"name":"A","a":0,"speed_ratio":1.0,"n_c":0},
+    {"name":"B","a":1,"speed_ratio":1.0,"n_c":-0.5},
+    {"name":"C","a":0,"speed_ratio":1.5,"n_c":0}
+  ],
+  "Q":[1,4,16],
+  "quadrature_orders":[64,128],
+  "prescription":"Authorized exact canonical G=div(Pi)=0 reduction, not configuration-space projection of the original L_W."
+}

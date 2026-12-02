@@ -1,0 +1,180 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "status": "PREFLIGHT_BOUNDARY_DEFINITION_PENDING",
+  "dimension_rows": 22,
+  "dimension_residuals": {
+    "E1_bulk_R": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E1_bulk_Lambda": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E1_brane_R": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E1_tension": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E1_brane_matter": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E1_crossover": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E1_Hlength": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E1_Htime": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_vacuum": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_q": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_chi_q_term": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_phi_gradient": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_phi_mass": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_xi_Rphi2": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_a0_scale": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_a1_scale": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "E2_a2_scale": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "probe_shift_N": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "probe_hTT": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "probe_rim": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "probe_mode_frequency": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "probe_mode_energy": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "boundary_numeric_rows": [
+    {
+      "epsilon": 0.01,
+      "S_plus": 0.508627000741544,
+      "S_minus": -0.4967831793721047,
+      "central_difference_interval": 50.27050900568244,
+      "central_difference_cover": 0.010053096491480229,
+      "quad_error_plus": 5.6485708646089e-15,
+      "quad_error_minus": 5.515401239853998e-15
+    },
+    {
+      "epsilon": 0.001,
+      "S_plus": 0.050324750364130096,
+      "S_minus": -0.05020631508170821,
+      "central_difference_interval": 50.265532722919154,
+      "central_difference_cover": 0.00010053096492074198,
+      "quad_error_plus": 5.587169656277046e-16,
+      "quad_error_minus": 5.57402069852977e-16
+    },
+    {
+      "epsilon": 0.0001,
+      "S_plus": 0.005027140472274697,
+      "S_minus": -0.005025956119743607,
+      "central_difference_interval": 50.26548296009152,
+      "central_difference_cover": 1.0053096636403192e-06,
+      "quad_error_plus": 5.581247100344352e-17,
+      "quad_error_minus": 5.579932204895063e-17
+    },
+    {
+      "epsilon": 1e-05,
+      "S_plus": 0.0005026607463872733,
+      "S_minus": -0.0005026489028619916,
+      "central_difference_interval": 50.26548246246324,
+      "central_difference_cover": 1.0053102014045967e-08,
+      "quad_error_plus": 5.580655342144173e-18,
+      "quad_error_minus": 5.580523852599568e-18
+    }
+  ],
+  "figure": "software/stage1_solver/reports/figures/paper4_stage1e_class_e.png",
+  "q_fixed_mu_loop_response": "1",
+  "scope": "Two preflight calculations only; E1 responses, E2 heat kernel/spectrum and cavity dynamics not completed."
+}

@@ -1,0 +1,416 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "virial_parent": {
+    "energy": "J*alpha_mode*c*z/R**q + R**p*sigma0*z**s",
+    "dE_dR": "-J*alpha_mode*c*q*z/(R*R**q) + R**p*p*sigma0*z**s/R",
+    "equilibrium_J": "R**(p + q)*p*sigma0*z**(s - 1)/(alpha_mode*c*q)",
+    "radial_second_derivative_on_equilibrium": "R**(p - 2)*p*sigma0*z**s*(p + q)",
+    "R_eq": "z**((1 - s)/(p + q))*(J*alpha_mode*c*q/(p*sigma0))**(1/(p + q))",
+    "E_rest": "J*alpha_mode*c*z*(p*sigma0*z**(s - 1)/(J*alpha_mode*c*q))**(q/(p + q)) + sigma0*z**s*(J*alpha_mode*c*q*z**(1 - s)/(p*sigma0))**(p/(p + q))",
+    "omega_clock": "alpha_mode*c*z*(p*sigma0*z**(s - 1)/(J*alpha_mode*c*q))**(q/(p + q))",
+    "radius_log_slope": "(1 - s)/(p + q)",
+    "energy_log_slope": "(p + q*s)/(p + q)",
+    "clock_log_slope": "(p + q*s)/(p + q)",
+    "coordinate_inertia_as_stipulated": "(J*alpha_mode*c*z*(p*sigma0*z**(s - 1)/(J*alpha_mode*c*q))**(q/(p + q)) + sigma0*z**s*(J*alpha_mode*c*q*z**(1 - s)/(p*sigma0))**(p/(p + q)))/(c**2*z**2)",
+    "acceleration_coefficient_of_minus_c_local_grad_c_local": "(p + q*s)/(p + q)",
+    "gamma_opt": "q*(1 - s)/(p + q*s)",
+    "gamma_eff": "(-f*p - f*q - q*s + q)/(p + q*s)",
+    "eta_clock": "1 - f",
+    "conditions": "p,q,sigma0,J,alpha_mode,c positive except s real; z=c_local/c>0; coordinate inertia is stipulated by the probe, not derived from translational dynamics of a wall."
+  },
+  "minimal_field_parents": {
+    "metric_perturbation": [
+      [
+        "2*Phi",
+        "-N_x",
+        "-N_y",
+        "-N_z"
+      ],
+      [
+        "-N_x",
+        "2*Psi - h_plus",
+        "-h_cross",
+        "0"
+      ],
+      [
+        "-N_y",
+        "-h_cross",
+        "2*Psi + h_plus",
+        "0"
+      ],
+      [
+        "-N_z",
+        "0",
+        "0",
+        "2*Psi"
+      ]
+    ],
+    "inverse_metric_to_first_order": [
+      [
+        "-2*Phi*e + 1",
+        "-N_x*e",
+        "-N_y*e",
+        "-N_z*e"
+      ],
+      [
+        "-N_x*e",
+        "-e*(2*Psi - h_plus) - 1",
+        "e*h_cross",
+        "0"
+      ],
+      [
+        "-N_y*e",
+        "e*h_cross",
+        "-e*(2*Psi + h_plus) - 1",
+        "0"
+      ],
+      [
+        "-N_z*e",
+        "0",
+        "0",
+        "-2*Psi*e - 1"
+      ]
+    ],
+    "volume_to_first_order": "e*(2*Phi - 6*Psi)/2 + 1",
+    "scalar_expanded_parent": "e*(-N_x*psi_d0*psi_d1 - N_y*psi_d0*psi_d2 - N_z*psi_d0*psi_d3 - Phi*psi_d0**2/2 - Phi*psi_d1**2/2 - Phi*psi_d2**2/2 - Phi*psi_d3**2/2 - 3*Psi*psi_d0**2/2 + Psi*psi_d1**2/2 + Psi*psi_d2**2/2 + Psi*psi_d3**2/2 + h_cross*psi_d1*psi_d2 + h_plus*psi_d1**2/2 - h_plus*psi_d2**2/2) + psi_d0**2/2 - psi_d1**2/2 - psi_d2**2/2 - psi_d3**2/2",
+    "Maxwell_expanded_parent_at_generic_k": "-21*A0**2*Phi*e/2 - 21*A0**2*Psi*e/2 - 2*A0**2*e*h_cross + 3*A0**2*e*h_plus/2 + 21*A0**2/2 - 20*A0*A1*N_x*e + 2*A0*A1*N_y*e + 4*A0*A1*N_z*e - A0*A1*Phi*e*omega - A0*A1*Psi*e*omega - 2*A0*A1*e*h_cross*omega - A0*A1*e*h_plus*omega + A0*A1*omega + 2*A0*A2*N_x*e - 17*A0*A2*N_y*e + 8*A0*A2*N_z*e - 2*A0*A2*Phi*e*omega - 2*A0*A2*Psi*e*omega - A0*A2*e*h_cross*omega + 2*A0*A2*e*h_plus*omega + 2*A0*A2*omega + 4*A0*A3*N_x*e + 8*A0*A3*N_y*e - 5*A0*A3*N_z*e - 4*A0*A3*Phi*e*omega - 4*A0*A3*Psi*e*omega + 4*A0*A3*omega + 2*A1**2*N_y*e*omega + 4*A1**2*N_z*e*omega - A1**2*Phi*e*omega**2/2 - 10*A1**2*Phi*e - A1**2*Psi*e*omega**2/2 - 10*A1**2*Psi*e - A1**2*e*h_plus*omega**2/2 + 8*A1**2*e*h_plus + A1**2*omega**2/2 - 10*A1**2 - 2*A1*A2*N_x*e*omega - A1*A2*N_y*e*omega + 2*A1*A2*Phi*e + 2*A1*A2*Psi*e - A1*A2*e*h_cross*omega**2 + 16*A1*A2*e*h_cross + 2*A1*A2 - 4*A1*A3*N_x*e*omega - A1*A3*N_z*e*omega + 4*A1*A3*Phi*e + 4*A1*A3*Psi*e - 8*A1*A3*e*h_cross - 4*A1*A3*e*h_plus + 4*A1*A3 + A2**2*N_x*e*omega + 4*A2**2*N_z*e*omega - A2**2*Phi*e*omega**2/2 - 17*A2**2*Phi*e/2 - A2**2*Psi*e*omega**2/2 - 17*A2**2*Psi*e/2 + A2**2*e*h_plus*omega**2/2 - 8*A2**2*e*h_plus + A2**2*omega**2/2 - 17*A2**2/2 - 4*A2*A3*N_y*e*omega - 2*A2*A3*N_z*e*omega + 8*A2*A3*Phi*e + 8*A2*A3*Psi*e - 4*A2*A3*e*h_cross + 8*A2*A3*e*h_plus + 8*A2*A3 + A3**2*N_x*e*omega + 2*A3**2*N_y*e*omega - A3**2*Phi*e*omega**2/2 - 5*A3**2*Phi*e/2 - A3**2*Psi*e*omega**2/2 - 5*A3**2*Psi*e/2 + 2*A3**2*e*h_cross - 3*A3**2*e*h_plus/2 + A3**2*omega**2/2 - 5*A3**2/2",
+    "generic_k": [
+      [
+        "1"
+      ],
+      [
+        "2"
+      ],
+      [
+        "4"
+      ]
+    ],
+    "scalar_frequency_shift": "-N_x - 2*N_y - 4*N_z + sqrt(21)*Phi + sqrt(21)*Psi - 2*sqrt(21)*h_cross/21 + sqrt(21)*h_plus/14",
+    "photon_transverse_basis": [
+      [
+        "-2",
+        "-4"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "1"
+      ]
+    ],
+    "photon_two_polarization_frequency_shift_residual": [
+      [
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "restoring_units": "Metric shift N has velocity units; result omega=c|k|(1+Phi+Psi-htt_nn/2)-N.k. All clocks are evaluated in substrate time t."
+  },
+  "rigid_coordinate_cavities": {
+    "L0_normalization": "Matrices use L0=1; all delta omega^2 scale as L0^-2. Fractional shifts are matrix/(2 omega0^2).",
+    "scalar_mode_triplet": [
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "omega0_squared": "6*pi**2",
+    "PhiPsi_fractional_shift": "Phi + Psi",
+    "scalar_TT_delta_omega2_matrix": [
+      [
+        "-3*pi**2*h_plus",
+        "-128*h_cross/9",
+        "0"
+      ],
+      [
+        "-128*h_cross/9",
+        "3*pi**2*h_plus",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "Maxwell_PEC_modes": [
+      {
+        "n": [
+          2,
+          1,
+          1
+        ],
+        "polarization": [
+          [
+            "-sqrt(5)/5"
+          ],
+          [
+            "2*sqrt(5)/5"
+          ],
+          [
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": [
+          2,
+          1,
+          1
+        ],
+        "polarization": [
+          [
+            "-sqrt(30)/15"
+          ],
+          [
+            "-sqrt(30)/30"
+          ],
+          [
+            "sqrt(30)/6"
+          ]
+        ]
+      },
+      {
+        "n": [
+          1,
+          2,
+          1
+        ],
+        "polarization": [
+          [
+            "-2*sqrt(5)/5"
+          ],
+          [
+            "sqrt(5)/5"
+          ],
+          [
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": [
+          1,
+          2,
+          1
+        ],
+        "polarization": [
+          [
+            "-sqrt(30)/30"
+          ],
+          [
+            "-sqrt(30)/15"
+          ],
+          [
+            "sqrt(30)/6"
+          ]
+        ]
+      },
+      {
+        "n": [
+          1,
+          1,
+          2
+        ],
+        "polarization": [
+          [
+            "-sqrt(2)/2"
+          ],
+          [
+            "sqrt(2)/2"
+          ],
+          [
+            "0"
+          ]
+        ]
+      },
+      {
+        "n": [
+          1,
+          1,
+          2
+        ],
+        "polarization": [
+          [
+            "-sqrt(3)/3"
+          ],
+          [
+            "-sqrt(3)/3"
+          ],
+          [
+            "sqrt(3)/3"
+          ]
+        ]
+      }
+    ],
+    "Maxwell_TT_delta_omega2_matrix": [
+      [
+        "-3*pi**2*h_plus",
+        "0",
+        "-272*h_cross/9",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-3*pi**2*h_plus",
+        "0",
+        "-128*h_cross/9",
+        "0",
+        "0"
+      ],
+      [
+        "-272*h_cross/9",
+        "0",
+        "3*pi**2*h_plus",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-128*h_cross/9",
+        "0",
+        "3*pi**2*h_plus",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "scalar_plus_fractional_eigenvalues": {
+      "-1/4": 1,
+      "1/4": 1,
+      "0": 1
+    },
+    "scalar_cross_fractional_eigenvalues": {
+      "-32/(27*pi**2)": 1,
+      "32/(27*pi**2)": 1,
+      "0": 1
+    },
+    "Maxwell_plus_fractional_eigenvalues": {
+      "-1/4": 2,
+      "1/4": 2,
+      "0": 2
+    },
+    "Maxwell_cross_fractional_eigenvalues": {
+      "-68/(27*pi**2)": 1,
+      "68/(27*pi**2)": 1,
+      "-32/(27*pi**2)": 1,
+      "32/(27*pi**2)": 1,
+      "0": 2
+    },
+    "scope": "Long GW wavelength relative to L0 and slow mode evolution; passing +/cross amplitude may be inserted as its local time-dependent value. Rigid coordinate walls are stipulated."
+  },
+  "shift_and_Sagnac": {
+    "linear_shift": "N=(-Omega_N*y,Omega_N*x,0)",
+    "square_circulation": "2*Omega_N*side**2",
+    "counterprop_frequency_difference_linear": "-pi*circulation*mode/(4*side**2)",
+    "roundtrip_time_difference_linear": "2*circulation/c**2",
+    "constant_shift_circulation": 0,
+    "constant_shift_standing_mode": "Opposite legs cancel at first order; individual travelling waves have -N.k.",
+    "shift_dimension": "[N]=L/T; positive circulation gives longer forward coordinate transit time."
+  },
+  "bouncing_ray_checks": [
+    {
+      "p": 1,
+      "q": 1,
+      "s": 0,
+      "gradient": 0.001,
+      "legs": 20,
+      "wave_energy": 1.0,
+      "rim_energy": 1.0,
+      "elapsed_substrate_t": 40.000013333341315,
+      "wall_impulse": -0.04000004000004109,
+      "wave_force": -0.0010000006666672722,
+      "rim_force_from_parent": 0.0,
+      "measured_acceleration_with_stipulated_inertia": -0.0005000003333336361,
+      "parent_energy_gradient_prediction": -0.0005,
+      "ratio": 1.0000006666672723,
+      "max_ray_Hamiltonian_error": 4.440892098500626e-16
+    },
+    {
+      "p": 1,
+      "q": 1,
+      "s": 0,
+      "gradient": 0.0005,
+      "legs": 20,
+      "wave_energy": 1.0,
+      "rim_energy": 1.0,
+      "elapsed_substrate_t": 40.00000333333384,
+      "wall_impulse": -0.02000000499999821,
+      "wave_force": -0.0005000000833332754,
+      "rim_force_from_parent": 0.0,
+      "measured_acceleration_with_stipulated_inertia": -0.0002500000416666377,
+      "parent_energy_gradient_prediction": -0.00025,
+      "ratio": 1.0000001666665508,
+      "max_ray_Hamiltonian_error": 4.440892098500626e-16
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "s": 0.25,
+      "gradient": 0.001,
+      "legs": 20,
+      "wave_energy": 2.0,
+      "rim_energy": 1.0,
+      "elapsed_substrate_t": 40.000013333341315,
+      "wall_impulse": -0.08000008000008663,
+      "wave_force": -0.0020000013333346554,
+      "rim_force_from_parent": -0.00025,
+      "measured_acceleration_with_stipulated_inertia": -0.0007500004444448852,
+      "parent_energy_gradient_prediction": -0.00075,
+      "ratio": 1.0000005925931803,
+      "max_ray_Hamiltonian_error": 4.884981308350689e-15
+    },
+    {
+      "p": 2,
+      "q": 1,
+      "s": 0.25,
+      "gradient": 0.0005,
+      "legs": 20,
+      "wave_energy": 2.0,
+      "rim_energy": 1.0,
+      "elapsed_substrate_t": 40.000003333333844,
+      "wall_impulse": -0.04000000999999198,
+      "wave_force": -0.0010000001666664396,
+      "rim_force_from_parent": -0.000125,
+      "measured_acceleration_with_stipulated_inertia": -0.0003750000555554798,
+      "parent_energy_gradient_prediction": -0.000375,
+      "ratio": 1.0000001481479461,
+      "max_ray_Hamiltonian_error": 5.10702591327572e-15
+    }
+  ]
+}

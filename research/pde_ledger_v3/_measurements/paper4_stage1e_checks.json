@@ -1,0 +1,427 @@
+{
+  "base_commit": "3eefc441ab5cfc80d3871bb194b8cd3896e05bba",
+  "Hessian_independent_checks": {
+    "numeric_rows": [
+      {
+        "step": 0.001,
+        "max_abs_Hessian_difference": 2.4604958070995053e-09,
+        "max_abs_Hessian": 114.74322169059012
+      },
+      {
+        "step": 0.0005,
+        "max_abs_Hessian_difference": 1.077158628959296e-08,
+        "max_abs_Hessian": 114.74322169059012
+      }
+    ],
+    "static_source_projector_components": {
+      "P2_0000": "2/3",
+      "P0_0000": "1/3",
+      "P2_xx00": "1/3",
+      "P0_xx00": "-1/3"
+    },
+    "note": "These contractions independently supply the four static coefficients used in the saved potential reduction."
+  },
+  "cubic_four_direction_checks": [
+    {
+      "pa": [
+        [
+          "2"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "pb": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ]
+      ],
+      "gauge_axis": 0,
+      "delta0_S3": "229*I/2",
+      "delta1_S2": "-229*I/2",
+      "sum": "0"
+    },
+    {
+      "pa": [
+        [
+          "2"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "pb": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ]
+      ],
+      "gauge_axis": 1,
+      "delta0_S3": "5*I",
+      "delta1_S2": "-5*I",
+      "sum": "0"
+    },
+    {
+      "pa": [
+        [
+          "2"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "pb": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ]
+      ],
+      "gauge_axis": 2,
+      "delta0_S3": "66*I",
+      "delta1_S2": "-66*I",
+      "sum": "0"
+    },
+    {
+      "pa": [
+        [
+          "2"
+        ],
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "1"
+        ]
+      ],
+      "pb": [
+        [
+          "1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ]
+      ],
+      "gauge_axis": 3,
+      "delta0_S3": "57*I/2",
+      "delta1_S2": "-57*I/2",
+      "sum": "0"
+    },
+    {
+      "pa": [
+        [
+          "1"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "pb": [
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "gauge_axis": 0,
+      "delta0_S3": "-59*I/2",
+      "delta1_S2": "59*I/2",
+      "sum": "0"
+    },
+    {
+      "pa": [
+        [
+          "1"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "pb": [
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "gauge_axis": 1,
+      "delta0_S3": "127*I/2",
+      "delta1_S2": "-127*I/2",
+      "sum": "0"
+    },
+    {
+      "pa": [
+        [
+          "1"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "pb": [
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "gauge_axis": 2,
+      "delta0_S3": "77*I/2",
+      "delta1_S2": "-77*I/2",
+      "sum": "0"
+    },
+    {
+      "pa": [
+        [
+          "1"
+        ],
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ]
+      ],
+      "pb": [
+        [
+          "2"
+        ],
+        [
+          "-1"
+        ],
+        [
+          "0"
+        ],
+        [
+          "2"
+        ]
+      ],
+      "gauge_axis": 3,
+      "delta0_S3": "16*I",
+      "delta1_S2": "-16*I",
+      "sum": "0"
+    }
+  ],
+  "radion_potential_from_cover": {
+    "smooth_bulk_parent": "-4*A5*k_w + 4*A5*k_w*exp(-4*d*k_w)",
+    "curvature_distribution_at_two_faces": "-8*A5*(-2*k_w + 2*k_w*exp(-4*d*k_w))",
+    "two_face_tension_actions": "-12*A5*k_w + 12*A5*k_w*exp(-4*d*k_w)",
+    "sum": "0",
+    "first_derivative_d": "0",
+    "second_derivative_d": "0",
+    "note": "Zero mass is derived from the full tuned potential rather than assigned as a separate input."
+  },
+  "dS_TT_parent_check": {
+    "fiveD_linear_operator": "(H**2*y5**2*exp(2*H*x0)*Derivative(b(x0, z, y5), (y5, 2)) + 4*H**2*y5*exp(2*H*x0)*Derivative(b(x0, z, y5), y5) + 2*H*y5*exp(2*H*x0)*Derivative(b(x0, z, y5), (y5, 2)) - 3*H*exp(2*H*x0)*Derivative(b(x0, z, y5), x0) + 4*H*exp(2*H*x0)*Derivative(b(x0, z, y5), y5) - exp(2*H*x0)*Derivative(b(x0, z, y5), (x0, 2)) + exp(2*H*x0)*Derivative(b(x0, z, y5), (y5, 2)) + Derivative(b(x0, z, y5), (z, 2)))*exp(-2*H*x0)/(H*y5 + 1)**2",
+    "separated_radial_operator": "(H**2*y5**2*Derivative(f(y5), (y5, 2)) + 4*H**2*y5*Derivative(f(y5), y5) + 2*H*y5*Derivative(f(y5), (y5, 2)) + 4*H*Derivative(f(y5), y5) + mass2*f(y5) + Derivative(f(y5), (y5, 2)))/(H**2*y5**2 + 2*H*y5 + 1)",
+    "radial_power_polynomial": "(H*y5 + 1)**(2 - radial_power)*(H**4*radial_power*y5**2*(radial_power - 1)*(H*y5 + 1)**(radial_power - 2) + 2*H**3*radial_power*y5*(radial_power - 1)*(H*y5 + 1)**(radial_power - 2) + 4*H**3*radial_power*y5*(H*y5 + 1)**(radial_power - 1) + H**2*radial_power*(radial_power - 1)*(H*y5 + 1)**(radial_power - 2) + 4*H**2*radial_power*(H*y5 + 1)**(radial_power - 1) + mass2*(H*y5 + 1)**radial_power)/(H**2*y5**2 + 2*H*y5 + 1)",
+    "fourD_shifted_Einstein_operator": "-3*H*Derivative(b(x0, z, 0), x0)/2 - Derivative(b(x0, z, 0), (x0, 2))/2 + exp(-2*H*x0)*Derivative(b(x0, z, 0), (z, 2))/2",
+    "fourD_separated_value": "mass2/2",
+    "algebraic_roots_at_Hrc1": [
+      "-2",
+      "0"
+    ],
+    "normalization_integrand": "a(y)^2 |f(y)|^2; at Hrc=1 the algebraic massless branch f=constant is not normalizable on the increasing-warp infinite bulk, while f=a^-2 is normalizable."
+  },
+  "dS_normalizability": [
+    {
+      "power": 0,
+      "norm_integral": "oo"
+    },
+    {
+      "power": -2,
+      "norm_integral": "1/H"
+    }
+  ],
+  "Bessel_numeric_checks": [
+    {
+      "p_over_k": 0.2,
+      "ky": 0.1,
+      "step": 0.001,
+      "ODE_residual": 4.391981872631234e-08,
+      "brane_normal_derivative_FD": -0.019292026172790244,
+      "brane_normal_derivative_Bessel": -0.019292014598862595
+    },
+    {
+      "p_over_k": 0.2,
+      "ky": 0.1,
+      "step": 0.0005,
+      "ODE_residual": 1.4023511074601203e-08,
+      "brane_normal_derivative_FD": -0.019292017491956415,
+      "brane_normal_derivative_Bessel": -0.019292014598862595
+    },
+    {
+      "p_over_k": 1,
+      "ky": 0.2,
+      "step": 0.001,
+      "ODE_residual": 1.7250722894601722e-07,
+      "brane_normal_derivative_FD": -0.3704412242148125,
+      "brane_normal_derivative_Bessel": -0.37044117463141796
+    },
+    {
+      "p_over_k": 1,
+      "ky": 0.2,
+      "step": 0.0005,
+      "ODE_residual": 4.283007104532999e-08,
+      "brane_normal_derivative_FD": -0.37044118702667106,
+      "brane_normal_derivative_Bessel": -0.37044117463141796
+    },
+    {
+      "p_over_k": 2,
+      "ky": 0.4,
+      "step": 0.001,
+      "ODE_residual": -2.0027275340339656e-06,
+      "brane_normal_derivative_FD": -1.1023484851318543,
+      "brane_normal_derivative_Bessel": -1.1023488106354875
+    },
+    {
+      "p_over_k": 2,
+      "ky": 0.4,
+      "step": 0.0005,
+      "ODE_residual": -4.986682125007746e-07,
+      "brane_normal_derivative_FD": -1.1023487292587397,
+      "brane_normal_derivative_Bessel": -1.1023488106354875
+    }
+  ],
+  "proper_time_thresholds_and_population_tests": {
+    "Delta_eps": "-c*hbar*(Lambda**4*N1 + N0*(Lambda**4*exp(-mu0**2/Lambda**2)/2 - Lambda**2*mu0**2*exp(-mu0**2/Lambda**2)/2 + mu0**4*expint(1, mu0**2/Lambda**2)/2) - 4*Nhalf*(Lambda**4*exp(-muf**2/Lambda**2)/2 - Lambda**2*muf**2*exp(-muf**2/Lambda**2)/2 + muf**4*expint(1, muf**2/Lambda**2)/2))/(32*pi**2)",
+    "EH_A_exact": "c*hbar*(-2*Lambda**2*N1/3 + N0*(1/6 - xi)*(Lambda**2*exp(-mu0**2/Lambda**2) - mu0**2*expint(1, mu0**2/Lambda**2)) + Nhalf*(Lambda**2*exp(-muf**2/Lambda**2) - muf**2*expint(1, muf**2/Lambda**2))/3)/(32*pi**2)",
+    "cR_exact": "N0*c*hbar*(xi**2/2 - xi/6 + 1/72)*expint(1, mu0**2/Lambda**2)/(32*pi**2)",
+    "cW_with_IR_matching_scale": "c*hbar*(N0*expint(1, mu0**2/Lambda**2)/120 + N1*expint(1, muIR**2/Lambda**2)/10 + Nhalf*expint(1, muf**2/Lambda**2)/20)/(32*pi**2)",
+    "muIR_meaning": "Explicit infrared matching scale for the massless gauge determinant; no photon mass introduced. Sending muIR to zero makes the local a2 logarithm diverge.",
+    "heterogeneous_scalar_R2_weight": "Sum((xi_s[s_index] - 1/6)**2/2, (s_index, 1, N0))",
+    "cR_zero_positive_G_example": {
+      "N0": 0,
+      "Nhalf": 1,
+      "N1": 0,
+      "a1": "1/3",
+      "a2R": "0",
+      "a2W": "1/20"
+    },
+    "W_weight_derivatives": [
+      "1/120",
+      "1/20",
+      "1/10"
+    ]
+  },
+  "bundle_potential_derivation": {
+    "constant_endomorphism_heat_factor": "t**2*(E**2/2 - E*R/6) + t*(-E + R/6) + 1",
+    "coefficient_E2": "1/2",
+    "coefficient_RE": "-1/6",
+    "scope": "Endomorphism E is constant/parallel on the test backgrounds; together with curvature-connection contractions this supplies the bundle coefficients."
+  },
+  "coupled_q_branches": {
+    "q_equation_coefficient_of_partial_q": "chi_inv",
+    "rho_vac": "Delta_eps - chi_inv*q**2/2 + chi_inv*qmin**2/2 + eps0",
+    "fixed_mu_rho": "Delta_eps + chi_inv*qmin**2/2 + eps0 - (chi_inv*qmin + mu_q)**2/(2*chi_inv)",
+    "zero_rho_q_roots": [
+      "-sqrt((2*Delta_eps + chi_inv*qmin**2 + 2*eps0)/chi_inv)",
+      "sqrt((2*Delta_eps + chi_inv*qmin**2 + 2*eps0)/chi_inv)"
+    ],
+    "constant_FLRW_Htime_squared": "c**2*(2*Delta_eps - chi_inv*q**2 + chi_inv*qmin**2 + 2*eps0)/(12*A_ind)",
+    "fixed_mu_dHtime2_dDelta": "c**2/(6*A_ind)",
+    "scope": "Changing a superselection integration constant is not local dynamical relaxation. Generic R^2 FLRW evolution retains the higher-derivative lapse equation saved by the metric run."
+  },
+  "probe_domain": {
+    "general_real_equilibrium_J": "R**(p + q)*p*sigma*z**(s - 1)/(alpha*q)",
+    "second_derivative_on_equilibrium": "R**(p + q)*R**(-q - 2)*p*sigma*z**s*(p + q)",
+    "positive_energy_equilibrium_condition": "p/q>0, p+q!=0 and positive real radius; p(p+q)>0 for stability. Formula covers both nonzero same-sign exponent branches.",
+    "zero_force_locus": [
+      "-p/q"
+    ],
+    "zero_force_scope": "When p+q*s=0, energy and clock slopes vanish. gamma_opt and the potential-normalized comparison are undefined, not finite predictions."
+  }
+}

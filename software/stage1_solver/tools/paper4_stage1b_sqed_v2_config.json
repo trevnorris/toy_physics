@@ -1,0 +1,11 @@
+{
+ "base_commit":"3d680d19127c654d2527563582b4f13b24d7aef6","quadrature":[96,192],"refinement":[192,384],"cutoffs":[1,2,4,8,16],"pv_masses":[10,20],"pv_cutoffs":[16,32,64,128,256],
+ "cases":[
+  {"label":"1","alpha_Phi":0,"alpha_A":0,"m":0.2},
+  {"label":"2a","alpha_Phi":1,"alpha_A":1,"m":0.05},
+  {"label":"2b","alpha_Phi":1,"alpha_A":1,"m":0.2},
+  {"label":"3","alpha_Phi":1,"alpha_A":0,"m":0.2},
+  {"label":"4","alpha_Phi":0,"alpha_A":1,"m":0.2},
+  {"label":"5","alpha_Phi":2,"alpha_A":0.5,"m":0.2}
+ ]
+}

@@ -1,0 +1,236 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "heat_kernel": {
+    "RNC_metric": "Matrix([[-K*(x1**2 + x2**2 + x3**2)/3 + 1, K*x0*x1/3, K*x0*x2/3, K*x0*x3/3], [K*x0*x1/3, -K*(x0**2 + x2**2 + x3**2)/3 + 1, K*x1*x2/3, K*x1*x3/3], [K*x0*x2/3, K*x1*x2/3, -K*(x0**2 + x1**2 + x3**2)/3 + 1, K*x2*x3/3], [K*x0*x3/3, K*x1*x3/3, K*x2*x3/3, -K*(x0**2 + x1**2 + x2**2)/3 + 1]])",
+    "flat_measure_operator_first_variation_divided_by_free_kernel": "-2",
+    "bridge_variance": "2*tau*(heat - tau)/heat",
+    "bridge_expectation": "-2",
+    "heat_diagonal_response_per_K": "2*heat",
+    "curvature_from_Christoffels": "12*K",
+    "curvature_coefficient": "1/6"
+  },
+  "proper_time": {
+    "definition": "W_E=-(hbar c/2) integral_{Lambda^-2}^infinity ds/s Tr(exp(-s D)); covariant scalar measure.",
+    "vacuum_density_massless": "-Lambda**4*N_s*c*hbar/(64*pi**2)",
+    "coefficient_R_massless": "-Lambda**2*N_s*c*hbar/(192*pi**2)",
+    "vacuum_density_massive": "-Lambda**4*N_s*c*hbar*expint(3, mu**2/Lambda**2)/(32*pi**2)",
+    "coefficient_R_massive": "-Lambda**2*N_s*c*hbar*expint(2, mu**2/Lambda**2)/(192*pi**2)",
+    "induced_G_massless": "12*pi*c**3/(Lambda**2*N_s*hbar)",
+    "vacuum_warning": "The determinant includes a cosmological density. Its metric Hessian is not a Fierz-Pauli graviton mass around a stationary flat vacuum unless the total vacuum stress is first zero."
+  },
+  "quadratic_metric": {
+    "components": [
+      "h00",
+      "h01",
+      "h02",
+      "h03",
+      "h11",
+      "h12",
+      "h13",
+      "h22",
+      "h23",
+      "h33"
+    ],
+    "invariant_basis": [
+      "(p0**2 + p1**2 + p2**2 + p3**2)*(h00**2 + 2*h01**2 + 2*h02**2 + 2*h03**2 + h11**2 + 2*h12**2 + 2*h13**2 + h22**2 + 2*h23**2 + h33**2)",
+      "(h00*p0 + h01*p1 + h02*p2 + h03*p3)**2 + (h01*p0 + h11*p1 + h12*p2 + h13*p3)**2 + (h02*p0 + h12*p1 + h22*p2 + h23*p3)**2 + (h03*p0 + h13*p1 + h23*p2 + h33*p3)**2",
+      "(h00 + h11 + h22 + h33)*(p0*(h00*p0 + h01*p1 + h02*p2 + h03*p3) + p1*(h01*p0 + h11*p1 + h12*p2 + h13*p3) + p2*(h02*p0 + h12*p1 + h22*p2 + h23*p3) + p3*(h03*p0 + h13*p1 + h23*p2 + h33*p3))",
+      "(h00 + h11 + h22 + h33)**2*(p0**2 + p1**2 + p2**2 + p3**2)"
+    ],
+    "sqrt_g_R_GammaGamma": "h00*h11*p2**2/2 + h00*h11*p3**2/2 - h00*h12*p1*p2 - h00*h13*p1*p3 + h00*h22*p1**2/2 + h00*h22*p3**2/2 - h00*h23*p2*p3 + h00*h33*p1**2/2 + h00*h33*p2**2/2 - h01**2*p2**2/2 - h01**2*p3**2/2 + h01*h02*p1*p2 + h01*h03*p1*p3 + h01*h12*p0*p2 + h01*h13*p0*p3 - h01*h22*p0*p1 - h01*h33*p0*p1 - h02**2*p1**2/2 - h02**2*p3**2/2 + h02*h03*p2*p3 - h02*h11*p0*p2 + h02*h12*p0*p1 + h02*h23*p0*p3 - h02*h33*p0*p2 - h03**2*p1**2/2 - h03**2*p2**2/2 - h03*h11*p0*p3 + h03*h13*p0*p1 - h03*h22*p0*p3 + h03*h23*p0*p2 + h11*h22*p0**2/2 + h11*h22*p3**2/2 - h11*h23*p2*p3 + h11*h33*p0**2/2 + h11*h33*p2**2/2 - h12**2*p0**2/2 - h12**2*p3**2/2 + h12*h13*p2*p3 + h12*h23*p1*p3 - h12*h33*p1*p2 - h13**2*p0**2/2 - h13**2*p2**2/2 - h13*h22*p1*p3 + h13*h23*p1*p2 + h22*h33*p0**2/2 + h22*h33*p1**2/2 - h23**2*p0**2/2 - h23**2*p1**2/2",
+    "fitted_coefficients": {
+      "a1": "-1/4",
+      "a2": "1/2",
+      "a3": "-1/2",
+      "a4": "1/4"
+    },
+    "hessian_axis": [
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "k**2/2",
+        "0",
+        "0",
+        "k**2/2",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "-k**2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "k*omega_E",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-k**2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "k*omega_E",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "-k*omega_E",
+        "0",
+        "0",
+        "-k*omega_E",
+        "0",
+        "0"
+      ],
+      [
+        "k**2/2",
+        "0",
+        "0",
+        "-k*omega_E",
+        "0",
+        "0",
+        "0",
+        "k**2/2 + omega_E**2/2",
+        "0",
+        "omega_E**2/2"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-k**2 - omega_E**2",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "k*omega_E",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-omega_E**2",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "k**2/2",
+        "0",
+        "0",
+        "-k*omega_E",
+        "k**2/2 + omega_E**2/2",
+        "0",
+        "0",
+        "0",
+        "0",
+        "omega_E**2/2"
+      ],
+      [
+        "0",
+        "0",
+        "k*omega_E",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "-omega_E**2",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0",
+        "omega_E**2/2",
+        "0",
+        "0",
+        "omega_E**2/2",
+        "0",
+        "0"
+      ]
+    ],
+    "linearized_gauge_kernel_residual": [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "cosmological_quadratic_density": "Lambda**4*N_s*c*h00**2*hbar/(512*pi**2) - Lambda**4*N_s*c*h00*h11*hbar/(256*pi**2) - Lambda**4*N_s*c*h00*h22*hbar/(256*pi**2) - Lambda**4*N_s*c*h00*h33*hbar/(256*pi**2) + Lambda**4*N_s*c*h01**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h02**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h03**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h11**2*hbar/(512*pi**2) - Lambda**4*N_s*c*h11*h22*hbar/(256*pi**2) - Lambda**4*N_s*c*h11*h33*hbar/(256*pi**2) + Lambda**4*N_s*c*h12**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h13**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h22**2*hbar/(512*pi**2) - Lambda**4*N_s*c*h22*h33*hbar/(256*pi**2) + Lambda**4*N_s*c*h23**2*hbar/(128*pi**2) + Lambda**4*N_s*c*h33**2*hbar/(512*pi**2)",
+    "covariant_two_derivative_operator": "-Lambda**2*N_s*c*h00*h11*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h00*h22*hbar*k**2/(384*pi**2) + Lambda**2*N_s*c*h01**2*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h01*h13*hbar*k*omega_E/(192*pi**2) + Lambda**2*N_s*c*h02**2*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h02*h23*hbar*k*omega_E/(192*pi**2) + Lambda**2*N_s*c*h03*h11*hbar*k*omega_E/(192*pi**2) + Lambda**2*N_s*c*h03*h22*hbar*k*omega_E/(192*pi**2) - Lambda**2*N_s*c*h11*h22*hbar*k**2/(384*pi**2) - Lambda**2*N_s*c*h11*h22*hbar*omega_E**2/(384*pi**2) - Lambda**2*N_s*c*h11*h33*hbar*omega_E**2/(384*pi**2) + Lambda**2*N_s*c*h12**2*hbar*k**2/(384*pi**2) + Lambda**2*N_s*c*h12**2*hbar*omega_E**2/(384*pi**2) + Lambda**2*N_s*c*h13**2*hbar*omega_E**2/(384*pi**2) - Lambda**2*N_s*c*h22*h33*hbar*omega_E**2/(384*pi**2) + Lambda**2*N_s*c*h23**2*hbar*omega_E**2/(384*pi**2)",
+    "flat_equilibrium_requirement": "The unrenormalized induced vacuum density must be included in the four-form equilibrium equation; zero bare EH does not mean zero induced cosmological tadpole."
+  },
+  "source_sha256": "f60e2daa85d4b14bb6fe93449164cf16176c11052907e55320bf2ad1f04b0639"
+}

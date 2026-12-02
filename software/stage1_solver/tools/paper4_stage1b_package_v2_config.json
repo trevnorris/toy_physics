@@ -1,0 +1,101 @@
+{
+  "base_commit": "3d680d19127c654d2527563582b4f13b24d7aef6",
+  "preferred_vector_decision": "Both coordinate-stationary and slice-normal choices authorized; not yet computed.",
+  "runs": [
+    {
+      "id": "foundations_attempt1",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_foundations",
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_foundations.py",
+        "software/stage1_solver/tools/paper4_stage1b_foundations_config.json"
+      ],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-foundations --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_foundations -- python3 software/stage1_solver/tools/paper4_stage1b_foundations.py --input software/stage1_solver/tools/paper4_stage1b_foundations_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_foundations.json",
+      "disposition": "Exit 1: SymPy rank recursion; no raw measurement emitted. Source unchanged."
+    },
+    {
+      "id": "sqed_attempt1",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_sqed",
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_sqed.py",
+        "software/stage1_solver/tools/paper4_stage1b_sqed_config.json"
+      ],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-sqed --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_sqed -- python3 software/stage1_solver/tools/paper4_stage1b_sqed.py --input software/stage1_solver/tools/paper4_stage1b_sqed_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+      "disposition": "Exit 0 but photon loop lacks azimuthal averaging. Raw results retained and unvalidated; no replay."
+    },
+    {
+      "id": "foundations_v2",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_foundations_v2",
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_foundations_v2.py",
+        "software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json"
+      ],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-foundations-v2 --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_foundations_v2 -- python3 software/stage1_solver/tools/paper4_stage1b_foundations_v2.py --input software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+      "disposition": "Exit 0: authorized Hessian correction; saved dimensional, four-form and bare gauge results."
+    },
+    {
+      "id": "covariant",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_covariant",
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_covariant.py",
+        "software/stage1_solver/tools/paper4_stage1b_covariant_config.json"
+      ],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-covariant --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_covariant -- python3 software/stage1_solver/tools/paper4_stage1b_covariant.py --input software/stage1_solver/tools/paper4_stage1b_covariant_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+      "disposition": "Exit 0: covariant proper-time heat kernel and metric derivative Hessian."
+    },
+    {
+      "id": "sqed_v2",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_sqed_v2",
+      "measurement": "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_sqed_v2.py",
+        "software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json"
+      ],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-sqed-v2 --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_sqed_v2 -- python3 software/stage1_solver/tools/paper4_stage1b_sqed_v2.py --input software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+      "disposition": "Exit 1 during final JSON serialization: pv result list overwritten by polarization matrix. Symbolic checkpoint preserved; numerical tables absent."
+    },
+    {
+      "id": "partial_plot",
+      "guard_directory": "_scratch/s11c/paper4_stage1b_partial_plot",
+      "measurement": "software/stage1_solver/reports/figures/paper4_stage1b_class_b.png",
+      "inputs": [
+        "software/stage1_solver/tools/paper4_stage1b_partial_plot.py",
+        "software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json"
+      ],
+      "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1b-partial-plot --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1b_partial_plot -- python3 software/stage1_solver/tools/paper4_stage1b_partial_plot.py --input software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json --output software/stage1_solver/reports/figures/paper4_stage1b_class_b.png",
+      "disposition": "Exit 0: partial evidence figure, no scientific replay."
+    }
+  ],
+  "artifacts": [
+    "software/stage1_solver/reports/paper4_stage1b_class_b.md",
+    "software/stage1_solver/reports/paper4_stage1b_class_b_methods.md",
+    "software/stage1_solver/tools/paper4_stage1b_foundations.py",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_config.json",
+    "software/stage1_solver/tools/paper4_stage1b_sqed.py",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed.json",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_v2.py",
+    "software/stage1_solver/tools/paper4_stage1b_foundations_v2_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_foundations_v2.json",
+    "software/stage1_solver/tools/paper4_stage1b_covariant.py",
+    "software/stage1_solver/tools/paper4_stage1b_covariant_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_covariant.json",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v2.py",
+    "software/stage1_solver/tools/paper4_stage1b_sqed_v2_config.json",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_sqed_v2.json",
+    "software/stage1_solver/tools/paper4_stage1b_partial_plot.py",
+    "software/stage1_solver/tools/paper4_stage1b_partial_plot_config.json",
+    "software/stage1_solver/reports/figures/paper4_stage1b_class_b.png",
+    "research/pde_ledger_v3/_measurements/paper4_stage1b_initial_history.json"
+  ],
+  "pending": [
+    "Serialization-only SQED correction in new source; retain failed v2 symbolic checkpoint",
+    "Scalar-only PV regulator scope decision for light scalar self-energy",
+    "Dispersive TT and scalar/shift metric blocks for both normalized u prescriptions",
+    "Full B1 numerical synthesis and independent review"
+  ],
+  "initial_history": "research/pde_ledger_v3/_measurements/paper4_stage1b_initial_history.json"
+}

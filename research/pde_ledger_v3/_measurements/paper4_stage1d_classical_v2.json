@@ -1,0 +1,409 @@
+{
+  "base_commit": "8c95845bae352351589b8f7888d3b8630ed8a9cf",
+  "hamiltonian": {
+    "parent": "mu*((W0*v0d0 + W0d0*v0 + W0d1*v1 + W0d2*v2 + W1*v1d0 + W2*v2d0 + dtW0)**2 + (W0*v0d1 + W1*v1d1 + W1d0*v0 + W1d1*v1 + W1d2*v2 + W2*v2d1 + dtW1)**2 + (W0*v0d2 + W1*v1d2 + W2*v2d2 + W2d0*v0 + W2d1*v1 + W2d2*v2 + dtW2)**2)/2 - ((-W0d1 + W1d0)**2 + (W0d2 - W2d0)**2 + (-W1d2 + W2d1)**2)/(2*eps)",
+    "momentum": [
+      [
+        "mu*(2*W0*v0d0 + 2*W0d0*v0 + 2*W0d1*v1 + 2*W0d2*v2 + 2*W1*v1d0 + 2*W2*v2d0 + 2*dtW0)/2"
+      ],
+      [
+        "mu*(2*W0*v0d1 + 2*W1*v1d1 + 2*W1d0*v0 + 2*W1d1*v1 + 2*W1d2*v2 + 2*W2*v2d1 + 2*dtW1)/2"
+      ],
+      [
+        "mu*(2*W0*v0d2 + 2*W1*v1d2 + 2*W2*v2d2 + 2*W2d0*v0 + 2*W2d1*v1 + 2*W2d2*v2 + 2*dtW2)/2"
+      ]
+    ],
+    "solved_velocity": {
+      "dtW0": "(Pi0 - W0*mu*v0d0 - W0d0*mu*v0 - W0d1*mu*v1 - W0d2*mu*v2 - W1*mu*v1d0 - W2*mu*v2d0)/mu",
+      "dtW1": "(Pi1 - W0*mu*v0d1 - W1*mu*v1d1 - W1d0*mu*v0 - W1d1*mu*v1 - W1d2*mu*v2 - W2*mu*v2d1)/mu",
+      "dtW2": "(Pi2 - W0*mu*v0d2 - W1*mu*v1d2 - W2*mu*v2d2 - W2d0*mu*v0 - W2d1*mu*v1 - W2d2*mu*v2)/mu"
+    },
+    "Hamiltonian_raw": "Pi0**2/(2*mu) - Pi0*W0*v0d0 - Pi0*W0d0*v0 - Pi0*W0d1*v1 - Pi0*W0d2*v2 - Pi0*W1*v1d0 - Pi0*W2*v2d0 + Pi1**2/(2*mu) - Pi1*W0*v0d1 - Pi1*W1*v1d1 - Pi1*W1d0*v0 - Pi1*W1d1*v1 - Pi1*W1d2*v2 - Pi1*W2*v2d1 + Pi2**2/(2*mu) - Pi2*W0*v0d2 - Pi2*W1*v1d2 - Pi2*W2*v2d2 - Pi2*W2d0*v0 - Pi2*W2d1*v1 - Pi2*W2d2*v2 + W0d1**2/(2*eps) - W0d1*W1d0/eps + W0d2**2/(2*eps) - W0d2*W2d0/eps + W1d0**2/(2*eps) + W1d2**2/(2*eps) - W1d2*W2d1/eps + W2d0**2/(2*eps) + W2d1**2/(2*eps)",
+    "local_identity_residual": "0",
+    "G_zero_integrated_H": "-v0*(Pi1*(-W0d1 + W1d0) - Pi2*(W0d2 - W2d0)) - v1*(-Pi0*(-W0d1 + W1d0) + Pi2*(-W1d2 + W2d1)) - v2*(Pi0*(W0d2 - W2d0) - Pi1*(-W1d2 + W2d1)) + (Pi0**2 + Pi1**2 + Pi2**2)/(2*mu) + ((-W0d1 + W1d0)**2 + (W0d2 - W2d0)**2 + (-W1d2 + W2d1)**2)/(2*eps)",
+    "boundary_condition": "Reduction discards the displayed divergence only with periodic/decaying fields or its boundary flux explicitly retained. G=0 is the authorized invariant canonical subspace."
+  },
+  "characteristics": {
+    "canonical_transverse_H": "Pi_T**2/(2*mu) - Pi_T*W_T_z*v_parallel + W_T_z**2/(2*eps)",
+    "canonical_EL_matrix": [
+      [
+        "I*k*v_parallel - I*omega",
+        "-1/mu"
+      ],
+      [
+        "k**2/eps",
+        "I*k*v_parallel - I*omega"
+      ]
+    ],
+    "canonical_characteristic_polynomial": "-(eps*k**2*mu*v_parallel**2 - 2*eps*k*mu*omega*v_parallel + eps*mu*omega**2 - k**2)/(eps*mu)",
+    "Euclidean_uniform_transverse_denominator": "nu**2 + k**2/(eps*mu)",
+    "phonon_effective_quadratic_parent": "-phi_d0**2*rho/2 - phi_d1**2*rho/2 - phi_d2**2*rho/2 + phi_d0**2*rho*v0**2/(2*cs**2) + phi_d0*phi_d1*rho*v0*v1/cs**2 + phi_d0*phi_d2*rho*v0*v2/cs**2 + phi_d0*phi_t*rho*v0/cs**2 + phi_d1**2*rho*v1**2/(2*cs**2) + phi_d1*phi_d2*rho*v1*v2/cs**2 + phi_d1*phi_t*rho*v1/cs**2 + phi_d2**2*rho*v2**2/(2*cs**2) + phi_d2*phi_t*rho*v2/cs**2 + phi_t**2*rho/(2*cs**2)",
+    "g_ph_up_to_rho_over_cs_squared": [
+      [
+        "1",
+        "v0",
+        "v1",
+        "v2"
+      ],
+      [
+        "v0",
+        "-cs**2 + v0**2",
+        "v0*v1",
+        "v0*v2"
+      ],
+      [
+        "v1",
+        "v0*v1",
+        "-cs**2 + v1**2",
+        "v1*v2"
+      ],
+      [
+        "v2",
+        "v0*v2",
+        "v1*v2",
+        "-cs**2 + v2**2"
+      ]
+    ],
+    "g_psi_up_to_rhopsi": [
+      [
+        "1",
+        "v0",
+        "v1",
+        "v2"
+      ],
+      [
+        "v0",
+        "-cp**2 + v0**2",
+        "v0*v1",
+        "v0*v2"
+      ],
+      [
+        "v1",
+        "v0*v1",
+        "-cp**2 + v1**2",
+        "v1*v2"
+      ],
+      [
+        "v2",
+        "v0*v2",
+        "v1*v2",
+        "-cp**2 + v2**2"
+      ]
+    ],
+    "g_W_up_to_normalization": [
+      [
+        "1",
+        "v0",
+        "v1",
+        "v2"
+      ],
+      [
+        "v0",
+        "v0**2 - 1/(eps*mu)",
+        "v0*v1",
+        "v0*v2"
+      ],
+      [
+        "v1",
+        "v0*v1",
+        "v1**2 - 1/(eps*mu)",
+        "v1*v2"
+      ],
+      [
+        "v2",
+        "v0*v2",
+        "v1*v2",
+        "v2**2 - 1/(eps*mu)"
+      ]
+    ],
+    "W_polarizations": "Two identical transverse canonical pairs in locally frozen coefficients; flow gradients are lower derivative terms. No birefringence in the principal symbol.",
+    "global_cone_conditions": "cs0=cgamma0=cpsi0 and (gamma_p-1)/2=-(n_mu+n_eps)/2=n_cpsi; kappa_Q=0 for an exact phonon metric.",
+    "rest_k_parallel": "-Omega*V*sqrt(-1/(V**2 - cp**2))/cp",
+    "rest_group_residual_subsonic": "0",
+    "rest_frequency_subsonic": "Omega*sqrt(-1/(V**2 - cp**2))*(-V**2 + cp**2)/cp",
+    "rest_frequency_ratio": "omega_rest=omega_psi(rho)*sqrt(1-v^2/cpsi(rho)^2), held zero substrate group velocity; local WKB, subsonic."
+  },
+  "static_flow": {
+    "radial_static_EL": "sigma - (-r**2*rho0*Derivative(f(r), (r, 2)) - 2*r*rho0*Derivative(f(r), r))/r**2",
+    "point_flux_coefficient_from_EL": "D/(4*pi*rho0)",
+    "point_potential": "D/(4*pi*r*rho0)",
+    "point_velocity": "-D/(4*pi*r**2*rho0)",
+    "point_density_kappa_zero": "-D**2/(32*pi**2*cs0**2*r**4*rho0**2)",
+    "density_operator": "(cs0^2-kappa_Q laplacian) delta=-v^2/2; delta=delta rho/rho0.",
+    "pair_field_energy_cross": "D1*D2/(4*pi*r*rho0)",
+    "pair_H_including_fixed_sink_source": "-D1*D2/(4*pi*r*rho0)",
+    "pair_ensemble": "Fixed external sink strengths; on-shell Lpair=+D1D2/(4 pi rho0 R). The H includes -integral sigma phi. These sources have no derived particle inertia.",
+    "root_flow_sink_density": "3*sqrt(2)*sqrt(alpha_v)*rho0/(2*r**(3/2))",
+    "root_flow_density_kappa_zero": "-alpha_v/(cs0**2*r)",
+    "root_flow_density_kappa_positive_bounded_linear_solution": "-alpha_v*(1 - exp(-cs0*r/sqrt(kappa_Q)))/(cs0**2*r)",
+    "root_density_operator_residual": "0",
+    "point_quantum_pressure_exterior": "delta=-A/(2 cs0^2 r^4)*(1+12 xi_Q^2/r^2+360 xi_Q^4/r^4+...) + C exp(-r/xi_Q)/r. The literal point-core convolution diverges; C is not fixed by weak exterior data.",
+    "point_convolution_core_divergence_coefficient": "delta ~ -A exp(-r/xi_Q)/(2 kappa_Q r a_core) as a_core -> 0 in the formal linear equation; no physical core assigned.",
+    "rest_clock_weak_general": "-A*n_omega/(2*cs0**2*r**4) - A/(2*cp**2*r**4)",
+    "root_clock_weak": "-alpha_v*n_omega/(cs0**2*r) - alpha_v/(cp**2*r)"
+  },
+  "weak_ray_derivation": {
+    "formal_core_diagnostic": [
+      {
+        "formal_lower_cutoff": 0.2,
+        "r": 4.0,
+        "delta": -1.3430210042709944e-05,
+        "lower_times_delta": -2.686042008541989e-06
+      },
+      {
+        "formal_lower_cutoff": 0.1,
+        "r": 4.0,
+        "delta": -2.4915686474540235e-05,
+        "lower_times_delta": -2.4915686474540235e-06
+      },
+      {
+        "formal_lower_cutoff": 0.05,
+        "r": 4.0,
+        "delta": -4.7829319441494516e-05,
+        "lower_times_delta": -2.391465972074726e-06
+      },
+      {
+        "formal_lower_cutoff": 0.025,
+        "r": 4.0,
+        "delta": -9.362795675419283e-05,
+        "lower_times_delta": -2.340698918854821e-06
+      }
+    ],
+    "Fermat_expansion": "dt/dl=(1/c_a0)[1-v.n/c_a0+v^2/(2c_a0^2)+(v.n)^2/(2c_a0^2)-n_a delta]+O(v^3). The first-order irrotational term is an endpoint term.",
+    "profiles": {
+      "1": {
+        "travel_time_even_perturbation_times_c": "A*(x**2/(b**2 + x**2)**(3/2) + (c_a**2*n_a/cs0**2 + 1)/sqrt(b**2 + x**2))/(2*c_a**2)",
+        "bending": "A*n_a/(b*cs0**2) + 2*A/(b*c_a**2)"
+      },
+      "4": {
+        "travel_time_even_perturbation_times_c": "A*(x**2/(b**2 + x**2)**3 + (c_a**2*n_a/cs0**2 + 1)/(b**2 + x**2)**2)/(2*c_a**2)",
+        "bending": "3*pi*A*(4*c_a**2*n_a + 5*cs0**2)/(16*b**4*c_a**2*cs0**2)"
+      }
+    },
+    "phonon_exponent": "(gamma_p-1)/2",
+    "optical_exponent": "n_c=-(n_mu+n_eps)/2",
+    "point_profile_amplitude": "A=(D/(4 pi rho0))^2, power=4",
+    "root_profile_amplitude": "A=2 alpha_v, power=1",
+    "ray_scope": "Acoustic characteristics use kappa_Q=0; optical ray comparisons here also use the self-consistent leading kappa_Q=0 Bernoulli shift. At positive kappa_Q the point-core density is not globally determined."
+  },
+  "ray_ODE": [
+    {
+      "power": 1,
+      "n_a": 0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.0050224954626090735,
+      "leading_analytic": 0.005,
+      "ratio": 1.0044990925218147,
+      "max_H_drift": 3.197442310920451e-13,
+      "endpoint_reached": true,
+      "steps": 112
+    },
+    {
+      "power": 1,
+      "n_a": 0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.00502250095992527,
+      "leading_analytic": 0.005,
+      "ratio": 1.004500191985054,
+      "max_H_drift": 5.591083152012288e-13,
+      "endpoint_reached": true,
+      "steps": 120
+    },
+    {
+      "power": 1,
+      "n_a": 0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.0012513997007815797,
+      "leading_analytic": 0.00125,
+      "ratio": 1.0011197606252638,
+      "max_H_drift": 2.992051051364797e-13,
+      "endpoint_reached": true,
+      "steps": 106
+    },
+    {
+      "power": 1,
+      "n_a": 0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.0012514004823575176,
+      "leading_analytic": 0.00125,
+      "ratio": 1.001120385886014,
+      "max_H_drift": 5.179190409876355e-13,
+      "endpoint_reached": true,
+      "steps": 113
+    },
+    {
+      "power": 1,
+      "n_a": -0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.0030035461831787623,
+      "leading_analytic": 0.003,
+      "ratio": 1.0011820610595874,
+      "max_H_drift": 3.2307490016592055e-13,
+      "endpoint_reached": true,
+      "steps": 112
+    },
+    {
+      "power": 1,
+      "n_a": -0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.0030035419603662546,
+      "leading_analytic": 0.003,
+      "ratio": 1.0011806534554182,
+      "max_H_drift": 5.629940957874169e-13,
+      "endpoint_reached": true,
+      "steps": 120
+    },
+    {
+      "power": 1,
+      "n_a": -0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.0007502219874552456,
+      "leading_analytic": 0.00075,
+      "ratio": 1.0002959832736609,
+      "max_H_drift": 3.0098146197587994e-13,
+      "endpoint_reached": true,
+      "steps": 105
+    },
+    {
+      "power": 1,
+      "n_a": -0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.0007502212839777527,
+      "leading_analytic": 0.00075,
+      "ratio": 1.0002950453036703,
+      "max_H_drift": 5.200284647344233e-13,
+      "endpoint_reached": true,
+      "steps": 113
+    },
+    {
+      "power": 4,
+      "n_a": 0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.008336827535610455,
+      "leading_analytic": 0.008246680715673207,
+      "ratio": 1.010931285331069,
+      "max_H_drift": 6.447065103998284e-13,
+      "endpoint_reached": true,
+      "steps": 106
+    },
+    {
+      "power": 4,
+      "n_a": 0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.008336827535606828,
+      "leading_analytic": 0.008246680715673207,
+      "ratio": 1.0109312853306291,
+      "max_H_drift": 8.968381592922015e-13,
+      "endpoint_reached": true,
+      "steps": 110
+    },
+    {
+      "power": 4,
+      "n_a": 0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.0020672461351140614,
+      "leading_analytic": 0.002061670178918302,
+      "ratio": 1.0027045820678675,
+      "max_H_drift": 4.691802502065912e-13,
+      "endpoint_reached": true,
+      "steps": 101
+    },
+    {
+      "power": 4,
+      "n_a": 0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.002067246135112702,
+      "leading_analytic": 0.002061670178918302,
+      "ratio": 1.002704582067208,
+      "max_H_drift": 7.673861546209082e-13,
+      "endpoint_reached": true,
+      "steps": 106
+    },
+    {
+      "power": 4,
+      "n_a": -0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.003545937224106457,
+      "leading_analytic": 0.0035342917352885177,
+      "ratio": 1.003294999306838,
+      "max_H_drift": 5.575540029667536e-13,
+      "endpoint_reached": true,
+      "steps": 107
+    },
+    {
+      "power": 4,
+      "n_a": -0.5,
+      "A": 0.002,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.003545937224089086,
+      "leading_analytic": 0.0035342917352885177,
+      "ratio": 1.0032949993019231,
+      "max_H_drift": 8.22453216642316e-13,
+      "endpoint_reached": true,
+      "steps": 111
+    },
+    {
+      "power": 4,
+      "n_a": -0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 400.0,
+      "angle": 0.0008842984963955284,
+      "leading_analytic": 0.0008835729338221294,
+      "ratio": 1.0008211688538946,
+      "max_H_drift": 4.927169783286445e-13,
+      "endpoint_reached": true,
+      "steps": 101
+    },
+    {
+      "power": 4,
+      "n_a": -0.5,
+      "A": 0.0005,
+      "b": 1.0,
+      "extent": 800.0,
+      "angle": 0.0008842984963866418,
+      "leading_analytic": 0.0008835729338221294,
+      "ratio": 1.0008211688438369,
+      "max_H_drift": 7.55284723652494e-13,
+      "endpoint_reached": true,
+      "steps": 105
+    }
+  ],
+  "static_backreaction": {
+    "density_source_definition": "S_rho=S0 delta^3(x), with [S0]=L^5/T^2 in the Bernoulli equation.",
+    "delta_rho_kappa_positive": "S0*rho0*exp(-cs0*r/sqrt(kappa_Q))/(4*pi*kappa_Q*r)",
+    "exterior_operator_residual": "0",
+    "delta_rho_kappa_zero": "rho0 S0/cs0^2 delta^3(x): contact response, no exterior tail.",
+    "general_continuity_current": "j_mat_i=a_i-d_j b_ij from the saved parent derivatives. Static rho0 laplacian delta_phi=div j_mat.",
+    "point_current_potential": "j_mat=p delta^3(x) gives delta_phi=(p.r)/(4 pi rho0 r^3).",
+    "spin_current": "j_mat=-(J cross grad delta^3)/2 has zero divergence: delta_phi=0 with decaying boundary conditions.",
+    "curl_velocity": "v=grad phi has identically zero curl, including distributions with single-valued phi. No vortex/topological sector introduced."
+  }
+}

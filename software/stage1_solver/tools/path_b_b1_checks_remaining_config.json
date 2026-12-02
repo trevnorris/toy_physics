@@ -1,0 +1,86 @@
+{
+  "base_commit": "0f407f40715c06468f418d944536dc059475e47a",
+  "sources": [
+    {
+      "path": "_scratch/path_b_b1/charged_core.json",
+      "indices": [
+        7
+      ]
+    },
+    {
+      "path": "_scratch/path_b_b1/secondary_charged_up.json"
+    },
+    {
+      "path": "_scratch/path_b_b1/secondary_charged_core.json"
+    },
+    {
+      "path": "_scratch/path_b_b1/charged_arc.json",
+      "indices": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        49
+      ]
+    },
+    {
+      "path": "_scratch/path_b_b1/secondary_charged_arc.json",
+      "indices": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        93
+      ]
+    }
+  ],
+  "turns": [
+    [
+      "primary_frequency_minimum",
+      "_scratch/path_b_b1/charged_core.json",
+      6,
+      "wp",
+      [
+        1.85,
+        2.1
+      ]
+    ],
+    [
+      "secondary_frequency_minimum",
+      "_scratch/path_b_b1/secondary_charged_core.json",
+      7,
+      "wp",
+      [
+        1.45,
+        1.58
+      ]
+    ],
+    [
+      "primary_alpha_maximum",
+      "_scratch/path_b_b1/alpha_turn.json",
+      2,
+      "alpha",
+      [
+        1.5,
+        1.8
+      ]
+    ]
+  ],
+  "charged_representative": "_scratch/path_b_b1/charged_up.json",
+  "boundary_sources": [
+    "_scratch/path_b_b1/seed.json",
+    "_scratch/path_b_b1/charged_up.json"
+  ]
+}

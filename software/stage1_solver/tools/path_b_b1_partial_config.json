@@ -1,0 +1,33 @@
+{
+  "base_commit": "0f407f40715c06468f418d944536dc059475e47a",
+  "seed_file": "_scratch/path_b_b1/seed.json",
+  "states": [
+    {
+      "eta": 1,
+      "alpha": 0.01,
+      "wp": 0.75,
+      "wm": 0.74,
+      "R": 70,
+      "ratio": 0.85,
+      "kind": "partial"
+    },
+    {
+      "eta": 1,
+      "alpha": 0.01,
+      "wp": 0.75,
+      "wm": 0.74,
+      "R": 70,
+      "ratio": 0.6,
+      "kind": "partial"
+    },
+    {
+      "eta": 1,
+      "alpha": 0.01,
+      "wp": 0.75,
+      "wm": 0.74,
+      "R": 70,
+      "ratio": 0.35,
+      "kind": "partial"
+    }
+  ]
+}

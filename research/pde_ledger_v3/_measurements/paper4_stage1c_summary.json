@@ -1,0 +1,447 @@
+{
+  "base_commit": "48bee99ef779e9902ba946fe47a6c0dfcb45290c",
+  "input_sha256": {
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_tensor.json": "2274fdc9fe8bd5c13c17c06d2864d4791acc384f0567a8ee29fb7bf12c635088",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_foundations.json": "821d5b6353479b224b623d11fee2d2c7c6686957e28c29160a7ff56d4b9f5969",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_static_boost.json": "e9a12b8dc04ef82aaccc24c7b609889f8dc79bdd2b66848eaa1e4f75058fcb17",
+    "research/pde_ledger_v3/_measurements/paper4_stage1c_special_probes.json": "1a0f6a967826b1aafee0a86bb1c2100a9d914db27b597853c1c3c3366cc62c06"
+  },
+  "dimensional_check_count": 28,
+  "dimension_residuals": {
+    "C1_E2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C1_traceE2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C1_Bij2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C1_BijBji": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C1_R2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C1_Ric2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C1_rho_phi": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C1_JA": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_Kij2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_Ktrace2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_VEH": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_nR": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_gradn2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_R2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_Ric2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_En": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_jN": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "C2_Th": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "pp": [
+      [
+        "0"
+      ],
+      [
+        "3"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "psi_time": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "psi_space": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "psi_rest": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "EM_E2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "EM_B2": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "vac": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ]
+  },
+  "kinematic_residuals": {
+    "E_subtraction": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "N_cross_B_vs_E": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "electric_time_vs_space": [
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ],
+      [
+        "0"
+      ]
+    ]
+  },
+  "largest_Hessian_FD_error": 8.243883353742376e-10,
+  "largest_rotation_error": 4.440892098500626e-16,
+  "static_integral_max_abs_errors": {
+    "C1_IR_Fourier": 1.4210854715202004e-14,
+    "C2_Yukawa_Fourier": 8.777700788442644e-16
+  },
+  "boost_series_errors": [
+    {
+      "kind": "off_axis_boost",
+      "speed": 0.01,
+      "direct": 0.7335832630275239,
+      "series": 0.7335831368651381,
+      "difference": 1.261623857606864e-07,
+      "equation_residual": 2.220446049250313e-16
+    },
+    {
+      "kind": "off_axis_boost",
+      "speed": 0.005,
+      "direct": 0.7333131598882857,
+      "series": 0.733313152004746,
+      "difference": 7.883539709929721e-09,
+      "equation_residual": 6.174023152536595e-17
+    },
+    {
+      "kind": "off_axis_boost",
+      "speed": 0.0025,
+      "direct": 0.7332456562823441,
+      "series": 0.7332456557896481,
+      "difference": 4.926959951134791e-10,
+      "equation_residual": 8.168446930141571e-17
+    }
+  ],
+  "boost_error_halving_ratios": [
+    16.003266350238388,
+    16.000819548196173
+  ],
+  "static_FD_max_residual": 3.3881317890172014e-17,
+  "time_gauge_pair_difference": "0",
+  "figure": "software/stage1_solver/reports/figures/paper4_stage1c_class_c.png",
+  "figure_sha256": "946fedfad17741c959d532d2aa0e27ace26aac368d39e181748664101d8e43ee",
+  "scope": "Fixed local actions only; no microscopic emergence, nonlinear completion, parameter locking, vacuum cancellation or new sector is inferred."
+}

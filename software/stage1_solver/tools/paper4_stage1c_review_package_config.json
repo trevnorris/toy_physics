@@ -1,0 +1,21 @@
+{
+  "base_commit": "48bee99ef779e9902ba946fe47a6c0dfcb45290c",
+  "baseline_manifest": "_scratch/s11c/paper4_stage1c_review_fold/manifest_before.json",
+  "stage1b_manifest": "research/pde_ledger_v3/_measurements/paper4_stage1b_class_b.json",
+  "review": "_scratch/review_paper4_stage1c/claude_review.txt",
+  "edited_reports": [
+    "software/stage1_solver/reports/paper4_stage1c_class_c.md",
+    "software/stage1_solver/reports/paper4_stage1c_class_c_methods.md"
+  ],
+  "guarded_command": "python3 scripts/s11c_guarded_run.py --pool paper4-stage1c-review-package --memory-gib 2 --log-directory _scratch/s11c/paper4_stage1c_review_package -- python3 software/stage1_solver/tools/paper4_stage1c_review_package.py --input software/stage1_solver/tools/paper4_stage1c_review_package_config.json --output research/pde_ledger_v3/_measurements/paper4_stage1c_class_c.json",
+  "dispositions": {
+    "B1": "Both reports correct the claim to 27 vanishing residuals and expected pp=[0,3,0,0] (L^3); the delta^3(x-X) density factor supplies L^-3. Saved scientific results are unchanged.",
+    "N1": "Exact registry: 25 density-target rows including pp, plus three kinematic rows, for 28 checks.",
+    "N2": "Methods section 6 records the algebraic reduction of the verified A,B formulas on c_m^2=(1-alpha_HL/2)c_2^2 to A=-1/c_m^2 and B=+1/c_m^2 for arbitrary lambda_HL where defined, with the compatible removable limit.",
+    "N3": "The alpha_HL=0,c_m=c_2 line has A=-1/c_2^2,B=+1/c_2^2 for arbitrary lambda_HL. Squared scalar speed scales as 1/alpha_HL; nonlinear/strong-coupling behavior is outside the linear calculation.",
+    "N4": "N_L and C_L are in transverse spatial gauge h_iz=0 for axial k; longitudinal shift is gauge-dependent.",
+    "N5": "The Abel target 0.0031830988618379076 is the weighted transverse xx contraction 0.4^2 I_xx at r=2,rhat=z; I_zz=0 in the undamped limit.",
+    "N6": "Review-reported oblique-shift, anisotropic-metric check confirms the exact double photon root (omega+N.k)^2=N^2 c_gamma^2 gamma^{ij}k_i k_j. Opposite cross-product sign separates photon and scalar cones at first order, not the two photon polarizations.",
+    "N7": "Every saved stdout is an incremental emit-then-guard JSON-lines stream. Its last parsed object equals the measurement JSON; literal streams and hashes are preserved."
+  }
+}

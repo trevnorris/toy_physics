@@ -1,0 +1,261 @@
+{
+  "base_commit": "48bee99ef779e9902ba946fe47a6c0dfcb45290c",
+  "C1_static": {
+    "phi_Fourier": "-kappa_g*rho_src/(k**4*rho_E*(lambda_E - 1))",
+    "Gauss_operator": "-k**4*rho_E*(lambda_E - 1)",
+    "radial_primitive": "-(y**2*Si(y) + y*cos(y) + sin(y))/(2*y**2)",
+    "G4_IR_regulated": "(2*k_min**2*r**2*Si(k_min*r) - pi*k_min**2*r**2 + 2*k_min*r*cos(k_min*r) + 2*sin(k_min*r))/(8*pi**2*k_min**2*r)",
+    "G4_small_kmin": "(12 - 3*pi*k_min*r + 2*k_min**2*r**2 + O(k_min**4))/(24*pi**2*k_min)",
+    "pair_U_kernel": "-kappa_g**2*(2*k_min**2*r**2*Si(k_min*r) - pi*k_min**2*r**2 + 2*k_min*r*cos(k_min*r) + 2*sin(k_min*r))/(8*pi**2*k_min**2*r*rho_E*(lambda_E - 1))",
+    "finite_separation_dependent_part_only": "-r/(8*pi)",
+    "Green_Laplacian_away_origin": "-1/(4*pi*r)",
+    "Green_bilaplacian_origin_flux": "1",
+    "dipole_pair_U_IR_limit": "-kappa_g**2*(p1x*p2x*y**2 + p1x*p2x*z**2 - p1x*p2y*x*y - p1x*p2z*x*z - p1y*p2x*x*y + p1y*p2y*x**2 + p1y*p2y*z**2 - p1y*p2z*y*z - p1z*p2x*x*z - p1z*p2y*y*z + p1z*p2z*x**2 + p1z*p2z*y**2)/(8*pi*rho_E*(lambda_E - 1)*(x**2 + y**2 + z**2)**(3/2))",
+    "uniform_source_flat_EL": "-kappa_g*rho_src",
+    "IR_qualification": "Monopole interaction retains the displayed 1/k_min term. Finite part is labeled only; no subtraction is used in the recorded regulated potential."
+  },
+  "C2_static": {
+    "transverse_scalar_k": "E_source*Lambda_HL**2/(M_eff2*c_2**2*k**2*(-Lambda_HL**2*alpha_HL + 2*Lambda_HL**2 + 8*alpha_HL*beta_1*k**2 + 3*alpha_HL*beta_2*k**2))",
+    "lapse_k": "E_source*(-Lambda_HL**2 + 8*beta_1*k**2 + 3*beta_2*k**2)/(2*M_eff2*c_2**2*k**2*(-Lambda_HL**2*alpha_HL + 2*Lambda_HL**2 + 8*alpha_HL*beta_1*k**2 + 3*alpha_HL*beta_2*k**2))",
+    "b_curv": "(8*beta_1 + 3*beta_2)/Lambda_HL**2",
+    "Yukawa_mass_squared": "-(alpha_HL - 2)/(alpha_HL*b_curv)",
+    "lapse_per_source_energy_r": "(alpha_HL*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 2)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(8*pi*M_eff2*alpha_HL*c_2**2*r*(alpha_HL - 2))",
+    "isotropic_h_per_source_energy_r": "-(exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 1)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(4*pi*M_eff2*c_2**2*r*(alpha_HL - 2))",
+    "partial_fraction_residuals": [
+      "0",
+      "0"
+    ],
+    "spatial_lapse_ratio": "alpha_HL*(exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 1)/(alpha_HL*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 2)",
+    "GN_for_source_and_test_rest_speed_c": "-c**4/(8*pi*M_eff2*c_2**2*(alpha_HL - 2))",
+    "U12_position": "M_source*c**2*c_m**2*m_test*(alpha_HL*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 2)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(8*pi*M_eff2*alpha_HL*c_2**2*r*(alpha_HL - 2))",
+    "beta_zero_lapse_k": "E_source/(2*M_eff2*c_2**2*k**2*(alpha_HL - 2))",
+    "alpha_zero_finite_curvature_lapse_k": "(b_curv*k**2 - 1)/(4*M_eff2*c_2**2*k**2)",
+    "flat_vacuum_condition": "Zero gravitational first derivatives; matter vacuum tadpoles are computed in foundations. A nonzero uniform Lambda_vac cannot be supported by flat zero fields."
+  },
+  "static_probes": {
+    "clock_ratio_linear": "(8*pi*M_eff2*alpha_HL**2*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 16*pi*M_eff2*alpha_HL*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + M_source*alpha_HL*c**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 2*M_source*c**2)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(8*pi*M_eff2*alpha_HL*c_2**2*r*(alpha_HL - 2))",
+    "light_speed_over_cgamma_linear": "(8*pi*M_eff2*alpha_HL**2*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 16*pi*M_eff2*alpha_HL*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 2*M_source*alpha_HL*c**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - M_source*alpha_HL*c**2 - 2*M_source*c**2)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(8*pi*M_eff2*alpha_HL*c_2**2*r*(alpha_HL - 2))",
+    "scalar_massless_speed_over_cpsi_linear": "(8*pi*M_eff2*alpha_HL**2*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 16*pi*M_eff2*alpha_HL*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 2*M_source*alpha_HL*c**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - M_source*alpha_HL*c**2 - 2*M_source*c**2)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(8*pi*M_eff2*alpha_HL*c_2**2*r*(alpha_HL - 2))",
+    "index_linear": "(8*pi*M_eff2*alpha_HL**2*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 16*pi*M_eff2*alpha_HL*c_2**2*r*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) - 2*M_source*alpha_HL*c**2*exp(r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + M_source*alpha_HL*c**2 + 2*M_source*c**2)*exp(-r*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv))/(8*pi*M_eff2*alpha_HL*c_2**2*r*(alpha_HL - 2))",
+    "deflection_angle_linear": "M_source*c**2*(-2*alpha_HL*sqrt(b_curv) + alpha_HL*impact*sqrt(-1 + 2/alpha_HL)*besselk(1, impact*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)) + 2*impact*sqrt(-1 + 2/alpha_HL)*besselk(1, impact*sqrt(-1 + 2/alpha_HL)/sqrt(b_curv)))/(4*pi*M_eff2*alpha_HL*sqrt(b_curv)*c_2**2*impact*(alpha_HL - 2))",
+    "beta_zero_deflection": "-M_source*c**2/(2*pi*M_eff2*c_2**2*impact*(alpha_HL - 2))",
+    "time_convention": "All frequencies/speeds are in substrate t. The spatial gauges are related at linear order; isotropic h is the transverse scalar coefficient."
+  },
+  "boosted_pair": {
+    "source_per_mass_from_parent": [
+      [
+        "c_m*velocity_order**2*wx**2/(2*sqrt(c_m**2 - velocity_order**2*wx**2 - velocity_order**2*wz**2))"
+      ],
+      [
+        "0"
+      ],
+      [
+        "c_m*velocity_order**2*wz**2/(2*sqrt(c_m**2 - velocity_order**2*wx**2 - velocity_order**2*wz**2))"
+      ],
+      [
+        "0"
+      ],
+      [
+        "c_m*velocity_order**2*wx*wz/sqrt(c_m**2 - velocity_order**2*wx**2 - velocity_order**2*wz**2)"
+      ],
+      [
+        "0"
+      ],
+      [
+        "c_m*velocity_order*wx/sqrt(c_m**2 - velocity_order**2*wx**2 - velocity_order**2*wz**2)"
+      ],
+      [
+        "0"
+      ],
+      [
+        "c_m*velocity_order*wz/sqrt(c_m**2 - velocity_order**2*wx**2 - velocity_order**2*wz**2)"
+      ],
+      [
+        "-c_m**3/sqrt(c_m**2 - velocity_order**2*wx**2 - velocity_order**2*wz**2)"
+      ]
+    ],
+    "helicity_contributions_per_m1m2": {
+      "tensor": "0",
+      "vector": "-velocity_order**2*wx**2/(M_eff2*k**2)",
+      "scalar": "(alpha_HL**2*c_2**4*velocity_order**2*wz**2 - 4*alpha_HL*c_2**4*velocity_order**2*wz**2 - alpha_HL*c_2**2*c_m**4*lambda_HL + alpha_HL*c_2**2*c_m**4 - 3*alpha_HL*c_2**2*c_m**2*lambda_HL*velocity_order**2*wx**2 + 3*alpha_HL*c_2**2*c_m**2*lambda_HL*velocity_order**2*wz**2 + 3*alpha_HL*c_2**2*c_m**2*velocity_order**2*wx**2 + alpha_HL*c_2**2*c_m**2*velocity_order**2*wz**2 + 4*c_2**4*velocity_order**2*wz**2 + 2*c_2**2*c_m**4*lambda_HL - 2*c_2**2*c_m**4 + 6*c_2**2*c_m**2*lambda_HL*velocity_order**2*wx**2 - 6*c_2**2*c_m**2*lambda_HL*velocity_order**2*wz**2 - 6*c_2**2*c_m**2*velocity_order**2*wx**2 - 2*c_2**2*c_m**2*velocity_order**2*wz**2 + 6*c_m**4*lambda_HL*velocity_order**2*wz**2 - 2*c_m**4*velocity_order**2*wz**2)/(2*M_eff2*c_2**4*k**2*(alpha_HL - 2)**2*(lambda_HL - 1))"
+    },
+    "Lint_Fourier_per_m1m2": "-(2*alpha_HL**2*c_2**4*lambda_HL*velocity_order**2*wx**2 - 2*alpha_HL**2*c_2**4*velocity_order**2*wx**2 - alpha_HL**2*c_2**4*velocity_order**2*wz**2 - 8*alpha_HL*c_2**4*lambda_HL*velocity_order**2*wx**2 + 8*alpha_HL*c_2**4*velocity_order**2*wx**2 + 4*alpha_HL*c_2**4*velocity_order**2*wz**2 + alpha_HL*c_2**2*c_m**4*lambda_HL - alpha_HL*c_2**2*c_m**4 + 3*alpha_HL*c_2**2*c_m**2*lambda_HL*velocity_order**2*wx**2 - 3*alpha_HL*c_2**2*c_m**2*lambda_HL*velocity_order**2*wz**2 - 3*alpha_HL*c_2**2*c_m**2*velocity_order**2*wx**2 - alpha_HL*c_2**2*c_m**2*velocity_order**2*wz**2 + 8*c_2**4*lambda_HL*velocity_order**2*wx**2 - 8*c_2**4*velocity_order**2*wx**2 - 4*c_2**4*velocity_order**2*wz**2 - 2*c_2**2*c_m**4*lambda_HL + 2*c_2**2*c_m**4 - 6*c_2**2*c_m**2*lambda_HL*velocity_order**2*wx**2 + 6*c_2**2*c_m**2*lambda_HL*velocity_order**2*wz**2 + 6*c_2**2*c_m**2*velocity_order**2*wx**2 + 2*c_2**2*c_m**2*velocity_order**2*wz**2 - 6*c_m**4*lambda_HL*velocity_order**2*wz**2 + 2*c_m**4*velocity_order**2*wz**2)/(2*M_eff2*c_2**4*k**2*(alpha_HL - 2)**2*(lambda_HL - 1))",
+    "static_Fourier_factor": "-c_m**4/(2*M_eff2*c_2**2*k**2*(alpha_HL - 2))",
+    "relative_kspace_w2": "(2*alpha_HL*c_2**2 - 4*c_2**2 + 3*c_m**2)/c_m**4",
+    "relative_kspace_w_dot_khat_squared": "-(2*alpha_HL**2*c_2**4*lambda_HL - alpha_HL**2*c_2**4 - 8*alpha_HL*c_2**4*lambda_HL + 4*alpha_HL*c_2**4 + 6*alpha_HL*c_2**2*c_m**2*lambda_HL - 2*alpha_HL*c_2**2*c_m**2 + 8*c_2**4*lambda_HL - 4*c_2**4 - 12*c_2**2*c_m**2*lambda_HL + 4*c_2**2*c_m**2 + 6*c_m**4*lambda_HL - 2*c_m**4)/(c_2**2*c_m**4*(alpha_HL - 2)*(lambda_HL - 1))",
+    "relative_position_w2": "(2*alpha_HL**2*c_2**4*lambda_HL - 3*alpha_HL**2*c_2**4 - 8*alpha_HL*c_2**4*lambda_HL + 12*alpha_HL*c_2**4 - 4*alpha_HL*c_2**2*c_m**2 + 8*c_2**4*lambda_HL - 12*c_2**4 + 8*c_2**2*c_m**2 - 6*c_m**4*lambda_HL + 2*c_m**4)/(2*c_2**2*c_m**4*(alpha_HL - 2)*(lambda_HL - 1))",
+    "relative_position_w_dot_rhat_squared": "(2*alpha_HL**2*c_2**4*lambda_HL - alpha_HL**2*c_2**4 - 8*alpha_HL*c_2**4*lambda_HL + 4*alpha_HL*c_2**4 + 6*alpha_HL*c_2**2*c_m**2*lambda_HL - 2*alpha_HL*c_2**2*c_m**2 + 8*c_2**4*lambda_HL - 4*c_2**4 - 12*c_2**2*c_m**2*lambda_HL + 4*c_2**2*c_m**2 + 6*c_m**4*lambda_HL - 2*c_m**4)/(2*c_2**2*c_m**4*(alpha_HL - 2)*(lambda_HL - 1))",
+    "fields_per_source_mass_first_order": {
+      "tensor": [
+        "0",
+        "0"
+      ],
+      "vector": [
+        "-velocity_order*wx/(M_eff2*k**2)",
+        "0"
+      ],
+      "scalar": [
+        "-c_m**2/(M_eff2*c_2**2*k**2*(alpha_HL - 2))",
+        "velocity_order*wz*(alpha_HL*c_2**2 - 2*c_2**2 + 2*c_m**2*lambda_HL)/(2*M_eff2*c_2**2*k**2*(alpha_HL - 2)*(lambda_HL - 1))",
+        "c_m**2/(2*M_eff2*c_2**2*k**2*(alpha_HL - 2))"
+      ]
+    },
+    "position_Lint_per_m1m2": "-(2*alpha_HL**2*c_2**4*lambda_HL*w_radial_squared + 2*alpha_HL**2*c_2**4*lambda_HL*w_squared - alpha_HL**2*c_2**4*w_radial_squared - 3*alpha_HL**2*c_2**4*w_squared - 8*alpha_HL*c_2**4*lambda_HL*w_radial_squared - 8*alpha_HL*c_2**4*lambda_HL*w_squared + 4*alpha_HL*c_2**4*w_radial_squared + 12*alpha_HL*c_2**4*w_squared + 2*alpha_HL*c_2**2*c_m**4*lambda_HL - 2*alpha_HL*c_2**2*c_m**4 + 6*alpha_HL*c_2**2*c_m**2*lambda_HL*w_radial_squared - 2*alpha_HL*c_2**2*c_m**2*w_radial_squared - 4*alpha_HL*c_2**2*c_m**2*w_squared + 8*c_2**4*lambda_HL*w_radial_squared + 8*c_2**4*lambda_HL*w_squared - 4*c_2**4*w_radial_squared - 12*c_2**4*w_squared - 4*c_2**2*c_m**4*lambda_HL + 4*c_2**2*c_m**4 - 12*c_2**2*c_m**2*lambda_HL*w_radial_squared + 4*c_2**2*c_m**2*w_radial_squared + 8*c_2**2*c_m**2*w_squared + 6*c_m**4*lambda_HL*w_radial_squared - 6*c_m**4*lambda_HL*w_squared - 2*c_m**4*w_radial_squared + 2*c_m**4*w_squared)/(16*pi*M_eff2*c_2**4*r*(alpha_HL - 2)**2*(lambda_HL - 1))",
+    "qualification": "Source worldlines are prescribed co-moving conserved sources. Singular parameter limits are not silently inverted; full time-gauge locus requires a time gauge and conserved source."
+  },
+  "gravitomagnetism": {
+    "transverse_shift_k": "-j_transverse/(M_eff2*k**2)",
+    "spin_current_definition": "j=-(1/2) J cross grad delta, giving integral x cross j = J",
+    "spin_shift_coefficient_of_J_cross_r_over_r3": "-1/(8*pi*M_eff2)",
+    "particle_slow_shift_coupling": "velocity_order*(N_x*wx + N_z*wz)",
+    "optical_shift_frequency": "omega=-N dot k + N_lapse c_gamma sqrt(gamma^ij k_i k_j); derived separately from the EM parent characteristic."
+  },
+  "checks": [
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 1,
+      "k_min": 0.01,
+      "analytic": 5.026354880522893,
+      "quadrature": 5.0263548805229075,
+      "difference": 1.4210854715202004e-14,
+      "quad_error": 4.371124777744811e-12
+    },
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 1,
+      "k_min": 0.04,
+      "analytic": 1.2270637880289343,
+      "quadrature": 1.2270637880289321,
+      "difference": -2.220446049250313e-15,
+      "quad_error": 2.4995301515556097e-12
+    },
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 2,
+      "k_min": 0.01,
+      "analytic": 4.986819445598179,
+      "quadrature": 4.986819445598179,
+      "difference": 0.0,
+      "quad_error": 1.3833971326294896e-12
+    },
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 2,
+      "k_min": 0.04,
+      "analytic": 1.188288129010441,
+      "quadrature": 1.1882881290104397,
+      "difference": -1.3322676295501878e-15,
+      "quad_error": 1.4572547635630497e-12
+    },
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 4,
+      "k_min": 0.01,
+      "analytic": 4.908255152115737,
+      "quadrature": 4.9082551521157365,
+      "difference": -8.881784197001252e-16,
+      "quad_error": 1.2638566112303548e-12
+    },
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 4,
+      "k_min": 0.04,
+      "analytic": 1.1127613441214121,
+      "quadrature": 1.112761344121412,
+      "difference": -2.220446049250313e-16,
+      "quad_error": 1.075396148183555e-12
+    },
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 8,
+      "k_min": 0.01,
+      "analytic": 4.753152516041764,
+      "quadrature": 4.753152516041764,
+      "difference": 0.0,
+      "quad_error": 5.703673334838186e-13
+    },
+    {
+      "kind": "C1_IR_Fourier",
+      "r": 8,
+      "k_min": 0.04,
+      "analytic": 0.9697832591818543,
+      "quadrature": 0.9697832591818537,
+      "difference": -5.551115123125783e-16,
+      "quad_error": 5.4160701808482e-13
+    },
+    {
+      "kind": "C2_Yukawa_Fourier",
+      "r": 1,
+      "analytic": -0.023279762140044888,
+      "quadrature": -0.023279762140045242,
+      "difference": -3.5388358909926865e-16,
+      "quad_error": 1.1752330908121465e-13
+    },
+    {
+      "kind": "C2_Yukawa_Fourier",
+      "r": 2,
+      "analytic": -0.01872018411914188,
+      "quadrature": -0.018720184119142044,
+      "difference": -1.6306400674181987e-16,
+      "quad_error": 7.270150524081086e-14
+    },
+    {
+      "kind": "C2_Yukawa_Fourier",
+      "r": 4,
+      "analytic": -0.009950350132913318,
+      "quadrature": -0.00995035013291244,
+      "difference": 8.777700788442644e-16,
+      "quad_error": 6.89838229745158e-14
+    },
+    {
+      "kind": "C2_Yukawa_Fourier",
+      "r": 8,
+      "analytic": -0.004981559605079945,
+      "quadrature": -0.004981559605080021,
+      "difference": -7.546047120499111e-17,
+      "quad_error": 5.0713347372935964e-14
+    },
+    {
+      "kind": "off_axis_boost",
+      "speed": 0.01,
+      "direct": 0.7335832630275239,
+      "series": 0.7335831368651381,
+      "difference": 1.261623857606864e-07,
+      "equation_residual": 2.220446049250313e-16
+    },
+    {
+      "kind": "off_axis_boost",
+      "speed": 0.005,
+      "direct": 0.7333131598882857,
+      "series": 0.733313152004746,
+      "difference": 7.883539709929721e-09,
+      "equation_residual": 6.174023152536595e-17
+    },
+    {
+      "kind": "off_axis_boost",
+      "speed": 0.0025,
+      "direct": 0.7332456562823441,
+      "series": 0.7332456557896481,
+      "difference": 4.926959951134791e-10,
+      "equation_residual": 8.168446930141571e-17
+    },
+    {
+      "kind": "boost_tensor_Fourier_Abel",
+      "r": 2.0,
+      "damping_length": 0.04,
+      "integral": 0.0033438419359522217,
+      "undamped_limit": 0.0031830988618379076,
+      "difference": 0.00016074307411431416,
+      "quad_error": 4.8611137465669764e-11
+    },
+    {
+      "kind": "boost_tensor_Fourier_Abel",
+      "r": 2.0,
+      "damping_length": 0.02,
+      "integral": 0.0032650685603697995,
+      "undamped_limit": 0.0031830988618379076,
+      "difference": 8.196969853189193e-05,
+      "quad_error": 4.786417912398507e-11
+    }
+  ]
+}

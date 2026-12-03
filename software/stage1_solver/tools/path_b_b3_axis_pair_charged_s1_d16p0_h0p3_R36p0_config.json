@@ -1,0 +1,23 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.3,
+    "R": 36.0,
+    "Z": 54.0,
+    "bodies": [
+      {
+        "state": "charged",
+        "z": -8.0
+      },
+      {
+        "state": "charged",
+        "z": 8.0,
+        "charge_sign": 1
+      }
+    ]
+  },
+  "dt": 0.03,
+  "T": 8.0,
+  "sample_dt": 0.2,
+  "purpose": "Two-body force before boundary reflection; isolated-profile release and partition dependence retained."
+}

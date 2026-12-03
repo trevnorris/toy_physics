@@ -1,0 +1,19 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.6,
+    "L": 24.0,
+    "metric": {
+      "kind": "flat"
+    },
+    "bodies": [
+      {
+        "state": "high_em"
+      }
+    ]
+  },
+  "dt": 0.05,
+  "T": 12.0,
+  "sample_dt": 0.3,
+  "purpose": "Stationary true-3D physical control; no projection or damping."
+}

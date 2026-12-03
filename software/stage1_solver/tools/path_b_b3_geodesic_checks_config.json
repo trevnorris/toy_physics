@@ -1,0 +1,34 @@
+{
+  "states": [
+    {
+      "source": "_scratch/path_b_b3/gravity_neutral.json",
+      "check_source": "_scratch/path_b_b3/gravity_checks_neutral.json",
+      "check_collection": "rows"
+    },
+    {
+      "source": "_scratch/path_b_b3/gravity_charged.json",
+      "check_source": "_scratch/path_b_b3/gravity_charged.json",
+      "check_collection": "checks"
+    },
+    {
+      "source": "_scratch/path_b_b3/gravity_high_em.json",
+      "check_source": "_scratch/path_b_b3/gravity_high_em.json",
+      "check_collection": "checks"
+    },
+    {
+      "source": "_scratch/path_b_b3/gravity_partial.json",
+      "check_source": "_scratch/path_b_b3/gravity_checks_partial.json",
+      "check_collection": "rows"
+    },
+    {
+      "source": "_scratch/path_b_b3/gravity_secondary_neutral.json",
+      "check_source": "_scratch/path_b_b3/gravity_secondary_neutral.json",
+      "check_collection": "checks"
+    },
+    {
+      "source": "_scratch/path_b_b3/gravity_secondary_charged.json",
+      "check_source": "_scratch/path_b_b3/gravity_checks_secondary_charged_admitted.json",
+      "check_collection": "rows"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Path B Stage B3 — author findings, review pending
+
+Base: `9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c` (unsigned local B2 checkpoint, literal B2 verdict `SCOPED CLEAR`). Stage B3 remains uncommitted.
+
+The package contains 241 live PDE runs analyzed across nonspherical stability, two-body Coulomb/magnetic interactions, static-source EM/gravity controls, gravitomagnetic response, TT work/response and finite-window tidal diagnostics, together with fixed-charge nonlinear BVP continuation and numerical light/orbital trajectories. All reported quantities come from the same parent and unchanged material benchmarks.
+
+The largest Gauss-density residual across the analyzed PDE preparations is `2.131327061775435e-11`. The largest relative Hamiltonian drift among time-independent preparations is `1.056834219692604e-06`. Time-dependent backgrounds are assessed through their separate work identity. The methods report gives the individual controls and every fit-window/grid/box comparison.
+
+The selected free deflection coefficients for `(m/b, m²/b², q²/b²)` are `4.000025450811731, 11.764724607093529, -2.3573387008612876`; they use a cubic fit, minimum `b/Rwall=20`, outer `R/b=1000`. The fit-range/order and outer-radius sensitivity tables accompany these numbers. Selected fixed-endpoint Shapiro and eccentric-orbit coefficients, isotropic mass/charge separation and quadratic self-binding fits are reported with their conventions and alternatives in the methods report.
+
+The l=1/l=2 preparations retain a single scalar core through tau=12 on both meshes; this is finite-time evidence, not an asymptotic proof. Coulomb signs and distance dependence are resolved, with short-range scalar overlap and centroid dependence retained. Parallel/antiparallel 3D currents reverse the magnetic-force sign; finite-window acceleration shifts are not isolated magnetic coefficients. The gravitomagnetic response moves toward the point-geodesic comparison under refinement, with residual composition/grid sensitivity.
+
+Open quantitative limits are explicit: frozen-source EM/gravity superposition retains percent-level residuals and preparation-charge changes; raw TT energy error exceeds the weak work, although explicitly matched-flat subtraction resolves it more closely; static tides give oscillating finite-window diagnostics, not equilibrium Love numbers. Strong-coupling numerical endpoints do not establish branch folds. Five supplemental orbital samples are non-finite and preserved/excluded transparently; no failed orbit was replayed. Primary neutral/charged orbital records and the reported p/Rwall>=30 fits are unaffected. See methods Section 10 for the measured sizes and controls.
+
+This stage tests assumed covariant `S_PathB` with supplied `G_ind`; it does **not** derive `G_ind`, UV nonlocal form factors, or draining-mouth attraction. Read the methods report, summary figure and complete measurement manifest for the evidence and unresolved sensitivity. STOP for orchestrator audit and fresh independent Claude Opus review.

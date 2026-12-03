@@ -1,0 +1,21 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.4,
+    "L": 24,
+    "metric": {
+      "kind": "flat"
+    },
+    "bodies": [
+      {
+        "state": "high_em",
+        "ell": 2,
+        "perturbation": 0.001
+      }
+    ]
+  },
+  "dt": 0.03333333333333333,
+  "T": 12,
+  "sample_dt": 0.2,
+  "purpose": "Explicit localized spherical-harmonic deformation; finite-time 3D stability test."
+}

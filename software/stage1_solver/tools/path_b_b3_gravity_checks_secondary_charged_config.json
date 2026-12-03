@@ -1,0 +1,16 @@
+{
+  "source": "_scratch/path_b_b3/gravity_secondary_charged.json",
+  "requests": [
+    {
+      "kappa": 0.002,
+      "R": 70.0,
+      "tol": 3e-10
+    },
+    {
+      "kappa": 0.04,
+      "R": 70.0,
+      "tol": 3e-10,
+      "independent_N": []
+    }
+  ]
+}

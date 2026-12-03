@@ -1,0 +1,19 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.6,
+    "L": 30.0,
+    "metric": {
+      "kind": "flat"
+    },
+    "bodies": [
+      {
+        "state": "charged"
+      }
+    ]
+  },
+  "dt": 0.05,
+  "T": 18.0,
+  "sample_dt": 0.2,
+  "purpose": "Additional domain and longer causal-window control; distinct preparation/run, no replay."
+}

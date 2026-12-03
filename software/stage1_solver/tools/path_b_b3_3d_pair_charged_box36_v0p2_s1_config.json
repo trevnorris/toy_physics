@@ -1,0 +1,43 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.6,
+    "L": 36.0,
+    "metric": {
+      "kind": "flat"
+    },
+    "bodies": [
+      {
+        "state": "charged",
+        "center": [
+          -10.0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0.2,
+          0
+        ]
+      },
+      {
+        "state": "charged",
+        "center": [
+          10.0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0.2,
+          0
+        ]
+      }
+    ],
+    "partition_axis": 0
+  },
+  "dt": 0.049999999999999996,
+  "T": 10.0,
+  "sample_dt": 0.2,
+  "purpose": ""
+}

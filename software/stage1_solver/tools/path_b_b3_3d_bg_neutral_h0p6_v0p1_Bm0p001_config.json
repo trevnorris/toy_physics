@@ -1,0 +1,25 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.6,
+    "L": 24,
+    "metric": {
+      "kind": "bg",
+      "Bg": -0.001
+    },
+    "bodies": [
+      {
+        "state": "neutral",
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "dt": 0.049999999999999996,
+  "T": 12,
+  "sample_dt": 0.2,
+  "purpose": "Exact g00=1, g0i=h_i metric; odd-in-B and velocity controls."
+}

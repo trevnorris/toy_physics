@@ -1,0 +1,22 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.4,
+    "L": 30,
+    "metric": {
+      "kind": "tidal",
+      "strength": -5e-05,
+      "cutoff": 12.0,
+      "ramp": 8.0
+    },
+    "bodies": [
+      {
+        "state": "neutral"
+      }
+    ]
+  },
+  "dt": 0.03333333333333333,
+  "T": 18,
+  "sample_dt": 0.2,
+  "purpose": "Static-after-ramp tidal response; finite-time polarizability diagnostic, not assumed equilibrium."
+}

@@ -1,0 +1,34 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "mode": "hamiltonian_verification",
+  "lattice": {
+    "h": 1.0,
+    "L": 4.0,
+    "metric": {
+      "kind": "tt",
+      "amplitude": 0.001,
+      "omega": 0.4,
+      "ramp": 0.0
+    },
+    "bodies": [
+      {
+        "state": "charged",
+        "center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "velocity": [
+          0.1,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "random_seed": 283041,
+  "difference_step": 2e-05,
+  "subflow_step": 1e-07,
+  "derivative_tolerance": 0.0002,
+  "verify_time": 0.7
+}

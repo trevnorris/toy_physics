@@ -1,0 +1,43 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.4,
+    "L": 30.0,
+    "metric": {
+      "kind": "flat"
+    },
+    "bodies": [
+      {
+        "state": "charged",
+        "center": [
+          -10.0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0.2,
+          0
+        ]
+      },
+      {
+        "state": "charged",
+        "center": [
+          10.0,
+          0,
+          0
+        ],
+        "velocity": [
+          0,
+          0.2,
+          0
+        ]
+      }
+    ],
+    "partition_axis": 0
+  },
+  "dt": 0.03333333333333333,
+  "T": 10.0,
+  "sample_dt": 0.2,
+  "purpose": "True 3D transverse magnetic force; parallel/antiparallel velocities, matched stationary and neutral controls."
+}

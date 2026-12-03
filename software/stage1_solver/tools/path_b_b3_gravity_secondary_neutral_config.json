@@ -1,0 +1,34 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "state": "secondary_neutral",
+  "R": 50.0,
+  "tol": 2e-09,
+  "couplings": [
+    0.0003,
+    0.002,
+    0.005,
+    0.015,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.13,
+    0.16,
+    0.2,
+    0.25
+  ],
+  "checks": [
+    {
+      "kappa": 0.002,
+      "R": 70.0,
+      "tol": 3e-10,
+      "independent_N": []
+    },
+    {
+      "kappa": 0.04,
+      "R": 70.0,
+      "tol": 3e-10,
+      "independent_N": []
+    }
+  ]
+}

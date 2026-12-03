@@ -1,0 +1,59 @@
+{
+  "source": "_scratch/path_b_b3/gravity_secondary_neutral.json",
+  "couplings": [
+    0.015,
+    0.04,
+    0.08
+  ],
+  "map_tolerances": [
+    2e-11,
+    2e-12
+  ],
+  "quadrature_tolerances": [
+    2e-10,
+    2e-12
+  ],
+  "impact_wall_multiples": [
+    2.0,
+    3.0,
+    4.0,
+    6.0,
+    12.0,
+    20.0,
+    30.0,
+    45.0,
+    70.0,
+    100.0
+  ],
+  "outer_factors": [
+    100.0,
+    300.0,
+    1000.0
+  ],
+  "delay_wall_multiples": [
+    12.0,
+    20.0,
+    30.0,
+    45.0,
+    70.0,
+    100.0
+  ],
+  "delay_outer_factors": [
+    16.0,
+    32.0,
+    64.0
+  ],
+  "eccentricities": [
+    0.1,
+    0.3,
+    0.5
+  ],
+  "orbit_wall_multiples": [
+    20.0,
+    30.0,
+    45.0,
+    70.0,
+    100.0,
+    140.0
+  ]
+}

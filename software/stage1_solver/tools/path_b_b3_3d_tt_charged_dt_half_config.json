@@ -1,0 +1,22 @@
+{
+  "base_commit": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+  "lattice": {
+    "h": 0.6,
+    "L": 24,
+    "metric": {
+      "kind": "tt",
+      "amplitude": 0.0004,
+      "omega": 0.4,
+      "ramp": 4.0
+    },
+    "bodies": [
+      {
+        "state": "charged"
+      }
+    ]
+  },
+  "dt": 0.025,
+  "T": 16,
+  "sample_dt": 0.2,
+  "purpose": ""
+}

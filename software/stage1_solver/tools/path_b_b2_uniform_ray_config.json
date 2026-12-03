@@ -1,0 +1,149 @@
+{
+  "base_commit": "645cfd8639bcbb47b545465717b967dee47261d7",
+  "requests": [
+    {
+      "state": "neutral",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 0.999,
+      "R": 50.0
+    },
+    {
+      "state": "neutral",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.0,
+      "R": 50.0
+    },
+    {
+      "state": "neutral",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.001,
+      "R": 50.0
+    },
+    {
+      "state": "charged",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 0.999,
+      "R": 50.0
+    },
+    {
+      "state": "charged",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.0,
+      "R": 50.0
+    },
+    {
+      "state": "charged",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.001,
+      "R": 50.0
+    },
+    {
+      "state": "high_em",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 0.999,
+      "R": 50.0
+    },
+    {
+      "state": "high_em",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.0,
+      "R": 50.0
+    },
+    {
+      "state": "high_em",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.001,
+      "R": 50.0
+    },
+    {
+      "state": "partial",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 0.999,
+      "R": 50.0
+    },
+    {
+      "state": "partial",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.0,
+      "R": 50.0
+    },
+    {
+      "state": "partial",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.001,
+      "R": 50.0
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 0.999,
+      "R": 50.0
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.0,
+      "R": 50.0
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.001,
+      "R": 50.0
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 0.999,
+      "R": 50.0
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.0,
+      "R": 50.0
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "uniform",
+      "A": 0.999,
+      "B": 1.001,
+      "charge_scale": 1.001,
+      "R": 50.0
+    }
+  ]
+}

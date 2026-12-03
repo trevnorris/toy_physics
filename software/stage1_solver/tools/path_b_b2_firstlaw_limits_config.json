@@ -1,0 +1,173 @@
+{
+  "base_commit": "645cfd8639bcbb47b545465717b967dee47261d7",
+  "requests": [
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "high_em",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "high_em",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "high_em",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "high_em",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "partial",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "partial",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "partial",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "partial",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "gravity",
+      "kappa": 1e-06,
+      "R": 50.0,
+      "charge_scale": 1.001
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 0.999
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "charge_scale": 1.001
+    }
+  ]
+}

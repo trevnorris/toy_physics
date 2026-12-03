@@ -1,0 +1,149 @@
+{
+  "base_commit": "645cfd8639bcbb47b545465717b967dee47261d7",
+  "requests": [
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 70.0,
+      "independent_N": []
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 70.0,
+      "independent_N": []
+    },
+    {
+      "state": "high_em",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "high_em",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "high_em",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 70.0,
+      "independent_N": []
+    },
+    {
+      "state": "partial",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "partial",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "partial",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 70.0,
+      "independent_N": []
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "secondary_neutral",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 70.0,
+      "independent_N": []
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "secondary_charged",
+      "mode": "gravity",
+      "kappa": 0.03,
+      "R": 70.0,
+      "independent_N": []
+    }
+  ]
+}

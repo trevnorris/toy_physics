@@ -1,0 +1,53 @@
+{
+  "base_commit": "645cfd8639bcbb47b545465717b967dee47261d7",
+  "requests": [
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.001,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.001,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "neutral",
+      "mode": "gravity",
+      "kappa": 0.001,
+      "R": 70.0,
+      "independent_N": []
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.001,
+      "R": 35.0,
+      "independent_N": []
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.001,
+      "R": 50.0,
+      "independent_N": [
+        600,
+        1200
+      ]
+    },
+    {
+      "state": "charged",
+      "mode": "gravity",
+      "kappa": 0.001,
+      "R": 70.0,
+      "independent_N": []
+    }
+  ]
+}

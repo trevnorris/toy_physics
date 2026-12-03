@@ -1,0 +1,16 @@
+{
+  "base_commit": "645cfd8639bcbb47b545465717b967dee47261d7",
+  "state": "neutral",
+  "lattice": {
+    "h": 0.3,
+    "R": 48,
+    "Z": 54,
+    "g": 0.0004,
+    "spatial_gradient": true,
+    "boost": 0.0,
+    "gauss_bc": "curved_exact"
+  },
+  "T": 12.0,
+  "dt": 0.03,
+  "sample_dt": 0.15
+}

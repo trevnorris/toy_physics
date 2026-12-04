@@ -1,0 +1,276 @@
+{
+  "policy": "No Wolfram messages allowlisted. The captured stdout/stderr are re-scanned by package validation.",
+  "helper_sha256": "e86d67dd2bc7b244b3808328780bca801b2578a5c77cdd675db0563469e5cbe9",
+  "controls": [
+    {
+      "id": "argrx-stdout",
+      "rejected": true
+    },
+    {
+      "id": "argrx-stderr",
+      "rejected": true
+    },
+    {
+      "id": "argx-stdout",
+      "rejected": true
+    },
+    {
+      "id": "argx-stderr",
+      "rejected": true
+    },
+    {
+      "id": "syntax-stdout",
+      "rejected": true
+    },
+    {
+      "id": "syntax-stderr",
+      "rejected": true
+    },
+    {
+      "id": "part-stdout",
+      "rejected": true
+    },
+    {
+      "id": "part-stderr",
+      "rejected": true
+    },
+    {
+      "id": "precision-stdout",
+      "rejected": true
+    },
+    {
+      "id": "precision-stderr",
+      "rejected": true
+    },
+    {
+      "id": "suppression-stdout",
+      "rejected": true
+    },
+    {
+      "id": "suppression-stderr",
+      "rejected": true
+    },
+    {
+      "id": "unknown-stdout",
+      "rejected": true
+    },
+    {
+      "id": "unknown-stderr",
+      "rejected": true
+    },
+    {
+      "id": "missing:Gauss-Ez2-shell",
+      "rejected": true
+    },
+    {
+      "id": "missing:Gauss-Ez2-shell-mean",
+      "rejected": true
+    },
+    {
+      "id": "missing:angle_dm_from_roots",
+      "rejected": true
+    },
+    {
+      "id": "missing:angle_db_from_roots",
+      "rejected": true
+    },
+    {
+      "id": "missing:mass_rhs",
+      "rejected": true
+    },
+    {
+      "id": "missing:lapse_rhs",
+      "rejected": true
+    },
+    {
+      "id": "missing:epsilon_from_metric_variation",
+      "rejected": true
+    },
+    {
+      "id": "missing:pr_from_metric_variation",
+      "rejected": true
+    }
+  ],
+  "runs": [
+    {
+      "script": "verify_foundations_wolfram.wl",
+      "streams": {
+        "stdout": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        },
+        "stderr": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        }
+      },
+      "allowlisted_messages": [],
+      "required_objects": [
+        "Gauss-Ez2-shell",
+        "Gauss-Ez2-shell-mean"
+      ],
+      "missing_objects": [],
+      "emitted_object_keys": [
+        "EL-a",
+        "EL-f",
+        "EL-u",
+        "Gauss-Ez2-shell",
+        "Gauss-Ez2-shell-mean",
+        "Gauss-series",
+        "boundary-relative-acceleration"
+      ],
+      "passed": true,
+      "script_sha256": "7e810acc45a6b7c9fbb3aaaec08398b536785a413d8268f8890d91225207f926",
+      "result_sha256": "0ccc5822309f6812a674996c68f7f2c5398b795cf3330e585c9410c189a6fd5e"
+    },
+    {
+      "script": "verify_geometry_wolfram.wl",
+      "streams": {
+        "stdout": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        },
+        "stderr": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        }
+      },
+      "allowlisted_messages": [],
+      "required_objects": [],
+      "missing_objects": [],
+      "emitted_object_keys": [],
+      "passed": true,
+      "script_sha256": "379f0c4bb5af1ad5032628e58bf4d6156d76631a08c0eab7f877cf9a7b2566d9",
+      "result_sha256": "c33608c83c66bb957c95c0e21ffab4cb818ed95d83108b49c02d2ac5b7f0fd10"
+    },
+    {
+      "script": "verify_optics_wolfram.wl",
+      "streams": {
+        "stdout": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        },
+        "stderr": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        }
+      },
+      "allowlisted_messages": [],
+      "required_objects": [
+        "angle_dm_from_roots",
+        "angle_db_from_roots"
+      ],
+      "missing_objects": [],
+      "emitted_object_keys": [
+        "Binet_first_solution",
+        "angle_db_from_roots",
+        "angle_dm_from_roots",
+        "fixed_endpoint_db_dm",
+        "g00",
+        "orbital_series"
+      ],
+      "passed": true,
+      "script_sha256": "05853066e7a9589aeb70a89517b8fa360ebe0c8c13fc784723a675332b7aa2fe",
+      "result_sha256": "0b844f7a602521127ca0a72b8ec03a19e1720aac21b7130ade6e6c1a2b36e19a"
+    },
+    {
+      "script": "verify_quadrature_wolfram.wl",
+      "streams": {
+        "stdout": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        },
+        "stderr": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        }
+      },
+      "allowlisted_messages": [],
+      "required_objects": [],
+      "missing_objects": [],
+      "emitted_object_keys": [],
+      "passed": true,
+      "script_sha256": "b1611d426ac8c004bbb21534c926c586efe7267046afd095087eb3cba47a6c79",
+      "result_sha256": "a3ebc221d5523d1e5ba252a173198d113b25a1fa4ec6bbe238392ce481783a55"
+    },
+    {
+      "script": "verify_saved_wolfram.wl",
+      "streams": {
+        "stdout": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        },
+        "stderr": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        }
+      },
+      "allowlisted_messages": [],
+      "required_objects": [],
+      "missing_objects": [],
+      "emitted_object_keys": [],
+      "passed": true,
+      "script_sha256": "ec72de77bba577202bd340030a9caa7c3f92676fa40ee12423d7e118e3e3eb4e",
+      "result_sha256": "f2f45f52e92873573c091aaab7374bc552d1174eb4535e88d42e6cd80464f769"
+    },
+    {
+      "script": "verify_gravity_wolfram.wl",
+      "streams": {
+        "stdout": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        },
+        "stderr": {
+          "text": "",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "message_lines": []
+        }
+      },
+      "allowlisted_messages": [],
+      "required_objects": [
+        "mass_rhs",
+        "lapse_rhs",
+        "epsilon_from_metric_variation",
+        "pr_from_metric_variation"
+      ],
+      "missing_objects": [],
+      "emitted_object_keys": [
+        "Einstein_mixed_tt_rr",
+        "curved-EL-a",
+        "curved-EL-minus",
+        "curved-EL-plus",
+        "curved-EL-u",
+        "epsilon_from_metric_variation",
+        "lapse_rhs",
+        "mass_rhs",
+        "pr_from_metric_variation"
+      ],
+      "passed": true,
+      "script_sha256": "ceccb3d7ca84d334654f959f980decec4fc92adc04a23a7f1932a8fbf4c4c019",
+      "result_sha256": "61b89ea6460f749c14d919ea3d3f2be0ff08ba5569dd28793ff491ee679808ed"
+    }
+  ]
+}

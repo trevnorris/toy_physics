@@ -1,0 +1,134 @@
+{
+  "pdf_sha256": "b3b9d1be748f5e7de309aefd7dcfb760c6e1f6f8e7c3de40481d7bbf95ea6ea6",
+  "method": "Actual inspection of rendered PNG pages and vector-figure PNGs; independent peer review remains pending.",
+  "pages": [
+    {
+      "page": 1,
+      "reviewed": true,
+      "notes": "Title, abstract, ordinary-Maxwell disclosure and draining-mouth gloss are readable and unclipped."
+    },
+    {
+      "page": 2,
+      "reviewed": true,
+      "notes": "Readable equations/text, clear margins and no clipping or overlap."
+    },
+    {
+      "page": 3,
+      "reviewed": true,
+      "notes": "Table, corrected representative stress qualification, branch markers and eta_w=1 fission qualifier inspected."
+    },
+    {
+      "page": 4,
+      "reviewed": true,
+      "notes": "Readable equations/text, clear margins and no clipping or overlap."
+    },
+    {
+      "page": 5,
+      "reviewed": true,
+      "notes": "Boundary expansion, force equation, finite-box lever arm and sensitivity-envelope figure are legible."
+    },
+    {
+      "page": 6,
+      "reviewed": true,
+      "notes": "Readable equations/text, clear margins and no clipping or overlap."
+    },
+    {
+      "page": 7,
+      "reviewed": true,
+      "notes": "Figure 5 offsets separate like/opposite markers; the lowered legend no longer covers the middle-window charge-centre pair."
+    },
+    {
+      "page": 8,
+      "reviewed": true,
+      "notes": "Current-orientation colors and explicit MTW/Wald Ricci formula are readable; formula remains inside margins."
+    },
+    {
+      "page": 9,
+      "reviewed": true,
+      "notes": "Exact and fitted endpoint-delay coefficients and percent departure are readable alongside Eq. (16)."
+    },
+    {
+      "page": 10,
+      "reviewed": true,
+      "notes": "Fixed-endpoint analytic overlay and retained scope qualifications inspected."
+    },
+    {
+      "page": 11,
+      "reviewed": true,
+      "notes": "Readable equations/text, clear margins and no clipping or overlap."
+    },
+    {
+      "page": 12,
+      "reviewed": true,
+      "notes": "Einstein sources, radial equations and tail/first-law display are unclipped."
+    },
+    {
+      "page": 13,
+      "reviewed": true,
+      "notes": "Readable equations/text, clear margins and no clipping or overlap."
+    },
+    {
+      "page": 14,
+      "reviewed": true,
+      "notes": "References fit cleanly; Maxwell capitalization preserved in supplementary-record titles."
+    }
+  ],
+  "figures": [
+    {
+      "path": "figures/01_bound_families.pdf",
+      "sha256": "310e5124aa7aa562295fe48e2e6d3b10c2ddfccad83b2e3e39ae57c1d57a2737",
+      "rendered_png_sha256": "3860af7d6ffcbd52184ed8b66536916b9f44cb50a577b7e6fe2b54b854913400",
+      "reviewed": true,
+      "notes": "Primary charged circles and returned charged purple crosses are visibly distinct in all three panels; neutral series remains blue."
+    },
+    {
+      "path": "figures/02_stress_inertia.pdf",
+      "sha256": "8087d28ad69add4f3fa8743dde601c792863af7b16b26f69a8913ee4efa2c9fa",
+      "rendered_png_sha256": "51c20f99292031a7edcc09200406f49e0b140556817fbb7f27e3598a135c9101",
+      "reviewed": true,
+      "notes": "Axes, finite-box versus tail-completed series, sector precision and Komar points inspected. Existing panel-B legend overlays the right end of the lowest horizontal series, whose left markers and full level remain visible."
+    },
+    {
+      "path": "figures/03_free_fall.pdf",
+      "sha256": "65d612f98be1aac57af8fe1996c1dbe4d97f0406b45a279c1f2fe8b94a1177a5",
+      "rendered_png_sha256": "f6906e2f9672bc1dcf678ad75e45723e8d38ffe23d323f890434038a84021731",
+      "reviewed": true,
+      "notes": "Legend sits below high-EM curve; open versus filled boundary markers and separate uncertainty envelopes remain visible."
+    },
+    {
+      "path": "figures/04_nonspherical.pdf",
+      "sha256": "dd5087f01b0c43f284d94b38f12daefa1ed91fde19b7c862d693214bb3e08568",
+      "rendered_png_sha256": "bbd603f77e09f7a7fb0079241a8e5ddbcda3d138840d7c47cf159ca3345d7bb7",
+      "reviewed": true,
+      "notes": "Solid/dashed grid histories and three composition colors are readable; finite-time scope is explicit."
+    },
+    {
+      "path": "figures/05_coulomb.pdf",
+      "sha256": "e19de0a3fa10cad013f2743a1759467314c215fc237ae0f69b94940a3136bde6",
+      "rendered_png_sha256": "f15bbc86c9e420b4e0831ec3950dd3073a375d9ab5881fa09fa0981de2bd6375",
+      "reviewed": true,
+      "notes": "Like/opposite markers are offset and distinct. Final lower-right legend avoids all window-sensitivity points."
+    },
+    {
+      "path": "figures/06_magnetic_tensor.pdf",
+      "sha256": "79c0e4d096b7b5271e0f1df58dbbbaa8cf4607a7865bbf1c3a1d155d1fca2d3b",
+      "rendered_png_sha256": "26718756947ced90c64611b7dc96c62977dee4ede138e3de758c0a41390c7774",
+      "reviewed": true,
+      "notes": "Purple parallel circles and green antiparallel squares are distinct from the composition palette; all panels are readable."
+    },
+    {
+      "path": "figures/07_self_gravity.pdf",
+      "sha256": "ca02d2638e8ca1e40d751f664e7ea13dde8a5e4d606cb1f20d418c571f84319d",
+      "rendered_png_sha256": "0b0285185e10ddbace1ee64b72c07a557625bf8ba9e15c9608a95c31bdf62c5f",
+      "reviewed": true,
+      "notes": "Six continuation series, axes and central-lapse panel inspected; successful endpoints remain visible."
+    },
+    {
+      "path": "figures/08_optics_orbits.pdf",
+      "sha256": "c380b11b135cff13d2e34618b61496d97d38538b7dde9d67d5661de8083ddf12",
+      "rendered_png_sha256": "0c1b7aba4d71b6313c239141cb14d34148a9f5e2c4981c462d6e7e98c94ccf73",
+      "reviewed": true,
+      "notes": "Panel C is correctly titled Fixed-endpoint delay sensitivity and includes a clearly labeled black dotted exact Eq. (16) overlay."
+    }
+  ]
+}

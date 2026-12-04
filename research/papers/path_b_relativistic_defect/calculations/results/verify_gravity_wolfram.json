@@ -1,0 +1,69 @@
+{
+	"engine":"Wolfram",
+	"version":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+	"checks":[
+		{
+			"id":"Einstein-mass",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		},
+		{
+			"id":"Einstein-lapse",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		},
+		{
+			"id":"gravity-epsilon",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		},
+		{
+			"id":"gravity-pressure",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		},
+		{
+			"id":"curved-EL-u",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		},
+		{
+			"id":"curved-EL-plus",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		},
+		{
+			"id":"curved-EL-minus",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		},
+		{
+			"id":"curved-EL-a",
+			"category":"algebraic",
+			"value":"0",
+			"negative_control":false
+		}
+	],
+	"objects":{
+		"Einstein_mixed_tt_rr":[
+			"(-1 + E^(2*lam[rr]) + 2*rr*Derivative[1][lam][rr])\/(E^(2*lam[rr])*rr^2)",
+			"(-1 + E^(2*lam[rr]) - 2*rr*Derivative[1][nu][rr])\/(E^(2*lam[rr])*rr^2)"
+		],
+		"mass_rhs":"4*epsilon*Pi*rr^2",
+		"lapse_rhs":"(4*kappa*Pi*pressure*rr^3 + kappa*mass[rr])\/(8*Pi*rr^2 - 2*kappa*rr*mass[rr])",
+		"epsilon_from_metric_variation":"(4*eta^2*(2*alpha*E^(2*lam[rr])*((wm + a[rr])^2*fm[rr]^2 + (wp - a[rr])^2*fp[rr]^2) + Derivative[1][a][rr]^2) + alpha*E^(2*nu[rr])*(E^(2*lam[rr])*(1 + (-2 + 8*eta^2*(fm[rr]^2 + fp[rr]^2))*u[rr]^2 + u[rr]^4) + 4*eta^2*(2*(Derivative[1][fm][rr]^2 + Derivative[1][fp][rr]^2) + Derivative[1][u][rr]^2)))\/(8*alpha*E^(2*(lam[rr] + nu[rr]))*eta^2)",
+		"pr_from_metric_variation":"(4*eta^2*(2*alpha*E^(2*lam[rr])*((wm + a[rr])^2*fm[rr]^2 + (wp - a[rr])^2*fp[rr]^2) - Derivative[1][a][rr]^2) + alpha*E^(2*nu[rr])*(-(E^(2*lam[rr])*(1 + (-2 + 8*eta^2*(fm[rr]^2 + fp[rr]^2))*u[rr]^2 + u[rr]^4)) + 4*eta^2*(2*(Derivative[1][fm][rr]^2 + Derivative[1][fp][rr]^2) + Derivative[1][u][rr]^2)))\/(8*alpha*E^(2*(lam[rr] + nu[rr]))*eta^2)",
+		"curved-EL-u":"-1\/2*(E^(2*lam[rr])*u[rr]*(-1 + 4*eta^2*(fm[rr]^2 + fp[rr]^2) + u[rr]^2))\/eta^2 + (2\/rr - Derivative[1][lam][rr] + Derivative[1][nu][rr])*Derivative[1][u][rr] + Derivative[2][u][rr]",
+		"curved-EL-plus":"E^(2*lam[rr])*fp[rr]*((wp - a[rr])^2\/E^(2*nu[rr]) - u[rr]^2) + Derivative[1][fp][rr]*(2\/rr - Derivative[1][lam][rr] + Derivative[1][nu][rr]) + Derivative[2][fp][rr]",
+		"curved-EL-minus":"E^(2*lam[rr])*fm[rr]*((wm + a[rr])^2\/E^(2*nu[rr]) - u[rr]^2) + Derivative[1][fm][rr]*(2\/rr - Derivative[1][lam][rr] + Derivative[1][nu][rr]) + Derivative[2][fm][rr]",
+		"curved-EL-a":"-2*alpha*E^(2*lam[rr])*((wm + a[rr])*fm[rr]^2 + (-wp + a[rr])*fp[rr]^2) - (Derivative[1][a][rr]*(-2 + rr*(Derivative[1][lam][rr] + Derivative[1][nu][rr])))\/rr + Derivative[2][a][rr]"
+	},
+	"scope":"Static spherical curvature and literal matter variation; curved ADM first-law boundary variations remain evidence-only."
+}

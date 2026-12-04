@@ -1,0 +1,119 @@
+{
+  "engine": "SymPy",
+  "version": "1.14.0",
+  "checks": [
+    {
+      "id": "ADM-real-scalar",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "ADM-Maxwell",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "shift-local-Gauss-left",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "shift-local-Gauss-right",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "bad-link-no-connection",
+      "category": "mutation",
+      "value": "7",
+      "negative_control": true
+    },
+    {
+      "id": "cubic-div-curl",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "bad-curl-sign",
+      "category": "mutation",
+      "value": "12",
+      "negative_control": true
+    },
+    {
+      "id": "TT-scalar-densitized-work",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "TT-Maxwell-densitized-work",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "shift-geodesic-1",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "shift-geodesic-2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "shift-geodesic-3",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "Einstein-shift-1",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "Einstein-shift-2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "Einstein-shift-3",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "retarded-wave-away-source",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "Green-flux",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "metric-determinant",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    }
+  ],
+  "objects": {
+    "scalar_H": "N*V*volume + N*p**2/(2*volume) + b1*p*u1 + b2*p*u2 + b3*p*u3",
+    "Maxwell_H": "F12**2*N*q1*q2*volume/(2*alpha) - F12*P1*b2 + F12*P2*b1 + F13**2*N*q1*q3*volume/(2*alpha) - F13*P1*b3 + F13*P3*b1 + F23**2*N*q2*q3*volume/(2*alpha) - F23*P2*b3 + F23*P3*b2 + N*P1**2*alpha/(2*q1*volume) + N*P2**2*alpha/(2*q2*volume) + N*P3**2*alpha/(2*q3*volume)"
+  },
+  "scope": "Local ADM Legendre transforms, link Ward identities, metric work and exact origin geodesics; not a dynamical Einstein solver."
+}

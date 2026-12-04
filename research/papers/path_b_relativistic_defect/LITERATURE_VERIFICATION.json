@@ -1,0 +1,87 @@
+{
+  "records": [
+    {
+      "id": "FLS1976",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.13.2739",
+      "verification": "Publisher record: title, authors, journal, volume, first page and year verified.",
+      "role": "Historical origin of charge-supported non-topological scalar solitons; not a substitute for our fixed-parent calculations.",
+      "access_date": "2026-12-03",
+      "source_kind": "primary publisher or author preprint",
+      "quoted_words": 0
+    },
+    {
+      "id": "Derrick1964",
+      "url": "https://pubs.aip.org/aip/jmp/article-pdf/5/9/1252/11363337/1252_1_online.pdf",
+      "verification": "AIP indexed PDF metadata verifies title, author, volume, pages and year; direct PDF/DOI retrieval was unavailable in the browser.",
+      "role": "Static scaling obstruction as context; the paper derives its own charge-constrained stationary identity.",
+      "access_date": "2026-12-03",
+      "source_kind": "primary publisher or author preprint",
+      "quoted_words": 0
+    },
+    {
+      "id": "LoikoShnir2022",
+      "url": "https://arxiv.org/abs/2207.02646",
+      "verification": "Author preprint and APS DOI 10.1103/PhysRevD.106.045021 verified.",
+      "role": "Gauged Q-ball stress context; model and stability claims not imported as our measurements.",
+      "access_date": "2026-12-03",
+      "source_kind": "primary publisher or author preprint",
+      "quoted_words": 0
+    },
+    {
+      "id": "Giulini2018",
+      "url": "https://arxiv.org/abs/1808.09320",
+      "verification": "Author preprint title, author and 2018 date verified.",
+      "role": "Laue stress condition and integrated relativistic energy-momentum.",
+      "access_date": "2026-12-03",
+      "source_kind": "primary publisher or author preprint",
+      "quoted_words": 0
+    },
+    {
+      "id": "KeetonPetters2005",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.72.104006",
+      "verification": "Publisher title, authors, volume, article number and date verified.",
+      "role": "Weak-deflection expansion context; coefficients independently derived in the new suite.",
+      "access_date": "2026-12-03",
+      "source_kind": "primary publisher or author preprint",
+      "quoted_words": 0
+    },
+    {
+      "id": "MICROSCOPE2022",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.121102",
+      "verification": "Publisher abstract and numerical Eotvos result verified.",
+      "role": "Experimental context only; no fitting or claimed precision match.",
+      "access_date": "2026-12-03",
+      "source_kind": "primary publisher or author preprint",
+      "quoted_words": 0
+    },
+    {
+      "id": "Paper4",
+      "local_source": "evidence/research/papers/microscopic_brane_spin2/manuscript.tex",
+      "verification": "Title/content read from immutable baseline snapshot.",
+      "role": "Companion theoretical or numerical record; not journal peer-reviewed evidence.",
+      "access_date": "2026-12-03"
+    },
+    {
+      "id": "RecordB1",
+      "local_source": "evidence/software/stage1_solver/reports/path_b_stage1_b1_methods.md",
+      "verification": "Title/content read from immutable baseline snapshot.",
+      "role": "Companion theoretical or numerical record; not journal peer-reviewed evidence.",
+      "access_date": "2026-12-03"
+    },
+    {
+      "id": "RecordB2",
+      "local_source": "evidence/software/stage1_solver/reports/path_b_stage2_b2_methods.md",
+      "verification": "Title/content read from immutable baseline snapshot.",
+      "role": "Companion theoretical or numerical record; not journal peer-reviewed evidence.",
+      "access_date": "2026-12-03"
+    },
+    {
+      "id": "RecordB3",
+      "local_source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_methods.md",
+      "verification": "Title/content read from immutable baseline snapshot.",
+      "role": "Companion theoretical or numerical record; not journal peer-reviewed evidence.",
+      "access_date": "2026-12-03"
+    }
+  ],
+  "policy": "Primary sources only for external technical context. No numerical observational target calibrates the parent. Metadata verification is distinct from replication of a cited paper."
+}

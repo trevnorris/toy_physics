@@ -1,0 +1,1246 @@
+{
+  "baseline": "bd6919ee92966206599d221072aef507c47db816",
+  "numbers": {
+    "neutral-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/0/Q_hat",
+      "full_literal": "158.36525080156855",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "158.3653",
+      "qualification": ""
+    },
+    "neutral-E-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/0/E_hat",
+      "full_literal": "144.80398281298096",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "144.8040",
+      "qualification": ""
+    },
+    "neutral-E-over-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/0/E_over_Q_hat",
+      "full_literal": "0.9143671486014325",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.914367",
+      "qualification": ""
+    },
+    "neutral-R-wall": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/0/R_wall",
+      "full_literal": "2.6829576067936522",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "2.6830",
+      "qualification": ""
+    },
+    "neutral-f-EM": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/0/f_EM",
+      "full_literal": "1.2431784589998507e-34",
+      "format": ".3f",
+      "scale": "100",
+      "display_tex": "0.000",
+      "qualification": ""
+    },
+    "charged-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/1/Q_hat",
+      "full_literal": "208.59983626497225",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "208.5998",
+      "qualification": ""
+    },
+    "charged-E-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/1/E_hat",
+      "full_literal": "186.88262703609254",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "186.8826",
+      "qualification": ""
+    },
+    "charged-E-over-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/1/E_over_Q_hat",
+      "full_literal": "0.8958905739442019",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.895891",
+      "qualification": ""
+    },
+    "charged-R-wall": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/1/R_wall",
+      "full_literal": "3.11599860041494",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "3.1160",
+      "qualification": ""
+    },
+    "charged-f-EM": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/1/f_EM",
+      "full_literal": "0.030528511129415792",
+      "format": ".3f",
+      "scale": "100",
+      "display_tex": "3.053",
+      "qualification": ""
+    },
+    "high-em-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/2/Q_hat",
+      "full_literal": "441.48457316562366",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "441.4846",
+      "qualification": ""
+    },
+    "high-em-E-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/2/E_hat",
+      "full_literal": "350.0467885647227",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "350.0468",
+      "qualification": ""
+    },
+    "high-em-E-over-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/2/E_over_Q_hat",
+      "full_literal": "0.7928856631495527",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.792886",
+      "qualification": ""
+    },
+    "high-em-R-wall": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/2/R_wall",
+      "full_literal": "4.287382702887983",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "4.2874",
+      "qualification": ""
+    },
+    "high-em-f-EM": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/2/f_EM",
+      "full_literal": "0.06349883916331052",
+      "format": ".3f",
+      "scale": "100",
+      "display_tex": "6.350",
+      "qualification": ""
+    },
+    "partial-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/3/Q_hat",
+      "full_literal": "178.50150141048044",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "178.5015",
+      "qualification": ""
+    },
+    "partial-E-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/3/E_hat",
+      "full_literal": "160.71621504805523",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "160.7162",
+      "qualification": ""
+    },
+    "partial-E-over-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/3/E_over_Q_hat",
+      "full_literal": "0.9003633794568129",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.900363",
+      "qualification": ""
+    },
+    "partial-R-wall": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/3/R_wall",
+      "full_literal": "2.8674042088129195",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "2.8674",
+      "qualification": ""
+    },
+    "partial-f-EM": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/3/f_EM",
+      "full_literal": "0.006461951885948147",
+      "format": ".3f",
+      "scale": "100",
+      "display_tex": "0.646",
+      "qualification": ""
+    },
+    "secondary-neutral-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/4/Q_hat",
+      "full_literal": "74.92525538149368",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "74.9253",
+      "qualification": ""
+    },
+    "secondary-neutral-E-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/4/E_hat",
+      "full_literal": "68.30309334429326",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "68.3031",
+      "qualification": ""
+    },
+    "secondary-neutral-E-over-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/4/E_over_Q_hat",
+      "full_literal": "0.9116164235479393",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.911616",
+      "qualification": ""
+    },
+    "secondary-neutral-R-wall": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/4/R_wall",
+      "full_literal": "2.5579394516962144",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "2.5579",
+      "qualification": ""
+    },
+    "secondary-neutral-f-EM": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/4/f_EM",
+      "full_literal": "8.440498532163065e-33",
+      "format": ".3f",
+      "scale": "100",
+      "display_tex": "0.000",
+      "qualification": ""
+    },
+    "secondary-charged-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/5/Q_hat",
+      "full_literal": "82.09974240518257",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "82.0997",
+      "qualification": ""
+    },
+    "secondary-charged-E-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/5/E_hat",
+      "full_literal": "74.45487708660121",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "74.4549",
+      "qualification": ""
+    },
+    "secondary-charged-E-over-Q-hat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/5/E_over_Q_hat",
+      "full_literal": "0.9068831996956574",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.906883",
+      "qualification": ""
+    },
+    "secondary-charged-R-wall": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/5/R_wall",
+      "full_literal": "2.755865482009535",
+      "format": ".4f",
+      "scale": "1",
+      "display_tex": "2.7559",
+      "qualification": ""
+    },
+    "secondary-charged-f-EM": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/selection/5/f_EM",
+      "full_literal": "0.011267412064996717",
+      "format": ".3f",
+      "scale": "100",
+      "display_tex": "1.127",
+      "qualification": ""
+    },
+    "primary-fold-fEM": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+      "source_sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+      "pointer": "/turns/primary_frequency_minimum/state/f_EM",
+      "full_literal": "0.13057729425494638",
+      "format": ".2f",
+      "scale": "100",
+      "display_tex": "13.06",
+      "qualification": ""
+    },
+    "representative-virial-max": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/secondary_down.json.gz",
+      "source_sha256": "8dc7786ae050096655e44352449dff9f397db5dad8f5afb17a656e111fadaa54",
+      "pointer": "/rows/0/virial_relative",
+      "full_literal": "1.3569607319367887E-11",
+      "format": ".3g",
+      "scale": "1",
+      "display_tex": "1.36\\times10^{-11}",
+      "qualification": "Maximum absolute saved virial_relative across the six selected representative states; all operands retained.",
+      "operation": {
+        "kind": "max_abs_sources",
+        "selection_source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+        "selection_pointer": "/selection",
+        "selection_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+        "operands": [
+          {
+            "state": "neutral",
+            "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/seed.json.gz",
+            "source_sha256": "e0262abb75ae037da2e7106882a649a0d67794dda0cfccc7d32371b4e6e9009b",
+            "pointer": "/rows/0/virial_relative",
+            "full_literal": "-5.029993881547223e-12"
+          },
+          {
+            "state": "charged",
+            "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/charged_up.json.gz",
+            "source_sha256": "16f3e52aa46f9b0a4d0afecfe97517d971582973b20620ca3655187a218495e8",
+            "pointer": "/rows/0/virial_relative",
+            "full_literal": "-5.630576608057986e-12"
+          },
+          {
+            "state": "high_em",
+            "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/charged_core.json.gz",
+            "source_sha256": "3ba02b4c74b13425d30b64a0355d8922374fe14b9fc21ea4a28ae18590758233",
+            "pointer": "/rows/3/virial_relative",
+            "full_literal": "-1.130464478825945e-11"
+          },
+          {
+            "state": "partial",
+            "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/partial.json.gz",
+            "source_sha256": "6c1845cfa13c0ac4e9c01ff27e4113a01ff016e4129a0115099649dd8779adb4",
+            "pointer": "/rows/1/virial_relative",
+            "full_literal": "-8.07841391798628e-12"
+          },
+          {
+            "state": "secondary_neutral",
+            "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/secondary_down.json.gz",
+            "source_sha256": "8dc7786ae050096655e44352449dff9f397db5dad8f5afb17a656e111fadaa54",
+            "pointer": "/rows/0/virial_relative",
+            "full_literal": "-1.3569607319367887e-11"
+          },
+          {
+            "state": "secondary_charged",
+            "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/secondary_charged_up.json.gz",
+            "source_sha256": "5bfd5082c688011f13b348c19ad4a2857306e10d4612f710e88a32332ca41cd6",
+            "pointer": "/rows/0/virial_relative",
+            "full_literal": "-1.026645525701309e-11"
+          }
+        ]
+      }
+    },
+    "box-R-0": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+      "source_sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+      "pointer": "/boxes/0/R",
+      "full_literal": "35",
+      "format": ".0f",
+      "scale": "1",
+      "display_tex": "35",
+      "qualification": ""
+    },
+    "box-R-1": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+      "source_sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+      "pointer": "/boxes/1/R",
+      "full_literal": "50",
+      "format": ".0f",
+      "scale": "1",
+      "display_tex": "50",
+      "qualification": ""
+    },
+    "box-R-2": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+      "source_sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+      "pointer": "/boxes/2/R",
+      "full_literal": "70",
+      "format": ".0f",
+      "scale": "1",
+      "display_tex": "70",
+      "qualification": ""
+    },
+    "Komar-max": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/gravity_limits/2/max_Komar_ratio_error",
+      "full_literal": "7.240097410488033e-12",
+      "format": ".2g",
+      "scale": "1",
+      "display_tex": "7.2\\times10^{-12}",
+      "qualification": ""
+    },
+    "uniform-probe-count": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/uniform.json.gz",
+      "source_sha256": "6b8f1484aee8a3abe444138e123bfb2aa9e2ecc0643d7d0d10404525d2e57133",
+      "pointer": "/rows",
+      "full_literal": "54",
+      "format": ".0f",
+      "scale": "1",
+      "display_tex": "54",
+      "qualification": "Counts the fixed-charge probes; excludes fixed-frequency ablations.",
+      "operation": {
+        "kind": "count_matching",
+        "where": {
+          "fixed_frequency_ablation": false
+        }
+      }
+    },
+    "grazing-2": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/geodesics_charged.json.gz",
+      "source_sha256": "6b0d6f2473a486ba4d9e9ac44436441f0571f68a6f652c56a7822580a9dafe9a",
+      "pointer": "/rows/0/null/0/impact_over_wall",
+      "full_literal": "2.0",
+      "format": ".0f",
+      "scale": "1",
+      "display_tex": "2",
+      "qualification": ""
+    },
+    "grazing-12": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/geodesics_charged.json.gz",
+      "source_sha256": "6b0d6f2473a486ba4d9e9ac44436441f0571f68a6f652c56a7822580a9dafe9a",
+      "pointer": "/rows/0/null/24/impact_over_wall",
+      "full_literal": "12.0",
+      "format": ".0f",
+      "scale": "1",
+      "display_tex": "12",
+      "qualification": ""
+    },
+    "fall-finite-24": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/slopes/15/y/0",
+      "full_literal": "0.0035325636721097453",
+      "format": ".0f",
+      "scale": "1000000",
+      "display_tex": "3533",
+      "qualification": "Finite-box lever arm at h=0.3, g=1e-4, curved initial Gauss data."
+    },
+    "fall-finite-48": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/slopes/18/y/0",
+      "full_literal": "0.0019614518395166813",
+      "format": ".0f",
+      "scale": "1000000",
+      "display_tex": "1961",
+      "qualification": "Finite-box lever arm at h=0.3, g=1e-4, curved initial Gauss data."
+    },
+    "fall-finite-96": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/slopes/19/y/0",
+      "full_literal": "0.0011435404402390104",
+      "format": ".0f",
+      "scale": "1000000",
+      "display_tex": "1144",
+      "qualification": "Finite-box lever arm at h=0.3, g=1e-4, curved initial Gauss data."
+    },
+    "b1-first-law-ratio-min": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+      "source_sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+      "pointer": "/extrema/first_law_ratio_min",
+      "full_literal": "0.999986370570956",
+      "format": ".12g",
+      "scale": "1",
+      "display_tex": "0.999986370571",
+      "qualification": "All archived branch samples, not the narrower independently reproduced subset."
+    },
+    "b1-first-law-ratio-max": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+      "source_sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+      "pointer": "/extrema/first_law_ratio_max",
+      "full_literal": "1.000001727839042",
+      "format": ".12g",
+      "scale": "1",
+      "display_tex": "1.00000172784",
+      "qualification": "All archived branch samples, not the narrower independently reproduced subset."
+    },
+    "b1-max-abs-relative-virial": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+      "source_sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+      "pointer": "/extrema/max_abs_relative_virial",
+      "full_literal": "3.466923083458774e-11",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "3.46692\\times10^{-11}",
+      "qualification": "All archived branch samples, not the narrower independently reproduced subset."
+    },
+    "fall-charged-direct": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/charged_minus_neutral/curved_exact/direct/primary/intercept",
+      "full_literal": "2.0393913621069003e-06",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.00000203939",
+      "qualification": ""
+    },
+    "fall-charged-direct-low": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/charged_minus_neutral/curved_exact/direct/expanded_sensitivity_range/0",
+      "full_literal": "-5.6233827997479366e-05",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "-0.0000562338",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-charged-direct-high": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/charged_minus_neutral/curved_exact/direct/expanded_sensitivity_range/1",
+      "full_literal": "3.029592216741333e-05",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.0000302959",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-charged-analytic": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/charged_minus_neutral/curved_exact/analytic/primary/intercept",
+      "full_literal": "7.179192419797552e-07",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "7.17919\\times10^{-7}",
+      "qualification": ""
+    },
+    "fall-charged-analytic-low": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/charged_minus_neutral/curved_exact/analytic/expanded_sensitivity_range/0",
+      "full_literal": "-5.730902464358441e-05",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "-0.0000573090",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-charged-analytic-high": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/charged_minus_neutral/curved_exact/analytic/expanded_sensitivity_range/1",
+      "full_literal": "3.245710054373174e-05",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.0000324571",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-high-em-direct": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/high_em_minus_neutral/curved_exact/direct/primary/intercept",
+      "full_literal": "2.375735561629553e-06",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.00000237574",
+      "qualification": ""
+    },
+    "fall-high-em-direct-low": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/high_em_minus_neutral/curved_exact/direct/expanded_sensitivity_range/0",
+      "full_literal": "-0.00011045388382338673",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "-0.000110454",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-high-em-direct-high": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/high_em_minus_neutral/curved_exact/direct/expanded_sensitivity_range/1",
+      "full_literal": "4.840214457767498e-05",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.0000484021",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-high-em-analytic": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/high_em_minus_neutral/curved_exact/analytic/primary/intercept",
+      "full_literal": "-6.133742873861036e-07",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "-6.13374\\times10^{-7}",
+      "qualification": ""
+    },
+    "fall-high-em-analytic-low": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/high_em_minus_neutral/curved_exact/analytic/expanded_sensitivity_range/0",
+      "full_literal": "-0.00011052959854832841",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "-0.000110530",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-high-em-analytic-high": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/high_em_minus_neutral/curved_exact/analytic/expanded_sensitivity_range/1",
+      "full_literal": "5.047162081744858e-05",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.0000504716",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-neutral-direct": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/neutral/curved_exact/direct/primary/intercept",
+      "full_literal": "1.0000004694097373",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "1.00000",
+      "qualification": ""
+    },
+    "fall-neutral-direct-low": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/neutral/curved_exact/direct/expanded_sensitivity_range/0",
+      "full_literal": "0.9997222625528365",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.999722",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-neutral-direct-high": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/neutral/curved_exact/direct/expanded_sensitivity_range/1",
+      "full_literal": "1.000166303426047",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "1.00017",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-neutral-analytic": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/neutral/curved_exact/analytic/primary/intercept",
+      "full_literal": "1.000000031938799",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "1.00000",
+      "qualification": ""
+    },
+    "fall-neutral-analytic-low": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/neutral/curved_exact/analytic/expanded_sensitivity_range/0",
+      "full_literal": "0.9999403948877256",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.999940",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "fall-neutral-analytic-high": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+      "source_sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+      "pointer": "/round3/summaries/neutral/curved_exact/analytic/expanded_sensitivity_range/1",
+      "full_literal": "1.0000794749546238",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "1.00008",
+      "qualification": "Deterministic model/window/box/grid sensitivity envelope, not a statistical confidence interval."
+    },
+    "coulomb-opposite-charge": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/two_body_Coulomb/14/fits/0/ratio_to_Coulomb",
+      "full_literal": "0.9848677903304524",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.984868",
+      "qualification": ""
+    },
+    "coulomb-opposite-total": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/two_body_Coulomb/14/fits/3/ratio_to_Coulomb",
+      "full_literal": "1.0028295691246398",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "1.002830",
+      "qualification": ""
+    },
+    "coulomb-like-charge": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/two_body_Coulomb/30/fits/0/ratio_to_Coulomb",
+      "full_literal": "0.9842823026946657",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.984282",
+      "qualification": ""
+    },
+    "coulomb-like-total": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/two_body_Coulomb/30/fits/3/ratio_to_Coulomb",
+      "full_literal": "0.9999922973276202",
+      "format": ".6f",
+      "scale": "1",
+      "display_tex": "0.999992",
+      "qualification": ""
+    },
+    "TT-charged-raw": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/work_diagnostics.json.gz",
+      "source_sha256": "75877e7de26cc527e5a5c0406dd99b109240b1772525b74f29ccce8302cc79fb",
+      "pointer": "/TT/2/max_abs_raw_work_residual_over_work",
+      "full_literal": "8.319883393882558",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "8.31988",
+      "qualification": ""
+    },
+    "TT-charged-matched": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/work_diagnostics.json.gz",
+      "source_sha256": "75877e7de26cc527e5a5c0406dd99b109240b1772525b74f29ccce8302cc79fb",
+      "pointer": "/TT/2/matched_flat/max_abs_subtracted_work_residual_over_work",
+      "full_literal": "0.0007637637250285553",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.000763764",
+      "qualification": ""
+    },
+    "TT-neutral-raw": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/work_diagnostics.json.gz",
+      "source_sha256": "75877e7de26cc527e5a5c0406dd99b109240b1772525b74f29ccce8302cc79fb",
+      "pointer": "/TT/10/max_abs_raw_work_residual_over_work",
+      "full_literal": "10.056306603318882",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "10.0563",
+      "qualification": ""
+    },
+    "TT-neutral-matched": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/work_diagnostics.json.gz",
+      "source_sha256": "75877e7de26cc527e5a5c0406dd99b109240b1772525b74f29ccce8302cc79fb",
+      "pointer": "/TT/10/matched_flat/max_abs_subtracted_work_residual_over_work",
+      "full_literal": "0.0006828397722137939",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.000682840",
+      "qualification": ""
+    },
+    "JxB-antiparallel": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/field_forces.json.gz",
+      "source_sha256": "3ebc00310c5b89f9be20c8689b75e3ce85e6f5f5694bd0fe43b85078fd0d5aee",
+      "pointer": "/rows/11/partitions/1/magnetic_force/0",
+      "full_literal": "0.0035594933016068926",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "0.003559493",
+      "qualification": ""
+    },
+    "JxB-parallel": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/field_forces.json.gz",
+      "source_sha256": "3ebc00310c5b89f9be20c8689b75e3ce85e6f5f5694bd0fe43b85078fd0d5aee",
+      "pointer": "/rows/12/partitions/1/magnetic_force/0",
+      "full_literal": "-0.0034750848584210203",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "-0.003475085",
+      "qualification": ""
+    },
+    "binding-neutral-kappa": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/0/rows/13/kappa",
+      "full_literal": "0.1",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.1",
+      "qualification": ""
+    },
+    "binding-neutral-ADM-over-Eflat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/0/rows/13/ADM_over_Eflat",
+      "full_literal": "0.8785849771058951",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.878585",
+      "qualification": ""
+    },
+    "binding-neutral-center-lapse": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/0/rows/13/center_lapse",
+      "full_literal": "0.5806227714847353",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.580623",
+      "qualification": ""
+    },
+    "binding-charged-kappa": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/1/rows/13/kappa",
+      "full_literal": "0.1",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.1",
+      "qualification": ""
+    },
+    "binding-charged-ADM-over-Eflat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/1/rows/13/ADM_over_Eflat",
+      "full_literal": "0.8624855753798532",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.862486",
+      "qualification": ""
+    },
+    "binding-charged-center-lapse": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/1/rows/13/center_lapse",
+      "full_literal": "0.5202276406029519",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.520228",
+      "qualification": ""
+    },
+    "binding-high-em-kappa": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/2/rows/12/kappa",
+      "full_literal": "0.08",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.08",
+      "qualification": ""
+    },
+    "binding-high-em-ADM-over-Eflat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/2/rows/12/ADM_over_Eflat",
+      "full_literal": "0.8359881115690735",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.835988",
+      "qualification": ""
+    },
+    "binding-high-em-center-lapse": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/2/rows/12/center_lapse",
+      "full_literal": "0.4119377754014631",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.411938",
+      "qualification": ""
+    },
+    "binding-partial-kappa": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/3/rows/13/kappa",
+      "full_literal": "0.1",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.1",
+      "qualification": ""
+    },
+    "binding-partial-ADM-over-Eflat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/3/rows/13/ADM_over_Eflat",
+      "full_literal": "0.8689713933767875",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.868971",
+      "qualification": ""
+    },
+    "binding-partial-center-lapse": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/3/rows/13/center_lapse",
+      "full_literal": "0.5395997806008628",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.539600",
+      "qualification": ""
+    },
+    "binding-secondary-neutral-kappa": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/4/rows/17/kappa",
+      "full_literal": "0.25",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.25",
+      "qualification": ""
+    },
+    "binding-secondary-neutral-ADM-over-Eflat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/4/rows/17/ADM_over_Eflat",
+      "full_literal": "0.8628182301940281",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.862818",
+      "qualification": ""
+    },
+    "binding-secondary-neutral-center-lapse": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/4/rows/17/center_lapse",
+      "full_literal": "0.4394099250952066",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.439410",
+      "qualification": ""
+    },
+    "binding-secondary-charged-kappa": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/5/rows/16/kappa",
+      "full_literal": "0.2",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.2",
+      "qualification": ""
+    },
+    "binding-secondary-charged-ADM-over-Eflat": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/5/rows/16/ADM_over_Eflat",
+      "full_literal": "0.8908743530325176",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.890874",
+      "qualification": ""
+    },
+    "binding-secondary-charged-center-lapse": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/self_binding/5/rows/16/center_lapse",
+      "full_literal": "0.6267566168841542",
+      "format": ".6g",
+      "scale": "1",
+      "display_tex": "0.626757",
+      "qualification": ""
+    },
+    "deflection-c1": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/deflection_fits/27/coefficients/0",
+      "full_literal": "4.000025450811731",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "4.000025",
+      "qualification": ""
+    },
+    "deflection-c2": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/deflection_fits/27/coefficients/1",
+      "full_literal": "11.764724607093529",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "11.76472",
+      "qualification": ""
+    },
+    "deflection-c3": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/deflection_fits/27/coefficients/2",
+      "full_literal": "-2.3573387008612876",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "-2.357339",
+      "qualification": ""
+    },
+    "endpoint-c1": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/Shapiro_fits/9/coefficients/0",
+      "full_literal": "14.609033396744252",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "14.60903",
+      "qualification": ""
+    },
+    "orbit-c1": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/orbital_precession_fits/9/coefficients/0",
+      "full_literal": "18.849622862821406",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "18.84962",
+      "qualification": ""
+    },
+    "orbit-c2": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/orbital_precession_fits/9/coefficients/1",
+      "full_literal": "-3.141571482690915",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "-3.141571",
+      "qualification": ""
+    },
+    "orbit-c3": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/orbital_precession_fits/9/coefficients/2",
+      "full_literal": "85.17136261756075",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "85.17136",
+      "qualification": ""
+    },
+    "orbit-c4": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/orbital_precession_fits/9/coefficients/3",
+      "full_literal": "-37.827887551041236",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "-37.82789",
+      "qualification": ""
+    },
+    "orbit-c5": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/orbital_precession_fits/9/coefficients/4",
+      "full_literal": "-0.8128856916700619",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "-0.8128857",
+      "qualification": ""
+    },
+    "endpoint-exact-c1": {
+      "source": "calculations/results/verify_optics_sympy.json",
+      "source_sha256": "371ec00fa8e1f767ce18e9e4a594756cc4c04570b510784138bf702361c3866d",
+      "pointer": "/checks/32/value",
+      "full_literal": "14.6355322141517343310883735997840899621044183416556119575485",
+      "format": ".7g",
+      "scale": "1",
+      "display_tex": "14.63553",
+      "qualification": "New analytic Eq. (16) value, not a saved numerical fit."
+    },
+    "endpoint-c1-percent-error": {
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+      "source_sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+      "pointer": "/Shapiro_fits/9/coefficients/0",
+      "full_literal": "-0.1810581058463966822066829600",
+      "format": ".2f",
+      "scale": "1",
+      "display_tex": "-0.18",
+      "qualification": "Percent departure of the saved fit from the analytic fixed-endpoint value.",
+      "operation": {
+        "kind": "relative_percent",
+        "reference_source": "calculations/results/verify_optics_sympy.json",
+        "reference_pointer": "/checks/32/value",
+        "reference_sha256": "371ec00fa8e1f767ce18e9e4a594756cc4c04570b510784138bf702361c3866d"
+      }
+    }
+  },
+  "prose_measurements": [
+    {
+      "query": "0.715",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage1_b1_opus_review.md",
+      "source_sha256": "4019788c51d88d10d6bdf9ef161772d5be12b59ba067f781f4c2e6b77369dea3",
+      "matches": [
+        {
+          "line": 24,
+          "verbatim": "  - Along my \u03b7=1 arc, splitting into two half-charge balls lowers the energy, 2E(Q\u0302/2) < E(Q\u0302), for w+ \u2273 0.715 (Q\u0302 \u2273 3.4\u00d710\u00b3). At w+ = 0.98, 2E(Q\u0302/2) \u2212 E(Q\u0302) \u2248 \u22121058."
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "1.3e",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage1_b1_opus_review.md",
+      "source_sha256": "4019788c51d88d10d6bdf9ef161772d5be12b59ba067f781f4c2e6b77369dea3",
+      "matches": [
+        {
+          "line": 173,
+          "verbatim": "| Exact first law, dE = \u03a3\u0127\u03c9 dQ | Ratio 1 \u2212 1.3e\u22128; two-frequency states 1 \u00b1 2e\u22129 | PASS |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "Relative residual",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage1_b1_opus_review.md",
+      "source_sha256": "4019788c51d88d10d6bdf9ef161772d5be12b59ba067f781f4c2e6b77369dea3",
+      "matches": [
+        {
+          "line": 172,
+          "verbatim": "| Exact 3D Derrick/von Laue, \u222bT_ii = 0 | Relative residual \u2264 1e\u221211 with tail; without the tail the residual equals the analytic surface stress; box-converged at R = 35/50/70 | PASS |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "1.8e-11",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage2_b2_opus_review_r1.md",
+      "source_sha256": "28c4b214556391a660535a029f7bfc68cb917b474838030259452c85c024b943",
+      "matches": [
+        {
+          "line": 77,
+          "verbatim": "| max \\|P/(\u03b3vE\u2080)\u22121\\|, all states | 1.8e-11 | \u2264 5.4e-12 |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "0.844",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 25,
+          "verbatim": "| Reproduces two-body **Coulomb** force | **PASS** | At d = 28 the total-energy-partition acceleration is 2.36336e-4 in the full, early and late windows, against point Coulomb 2.36338e-4 (ratio 0.99999 for like charges, 1.0028 for opposite). The charge-centre observable swings \u00b15% between windows (0.950 / 0.984 / 1.045), so it is a weak observable. Signs and the 1/d\u00b2 trend are resolved. Short-range scalar overlap is identified (d = 16 ratio 0.844 \u2192 0.972 with \u03c0/2 relative phase). |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "1.0012",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 26,
+          "verbatim": "| Reproduces two-body **gravitational** force | **PASS (frozen source / test body)** | Neutral test in the frozen \u03ba = 0.03 source, total-CoE fit vs exact isotropic-RN static geodesic acceleration (\u22125.0874e-4 at \u03c1 = 20, \u22122.6345e-4 at \u03c1 = 28): ratios 1.0012 (d20, h0.2), 0.9998 (d20, h0.3, R36), 1.0004 (d28). This is my own recomputation and is stronger than the charge-centre values tabulated by the author. Live Einstein two-body dynamics are not tested (author discloses this). |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "0.9958",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 27,
+          "verbatim": "| **Gravitomagnetic** response | **PASS** | I re-derived the geodesic acceleration at the origin exactly: a = (\u2212B_g v_y, +B_g v_x), ratio 1 with no \u03b3 correction. Raw odd-in-B ratios reproduce exactly (0.968194 / 0.986037 neutral; 0.968300 / 0.983587 charged). The neutral deficit scales as h\u00b2 (0.0318 \u2192 0.0140, ratio 2.27 vs 2.25) and Richardson-extrapolates to 1.0003; charged extrapolates to 0.9958. Zero-field and stationary controls are ~1e-19. Caveat in N6. |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "20\u201322",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 65,
+          "verbatim": "- The normalized core \u0394Qzz goes from +1 to \u22120.97 / \u22120.92 (charged / neutral; extrema at \u03c4 \u2248 10.8 / 10.2), so the period is about 20\u201322."
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "3.475085",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 83,
+          "verbatim": "- Initial J\u00d7B on the right body: \u22123.475085e-3 (parallel) vs +3.559493e-3 (antiparallel). I reproduced both to 7 digits with my own link-current/plaquette code."
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "0.13",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 94,
+          "verbatim": "**N9 \u2014 Continuation endpoints.** Neutral and partial stopped at \u03ba = 0.13 because of a MemoryError under the 2 GiB address-space cap (exit 1; partial output emitted incrementally and archived), not a solver failure. Charged hit status 2 (min F = \u22128.5) at \u03ba = 0.13; high-EM hit status 1 at \u03ba = 0.10. \u00a710's \"following numerical failure\" lumps these together. Methods \u00a78.8 and the run history are accurate."
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "177.1471",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 31,
+          "verbatim": "| Held-out **2PN compactness / binding** | **PASS (consistency only)** | g00 to 1/\u03c1\u00b3 matches exact RN (\u22122m; 2m\u00b2 + q\u00b2; \u22121.4988 vs \u22123/2 m\u00b3; \u22122.502 vs \u22125/2 mq\u00b2). Spatial part to 1/\u03c1\u00b2: 2m; 1.5007 vs 3/2 m\u00b2; \u22120.5009 vs \u2212\u00bd q\u00b2. Komar/ADM = 1 \u2212 6e-12 at every \u03ba. Finite-difference Newton (N = 600, 1200) converges at second order; Richardson gives 177.1471 against collocation 177.1471 (charged, \u03ba = 0.04). The prereg gives no quantitative binding target, so the \u03ba\u00b2 coefficients are a consistency measurement, not a falsification test. |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "2.8e-8",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 29,
+          "verbatim": "| Held-out **2PN optical** (deflection, Shapiro) | **PASS (non-discriminating; see N1, N2)** | Raw samples match my own exact-RN mpmath quadrature: deflection \u2264 5.2e-10, fixed-b delay \u2264 2.8e-8, fixed-endpoint delay \u2264 3.3e-10, conserved b \u2264 1.8e-10. Free deflection fit vs exact: 4.000025 vs 4; 11.7647 vs 15\u03c0/4 = 11.7810; \u22122.35734 vs \u22123\u03c0/4 = \u22122.35619. Third-order fit terms 45.69 / \u221216.43 vs exact 128/3 / \u221216 (truncation). |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    },
+    {
+      "query": "4.6e-9",
+      "source": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+      "source_sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d",
+      "matches": [
+        {
+          "line": 30,
+          "verbatim": "| Held-out **2PN orbital** | **PASS (non-discriminating)** | Raw advances match exact RN to \u2264 4.6e-9 for p/R_wall \u2265 30. Fit at e = 0.3 vs my exact series: 6\u03c0 \u2713; \u2212\u03c0 \u2713; m\u00b2/p\u00b2 85.171 vs (3\u03c0/2)(18 + e\u00b2) = 85.247 (\u22120.09%); q\u00b2/p\u00b2 \u221237.828 vs \u221237.840; q\u2074/(m\u00b2p\u00b2) \u22120.813 vs \u2212\u03c0/4 = \u22120.785 (fit truncation). |"
+        }
+      ],
+      "use": "Rounded scoped prose measurement, not a new fit or unqualified global precision bound."
+    }
+  ],
+  "policy": "Measured decimals are formatted from exact saved JSON literals. Analytic constants and stipulated parameters are separately identified in the text."
+}

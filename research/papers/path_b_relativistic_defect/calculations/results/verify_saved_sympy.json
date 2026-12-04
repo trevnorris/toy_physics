@@ -1,0 +1,196 @@
+{
+  "engine": "SymPy",
+  "version": "1.14.0",
+  "checks": [
+    {
+      "id": "saved-neutral-energy_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000000000276235495895588017605148465270706020789502593518251615477273"
+    },
+    {
+      "id": "saved-neutral-virial",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.00000000000502980640346522488239775165004210805094560836261056968433942"
+    },
+    {
+      "id": "saved-neutral-charge_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000000200000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "saved-neutral-Coulomb_tail",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "5.60260504232862253292466087598824308016846500304806615302363e-36"
+    },
+    {
+      "id": "saved-neutral-Legendre_Gauss",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.000000000000000155382466441268260850819586702158422798594111597794821021411"
+    },
+    {
+      "id": "saved-charged-energy_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000000000428076174167594741488780121273801143226226594546221182920747"
+    },
+    {
+      "id": "saved-charged-virial",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.00000000000563074276453087419164681820318707071754049413402317495166634"
+    },
+    {
+      "id": "saved-charged-charge_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0"
+    },
+    {
+      "id": "saved-charged-Coulomb_tail",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.000000000000000000281510310067458067233187599319171856173032689871622445020197"
+    },
+    {
+      "id": "saved-charged-Legendre_Gauss",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.000000000000300100126424103746053574999143240330201600990190412446404196"
+    },
+    {
+      "id": "bad-saved-dropped-Coulomb-tail",
+      "category": "mutation",
+      "negative_control": true,
+      "value": "0.00132349131672118782187061111727427768566916303921005084245091",
+      "original_residual": "0.0000000000000000428076174167594741488780121273801143226226594546221182920747",
+      "corrupted_residual": "0.00132349131672123062948802787674842656368129041932437346511037"
+    },
+    {
+      "id": "saved-high_em-energy_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.0000000000000000285676096072826195166499269334382759922539740553458718945169"
+    },
+    {
+      "id": "saved-high_em-virial",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000113045173653074126515530592367577936311708123274149703132512"
+    },
+    {
+      "id": "saved-high_em-charge_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0"
+    },
+    {
+      "id": "saved-high_em-Coulomb_tail",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-1.26325004191303411082429147415734434320451843324868367728145e-20"
+    },
+    {
+      "id": "saved-high_em-Legendre_Gauss",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.00000000000117922647894589068551082793587431623231357654004255513880193"
+    },
+    {
+      "id": "saved-partial-energy_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000000000715546965597803718762263377096232126254739343129997569167735"
+    },
+    {
+      "id": "saved-partial-virial",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.00000000000807847235334522501672500153403641446217189270320361512130079"
+    },
+    {
+      "id": "saved-partial-charge_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0"
+    },
+    {
+      "id": "saved-partial-Coulomb_tail",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "6.22508273465914158091628853358807693908915060904383939918317e-20"
+    },
+    {
+      "id": "saved-partial-Legendre_Gauss",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.0000000000000655235491393479991032163733637899787413311027757231798294838"
+    },
+    {
+      "id": "saved-secondary_neutral-energy_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.0000000000000000439218760543976344442800008426360744320330990017198184099092"
+    },
+    {
+      "id": "saved-secondary_neutral-virial",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000135697953726343097467378555944272483807637352843908882597752"
+    },
+    {
+      "id": "saved-secondary_neutral-charge_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.0000000000000100000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "id": "saved-secondary_neutral-Coulomb_tail",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "1.23754584943416733914781154054433533833269909715866322709586e-35"
+    },
+    {
+      "id": "saved-secondary_neutral-Legendre_Gauss",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000000000366015633786647052174816215591063134334049068821997813412491"
+    },
+    {
+      "id": "saved-secondary_charged-energy_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.0000000000000000282050025756863804756865405913593813884638077759171397919060"
+    },
+    {
+      "id": "saved-secondary_charged-virial",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0.0000000000102665121468256219885394945557411052963583276700324174895717"
+    },
+    {
+      "id": "saved-secondary_charged-charge_sum",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "0"
+    },
+    {
+      "id": "saved-secondary_charged-Coulomb_tail",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "4.34570835546816919011937457896897699068896124026640515843388e-20"
+    },
+    {
+      "id": "saved-secondary_charged-Legendre_Gauss",
+      "category": "paired_value",
+      "negative_control": false,
+      "value": "-0.0000000000000574213559580152297370012699953517920238568178020850227392075"
+    }
+  ],
+  "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+  "scope": "Raw residuals of saved stationary integrals; these report historical accuracy rather than imposing exact closure on rounded data."
+}

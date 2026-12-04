@@ -1,0 +1,629 @@
+{
+  "runs": [
+    {
+      "script": "calculations/verify_foundations_sympy.py",
+      "script_sha256": "c3cddaf994cf3ae4bd150ebaa107d2142e1d0044d0607bdc46a21a6c04eae50d",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_foundations_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_foundations_sympy.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346931.3364575,
+      "end_epoch": 1796346932.6445105,
+      "result_sha256": "ee4f84abea108c96421f4ce475f839f2ff2fd83d443a908de88c5076ecb5cab1",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_foundations_sympy.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_foundations_wolfram.wl",
+      "script_sha256": "7e810acc45a6b7c9fbb3aaaec08398b536785a413d8268f8890d91225207f926",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_foundations_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_foundations_wolfram.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346932.6609273,
+      "end_epoch": 1796346934.113625,
+      "result_sha256": "0ccc5822309f6812a674996c68f7f2c5398b795cf3330e585c9410c189a6fd5e",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_foundations_wolfram.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_geometry_sympy.py",
+      "script_sha256": "a4ff19f17169e17bd5b4b795b388c37b6f3decf4330007699784a69cc9998b56",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_geometry_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_geometry_sympy.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346934.114315,
+      "end_epoch": 1796346935.5239422,
+      "result_sha256": "30a8f80556b6989439a27d28ff38a4e2275c63a4af7fe92e0f6fd736304f778f",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_geometry_sympy.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_geometry_wolfram.wl",
+      "script_sha256": "379f0c4bb5af1ad5032628e58bf4d6156d76631a08c0eab7f877cf9a7b2566d9",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_geometry_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_geometry_wolfram.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346935.539996,
+      "end_epoch": 1796346936.9591308,
+      "result_sha256": "c33608c83c66bb957c95c0e21ffab4cb818ed95d83108b49c02d2ac5b7f0fd10",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_geometry_wolfram.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_optics_sympy.py",
+      "script_sha256": "dfce74125a836e620351ca3adf7cc3fc230e56c15890de40d8ca16102e589dbc",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_optics_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_optics_sympy.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346936.9598,
+      "end_epoch": 1796346938.5127628,
+      "result_sha256": "371ec00fa8e1f767ce18e9e4a594756cc4c04570b510784138bf702361c3866d",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_optics_sympy.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_optics_wolfram.wl",
+      "script_sha256": "05853066e7a9589aeb70a89517b8fa360ebe0c8c13fc784723a675332b7aa2fe",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_optics_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_optics_wolfram.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346938.528718,
+      "end_epoch": 1796346940.8727539,
+      "result_sha256": "0b844f7a602521127ca0a72b8ec03a19e1720aac21b7130ade6e6c1a2b36e19a",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_optics_wolfram.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_quadrature_sympy.py",
+      "script_sha256": "63016925eae4d5191577c9f80f14c2022c5cb5baab983bc3ed22be9150064fef",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_quadrature_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_quadrature_sympy.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346940.8735094,
+      "end_epoch": 1796346957.3573396,
+      "result_sha256": "b5d48c5d21b837c035afeacbcdcb224c93c60a586c448a72c27c491d9e46df1a",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_quadrature_sympy.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_quadrature_wolfram.wl",
+      "script_sha256": "b1611d426ac8c004bbb21534c926c586efe7267046afd095087eb3cba47a6c79",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_quadrature_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_quadrature_wolfram.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346957.373186,
+      "end_epoch": 1796346964.8260863,
+      "result_sha256": "a3ebc221d5523d1e5ba252a173198d113b25a1fa4ec6bbe238392ce481783a55",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_quadrature_wolfram.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_saved_sympy.py",
+      "script_sha256": "cdc0362a5d78d5eaf8c98733f4b83882959176404d1ace6c3a661cd765636b2f",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_saved_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_saved_sympy.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346964.8268929,
+      "end_epoch": 1796346965.1267776,
+      "result_sha256": "449d94fb2aad39cb727ee70b4bd64abb38739c266307a2f7e5cb84d9b4ad52eb",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_saved_sympy.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_saved_wolfram.wl",
+      "script_sha256": "ec72de77bba577202bd340030a9caa7c3f92676fa40ee12423d7e118e3e3eb4e",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_saved_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_saved_wolfram.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346965.1429365,
+      "end_epoch": 1796346966.6455688,
+      "result_sha256": "f2f45f52e92873573c091aaab7374bc552d1174eb4535e88d42e6cd80464f769",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_saved_wolfram.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_gravity_sympy.py",
+      "script_sha256": "17f3b946403f5fa4bcc69fb07b346a2601993d7458bc5562f76cf688e8b4a30f",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "/usr/bin/python3",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_gravity_sympy.py",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_gravity_sympy.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346966.6469824,
+      "end_epoch": 1796346969.2971036,
+      "result_sha256": "d0e7290b0d89295f0e82260ad50112a3144c36451f011976ad1e78dfe2db75bc",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_gravity_sympy.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    },
+    {
+      "script": "calculations/verify_gravity_wolfram.wl",
+      "script_sha256": "ceccb3d7ca84d334654f959f980decec4fc92adc04a23a7f1932a8fbf4c4c019",
+      "common_sha256": "deaf86390fb9aca8b37a207529047018c1074fcee7db4bc708d40c35d0457634",
+      "command": [
+        "math",
+        "-noprompt",
+        "-script",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verify_gravity_wolfram.wl",
+        "--input",
+        "/var/projects/toy_physics/research/papers/path_b_relativistic_defect/calculations/verification_inputs.json",
+        "--output",
+        "/var/projects/toy_physics/_scratch/paper5_r3/verification_01/verify_gravity_wolfram.json"
+      ],
+      "exit_code": 0,
+      "start_epoch": 1796346969.3130844,
+      "end_epoch": 1796346975.6214135,
+      "result_sha256": "61b89ea6460f749c14d919ea3d3f2be0ff08ba5569dd28793ff491ee679808ed",
+      "guard_manifest": "/var/projects/toy_physics/_scratch/s11c/paper5_r3_verification_01/invocation.json",
+      "result": "verify_gravity_wolfram.json",
+      "input": "calculations/verification_inputs.json",
+      "input_sha256": "4ee1525ab9d4e25c185b272a9cb05da87be344865241a7474011514991df7ff4",
+      "guard": {
+        "memory_max_bytes": 2147483648,
+        "memory_swap_max_bytes": 0,
+        "tasks_max": 64,
+        "limits_verified": true,
+        "duration_validation": {
+          "verified": true,
+          "actual": {
+            "RuntimeMaxUSec": "infinity",
+            "Restart": "no"
+          },
+          "wallDeadlineSeconds": null,
+          "inactivityDeadlineSeconds": null
+        },
+        "batch_outcome": {
+          "exitCode": 0,
+          "wallSeconds": 44.50081815989688,
+          "unit": "s11c-guard-45fb3519fb00",
+          "stderrBytes": 0,
+          "limitsVerified": true,
+          "childOutcome": {
+            "exitCode": 0,
+            "guardReason": null,
+            "wallSeconds": 44.42889083176851,
+            "childPid": 2030690
+          }
+        },
+        "peak_sampled_bytes": 300679168,
+        "kernel_cgroup_HWM_bytes": 311558144
+      }
+    }
+  ],
+  "scope": "Only new Paper 5 checks. Failed development attempts remain in scratch and are disclosed separately; no B1/B2/B3 computation executed."
+}

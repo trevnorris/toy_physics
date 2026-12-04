@@ -1,0 +1,121 @@
+\section{Stress, charge and variational identities}
+In dimensionless notation write $V=(u^2-1)^2/(8\eta_w^2)$ and
+$\mathcal L_s=\tfrac12\partial u\cdot\partial u-V+\sum_s|\D\psi_s|^2-u^2\sum_s|\psi_s|^2$.
+Metric variation gives
+\begin{align}
+ T_{\mu\nu}={}&\partial_\mu u\partial_\nu u
+ +2\operatorname{Re}\sum_s(\D_\mu\psi_s)^*\D_\nu\psi_s-g_{\mu\nu}\mathcal L_s\nonumber\\
+ &-\alpha^{-1}f_{\mu\lambda}f_\nu{}^\lambda
+ +\frac{g_{\mu\nu}}{4\alpha}f_{\rho\sigma}f^{\rho\sigma}.\label{eq:stress}
+\end{align}
+Commuting covariant derivatives in the scalar divergence produces the matter Lorentz force. Maxwell's equation produces its negative in the electromagnetic divergence, leaving $\nabla_\mu T^{\mu\nu}=0$. No independent negative-pressure material is appended to enforce the integrated condition.
+
+For stationary flat profiles, the radial energy definitions are
+\begin{align}
+ I_{\rm grad}&=4\pi\int_0^\infty r^2\left[\frac{u'^2}{2}+\sum_s f_s'^2\right]\dd r,
+ &I_{\rm pot}&=4\pi\int_0^\infty r^2\left[V+u^2\sum_s f_s^2\right]\dd r,\nonumber\\
+ I_{\rm kin}&=4\pi\int_0^\infty r^2\sum_s W_s^2f_s^2\dd r,
+ &I_E&=\frac{4\pi}{2\alpha}\int_0^\infty r^2a'^2\dd r,\nonumber\\
+ \widehat Q_s&=8\pi\int_0^\infty r^2W_sf_s^2\dd r .&&\label{eq:integrals}
+\end{align}
+Under $q(\mathbf x)\mapsto q(\lambda\mathbf x)$ at fixed $w_s$,
+$L(\lambda)=\lambda^{-3}(I_{\rm kin}-I_{\rm pot})+\lambda^{-1}(I_E-I_{\rm grad})$.
+Its derivative is the virial expression in Eq.~\eqref{eq:virial}. Independently, the integrated stress is $-I_{\rm grad}+I_E-3I_{\rm pot}+3I_{\rm kin}$. Integration of Gauss's law against $a$ gives
+$2I_E=\sum_s\int s a j_s^0\dd^3x$, which converts
+$\sum_s w_s\widehat Q_s$ into $2(I_{\rm kin}+I_E)$. This proves the Legendre identity with the exterior contribution retained. Differentiating the on-shell stationary action proves the first law; it does not assume a target mass-to-charge ratio.
+
+\section{Hamiltonian, gauge links and external metric work}
+Use the ADM convention
+$\dd s^2=N^2\dd\tau^2-\gamma_{ij}(\dd x^i+\beta^i\dd\tau)(\dd x^j+\beta^j\dd\tau)$.
+In temporal gauge the canonical densities are $\pi_u$, $p_s$ and $\Pi^i$, with complex kinetic term $2\operatorname{Re}(p_s^*\dot\psi_s)$. The Hamiltonian is
+\begin{align}
+ H={}&\int\dd^3x\,\bigg\{
+ \frac{N}{\sqrt\gamma}\left[\frac{\pi_u^2}{2}+\sum_s|p_s|^2+
+ \frac{\alpha}{2}\gamma_{ij}\Pi^i\Pi^j\right]\nonumber\\
+ &+N\sqrt\gamma\left[\frac12\gamma^{ij}\partial_i u\partial_j u
+ +\sum_s\gamma^{ij}(\D_i\psi_s)^*\D_j\psi_s+V+u^2\sum_s|\psi_s|^2
+ +\frac{f_{ij}f^{ij}_{(3)}}{4\alpha}\right]\nonumber\\
+ &+\beta^i\left[\pi_u\partial_i u+2\operatorname{Re}\sum_s p_s^*\D_i\psi_s
+ +\Pi^j f_{ij}\right]\bigg\},\label{eq:ADM}
+\end{align}
+subject to
+\begin{equation}
+ \partial_i\Pi^i=\sum_s s\rho_s,\qquad
+ \rho_s=-2\operatorname{Im}(\psi_s^*p_s).\label{eq:Gauss}
+\end{equation}
+For Eq.~\eqref{eq:shiftmetric}, $\gamma_{ij}=\delta_{ij}$, $\beta^i=-h_{0i}$ and $N=\sqrt{1+|\mathbf h_0|^2}$. Replacing $N$ by unity would change the exact metric outside the origin.
+
+On an oriented edge $i\to j$, the transported scalar is $e^{is\theta_{ij}}\psi_{s,j}$, with
+$\theta_{ij}\mapsto\theta_{ij}+\Lambda_i-\Lambda_j$ and
+$\psi_{s,i}\mapsto e^{is\Lambda_i}\psi_{s,i}$. The kinetic and shift edge Hamiltonians are invariant under these independent nodal transformations. Differentiating this invariance gives the local charge-rate/electric-momentum identity; the plaquette incidence relation supplies $\mathrm{div}\,\mathrm{curl}=0$. These are structural identities, whereas time-step energy drift is a numerical measurement. A finite local gauge fixture is not a proof of arbitrary nonlinear long-time stability.
+
+For an explicitly time-dependent spatial metric, variation at fixed canonical momenta gives
+$\partial H/\partial\gamma_{ij}=-\tfrac12N\sqrt\gamma T^{ij}$ when the corresponding lapse and shift are held fixed. Equation~\eqref{eq:TTwork} follows for the specified TT diagonal strain. Omitting $\sqrt\gamma$ changes the finite-strain identity, even though the difference starts beyond linear order in $h_+$.
+
+In transverse linearized gravity the stationary shift operator and its retarded solution are
+\begin{align}
+ G_{0i}^{(1)}&=\frac12\left(\nabla^2h_{0i}-\partial_i\partial_jh_{0j}\right),\nonumber\\
+ \Box h_{0i}&=2\kappa T^{0i},\qquad
+ h_{0i}(\tau,\mathbf x)=\frac{\kappa}{2\pi}\int
+ \frac{T^{0i}(\tau-|\mathbf x-\mathbf y|,\mathbf y)}{|\mathbf x-\mathbf y|}\dd^3y .\label{eq:retarded}
+\end{align}
+The sign follows from $T_{0i}=-T^{0i}$ and the chosen Ricci convention. The outgoing kernel satisfies the homogeneous wave equation away from its source; its distributional normalization follows from the small-sphere flux. The uniform-curl metric experiment tests the response to a supplied shift, not the generation of Eq.~\eqref{eq:retarded} by the moving lattice defect itself.
+
+\section{Spherical Einstein--scalar--Maxwell equations}
+Let $e^{2\lambda}=F^{-1}$ and $\mathcal K=e^{-2\nu}\sum_sW_s^2f_s^2$.
+The energy density and radial pressure are
+\begin{align}
+ \epsilon&=F\left(\frac{u'^2}{2}+\sum_s f_s'^2\right)+V+u^2\sum_s f_s^2+
+ \mathcal K+\frac{Fe^{-2\nu}a'^2}{2\alpha},\nonumber\\
+ p_r&=F\left(\frac{u'^2}{2}+\sum_s f_s'^2\right)-V-u^2\sum_s f_s^2+
+ \mathcal K-\frac{Fe^{-2\nu}a'^2}{2\alpha}.\label{eq:gravitysources}
+\end{align}
+Together with Eq.~\eqref{eq:gravity}, the equations are
+\begin{align}
+ \nu'&=\frac{\kappa\,[\widehat m+4\pi r^3p_r]}{8\pi r^2F},\nonumber\\
+ u''+(2/r+\nu'-\lambda')u'&=e^{2\lambda}\left[\frac{u(u^2-1)}{2\eta_w^2}+2u\sum_s f_s^2\right],\nonumber\\
+ f_s''+(2/r+\nu'-\lambda')f_s'&=e^{2\lambda}(u^2-e^{-2\nu}W_s^2)f_s,\nonumber\\
+ a''+(2/r-\nu'-\lambda')a'&=-2\alpha e^{2\lambda}\sum_s sW_sf_s^2 .\label{eq:curvedradial}
+\end{align}
+The fixed-charge constraints use
+$\widehat Q_s=8\pi\int r^2e^{\lambda-\nu}W_sf_s^2\dd r$.
+Normalize $e^{\nu(\infty)}=1$ before interpreting the frequencies at infinity. In the exterior,
+\begin{equation}
+ M_{\ADM}-\widehat m(R)=\frac{\alpha\widehat Q_{\rm net}^2}{8\pi R},\quad
+ M_{\ADM}-M_K(R)=\frac{\alpha\widehat Q_{\rm net}^2}{4\pi R},\quad
+ \dd M_{\ADM}=\sum_s w_s^\infty\dd\widehat Q_s .\label{eq:tails}
+\end{equation}
+Interior material stresses cancel the exterior electromagnetic contribution in the complete Komar identity. The separate finite-box masses and both tails are therefore retained in the underlying measurements.
+
+\section{Exterior series and finite-endpoint quadrature}
+For an asymptotic null ray define $U=b/r$, $x=m/b$, $y=q^2/b^2$. The Binet equation is
+\begin{equation}
+ U''+U=3xU^2-2yU^3,\quad U(0)=0,\quad U'(0)=1 .\label{eq:nullBinet}
+\end{equation}
+The zeroth-order orbit is $\sin\varphi$. Its first mass correction is $(1-\cos\varphi)^2$. Integrating the second-order forcing at the outgoing zero gives the coefficients of Eq.~\eqref{eq:deflection}. At finite endpoint angle $\theta_0=\arccos(1/S)$, differentiation of the incoming/outgoing roots yields
+$\partial_m\Delta\varphi=2(2-S^{-2})/\sqrt{1-S^{-2}}$ at $b_0=1$, while
+$\partial_b\Delta\varphi=-2/\sqrt{S^2-1}$. Holding endpoint angle fixed gives $\partial_m b=2S-S^{-1}$ directly. This distinguishes conserved impact from the turning radius and from an asymptotic approximation.
+
+A regular quadrature uses $r=r_0/\cos\theta$. Put $a=m/r_0$, $d=q^2/r_0^2$,
+$U_\theta=\cos\theta+(1+\cos\theta)^{-1}$ and $V_\theta=1+\cos^2\theta$. Then
+\begin{align}
+ \Delta\varphi_R&=2\int_0^{\arccos(r_0/R)}\frac{\dd\theta}{\sqrt{1-2aU_\theta+dV_\theta}},\nonumber\\
+ \tau_R&=2\int_0^{\arccos(r_0/R)}
+ \frac{r_0\sqrt{1-2a+d}\,\dd\theta}
+ {\cos^2\theta(1-2a\cos\theta+d\cos^2\theta)\sqrt{1-2aU_\theta+dV_\theta}} .\label{eq:nullquad}
+\end{align}
+Fixed endpoints determine $r_0$ from the first integral; fixed $b$ determines it from $b^2=r_0^2/F(r_0)$. In both cases the stated flat baseline is subtracted before expanding. High-precision paired quadrature supplies first mass, second mass and first charge-squared coefficients at $S=16,32,64$. These are new analytic-exterior checks, not replacements for the unresolved higher-order measurement fits.
+
+For timelike neutral orbits, solving the two turning-point equations gives
+\begin{equation}
+ L^2=\frac{F(r_a)-F(r_p)}{F(r_p)/r_p^2-F(r_a)/r_a^2},\qquad
+ E^2=F(r_p)\left(1+\frac{L^2}{r_p^2}\right),\qquad
+ r_{p,a}=\frac{p_{\rm orb}}{1\pm e}.\label{eq:turning}
+\end{equation}
+Factor the radial polynomial by its two turning roots before expanding the anomaly integral. With $x=m/p_{\rm orb}$ and $\chi=q^2/m^2$, the first order is $\pi(6-\chi)x$; the second order is the polynomial in $\chi$ displayed in Eq.~\eqref{eq:orbit}. This ordering explains why a fit omitting $q^2/(mp_{\rm orb})$ would be misspecified. Circular neutral geodesics satisfy
+$L^2=r^3A'/(2A-rA')$, $E^2=2A^2/(2A-rA')$ and $\Omega^2=A'/(2r)$, with $A=e^{2\nu}$. Charged material probes require the separate Lorentz-force dynamics, not these neutral geodesic formulas.
+
+\section{Measurement and uncertainty conventions}
+Every plotted point comes from a saved scalar, profile summary or trajectory diagnostic. Energy/charge/Gauss residuals, mesh/box changes and fit-range changes are distinct diagnostics. The point Coulomb comparison uses the original isolated-defect rest energy; a shifted test charge in an imposed curved background is recorded as a preparation change. A core centroid excludes part of the electromagnetic tail, while a global energy partition includes it; their accelerations need not agree during internal dipole motion.
+
+The free-fall envelope is a sensitivity range over admitted extrapolation models, not a probabilistic confidence interval. The optical and orbital fit coefficients are unconstrained numerical fits, whereas the displayed exact RN series are analytic consequences of the assumed exterior. Failed continuum solves, memory-limited attempts and non-finite orbit samples remain exclusions rather than being replaced by target values. These distinctions are necessary to interpret the finite numerical evidence without converting a conditional covariance test into a microscopic derivation.

@@ -1,0 +1,132 @@
+{
+  "baseline": "bd6919ee92966206599d221072aef507c47db816",
+  "saved_states": [
+    {
+      "state": "neutral",
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/seed.json.gz",
+      "source_sha256": "e0262abb75ae037da2e7106882a649a0d67794dda0cfccc7d32371b4e6e9009b",
+      "pointer": "/rows/0",
+      "values": {
+        "E_hat": "144.80398281298096",
+        "Q_hat": "158.36525080156855",
+        "Qp_hat": "79.18262540078426",
+        "Qm_hat": "79.18262540078427",
+        "I_grad": "39.045067067342636",
+        "I_pot": "46.37194669505011",
+        "I_kin": "59.38696905058821",
+        "I_E_full": "1.8001719221048256e-32",
+        "I_E_tail": "1.607054239716751e-33",
+        "alpha": "0.01",
+        "R": "50.0",
+        "wp": "0.75",
+        "wm": "0.75"
+      }
+    },
+    {
+      "state": "charged",
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/charged_up.json.gz",
+      "source_sha256": "16f3e52aa46f9b0a4d0afecfe97517d971582973b20620ca3655187a218495e8",
+      "pointer": "/rows/0",
+      "values": {
+        "E_hat": "186.88262703609254",
+        "Q_hat": "208.59983626497225",
+        "Qp_hat": "208.59983626497225",
+        "Qm_hat": "0.0",
+        "I_grad": "51.35437311496881",
+        "I_pot": "57.30331532178717",
+        "I_kin": "72.51969023997074",
+        "I_E_full": "5.705248359365812",
+        "I_E_tail": "0.24733753412831277",
+        "alpha": "0.01",
+        "R": "70",
+        "wp": "0.75",
+        "wm": "0.75"
+      }
+    },
+    {
+      "state": "high_em",
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/charged_core.json.gz",
+      "source_sha256": "3ba02b4c74b13425d30b64a0355d8922374fe14b9fc21ea4a28ae18590758233",
+      "pointer": "/rows/3",
+      "values": {
+        "E_hat": "350.0467885647227",
+        "Q_hat": "441.48457316562366",
+        "Qp_hat": "441.48457316562366",
+        "Qm_hat": "0.0",
+        "I_grad": "104.19687032153983",
+        "I_pot": "98.14962582642609",
+        "I_kin": "125.4727276900521",
+        "I_E_full": "22.22756472670469",
+        "I_E_tail": "0.7755167913021653",
+        "alpha": "0.01",
+        "R": "100",
+        "wp": "0.6691073772199654",
+        "wm": "0.75"
+      }
+    },
+    {
+      "state": "partial",
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/partial.json.gz",
+      "source_sha256": "6c1845cfa13c0ac4e9c01ff27e4113a01ff016e4129a0115099649dd8779adb4",
+      "pointer": "/rows/1",
+      "values": {
+        "E_hat": "160.71621504805523",
+        "Q_hat": "178.50150141048044",
+        "Qp_hat": "133.29143441770736",
+        "Qm_hat": "45.21006699277308",
+        "I_grad": "44.53791343217888",
+        "I_pot": "50.31998508648067",
+        "I_kin": "64.81977608046344",
+        "I_E_full": "1.0385404489322285",
+        "I_E_tail": "0.04409914778292181",
+        "alpha": "0.01",
+        "R": "70",
+        "wp": "0.75",
+        "wm": "0.7022342446560926"
+      }
+    },
+    {
+      "state": "secondary_neutral",
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/secondary_down.json.gz",
+      "source_sha256": "8dc7786ae050096655e44352449dff9f397db5dad8f5afb17a656e111fadaa54",
+      "pointer": "/rows/0",
+      "values": {
+        "E_hat": "68.30309334429326",
+        "Q_hat": "74.92525538149368",
+        "Qp_hat": "37.46262769074688",
+        "Qm_hat": "37.46262769074681",
+        "I_grad": "18.16372771179606",
+        "I_pot": "22.042394864437068",
+        "I_kin": "28.096970768060135",
+        "I_E_full": "5.765121591147041e-31",
+        "I_E_tail": "2.869739713779913e-32",
+        "alpha": "0.01",
+        "R": "70",
+        "wp": "0.75",
+        "wm": "0.75"
+      }
+    },
+    {
+      "state": "secondary_charged",
+      "source": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/secondary_charged_up.json.gz",
+      "source_sha256": "5bfd5082c688011f13b348c19ad4a2857306e10d4612f710e88a32332ca41cd6",
+      "pointer": "/rows/0",
+      "values": {
+        "E_hat": "74.45487708660121",
+        "Q_hat": "82.09974240518257",
+        "Qp_hat": "82.09974240518257",
+        "Qm_hat": "0.0",
+        "I_grad": "20.159019204079062",
+        "I_pot": "23.508454480580824",
+        "I_kin": "29.948489621557908",
+        "I_E_full": "0.8389137803834181",
+        "I_E_tail": "0.03831295850674964",
+        "alpha": "0.01",
+        "R": "70",
+        "wp": "0.75",
+        "wm": "0.75"
+      }
+    }
+  ],
+  "source_manifest_sha256": "a259b23391619559db22686c6aec700571b73f75a570bcd7623cd827f222657b"
+}

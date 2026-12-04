@@ -1,0 +1,25 @@
+{
+  "signature": "+---",
+  "Ricci": "MTW/Wald; negative EH coefficient in the action",
+  "symbols": {
+    "p_R": "Coordinate radius scaling exponent; distinct from the Paper 4 rim dimension p=2",
+    "s_cov": "Isotropic GR-like coordinate wall-tension exponent -1/2",
+    "s_sigma": "Other metric-path coordinate tension exponents",
+    "Q_hat": "Dimensionless classical charge integral; Q_number=beta Q_hat",
+    "Q_em": "q_e beta (Qp_hat-Qm_hat)",
+    "q2": "RN metric charge-squared coefficient; not a species charge",
+    "p_orb": "Orbital semilatus rectum",
+    "m": "RN geometric mass kappa M_ADM/(8 pi)",
+    "rho": "Isotropic radius or cylindrical radial coordinate as labeled",
+    "h": "Lattice spacing; h_+ denotes TT strain",
+    "G_ind": "Supplied gravitational constant; not derived here",
+    "S": "Areal endpoint ratio R/b0",
+    "b": "Conserved null impact L/E; differs from b0 and the turning radius"
+  },
+  "units": {
+    "length": "1/m_Phi",
+    "time": "1/(m_Phi c)",
+    "energy": "chi0^2/m_Phi",
+    "charge_factor_beta": "chi0^2/(hbar c m_Phi^2)"
+  }
+}

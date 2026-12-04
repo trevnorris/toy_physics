@@ -1,0 +1,237 @@
+{
+  "engine": "SymPy",
+  "version": "1.14.0",
+  "checks": [
+    {
+      "id": "isotropic-map",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "isotropic-g00-1",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "isotropic-g00-2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "isotropic-g00-3",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "isotropic-spatial-1",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "isotropic-spatial-2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "null-Binet-first",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "null-m",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "null-m2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "null-q2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-factorization",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/10-0",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/10-1",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/10-2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/10-3",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/10-4",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-3/10-0",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-3/10-1",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-3/10-2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-3/10-3",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-3/10-4",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/2-0",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/2-1",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/2-2",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/2-3",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "orbit-1/2-4",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "endpoint-impact-exact",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "endpoint-claimed-2S",
+      "category": "mutation",
+      "value": "-1/32",
+      "negative_control": true
+    },
+    {
+      "id": "Shapiro-first-integrand",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "Shapiro-endpoint-chain",
+      "category": "structural",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "endpoint-c1-16",
+      "category": "paired_value",
+      "value": "11.8629416988695373118270614945625543082746877374117262697885",
+      "negative_control": false
+    },
+    {
+      "id": "fixedb-c1-16",
+      "category": "paired_value",
+      "value": "15.8629493581759296802216180070317178734908228839489042256827",
+      "negative_control": false
+    },
+    {
+      "id": "endpoint-c1-32",
+      "category": "paired_value",
+      "value": "14.6355322141517343310883735997840899621044183416556119575485",
+      "negative_control": false
+    },
+    {
+      "id": "fixedb-c1-32",
+      "category": "paired_value",
+      "value": "18.6355326914549805360967092413900704983039705634495986962758",
+      "negative_control": false
+    },
+    {
+      "id": "endpoint-c1-64",
+      "category": "paired_value",
+      "value": "17.4081210482266751989515359389991671649761546109645382526240",
+      "negative_control": false
+    },
+    {
+      "id": "fixedb-c1-64",
+      "category": "paired_value",
+      "value": "21.4081210780362752099751264369690614448154931466454341535904",
+      "negative_control": false
+    }
+  ],
+  "objects": {
+    "g00": "-3*m**3*z**3/2 + 2*m**2*z**2 - 5*m*q2*z**3/2 - 2*m*z + q2*z**2 + 1",
+    "spatial": "m**4*z**4/16 + m**3*z**3/2 - m**2*q2*z**4/8 + 3*m**2*z**2/2 - m*q2*z**3/2 + 2*m*z + q2**2*z**4/16 - q2*z**2/2 + 1",
+    "Binet_first_solution": "cos(theta)**2 - 2*cos(theta) + 1",
+    "null-m": "4",
+    "null-m2": "15*pi/4",
+    "null-q2": "-3*pi/4",
+    "orbital_series": "-pi*chi**2*x**2/4 - pi*chi*e**2*x**2/2 - 12*pi*chi*x**2 - pi*chi*x + 3*pi*e**2*x**2/2 + 27*pi*x**2 + 6*pi*x",
+    "angle_dm_from_roots": "2*(2*S**2 - 1)/(S*sqrt(S**2 - 1))",
+    "angle_db_from_roots": "-2/sqrt(S**2 - 1)",
+    "fixed_endpoint_db_dm": "2*S - 1/S",
+    "Shapiro-endpoint-c1": "4*asinh(sqrt(S**2 - 1)) - 2*sqrt(S**2 - 1)/S",
+    "Shapiro-fixed-b-c1": "2*S/sqrt(S**2 - 1) + 4*asinh(sqrt(S**2 - 1))"
+  },
+  "scope": "Exact analytic RN exterior. Conserved b differs from a coordinate turning radius. Finite endpoint S=R/b0."
+}

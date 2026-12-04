@@ -1,0 +1,15 @@
+{
+  "fit_inputs": [],
+  "scope": "No astronomical or equivalence-principle data were used to retune the parent or fit its material constants. MICROSCOPE is context only.",
+  "context": [
+    {
+      "id": "MICROSCOPE2022",
+      "observable": "Eotvos parameter titanium/platinum",
+      "value": -1.5e-15,
+      "statistical_1sigma": 2.3e-15,
+      "systematic": 1.5e-15,
+      "source": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.129.121102",
+      "role": "External experimental context; no claimed precision match."
+    }
+  ]
+}

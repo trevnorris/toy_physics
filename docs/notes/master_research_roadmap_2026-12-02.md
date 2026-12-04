@@ -2,7 +2,7 @@
 
 **Last Updated:** 3 December 2026  
 **Repository:** `/var/projects/toy_physics` (branch `ledger-v3-rebuild`)  
-**Current Milestone:** **Path B Stages B1, B2, and B3 ALL `SCOPED CLEAR`** (`B-G1`, `B-G2`, `B-G3` PASS) — ready for Stage B3 checkpoint commit (with DataLad/git-annex for the `24 GiB` `fields/` archive), **Paper 5** drafting (zero replay of completed B1–B3 runs), and then **Path A**.
+**Current Milestone:** **Paper 5 (`research/papers/path_b_relativistic_defect/`) `SCOPED CLEAR`** (Round 2 `0` blocking + verified `N1-R2`/`N2-R2` polish; locked baseline `bd6919ee`) — locking now, ready to move directly into **Path A** ([brane mechanics & Path A bridge](brane_mechanics_gravity_and_path_a_bridge_2026-12-03.md)).
 
 > **Standing Protocol Across Every Phase**
 > - Fixed parent action & fixed material constants before launching calculations; zero mid-run patching or parameter retuning.
@@ -52,12 +52,12 @@ flowchart TD
 
 - [x] **Stage B1 (`645cfd86`, `SCOPED CLEAR`, `B-G1` PASS):** Autonomous 3D neutral & charged ($f_{\rm EM}$ up to `13.06%` on primary branch) bound defects, exact 3D Derrick/von Laue closure ($\le 10^{-11}$), exact first law ($\sim 10^{-8}$), linear $\ell = 0$ stability + rotating-frame Hessian inertia, and symplectic $(r, t)$ PDE verification.
 - [x] **Stage B2 (`9c444d7a`, `SCOPED CLEAR` Round 3, `B-G2` PASS):** Derived boosted inertia with Poincaré stress canceling EM's $4/3$ anomaly ($\le 2\times 10^{-11}$); uniform-metric redshift/energy/size scaling and Paper 4 covariant 2D wall law $s_{\rm cov} = -1/2$ ($\le 4\times 10^{-12}$); coupled self-gravitating $M_{\rm Komar}/M_{\rm ADM} = 1 \pm 7\times 10^{-12}$ through $\kappa = 0.03$; and live 2D+1 nonlinear PDE free fall matching neutral, `3.05%`-EM, and `6.35%`-EM defects to **$\sim 10^{-6}$ (`1 ppm`)** in the `(g -> 0, h -> 0, R -> inf)` limit.
-- [x] **Stage B3 (`SCOPED CLEAR`, `0` blocking, `B-G3` PASS — committing now):**
+- [x] **Stage B3 (`bd6919ee`, `SCOPED CLEAR`, `0` blocking, `B-G3` PASS):**
   - 3D Cartesian lattice Yee-Maxwell-scalar $\ell = 1, 2$ finite-time persistence (`N3` scope: $\tau = 12$, under half an $\ell=2$ period),
   - Live two-body Coulomb (`0.99999` / `1.0028` total-partition at $d=28$), true 3D magnetic $\mathbf{v}\times\mathbf{B}$ sign reversal & kinematic explanation (`N7`), and frozen-source neutral gravity matching exact isotropic-RN static geodesics (`1.0012` / `0.9998` / `1.0004`),
   - 3D gravitomagnetic uniform-curl shift covariance Richardson-extrapolating to `1.0003` / `0.9958` (`N6`) and exact spin-2 TT work closure (`6.5e-4`–`7.6e-4` matched-flat),
   - Nonlinear self-binding continuation through $\kappa = 0.08\text{--}0.25$, core-grazing finite-size departures, isotropic RN $g_{00}$ ($1/\rho^3$) & $-g_{ij}$ ($1/\rho^2$), and exact-RN optical/orbital agreement to $\le 5\times 10^{-9}$ (`N1` non-discriminating Birkhoff exterior scope; `N2` fixed-endpoint Shapiro $c_1$ only).
-- [ ] **Paper 5 Checkpoint (Next):** Draft, verify (paired CAS/reproducibility package directly from committed B1–B3 archives — **zero replay** of completed B1–B3 runs), run fresh independent Claude Opus audit, and lock Paper 5 cleanly before moving to Path A.
+- [x] **Paper 5 Checkpoint (`SCOPED CLEAR` Round 2 + verified `N1-R2`/`N2-R2` polish — locking now):** `14` pp., `8` vector figures (`manuscript.pdf` SHA-256 `b3b9d1be...`), `157` paired SymPy+Wolfram rows (`0` Wolfram messages), `1,435/1,435` package checks, `1,156/1,156` standalone checks, `72`-row `PARAMETER_LEDGER.json` v3 (`54/54` byte-exact Paper 1–4 rows + `P5-Path-B-disposition`), zero replay of B1–B3 runs. Ready to pivot cleanly to **Path A** ([brane mechanics & Path A bridge](brane_mechanics_gravity_and_path_a_bridge_2026-12-03.md)).
 
 ---
 

@@ -1,0 +1,16 @@
+ClearAll["Global`*"];If[!StringQ[Environment["S11C_POOLED_GUARD_MANIFEST"]],Exit[2]];
+args=If[MemberQ[$ScriptCommandLine,"--input"],$ScriptCommandLine,$CommandLine];out=args[[First@FirstPosition[args,"--output"]+1]];rows={};objects=<||>;
+emit[n_,e_,cat_:"algebraic",neg_:False]:=AppendTo[rows,<|"id"->n,"category"->cat,"value"->ToString[FullSimplify[e],InputForm],"negative_control"->neg|>];
+rr=rho+mm+(mm^2-qq)/(4rho);ff=1-2mm/rr+qq/rr^2;emit["isotropic-map",D[rr,rho]^2/ff-rr^2/rho^2];g00=Expand[Normal[Series[ff/.rho->1/zz,{zz,0,3}]]];sp=Expand[(rr/rho)^2/.rho->1/zz];AssociateTo[objects,"g00"->ToString[g00,InputForm]];
+Do[emit["isotropic-g00-"<>ToString[i],Coefficient[g00,zz,i]-{-2mm,2mm^2+qq,-3mm^3/2-5mm qq/2}[[i]]],{i,3}];Do[emit["isotropic-spatial-"<>ToString[i],Coefficient[sp,zz,i]-{2mm,(3mm^2-qq)/2}[[i]]],{i,2}];
+u0=Sin[th];u1=FullSimplify[Integrate[Sin[th-y]3Sin[y]^2,{y,0,th}]];AssociateTo[objects,"Binet_first_solution"->ToString[u1,InputForm]];emit["null-Binet-first",D[u1,{th,2}]+u1-3u0^2];d1=u1/.th->Pi;d2=Integrate[6Sin[th]^2 u1,{th,0,Pi}];dq=Integrate[-2Sin[th]^4,{th,0,Pi}];emit["null-m",d1-4];emit["null-m2",d2-15Pi/4];emit["null-q2",dq+3Pi/4];
+f[v_]:=1-2xx v+chi xx^2 v^2;um=1-ee;up=1+ee;ls=Cancel[(f[um]-f[up])/(f[up]up^2-f[um]um^2)];es=f[up](1+ls up^2);rad=Cancel[(es-f[uu](1+ls uu^2))/ls];kk=Cancel[rad/(ee^2-(uu-1)^2)];emit["orbit-factorization",rad-(ee^2-(uu-1)^2)kk];
+anomaly=Expand[Normal[Series[(kk/.uu->1+ee co)^(-1/2),{xx,0,2}]]];advance=Expand[Sum[Coefficient[anomaly,co,j]If[EvenQ[j],2Pi Binomial[j,j/2]/2^j,0],{j,0,Exponent[anomaly,co]}]-2Pi];AssociateTo[objects,"orbital_series"->ToString[advance,InputForm]];
+Do[refs={6Pi,-Pi,3Pi(18+ecc^2)/2,-Pi(24+ecc^2)/2,-Pi/4};vals={Coefficient[Coefficient[advance,xx,1],chi,0],Coefficient[Coefficient[advance,xx,1],chi,1],Coefficient[Coefficient[advance,xx,2],chi,0],Coefficient[Coefficient[advance,xx,2],chi,1],Coefficient[Coefficient[advance,xx,2],chi,2]};Do[emit["orbit-"<>ToString[ecc,InputForm]<>"-"<>ToString[i-1],(vals[[i]]/.ee->ecc)-refs[[i]]],{i,5}],{ecc,{1/10,3/10,1/2}}];
+rootEq=u0+mass u1/impact-impact/rend;incoming=ArcSin[impact/rend];outgoing=Pi-incoming;
+rootDm[angle_]:=FullSimplify[(-D[rootEq,mass]/D[rootEq,th]/.mass->0)/.th->angle,Assumptions->rend>impact>0];
+angleM=FullSimplify[(rootDm[outgoing]-rootDm[incoming])/.{impact->1,rend->ss},Assumptions->ss>1];angleB=FullSimplify[D[outgoing-incoming,impact]/.{impact->1,rend->ss},Assumptions->ss>1];db=FullSimplify[-angleM/angleB,Assumptions->ss>1];AssociateTo[objects,{"angle_dm_from_roots"->ToString[angleM,InputForm],"angle_db_from_roots"->ToString[angleB,InputForm]}];AssociateTo[objects,"fixed_endpoint_db_dm"->ToString[db,InputForm]];emit["endpoint-impact-exact",db-(2ss-1/ss)];emit["endpoint-claimed-2S",(db-2ss)/.ss->32,"mutation",True];
+primitive=2ArcSinh[z/b]-z/Sqrt[b^2+z^2];emit["Shapiro-first-integrand",D[primitive,z]-(1/Sqrt[b^2+z^2]+z^2/(b^2+z^2)^(3/2))//Simplify[#,Assumptions->b>0&&z>0]&];
+cend=4ArcSinh[Sqrt[ss^2-1]]-2Sqrt[ss^2-1]/ss;cfix=cend+2db/Sqrt[ss^2-1];emit["Shapiro-endpoint-chain",cfix-2db/Sqrt[ss^2-1]-cend,"structural"];
+Do[emit["endpoint-c1-"<>ToString[sval],N[cend/.ss->sval,60],"paired_value"];emit["fixedb-c1-"<>ToString[sval],N[cfix/.ss->sval,60],"paired_value"],{sval,{16,32,64}}];
+Export[out,<|"engine"->"Wolfram","version"->$Version,"checks"->rows,"objects"->objects|>,"RawJSON"];

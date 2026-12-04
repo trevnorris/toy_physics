@@ -1,0 +1,152 @@
+{
+  "baseline": "bd6919ee92966206599d221072aef507c47db816",
+  "renderer_sha256": "e22d55a4cae3716b6b92705dd0becc33ee302da3fc354021b0f6ce21b526809a",
+  "figures": [
+    {
+      "name": "01_bound_families",
+      "sha256": "310e5124aa7aa562295fe48e2e6d3b10c2ddfccad83b2e3e39ae57c1d57a2737",
+      "caption": "Saved continuations; charged rows are split at the saved fold fp0, with distinct returned markers. The unity line marks the free-wave threshold.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+          "sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+          "pointer": "/branches"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+          "sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+          "pointer": "/turns/primary_frequency_minimum/state/fp0"
+        }
+      ]
+    },
+    {
+      "name": "02_stress_inertia",
+      "sha256": "8087d28ad69add4f3fa8743dde601c792863af7b16b26f69a8913ee4efa2c9fa",
+      "caption": "Exact-tail stress closure, boosted momentum and the Komar/ADM consistency identity; the latter is not an independent boost at nonzero gravity.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/package_summary.json.gz",
+          "sha256": "822975f59b44feb342bdf02e7d47ee1093772712df345e79ac8f764491da2843",
+          "pointer": "/branches/charged_primary"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+          "sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+          "pointer": "/boost"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+          "sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+          "pointer": "/gravity_limits"
+        }
+      ]
+    },
+    {
+      "name": "03_free_fall",
+      "sha256": "65d612f98be1aac57af8fe1996c1dbe4d97f0406b45a279c1f2fe8b94a1177a5",
+      "caption": "Separate flat and curved initial Gauss boundary data. Central continuum/infinite-domain/zero-gradient estimates are ppm-scale; deterministic sensitivity envelopes are much wider.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+          "sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+          "pointer": "/round3/slopes"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage2_b2_data/analysis.json.gz",
+          "sha256": "cf4fdff06b188d7739801a2bd8631f79768ca26df0a281911049e7f00c3827a1",
+          "pointer": "/round3/summaries"
+        }
+      ]
+    },
+    {
+      "name": "04_nonspherical",
+      "sha256": "dd5087f01b0c43f284d94b38f12daefa1ed91fde19b7c862d693214bb3e08568",
+      "caption": "Three-dimensional dipolar and quadrupolar preparations. The interval does not establish long-time boundedness, a full oscillation or asymptotic stability.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/nonspherical_stability"
+        }
+      ]
+    },
+    {
+      "name": "05_coulomb",
+      "sha256": "e19de0a3fa10cad013f2743a1759467314c215fc237ae0f69b94940a3136bde6",
+      "caption": "Both energy-partition and charge-centre observables are shown. At d=28 the former is stable across windows; the charge-centre departure is strongly window dependent.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/two_body_Coulomb"
+        }
+      ]
+    },
+    {
+      "name": "06_magnetic_tensor",
+      "sha256": "79c0e4d096b7b5271e0f1df58dbbbaa8cf4607a7865bbf1c3a1d155d1fca2d3b",
+      "caption": "Magnetic velocity shifts, uniform-curl shift response, and raw versus matched-flat TT work. Two grid levels support an h-squared interpretation but do not measure a convergence order.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/magnetic_interaction"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/gravitomagnetism"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/work_diagnostics.json.gz",
+          "sha256": "75877e7de26cc527e5a5c0406dd99b109240b1772525b74f29ccce8302cc79fb",
+          "pointer": "/TT"
+        }
+      ]
+    },
+    {
+      "name": "07_self_gravity",
+      "sha256": "ca02d2638e8ca1e40d751f664e7ea13dde8a5e4d606cb1f20d418c571f84319d",
+      "caption": "Saved successful fixed-charge continuations. Endpoints are limited by either memory or nonlinear solver behavior and do not prove a physical turning point.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/self_binding"
+        }
+      ]
+    },
+    {
+      "name": "08_optics_orbits",
+      "sha256": "c380b11b135cff13d2e34618b61496d97d38538b7dde9d67d5661de8083ddf12",
+      "caption": "Free fits from saved trajectories. Only the leading fixed-endpoint delay coefficient is treated as a resolved measurement; higher coefficients are excluded.",
+      "sources": [
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/deflection_fits"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/orbital_precession_fits"
+        },
+        {
+          "path": "evidence/research/pde_ledger_v3/_measurements/path_b_stage3_b3_data/raw/analysis_completion.json.gz",
+          "sha256": "b3d27e3499bf3b9a0b2393daec4dcd2a04e67402835e1a8b126d81d6761a870e",
+          "pointer": "/Shapiro_fits"
+        }
+      ],
+      "analytic_overlay": {
+        "formula": "4 asinh(sqrt(S^2-1))-2 sqrt(S^2-1)/S",
+        "equation": "eq:Shapiro",
+        "domain": [
+          16,
+          64
+        ],
+        "role": "Analytic comparison; not an added numerical trajectory."
+      }
+    }
+  ],
+  "data_policy": "Saved JSON measurements plus the explicitly labeled exact Eq. (16) overlay; no B1/B2/B3 producer imports."
+}

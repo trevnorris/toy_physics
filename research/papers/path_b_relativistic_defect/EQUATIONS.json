@@ -1,0 +1,610 @@
+{
+  "baseline": "bd6919ee92966206599d221072aef507c47db816",
+  "verification_counts": {
+    "total": 157,
+    "positive": 137,
+    "structural": 10,
+    "negative": 10
+  },
+  "closed_form_comparison_count": 6,
+  "equations": [
+    {
+      "id": "eq:parent",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n \\mathcal L={}&\\frac12 d_\\mu\\chi d^\\mu\\chi\n -\\frac{\\mu_\\chi^2}{8\\chi_0^2}(\\chi^2-\\chi_0^2)^2\n +\\sum_{s=\\pm1}(D_\\mu^s\\Phi_s)^*D^{s\\mu}\\Phi_s\\nonumber\\\\\n &-m_\\Phi^2\\frac{\\chi^2}{\\chi_0^2}\\sum_s|\\Phi_s|^2\n -\\frac{F_{\\mu\\nu}F^{\\mu\\nu}}{4\\mu_0},\\qquad\n D_\\mu^s=d_\\mu+i s\\frac{q_e}{\\hbar}\\bar A_\\mu .\\label{eq:parent}\n\\end{align}",
+      "paired_check_ids": [
+        "EL-u",
+        "EL-f",
+        "EL-a"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "stipulated parent/conventions"
+    },
+    {
+      "id": "eq:units",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n \\eta_w=\\frac{m_\\Phi}{\\mu_\\chi},\\quad\n \\alpha=\\frac{\\mu_0q_e^2\\chi_0^2}{\\hbar^2m_\\Phi^2},\\quad\n \\kappa=\\frac{8\\pi G_{\\rm ind}\\chi_0^2}{c^4},\\quad\n \\beta=\\frac{\\chi_0^2}{\\hbar c m_\\Phi^2} .\\label{eq:units}\n\\end{equation}",
+      "paired_check_ids": [],
+      "dimensional_check_ids": [
+        "dim-chi-kinetic",
+        "dim-chi-potential",
+        "dim-Phi-kinetic",
+        "dim-trapping",
+        "dim-Maxwell",
+        "dim-energy",
+        "dim-Noether-number",
+        "dim-alpha",
+        "dim-kappa",
+        "dim-action"
+      ],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "stipulated parent/conventions"
+    },
+    {
+      "id": "eq:eom",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n \\Box u+\\frac{u(u^2-1)}{2\\eta_w^2}+2u\\sum_s|\\psi_s|^2&=0,&\n \\D_\\mu^s\\D^{s\\mu}\\psi_s+u^2\\psi_s&=0,\\nonumber\\\\\n \\partial_\\mu f^{\\mu\\nu}&=\\alpha\\sum_s s j_s^\\nu,&\n j_s^\\mu&=i\\left[\\psi_s^*\\D^{s\\mu}\\psi_s-(\\D^{s\\mu}\\psi_s)^*\\psi_s\\right].\\label{eq:eom}\n\\end{align}",
+      "paired_check_ids": [
+        "EL-u",
+        "EL-f",
+        "EL-a"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [
+        "Noether-off-shell"
+      ],
+      "evidence_only_parts": [
+        "The full spacetime PDE and on-shell Noether proof remain B1 evidence; the new EL checks are radial reductions and Noether-off-shell is structural."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:radial",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n u''+\\frac2r u'&=\\frac{u(u^2-1)}{2\\eta_w^2}+2u\\sum_s f_s^2,\\nonumber\\\\\n f_s''+\\frac2r f_s'&=(u^2-W_s^2)f_s,\\qquad\n a''+\\frac2r a'=-2\\alpha\\sum_s sW_sf_s^2.\\label{eq:radial}\n\\end{align}",
+      "paired_check_ids": [
+        "EL-u",
+        "EL-f",
+        "EL-a"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:virial",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n \\widehat E&=I_{\\rm grad}+I_{\\rm pot}+I_{\\rm kin}+I_E,\\nonumber\\\\\n I_{\\rm grad}-I_E+3I_{\\rm pot}-3I_{\\rm kin}&=0,\n \\qquad I_{E,\\rm tail}=\\frac{\\alpha\\widehat Q_{\\rm net}^2}{8\\pi R},\\label{eq:virial}\n\\end{align}",
+      "paired_check_ids": [
+        "Derrick-stress"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:firstlaw",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n \\widehat E+L_{\\rm tot}&=\\sum_s w_s\\widehat Q_s,\n \\qquad \\dd\\widehat E=\\sum_s w_s\\dd\\widehat Q_s .\\label{eq:firstlaw}\n\\end{align}",
+      "paired_check_ids": [
+        "first-law"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [
+        "Legendre-Gauss"
+      ],
+      "evidence_only_parts": [
+        "The general Legendre derivative is checked; the integrated Gauss substitution remains B1 evidence, with Legendre-Gauss only structural."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:boost",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n E_a(v)=\\gamma(E_a+v^2S_a),\\qquad\n P_{x,a}(v)=\\gamma v(E_a+S_a) .\\label{eq:boost}\n\\end{equation}",
+      "paired_check_ids": [
+        "boost-energy",
+        "boost-momentum",
+        "EM-four-thirds"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [
+        "Poincare-cancellation"
+      ],
+      "evidence_only_parts": [
+        "Tensor transformation is checked; integrated material stress cancellation is supplied to the structural Poincare row and supported by B1/B2 data."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:uniform",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n E_{\\rm coord}=AE_{\\rm flat},\\quad w_s=Aw_{s,\\rm flat},\\quad\n R_{\\rm coord}=R_{\\rm flat}/B,\\quad f_{\\EM}=f_{\\EM,\\rm flat} .\\label{eq:uniform}\n\\end{equation}",
+      "paired_check_ids": [
+        "surface-exponent"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [
+        "uniform-gradient",
+        "uniform-kinetic",
+        "uniform-potential",
+        "uniform-electric",
+        "uniform-charge",
+        "uniform-radius"
+      ],
+      "evidence_only_parts": [
+        "Coordinate rescalings are supplied in the structural rows; only the logarithmic surface exponent is a new derivative check. Full fixed-charge scaling derivations and probes remain B2 evidence."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:gaussbc",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n \\phi_{\\rm ext}&=\\frac{C}{r}\\exp\\!\\left[\\frac{kg}{2}(z-r)\\right],\n \\qquad C=\\frac{\\alpha\\widehat Q_{\\rm net}}{4\\pi},\\nonumber\\\\\n \\phi_{\\rm ext}&=\\frac Cr+\\frac{kgC}{2}\\left(\\frac zr-1\\right)\n +\\frac{k^2g^2C}{8}\\frac{(z-r)^2}{r}+O(g^3).\\label{eq:gaussbc}\n\\end{align}",
+      "paired_check_ids": [
+        "curved-Gauss",
+        "Gauss-uniform-field",
+        "Gauss-second-order"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:boundaryforce",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n \\delta\\!\\left[\\frac{a}{-g}\\right]\n =-\\left(\\frac{k}{2}\\right)^2\n \\frac{g\\alpha\\widehat Q_{\\rm net}^2}{4\\pi E_{\\rm rest}} .\\label{eq:boundaryforce}\n\\end{equation}",
+      "paired_check_ids": [
+        "Gauss-uniform-field",
+        "boundary-force"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:shiftmetric",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n \\dd s^2=\\dd\\tau^2+2\\mathbf h_0\\cdot\\dd\\mathbf x\\,\\dd\\tau-\\dd\\mathbf x^2,\n \\qquad \\mathbf h_0=(-B_gy/2,B_gx/2,0),\\label{eq:shiftmetric}\n\\end{equation}",
+      "paired_check_ids": [
+        "shift-geodesic-1",
+        "shift-geodesic-2",
+        "shift-geodesic-3",
+        "metric-determinant"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "stipulated parent/conventions"
+    },
+    {
+      "id": "eq:TTwork",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n \\frac{\\dd H}{\\dd\\tau}=-\\frac12\\dot h_+\n \\int\\sqrt\\gamma\\left(T^{xx}-T^{yy}\\right)\\dd^3x .\\label{eq:TTwork}\n\\end{equation}",
+      "paired_check_ids": [
+        "TT-scalar-densitized-work",
+        "TT-Maxwell-densitized-work"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:gravity",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n \\dd s^2=e^{2\\nu}\\dd\\tau^2-F^{-1}\\dd r^2-r^2\\dd\\Omega^2,\n \\quad F=1-\\frac{\\kappa\\widehat m(r)}{4\\pi r},\n \\quad \\widehat m'=4\\pi r^2\\epsilon .\\label{eq:gravity}\n\\end{equation}",
+      "paired_check_ids": [
+        "Einstein-mass"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:isotropic",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n r&=\\rho+m+\\frac{m^2-q^2}{4\\rho},\\nonumber\\\\\n g_{00}&=1-\\frac{2m}{\\rho}+\\frac{2m^2+q^2}{\\rho^2}\n -\\frac{3m^3+5mq^2}{2\\rho^3}+O(\\rho^{-4}),\\nonumber\\\\\n -g_{ij}&=\\left[1+\\frac{2m}{\\rho}+\\frac{3m^2-q^2}{2\\rho^2}+O(\\rho^{-3})\\right]\\delta_{ij}.\\label{eq:isotropic}\n\\end{align}",
+      "paired_check_ids": [
+        "isotropic-map",
+        "isotropic-g00-1",
+        "isotropic-g00-2",
+        "isotropic-g00-3",
+        "isotropic-spatial-1",
+        "isotropic-spatial-2"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:deflection",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{equation}\n \\Delta\\theta=\\frac{4m}{b}+\\frac{15\\pi m^2-3\\pi q^2}{4b^2}+O(b^{-3}).\\label{eq:deflection}\n\\end{equation}",
+      "paired_check_ids": [
+        "null-Binet-first",
+        "null-m",
+        "null-m2",
+        "null-q2"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:Shapiro",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n \\Delta\\tau_{\\rm end}&=m\\left[4\\operatorname{asinh}\\sqrt{S^2-1}\n -\\frac{2\\sqrt{S^2-1}}{S}\\right]+O(m^2/b_0,q^2/b_0),\\nonumber\\\\\n b-b_0&=m\\left(2S-\\frac1S\\right)+O(m^2/b_0,q^2/b_0),\\label{eq:Shapiro}\n\\end{align}",
+      "paired_check_ids": [
+        "endpoint-impact-exact",
+        "Shapiro-first-integrand",
+        "endpoint-c1-16",
+        "fixedb-c1-16",
+        "endpoint-c1-32",
+        "fixedb-c1-32",
+        "endpoint-c1-64",
+        "fixedb-c1-64",
+        "quadrature-endpoint-16-c1",
+        "quadrature-endpoint-16-c2_mass",
+        "quadrature-endpoint-16-c2_charge",
+        "quadrature-endpoint-16-db_dm",
+        "quadrature-fixedb-16-c1",
+        "quadrature-fixedb-16-c2_mass",
+        "quadrature-fixedb-16-c2_charge",
+        "quadrature-fixedb-16-db_dm",
+        "quadrature-endpoint-32-c1",
+        "quadrature-endpoint-32-c2_mass",
+        "quadrature-endpoint-32-c2_charge",
+        "quadrature-endpoint-32-db_dm",
+        "quadrature-fixedb-32-c1",
+        "quadrature-fixedb-32-c2_mass",
+        "quadrature-fixedb-32-c2_charge",
+        "quadrature-fixedb-32-db_dm",
+        "quadrature-endpoint-64-c1",
+        "quadrature-endpoint-64-c2_mass",
+        "quadrature-endpoint-64-c2_charge",
+        "quadrature-endpoint-64-db_dm",
+        "quadrature-fixedb-64-c1",
+        "quadrature-fixedb-64-c2_mass",
+        "quadrature-fixedb-64-c2_charge",
+        "quadrature-fixedb-64-db_dm"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [
+        "Shapiro-endpoint-chain"
+      ],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:orbit",
+      "source": "manuscript.tex",
+      "source_sha256": "c6e87e22983bb812f7017a83bbf667270ca48d4042ec085fb1ff617c42828817",
+      "latex": "\\begin{align}\n \\Delta\\varpi={}&\\frac{6\\pi m}{p_{\\rm orb}}-\\frac{\\pi q^2}{mp_{\\rm orb}}\n +\\frac{3\\pi(18+e^2)m^2}{2p_{\\rm orb}^2}\\nonumber\\\\\n &-\\frac{\\pi(24+e^2)q^2}{2p_{\\rm orb}^2}\n -\\frac{\\pi q^4}{4m^2p_{\\rm orb}^2}+O(p_{\\rm orb}^{-3}).\\label{eq:orbit}\n\\end{align}",
+      "paired_check_ids": [
+        "orbit-factorization",
+        "orbit-1/10-0",
+        "orbit-1/10-1",
+        "orbit-1/10-2",
+        "orbit-1/10-3",
+        "orbit-1/10-4",
+        "orbit-3/10-0",
+        "orbit-3/10-1",
+        "orbit-3/10-2",
+        "orbit-3/10-3",
+        "orbit-3/10-4",
+        "orbit-1/2-0",
+        "orbit-1/2-1",
+        "orbit-1/2-2",
+        "orbit-1/2-3",
+        "orbit-1/2-4"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:stress",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{align}\n T_{\\mu\\nu}={}&\\partial_\\mu u\\partial_\\nu u\n +2\\operatorname{Re}\\sum_s(\\D_\\mu\\psi_s)^*\\D_\\nu\\psi_s-g_{\\mu\\nu}\\mathcal L_s\\nonumber\\\\\n &-\\alpha^{-1}f_{\\mu\\lambda}f_\\nu{}^\\lambda\n +\\frac{g_{\\mu\\nu}}{4\\alpha}f_{\\rho\\sigma}f^{\\rho\\sigma}.\\label{eq:stress}\n\\end{align}",
+      "paired_check_ids": [
+        "Derrick-stress"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [
+        "Poincare-cancellation"
+      ],
+      "evidence_only_parts": [
+        "The full covariant stress tensor and its on-shell divergence are B1 evidence; the mapped Derrick row checks only its integrated spatial trace."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:integrals",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{align}\n I_{\\rm grad}&=4\\pi\\int_0^\\infty r^2\\left[\\frac{u'^2}{2}+\\sum_s f_s'^2\\right]\\dd r,\n &I_{\\rm pot}&=4\\pi\\int_0^\\infty r^2\\left[V+u^2\\sum_s f_s^2\\right]\\dd r,\\nonumber\\\\\n I_{\\rm kin}&=4\\pi\\int_0^\\infty r^2\\sum_s W_s^2f_s^2\\dd r,\n &I_E&=\\frac{4\\pi}{2\\alpha}\\int_0^\\infty r^2a'^2\\dd r,\\nonumber\\\\\n \\widehat Q_s&=8\\pi\\int_0^\\infty r^2W_sf_s^2\\dd r .&&\\label{eq:integrals}\n\\end{align}",
+      "paired_check_ids": [
+        "saved-neutral-energy_sum",
+        "saved-neutral-virial",
+        "saved-neutral-charge_sum",
+        "saved-neutral-Coulomb_tail",
+        "saved-neutral-Legendre_Gauss",
+        "saved-charged-energy_sum",
+        "saved-charged-virial",
+        "saved-charged-charge_sum",
+        "saved-charged-Coulomb_tail",
+        "saved-charged-Legendre_Gauss",
+        "saved-high_em-energy_sum",
+        "saved-high_em-virial",
+        "saved-high_em-charge_sum",
+        "saved-high_em-Coulomb_tail",
+        "saved-high_em-Legendre_Gauss",
+        "saved-partial-energy_sum",
+        "saved-partial-virial",
+        "saved-partial-charge_sum",
+        "saved-partial-Coulomb_tail",
+        "saved-partial-Legendre_Gauss",
+        "saved-secondary_neutral-energy_sum",
+        "saved-secondary_neutral-virial",
+        "saved-secondary_neutral-charge_sum",
+        "saved-secondary_neutral-Coulomb_tail",
+        "saved-secondary_neutral-Legendre_Gauss",
+        "saved-secondary_charged-energy_sum",
+        "saved-secondary_charged-virial",
+        "saved-secondary_charged-charge_sum",
+        "saved-secondary_charged-Coulomb_tail",
+        "saved-secondary_charged-Legendre_Gauss"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:ADM",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{align}\n H={}&\\int\\dd^3x\\,\\bigg\\{\n \\frac{N}{\\sqrt\\gamma}\\left[\\frac{\\pi_u^2}{2}+\\sum_s|p_s|^2+\n \\frac{\\alpha}{2}\\gamma_{ij}\\Pi^i\\Pi^j\\right]\\nonumber\\\\\n &+N\\sqrt\\gamma\\left[\\frac12\\gamma^{ij}\\partial_i u\\partial_j u\n +\\sum_s\\gamma^{ij}(\\D_i\\psi_s)^*\\D_j\\psi_s+V+u^2\\sum_s|\\psi_s|^2\n +\\frac{f_{ij}f^{ij}_{(3)}}{4\\alpha}\\right]\\nonumber\\\\\n &+\\beta^i\\left[\\pi_u\\partial_i u+2\\operatorname{Re}\\sum_s p_s^*\\D_i\\psi_s\n +\\Pi^j f_{ij}\\right]\\bigg\\},\\label{eq:ADM}\n\\end{align}",
+      "paired_check_ids": [
+        "ADM-real-scalar",
+        "ADM-Maxwell"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [
+        "New Legendre transforms check real-scalar and diagonal-spatial-metric Maxwell sectors; full complex/off-diagonal ADM expression remains B3 evidence."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:Gauss",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{equation}\n \\partial_i\\Pi^i=\\sum_s s\\rho_s,\\qquad\n \\rho_s=-2\\operatorname{Im}(\\psi_s^*p_s).\\label{eq:Gauss}\n\\end{equation}",
+      "paired_check_ids": [
+        "shift-local-Gauss-left",
+        "shift-local-Gauss-right",
+        "cubic-div-curl"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [
+        "Finite local shift-link Ward fixtures and cubic div-curl are checked; general nonlinear lattice conservation is B3 evidence."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:retarded",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{align}\n G_{0i}^{(1)}&=\\frac12\\left(\\nabla^2h_{0i}-\\partial_i\\partial_jh_{0j}\\right),\\nonumber\\\\\n \\Box h_{0i}&=2\\kappa T^{0i},\\qquad\n h_{0i}(\\tau,\\mathbf x)=\\frac{\\kappa}{2\\pi}\\int\n \\frac{T^{0i}(\\tau-|\\mathbf x-\\mathbf y|,\\mathbf y)}{|\\mathbf x-\\mathbf y|}\\dd^3y .\\label{eq:retarded}\n\\end{align}",
+      "paired_check_ids": [
+        "Einstein-shift-1",
+        "Einstein-shift-2",
+        "Einstein-shift-3",
+        "retarded-wave-away-source",
+        "Green-flux",
+        "Einstein-mass",
+        "Einstein-lapse"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:gravitysources",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{align}\n \\epsilon&=F\\left(\\frac{u'^2}{2}+\\sum_s f_s'^2\\right)+V+u^2\\sum_s f_s^2+\n \\mathcal K+\\frac{Fe^{-2\\nu}a'^2}{2\\alpha},\\nonumber\\\\\n p_r&=F\\left(\\frac{u'^2}{2}+\\sum_s f_s'^2\\right)-V-u^2\\sum_s f_s^2+\n \\mathcal K-\\frac{Fe^{-2\\nu}a'^2}{2\\alpha}.\\label{eq:gravitysources}\n\\end{align}",
+      "paired_check_ids": [
+        "gravity-epsilon",
+        "gravity-pressure"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:curvedradial",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{align}\n \\nu'&=\\frac{\\kappa\\,[\\widehat m+4\\pi r^3p_r]}{8\\pi r^2F},\\nonumber\\\\\n u''+(2/r+\\nu'-\\lambda')u'&=e^{2\\lambda}\\left[\\frac{u(u^2-1)}{2\\eta_w^2}+2u\\sum_s f_s^2\\right],\\nonumber\\\\\n f_s''+(2/r+\\nu'-\\lambda')f_s'&=e^{2\\lambda}(u^2-e^{-2\\nu}W_s^2)f_s,\\nonumber\\\\\n a''+(2/r-\\nu'-\\lambda')a'&=-2\\alpha e^{2\\lambda}\\sum_s sW_sf_s^2 .\\label{eq:curvedradial}\n\\end{align}",
+      "paired_check_ids": [
+        "Einstein-lapse",
+        "curved-EL-u",
+        "curved-EL-plus",
+        "curved-EL-minus",
+        "curved-EL-a"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:tails",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{equation}\n M_{\\ADM}-\\widehat m(R)=\\frac{\\alpha\\widehat Q_{\\rm net}^2}{8\\pi R},\\quad\n M_{\\ADM}-M_K(R)=\\frac{\\alpha\\widehat Q_{\\rm net}^2}{4\\pi R},\\quad\n \\dd M_{\\ADM}=\\sum_s w_s^\\infty\\dd\\widehat Q_s .\\label{eq:tails}\n\\end{equation}",
+      "paired_check_ids": [
+        "RN-Komar-tail",
+        "RN-ADM-tail"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [
+        "The two exterior RN tails are checked. The curved ADM first law requires equilibrium boundary variations and remains B2/B3 evidence-only; it is not verified by the exterior tail checks."
+      ],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:nullBinet",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{equation}\n U''+U=3xU^2-2yU^3,\\quad U(0)=0,\\quad U'(0)=1 .\\label{eq:nullBinet}\n\\end{equation}",
+      "paired_check_ids": [
+        "null-Binet-first"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:nullquad",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{align}\n \\Delta\\varphi_R&=2\\int_0^{\\arccos(r_0/R)}\\frac{\\dd\\theta}{\\sqrt{1-2aU_\\theta+dV_\\theta}},\\nonumber\\\\\n \\tau_R&=2\\int_0^{\\arccos(r_0/R)}\n \\frac{r_0\\sqrt{1-2a+d}\\,\\dd\\theta}\n {\\cos^2\\theta(1-2a\\cos\\theta+d\\cos^2\\theta)\\sqrt{1-2aU_\\theta+dV_\\theta}} .\\label{eq:nullquad}\n\\end{align}",
+      "paired_check_ids": [
+        "quadrature-endpoint-16-c1",
+        "quadrature-endpoint-16-c2_mass",
+        "quadrature-endpoint-16-c2_charge",
+        "quadrature-endpoint-16-db_dm",
+        "quadrature-fixedb-16-c1",
+        "quadrature-fixedb-16-c2_mass",
+        "quadrature-fixedb-16-c2_charge",
+        "quadrature-fixedb-16-db_dm",
+        "quadrature-endpoint-32-c1",
+        "quadrature-endpoint-32-c2_mass",
+        "quadrature-endpoint-32-c2_charge",
+        "quadrature-endpoint-32-db_dm",
+        "quadrature-fixedb-32-c1",
+        "quadrature-fixedb-32-c2_mass",
+        "quadrature-fixedb-32-c2_charge",
+        "quadrature-fixedb-32-db_dm",
+        "quadrature-endpoint-64-c1",
+        "quadrature-endpoint-64-c2_mass",
+        "quadrature-endpoint-64-c2_charge",
+        "quadrature-endpoint-64-db_dm",
+        "quadrature-fixedb-64-c1",
+        "quadrature-fixedb-64-c2_mass",
+        "quadrature-fixedb-64-c2_charge",
+        "quadrature-fixedb-64-db_dm"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    },
+    {
+      "id": "eq:turning",
+      "source": "appendices.tex",
+      "source_sha256": "a8da1b37ccffbd9c97bd26a6cf10daa55dd075196644e37970fc7d5858a0995b",
+      "latex": "\\begin{equation}\n L^2=\\frac{F(r_a)-F(r_p)}{F(r_p)/r_p^2-F(r_a)/r_a^2},\\qquad\n E^2=F(r_p)\\left(1+\\frac{L^2}{r_p^2}\\right),\\qquad\n r_{p,a}=\\frac{p_{\\rm orb}}{1\\pm e}.\\label{eq:turning}\n\\end{equation}",
+      "paired_check_ids": [
+        "orbit-factorization"
+      ],
+      "dimensional_check_ids": [],
+      "structural_check_ids": [],
+      "evidence_only_parts": [],
+      "dimensions": "Dimensionless unless explicitly physical in parent/units; energy unit chi0^2/mPhi, Noether number factor beta.",
+      "check_scope": "Positive checks cover only their named derived identities. Structural rows are supplied-form consistency diagnostics, not first-principles derivations; evidence-only portions are explicitly listed. No new field evolution or BVP stability proof.",
+      "kind": "conditional deduction or saved diagnostic identity"
+    }
+  ]
+}

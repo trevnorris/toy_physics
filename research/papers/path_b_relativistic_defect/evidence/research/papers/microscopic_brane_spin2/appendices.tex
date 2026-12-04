@@ -1,0 +1,157 @@
+\section{Parent definitions and retained approximations}\label{sec:parents}
+The comparison holds each parent fixed across its preparations. The following definitions specify the interactions used in the main text. They do not add a term to repair a failed gate. Positive kinetic normalizations, nondegenerate metrics and the stated branch conditions are assumed. Source packets and externally maintained drains are distinguished from autonomous particles.
+
+\subsection{Embedding and elastic parents}
+The embedding parent is
+\begin{equation}\label{eq:parenta1}
+ S_{A1}=\int\dd t\,\dd^3x\sqrt{-\det g/c_b^2}
+ \left[-\sigma_b+\frac{\kappa_K}{2}K^{\mu\nu}K_{\mu\nu}
+ +\frac12g^{\mu\nu}\partial_\mu\psi\partial_\nu\psi-\frac12\mu_\psi^2\psi^2
+ -\frac1{4\mu_0}g^{\mu\alpha}g^{\nu\beta}F_{\mu\nu}F_{\alpha\beta}\right],
+\end{equation}
+where $g=\eta-\dd w\otimes\dd w$, $\eta=\operatorname{diag}(c_b^2,-1,-1,-1)$ and $K_{\mu\nu}=\partial_\mu\partial_\nu w/\sqrt{1-\dot w^2/c_b^2+|\nabla w|^2}$. The Maxwell potential in this equation is distinct from the embedding field.
+
+For A2 define $X_i=x_i-u_i$, $F_{ij}=\delta_{ij}-\partial_ju_i$, $J=\det F$, $\mathbf v_{\rm el}=F^{-1}\dot{\mathbf u}$, $e=(I-F^TF)/2$, $C_F=F^{-1}F^{-T}$, and $D_t^{\rm Lie}W_i=\dot W_i+v_j\partial_jW_i+W_j\partial_iv_j$. The mechanical, matter and optical pieces are
+\begin{equation}\label{eq:parenta2}
+\begin{aligned}
+ \Lag_{\rm mech}={}&\frac{\rho_{\rm el}J}{2}|\mathbf v_{\rm el}|^2
+ -\frac{\lambda_{\rm el}}2(\tr e)^2-\mu_{\rm el}\tr(e^2)
+ -\frac{\mu_{\rm el}\ell_{\rm lat}^2}2|\nabla^2\mathbf u|^2\\
+ &+\frac{I_{\rm rot}}2|\dot{\boldsymbol\theta}|^2
+ -\frac{K_{\rm rot}}2|\nabla\times\boldsymbol\theta|^2
+ -\frac{K_{\rm div,\theta}}2(\nabla\cdot\boldsymbol\theta)^2
+ -\frac{\kappa_c}2\left|\boldsymbol\theta-\frac12\nabla\times\mathbf u\right|^2,\\
+ \Lag_\psi={}&\frac{\rho_\psi J}{2}
+ [(\dot\psi+\mathbf v_{\rm el}\cdot\nabla\psi)^2
+ -c_{\psi,0}^2C_F^{ij}\partial_i\psi\partial_j\psi-\omega_\psi^2\psi^2],\\
+ \Lag_W={}&\frac{\mu_{{\rm EM},0}J}{2}C_F^{ij}(D_t^{\rm Lie}W)_i(D_t^{\rm Lie}W)_j\\
+ &-\frac1{2\varepsilon_{{\rm EM},0}}
+ [J^{-1}(F^TF)_{ij}+p_1\tr(e)\delta_{ij}+p_2e_{ij}]
+ (\nabla\times\mathbf W)^i(\nabla\times\mathbf W)^j.
+\end{aligned}
+\end{equation}
+Angles are dimensionless radians. A scalar normalization in one parent need not equal that of a scalar bearing the same symbol in another parent.
+
+\subsection{Induced metric and charged dispersion}
+Class B uses an auxiliary tetrad metric, a normalized preferred vector and $\gamma^{\mu\nu}=-g^{\mu\nu}+u^\mu u^\nu$. Its spatial operator is $\Delta_\perp=-(-g)^{-1/2}\partial_\mu[\sqrt{-g}\gamma^{\mu\nu}\partial_\nu]$. With $\partial_0=c^{-1}\partial_t$,
+\begin{equation}\label{eq:parentb}
+\begin{aligned}
+ S_{\rm ind}&=\frac12\int\dd t\dd^3x\sqrt{-g}\sum_s
+ [g^{\mu\nu}\partial_\mu\phi_s\partial_\nu\phi_s-\mu_s^2\phi_s^2
+ -\alpha_s(\Delta_\perp\phi_s)^2/\Lambda^2],\\
+ \Lag_{\rm SQED}&=|D_0\Phi|^2-|\mathbf D\Phi|^2-\mu_\Phi^2|\Phi|^2
+ -\frac{\alpha_\Phi}{\Lambda^2}|\mathbf D^2\Phi|^2\\
+ &\quad+\frac1{2\mu_0}\left[|\partial_0\mathbf A-\nabla A_{\bar0}|^2
+ -|\nabla\times\mathbf A|^2
+ -\frac{\alpha_A}{\Lambda^2}|\nabla\times(\nabla\times\mathbf A)|^2\right],\\
+ D_{\bar\mu}&=\partial_{\bar\mu}+i e_{\rm ch}A_{\bar\mu}/\hbar,
+ \qquad A_{\bar\mu}=(A_0/c,\mathbf A).
+\end{aligned}
+\end{equation}
+The four-form sector is $S_q=-\int\sqrt{-g}\varepsilon(q)\dd t\dd^3x$, with $q=-\tilde\epsilon^{\mu\nu\rho\sigma}F_{\mu\nu\rho\sigma}/(24\sqrt{-g})$ and $F=\dd C_3$. The susceptibility benchmark is $\varepsilon=\varepsilon_0+\chi_q^{-1}(q-q_{\min})^2/2$. No bare Einstein term, curvature counterterm or dynamical preferred-vector sector is added.
+
+\subsection{Tensor and ADM parents}
+For C1 let $B_{ij}=\epsilon_{ikl}\partial_kA_{lj}$ and let $R^{(3)}_{ij}[A]$ be the linearized spatial Ricci tensor of the symmetric field. Then
+\begin{equation}\label{eq:parentc1}\begin{aligned}
+ \Lag_{C1}={}&\frac{\rho_E}{2}[E_{ij}E_{ij}-\lambda_E(\tr E)^2]
+ -\frac{K_B}{2}(B_{ij}B_{ij}+\gamma_BB_{ij}B_{ji})
+ \\ &-\frac{K_R}{2}(R^{(3)})^2-\frac{K_{\rm Ric}}2R^{(3)}_{ij}R^{(3)}_{ij}
+ -\kappa_g\rho_{\rm src}\phi_g+\kappa_gJ_{ij}A_{ij}.
+\end{aligned}
+\end{equation}
+For C2 define $K_{ij}=(\dot h_{ij}-\partial_iN_j-\partial_jN_i)/2$ and
+\begin{equation}\label{eq:parentc2}
+\begin{aligned}
+ V_{\rm EH}^{(2)}&=\tfrac14[\partial_kh_{ij}\partial_kh_{ij}
+ -2\partial_jh_{ij}\partial_kh_{ik}+2\partial_ih_{kk}\partial_jh_{ij}
+ -\partial_kh_{kk}\partial_kh_{ll}],\\
+ \Lag_{C2}^{\rm grav}&=M_{\rm eff}^2\Big[K_{ij}K_{ij}-\lambda_{\rm HL}K^2
+ -c_2^2V_{\rm EH}^{(2)}+c_2^2(\varphi_NR^{(3)}+\alpha_{\rm HL}|\nabla\varphi_N|^2)
+ \\ &\qquad-\frac{c_2^2}{\Lambda_{\rm HL}^2}\{\beta_1(R^{(3)})^2+\beta_2R^{(3)}_{ij}R^{(3)}_{ij}\}\Big],\\
+ \Lag_{\rm ext}&=-\mathcal E\varphi_N+j_iN_i+\tfrac12T_{ij}h_{ij},\qquad
+ L_{\rm pp}=-mc_m^2\sqrt{N^2-\gamma_{ij}(w^i+N^i)(w^j+N^j)/c_m^2}.
+\end{aligned}
+\end{equation}
+Here $N=1+\varphi_N$, $\gamma_{ij}=\delta_{ij}+h_{ij}$. Scalar and Maxwell probes use the corresponding minimal ADM action but retain their own input limiting speeds. In the electromagnetic action the electric combination is $\mathbf E-\mathbf N\times\mathbf B$. Its sign agrees with the scalar shift in Eq.~\eqref{eq:probecone}. The vacuum probe is $-\Lambda_{\rm vac}N\sqrt\gamma$. The gravitational parent is quadratic, so the source calculations do not amount to a nonlinear Einstein--Infeld--Hoffmann derivation.
+
+\subsection{Fluid parent and density laws}
+The fixed D1 action is
+\begin{equation}\label{eq:parentd}
+\begin{aligned}
+ \Lag_{D1}={}&-\rho\left(\dot\phi_{\rm flow}+\tfrac12|\nabla\phi_{\rm flow}|^2\right)
+ -u(\rho)+\mu_{\rm chem}\rho-\frac{\kappa_Q}{2\rho}|\nabla\rho|^2
+ +\sigma_{\rm sink}\phi_{\rm flow}\\
+ &+\frac{\mu_{\rm EM}(\rho)}2|D_t^{\rm Lie}\mathbf W|^2
+ -\frac{|\nabla\times\mathbf W|^2}{2\varepsilon_{\rm EM}(\rho)}\\
+ &+\frac{\rho_\psi(\rho)}2[(\dot\psi+\mathbf v\cdot\nabla\psi)^2
+ -c_\psi^2(\rho)|\nabla\psi|^2-\omega_\psi^2(\rho)\psi^2].
+\end{aligned}
+\end{equation}
+The power-law constitutive coefficients are defined relative to $\rho_0$ with exponents $n_\mu,n_\varepsilon,n_{\rho_\psi},n_{c_\psi},n_\omega$. In particular $n_c=-(n_\mu+n_\varepsilon)/2$. The barotropic family has $c_s^2=\rho u''=c_{s,0}^2(\rho/\rho_0)^{\gamma_p-1}$ and arbitrary additive $u_0$. Uniform rest requires $\mu_{\rm chem}=u'(\rho_0)$. The loops use the specified $\gamma_p=2$ preparation and massless probe derivative coefficients; this does not identify all parent frequencies with a physical universal speed.
+
+\subsection{Relativistic parents}
+The braneworld action integrates $A_5(R_5-2\Lambda_5)$ over the full reflected bulk and includes brane terms $A_4R_4-\sigma_b+\Lag_{\rm brane}$. Flat DGP uses $\Lambda_5=0$ and an induced brane term. RS-II uses $\Lambda_5=-6k_w^2$ and its single positive-tension brane. The unstabilized two-face benchmark has opposite tuned tensions on the reflected compact cover. The induced-gravity parent E2 contains covariant real scalars with nonminimal couplings, Dirac fields, Maxwell fields and the four-form vacuum law, with no bare Einstein term. The metric is an auxiliary/composite variable at the specified starting point; covariance and its universal coupling are assumed, not derived from an elastic lattice.
+
+\section{Integral and algebraic details}\label{sec:integrands}
+\subsection{Photon radial density and regulator limits}
+With $\mathcal E_q^2=q^2+\mu^2+\alpha_\Phi q^4$, the full difference density is
+\begin{equation}\label{eq:pvfull}
+\begin{aligned}
+ f_s-f_t=\frac{q^4}{15\mathcal E_q^7}\big[&4\alpha_\Phi^4q^{10}
+ +36\alpha_\Phi^3\mu^2q^6+8\alpha_\Phi^3q^8
+ -48\alpha_\Phi^2\mu^4q^2+16\alpha_\Phi^2\mu^2q^4-3\alpha_\Phi^2q^6\\
+ &-20\alpha_\Phi\mu^4+13\alpha_\Phi\mu^2q^2-2\alpha_\Phi q^4+5\mu^2\big].
+\end{aligned}
+\end{equation}
+The regulated coefficient is $\sum_{j=0}^2c_j\int_0^Q(f_s-f_t)(q,M_j)\dd q$, with $M_0=\mu,c_0=1$. The physical and heavy determinants share their vertices. The sharp-cutoff photon mass surface term is $2Q^3(1+2\alpha_\Phi Q^2)/(3\mathcal E_Q)$ in the same coupling units. A speed-difference coefficient and a photon mass term are distinct observables. Finite-cutoff subtraction residuals are not silently treated as gauge-invariant photon masses.
+
+\subsection{Fluid frequency residues}
+Before frequency integration, the density and advection vertices give
+\begin{equation}\label{eq:dfrequency}
+ I_\nu=\frac{q^2(E^2+a^2e^2+2a\nu^2)}{(\nu^2+E^2)(\nu^2+e^2)},\quad
+ K_\nu=\frac{E^2e^2}{(\nu^2+E^2)(\nu^2+e^2)},\quad
+ T_\nu=\frac{a(a+1)q^2}{2(\nu^2+E^2)}.
+\end{equation}
+The upper-half-plane residues with measure $\dd\nu/(2\pi)$ give Eq.~\eqref{eq:dloops}. Angular averages are $1/3$ for the scalar spatial vertex and $2/3$ for each transverse optical contraction. The exchange cumulant is negative and the tadpole positive. At the retained derivative order the mixed momentum-coordinate self-energy has an odd angular contraction and vanishes; its next contribution lies at higher external derivative order. No frequency cutoff is imposed.
+
+\subsection{Braneworld integral representations}
+The RS-II continuum correction can also be written as a positive spectral integral,
+\begin{equation}\label{eq:rsspectral}
+ \delta_\Phi(x)=\frac8{3\pi^2}\int_0^\infty
+ \frac{\e^{-xz}}{z[J_1(z)^2+Y_1(z)^2]}\dd z,\qquad
+ x=k_wr,\qquad \delta_\Psi=\frac12\delta_\Phi.
+\end{equation}
+This is equivalent to the exact Macdonald-function brane kernel, with the zero mode already separated. Its small-$z$ density gives the asymptotic coefficients in Eq.~\eqref{eq:rspotentials}. Comparing a positive continuum integral with the sine-transform response tests the same Green function using different integral representations.
+
+\subsection{Heat-kernel inverse problem and thresholds}
+The curvature-invariant matrix and scalar coefficient vector are
+\begin{equation}\label{eq:heatinverse}
+ \begin{pmatrix}144&36&24\\4&2&4\\16&4&8\end{pmatrix}
+ \begin{pmatrix}a_{R^2}\\a_{{\rm Ric}^2}\\a_{{\rm Riem}^2}\end{pmatrix}
+ =\begin{pmatrix}29/15\\1/15\\11/45\end{pmatrix},\qquad
+ (a_{R^2},a_{{\rm Ric}^2},a_{{\rm Riem}^2})=(1/72,-1/180,1/180).
+\end{equation}
+Multiplication by $\e^{-s\xi_sR}$ supplies the scalar endomorphism dependence. The signed Dirac and Maxwell vectors are $(-11/15,1/15,1/45)$ and $(-62/15,2/15,-38/45)$, respectively. Reexpressing them in Weyl, Euler and scalar-curvature invariants produces Eq.~\eqref{eq:heatpopulation}. The connection-curvature weight follows from the expansion of $z/\sinh z$. Sphere spectra are mathematical inputs; their heat expansion and invariant conversion are consequences, not microscopic matter measurements.
+
+For $x=\mu^2/\Lambda^2$, the exact proper-time threshold functions are
+\begin{equation}\label{eq:thresholds}
+ I_0=\frac12[\Lambda^4\e^{-x}-\mu^2\Lambda^2\e^{-x}+\mu^4E_1(x)],\quad
+ I_1=\Lambda^2\e^{-x}-\mu^2E_1(x),\quad I_2=E_1(x).
+\end{equation}
+They are integrals of $s^{-3}$, $s^{-2}$ and $s^{-1}$ against $\e^{-\mu^2s}$ above $\Lambda^{-2}$. The vacuum term follows the stated proper-time subtraction convention. The logarithmic terms require matching to the nonlocal response when the local expansion ceases to be valid.
+
+\section{Notation, dimensions and equation coverage}\label{sec:notation}
+Dimensions use $(M,L,T,Q)$ with dimensionless angles. A Lagrangian density on the brane has dimension $ML^{-1}T^{-2}$; a bulk density has $ML^{-2}T^{-2}$; a point-particle Lagrangian has $ML^2T^{-2}$. The volume factor between the last two brane quantities is not a dimensional error. The notation registry distinguishes reused symbols and the inverse-length ultraviolet scale from a physical energy. Natural-unit expressions are restored with $\hbar c$ where necessary.
+\input{tables/notation.tex}
+
+The equation coverage map below identifies the kind of result and its domain. Algebraic identities, numerical quadratures, structural premise checks and dimensional checks answer different questions. Agreement between implementations of the same construction is not a second independent physical derivation. Parent definitions are inputs; a dimensional check does not validate their physical applicability. The full map includes all numbered displays and the distinctions between supplied actions, finite checks and unproved extensions.
+\input{tables/coverage.tex}
+
+\section{Literature and observational interpretation}\label{sec:literature}
+The primary literature fixes external comparison conventions and established benchmark mechanisms. Collins and collaborators establish the radiative Lorentz-violation concern; the present scalar-QED scan is a specific fixed-regulator calculation, not a quoted coefficient from that work. Lalak and Matyszkiewicz distinguish interval and orbifold variational formulations. DGP, Garriga--Tanaka and the self-accelerating-branch ghost analysis provide braneworld comparisons. Heat-kernel conventions are compared with Vassilevich, while the four-form vacuum interpretation is compared with Klinkhamer and Volovik. The present fixed-$\mu_q$ dynamical statement applies to the stated nondegenerate four-form parent, not to every later model called $q$ theory.
+
+The solar spin-alignment normalization is the Will convention, with the historical factor explained by Freire and Wex. Strong-field hatted pulsar parameters are not silently substituted for weak-field PPN parameters. GW propagation bounds retain their emission and potential assumptions. The E\"ot-Wash gravitational-strength range is not the minimum apparatus separation. MICROSCOPE is an equivalence-principle measurement; T3a is a theory-dependent missing-binding translation. The Cassini uncertainty benchmark, inherited T3b envelope and E-probe drain fraction have different definitions and remain separately identified.
+
+\section{Extended premise and prediction ledger}\label{sec:ledger}
+The following table summarizes all inherited and new rows. A stipulated action or matching condition remains an input even if its consequences are verified. The complete ledger additionally records independent tests, calibration inputs and out-of-sample obligations for every row. New rows neither reclassify the earlier papers nor assert that their separate phenomenological parameters already arise from the same medium.
+\input{tables/ledger.tex}

@@ -1,0 +1,252 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\D}{\mathcal D}
+\newcommand{\EM}{\mathrm{EM}}
+\newcommand{\ADM}{\mathrm{ADM}}
+\newcommand{\tr}{\mathrm{tr}}
+\input{numbers.tex}
+\title{Relativistic Defects from a Fixed Scalar--Maxwell Parent:\\
+\large Stress Closure, Electromagnetic Dynamics, and Conditional Gravitational Response}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study a classical covariant theory containing a real confining scalar, two oppositely charged complex scalars and a Maxwell field. At two fixed material benchmarks, localized charge-constrained solutions supply neutral, charged and intermediate defects without a rigid boundary or an added stabilizing interaction. Their total stress closes with the exterior Coulomb tail, yielding relativistic translational inertia despite the electromagnetic sector's familiar four-thirds excess. Constant-metric scaling, self-gravitating spherical equilibria and live weak-gradient free fall test different consequences of the same parent. Composition-dependent free-fall estimates approach the part-per-million scale, with substantially wider deterministic extrapolation envelopes. Three-dimensional evolutions establish finite-time nonspherical persistence, electromagnetic force trends, shift-covariant motion and a quadrupolar metric response; they do not establish asymptotic stability or equilibrium tidal Love numbers. Nonlinear self-binding and optical/orbital calculations are consistent with the Einstein--Maxwell exterior. This exterior agreement is a non-discriminating consistency check of the assumed Einstein--Hilbert completion. The gravitational coupling, the relativistic low-energy regime and the parent action are supplied: a microscopic origin, ultraviolet form factors, vacuum relaxation and attraction between draining mouths remain open.
+\end{abstract}
+
+\section{Question, model and limits of inference}
+An extended charged object must balance its internal stresses before its total momentum can transform as that of a localized relativistic body. Charge conservation can support non-topological scalar solitons despite the obstruction to static, unconstrained scalar lumps \cite{Derrick1964,FLS1976}. Gauged variants add long-range Maxwell stresses and a competing electrostatic repulsion \cite{LoikoShnir2022}. Here the question is whether a single fixed classical parent supports autonomous defects and yields compatible inertial, electromagnetic and gravitational responses across different preparations.
+
+The calculation starts inside the relativistic effective-theory sector identified in the preceding analysis \cite{Paper4}. It assumes $E/(\hbar c)\ll\Lambda$, rather than deriving Lorentz invariance or the cutoff $\Lambda$ from a material microstructure. The gravitational constant $G_{\rm ind}$ is supplied. All conclusions about gravity are conditional on that input and on minimal covariant coupling. Relative to Paper~4's Path~B framing, this paper uses ordinary Maxwell theory with two oppositely charged scalars rather than a dual-electromagnetic PDE, and does not vary throat geometry. Neither an induced value of $G_{\rm ind}$ nor a mechanism for Newtonian attraction between draining mouths (openings of a throat through which the proposed common medium flows) follows from these calculations.
+
+Three sets of saved measurements enter the synthesis: stationary and spherical dynamical defects; boosts, uniform metrics and weak-gradient free fall; and nonspherical, two-body and nonlinear-gravity probes \cite{RecordB1,RecordB2,RecordB3}. Material parameters are unchanged between them. New analytic checks below concern the same equations and elementary exterior quadratures; no numerical equilibrium or field trajectory is regenerated.
+
+\section{Parent action and conserved structure}
+We use signature $(+,-,-,-)$ and $d_0=c^{-1}\partial_t$. The real scalar has vacuum value $\chi_0>0$, while $\Phi_s$, $s=\pm1$, carries electromagnetic charge sign $s$. With $\bar A_\mu=(A_0/c,A_i)$,
+\begin{align}
+ \mathcal L={}&\frac12 d_\mu\chi d^\mu\chi
+ -\frac{\mu_\chi^2}{8\chi_0^2}(\chi^2-\chi_0^2)^2
+ +\sum_{s=\pm1}(D_\mu^s\Phi_s)^*D^{s\mu}\Phi_s\nonumber\\
+ &-m_\Phi^2\frac{\chi^2}{\chi_0^2}\sum_s|\Phi_s|^2
+ -\frac{F_{\mu\nu}F^{\mu\nu}}{4\mu_0},\qquad
+ D_\mu^s=d_\mu+i s\frac{q_e}{\hbar}\bar A_\mu .\label{eq:parent}
+\end{align}
+Here $[\chi]=[\Phi_s]=M^{1/2}L^{1/2}T^{-1}$ and $[\bar A_\mu]=MLQ^{-1}T^{-1}$. Density, total energy, action and Noether number have distinct dimensional targets. Each term in $\mathcal L$ has dimension $ML^{-1}T^{-2}$; the space integral is an energy and the space--time integral is an action. The charge-number normalization includes $\hbar c$, rather than identifying a dimensional field integral with a particle number.
+
+Define $u=\chi/\chi_0$, $\psi_s=\Phi_s/\chi_0$, $\tau=m_\Phi ct$, $x^i=m_\Phi x^i_{\rm physical}$ and $a_\mu=q_e\bar A_\mu/(\hbar m_\Phi)$. The dimensionless material and charge factors are
+\begin{equation}
+ \eta_w=\frac{m_\Phi}{\mu_\chi},\quad
+ \alpha=\frac{\mu_0q_e^2\chi_0^2}{\hbar^2m_\Phi^2},\quad
+ \kappa=\frac{8\pi G_{\rm ind}\chi_0^2}{c^4},\quad
+ \beta=\frac{\chi_0^2}{\hbar c m_\Phi^2} .\label{eq:units}
+\end{equation}
+The energy unit is $\chi_0^2/m_\Phi$. The two benchmarks are $(\eta_w,\alpha)=(1,0.010)$ and $(2,0.010)$; $\alpha$ is the dimensionless coupling of this classical field normalization. It is not a fit to the laboratory fine-structure constant.
+
+In dimensionless variables the field equations and currents are
+\begin{align}
+ \Box u+\frac{u(u^2-1)}{2\eta_w^2}+2u\sum_s|\psi_s|^2&=0,&
+ \D_\mu^s\D^{s\mu}\psi_s+u^2\psi_s&=0,\nonumber\\
+ \partial_\mu f^{\mu\nu}&=\alpha\sum_s s j_s^\nu,&
+ j_s^\mu&=i\left[\psi_s^*\D^{s\mu}\psi_s-(\D^{s\mu}\psi_s)^*\psi_s\right].\label{eq:eom}
+\end{align}
+Both $\partial_\mu j_s^\mu=0$ hold on shell. The physical dimensionless Noether numbers are $Q_s=\beta\widehat Q_s$, where $\widehat Q_s=\int j_s^0\dd^3x$, and $Q_{\EM}=q_e\beta(\widehat Q_+-\widehat Q_-)$. The symmetric stress tensor is obtained by metric variation, with the scalar and Maxwell contributions retained separately; its divergence vanishes by the field equations, including the exchange of Lorentz force between matter and field.
+
+For $\psi_s=f_s(r)e^{-iw_s\tau}$ and electrostatic $a=a_0(r)$, put $W_s=w_s-sa$. The radial equations are
+\begin{align}
+ u''+\frac2r u'&=\frac{u(u^2-1)}{2\eta_w^2}+2u\sum_s f_s^2,\nonumber\\
+ f_s''+\frac2r f_s'&=(u^2-W_s^2)f_s,\qquad
+ a''+\frac2r a'=-2\alpha\sum_s sW_sf_s^2.\label{eq:radial}
+\end{align}
+Regularity holds at the centre and $u\to1$, $f_s\to0$, $a\to0$ at infinity. The finite-box electrostatic condition $Ra'(R)+a(R)=0$ is exact for the exterior Coulomb field. The positive energy sectors obey
+\begin{align}
+ \widehat E&=I_{\rm grad}+I_{\rm pot}+I_{\rm kin}+I_E,\nonumber\\
+ I_{\rm grad}-I_E+3I_{\rm pot}-3I_{\rm kin}&=0,
+ \qquad I_{E,\rm tail}=\frac{\alpha\widehat Q_{\rm net}^2}{8\pi R},\label{eq:virial}
+\end{align}
+\begin{align}
+ \widehat E+L_{\rm tot}&=\sum_s w_s\widehat Q_s,
+ \qquad \dd\widehat E=\sum_s w_s\dd\widehat Q_s .\label{eq:firstlaw}
+\end{align}
+The second line of Eq.~\eqref{eq:virial} is minus the integrated spatial trace of the total stress. Its derivation scales the stationary action at fixed frequencies; Eq.~\eqref{eq:firstlaw} additionally uses Gauss's law. It is not permissible to omit the exterior electric energy from either identity.
+
+\section{Bound families, stress closure and spherical dynamics}
+Table~\ref{tab:states} lists representative states used in the later probes. All have $\widehat E/\widehat Q<1$ and lie on the selected primary branches with decreasing charge as frequency increases. Charge-constrained concavity disfavors fission within that family. The full continuation also contains unbound and returned solutions, which must not inherit these qualifications simply from smoothness or localization.
+\begin{table}[htbp]\centering\small
+\caption{Saved representative equilibria. The primary neutral and charged frequencies are $w_+=0.75$; the high-EM state is near the primary side of the fold. Radii are in $m_\Phi^{-1}$.}\label{tab:states}
+\begin{tabular}{lrrrr}\toprule
+State & $\widehat Q$ & $\widehat E/\widehat Q$ & $R_{\rm wall}$ & $100f_{\EM}$\\\midrule
+Neutral & $\N{neutral-Q-hat}$ & $\N{neutral-E-over-Q-hat}$ & $\N{neutral-R-wall}$ & $0$\\
+Charged & $\N{charged-Q-hat}$ & $\N{charged-E-over-Q-hat}$ & $\N{charged-R-wall}$ & $\N{charged-f-EM}$\\
+High EM & $\N{high-em-Q-hat}$ & $\N{high-em-E-over-Q-hat}$ & $\N{high-em-R-wall}$ & $\N{high-em-f-EM}$\\
+Partial & $\N{partial-Q-hat}$ & $\N{partial-E-over-Q-hat}$ & $\N{partial-R-wall}$ & $\N{partial-f-EM}$\\
+Secondary neutral & $\N{secondary-neutral-Q-hat}$ & $\N{secondary-neutral-E-over-Q-hat}$ & $\N{secondary-neutral-R-wall}$ & $0$\\
+Secondary charged & $\N{secondary-charged-Q-hat}$ & $\N{secondary-charged-E-over-Q-hat}$ & $\N{secondary-charged-R-wall}$ & $\N{secondary-charged-f-EM}$\\\bottomrule
+\end{tabular}
+\end{table}
+
+The charged primary side reaches an electromagnetic fraction of about $\N{primary-fold-fEM}\%$ at the frequency fold. The returned continuation reaches larger fractions and is shown separately from the bound primary preparations in the interpretation. Figure~\ref{fig:families} shows its frequency fold and radius variation. Independent collocation and finite-difference calculations, box sizes $R=\N{box-R-0},\N{box-R-1},\N{box-R-2}$, direct local stress differentiation and non-telescoping boundary comparisons test the equilibria. Representative tail-completed stress residuals are at the $10^{-11}$ level, up to $\N{representative-virial-max}$ for the representative states; the maximum across the wider archived continuation is $\N{b1-max-abs-relative-virial}$. Likewise, locally refined first-law checks reach a relative discrepancy of about $1.3\times10^{-8}$, while coarse whole-branch differences span $\N{b1-first-law-ratio-min}$ to $\N{b1-first-law-ratio-max}$. These are different tests, not interchangeable precision claims.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/01_bound_families.pdf}
+\caption{Binding, radius and electromagnetic fraction in the saved primary-material continuations. The plots include returned and unbound samples; later dynamical preparations use the bound primary states.}\label{fig:families}\end{figure}
+
+The spherical spectrum retains the instantaneous linearized Gauss constraint. Neutral states have symmetric breathing and antisymmetric charge-polarization channels; a purely charged state also has a decoupled opposite-species channel. Exact phase zero modes are separated from nonzero oscillatory or growing modes. A positive returned-branch charge slope alone does not demonstrate an instability: the examined returned states have rotating-frame Hessian inertia $n=0$ and no resolved growing spherical eigenvalue. A real opposite-species frequency crosses zero without becoming an imaginary growth rate. For $\eta_w=1$, returned states above approximately $w_+=0.715$ can nevertheless be fission-metastable. The energetic and dynamical statements address different questions.
+
+Live spherical symplectic evolution checks charge and energy conservation, neutral and charged oscillations, and a separately selected growing-mode control. Agreement of a finite-time oscillation with a spherical eigenfrequency supports that channel only. It does not establish stability against all nonspherical disturbances.
+
+\section{Inertia, uniform metrics and weak-gradient free fall}
+\subsection{Stress cancellation and coordinate scaling}
+For a rest-frame sector with integrated energy $E_a$ and longitudinal stress $S_a=\int T_a^{xx}\dd^3x$, an exact Lorentz boost gives
+\begin{equation}
+ E_a(v)=\gamma(E_a+v^2S_a),\qquad
+ P_{x,a}(v)=\gamma v(E_a+S_a) .\label{eq:boost}
+\end{equation}
+Here $c=1$ in the dimensionless expressions. The electrostatic spherical sector has $S_{\EM}=E_{\EM}/3$, so its momentum carries the four-thirds factor. The material stress sums to $-E_{\EM}/3$, giving $E=\gamma E_0$ and $P_x=\gamma vE_0$ for the complete object. This is the content of the Laue condition for a localized stationary stress tensor \cite{Giulini2018}, not a separate inertial mass assigned to each energy sector. Direct three-dimensional boosted quadrature, including the exterior electric and magnetic tail, gives total ratios within about $1.8\times10^{-11}$ of unity over the saved speeds. The magnetic field is independently obtained by transforming the electromagnetic tensor.
+
+In a constant isotropic metric $\dd s^2=A^2\dd\tau^2-B^2\dd\mathbf x^2$, covariance at fixed species charges gives
+\begin{equation}
+ E_{\rm coord}=AE_{\rm flat},\quad w_s=Aw_{s,\rm flat},\quad
+ R_{\rm coord}=R_{\rm flat}/B,\quad f_{\EM}=f_{\EM,\rm flat} .\label{eq:uniform}
+\end{equation}
+Each coordinate Hamiltonian sector scales by $A$, including the Maxwell sector. \N{uniform-probe-count} metric probes test these relations. Holding coordinate frequency fixed instead of charge changes the state and violates the fixed-charge comparison. With $c_{\rm local}=A/B$, the exponents along $A=e^{-U}$, $B=e^U$ are $a_E=p_R=1/2$. A coordinate surface tension scales as $AB^2$, hence $s_{\rm cov}=-1/2=(1-p)/2$ for wall dimension $p=2$. The symbols $p_R$ and $p$ denote different objects. Lapse-only and space-only paths have different $s_\sigma$ and do not define that isotropic exponent.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/02_stress_inertia.pdf}
+\caption{Stress, inertia and stationary gravity checks. The exterior electric tail is retained explicitly. The Komar/ADM identity tests internal covariant consistency; inertial mass is not separately measured by boosting a self-gravitating state.}\label{fig:stress}\end{figure}
+
+\subsection{Initial Gauss data and the three limiting operations}
+The weak-gradient drops use $A=e^{gz}$ and $B=e^{-gz}$, with lapse-only controls $B=1$. In the initial electrostatic problem, $W=B/A=e^{-kgz}$, with $k=2$ or $1$. For $r>0$ an exact exterior solution is
+\begin{align}
+ \phi_{\rm ext}&=\frac{C}{r}\exp\!\left[\frac{kg}{2}(z-r)\right],
+ \qquad C=\frac{\alpha\widehat Q_{\rm net}}{4\pi},\nonumber\\
+ \phi_{\rm ext}&=\frac Cr+\frac{kgC}{2}\left(\frac zr-1\right)
+ +\frac{k^2g^2C}{8}\frac{(z-r)^2}{r}+O(g^3).\label{eq:gaussbc}
+\end{align}
+Flat Coulomb Dirichlet data omit the first-order dipole term and inject an $O(gC/R)$ core field through the initial elliptic solve. Causal isolation during subsequent hyperbolic evolution does not remove this initial dependence. Curved exterior data remove that dipole mismatch but contain the second-order linear term $-k^2g^2Cz/4$. Its uniform electric field produces
+\begin{equation}
+ \delta\!\left[\frac{a}{-g}\right]
+ =-\left(\frac{k}{2}\right)^2
+ \frac{g\alpha\widehat Q_{\rm net}^2}{4\pi E_{\rm rest}} .\label{eq:boundaryforce}
+\end{equation}
+Thus flat and curved boundary preparations cannot share a single fixed-$g$ infinite-domain intercept.
+
+Separate boundary fits combine multiple boxes, at least three spatial resolutions and gradients $g=10^{-4},2\times10^{-4},4\times10^{-4}$. Measured grid-order and fourth-order sensitivity enter the envelopes. At zero gradient, zero spacing and infinite domain, the curved-boundary direct estimates for charged-minus-neutral and high-EM-minus-neutral acceleration ratios are $\N{fall-charged-direct}$ and $\N{fall-high-em-direct}$. The corresponding analytic boundary-subtraction estimates are $\N{fall-charged-analytic}$ and $\N{fall-high-em-analytic}$. Direct expanded ranges are respectively
+$(\N{fall-charged-direct-low},\N{fall-charged-direct-high})$ and
+$(\N{fall-high-em-direct-low},\N{fall-high-em-direct-high})$.
+At $h=0.3$ and $g=10^{-4}$, the curved-boundary charged-minus-neutral ratios are about $\N{fall-finite-24}$, $\N{fall-finite-48}$ and $\N{fall-finite-96}$ ppm at $R=24,48,96$, respectively. These finite-box values show the extrapolation lever arm; Fig.~\ref{fig:fall}A uses $R=96$. The neutral direct limit is $\N{fall-neutral-direct}$, with its own wider envelope. These deterministic model/window/grid/box ranges include zero composition difference; they are not statistical confidence intervals. Central values at the ppm scale therefore do not imply ppm uncertainty, much less experimental sensitivity comparable to MICROSCOPE \cite{MICROSCOPE2022}.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{figures/03_free_fall.pdf}
+\caption{Boundary-dependent gradient slopes at $R=96$, $h=0.3$, and the final sensitivity envelopes. The finite-box charged-minus-neutral values span roughly $\N{fall-finite-24}$ to $\N{fall-finite-96}$ ppm as $R$ increases from $24$ to $96$. Open markers retain visibility when estimates overlap. Core charge and matter centroids can execute internal dipole motion; global energy and momentum are the equivalence observables.}\label{fig:fall}\end{figure}
+
+\section{Nonspherical and interacting live defects}
+\subsection{What the finite three-dimensional window establishes}
+The Cartesian scalar--Maxwell discretization uses gauge links, staggered electric momenta and plaquette curls. Temporal gauge requires one initial Gauss solve; subsequent updates are Hamiltonian flows, with no damping or constraint projection. Local gauge invariance makes Gauss's law a discrete moment map, while the cubic incidence identity annihilates a curl. Energy accuracy is a separate time-integration diagnostic. The axisymmetric reduction retains dynamical electric and magnetic fields, rather than replacing Maxwell evolution with a repeated Coulomb solve.
+
+Dipolar and quadrupolar perturbations of neutral, charged and high-EM states are evolved at two grid spacings through $\tau=12$ (Fig.~\ref{fig:nonspherical}). The fields remain connected localized defects during that interval. Neutral and charged quadrupoles approach their first opposite-sign extrema near $\tau=10$--$11$, suggesting periods near $20$--$22$; the high-EM response has not turned around. The observed interval is of order half a period, not several periods. Growth, slow fission and additional nonspherical modes cannot be excluded. A claim of asymptotic $\ell\geq1$ stability would require substantially longer clean evolution, at least roughly $\tau\gtrsim70$ for these preparations.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{figures/04_nonspherical.pdf}
+\caption{Saved three-dimensional quadrupolar and dipolar histories. A short bounded trajectory is a persistence observation, not a complete stability spectrum.}\label{fig:nonspherical}\end{figure}
+
+\subsection{Coulomb, magnetic and frozen-source gravitational motion}
+For well-separated charged defects, the point comparison is $a=\alpha\widehat Q_1\widehat Q_2/(4\pi d^2E_{\rm rest})$. At $d=28$ and the larger saved axisymmetric box, the total-energy-partition ratios are $\N{coulomb-like-total}$ for like charges and $\N{coulomb-opposite-total}$ for opposite charges. The charge-centre ratios from the same full window are $\N{coulomb-like-charge}$ and $\N{coulomb-opposite-charge}$. The total-energy result is nearly window independent, whereas the charge centre shifts by several percent when the fitting window changes. Figure~\ref{fig:coulomb} displays both. At $d=16$, changing the relative scalar phase to $\pi/2$ moves the like-charge ratio from about $0.844$ to $0.972$, exposing scalar overlap rather than a universal long-range Coulomb deficit.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{figures/05_coulomb.pdf}
+\caption{Two acceleration observables in identical pair preparations. Full-window energy-partition fits approach the point Coulomb value at larger separation. Charge-centre window dependence reflects internal dynamics and cannot be substituted for a total-body force.}\label{fig:coulomb}\end{figure}
+
+Parallel and antiparallel transverse currents reverse the magnetic force shift in genuine three-dimensional evolution. An independent diagnostic of the saved initial fields gives right-body $\int(\mathbf J\times\mathbf B)_x\dd^3x$ near $\N{JxB-parallel}$ and $+\N{JxB-antiparallel}$ at spacing $0.6$ and speed $0.2$. These are not equal in magnitude: superposed canonical phases omit the partner vector potential, producing a kinetic-current preparation difference. Antiparallel trajectories also separate longitudinally during the measurement window. Their reduced electric transverse force contributes to the unequal live acceleration shifts. Sign reversal is resolved; attributing the entire velocity-dependent change to a single point magnetic term is not justified.
+
+A neutral test defect in a frozen self-gravitating charged-source background follows the exact isotropic-RN static-geodesic comparison with total-energy-centre ratios near $1.0012$, $0.9998$ and $1.0004$ in the saved mesh/separation controls. Charged and opposite-charge test defects additionally feel the source electric field. Residuals of the combined force relative to separately prepared electric and gravitational runs depend on the chosen centroid. The initial charges also change when a flat profile is released in the curved metric without fixed-charge renormalization. These are frozen-source tests, not a self-consistent two-body Einstein evolution or a precision test of nonlinear force superposition.
+
+\subsection{Shift covariance and tensor work}
+For the prescribed uniform-curl metric
+\begin{equation}
+ \dd s^2=\dd\tau^2+2\mathbf h_0\cdot\dd\mathbf x\,\dd\tau-\dd\mathbf x^2,
+ \qquad \mathbf h_0=(-B_gy/2,B_gx/2,0),\label{eq:shiftmetric}
+\end{equation}
+the exact coordinate geodesic acceleration at the origin is $(-B_gv_y,B_gv_x,0)$. The field response is a lattice Coriolis/shift-covariance test. A separate linearized Einstein calculation supplies the retarded shift sourced by momentum density; the live runs do not evolve that sourced metric. The two grid levels are consistent with a second-order error. Assuming that order, Richardson estimates are about $1.0003$ for neutral and $0.9958$ for charged response. Two levels alone do not measure the convergence order.
+
+For $\gamma_{ij}=\operatorname{diag}(1+h_+,1-h_+,1)$ the exact work identity is
+\begin{equation}
+ \frac{\dd H}{\dd\tau}=-\frac12\dot h_+
+ \int\sqrt\gamma\left(T^{xx}-T^{yy}\right)\dd^3x .\label{eq:TTwork}
+\end{equation}
+The volume weight is essential. The response is predominantly quadrupolar. At spacing $0.4$, raw energy/work residuals exceed the tiny integrated work by factors $\N{TT-neutral-raw}$ and $\N{TT-charged-raw}$; after explicit matched-flat subtraction on common times the ratios are $\N{TT-neutral-matched}$ and $\N{TT-charged-matched}$. Subtraction tests a matched differential observable and does not erase the raw drift. Static tidal preparations remain oscillatory and cutoff/window dependent. Their finite-window quadrupoles are not equilibrium tidal polarizabilities or Love numbers.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/06_magnetic_tensor.pdf}
+\caption{Magnetic shifts, uniform-curl metric response and TT work resolution. The unequal magnetic shifts include initial-data and separation effects. The TT panel preserves the large raw residual alongside the matched differential result.}\label{fig:tensor}\end{figure}
+
+\section{Nonlinear self-gravity and exterior optical tests}
+\subsection{Self-binding and the isotropic exterior}
+We use the MTW/Wald convention $R_{\mu\nu}=\partial_\lambda\Gamma^\lambda_{\mu\nu}-\partial_\nu\Gamma^\lambda_{\mu\lambda}+\Gamma^\lambda_{\lambda k}\Gamma^k_{\mu\nu}-\Gamma^\lambda_{\nu k}\Gamma^k_{\mu\lambda}$. With signature $(+,-,-,-)$ it requires an Einstein--Hilbert density $-c^4R/(16\pi G_{\rm ind})$. The spherical areal-coordinate metric and mass equation are
+\begin{equation}
+ \dd s^2=e^{2\nu}\dd\tau^2-F^{-1}\dd r^2-r^2\dd\Omega^2,
+ \quad F=1-\frac{\kappa\widehat m(r)}{4\pi r},
+ \quad \widehat m'=4\pi r^2\epsilon .\label{eq:gravity}
+\end{equation}
+The exact exterior is $F=e^{2\nu}=1-2m/r+q^2/r^2$, with
+$m=\kappa M_{\ADM}/(8\pi)$ and $q^2=\kappa\alpha\widehat Q_{\rm net}^2/(32\pi^2)$. The finite-box ADM and Komar tails differ by a factor of two. Tail completion gives $M_K=M_{\ADM}$ to the recorded numerical precision, approximately $\N{Komar-max}$ in the weak/mild sequence. Equality is an exact covariant stationarity identity, testing stress and solver consistency. $M_{\ADM}/E_{\rm flat}<1$ at finite $\kappa$ is physical gravitational self-binding; no separate finite-$\kappa$ inertial boost is inferred.
+
+The continued sequences reach $\kappa=0.08$--$0.25$ depending on state (Fig.~\ref{fig:binding}), with minimum central lapse about $0.412$. Neutral and partial attempts at $\kappa=0.13$, and a secondary charged attempt at $0.25$, hit the imposed two-GiB memory cap; they do not identify physical existence boundaries. Charged and high-EM continuations instead encounter nonlinear solver stops at their subsequent attempted couplings. An independent $R=70$ calculation and doubled-grid finite-difference Newton results give second-order mass convergence; the charged $\kappa=0.04$ extrapolation and collocation value both round to $177.1471$.
+
+The exact isotropic map and resolved exterior orders are
+\begin{align}
+ r&=\rho+m+\frac{m^2-q^2}{4\rho},\nonumber\\
+ g_{00}&=1-\frac{2m}{\rho}+\frac{2m^2+q^2}{\rho^2}
+ -\frac{3m^3+5mq^2}{2\rho^3}+O(\rho^{-4}),\nonumber\\
+ -g_{ij}&=\left[1+\frac{2m}{\rho}+\frac{3m^2-q^2}{2\rho^2}+O(\rho^{-3})\right]\delta_{ij}.\label{eq:isotropic}
+\end{align}
+Saved free fits resolve the displayed mass and charge contributions. The spatial $\rho^{-3}$ fit is unresolved and is excluded as a measured coefficient even though the exact RN coefficient can be derived algebraically.
+
+\begin{figure}[htbp]\centering\includegraphics[width=.98\linewidth]{figures/07_self_gravity.pdf}
+\caption{Nonlinear fixed-charge self-binding and central lapse. The plotted successful endpoints are numerical coverage limits, not a map of the entire existence boundary.}\label{fig:binding}\end{figure}
+
+\subsection{Deflection, delay and neutral orbital probes}
+Null rays follow the principal symbol of eikonal Maxwell theory. In the RN exterior,
+\begin{equation}
+ \Delta\theta=\frac{4m}{b}+\frac{15\pi m^2-3\pi q^2}{4b^2}+O(b^{-3}).\label{eq:deflection}
+\end{equation}
+The selected free saved coefficients are $\N{deflection-c1}$, $\N{deflection-c2}$ and $\N{deflection-c3}$, with higher-order and fit-range sensitivity retained. Core-grazing rays with $b/R_{\rm wall}=\N{grazing-2}$--$\N{grazing-12}$ separately probe finite-size departures. Most asymptotic rays and the fitted distant orbits remain outside the numerical matter box and therefore integrate the exact RN exterior with measured mass and charge. Their agreement verifies covariance and quadrature for an Einstein--Hilbert parent; it does not discriminate that parent from other mechanisms sharing the same exterior \cite{KeetonPetters2005}.
+
+Finite-endpoint delay fixes endpoints at areal radius $R$ and at the angular separation of a flat chord with impact $b_0$. Set $S=R/b_0>1$. The leading delay and the actual conserved impact are
+\begin{align}
+ \Delta\tau_{\rm end}&=m\left[4\operatorname{asinh}\sqrt{S^2-1}
+ -\frac{2\sqrt{S^2-1}}{S}\right]+O(m^2/b_0,q^2/b_0),\nonumber\\
+ b-b_0&=m\left(2S-\frac1S\right)+O(m^2/b_0,q^2/b_0),\label{eq:Shapiro}
+\end{align}
+whereas fixed conserved $b$ gives leading coefficient
+$4\operatorname{asinh}\sqrt{S^2-1}+2S/\sqrt{S^2-1}$. The impact shift is $2S$ only to leading order at large $S$; the finite-$S$ term matters when calling the relation exact. Analytic finite-endpoint quadrature confirms both conventions. The large coefficient of the trajectory shift makes $Sm/b_0$ the relevant truncation parameter. Only the leading fixed-endpoint coefficient is resolved by the saved broad-range fits: at $S=32$ it is $\N{endpoint-c1}$ against the exact $\N{endpoint-exact-c1}$, a $\N{endpoint-c1-percent-error}\%$ departure. Higher fixed-endpoint fitted coefficients are not reported as measurements. Fixed-$b$ delays remain well behaved, and their finite-coordinate terms must not be interchanged with endpoint-fixed ones.
+
+For a neutral timelike probe in the charged exterior, with semilatus rectum $p_{\rm orb}$ and eccentricity $e$, the advance is
+\begin{align}
+ \Delta\varpi={}&\frac{6\pi m}{p_{\rm orb}}-\frac{\pi q^2}{mp_{\rm orb}}
+ +\frac{3\pi(18+e^2)m^2}{2p_{\rm orb}^2}\nonumber\\
+ &-\frac{\pi(24+e^2)q^2}{2p_{\rm orb}^2}
+ -\frac{\pi q^4}{4m^2p_{\rm orb}^2}+O(p_{\rm orb}^{-3}).\label{eq:orbit}
+\end{align}
+The leading charge contribution must be retained before fitting the second-order terms. Saved $e=0.3$ free-fit coefficients are $\N{orbit-c1}$, $\N{orbit-c2}$, $\N{orbit-c3}$, $\N{orbit-c4}$ and $\N{orbit-c5}$. Exact series checks also cover $e=0.1$ and $0.5$. Five saved interior-branch orbit samples at $p_{\rm orb}/R_{\rm wall}=20$ returned non-finite advances; they remain explicit exclusions and do not enter the $p_{\rm orb}/R_{\rm wall}\geq30$ fits. Their endpoint square-root cancellation is a numerical limitation, not a physical singularity.
+
+Independent RN comparisons give absolute discrepancies up to $5.2\times10^{-10}$ for deflection, $3.3\times10^{-10}$ for endpoint delay and $4.6\times10^{-9}$ for the finite fitted-orbit set. The fixed-$b$ delay discrepancy is separately as large as $2.8\times10^{-8}$ in dimensionless time. A blanket absolute $5\times10^{-9}$ statement for all observables would conflate those normalizations.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/08_optics_orbits.pdf}
+\caption{Fit-range and fit-order sensitivity from the saved optical and orbital data. The fixed-endpoint panel shows the fitted leading coefficient and its exact analytic curve. Exterior RN agreement is a consistency test of the supplied covariant gravitational parent.}\label{fig:optics}\end{figure}
+
+\section{What is established and what remains open}
+The fixed classical parent supports autonomous charge-constrained defects with explicit wall, trapped-wave and electromagnetic energies. Exact-tail stress closure supplies the mechanism by which a distributed charged object has relativistic total inertia. Uniform metrics, global weak-gradient acceleration, magnetic motion and prescribed shift/tensor responses are mutually compatible within this covariant model, without parameter retuning or additional stabilizing terms.
+
+Several stronger conclusions are not licensed. The free-fall central estimates do not carry ppm error bars; short nonspherical runs do not prove asymptotic stability; a prescribed shift is not a self-generated gravitomagnetic field; a transient tidal quadrupole is not a Love number; and frozen-source motion is not a live Einstein two-body calculation. RN optical/orbital agreement does not derive gravity. The independent inputs still missing for a common-medium explanation are a microscopic derivation of this parent and its relativistic regime, a value and origin of $G_{\rm ind}$, ultraviolet form factors, vacuum relaxation and a mechanism for attraction between draining mouths. The paused and blinded throat-sector calculations, which concern the geometry and flow of those openings, remain separate obligations.
+
+\appendix
+\input{appendices.tex}
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,69 @@
+{
+  "engine": "SymPy",
+  "version": "1.14.0",
+  "checks": [
+    {
+      "id": "Einstein-mass",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "Einstein-lapse",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "gravity-epsilon",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "gravity-pressure",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "curved-EL-u",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "curved-EL-plus",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "curved-EL-minus",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    },
+    {
+      "id": "curved-EL-a",
+      "category": "algebraic",
+      "value": "0",
+      "negative_control": false
+    }
+  ],
+  "objects": {
+    "Einstein_mixed_tt_rr": [
+      "(2*r*Derivative(lambda(r), r) + exp(2*lambda(r)) - 1)*exp(-2*lambda(r))/r**2",
+      "(-2*r*Derivative(nu(r), r) + exp(2*lambda(r)) - 1)*exp(-2*lambda(r))/r**2"
+    ],
+    "mass_rhs": "4*pi*epsilon*r**2",
+    "lapse_rhs": "kappa*(4*pi*p_r*r**3 + m(r))/(2*r*(-kappa*m(r) + 4*pi*r))",
+    "epsilon_from_metric_variation": "(wm + a(r))**2*fm(r)**2*exp(-2*nu(r)) + (wp - a(r))**2*fp(r)**2*exp(-2*nu(r)) + fm(r)**2*u(r)**2 + fp(r)**2*u(r)**2 + exp(-2*lambda(r))*Derivative(fm(r), r)**2 + exp(-2*lambda(r))*Derivative(fp(r), r)**2 + exp(-2*lambda(r))*Derivative(u(r), r)**2/2 + (u(r)**2 - 1)**2/(8*eta**2) + exp(-2*lambda(r) - 2*nu(r))*Derivative(a(r), r)**2/(2*alpha)",
+    "pr_from_metric_variation": "(wm + a(r))**2*fm(r)**2*exp(-2*nu(r)) + (wp - a(r))**2*fp(r)**2*exp(-2*nu(r)) - fm(r)**2*u(r)**2 - fp(r)**2*u(r)**2 + exp(-2*lambda(r))*Derivative(fm(r), r)**2 + exp(-2*lambda(r))*Derivative(fp(r), r)**2 + exp(-2*lambda(r))*Derivative(u(r), r)**2/2 - (u(r)**2 - 1)**2/(8*eta**2) - exp(-2*lambda(r) - 2*nu(r))*Derivative(a(r), r)**2/(2*alpha)",
+    "curved-EL-u": "-2*fm(r)**2*u(r)*exp(2*lambda(r)) - 2*fp(r)**2*u(r)*exp(2*lambda(r)) - Derivative(lambda(r), r)*Derivative(u(r), r) + Derivative(nu(r), r)*Derivative(u(r), r) + Derivative(u(r), (r, 2)) + 2*Derivative(u(r), r)/r - u(r)**3*exp(2*lambda(r))/(2*eta**2) + u(r)*exp(2*lambda(r))/(2*eta**2)",
+    "curved-EL-plus": "(wp - a(r))**2*fp(r)*exp(2*lambda(r) - 2*nu(r)) - fp(r)*u(r)**2*exp(2*lambda(r)) - Derivative(fp(r), r)*Derivative(lambda(r), r) + Derivative(fp(r), r)*Derivative(nu(r), r) + Derivative(fp(r), (r, 2)) + 2*Derivative(fp(r), r)/r",
+    "curved-EL-minus": "(wm + a(r))**2*fm(r)*exp(2*lambda(r) - 2*nu(r)) - fm(r)*u(r)**2*exp(2*lambda(r)) - Derivative(fm(r), r)*Derivative(lambda(r), r) + Derivative(fm(r), r)*Derivative(nu(r), r) + Derivative(fm(r), (r, 2)) + 2*Derivative(fm(r), r)/r",
+    "curved-EL-a": "-2*alpha*wm*fm(r)**2*exp(2*lambda(r)) + 2*alpha*wp*fp(r)**2*exp(2*lambda(r)) - 2*alpha*a(r)*fm(r)**2*exp(2*lambda(r)) - 2*alpha*a(r)*fp(r)**2*exp(2*lambda(r)) - Derivative(a(r), r)*Derivative(lambda(r), r) - Derivative(a(r), r)*Derivative(nu(r), r) + Derivative(a(r), (r, 2)) + 2*Derivative(a(r), r)/r"
+  },
+  "scope": "Static spherical interior Einstein tensor from Christoffels, epsilon/pr from matter metric variation, all four radial EL equations. Curved ADM first-law boundary variations are evidence-only, not a claim of this finite derivation."
+}

@@ -1,0 +1,43 @@
+{
+  "expected_HEAD": "bd6919ee92966206599d221072aef507c47db816",
+  "HEAD": "bd6919ee92966206599d221072aef507c47db816",
+  "stages": {
+    "path_b_stage1_b1": {
+      "manifest_sha256": "cd0eeffec64c187ae5aba43fe4722611b4b6dfbb0adfb5d7a9946082e26dcb88",
+      "checked": 880,
+      "mismatches": []
+    },
+    "path_b_stage2_b2": {
+      "manifest_sha256": "79de0219ce3a63a7eead06d176b84867794493749e6ca9c09ba8fe4af4122439",
+      "checked": 774,
+      "mismatches": []
+    },
+    "path_b_stage3_b3": {
+      "manifest_sha256": "51a09b57289fb73b09de66e726b6b9d7b5888290b0f874d6047a684cc82d1b98",
+      "checked": 12559,
+      "mismatches": []
+    }
+  },
+  "no_preregistration_access": true,
+  "no_push": true,
+  "git_command_prefix": [
+    "git",
+    "--no-optional-locks",
+    "-c",
+    "core.packedGitWindowSize=16m",
+    "-c",
+    "core.packedGitLimit=64m",
+    "-c",
+    "gc.auto=0",
+    "-c",
+    "maintenance.auto=false"
+  ],
+  "status": "complete",
+  "initial_tracked_status": "",
+  "B2_historical": {
+    "checked": 9,
+    "mismatches": []
+  },
+  "tracked_status": "",
+  "final_HEAD": "bd6919ee92966206599d221072aef507c47db816"
+}

@@ -1,0 +1,300 @@
+{
+  "baseline": "bd6919ee92966206599d221072aef507c47db816",
+  "verification_counts": {
+    "total": 157,
+    "positive": 137,
+    "structural": 10,
+    "negative": 10
+  },
+  "closed_form_comparison_count": 6,
+  "claims": [
+    {
+      "id": "parent",
+      "claim": "A fixed classical covariant parent, supplied gravity and a low-energy EFT regime are assumptions.",
+      "qualification": "No microscopic G_ind, UV form factor, vacuum relaxation or draining-mouth attraction is derived.",
+      "equations": [
+        "eq:parent",
+        "eq:units",
+        "eq:eom"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage1_b1_methods.md",
+          "sha256": "8dc9affa637162ee96b3bb30d962ee8ee036c1aad5911d87faa5c48a8686c767"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_methods.md",
+          "sha256": "62ee60c74548171b0ecf2329a7553c557c9e9093399e94ef76d8e7245334281f"
+        }
+      ],
+      "verification_limits": [
+        {
+          "equation": "eq:eom",
+          "evidence_only_parts": [
+            "The full spacetime PDE and on-shell Noether proof remain B1 evidence; the new EL checks are radial reductions and Noether-off-shell is structural."
+          ],
+          "structural_check_ids": [
+            "Noether-off-shell"
+          ]
+        }
+      ],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    },
+    {
+      "id": "bound",
+      "claim": "Saved bound primary neutral, charged and partial defects satisfy charge-constrained BVP and stress checks.",
+      "qualification": "Whole-branch numerical extrema are weaker than the refined reproduced subset; returned/fission-metastable states are not assigned blanket stability.",
+      "equations": [
+        "eq:radial",
+        "eq:virial",
+        "eq:firstlaw",
+        "eq:stress",
+        "eq:integrals"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage1_b1.md",
+          "sha256": "60e82b8122f69ab11830c72b876729a218dc7cd6cb253cd241e9809ca7d94677"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage1_b1_methods.md",
+          "sha256": "8dc9affa637162ee96b3bb30d962ee8ee036c1aad5911d87faa5c48a8686c767"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage1_b1_opus_review.md",
+          "sha256": "4019788c51d88d10d6bdf9ef161772d5be12b59ba067f781f4c2e6b77369dea3"
+        }
+      ],
+      "verification_limits": [
+        {
+          "equation": "eq:firstlaw",
+          "evidence_only_parts": [
+            "The general Legendre derivative is checked; the integrated Gauss substitution remains B1 evidence, with Legendre-Gauss only structural."
+          ],
+          "structural_check_ids": [
+            "Legendre-Gauss"
+          ]
+        },
+        {
+          "equation": "eq:stress",
+          "evidence_only_parts": [
+            "The full covariant stress tensor and its on-shell divergence are B1 evidence; the mapped Derrick row checks only its integrated spatial trace."
+          ],
+          "structural_check_ids": [
+            "Poincare-cancellation"
+          ]
+        }
+      ],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    },
+    {
+      "id": "inertia",
+      "claim": "Total boost inertia includes the compensating material stress and exact Coulomb tail.",
+      "qualification": "EM-sector four-thirds inertia is not the total body mass; finite-kappa mass is not separately boosted.",
+      "equations": [
+        "eq:boost",
+        "eq:uniform"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage2_b2.md",
+          "sha256": "baaaec4c6f00e990b8a7190067641f3b051141c110d68221298dfe25ef6d54b8"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage2_b2_methods.md",
+          "sha256": "54cad81e6300e112b6e8a3d51a7d8d996349fd0489b06b4aba6e131a21b31c6a"
+        }
+      ],
+      "verification_limits": [
+        {
+          "equation": "eq:boost",
+          "evidence_only_parts": [
+            "Tensor transformation is checked; integrated material stress cancellation is supplied to the structural Poincare row and supported by B1/B2 data."
+          ],
+          "structural_check_ids": [
+            "Poincare-cancellation"
+          ]
+        },
+        {
+          "equation": "eq:uniform",
+          "evidence_only_parts": [
+            "Coordinate rescalings are supplied in the structural rows; only the logarithmic surface exponent is a new derivative check. Full fixed-charge scaling derivations and probes remain B2 evidence."
+          ],
+          "structural_check_ids": [
+            "uniform-gradient",
+            "uniform-kinetic",
+            "uniform-potential",
+            "uniform-electric",
+            "uniform-charge",
+            "uniform-radius"
+          ]
+        }
+      ],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    },
+    {
+      "id": "fall",
+      "claim": "Separate-boundary triple limits have ppm-scale central composition differences.",
+      "qualification": "Deterministic sensitivity envelopes extend to tens or hundreds of ppm; not statistical ppm accuracy or MICROSCOPE sensitivity.",
+      "equations": [
+        "eq:gaussbc",
+        "eq:boundaryforce"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage2_b2.md",
+          "sha256": "baaaec4c6f00e990b8a7190067641f3b051141c110d68221298dfe25ef6d54b8"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage2_b2_methods.md",
+          "sha256": "54cad81e6300e112b6e8a3d51a7d8d996349fd0489b06b4aba6e131a21b31c6a"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage2_b2_opus_review_r3.md",
+          "sha256": "36b965b817c7166c636a652c0f477c99eb38982d58802a1f3537bb57a78cf347"
+        }
+      ],
+      "verification_limits": [],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    },
+    {
+      "id": "live",
+      "claim": "Live 3D and axisymmetric evolution resolves finite-time persistence, Coulomb observables and magnetic signs.",
+      "qualification": "No asymptotic ell>=1 proof; distinguish total-energy and charge centroids, scalar overlap and partner-vector-potential preparation.",
+      "equations": [
+        "eq:ADM",
+        "eq:Gauss"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3.md",
+          "sha256": "bf87672ef2461d0ec0a5b78b8023675f57edaff989cc7067dca3c7c14844f22d"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_methods.md",
+          "sha256": "62ee60c74548171b0ecf2329a7553c557c9e9093399e94ef76d8e7245334281f"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+          "sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d"
+        }
+      ],
+      "verification_limits": [
+        {
+          "equation": "eq:ADM",
+          "evidence_only_parts": [
+            "New Legendre transforms check real-scalar and diagonal-spatial-metric Maxwell sectors; full complex/off-diagonal ADM expression remains B3 evidence."
+          ],
+          "structural_check_ids": []
+        },
+        {
+          "equation": "eq:Gauss",
+          "evidence_only_parts": [
+            "Finite local shift-link Ward fixtures and cubic div-curl are checked; general nonlinear lattice conservation is B3 evidence."
+          ],
+          "structural_check_ids": []
+        }
+      ],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    },
+    {
+      "id": "metric-response",
+      "claim": "Prescribed shift response and densitized TT work agree with the covariant equations within numerical resolution.",
+      "qualification": "Uniform curl is Coriolis/shift covariance, not self-sourced frame dragging; matched-flat work does not erase raw drift; no Love number.",
+      "equations": [
+        "eq:shiftmetric",
+        "eq:TTwork",
+        "eq:retarded"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_methods.md",
+          "sha256": "62ee60c74548171b0ecf2329a7553c557c9e9093399e94ef76d8e7245334281f"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+          "sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d"
+        }
+      ],
+      "verification_limits": [],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    },
+    {
+      "id": "self-gravity",
+      "claim": "Fixed-charge nonlinear gravity shows binding and consistent ADM/Komar masses.",
+      "qualification": "Memory caps and solver stops are distinct; no physical turning point inferred solely from a stop.",
+      "equations": [
+        "eq:gravity",
+        "eq:gravitysources",
+        "eq:curvedradial",
+        "eq:tails"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_methods.md",
+          "sha256": "62ee60c74548171b0ecf2329a7553c557c9e9093399e94ef76d8e7245334281f"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+          "sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d"
+        }
+      ],
+      "verification_limits": [
+        {
+          "equation": "eq:tails",
+          "evidence_only_parts": [
+            "The two exterior RN tails are checked. The curved ADM first law requires equilibrium boundary variations and remains B2/B3 evidence-only; it is not verified by the exterior tail checks."
+          ],
+          "structural_check_ids": []
+        }
+      ],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    },
+    {
+      "id": "optics",
+      "claim": "Saved exterior optical/orbital data and resolved metric orders agree with RN.",
+      "qualification": "Non-discriminating Einstein-Hilbert consistency; exclude spatial rho^-3 and higher fixed-endpoint fitted delay coefficients; retain five nonfinite orbit samples.",
+      "equations": [
+        "eq:isotropic",
+        "eq:deflection",
+        "eq:Shapiro",
+        "eq:orbit",
+        "eq:nullBinet",
+        "eq:nullquad",
+        "eq:turning"
+      ],
+      "evidence": [
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_methods.md",
+          "sha256": "62ee60c74548171b0ecf2329a7553c557c9e9093399e94ef76d8e7245334281f"
+        },
+        {
+          "path": "evidence/software/stage1_solver/reports/path_b_stage3_b3_opus_review.md",
+          "sha256": "72dd2911be0ba47ebbd23aa2dd88aa64ba32cfdb3a0a192cc4e95f5b621c236d"
+        }
+      ],
+      "verification_limits": [
+        {
+          "equation": "eq:Shapiro",
+          "evidence_only_parts": [],
+          "structural_check_ids": [
+            "Shapiro-endpoint-chain"
+          ]
+        }
+      ],
+      "review_status": "Underlying B1-B3 scopes received literal SCOPED CLEAR. Paper 5 Round 1: REVISE; Round 2: SCOPED CLEAR, zero blocking findings and zero physics errors. N1-R2/N2-R2 pre-lock fixes have separate post-fix verification. AI-assisted independent technical review, not external peer review."
+    }
+  ],
+  "new_discrepancy": {
+    "historical_statement": "B3 review says Delta b/m = 2S exactly.",
+    "paired_result": "In-engine Binet Green integration and finite-root differentiation give db/dm=2S-1/S for conserved b=L/E.",
+    "status": "Historical review unchanged; the old hand-typed root derivatives are replaced by new derivations and six direct quadrature/closed-form comparisons.",
+    "new_sources": [
+      "calculations/results/verify_optics_sympy.json",
+      "calculations/results/verify_optics_wolfram.json",
+      "calculations/results/verify_quadrature_sympy.json",
+      "calculations/results/verify_quadrature_wolfram.json"
+    ]
+  },
+  "absolute_RN_comparison_qualification": "The B3 review headline <=5e-9 is not an absolute bound on every observable: its detailed fixed-b delay discrepancy is 2.8e-8 dimensionless time. Paper 5 quotes each quantity separately."
+}

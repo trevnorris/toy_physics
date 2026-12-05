@@ -1,0 +1,55 @@
+{
+  "proper_time_integrand": {
+    "BV_FW": "(6*f + u - 6)/(12*u**2)",
+    "EH_minus_q2FW_after_multiplying_s3": "1/2 - f/2",
+    "general_xi": "-f/2 - u*xi/2 + 1/2"
+  },
+  "smooth_window_positive_density": {
+    "pieces": [
+      "v**2/2",
+      "1 - (2 - v)**2/2",
+      "1"
+    ],
+    "intervals": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "oo"
+      ]
+    ],
+    "Laplace_transform": "(exp(proper) - 1)**2*exp(-2*proper)/proper**3",
+    "window_over_s3": "(1 - exp(-proper))**2/proper**3",
+    "difference": "0"
+  },
+  "Stieltjes_integrand": {
+    "proper_time_integral": "1/a - 1/(a*(1 + q*t/a))",
+    "divided_by_q": "t/(a*(a + q*t))",
+    "equivalent": "1/(a*(a/t + q))",
+    "difference": "0"
+  },
+  "complex_sign": {
+    "Im_inverse_q_plus_b": "-y/(y**2 + (b + x)**2)",
+    "minus_Im_divided_by_Im_q": "1/(y**2 + (b + x)**2)",
+    "real_axis_derivative": "-1/(a/t + q)**2"
+  },
+  "global_domain": {
+    "operator": "K2_E(q)/q = positive Stieltjes transform - (xi/2)*sum_n I1(M_n^2), with nonzero positive measure. This follows for R3-smooth from the displayed positive density, all nonnegative KK masses, and positive scalar multiplicities.",
+    "off_real_axis": "Im(K2_E/q) has sign -Im(q), so it cannot vanish off the real axis on the physical sheet.",
+    "below_first_timelike_threshold": "For xi<=0, all Stieltjes denominators are positive, so there is no subthreshold root. For xi>0, monotonicity and the exact value at q=0 determine the count.",
+    "xi_cases": {
+      "-1/2": "No nonzero physical-sheet spin-2 root.",
+      "0": "No nonzero physical-sheet spin-2 root.",
+      "1/12": "Exactly one positive Euclidean q root: H(0)>0, H(infinity)<0, H-prime(q)<0.",
+      "1/6": "The origin is degenerate; there is no other physical-sheet spin-2 root."
+    },
+    "cut_banks": "The smooth positive density has support v>0; for every s>4*M0^2 the bank imaginary part is strictly nonzero, excluding a cut-bank root.",
+    "scope": "Scalar populations only; physical sheet only. No conclusion about the Dirac/Maxwell mixtures or adjacent sheets follows."
+  }
+}

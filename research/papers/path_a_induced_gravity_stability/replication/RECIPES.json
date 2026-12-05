@@ -1,0 +1,1327 @@
+{
+  "covariant-bv": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_bv.py",
+    "args": [
+      "--local-reference",
+      "research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+      "--output",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/bv_sympy.json"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/bv_sympy.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json"
+    ],
+    "needs": []
+  },
+  "covariant-bv-wl": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_bv_clean.wl",
+    "args": [
+      "results/covariant-bv-wl.json"
+    ],
+    "output": "results/covariant-bv-wl.json",
+    "inputs": [],
+    "needs": []
+  },
+  "flat-tensor": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_flat_polarization.py",
+    "args": [
+      "--bv",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/bv_sympy.json",
+      "--output",
+      "results/tensor.json"
+    ],
+    "output": "results/tensor.json",
+    "inputs": [],
+    "needs": [
+      "covariant-bv"
+    ]
+  },
+  "flat-tensor-wl": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_flat_polarization.wl",
+    "args": [
+      "results/flat-tensor-wl.json"
+    ],
+    "output": "results/flat-tensor-wl.json",
+    "inputs": [],
+    "needs": []
+  },
+  "sharp-sequence": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_sharp_retarded_obstruction.py",
+    "args": [
+      "--output",
+      "results/sequence.json"
+    ],
+    "output": "results/sequence.json",
+    "inputs": [],
+    "needs": []
+  },
+  "sharp-families": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_sharp_all_domains.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/sharp_all_domains.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p01.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p001.json"
+    ],
+    "needs": []
+  },
+  "scalaron-onset": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_gap_critical.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_gap_critical.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "off-axis-wl": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_checks_clean.wl",
+    "args": [
+      "results/off-axis-wl.jsonl"
+    ],
+    "output": "results/off-axis-wl.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "window-wl": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_window.wl",
+    "args": [
+      "results/window-wl.jsonl"
+    ],
+    "output": "results/window-wl.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/euclidean_monotonicity.json"
+    ],
+    "needs": []
+  },
+  "euclidean-mixtures": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_axis.py",
+    "args": [
+      "composite"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_axis_composite.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "global-contour": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_global.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl",
+    "inputs": [],
+    "needs": [
+      "euclidean-mixtures"
+    ]
+  },
+  "transition-PathB-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+    "args": [
+      "PathB",
+      "2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_transition_PathB2.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "response-PathB-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+    "args": [
+      "PathB",
+      "2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_response_PathB2.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "transition-PathB-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+    "args": [
+      "PathB",
+      "3"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_transition_PathB3.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "response-PathB-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+    "args": [
+      "PathB",
+      "3"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_response_PathB3.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "transition-Mix1-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+    "args": [
+      "Mix1",
+      "2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_transition_Mix12.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "response-Mix1-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+    "args": [
+      "Mix1",
+      "2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_response_Mix12.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "transition-Mix1-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+    "args": [
+      "Mix1",
+      "3"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_transition_Mix13.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "response-Mix1-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+    "args": [
+      "Mix1",
+      "3"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_response_Mix13.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "transition-Mix2-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+    "args": [
+      "Mix2",
+      "2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_transition_Mix22.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "response-Mix2-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+    "args": [
+      "Mix2",
+      "2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_response_Mix22.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "transition-Mix2-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+    "args": [
+      "Mix2",
+      "3"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_transition_Mix23.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "response-Mix2-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+    "args": [
+      "Mix2",
+      "3"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_response_Mix23.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl"
+    ],
+    "needs": []
+  },
+  "rigid-stieltjes": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_stieltjes.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_scalar_stieltjes.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p01.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p001.json"
+    ],
+    "needs": []
+  },
+  "rigid-trace-disk": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_pole_refined.py",
+    "args": [
+      "--brackets",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "--audit",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json",
+      "--mesh",
+      "8192",
+      "--candidate",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_pole_contour_eps0p1_s0_fr_n5.json",
+      "--output",
+      "results/rigid-pole.json"
+    ],
+    "output": "results/rigid-pole.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_pole_contour_eps0p1_s0_fr_n5.json"
+    ],
+    "needs": []
+  },
+  "rigid-cut": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_cut_response.py",
+    "args": [
+      "--mesh",
+      "32768",
+      "--output",
+      "results/rigid-cut.json"
+    ],
+    "output": "results/rigid-cut.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_smooth_grid_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "rigid-active-gap-wl": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fem_winding.wl",
+    "args": [
+      "results/rigid-active-gap-wl.jsonl"
+    ],
+    "output": "results/rigid-active-gap-wl.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "rigid-active-gap": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_trace_bound.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_trace_bound.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "well-uv-wl": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_asymptotics.wl",
+    "args": [
+      "results/well-uv-wl.jsonl"
+    ],
+    "output": "results/well-uv-wl.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "well-uv": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_asymptotics.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_asymptotics.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-bilayer-2-0p1": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "bilayer",
+      "2",
+      "0p1"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_bilayer2_0p1.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "box-bilayer-2-0p01": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "bilayer",
+      "2",
+      "0p01"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_bilayer2_0p01.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "box-bilayer-3-0p1": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "bilayer",
+      "3",
+      "0p1"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_bilayer3_0p1.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "box-bilayer-3-0p01": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "bilayer",
+      "3",
+      "0p01"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_bilayer3_0p01.jsonl",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json"
+    ],
+    "needs": []
+  },
+  "box-PT-2-1": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "PT",
+      "2",
+      "1"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_PT2_1.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-PT-2-2": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "PT",
+      "2",
+      "2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_PT2_2.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-PT-2-3": {
+    "module": "III",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "PT",
+      "2",
+      "3"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_PT2_3.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-2-0": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "2",
+      "0"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy2_0.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-2-m1d2": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "2",
+      "m1d2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy2_m1d2.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-2-1d12": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "2",
+      "1d12"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy2_1d12.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-2-1d6": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "2",
+      "1d6"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy2_1d6.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-3-0": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "3",
+      "0"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy3_0.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-3-m1d2": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "3",
+      "m1d2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy3_m1d2.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-3-1d12": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "3",
+      "1d12"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy3_1d12.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "box-heavy-3-1d6": {
+    "module": "I",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "heavy",
+      "3",
+      "1d6"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_heavy3_1d6.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "portal-vertices": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_algebra.py",
+    "args": [
+      "--output",
+      "results/portal.json"
+    ],
+    "output": "results/portal.json",
+    "inputs": [],
+    "needs": []
+  },
+  "portal-P1-0": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+    "args": [
+      "--input",
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json",
+      "--algebra",
+      "results/portal.json",
+      "--portal",
+      "P1",
+      "--mass",
+      "0",
+      "--output",
+      "results/portal-P1-0.json"
+    ],
+    "output": "results/portal-P1-0.json",
+    "inputs": [
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json"
+    ],
+    "needs": [
+      "portal-vertices"
+    ]
+  },
+  "portal-P2-0": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+    "args": [
+      "--input",
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json",
+      "--algebra",
+      "results/portal.json",
+      "--portal",
+      "P2",
+      "--mass",
+      "0",
+      "--output",
+      "results/portal-P2-0.json"
+    ],
+    "output": "results/portal-P2-0.json",
+    "inputs": [
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json"
+    ],
+    "needs": [
+      "portal-vertices"
+    ]
+  },
+  "portal-P2-0.1": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+    "args": [
+      "--input",
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json",
+      "--algebra",
+      "results/portal.json",
+      "--portal",
+      "P2",
+      "--mass",
+      "0.1",
+      "--output",
+      "results/portal-P2-0.1.json"
+    ],
+    "output": "results/portal-P2-0.1.json",
+    "inputs": [
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json"
+    ],
+    "needs": [
+      "portal-vertices"
+    ]
+  },
+  "portal-P2-1": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+    "args": [
+      "--input",
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json",
+      "--algebra",
+      "results/portal.json",
+      "--portal",
+      "P2",
+      "--mass",
+      "1",
+      "--output",
+      "results/portal-P2-1.json"
+    ],
+    "output": "results/portal-P2-1.json",
+    "inputs": [
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json"
+    ],
+    "needs": [
+      "portal-vertices"
+    ]
+  },
+  "portal-P2-10": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+    "args": [
+      "--input",
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json",
+      "--algebra",
+      "results/portal.json",
+      "--portal",
+      "P2",
+      "--mass",
+      "10",
+      "--output",
+      "results/portal-P2-10.json"
+    ],
+    "output": "results/portal-P2-10.json",
+    "inputs": [
+      "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json"
+    ],
+    "needs": [
+      "portal-vertices"
+    ]
+  },
+  "stieltjes-identity": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_scalar_stieltjes.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/scalar_stieltjes_sympy.json",
+    "inputs": [],
+    "needs": []
+  },
+  "stieltjes-identity-wl": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_scalar_stieltjes.wl",
+    "args": [
+      "results/stieltjes-identity-wl.json"
+    ],
+    "output": "results/stieltjes-identity-wl.json",
+    "inputs": [],
+    "needs": []
+  },
+  "zoom-PathB-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "composite",
+      "2",
+      "PathB"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_composite2_PathB.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "zoom-PathB-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "composite",
+      "3",
+      "PathB"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_composite3_PathB.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "zoom-Mix1-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "composite",
+      "2",
+      "Mix1"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_composite2_Mix1.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "zoom-Mix1-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "composite",
+      "3",
+      "Mix1"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_composite3_Mix1.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "zoom-Mix2-2": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "composite",
+      "2",
+      "Mix2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_composite2_Mix2.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "zoom-Mix2-3": {
+    "module": "II",
+    "stage": "A3a",
+    "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+    "args": [
+      "composite",
+      "3",
+      "Mix2"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_census_composite3_Mix2.jsonl",
+    "inputs": [],
+    "needs": []
+  },
+  "angular-kernel": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_kernel_algebra.py",
+    "args": [
+      "--bv",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/bv_sympy.json",
+      "--output",
+      "results/angular.json"
+    ],
+    "output": "results/angular.json",
+    "inputs": [],
+    "needs": [
+      "covariant-bv"
+    ]
+  },
+  "smooth-exterior": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_outer.py",
+    "args": [
+      "--algebra",
+      "results/angular.json",
+      "--output",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+    "inputs": [],
+    "needs": [
+      "angular-kernel"
+    ]
+  },
+  "smooth-R2a-Pop-S0_m0": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2a-Pop-S0_m0.json",
+      "--regulator",
+      "R2a",
+      "--population",
+      "Pop-S0_m0",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2a-Pop-S0_m0.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2a-Pop-PathB": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2a-Pop-PathB.json",
+      "--regulator",
+      "R2a",
+      "--population",
+      "Pop-PathB",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2a-Pop-PathB.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2a-Pop-Mix1": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2a-Pop-Mix1.json",
+      "--regulator",
+      "R2a",
+      "--population",
+      "Pop-Mix1",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2a-Pop-Mix1.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2a-Pop-Mix2": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2a-Pop-Mix2.json",
+      "--regulator",
+      "R2a",
+      "--population",
+      "Pop-Mix2",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2a-Pop-Mix2.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b2-Pop-S0_m0": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b2-Pop-S0_m0.json",
+      "--regulator",
+      "R2b2",
+      "--population",
+      "Pop-S0_m0",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b2-Pop-S0_m0.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b2-Pop-PathB": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b2-Pop-PathB.json",
+      "--regulator",
+      "R2b2",
+      "--population",
+      "Pop-PathB",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b2-Pop-PathB.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b2-Pop-Mix1": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b2-Pop-Mix1.json",
+      "--regulator",
+      "R2b2",
+      "--population",
+      "Pop-Mix1",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b2-Pop-Mix1.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b2-Pop-Mix2": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b2-Pop-Mix2.json",
+      "--regulator",
+      "R2b2",
+      "--population",
+      "Pop-Mix2",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b2-Pop-Mix2.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b3-Pop-S0_m0": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b3-Pop-S0_m0.json",
+      "--regulator",
+      "R2b3",
+      "--population",
+      "Pop-S0_m0",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b3-Pop-S0_m0.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b3-Pop-PathB": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b3-Pop-PathB.json",
+      "--regulator",
+      "R2b3",
+      "--population",
+      "Pop-PathB",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b3-Pop-PathB.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b3-Pop-Mix1": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b3-Pop-Mix1.json",
+      "--regulator",
+      "R2b3",
+      "--population",
+      "Pop-Mix1",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b3-Pop-Mix1.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "smooth-R2b3-Pop-Mix2": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+    "args": [
+      "--outer",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "--output",
+      "results/smooth-R2b3-Pop-Mix2.json",
+      "--regulator",
+      "R2b3",
+      "--population",
+      "Pop-Mix2",
+      "--sheets",
+      "physical"
+    ],
+    "output": "results/smooth-R2b3-Pop-Mix2.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json"
+    ],
+    "needs": []
+  },
+  "parent-units": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_parent_audit.py",
+    "args": [
+      "--data",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data",
+      "--output",
+      "results/units.json"
+    ],
+    "output": "results/units.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m0.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m10.json"
+    ],
+    "needs": []
+  },
+  "parent-units-wl": {
+    "module": "I",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_parent_audit.wl",
+    "args": [
+      "results/parent-units-wl.json"
+    ],
+    "output": "results/parent-units-wl.json",
+    "inputs": [],
+    "needs": []
+  },
+  "capped-Pop-D_m0-0": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-D_m0",
+      "--channel",
+      "0",
+      "--output",
+      "results/capped-Pop-D_m0-0.json"
+    ],
+    "output": "results/capped-Pop-D_m0-0.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "capped-Pop-D_m0-1": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-D_m0",
+      "--channel",
+      "1",
+      "--output",
+      "results/capped-Pop-D_m0-1.json"
+    ],
+    "output": "results/capped-Pop-D_m0-1.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "capped-Pop-D_m0.1-0": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-D_m0.1",
+      "--channel",
+      "0",
+      "--output",
+      "results/capped-Pop-D_m0.1-0.json"
+    ],
+    "output": "results/capped-Pop-D_m0.1-0.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "capped-Pop-D_m0.1-1": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-D_m0.1",
+      "--channel",
+      "1",
+      "--output",
+      "results/capped-Pop-D_m0.1-1.json"
+    ],
+    "output": "results/capped-Pop-D_m0.1-1.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "capped-Pop-Mix1-0": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-Mix1",
+      "--channel",
+      "0",
+      "--output",
+      "results/capped-Pop-Mix1-0.json"
+    ],
+    "output": "results/capped-Pop-Mix1-0.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "capped-Pop-Mix1-1": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-Mix1",
+      "--channel",
+      "1",
+      "--output",
+      "results/capped-Pop-Mix1-1.json"
+    ],
+    "output": "results/capped-Pop-Mix1-1.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "capped-Pop-Mix2-0": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-Mix2",
+      "--channel",
+      "0",
+      "--output",
+      "results/capped-Pop-Mix2-0.json"
+    ],
+    "output": "results/capped-Pop-Mix2-0.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "capped-Pop-Mix2-1": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+    "args": [
+      "--population",
+      "Pop-Mix2",
+      "--channel",
+      "1",
+      "--output",
+      "results/capped-Pop-Mix2-1.json"
+    ],
+    "output": "results/capped-Pop-Mix2-1.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json"
+    ],
+    "needs": []
+  },
+  "rigid-bromwich": {
+    "module": "III",
+    "stage": "A1",
+    "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_pilot.py",
+    "args": [],
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_scalar_time_pilot.json",
+    "inputs": [
+      "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_smooth_grid_eps0p1.json"
+    ],
+    "needs": []
+  }
+}

@@ -1,0 +1,719 @@
+{
+  "baseline": "48e02eba3ca95a7bcacc6246d93444b3f1b6e01c",
+  "files": [
+    {
+      "source": "research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "392c58eca8c4c287f6db3ea02c69bb16bd8ace81",
+      "mode": "100644",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/paper4_stage1e_heat_kernel.json",
+      "sha256": "e955b44837b6c6aba84baa32b4ccc82345b75b1076ad308cdc8a99fdfeb22aa1",
+      "bytes": 5135
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/euclidean_monotonicity.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "892e0dea0bb0daa8015d8171feb32a227b9bc052",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/gv/gw/MD5E-s42851--f9c59817e292f04b743e5fd957f3fd06.json/MD5E-s42851--f9c59817e292f04b743e5fd957f3fd06.json",
+      "location": "paper/evidence/A1/euclidean_monotonicity.json",
+      "sha256": "65310846f67f308d78cf67db05ef3725276b795e71245761d20273ef32fb6043",
+      "bytes": 42851
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m0.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "fab33f4bffb6b5e13213d340cd53a786d1bb0f0c",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/J0/z8/MD5E-s17093--9481cc37eb88ad11cadd17ca12500938.json/MD5E-s17093--9481cc37eb88ad11cadd17ca12500938.json",
+      "location": "paper/evidence/A1/portal_p2_m0.json",
+      "sha256": "6ca41df001c1e0f401fd097f40763c55335148ff030add03cc1d776774396efa",
+      "bytes": 17093
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m0p1.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "0d422cb56c9e76cc0e5ec8a8f53062f7add29e27",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/pG/qg/MD5E-s15804--0732ca306cbc75cfe727af95d98a2397.json/MD5E-s15804--0732ca306cbc75cfe727af95d98a2397.json",
+      "location": "paper/evidence/A1/portal_p2_m0p1.json",
+      "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6",
+      "bytes": 15804
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m1.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "02ef338cf11a3e057432ccde7abd2bca86d7a66d",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/pF/2m/MD5E-s15702--f25c90f06414b751d10f23c4d1d9ed04.json/MD5E-s15702--f25c90f06414b751d10f23c4d1d9ed04.json",
+      "location": "paper/evidence/A1/portal_p2_m1.json",
+      "sha256": "fd96411ad1ba1bee578ca964e32a45a670059771da9ce466218c2d364990c791",
+      "bytes": 15702
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/portal_p2_m10.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "f86b769fcf6f2844e89b0aeecd034fa7b175365f",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/1k/08/MD5E-s15647--1f126c7190e380d93e4314e2b17472c4.json/MD5E-s15647--1f126c7190e380d93e4314e2b17472c4.json",
+      "location": "paper/evidence/A1/portal_p2_m10.json",
+      "sha256": "cacd9edf5682e6d28d14f1a3bccc0d98398a60bb20eb620db84ccae40aaab8c5",
+      "bytes": 15647
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "819777f82d6b7bfc61d9e6fe4c0a7ff1c2739ec1",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/9k/5W/MD5E-s1732342--e7770f33248e2f8b71784bf769f1d216.json/MD5E-s1732342--e7770f33248e2f8b71784bf769f1d216.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r2_outer.json",
+      "sha256": "5f0659ee07e7ed9f548099d3b9859b5112376af73d6b611b313cdb2dd7b169b4",
+      "bytes": 1732342
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p001.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "a15558373807fc5bb77d7b2c848b3acdc8bf91eb",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/qf/4x/MD5E-s359658--81e823b8f94428c5b4c80252ca47200f.json/MD5E-s359658--81e823b8f94428c5b4c80252ca47200f.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p001.json",
+      "sha256": "478b12f41647e24227c27f38f7453b70ca4e295ac3aaa05aaa139d70f0c51e52",
+      "bytes": 359658
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p01.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "83270989d67324ecff8b48a9665e567d12257afb",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/Mp/05/MD5E-s357001--00521e9ab1a90d676d224d7edad58a9e.json/MD5E-s357001--00521e9ab1a90d676d224d7edad58a9e.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p01.json",
+      "sha256": "c89f8968c75dda0a4f325e11a1e1bd9bc97e7685e4d7e37fbaf00c5fe8afac35",
+      "bytes": 357001
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p1.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "3c56dd0c0c374cb780d38de38a6655d38624830a",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/pM/G2/MD5E-s354088--00632f792f3f1616d18e6c306edaa812.json/MD5E-s354088--00632f792f3f1616d18e6c306edaa812.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_brackets_eps0p1.json",
+      "sha256": "82e4238559081ca3ab44e9b93f8f66acc1cd4cc20ccfe424d26e9f611cd5cb6d",
+      "bytes": 354088
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "78353a6c16f6fd239a8ffde2a3fd48f174aa655a",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/M5/14/MD5E-s190620--41cf65f7bd889d75519d9ed065091111.json/MD5E-s190620--41cf65f7bd889d75519d9ed065091111.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_closed_input_audit8192_eps0p1.json",
+      "sha256": "757108d2b3011c23f6b5e057ee02de9cbb0ce7a757a133618344d0d9e59e46ec",
+      "bytes": 190620
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "e8392cb88f7a299b602c3bec2a56851473530cbe",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/4Q/z1/MD5E-s1213236--ed8032ea655e56d47cd80d758f52d351.json/MD5E-s1213236--ed8032ea655e56d47cd80d758f52d351.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_interval_serialized8192_eps0p1.json",
+      "sha256": "fb0de28b569252b8471d4fd6342b54a0ebf74737e1b577c877f212a3f31f3a97",
+      "bytes": 1213236
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_pole_contour_eps0p1_s0_fr_n5.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "b5ad11195862fd9256b155b5f372457e3b5e5514",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/V6/Fp/MD5E-s23706--365b4f1ff5c66695f0b8c5453fcfeedf.json/MD5E-s23706--365b4f1ff5c66695f0b8c5453fcfeedf.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_pole_contour_eps0p1_s0_fr_n5.json",
+      "sha256": "2ca8c9e898b4859cb1d46a4db8fc874cb92bbf8703c824f88fc6e60a391370d9",
+      "bytes": 23706
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p001.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "14c35405a4639bcb147e99b7943474455d5af9ec",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/51/3m/MD5E-s191393--0e0fb98c8884495a538d0d351489e905.json/MD5E-s191393--0e0fb98c8884495a538d0d351489e905.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p001.json",
+      "sha256": "afb6a293ae2f653634c27f7358d4f761af08b2d2292c8bb8b31b04fc1db51ba7",
+      "bytes": 191393
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p01.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "7df0dbb05c53a3b4662f80c69b465b9cc8c5e6e1",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/VP/96/MD5E-s188259--af1ff1642b1b31f0c4c93ac7c3b5ce6a.json/MD5E-s188259--af1ff1642b1b31f0c4c93ac7c3b5ce6a.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p01.json",
+      "sha256": "1a72862efb2a7df5ab98390342d2f4b18b1dd715b0771470e584df49f02df956",
+      "bytes": 188259
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p1.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "7e337e803e9cb1393b2206c1a04e25568d0fe5ee",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/Pw/3w/MD5E-s123396--3808043b22d7cecae5afb1b17cf20faf.json/MD5E-s123396--3808043b22d7cecae5afb1b17cf20faf.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_real_circles8192_eps0p1.json",
+      "sha256": "dd0838891aed8023deb8cd38e65c9c7eec746c05287879f5d31116cc8643a71b",
+      "bytes": 123396
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_smooth_grid_eps0p1.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "369679bd07948e96ec0463414d29ea78563a8883",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/3J/Wp/MD5E-s2746607--85b214a5b872cb28beffa7bb079fa179.json/MD5E-s2746607--85b214a5b872cb28beffa7bb079fa179.json",
+      "location": "replication/originals/research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_smooth_grid_eps0p1.json",
+      "sha256": "55fd7d88e182d36c3e4ac6d5fa73f5556c4a1f86ec7b5fbf1ac36923d805e4e4",
+      "bytes": 2746607
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "35c4ed41933f96804b55c4f66abe0470255d0181",
+      "mode": "120000",
+      "git_link": "../../../../.git/annex/objects/zV/xx/MD5E-s78677--a4cad2d67ad9ad9ae71f8aea3f74f218.json/MD5E-s78677--a4cad2d67ad9ad9ae71f8aea3f74f218.json",
+      "location": "paper/evidence/A1/r3_spectrum.json",
+      "sha256": "b9c02ece7403099e9f4b1dc2fb1fd1fe7500993aa2c689f42d433d061c392479",
+      "bytes": 78677
+    },
+    {
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3a_data/path_a_stage3_a3a_composite_global.jsonl",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "16d8f2cacc3c2efc859612e2144bbb3cf05dde3b",
+      "mode": "100644",
+      "location": "paper/evidence/A3a/composite_global.jsonl",
+      "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+      "bytes": 22585
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_bv.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "1b070e242423f50b0d693e33cde3f0e3bddb7206",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_bv.py",
+      "sha256": "1a91eba68bbfc9dbe343574fb29c6c9d86e3d4721c5d81c38770051f3f54435e",
+      "bytes": 6218,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_bv_clean.wl",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "97333265cecd2d7a6726cee03e6eb798690b16f4",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_bv_clean.wl",
+      "sha256": "798e912f5d9eae1333d8695e0b804ca0e131a05f67cde007f2cae3bde22d9e21",
+      "bytes": 3622
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "0f103cb1ac69165ddbbc9dde4ed984545f730a04",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+      "sha256": "de63b2c673af48d43fb7b66c9298b893e1625b14d955044f78473e1c5f646ca0",
+      "bytes": 9187,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r3_complex_mass_enclosure_power.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_logtail.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_flat_polarization.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "085944e3a4ad9847c65354a2422de1a19b9ac9cd",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_flat_polarization.py",
+      "sha256": "6b9ba88aec7e2ca4fc370f52e20fa824153d5074d62cb170f5b80d8f34cddf85",
+      "bytes": 9373,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_flat_polarization.wl",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "3467304f90a09cf37dcfe9bea97d17e682414ba6",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_flat_polarization.wl",
+      "sha256": "ceda55165f44cb054c7ecd6e05a08b01527dca8230b8c0546c85d0e7042c7862",
+      "bytes": 5284
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_kernel_algebra.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "dfd6e223be6c18cc465b621f6b2f82ee09810460",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_kernel_algebra.py",
+      "sha256": "3b76b6cb06baf6855a6fdd900ad8b471e5ed66b3e2e744eba6894f67560b4b30",
+      "bytes": 3554,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "eaa0d16fd1a4c120469e2899ab94be4a7933d816",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+      "sha256": "50403f8678e15b1192353363628a497083c05565a0b4a30afa5134350f55b452",
+      "bytes": 5236,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_parent_audit.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "e3c910d98a1dcd67dd7270a2e8d11bd0279ebcb2",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_parent_audit.py",
+      "sha256": "70cb60af67024d1dca341e040c35ceb9fba9e859ae1460a349196926e35bf63f",
+      "bytes": 3723,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_parent_audit.wl",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "0685fb1aac56a1aeb3034be771dc900f2a5a4f06",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_parent_audit.wl",
+      "sha256": "4023ca155079a50a45f447da49727060e3f26daf5e69c83aabe519e758615f5a",
+      "bytes": 2268
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "6eba995e991f6d068ffc9fb9e4fe1d7f1b70ea98",
+      "mode": "100644",
+      "location": "paper/evidence/A1/path_a_stage1_a1_parent_config.json",
+      "sha256": "7fd17dccf84e984e2a22c63d96533f33958b25abc4d8ccdc19b25b8577e464d9",
+      "bytes": 3785
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_algebra.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "8dc78c076f12fd663edbcba7ae0dbd4eb5338c2b",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_portal_algebra.py",
+      "sha256": "968fc6209679c6e93663a7a1daeb4db36debae95efc85dbf5cd227303b2edebf",
+      "bytes": 6689,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "dca86630c3c1d44b9b0b40c2b49864d3971525ab",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+      "sha256": "0c64362c475becc967c57841965a77410e27ac0e31dbdc3a42592325a634ff96",
+      "bytes": 7188,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "c7255e8f84d5b383a924e83570b1b0676a50fa35",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py",
+      "sha256": "dcf3d78ac3dee7689974cf132646bd1fc8d77d07a4de55f81118ed0b67199a33",
+      "bytes": 5182,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "6bdb2369361e7fd20cb59e8e3b89221d5bcb193c",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py",
+      "sha256": "97dfcca38453d6342684304414374d3dbf680a3afcd788a5de49ee1671e2c56a",
+      "bytes": 19682,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "c8d4846bab949624739c8a569ef75a57f1c59fa1",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+      "sha256": "40af43422a033dbceea34d6b863f57f8fd2acca1b3cccefa5b0e5fa7bb80f48c",
+      "bytes": 14554,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r2_outer.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "a62ed0febe169aeaa97aef603fb27eb9b8c3e9d2",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_outer.py",
+      "sha256": "f100dddcc28fba7702e2dfe431e9247ba95e2e9dab6a2aa6aa2f3754088c24cc",
+      "bytes": 8847,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_complex_mass_enclosure_power.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "896ae6c9bb4921dfcbaf138f66e8dd5938fdccde",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_complex_mass_enclosure_power.py",
+      "sha256": "c1ddfae00d0f7f4401d8f1f6a808df104f02082d39e6f0ded490430abfe532f2",
+      "bytes": 2606,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_pole_refined.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "4580edcd71ed836587774f2c75cd4bcf34b7c515",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_pole_refined.py",
+      "sha256": "efb1253827bd0443659871a9bdb3da0a19bd718a1635c436028e52be0f4f4f9b",
+      "bytes": 7925,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_tight.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_cut_response.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "ece7a9f47dd2ead9c2db0a6c01aecfae5f632802",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_cut_response.py",
+      "sha256": "58a90172ab432e5e707b82858584436a87eff7ea5013136298ccfc463a97a037",
+      "bytes": 7558,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_r3_stable_euclidean.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_stieltjes.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "9a36282e2d3828f2e7e57791e1f477f6a1ee52f7",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_stieltjes.py",
+      "sha256": "54cf1f551c4119890f5770dfed89767be5fc0fb03d4c3a12b9e1d97775220b56",
+      "bytes": 5501,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_kernel.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "b99ab4b6bc50cb995e0fb690e623f8a839e12fbe",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_kernel.py",
+      "sha256": "23eee3aed7a312d4a60a78d1df09b6bcb7d352819d78ce192f28f81092b11fd6",
+      "bytes": 4933,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_pilot.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "b7de1365259167e0e8d44eb6f68817cfbb8473d7",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_pilot.py",
+      "sha256": "4037bce152a84951f17b0fd5f074110339df73a8559d996a176e8b71d4de1dd3",
+      "bytes": 3593,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_logtail.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "22a4406011e35e5481f6ff349a930acd92ead9ba",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_logtail.py",
+      "sha256": "26a403d822a911ddb614d9b2b8127e5ef89f292d063def7bdc99a1cd0ed95276",
+      "bytes": 9828,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_tight.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "e6a144ed7149df81bf3ec7053235dfa06d306394",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_tight.py",
+      "sha256": "7ff69437483cf944af0331ea008194ce69c577cc7557a32c86dc53bc20ed7fc8",
+      "bytes": 8988,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_response.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "05fbe928e2d43609edaa0810096b14b5b1fcbc38",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_response.py",
+      "sha256": "9f741a3721262785057a4eb2a2aac3cf893fa6ed2d59f29a97442ca79cb0df4d",
+      "bytes": 4094,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_r3_stable_euclidean.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "b3a486fe0c95358625331c08130c947416bb3f85",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_stable_euclidean.py",
+      "sha256": "5975529d58197a73e2e4498f193bdb5d14bc93d86699e2e48037aa097346896c",
+      "bytes": 5628,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_response.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_scalar_stieltjes.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "2e3ba5e2168cf2e04ed7e1b0ff59d209149a9f50",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_scalar_stieltjes.py",
+      "sha256": "78cc2706fd1fe55d9db3b0a95c93dc111e18850ceef2ef406fb647019e575a70",
+      "bytes": 2708,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_scalar_stieltjes.wl",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "89f41ad2284cf6be66186911524f1ff52d311223",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_scalar_stieltjes.wl",
+      "sha256": "66e3be65204b09d8deb2ab5d51992a581cf107ac843e7d807477bc18d1e1f796",
+      "bytes": 1219
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_sharp_all_domains.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "d926970a974f72aa817e2783c6849a7ffd0183e3",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_sharp_all_domains.py",
+      "sha256": "123bc0995af29e13ecf8eca9b492042cd4aadffdb67d6255b204b80f9ea4118d",
+      "bytes": 9180,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage1_a1_sharp_retarded_obstruction.py",
+      "commit": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+      "git_blob": "7eb2ad21a5dec6277e46a83701d19fe7af83a420",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage1_a1_sharp_retarded_obstruction.py",
+      "sha256": "2d6f860ab1a4964d7fc4df104d95b7504cb611221f69ccc3554c39b02fff6144",
+      "bytes": 5986,
+      "local_imports": []
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_asymptotics.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "2dee3f729c5de6dcacd0b91bb5f73675a5743fe5",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_asymptotics.py",
+      "sha256": "617581b8e28f24c0d33fe2d458fd39d83037e086f13b417e2520cea5d4e14a43",
+      "bytes": 1066,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_asymptotics.wl",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "1f8e77b60ce9b52534182d0ebaaa336d072eca38",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_asymptotics.wl",
+      "sha256": "72ccb028a05808c7faefb503f30c7d8851126e50bbc59b5ddd3edfd3a5168d0d",
+      "bytes": 974
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_axis.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "3785000460e7b818dc23a6bd29654881719ad421",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_axis.py",
+      "sha256": "daa432a342206c58feab4d47dc806207c2c3b1142b2ebed476ed87f3ade63ea2",
+      "bytes": 6787,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_contour.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_bank.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "7384d1049fe0b8b737e7a00be88e7b5137cc5c5f",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_bank.py",
+      "sha256": "c40c38ec9b119fb6cefd02cc5bf34cfbd79c3cfcbb61d2c46a092963a950b9c6",
+      "bytes": 5075,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_axis.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_contour.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_checks_clean.wl",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "73786b9688b001ece19957f16c39d8ca6c67db66",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_checks_clean.wl",
+      "sha256": "2f892462237010bd6c8126079fdd5b4a42e444c91994046f190ec5a1e13b758f",
+      "bytes": 3464
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_common.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "15f77379ed64bfec8afa12f7165893db1bfea786",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_common.py",
+      "sha256": "dca90433fb60dd3d3f3217a895ee7d275b43eca6a8a36ae7b4e15cc50b115c51",
+      "bytes": 3407,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_contour.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "bf3d3d61278fca05fc2f7e7e8d665dfcb8120af7",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_contour.py",
+      "sha256": "7240e0bcfbfbda3d2c7405b96f15a759a87b22f6df9902d468e9c2a4f70e47a9",
+      "bytes": 6363,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "64040d065530f53fbb3447d142cc814b0b624521",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+      "sha256": "c9f1b231e05939af4ec2c458260248318bdf7effe00857632960cb083075066f",
+      "bytes": 1560,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_bank.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_fem_winding.wl",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "cf8bb95a701a95f313a74ae3d3efc215b68891d5",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_fem_winding.wl",
+      "sha256": "7ef982e64b7e6eeeaa7c47eb006af7ff8fa94f6314a0f6da575d66f76afa4177",
+      "bytes": 2151
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_gap_critical.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "10eb90300e3f5b05b96fe60bbc03339f92fea405",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_gap_critical.py",
+      "sha256": "7d1ede05ece29b4518356d2a548216021145fa0b51008202386b5ce977437018",
+      "bytes": 678,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_global.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "de05c16ac56c3c46efbd076d3f97094f0a5522a7",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_global.py",
+      "sha256": "27c09383f8631746fdbabfd8f8d48b483bd5ea4a7bf548f677826cb62bc575ec",
+      "bytes": 582,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_bank.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_kernel.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "c0bcea3ee9c1e718ae675b37432d2161e78a4f5f",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_kernel.py",
+      "sha256": "eeb2bce6a4082112604b54f7344290c006f025b3734e32b13648943d37a05a54",
+      "bytes": 4723,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "6e499eac34280e95e8789e22799106eeb305c598",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+      "sha256": "9827b0d4e75bc6c50bee92ed4f494af4e75e5b3b470b8e5dd54b570b19a63ef5",
+      "bytes": 4525,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_bank.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_kernel.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_trace_bound.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "17c8840adf2b2f9ab23fbee7d3ff7afef24aa0ca",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_trace_bound.py",
+      "sha256": "1f3cb8395c4f04ff8ef663e148f8ecf2c59d3afafd7e0c076da30af2122a02e7",
+      "bytes": 970,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "cc14cf491ac2dc8d202907e47fb56071b061e43c",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+      "sha256": "96f584672520f0e16720aab84867b41bd3823bdf3192ec70fd0cb3e0c2a8aae7",
+      "bytes": 1565,
+      "local_imports": [
+        "software/stage1_solver/tools/path_a_stage3_a3a_axis.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_bank.py",
+        "software/stage1_solver/tools/path_a_stage3_a3a_common.py"
+      ]
+    },
+    {
+      "source": "software/stage1_solver/tools/path_a_stage3_a3a_window.wl",
+      "commit": "6fd552fb86eb95f0fe6a75208c0d1529919185f3",
+      "git_blob": "d735f65dc6a63a78bfb606f80ab0d7e225338839",
+      "mode": "100644",
+      "location": "replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_window.wl",
+      "sha256": "fc4f007583560cd76b35d9f44957a327748248749c19b998c443e04cb0c3f91a",
+      "bytes": 1045
+    }
+  ]
+}

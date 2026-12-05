@@ -1,0 +1,286 @@
+[
+  {
+    "id": "P6A-two-routes",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "The scalar, Dirac and gauge-fixed Maxwell determinants use the same minimal metric coupling in both expansions.",
+    "consequence": "The covariant and direct Hessians agree on the transverse block and satisfy the time-directed Ward identities.",
+    "calibrated_to": "The angular polynomials and signed a1 coefficients are fixed per species.",
+    "independent_test": "Change a bundle contact term and compare the transverse Hessians.",
+    "out_of_sample": "An extra nonminimal vertex changes the momentum dependence.",
+    "evidence": [
+      {
+        "path": "results/paired.json",
+        "sha256": "88cdc40dacbfb044b5ded77888657a7ff195000cdefd425117e8890e50435483"
+      },
+      {
+        "path": "evidence/A1/tensor_compare.json",
+        "sha256": "cd6b96335805d1510b89f07820985654173c762ff69c783adadeb50e4782b45e"
+      }
+    ]
+  },
+  {
+    "id": "P6A-vacuum-volume",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "A massless heat degree of freedom has the binomial proper-time window.",
+    "consequence": "The cubic volume coefficient is finite and nonzero; the quadratic coefficient diverges logarithmically.",
+    "calibrated_to": "Window order and each species cutoff.",
+    "independent_test": "Vary the ultraviolet lower limit before subtracting any volume term.",
+    "out_of_sample": "An independently fixed cosmological counterterm changes the flat-background equation.",
+    "evidence": [
+      {
+        "path": "results/sympy.json",
+        "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2"
+      },
+      {
+        "path": "results/wolfram.json",
+        "sha256": "ffb751eae7a1e77752cb6b8248945993c848c5d91a3fbeed44f6471a1b5382e8"
+      }
+    ]
+  },
+  {
+    "id": "P6A-sharp-step",
+    "paper": "Paper 6A",
+    "class": "exclusion",
+    "premise": "A proper-time step cuts the finite proper-time endpoint in the specified sharp families.",
+    "consequence": "The simple high-index sequence has unbounded frequency growth.",
+    "calibrated_to": "The lower limit is 1/Lambda²; species content is fixed for each family.",
+    "independent_test": "Check a contour around the predicted next asymptotic zero.",
+    "out_of_sample": "A smooth window with a flat proper-time gap requires a separate endpoint proof.",
+    "evidence": [
+      {
+        "path": "evidence/A1/sharp_all_domains.json",
+        "sha256": "dd798bd53748c154afa6649ce3478579fab6d799237f9f9a232f65636bcf43b8"
+      },
+      {
+        "path": "evidence/A1/sharp_retarded_obstruction.json",
+        "sha256": "449d186724f5a738f4d4b1c1e1ff87f00e94ecd2b4af55c51c17aa8d7ad2b1fd"
+      }
+    ]
+  },
+  {
+    "id": "P6A-massive-scalar",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "One minimally coupled real scalar is regulated at kappa.",
+    "consequence": "The positive-residue real trace pole enters above a window-dependent scalar mass.",
+    "calibrated_to": "m/kappa and n=2,3.",
+    "independent_test": "Solve the trace equation at pair threshold independently.",
+    "out_of_sample": "Timelike pole positions move as the scalar curvature coupling changes.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/gap_critical.jsonl",
+        "sha256": "3b2fe63ee3ae1d8aafe90f506bd6e80cfecc415ed1e344dd21debe2866f46720"
+      },
+      {
+        "path": "evidence/A1/bv_sympy.json",
+        "sha256": "4147a96c3975a8ec242090510d55009304beccae5aa5e7ab011949f2e85dc68b"
+      }
+    ]
+  },
+  {
+    "id": "P6A-composite-sheet",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "Massless minimal scalars and composite species have separate binomial windows and positive induced A.",
+    "consequence": "The Einstein origin is the only physical pole at the representative in all six cases.",
+    "calibrated_to": "r_comp=0.05; three specified particle counts; no bare Einstein term.",
+    "independent_test": "Enclose the upper bank and continue the exterior bound uniformly in angle.",
+    "out_of_sample": "A different composite spectral law can introduce a low-scale pole.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/composite_global.jsonl",
+        "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a"
+      },
+      {
+        "path": "evidence/A3a/measure.jsonl",
+        "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285"
+      }
+    ]
+  },
+  {
+    "id": "P6A-species-scaling",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "One Dirac and one Maxwell field share a cutoff at or below the fundamental scalar scale.",
+    "consequence": "The first detected complex onset moves to larger ratios as the fundamental scalar count increases over the sampled grid.",
+    "calibrated_to": "Ns=4,5,10,20,50,100; n=2,3; scan ends at unit ratio.",
+    "independent_test": "Repeat the winding classification at intermediate scalar counts.",
+    "out_of_sample": "A fixed-G large-N energy scaling does not predict this dimensionless onset.",
+    "evidence": [
+      {
+        "path": "results/species_scaling.json",
+        "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23"
+      },
+      {
+        "path": "results/species_probes.jsonl",
+        "sha256": "a5566a271b81fd237a41d1ef7a5fb4da8510056e72552b44a50fa2de726b9485"
+      }
+    ]
+  },
+  {
+    "id": "P6A-infrared-tail",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "Both windows approach unity at long proper time and all counted fields are massless.",
+    "consequence": "The long-distance slip has the matter-loop coefficient (8 cW + 24 cR)/(6 pi) in Planck units.",
+    "calibrated_to": "cW and cR are fixed by the three angular heat traces.",
+    "independent_test": "Compare the large-radius spectral transform with the analytic threshold limit.",
+    "out_of_sample": "Gapped species cease to contribute at radii beyond their Compton length.",
+    "evidence": [
+      {
+        "path": "results/paired.json",
+        "sha256": "88cdc40dacbfb044b5ded77888657a7ff195000cdefd425117e8890e50435483"
+      },
+      {
+        "path": "evidence/A3a/response_Mix13.jsonl",
+        "sha256": "80bb50f238c06ad7fc8966f935c9c9f45f4a41a800dcafc0f5ec23e051bfd2af"
+      }
+    ]
+  },
+  {
+    "id": "P6A-matching-scale",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "The induced determinant provides the whole Einstein coefficient.",
+    "consequence": "Matching G gives a super-Planckian scalar cutoff for the three small populations. With one Dirac and one Maxwell, the first sub-Planckian counts are 28 and 44 for orders two and three.",
+    "calibrated_to": "Unreduced Planck mass and ratio 1/20.",
+    "independent_test": "Fix the matter spectrum independently and solve for the induced coefficient.",
+    "out_of_sample": "A bare Einstein term would alter the inferred cutoff.",
+    "evidence": [
+      {
+        "path": "results/sympy.json",
+        "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2"
+      },
+      {
+        "path": "results/wolfram.json",
+        "sha256": "ffb751eae7a1e77752cb6b8248945993c848c5d91a3fbeed44f6471a1b5382e8"
+      }
+    ]
+  },
+  {
+    "id": "P6A-finite-depth",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "Only the localized excess over the free bulk gravitates on the layer.",
+    "consequence": "State conservation softens both curvature coefficients while A diverges linearly.",
+    "calibrated_to": "kappa, healing scale, well depths one through three.",
+    "independent_test": "Integrate the scattering phase shift and compare with the spectral heat trace.",
+    "out_of_sample": "A nonreflectionless profile can change finite-box pole locations.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/asymptotics.jsonl",
+        "sha256": "fd7b1e6793fc9d1b87e7c2bbe95d0050f87532e1719e43eb30f32556cba5646f"
+      },
+      {
+        "path": "evidence/A3a/measure.jsonl",
+        "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285"
+      }
+    ]
+  },
+  {
+    "id": "P6A-lorentz-portals",
+    "paper": "Paper 6A",
+    "class": "exclusion",
+    "premise": "The stipulated bulk dispersion and portal vertices couple to relativistic four-dimensional matter.",
+    "consequence": "The charged photon calculation supplies no regulator-independent coupling bound.",
+    "calibrated_to": "Bulk mass and regulator masses; speed tolerance 1e-15.",
+    "independent_test": "Compare adjacent PV pairs at fixed bulk mass.",
+    "out_of_sample": "A neutral bulk can remove the charged portal without fixing matter propagation.",
+    "evidence": [
+      {
+        "path": "evidence/A1/portal_p1_m0.json",
+        "sha256": "ecca4c35d15f09ef83be752e193bc37bc757e518cb39249330463a7e2504d6bb"
+      },
+      {
+        "path": "evidence/A1/portal_p2_m0p1.json",
+        "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6"
+      }
+    ]
+  },
+  {
+    "id": "P6A-form-factor-disposition",
+    "paper": "Paper 6A",
+    "class": "conditional_deduction",
+    "premise": "P4-Path-A-form-factor is tested at quadratic metric order with stipulated spectra.",
+    "consequence": "Conditionally discharged for the smooth representatives. The specified sharp families are retired. Microscopic binding and higher-loop stability remain open.",
+    "calibrated_to": "r_comp=0.05; no tuning of a bare Einstein coefficient.",
+    "independent_test": "Compute corrections to the inverse propagator from a specified microscopic composite.",
+    "out_of_sample": "A new higher-loop pole could invalidate the one-loop inference.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/composite_global.jsonl",
+        "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a"
+      },
+      {
+        "path": "evidence/A1/sharp_all_domains.json",
+        "sha256": "dd798bd53748c154afa6649ce3478579fab6d799237f9f9a232f65636bcf43b8"
+      }
+    ]
+  },
+  {
+    "id": "P6A-vacuum",
+    "paper": "Paper 6A",
+    "class": "open_obligation",
+    "premise": "P4-Path-A-vacuum remains open here.",
+    "consequence": "Companion Paper 6B addresses the gravitational effect of an added volume term.",
+    "calibrated_to": "No cancellation law is calibrated in this paper.",
+    "independent_test": "Supply a covariant vacuum response and test fixed initial data.",
+    "out_of_sample": "Flat-space stability alone leaves constant stress undetermined.",
+    "evidence": [
+      {
+        "path": "results/sympy.json",
+        "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2"
+      }
+    ]
+  },
+  {
+    "id": "P6A-two-mouth",
+    "paper": "Paper 6A",
+    "class": "open_obligation",
+    "premise": "Local coupling to prescribed stress is an assumed input.",
+    "consequence": "Two-mouth Newtonian free fall requires coupled microscopic dynamics.",
+    "calibrated_to": "No relative acceleration or inertial mass is fitted.",
+    "independent_test": "Evolve two independently prepared localized mouths.",
+    "out_of_sample": "Compare trajectories at different masses and separations.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      }
+    ]
+  },
+  {
+    "id": "P6A-R4",
+    "paper": "Paper 6A",
+    "class": "open_obligation",
+    "premise": "The separate R4 preparation is paused at step ten.",
+    "consequence": "Its next step remains open.",
+    "calibrated_to": "No R4 parameter selected.",
+    "independent_test": "Use its own authorized continuation.",
+    "out_of_sample": "The present propagator places no new dynamical bound on R4.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      }
+    ]
+  },
+  {
+    "id": "P6A-R3",
+    "paper": "Paper 6A",
+    "class": "open_obligation",
+    "premise": "The separately designated blind R3 preparation is outside this study.",
+    "consequence": "R3 remains blind and open.",
+    "calibrated_to": "No R3 initial value accessed.",
+    "independent_test": "Use its independently authorized blind protocol.",
+    "out_of_sample": "The similarly named rigid regulator supplies no R3 program result.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      }
+    ]
+  }
+]

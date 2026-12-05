@@ -1,0 +1,28 @@
+\section{Angular weights and analytic continuation}\label{app:weights}
+For a scalar of curvature coupling $\xi$, let $y=\xi-1/4$. The Weyl and scalar-curvature weights in Eq.~(\ref{eq:log}) are polynomials in $v^2$. The triples below are the coefficients of $(1,v^2,v^4)$, including statistics and gauge ghosts.
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Field & $a_1$ & $W_W$ & $W_R$\\\midrule
+Real scalar & $1/6-\xi$ & $(0,0,1/24)$ & $(y^2/2,y/4,5/288)$\\
+Dirac & $1/3$ & $(0,1/4,-1/6)$ & $(0,1/24,-5/72)$\\
+Maxwell & $-2/3$ & $(1/4,-1/2,1/12)$ & $(-1/48,1/24,5/144)$\\\bottomrule
+\end{tabular}\end{center}
+For $I_l=\int_0^1 v^{2l}e^{-u(1-v^2)/4}\dd v$, integration by parts gives $u I_l=2[1-(2l-1)I_{l-1}]$ with $I_0=f(u)$, the heat average. For example, $W_W=v^4/24$ gives $(6f+u-6)/(12u^2)$ exactly. The zero-momentum Weyl moments are $1/120,1/20,1/10$ per field, and the scalar-curvature moments are $(\xi-1/6)^2/2,0,0$. In the Euclidean time-directed frame write $b,d$ for transverse blocks of two metric variations, $q=\mathrm{tr}(bd)$, $p=\mathrm{tr}(b)\mathrm{tr}(d)$. The signed Hessian is $a_1u(p-q)/2+u^2[F_W(q-p/3)+2F_R p]$. Time components cancel against contact terms in the direct vertex construction. Both origin residues and the sign of the infrared slip follow from the relative projectors in this Hessian.
+
+The imaginary part of a logarithmic moment on the upper lip is $-\pi(1-4d_j/z)^{l+1/2}/(2l+1)$ above threshold and zero below. This is the angular volume whose logarithm has crossed the negative axis. In the exterior set $q=-z$, $t=1/q$. Expanding $\sqrt{1+4d_jt}$ and its logarithm gives coefficients of $t^p(a+b\log q)$. The bound uses the analytic disk $|d_jt|<1/8$ for the remainder, and $|\arg q|\le\pi$ throughout. Bounding higher powers and their logarithms before taking the ratio keeps the estimate uniform on the semicircle and beyond it. For the massive scalar the normalized $l$th Taylor moment in the scalar channel has its minimum at $\xi=(l+1)/[2(2l+3)]$, with value $l/[24(2l+3)^2(2l+5)]$. Positivity for $l>0$ explains the residue sign at the scalaron gap entry.
+
+For the sharp endpoint, the scalar Weyl form gives $K_2/h=J_3/2-1/4$, where $J_3=\int_1^\infty s^{-3} f(-s z)\dd s$ on the continued contour. The $z/12$ term from the induced Einstein coefficient cancels the local two-derivative piece. The saddle in $f$ contributes $\sqrt{\pi}e^{sz/4}/\sqrt{sz}$, and lower-endpoint integration gives the multiplier $-4/z$ in $J_3$. Together they fix both terms in Eq.~(\ref{eq:sharp}). The family bounds cover minimal scalars with $m/\Lambda=0,0.01,0.1,0.5$, scalars with $\xi=-1/2,1/12,1/6$ and $m/\Lambda=0,0.1$, Dirac fields at those last two masses, a Maxwell field, and the three massless mixtures of Table~\ref{tab:onsets}. These sixteen spectra are tested in both metric channels, in four dimensions and with rigid-layer widths $\epsilon=0.1,0.01,0.001$. For the full towers the bounds include the omitted spectral tail.
+
+\section{Finite interval and portal controls}
+On the rigid interval the transverse weight is $[(1-X)/(1+X)]^2$ with $X=\sinh^2(\kappa w)/\sinh^2(\kappa w_c)$. The weighted Sturm--Liouville problem with its finite-energy boundary condition admits a constant zero mode. At $\Lh=\kappa$ the first finite-sum scalar-channel complex poles in the rectangle occur at two and four retained modes for the quadratic window ($\epsilon=0.1,0.01$) and at two and three for the cubic window. These integers refer to sums over the computed finite-element masses. The positive-measure spin-two Stieltjes argument concerns scalar matter only. A full rigid scalar tower can have a spin-zero pole; bounded searches with nonscalar fields do not establish a full-tower classification. At conformal scalar coupling the massless trace cut cancels, and positive moment bounds exclude a real trace pole on $0<z/\kappa^2<4$ through twenty retained modes for the quadratic window at $\epsilon=0.1$.
+
+Write the speed shift as $\Delta c/c=d\,g_{\rm bulk}^2+O(g_{\rm bulk}^4)$. The coefficients below are local doubling exponents $\log_2|d(2M)/d(M)|$ for adjacent Pauli--Villars mass pairs $(M,2M)$. The first column of exponents uses $M/\Lambda=20,40$, and the last uses $80,160$.
+\begin{center}\small
+\begin{tabular}{@{}ccc@{}}\toprule
+Bulk mass $M_{\rm bulk}/\Lambda$ & First doubling & Last doubling\\\midrule
+$0$ & $\nval{power00}$ & $\nval{power02}$\\
+$0.1$ & $\nval{power0p10}$ & $\nval{power0p12}$\\
+$1$ & $\nval{power10}$ & $\nval{power12}$\\
+$10$ & $\nval{power100}$ & $\nval{power102}$\\\bottomrule
+\end{tabular}\end{center}
+For $M_{\rm bulk}/\Lambda=0.1$ and masses $(160,320)\Lambda$ the photon coupling boundary is $\nval{photon}$. Finite doubling exponents describe this regulator sequence. They neither determine a universal exponent nor render this finite-cutoff boundary independent of its ultraviolet prescription.

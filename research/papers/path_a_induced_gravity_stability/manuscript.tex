@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=.98in,right=.98in,top=.87in,bottom=.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,microtype,array}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\nval}[1]{\csname num#1\endcsname}
+\newcommand{\Lg}{\Lambda_{\rm grav}}
+\newcommand{\Lc}{\Lambda_{\rm comp}}
+\newcommand{\Lh}{\Lambda_{\rm heal}}
+\newcommand{\rc}{r_{\rm comp}}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\pl}{M_{\rm Pl}}
+\input{numbers.tex}
+\title{Physical-Sheet Stability, Composite-Matter Dissolution, and Finite-Depth Bilayer Continua in Nonlocal Induced Gravity}
+\author{}\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can matter fluctuations induce an Einstein force without also producing growing metric modes? For three massless matter mixtures, the one-loop inverse propagator has only the Einstein pole on its physical sheet when photon and fermion loops dissolve at $0.05$ times the scalar cutoff. Matching Newton's constant then places the scalar cutoff at $1.65$--$3.31$ Planck masses. These small populations offer little control over higher loops. With one Dirac and one Maxwell field, increasing the scalar count lowers the matched cutoff below the Planck mass and favors a $1/N_s$ expansion. At $N_s=100$ neither smooth window shows a complex spin-two onset at any sampled cutoff ratio through unity. The need for a lower composite cutoff is thus specific to small populations in this scan. The whole-sheet theorem concerns the three mixtures at the stated ratio and the regulated one-loop kernel. Expansion about Minkowski space assumes cancellation of the induced vacuum energy of order $\hbar c\Lambda^4/(32\pi^2)$, the subject of companion Paper 6B. A sharp lower proper-time limit gives infinitely many growing modes. For the smooth regulators, all massless species contribute to the long-distance metric slip, even when their ultraviolet cutoffs differ. In a finite transverse well the scattering continuum makes both curvature-squared coefficients ultraviolet finite, while the induced Einstein term retains a linear divergence.
+\end{abstract}
+
+\section{Introduction}
+Sakharov proposed that the response of quantum matter to curvature can supply the kinetic term of the gravitational field \cite{Sakharov1967}. Integrating out a field on a slowly varying background produces a term linear in scalar curvature. Its coefficient can be identified with the inverse of Newton's constant if the matter spectrum, the ultraviolet regulator and any bare Einstein term are specified. The same determinant produces a volume term at a lower order in the heat expansion. Fixing the coefficient of curvature does not fix the gravitational effect of that volume term. Finiteness, a positive Newton constant and a flat background are three different requirements \cite{Visser2002}.
+
+There is a further question even after one arranges for a flat solution. For a perturbation about that solution the determinant is a function of momentum. A derivative expansion gives the Einstein pole and local curvature-squared terms, but cannot distinguish a zero of the full inverse propagator from a root introduced by truncating its Taylor series. The second-order curvature expansion of Barvinsky and Vilkovisky retains this momentum dependence \cite{BV1990}. Here we use it to ask where the inverse propagator vanishes on the sheet obtained by continuation from positive Euclidean momentum. This specifies the Green function whose inverse is at issue. A zero on an adjacent sheet can describe a resonance. A nonreal zero on the upper physical sheet gives an exponentially growing solution at fixed spatial momentum with the usual retarded prescription.
+
+Large-species calculations provide a useful comparison. Matter vacuum polarizations can be resummed while graviton loops are subleading in a suitable large-$N$ limit \cite{Tomboulis1977}. In four dimensions a massless cut supplies a logarithm, and a logarithm competing with an Einstein term can produce a complex pair. The characteristic energy at fixed Newton constant involves both the Planck mass and a spin-weighted species count \cite{HanWillenbrock2005}. Resummation can restore elastic unitarity in a partial wave even when the tree expansion fails \cite{Aydemir2012}. That observation alone determines neither the sheet of each zero nor the analytic structure after the matter spectrum changes. The question here is whether removing particular species from the ultraviolet loop can remove the growing pair while keeping those species massless at long wavelengths.
+
+In the substrate interpretation, the brane is a layer of finite thickness in a bulk superfluid with an underlying time coordinate. The healing cutoff $\Lh$ is the inverse microscopic length over which the superfluid recovers from a disturbance. A finite-depth reflectionless well models the transverse profile of the layer: it binds low-energy waves and admits scattering states above threshold. The composite scale $\Lc$ marks the loss of photon and fermion trapped waves as well-defined quasiparticles. We represent this loss by attenuating their loop contributions. The assumption that all long-wavelength waves propagate in the same medium geometry motivates their minimal coupling to one metric. Neither the well nor the cutoff specifies a microscopic binding Hamiltonian.
+
+Two infrared observables help distinguish the role of the cutoff from that of the light spectrum. The massless graviton residue fixes the common Einstein potential of a weak source. The massless matter cut supplies the leading difference between the two static metric potentials. The latter has the relative $\ell_P^2/r^2$ dependence familiar from long-distance loop corrections \cite{Duff1974,Donoghue1994}. Its coefficient in this model can be read directly from the threshold spectral density. By contrast, a preferred bulk frame can feed unsuppressed dimension-four propagation terms into the brane through a charged portal \cite{Collins2004}. Decoupling at high energy and equality of low-energy limiting speeds consequently require different tests.
+
+We give an argument-principle count with a uniform exterior estimate for each of the three mixtures, compute how the onset of complex poles moves as the number of fundamental scalars changes, and exhibit the long-distance slip alongside the spectral integral. We then separate the discrete and scattering parts of a reflectionless transverse trace. Throughout, the counts refer to a quadratic metric response. They do not establish nonlinear stability or a microscopic acceleration law for extended defects.
+
+\begin{table}[htbp]\centering\small
+\caption{Notation and model conventions. Mass scales are inverse lengths in units $\hbar=c=1$ unless restored explicitly.}\label{tab:notation}
+\begin{tabular}{@{}p{.24\linewidth}p{.71\linewidth}@{}}\toprule
+Quantity & Definition\\\midrule
+$t,\;x^0=ct$ & Substrate time and brane time coordinate. Lorentz symmetry is imposed on the quadratic brane matter dynamics and can be emergent in the medium.\\
+$g_{\mu\nu},A,h$ & Signature $(+,-,-,-)$. Curvature is opposite to the conventional $G_{\mu\nu}=+8\pi G T_{\mu\nu}/c^4$ convention: $A G_{\mu\nu}=-T_{\mu\nu}/2$, $A=c^4/(16\pi G)$, $h=\hbar c/(32\pi^2)$.\\
+$z,Q^2,s,x$ & $z=(\omega/c)^2-k^2=-Q^2$, with spatial wavenumber $k$. Proper time $s$ has dimension length squared and $x=s\Lambda^2$.\\
+$w_n,\Lg,\Lc,\Lh$ & $w_n(x)=(1-e^{-x})^n$. Scalar, composite and healing cutoffs respectively. Dissolution ratio $\rc=\Lc/\Lg$. Field counts are ordered (real scalar, Dirac, Maxwell with ghosts).\\
+Regulator masses & In units of $\Lambda^2$, set $d=m^2/\Lambda^2$. The cubic window uses $(d,d+1,d+2,d+3)$; Pauli--Villars uses $(d,2,4,6)$. At $d=0$ the two grids differ by a factor of two.\\
+$m,\kappa,\epsilon$ & Four-dimensional matter mass, transverse inverse confinement length, and dimensionless width parameter with $\sinh^2(\kappa w_c)=(1+\epsilon)/\epsilon$ for half-width $w_c$. The single-mass comparison sets $\Lambda=\kappa$.\\
+$R,\;\mathcal R_2,\mathcal R_0$ & Finite search rectangle $|\Re z|/\kappa^2\le R$, $10^{-3}\le\Im z/\kappa^2\le R$, with $R=200$. Calligraphic letters denote Einstein-pole residues in the two spin channels.\\
+$W_W,W_R$ & Polynomial angular weights for Weyl-squared and scalar-curvature-squared insertions, respectively, in $v=|1-2\alpha|\in[0,1]$. Their integrals give the infrared moments $c_W,c_R$.\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Metric kernels, vacuum energy and a sharp proper-time limit}
+With the origin pole factored out, the two inverse propagators and their nonzero-pole factors are
+\begin{equation}\label{eq:kernels}
+ K_2=zH_2,\quad H_2=A/2+z C_{\rm nl}(-z),\qquad
+ K_0=zH_0,\quad H_0=-A+6z B_{\rm nl}(-z).
+\end{equation}
+The Euclidean choices are $-K_2(-Q^2)$ and $K_0(-Q^2)$. For the spin-two channel the angular weight multiplies the Weyl invariant. For spin zero it multiplies $R^2$. With $T=(1-v^2)/4$, the basic form factors are $\int_0^1 W(v)e^{-uT}\dd v$, where $u=sQ^2$. Set $b_j=(-1)^j\binom{n}{j}$ and $d_j=m^2+j\Lambda^2$. The proper-time integral gives, with the sum over field multiplicities understood,
+\begin{equation}\label{eq:log}
+ A/h=\sum_j a_1 b_j d_j\log d_j,\qquad
+ (C_{\rm nl},B_{\rm nl})/h=-\sum_j b_j\int_0^1 (W_W,W_R)\log(d_j-zT)\,\dd v .
+\end{equation}
+A common reference mass in every logarithm cancels. The upper lip uses $\log(-z)=\log z-i\pi$ for positive real $z$. The binomial regulator masses are $(m^2,m^2+\Lambda^2,\ldots,m^2+n\Lambda^2)$. An alternative Pauli--Villars prescription keeps the three auxiliary squared masses fixed at $(2,4,6)\Lambda^2$ beside the physical $m^2$, with coefficients chosen to cancel the first three moments. At $m=0$ these coefficients are $(1,-3,3,-1)$, giving $(1-e^{-2x})^3$. This is exactly the cubic binomial window under $\Lambda^2\mapsto2\Lambda^2$. At nonzero $m$ the two mass prescriptions differ.
+
+The same kernels follow by differentiating the flat matter determinant twice with respect to the ten independent metric components. The pair of linear vertices, the seagull and the volume term must enter together. In a frame with Euclidean momentum along the time axis the Ward identity removes the longitudinal block. On the spatial block the two quadratic invariants distinguish the traceless perturbation from the trace. Their Hessians agree component by component with the direct loop for a real scalar, a Dirac spinor and a gauge-fixed Maxwell field including its ghosts. The two-derivative and four-derivative terms in (\ref{eq:kernels}) both have stress-density dimensions. Appendix~\ref{app:weights} gives the weights and reconstruction.
+
+\paragraph{The omitted volume term.} For a massless heat degree of freedom the vacuum integral is $\Lambda^4\int_0^\infty x^{-3} w_n(x)\dd x$, times its signed multiplicity and the determinant normalization. Near zero the integrand behaves as $x^{n-3}$, so an integer order of at least three is necessary for ultraviolet finiteness. For $n=2$, $\sum b_j j^2=2$ and the coefficient diverges logarithmically. For $n=3$, two integrations by parts leave a convergent sum of exponential differences:
+\begin{equation}\label{eq:vac}
+ \int_0^\infty \frac{w_3(x)}{x^3}\dd x=-\tfrac12\sum_{j=1}^3 b_j j^2\log j,\qquad
+ \sum_{j=1}^3 b_j j^2\log j=12\log2-9\log3\simeq\nval{vaclog}.
+\end{equation}
+Thus finiteness of the Einstein and curvature terms does not even guarantee a finite volume term, and a finite volume term need not vanish. Flat space requires a subtraction, cancellation among degrees of freedom, or a compensating vacuum sector. None follows from counting the zeros of (\ref{eq:kernels}).
+
+\paragraph{An infinite sequence on the physical sheet.}
+For a sharp lower limit $s\Lambda^2=1$, the angular saddle at $v=0$ and the endpoint of the proper-time integral both contribute. For a minimal massless scalar, in cutoff units the leading spin-two terms in an upper-half-plane sector are
+\begin{equation}\label{eq:sharp}
+ K_2/h=-\tfrac14-2\sqrt{\pi}\,e^{z/4}z^{-3/2}+E(z).
+\end{equation}
+Writing $z=x+iy$, $0<x<y$, the error is bounded by
+$2\sqrt{\pi}\,e^{x/4}|z|^{-3/2}14\sqrt{2}/(y-x)+2^{7/4}/(6|z|)$.
+A zero of the leading sum satisfies
+$z=6\log z-4\log(8\sqrt{\pi})+i(8\pi l+4\pi)$.
+The map has derivative $6/z$ and contracts on the large-index disks. On circles of radius $200/\Im z_l$ about their fixed points, the remainder is smaller than the leading sum for sufficiently large $l$. Rouch\'e's theorem gives one exact zero per circle. The same endpoint argument, with the leading nonvanishing powers and their bounded remainders retained separately, covers the specified four-dimensional and rigid-layer sharp families. At fixed $k$, $\Im\omega_l\sim c\Lambda\sqrt{4\pi l}$. There is no right Laplace half-plane in which an ordinary retarded inverse of finite exponential order is regular.
+
+\emph{Conjecture.} The proper-time gap $[0,s_0)$ may suffice to generate such growth even if the window has a smooth onset at $s_0$. The step calculation fixes the endpoint power in (\ref{eq:sharp}). It gives no corresponding estimate for a function flat to every order at $s_0$.
+
+For the smooth minimal scalar, the massless spin-two and trace channels can survive the physical-sheet test. For a single massive scalar positivity of the scalar angular moments makes $H_0$ increase below pair threshold. A simple zero there has residue $[zH'_0(z)]^{-1}>0$. Solving $H_0(4m^2,m)=0$ places the gap entry at $m/\kappa\simeq\nval{mass2}$ for order two and $\nval{mass3}$ for order three. In the three mixtures below, carrying the elementary photon or fermion response to the scalar cutoff produces Euclidean zeros or growing spin-two poles. The resulting competition between the Einstein and loop terms has the same origin as the large-species resummation problem; its outcome here depends on the full regulated spectral weights.
+
+\section{Composite dissolution and the physical sheet}
+Suppose the fundamental scalars have zero mass and minimal curvature coupling. The other massless fields retain unit infrared weight, with their window evaluated at $\Lc$. Changing $\rc$ changes both the nonlocal form factors and the induced $A$. For an arbitrarily small but finite $\rc$, thresholds from the auxiliary masses approach the physical cut origin. A search on a coarse momentum grid could then return a smooth Einstein potential and still miss a growing mode. We treat the axis, the thresholds and infinity separately.
+
+\paragraph{Counting zeros.}
+First take the continuation from $z<0$ through the upper half-plane. Factor out the common $z$ before taking any winding: the regular origin values of $H_2,H_0$ are $A/2,-A$. Expanding the masses that are separated from zero gives a convergent power series near the origin. The massless term is of order $z\log(-z)$, which bounds its change of phase there. Farther along the Euclidean axis, polynomial enclosures of the kernels on finite intervals, with a Cauchy remainder, separate their signs from zero or isolate a crossing. At $\rc=0.05$ neither channel has a Euclidean zero in any of the three mixtures.
+
+On the positive axis, each auxiliary mass opens a cut at $4d_j$. Split the upper bank at every such threshold and take the physical limiting value on each side. The angular integral of the logarithm is finite there and has a one-sided square-root expansion. Where its value is separated from zero an infinitesimal upper detour around the branch point contributes vanishing phase. An isolated simple real \emph{zero} on the enclosed axis would instead require a clockwise indentation of phase $-\pi$. The two prescriptions cannot be interchanged. Each segment is evaluated using outward-rounded complex balls in Arb. If direct evaluation of its image fails to exclude zero, degree-eight interpolation and a Cauchy bound enclose the image in a half-plane, or the segment is subdivided. A half-plane containing the entire image fixes the increment of argument from the endpoints without a choice of phase unwrapping. Summing these increments and the closing arc yields an interval for the winding containing a single integer.
+
+Closure at infinity is essential. In $t=-\Lg^2/z$ the angular primitives give a convergent series in powers of $t$ and $\log(-z/\Lg^2)$. The binomial moments cancel the low orders. For each channel the remaining terms have an absolute bound, uniform in angle out to the cut, smaller than the modulus of the first nonzero power times its logarithmic polynomial. At $\rc=0.05$ the closing radii in units of $\Lg^2$ are $\nval{radius2}$ and $\nval{radius3}$ for orders two and three. Across all three mixtures and both channels, upper bounds for the remainder-to-leading-modulus ratios are respectively $\nval{margin2}$ and $\nval{margin3}$. The winding is zero inside each semicircle. The uniform bound excludes further zeros throughout its exterior, including $|z|/\Lg^2=10^6$ and beyond. Reflection gives the lower physical sheet. The massless pole at the origin remains. This establishes pole-freedom for the specified inverse propagator at the representative ratio. It does not give a global classification for every smaller ratio or a bound on higher-loop deformations.
+
+\begin{table}[htbp]\centering\small
+\caption{First computed change from zero to positive upper-half-plane spin-two count on the ratio grid and bisection. Endpoints at left and right have different windings.}\label{tab:onsets}
+\begin{tabular}{@{}ccc@{}}\toprule
+$(N_s,N_D,N_V)$ & $n=2$ & $n=3$\\\midrule
+$(5,0,1)$ & $\nval{PathB2lower}$--$\nval{PathB2upper}$ & $\nval{PathB3lower}$--$\nval{PathB3upper}$\\
+$(4,1,1)$ & $\nval{Mix12lower}$--$\nval{Mix12upper}$ & $\nval{Mix13lower}$--$\nval{Mix13upper}$\\
+$(10,1,1)$ & $\nval{Mix22lower}$--$\nval{Mix22upper}$ & $\nval{Mix23lower}$--$\nval{Mix23upper}$\\\bottomrule\end{tabular}\end{table}
+
+\paragraph{Species number and physical scales.}
+Keeping one composite Dirac and one composite Maxwell field, we varied the fundamental scalar multiplicity over $4,5,10,20,50,100$. Figure~\ref{fig:stability}A follows the first detected transition by global counting and bisection. With twenty scalars the onsets reach about $\nval{species20n2}$ and $\nval{species20n3}$. At fifty scalars the cubic window still has an onset near $\nval{species50n3}$, while the quadratic window has none on the sampled ratios through unity. At one hundred scalars both windows have zero complex spin-two count at every sampled ratio through unity. The finite ratio grid leaves intervening ratios unclassified. Figure~\ref{fig:stability}A alone gives no uniform exterior certificate for that interval. The familiar large-$N$ scale $(GN)^{-1/2}$ is a dimensionful energy at fixed $G$. A critical \emph{ratio} of two cutoffs changes both spectral weights and $A$; it does not follow a universal inverse-square-root law.
+
+\begin{table}[htbp]\centering\small
+\caption{Cutoff matched to Newton's constant at $\rc=0.05$, in units of the unreduced Planck mass $\pl=G^{-1/2}$. The first three rows are the mixtures in Table~\ref{tab:onsets}.}\label{tab:scale}
+\begin{tabular}{@{}ccc@{}}\toprule
+Matter content $(N_s,N_D,N_V)$ & $\Lg/\pl$, quadratic & $\Lg/\pl$, cubic\\\midrule
+$(5,0,1)$ & $\nval{planck5n2}$ & $\nval{planck5n3}$\\
+$(4,1,1)$ & $\nval{planck4n2}$ & $\nval{planck4n3}$\\
+$(10,1,1)$ & $\nval{planck10n2}$ & $\nval{planck10n3}$\\\midrule
+$(20,1,1)$ & $\nval{planck20n2}$ & $\nval{planck20n3}$\\
+$(50,1,1)$ & $\nval{planck50n2}$ & $\nval{planck50n3}$\\
+$(100,1,1)$ & $\nval{planck100n2}$ & $\nval{planck100n3}$\\\bottomrule\end{tabular}\end{table}
+Indeed $A/(h\Lg^2)=I_n[N_s/6+\rc^2(N_D/3-2N_V/3)]$, where $I_n=\sum b_j j\log j$ is $2\log2$ or $6\log2-3\log3$. Matching $A=\pl^2/(16\pi)$ gives $\Lc\simeq0.08$--$0.17\,\pl$ for the first three rows. For one Dirac and one Maxwell field the exact cutoff and its crossing of the Planck mass are
+\[
+ \frac{\Lg}{\pl}=\sqrt{\frac{12\pi}{I_n(N_s-2\rc^2)}},\qquad
+ N_*=\frac{12\pi}{I_n}+2\rc^2 .
+\]
+At $\rc=1/20$ the continuous crossings are $N_*=\nval{crossing2}$ and $\nval{crossing3}$ to two decimal places. The strict inequality $\Lg<\pl$ first holds at integer $N_s=\nval{first2}$ and $\nval{first3}$, respectively. The cutoff falls as $N_s^{-1/2}$ at fixed $G$ and $\rc$, while the first detected spin-two onset moves toward larger $\rc$. These trends favor both a sub-Planckian cutoff and a smaller inverse-species expansion parameter. They give no quantitative bound on higher-loop corrections.
+
+\paragraph{A universal infrared tail.}
+Let $\sigma$ denote timelike mass squared and $\rho_j(\sigma)=\Im H_j(\sigma+i0)/[\pi\sigma|H_j(\sigma+i0)|^2]$ the continuous propagator density. The origin residues are $\mathcal R_2=2/A$ and $\mathcal R_0=-1/A$. At positive radius define $D_j=\mathcal R_j+\int_0^\infty\rho_j(\sigma)e^{-r\sqrt{\sigma}}\dd\sigma$. In units of $-GM/r$, the static potentials are $P=A(2D_2+D_0)/3$ and $S=A(D_2-D_0)/3$. Hence $P,S\to1$ and the force ratio $P-rP'\to1$. Contact terms have support only at the source. Just above zero, only the physical massless cuts are open. Their densities approach $4h c_W/A^2$ and $6h c_R/A^2$. Using $\int_0^\infty e^{-r\sqrt{\sigma}}\dd\sigma=2/r^2$ gives
+\begin{equation}\label{eq:tail}
+ |\gamma-1|=\left|S/P-1\right|\simeq
+ \frac{(8c_W+24c_R)h}{3Ar^2}
+ =\frac{(8c_W+24c_R)\ell_P^2}{6\pi r^2},\qquad \ell_P^2=\hbar G/c^3 .
+\end{equation}
+For $(4,1,1)$ the moment combination is $14/5$. For the cubic window at $r\Lg=1000$, the leading term gives $\nval{tail}$ and the spectral integral gives $\nval{slip}$. Photons and fermions contribute their full massless coefficients despite ultraviolet dissolution. Equation~(\ref{eq:tail}) concerns the ratio of two metric potentials from matter polarization. Duff's metric correction and Donoghue's low-energy potential share the nonanalytic origin and the relative $r^{-2}$ power \cite{Duff1974,Donoghue1994}; a scattering potential including graviton and vertex diagrams need not have this slip coefficient. At one astronomical unit the effect for this mixture is of order $10^{-93}$, far below solar-system sensitivity. This is no Cassini test.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/stability.pdf}
+\caption{Left: first computed spin-two onset for one composite Dirac and one Maxwell field. Arrows ending at $\rc=1$ mark a window with no detected onset on the sampled grid. Lines connect bracket midpoints. Right: computed spectral slip for $(4,1,1)$, cubic window and $\rc=0.05$, with the analytic infrared term of Eq.~(\ref{eq:tail}).}\label{fig:stability}\end{figure}
+The inverse in time provides a separate numerical check. For $t>0$ the cut contributes $-2\int_k^\infty \rho_j(\omega^2-k^2)\sin(\omega t)\dd\omega$ in natural units, in addition to the massless sine pole. At $t\Lg=1,3$ and $k/\Lg=0.01,0.1,0.5,1,2,5$ the largest absolute difference from Bromwich inversion is $\nval{inv}$ in units $c/(h\Lg^3)$. At negative time the retarded response vanishes analytically by right-half-plane regularity and polynomial bounds after separating contact distributions.
+
+\section{Transverse scattering states and bulk portals}
+On the full transverse line take the operator $-\partial_w^2+\kappa^2[\nu^2-\nu(\nu+1)\operatorname{sech}^2(\kappa w)]$ with integer $\nu=1,2,3$. Its bound masses are $b_j=(\nu^2-j^2)\kappa^2$, $1\le j\le\nu$. The phase of the reflectionless transmission amplitude gives the excess density above $\nu^2\kappa^2$:
+\begin{equation}\label{eq:well}
+ \Delta g(p)=-\frac{2}{\pi}\sum_{j=1}^\nu\frac{j\kappa}{p^2+j^2\kappa^2},\qquad
+ K_{\rm ex}(s)=\sum_{j=1}^\nu e^{-s b_j}\operatorname{erf}(j\kappa\sqrt{s}).
+\end{equation}
+Each phase-shift term integrates to minus one state. Heat weighting its continuum gives $-e^{-s b_j}\operatorname{erfc}(j\kappa\sqrt{s})$; adding the bound state gives (\ref{eq:well}). We assume that the brane metric couples to the localized excess over the free four-dimensional bulk trace. The free term is extensive in transverse size. Subtracting it specifies the source of the metric and is physically different from adding a local brane counterterm.
+
+The excess starts at $\nu(\nu+1)\kappa\sqrt{s/\pi}$. At fixed nonzero Euclidean momentum both curvature integrands are at worst $O(s^{-1/2})$ near the ultraviolet endpoint and remain integrable as $\Lh\to\infty$. The Einstein integrand behaves as $s^{-3/2}$. For the quadratic healing window one obtains
+\begin{equation}\label{eq:linear}
+ A/h=2(2-\sqrt2)a_1\nu(\nu+1)\kappa\Lh+O(1).
+\end{equation}
+A bound-state truncation misses this ultraviolet cancellation even when it gives the same pole count in a finite box. Figure~\ref{fig:well} exhibits this distinction. As the healing ratio increases through $1,2,5$, the scalar-pole counts are $(0,0,0)$, $(1,0,0)$ and $(2,1,0)$ for depths one, two and three respectively, for both traces. Depth three thus retains one growing mode in the box at ratio two.
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/bilayer.pdf}
+\caption{Counts strictly inside the search box $R=200$, with imaginary floor $10^{-3}$ in units of $\kappa^2$. Left: spin-zero poles of minimal scalars on a rigid interval; the windows coincide on the displayed grid at $\epsilon=0.1$. Right: bound-only and full continuum-excess counts coincide at these three depths and healing scales. Neither panel certifies the exterior.}\label{fig:well}\end{figure}
+
+A preferred bulk frame also affects the low-energy brane through loops. For the Yukawa matter portal at zero bulk mass, a convergent sequence gives $|g_{\rm bulk}|<\nval{matter}$ at the stipulated speed tolerance $10^{-15}$. For the charged photon portal, Ward cancellation of the photon mass leaves a power-sensitive speed shift, an instance of radiative Lorentz fine-tuning \cite{Collins2004}. Its regulated boundary cannot define a regulator-independent coupling bound. An electrically neutral or insulating bulk would suppress this channel. That is a material assumption requiring independent evidence.
+
+\section{Conclusions and open directions}
+The assumed cutoff law leaves an Einstein pole and removes the additional physical-sheet poles for three specified matter preparations. The exclusion extends to infinity for the regulated functions at $\rc=0.05$. A sharp proper-time step instead produces a sequence with unbounded growth rates. The leading static slip depends on the light particle content even when ultraviolet dissolution changes the pole count. In a finite well the continuum compensates the bound-state count at short proper time and separates the ultraviolet behaviors of the Einstein and curvature-squared terms.
+
+With one Dirac and one Maxwell field, increasing $N_s$ lowers the scalar cutoff at fixed $G$ and favors a $1/N_s$ expansion in the same direction that the spin-two pole-free range grows. At $N_s=100$ there is no detected complex spin-two onset on the sampled ratios through $\rc=1$: a separate, lower dissolution scale is a small-$N_s$ requirement in this comparison. This finite scan leaves open the stability of unsampled ratios and the size of higher-loop corrections.
+
+A physical completion must determine the dissolution and healing scales, control higher-loop and inverse-species corrections, and explain why a preferred bulk frame does not spoil the light cone. Matching Newton's constant alone supplies none of those inputs. Companion Paper 6B addresses the separate question of the induced volume term and dynamical vacuum exchange. Even if flat-space expansion can be justified, computing the metric response to a prescribed source leaves open a microscopic two-body problem: deriving Newtonian free fall for two localized defects that draw fluid from the surrounding medium. These defects were modeled as draining mouths in earlier Newtonian work. The pure scalar-inflow interpretation tested there fails to reproduce first post-Newtonian gravity.
+
+\appendix
+\input{appendices.tex}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

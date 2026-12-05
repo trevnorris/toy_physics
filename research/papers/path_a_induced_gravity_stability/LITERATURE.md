@@ -1,0 +1,11 @@
+# Literature
+
+- A. D. Sakharov, *Vacuum Quantum Fluctuations in Curved Space and the Theory of Gravitation*, Dokl. Akad. Nauk SSSR **177**, 70–71 (1967). Induced gravitational action and the quartic vacuum term. [Record](https://www.mathnet.ru/eng/dan33444)
+- M. Visser, *Sakharov's Induced Gravity: A Modern Perspective*, Mod. Phys. Lett. A **17**, 977–991 (2002). Heat coefficients, regulator dependence and finiteness conditions. [Record](https://arxiv.org/abs/gr-qc/0204062)
+- A. O. Barvinsky and G. A. Vilkovisky, *Covariant perturbation theory (II). Second order in the curvature. General algorithms*, Nucl. Phys. B **333**, 471–511 (1990). Covariant curvature expansion and nonlocal form factors. [Record](https://www.sciencedirect.com/science/article/abs/pii/055032139090047H)
+- E. T. Tomboulis, *1/N Expansion and Renormalization in Quantum Gravity*, Phys. Lett. B **70**, 361–364 (1977). Matter-loop-dressed propagator in the large-species expansion. [Record](https://www.sciencedirect.com/science/article/pii/0370269377906785)
+- T. Han and S. Willenbrock, *Scale of quantum gravity*, Phys. Lett. B **616**, 215–220 (2005). Species dependence of the perturbative gravity scale. [Record](https://arxiv.org/abs/hep-ph/0404182)
+- U. Aydemir and M. M. Anber and J. F. Donoghue, *Self-healing of unitarity in effective field theories and the onset of new physics*, Phys. Rev. D **86**, 014025 (2012). Matter vacuum-polarization resummation and the interpretation of perturbative unitarity. [Record](https://arxiv.org/abs/1203.5153)
+- M. J. Duff, *Quantum corrections to the Schwarzschild solution*, Phys. Rev. D **9**, 1837–1839 (1974). Loop corrections to the long-distance metric. [Record](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.9.1837)
+- J. F. Donoghue, *Leading quantum correction to the Newtonian potential*, Phys. Rev. Lett. **72**, 2996–2999 (1994). Nonanalytic massless contributions to long-distance potentials. [Record](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.72.2996)
+- J. Collins and A. Perez and D. Sudarsky and L. Urrutia and H. Vucetich, *Lorentz Invariance and Quantum Gravity: An Additional Fine-Tuning Problem?*, Phys. Rev. Lett. **93**, 191301 (2004). Radiative communication of preferred-frame effects to low energies. [Record](https://arxiv.org/abs/gr-qc/0403053)

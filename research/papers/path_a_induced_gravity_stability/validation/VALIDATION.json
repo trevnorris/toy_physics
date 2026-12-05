@@ -1,0 +1,1285 @@
+{
+  "total": 319,
+  "failures": [],
+  "checks": [
+    {
+      "name": "immutable source commits",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/P5/ledger.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/path_a_stage1_a1_parent_config.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/path_a_stage3_a3a_config.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/manifest.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/r3_scalar_stieltjes.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/scalar_stieltjes_sympy.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/tensor_compare.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/parent_audit_sympy.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/bv_sympy.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/bv_wolfram_clean.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/sharp_all_domains.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/sharp_retarded_obstruction.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/capped_report_summary.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/final_figure_data.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/r3_spectrum.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/r3_scalar_cut_final_assessment_mesh65536.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/euclidean_monotonicity.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/portal_p1_m0.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/portal_p1_m0p1.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/portal_p2_m0.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/portal_p2_m0p1.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/portal_p2_m1.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A1/portal_p2_m10.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/manifest.json",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/measure.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/comparison_clean.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/checks_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/checks_clean_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/composite_global.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/gap_critical.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/onsets_bilayer.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/trace_bound.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/fem_winding_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/asymptotics.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/asymptotics_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/window_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/window_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/transition_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/transition_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/transition_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/transition_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/transition_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/transition_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/response_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/response_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/response_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/response_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/response_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "name": "publication blob evidence/A3a/response_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "name": "annex excluded sizes",
+      "passed": true
+    },
+    {
+      "name": "sealed A1",
+      "passed": true
+    },
+    {
+      "name": "sealed A3a",
+      "passed": true
+    },
+    {
+      "name": "lexical inheritance",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-two-routes",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-vacuum-volume",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-sharp-step",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-massive-scalar",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-composite-sheet",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-species-scaling",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-infrared-tail",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-matching-scale",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-finite-depth",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-lorentz-portals",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-form-factor-disposition",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-vacuum",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-two-mouth",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-R4",
+      "passed": true
+    },
+    {
+      "name": "claim P6A-R3",
+      "passed": true
+    },
+    {
+      "name": "number vaclog",
+      "passed": true
+    },
+    {
+      "name": "number planck5n2",
+      "passed": true
+    },
+    {
+      "name": "number planck4n2",
+      "passed": true
+    },
+    {
+      "name": "number planck10n2",
+      "passed": true
+    },
+    {
+      "name": "number planck20n2",
+      "passed": true
+    },
+    {
+      "name": "number planck50n2",
+      "passed": true
+    },
+    {
+      "name": "number planck100n2",
+      "passed": true
+    },
+    {
+      "name": "number crossing2",
+      "passed": true
+    },
+    {
+      "name": "number first2",
+      "passed": true
+    },
+    {
+      "name": "number radius2",
+      "passed": true
+    },
+    {
+      "name": "number margin2",
+      "passed": true
+    },
+    {
+      "name": "number PathB2lower",
+      "passed": true
+    },
+    {
+      "name": "number PathB2upper",
+      "passed": true
+    },
+    {
+      "name": "number Mix12lower",
+      "passed": true
+    },
+    {
+      "name": "number Mix12upper",
+      "passed": true
+    },
+    {
+      "name": "number Mix22lower",
+      "passed": true
+    },
+    {
+      "name": "number Mix22upper",
+      "passed": true
+    },
+    {
+      "name": "number planck5n3",
+      "passed": true
+    },
+    {
+      "name": "number planck4n3",
+      "passed": true
+    },
+    {
+      "name": "number planck10n3",
+      "passed": true
+    },
+    {
+      "name": "number planck20n3",
+      "passed": true
+    },
+    {
+      "name": "number planck50n3",
+      "passed": true
+    },
+    {
+      "name": "number planck100n3",
+      "passed": true
+    },
+    {
+      "name": "number crossing3",
+      "passed": true
+    },
+    {
+      "name": "number first3",
+      "passed": true
+    },
+    {
+      "name": "number radius3",
+      "passed": true
+    },
+    {
+      "name": "number margin3",
+      "passed": true
+    },
+    {
+      "name": "number PathB3lower",
+      "passed": true
+    },
+    {
+      "name": "number PathB3upper",
+      "passed": true
+    },
+    {
+      "name": "number Mix13lower",
+      "passed": true
+    },
+    {
+      "name": "number Mix13upper",
+      "passed": true
+    },
+    {
+      "name": "number Mix23lower",
+      "passed": true
+    },
+    {
+      "name": "number Mix23upper",
+      "passed": true
+    },
+    {
+      "name": "number species4n2",
+      "passed": true
+    },
+    {
+      "name": "number species4n3",
+      "passed": true
+    },
+    {
+      "name": "number species5n2",
+      "passed": true
+    },
+    {
+      "name": "number species5n3",
+      "passed": true
+    },
+    {
+      "name": "number species10n2",
+      "passed": true
+    },
+    {
+      "name": "number species10n3",
+      "passed": true
+    },
+    {
+      "name": "number species20n2",
+      "passed": true
+    },
+    {
+      "name": "number species20n3",
+      "passed": true
+    },
+    {
+      "name": "number species50n3",
+      "passed": true
+    },
+    {
+      "name": "number mass2",
+      "passed": true
+    },
+    {
+      "name": "number mass3",
+      "passed": true
+    },
+    {
+      "name": "number inv",
+      "passed": true
+    },
+    {
+      "name": "number slip",
+      "passed": true
+    },
+    {
+      "name": "number tail",
+      "passed": true
+    },
+    {
+      "name": "number power00",
+      "passed": true
+    },
+    {
+      "name": "number power02",
+      "passed": true
+    },
+    {
+      "name": "number power0p10",
+      "passed": true
+    },
+    {
+      "name": "number power0p12",
+      "passed": true
+    },
+    {
+      "name": "number power10",
+      "passed": true
+    },
+    {
+      "name": "number power12",
+      "passed": true
+    },
+    {
+      "name": "number power100",
+      "passed": true
+    },
+    {
+      "name": "number power102",
+      "passed": true
+    },
+    {
+      "name": "number matter",
+      "passed": true
+    },
+    {
+      "name": "number photon",
+      "passed": true
+    },
+    {
+      "name": "equation closure",
+      "passed": true
+    },
+    {
+      "name": "bibliography closure",
+      "passed": true
+    },
+    {
+      "name": "strict neighboring Planck crossing order 2",
+      "passed": true
+    },
+    {
+      "name": "strict neighboring Planck crossing order 3",
+      "passed": true
+    },
+    {
+      "name": "full two-engine comparison",
+      "passed": true
+    },
+    {
+      "name": "accepted Wolfram diagnostics",
+      "passed": true
+    },
+    {
+      "name": "species coverage",
+      "passed": true
+    },
+    {
+      "name": "count grid (5, 2)",
+      "passed": true
+    },
+    {
+      "name": "onset (5, 2)",
+      "passed": true
+    },
+    {
+      "name": "count grid (5, 3)",
+      "passed": true
+    },
+    {
+      "name": "onset (5, 3)",
+      "passed": true
+    },
+    {
+      "name": "count grid (20, 2)",
+      "passed": true
+    },
+    {
+      "name": "onset (20, 2)",
+      "passed": true
+    },
+    {
+      "name": "count grid (20, 3)",
+      "passed": true
+    },
+    {
+      "name": "onset (20, 3)",
+      "passed": true
+    },
+    {
+      "name": "count grid (50, 2)",
+      "passed": true
+    },
+    {
+      "name": "no detected onset (50, 2)",
+      "passed": true
+    },
+    {
+      "name": "count grid (50, 3)",
+      "passed": true
+    },
+    {
+      "name": "onset (50, 3)",
+      "passed": true
+    },
+    {
+      "name": "count grid (100, 2)",
+      "passed": true
+    },
+    {
+      "name": "no detected onset (100, 2)",
+      "passed": true
+    },
+    {
+      "name": "count grid (100, 3)",
+      "passed": true
+    },
+    {
+      "name": "no detected onset (100, 3)",
+      "passed": true
+    },
+    {
+      "name": "visual manuscript.pdf",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-01.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-02.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-03.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-04.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-05.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-06.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-07.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-08.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-09.png",
+      "passed": true
+    },
+    {
+      "name": "visual visual/manuscript-10.png",
+      "passed": true
+    },
+    {
+      "name": "visual figures/bilayer.pdf",
+      "passed": true
+    },
+    {
+      "name": "visual visual/bilayer-1.png",
+      "passed": true
+    },
+    {
+      "name": "vector figures/bilayer.pdf",
+      "passed": true
+    },
+    {
+      "name": "visual figures/stability.pdf",
+      "passed": true
+    },
+    {
+      "name": "visual visual/stability-1.png",
+      "passed": true
+    },
+    {
+      "name": "vector figures/stability.pdf",
+      "passed": true
+    },
+    {
+      "name": "final TeX and BibTeX",
+      "passed": true
+    },
+    {
+      "name": "recipe covariant-bv",
+      "passed": true
+    },
+    {
+      "name": "recipe covariant-bv-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe flat-tensor",
+      "passed": true
+    },
+    {
+      "name": "recipe flat-tensor-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe sharp-sequence",
+      "passed": true
+    },
+    {
+      "name": "recipe sharp-families",
+      "passed": true
+    },
+    {
+      "name": "recipe scalaron-onset",
+      "passed": true
+    },
+    {
+      "name": "recipe off-axis-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe window-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe euclidean-mixtures",
+      "passed": true
+    },
+    {
+      "name": "recipe global-contour",
+      "passed": true
+    },
+    {
+      "name": "recipe transition-PathB-2",
+      "passed": true
+    },
+    {
+      "name": "recipe response-PathB-2",
+      "passed": true
+    },
+    {
+      "name": "recipe transition-PathB-3",
+      "passed": true
+    },
+    {
+      "name": "recipe response-PathB-3",
+      "passed": true
+    },
+    {
+      "name": "recipe transition-Mix1-2",
+      "passed": true
+    },
+    {
+      "name": "recipe response-Mix1-2",
+      "passed": true
+    },
+    {
+      "name": "recipe transition-Mix1-3",
+      "passed": true
+    },
+    {
+      "name": "recipe response-Mix1-3",
+      "passed": true
+    },
+    {
+      "name": "recipe transition-Mix2-2",
+      "passed": true
+    },
+    {
+      "name": "recipe response-Mix2-2",
+      "passed": true
+    },
+    {
+      "name": "recipe transition-Mix2-3",
+      "passed": true
+    },
+    {
+      "name": "recipe response-Mix2-3",
+      "passed": true
+    },
+    {
+      "name": "recipe rigid-stieltjes",
+      "passed": true
+    },
+    {
+      "name": "recipe rigid-trace-disk",
+      "passed": true
+    },
+    {
+      "name": "recipe rigid-cut",
+      "passed": true
+    },
+    {
+      "name": "recipe rigid-active-gap-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe rigid-active-gap",
+      "passed": true
+    },
+    {
+      "name": "recipe well-uv-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe well-uv",
+      "passed": true
+    },
+    {
+      "name": "recipe box-bilayer-2-0p1",
+      "passed": true
+    },
+    {
+      "name": "recipe box-bilayer-2-0p01",
+      "passed": true
+    },
+    {
+      "name": "recipe box-bilayer-3-0p1",
+      "passed": true
+    },
+    {
+      "name": "recipe box-bilayer-3-0p01",
+      "passed": true
+    },
+    {
+      "name": "recipe box-PT-2-1",
+      "passed": true
+    },
+    {
+      "name": "recipe box-PT-2-2",
+      "passed": true
+    },
+    {
+      "name": "recipe box-PT-2-3",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-2-0",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-2-m1d2",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-2-1d12",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-2-1d6",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-3-0",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-3-m1d2",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-3-1d12",
+      "passed": true
+    },
+    {
+      "name": "recipe box-heavy-3-1d6",
+      "passed": true
+    },
+    {
+      "name": "recipe portal-vertices",
+      "passed": true
+    },
+    {
+      "name": "recipe portal-P1-0",
+      "passed": true
+    },
+    {
+      "name": "recipe portal-P2-0",
+      "passed": true
+    },
+    {
+      "name": "recipe portal-P2-0.1",
+      "passed": true
+    },
+    {
+      "name": "recipe portal-P2-1",
+      "passed": true
+    },
+    {
+      "name": "recipe portal-P2-10",
+      "passed": true
+    },
+    {
+      "name": "recipe stieltjes-identity",
+      "passed": true
+    },
+    {
+      "name": "recipe stieltjes-identity-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe zoom-PathB-2",
+      "passed": true
+    },
+    {
+      "name": "recipe zoom-PathB-3",
+      "passed": true
+    },
+    {
+      "name": "recipe zoom-Mix1-2",
+      "passed": true
+    },
+    {
+      "name": "recipe zoom-Mix1-3",
+      "passed": true
+    },
+    {
+      "name": "recipe zoom-Mix2-2",
+      "passed": true
+    },
+    {
+      "name": "recipe zoom-Mix2-3",
+      "passed": true
+    },
+    {
+      "name": "recipe angular-kernel",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-exterior",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2a-Pop-S0_m0",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2a-Pop-PathB",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2a-Pop-Mix1",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2a-Pop-Mix2",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b2-Pop-S0_m0",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b2-Pop-PathB",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b2-Pop-Mix1",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b2-Pop-Mix2",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b3-Pop-S0_m0",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b3-Pop-PathB",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b3-Pop-Mix1",
+      "passed": true
+    },
+    {
+      "name": "recipe smooth-R2b3-Pop-Mix2",
+      "passed": true
+    },
+    {
+      "name": "recipe parent-units",
+      "passed": true
+    },
+    {
+      "name": "recipe parent-units-wl",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-D_m0-0",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-D_m0-1",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-D_m0.1-0",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-D_m0.1-1",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-Mix1-0",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-Mix1-1",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-Mix2-0",
+      "passed": true
+    },
+    {
+      "name": "recipe capped-Pop-Mix2-1",
+      "passed": true
+    },
+    {
+      "name": "recipe rigid-bromwich",
+      "passed": true
+    },
+    {
+      "name": "replication closure",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions assemble.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions build_paper.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions catalog.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions common.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions derive.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions figures.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions freeze_inputs.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions inventory.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions lib/axis.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions lib/bank.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions lib/contour.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions lib/kernel.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions lib/population.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions pack_release.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions paired.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions receipts.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/derive.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_bv.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_capped_complex_check.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_flat_polarization.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_kernel_algebra.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_parent_audit.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_portal_algebra.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_portal_numeric.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_bank.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_interval_census_clean.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r2_outer.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_complex_mass_enclosure_power.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_pole_refined.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_cut_response.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_stieltjes.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_kernel.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_scalar_time_pilot.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_logtail.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_enclosed_tight.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_smooth_response.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_r3_stable_euclidean.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_scalar_stieltjes.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_sharp_all_domains.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage1_a1_sharp_retarded_obstruction.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_asymptotics.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_axis.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_bank.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_common.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_contour.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_fast_census.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_gap_critical.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_global.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_kernel.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_response.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_trace_bound.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/originals/software/stage1_solver/tools/path_a_stage3_a3a_transition.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/reader.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/recipes.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions replication/support.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions reproduce.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions scripts/s11c_guarded_run.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions species_scaling.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions standalone_check.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions tables.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions typeset.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions validate_package.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions verify_delivery.py",
+      "passed": true
+    },
+    {
+      "name": "syntax and assertions visual.py",
+      "passed": true
+    }
+  ],
+  "python_files": 66,
+  "replication_sources": 65,
+  "recipes": 84
+}

@@ -1,0 +1,25 @@
+{
+  "objects": 373,
+  "tensor_entries": {
+    "scalar": 100,
+    "Dirac": 100,
+    "Maxwell": 100
+  },
+  "nonzero": 36,
+  "ward_zeros": 264,
+  "form_changes": {
+    "fault_pv_scale": "-y*(y - 1)**3*(y**2 + 3*y + 3)",
+    "fault_projector": "32*(3*cr + cw)/9",
+    "fault_contact": "-1/4",
+    "fault_missing_continuum": "1",
+    "fault_dim_3_1": "-1"
+  },
+  "controls": [
+    "kernel count",
+    "stdout marker",
+    "stderr marker",
+    "corrupt operand"
+  ],
+  "kernel_messages": 0,
+  "marker_lines": 0
+}

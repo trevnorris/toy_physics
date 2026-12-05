@@ -1,0 +1,30 @@
+{
+  "eq:kernels": {
+    "source": "manuscript.tex",
+    "tex": "K_2=zH_2,\\quad H_2=A/2+z C_{\\rm nl}(-z),\\qquad\n K_0=zH_0,\\quad H_0=-A+6z B_{\\rm nl}(-z)."
+  },
+  "eq:log": {
+    "source": "manuscript.tex",
+    "tex": "A/h=\\sum_j a_1 b_j d_j\\log d_j,\\qquad\n (C_{\\rm nl},B_{\\rm nl})/h=-\\sum_j b_j\\int_0^1 (W_W,W_R)\\log(d_j-zT)\\,\\dd v ."
+  },
+  "eq:vac": {
+    "source": "manuscript.tex",
+    "tex": "\\int_0^\\infty \\frac{w_3(x)}{x^3}\\dd x=-\\tfrac12\\sum_{j=1}^3 b_j j^2\\log j,\\qquad\n \\sum_{j=1}^3 b_j j^2\\log j=12\\log2-9\\log3\\simeq\\nval{vaclog}."
+  },
+  "eq:sharp": {
+    "source": "manuscript.tex",
+    "tex": "K_2/h=-\\tfrac14-2\\sqrt{\\pi}\\,e^{z/4}z^{-3/2}+E(z)."
+  },
+  "eq:tail": {
+    "source": "manuscript.tex",
+    "tex": "|\\gamma-1|=\\left|S/P-1\\right|\\simeq\n \\frac{(8c_W+24c_R)h}{3Ar^2}\n =\\frac{(8c_W+24c_R)\\ell_P^2}{6\\pi r^2},\\qquad \\ell_P^2=\\hbar G/c^3 ."
+  },
+  "eq:well": {
+    "source": "manuscript.tex",
+    "tex": "\\Delta g(p)=-\\frac{2}{\\pi}\\sum_{j=1}^\\nu\\frac{j\\kappa}{p^2+j^2\\kappa^2},\\qquad\n K_{\\rm ex}(s)=\\sum_{j=1}^\\nu e^{-s b_j}\\operatorname{erf}(j\\kappa\\sqrt{s})."
+  },
+  "eq:linear": {
+    "source": "manuscript.tex",
+    "tex": "A/h=2(2-\\sqrt2)a_1\\nu(\\nu+1)\\kappa\\Lh+O(1)."
+  }
+}

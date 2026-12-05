@@ -1,0 +1,2103 @@
+{
+  "identity_raw": {
+    "scalar_stable_kernel": "J2*q/4 - e1*q*xi/2",
+    "Stieltjes_reduction_residual": "0",
+    "micro_imaginary_residual": "0",
+    "micro_derivative_residual": "0",
+    "H_origin": "e1*(1 - 6*xi)/12",
+    "imaginary_integrand": "-beta**2*y*(1/4 - beta**2/4)/(4*y**2*(1/4 - beta**2/4)**2 + 4*(R + x*(1/4 - beta**2/4))**2)",
+    "H_derivative_integrand": "-beta**2*(1/4 - beta**2/4)/(4*(R + q*(1/4 - beta**2/4))**2)"
+  },
+  "proof": {
+    "regulator": "R3-smooth only, w(s*kappa^2)=(1-exp(-s*kappa^2))^2. This argument does not apply to the sharp window or automatically to the n=3 window.",
+    "resolvent": "I1(x)=integral_[0,1]^2 du dv /(x+u+v). Let E(beta;q)=sum_n I1(lambda_n+m^2+q(1-beta^2)/4), with the prescribed scalar tower multiplicity one. The complete sum converges by lambda_n~n^2.",
+    "reduced_kernel": "K2_E(q)/h=q H(q), H(q)=-xi I1_total/2+(1/4)integral_0^1 beta^2 E(beta;q) dbeta.",
+    "analytic_domain": "The physical q sheet is C minus (-infinity,-4m^2]. Uniform convergence of the full tower on compact subsets follows from the n^-2 resolvent bound; differentiated sums have n^-4 bounds. All spectral masses, including the zero mode, are retained.",
+    "nonreal_exclusion": "For Im q=y!=0, the displayed exact imaginary integrand has strict sign -sign(y) after the positive beta,u,v integrations and sum. The local xi term is real. H(q) therefore has no nonreal physical-sheet zero.",
+    "real_gap": "For -4m^2<q<0, every resolvent is positive and greater than its value at q=0. H(q)>H(0) for q<0. At the nonzero threshold the limiting integral remains finite and has the same strict inequality. For all fixed xi<=1/6, H(0)>=0, excluding any gap or nonzero threshold pole.",
+    "cut_banks": "For each timelike s>4m^2, the zero-mode u+v continuum and beta in (0,1) supply strictly nonzero Stieltjes density. The boundary value of Im H has strict lateral sign. Positive KK contributions cannot cancel it. There are no physical-bank zeros away from threshold and origin.",
+    "positive_axis": "Hprime(q)<0 for q>0, H(0)=(1/12-xi/2)I1_total, and H(infinity)=-xi I1_total/2. Dominated convergence uses E(beta;q)<=I1_total. Thus xi<=0 has no positive-axis zero; 0<xi<1/6 has exactly one simple positive-axis zero; xi=1/6 has only the origin zero of H.",
+    "residue": "At the unique positive q zero, dK2_E/dq=q Hprime<0. Since K2(z)=-K2_E(-z), K2prime at z=-q has the same negative sign. Its nonzero physical spin-2 pole is tachyonic and has negative residue in the supplied E2 normalization, h>0.",
+    "origin": "A nonzero Einstein coefficient gives the separately recorded origin pole. For xi=1/6 the origin is degenerate (massive q^2 or massless q^2 log q behavior); it is not counted as a nonzero pole.",
+    "scope": "Only the physical sheet of scalar spin 2 for the specified n=2 smooth window. Adjacent sheets, spin zero, other matter combinations and real-time existence still require their own analysis."
+  },
+  "eps0p1_Pop-S0_m0_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0",
+    "xi": "0",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p1_Pop-S0_m0_census": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0",
+    "xi": "0",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p1_Pop-S0_m0.01_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0.01",
+    "xi": "0",
+    "mass_over_kappa": "0.01",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p1_Pop-S0_m0.01_census": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0.01",
+    "xi": "0",
+    "mass_over_kappa": "0.01",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p1_Pop-S0_m0.1_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0.1",
+    "xi": "0",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p1_Pop-S0_m0.1_census": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0.1",
+    "xi": "0",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p1_Pop-S0_m0.5_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0.5",
+    "xi": "0",
+    "mass_over_kappa": "0.5",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p1_Pop-S0_m0.5_census": {
+    "epsilon": "0p1",
+    "population": "Pop-S0_m0.5",
+    "xi": "0",
+    "mass_over_kappa": "0.5",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p1_Pop-Sxi_xi-1over2_m0_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi-1over2_m0",
+    "xi": "-1/2",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4"
+  },
+  "eps0p1_Pop-Sxi_xi-1over2_m0_census": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi-1over2_m0",
+    "xi": "-1/2",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p1_Pop-Sxi_xi-1over2_m0.1_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi-1over2_m0.1",
+    "xi": "-1/2",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4"
+  },
+  "eps0p1_Pop-Sxi_xi-1over2_m0.1_census": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi-1over2_m0.1",
+    "xi": "-1/2",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p1_Pop-Sxi_xi1over12_m0_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over12_m0",
+    "xi": "1/12",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24"
+  },
+  "eps0p1_Pop-Sxi_xi1over12_m0_census": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over12_m0",
+    "xi": "1/12",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24",
+    "nonzero_physical_poles": 1,
+    "nonreal_physical_poles": 0,
+    "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+    "simple": true,
+    "residue_sign": -1,
+    "local_coordinate_source": "r3_real_circles8192_eps0p1.json",
+    "local_coordinate_key": "Pop-Sxi_xi1over12_m0_FW_root0_certified",
+    "preserved_local_certificate": null
+  },
+  "eps0p1_Pop-Sxi_xi1over12_m0.1_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over12_m0.1",
+    "xi": "1/12",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24"
+  },
+  "eps0p1_Pop-Sxi_xi1over12_m0.1_census": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over12_m0.1",
+    "xi": "1/12",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24",
+    "nonzero_physical_poles": 1,
+    "nonreal_physical_poles": 0,
+    "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+    "simple": true,
+    "residue_sign": -1,
+    "local_coordinate_source": "r3_real_circles8192_eps0p1.json",
+    "local_coordinate_key": "Pop-Sxi_xi1over12_m0.1_FW_root0_certified",
+    "preserved_local_certificate": {
+      "population": "Pop-Sxi_xi1over12_m0.1",
+      "channel": "FW",
+      "sheet": "physical",
+      "z_over_kappa2": {
+        "real": [
+          "-22.80793490526968059014402943354306538685587260580390041014745581845686915227187923413",
+          "-22.70945976299023100280435121796227199761629324396106610256021192256121919875784407819"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "comparison_center": {
+        "real": [
+          "-22.75869733412995579647419032575266869223608292488248325635383387050904417551486165616",
+          "-22.75869733412995579647419032575266869223608292488248325635383387050904417551486165616"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "disk_radius": "0.04923757113972479366983910779039669461978968092141715379362194794782497675701757797393",
+      "residue_times_hkappa2": {
+        "real": [
+          "-155.104499404506510013503600487439069302583189761662415264413340334989326413564441568",
+          "86.53666134885469826254502038777759939294346011646802313171460245718259440829081338214"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "residue_error_bound": "120.8205803766806040691076416074967336126898064292523887318271945450802368850062397996",
+      "omega_over_ckappa": [
+        {
+          "k_over_kappa": ".01",
+          "plus": {
+            "real": [
+              "-1.127539067007048338220742177240239940090808109487463684716237882603473149930726549694e-107",
+              "5.379652161130582126319725240959171028542084164242569562402268972040257066163547834255e-107"
+            ],
+            "imag": [
+              "4.765433848348986472666964577687464940268667735351085863684152553539573947989344378977",
+              "4.775754904229244529724245285424992468023846418691990640802627835916455110178408769552"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.379652161130582126319725240959171028542084164242569562402268972040257066163547834255e-107",
+              "1.127539067007048338220742177240239940090808109487463684716237882603473149930726549694e-107"
+            ],
+            "imag": [
+              "-4.775754904229244529724245285424992468023846418691990640802627835916455110178408769552",
+              "-4.765433848348986472666964577687464940268667735351085863684152553539573947989344378977"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": ".1",
+          "plus": {
+            "real": [
+              "-1.127294329871979495767358312405632720395258794037148795618257913917216611125472266655e-107",
+              "5.378484484820193339315475241903353773787350008597350952519078068201825455818037509074e-107"
+            ],
+            "imag": [
+              "4.764395004928771751556237490701708268759358043664563247253519938842752835773886409117",
+              "4.77471830637888842043873163712461619647589203860475176482418608366329834153779806044"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.378484484820193339315475241903353773787350008597350952519078068201825455818037509074e-107",
+              "1.127294329871979495767358312405632720395258794037148795618257913917216611125472266655e-107"
+            ],
+            "imag": [
+              "-4.77471830637888842043873163712461619647589203860475176482418608366329834153779806044",
+              "-4.764395004928771751556237490701708268759358043664563247253519938842752835773886409117"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": ".5",
+          "plus": {
+            "real": [
+              "-1.121344965315153736171192467263865595959887789108447304381327430711394613814704285665e-107",
+              "5.350099205026352443039387094414825530670727234674124401556382489065519668125693163655e-107"
+            ],
+            "imag": [
+              "4.73914124741922320801726920124248213124919476880487075714543694394903416964685767012",
+              "4.749519439403283523541905839663907359918307650349537577295874763475420304781182439445"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.350099205026352443039387094414825530670727234674124401556382489065519668125693163655e-107",
+              "1.121344965315153736171192467263865595959887789108447304381327430711394613814704285665e-107"
+            ],
+            "imag": [
+              "-4.749519439403283523541905839663907359918307650349537577295874763475420304781182439445",
+              "-4.73914124741922320801726920124248213124919476880487075714543694394903416964685767012"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "1",
+          "plus": {
+            "real": [
+              "-1.102546307236364279165497347959257466570729892881738196566007041179146843062966280552e-107",
+              "5.260408085207013707842634630360174772091196674271319518215939925658162272695497154425e-107"
+            ],
+            "imag": [
+              "4.65934112970817269852048674144550747632326878474478647703374414001548835642611532261",
+              "4.669896669656586800883765251300069846306722872166443949290591913682763794733584137257"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.260408085207013707842634630360174772091196674271319518215939925658162272695497154425e-107",
+              "1.102546307236364279165497347959257466570729892881738196566007041179146843062966280552e-107"
+            ],
+            "imag": [
+              "-4.669896669656586800883765251300069846306722872166443949290591913682763794733584137257",
+              "-4.65934112970817269852048674144550747632326878474478647703374414001548835642611532261"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "2",
+          "plus": {
+            "real": [
+              "-1.023906086050934426145104266564237098748893370753433786822871533772531584954027355711e-107",
+              "4.885204202493706237189275990357665960005753796983081896604119225178980632003281048684e-107"
+            ],
+            "imag": [
+              "4.325443302482443937785732079034898036530237659055798611460572153350491225188380414807",
+              "4.33681160592314415445904921936667254238865325810318938886514888093179824024559394706"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-4.885204202493706237189275990357665960005753796983081896604119225178980632003281048684e-107",
+              "1.023906086050934426145104266564237098748893370753433786822871533772531584954027355711e-107"
+            ],
+            "imag": [
+              "-4.33681160592314415445904921936667254238865325810318938886514888093179824024559394706",
+              "-4.325443302482443937785732079034898036530237659055798611460572153350491225188380414807"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "5",
+          "plus": {
+            "real": [
+              "1.480562425137933658838108387161205626692319666969271512128535133598206855455417419575",
+              "1.513453083848247010864269318944444665807331872410346361703561143154545806165852395528"
+            ],
+            "imag": [
+              "0.0",
+              "0.0"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-1.513453083848247010864269318944444665807331872410346361703561143154545806165852395528",
+              "-1.480562425137933658838108387161205626692319666969271512128535133598206855455417419575"
+            ],
+            "imag": [
+              "0.0",
+              "0.0"
+            ]
+          },
+          "plus_Im_sign": 0
+        }
+      ],
+      "reality": "Conjugation symmetry and exactly one zero in the symmetric disk.",
+      "static_interpretation": "Oscillatory and boundary-prescription-dependent Fourier inverse; no decaying Yukawa assignment."
+    }
+  },
+  "eps0p1_Pop-Sxi_xi1over6_m0_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over6_m0",
+    "xi": "1/6",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12"
+  },
+  "eps0p1_Pop-Sxi_xi1over6_m0_census": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over6_m0",
+    "xi": "1/6",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "origin": "Degenerate; excluded from the nonzero census."
+  },
+  "eps0p1_Pop-Sxi_xi1over6_m0.1_raw": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over6_m0.1",
+    "xi": "1/6",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12"
+  },
+  "eps0p1_Pop-Sxi_xi1over6_m0.1_census": {
+    "epsilon": "0p1",
+    "population": "Pop-Sxi_xi1over6_m0.1",
+    "xi": "1/6",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "origin": "Degenerate; excluded from the nonzero census."
+  },
+  "eps0p01_Pop-S0_m0_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0",
+    "xi": "0",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p01_Pop-S0_m0_census": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0",
+    "xi": "0",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p01_Pop-S0_m0.01_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0.01",
+    "xi": "0",
+    "mass_over_kappa": "0.01",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p01_Pop-S0_m0.01_census": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0.01",
+    "xi": "0",
+    "mass_over_kappa": "0.01",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p01_Pop-S0_m0.1_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0.1",
+    "xi": "0",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p01_Pop-S0_m0.1_census": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0.1",
+    "xi": "0",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p01_Pop-S0_m0.5_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0.5",
+    "xi": "0",
+    "mass_over_kappa": "0.5",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p01_Pop-S0_m0.5_census": {
+    "epsilon": "0p01",
+    "population": "Pop-S0_m0.5",
+    "xi": "0",
+    "mass_over_kappa": "0.5",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p01_Pop-Sxi_xi-1over2_m0_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi-1over2_m0",
+    "xi": "-1/2",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4"
+  },
+  "eps0p01_Pop-Sxi_xi-1over2_m0_census": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi-1over2_m0",
+    "xi": "-1/2",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p01_Pop-Sxi_xi-1over2_m0.1_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi-1over2_m0.1",
+    "xi": "-1/2",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4"
+  },
+  "eps0p01_Pop-Sxi_xi-1over2_m0.1_census": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi-1over2_m0.1",
+    "xi": "-1/2",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p01_Pop-Sxi_xi1over12_m0_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over12_m0",
+    "xi": "1/12",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24"
+  },
+  "eps0p01_Pop-Sxi_xi1over12_m0_census": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over12_m0",
+    "xi": "1/12",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24",
+    "nonzero_physical_poles": 1,
+    "nonreal_physical_poles": 0,
+    "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+    "simple": true,
+    "residue_sign": -1,
+    "local_coordinate_source": "r3_real_circles8192_eps0p01.json",
+    "local_coordinate_key": "Pop-Sxi_xi1over12_m0_FW_root0_certified",
+    "preserved_local_certificate": null
+  },
+  "eps0p01_Pop-Sxi_xi1over12_m0.1_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over12_m0.1",
+    "xi": "1/12",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24"
+  },
+  "eps0p01_Pop-Sxi_xi1over12_m0.1_census": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over12_m0.1",
+    "xi": "1/12",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24",
+    "nonzero_physical_poles": 1,
+    "nonreal_physical_poles": 0,
+    "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+    "simple": true,
+    "residue_sign": -1,
+    "local_coordinate_source": "r3_real_circles8192_eps0p01.json",
+    "local_coordinate_key": "Pop-Sxi_xi1over12_m0.1_FW_root0_certified",
+    "preserved_local_certificate": {
+      "population": "Pop-Sxi_xi1over12_m0.1",
+      "channel": "FW",
+      "sheet": "physical",
+      "z_over_kappa2": {
+        "real": [
+          "-28.17477624475867581487991089322285762670558855099078307796585747397084832980808933407",
+          "-27.87690595396678496720291481050224987327049438728224314958509733291925800313162584281"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "comparison_center": {
+        "real": [
+          "-28.02584109936273039104141285186255374998804146913651311377547740344505316646985758844",
+          "-28.02584109936273039104141285186255374998804146913651311377547740344505316646985758844"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "disk_radius": "0.1489351453959454238384980413603038767175470818542699641903800705257951633382317456266",
+      "residue_times_hkappa2": {
+        "real": [
+          "-3277.917575270776361795327525285797158899825281517708135880240168931969035472882011489",
+          "3232.43907338331692451119462594240873966895030864882773684982038245990293098924406448"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "residue_error_bound": "3255.17832432704664310814111597901655508433677695909865666332875389214209676213323837",
+      "omega_over_ckappa": [
+        {
+          "k_over_kappa": ".01",
+          "plus": {
+            "real": [
+              "-1.253196101126025779182042287442890458393483793976955226051452481119036441957581516364e-107",
+              "5.979180066583804536598824636472223435160136611302518838441679253557922298605863081401e-107"
+            ],
+            "imag": [
+              "5.279849046513241458583501519267993269815670829239975041246704587926546125024374847037",
+              "5.307982313907863409929913129510204543251165928358354134584321795839692473476378494441"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.979180066583804536598824636472223435160136611302518838441679253557922298605863081401e-107",
+              "1.253196101126025779182042287442890458393483793976955226051452481119036441957581516364e-107"
+            ],
+            "imag": [
+              "-5.307982313907863409929913129510204543251165928358354134584321795839692473476378494441",
+              "-5.279849046513241458583501519267993269815670829239975041246704587926546125024374847037"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": ".1",
+          "plus": {
+            "real": [
+              "-1.252975908153010941894593214697643898528883161987437086389091382423235796196141956958e-107",
+              "5.978129494024674190674958266024656405835643085557555862910470623389237253655367969255e-107"
+            ],
+            "imag": [
+              "5.278911436457973478965671276234906862943435758322555439283309310740045009274101511925",
+              "5.307049674231312093313789247256031099523466674290784836824979636934500147825536206951"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.978129494024674190674958266024656405835643085557555862910470623389237253655367969255e-107",
+              "1.252975908153010941894593214697643898528883161987437086389091382423235796196141956958e-107"
+            ],
+            "imag": [
+              "-5.307049674231312093313789247256031099523466674290784836824979636934500147825536206951",
+              "-5.278911436457973478965671276234906862943435758322555439283309310740045009274101511925"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": ".5",
+          "plus": {
+            "real": [
+              "-1.247626006256678878635242767451416224270525439995638887804335539985570809609144823171e-107",
+              "5.952604337388784896282224698104650561421446902166401087890464659571083713207167410812e-107"
+            ],
+            "imag": [
+              "5.256130321250300293699687414340663195872191075950042888844774730436697051117434393161",
+              "5.284389864947388210907215387000152190392351971801277388257902159372438858491980988126"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.952604337388784896282224698104650561421446902166401087890464659571083713207167410812e-107",
+              "1.247626006256678878635242767451416224270525439995638887804335539985570809609144823171e-107"
+            ],
+            "imag": [
+              "-5.284389864947388210907215387000152190392351971801277388257902159372438858491980988126",
+              "-5.256130321250300293699687414340663195872191075950042888844774730436697051117434393161"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "1",
+          "plus": {
+            "real": [
+              "-1.230757685269887138259204405118575953321775582213478697706865080776869558151266885754e-107",
+              "5.872123135356366731687961221496048658960806943642571435221604901972486216462105979236e-107"
+            ],
+            "imag": [
+              "5.184294161596811335706798355039764988759552588063456177706860726374518137406130466497",
+              "5.212943146127595722953970446458683787650732680383257604631680667547347811254441611662"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.872123135356366731687961221496048658960806943642571435221604901972486216462105979236e-107",
+              "1.230757685269887138259204405118575953321775582213478697706865080776869558151266885754e-107"
+            ],
+            "imag": [
+              "-5.212943146127595722953970446458683787650732680383257604631680667547347811254441611662",
+              "-5.184294161596811335706798355039764988759552588063456177706860726374518137406130466497"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "2",
+          "plus": {
+            "real": [
+              "-1.160835816686619435840603413055741056092789869918863030054376448591916202104912499255e-107",
+              "5.538515775362415167322859731963426335313908397752182467485230830733857292132780164835e-107"
+            ],
+            "imag": [
+              "4.886400101707471208127989446045995498930930724720921273978624989636866899447114491275",
+              "4.916785153406509770238343857519741671865385943333546868291661023287251716570609824942"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.538515775362415167322859731963426335313908397752182467485230830733857292132780164835e-107",
+              "1.160835816686619435840603413055741056092789869918863030054376448591916202104912499255e-107"
+            ],
+            "imag": [
+              "-4.916785153406509770238343857519741671865385943333546868291661023287251716570609824942",
+              "-4.886400101707471208127989446045995498930930724720921273978624989636866899447114491275"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "5",
+          "plus": {
+            "real": [
+              "-4.206744435590208666236345725918963264751256127180222974747304310783961977502581304883e-108",
+              "2.007098685664028516650293173350564464443117124332463099252149881966344806327659989829e-107"
+            ],
+            "imag": [
+              "1.696144437825618955681328025521780248871362902478807697636287484419534137753046025402",
+              "1.781790179779503615524273525195876384149934012149886061078639955022152845158881861852"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-2.007098685664028516650293173350564464443117124332463099252149881966344806327659989829e-107",
+              "4.206744435590208666236345725918963264751256127180222974747304310783961977502581304883e-108"
+            ],
+            "imag": [
+              "-1.781790179779503615524273525195876384149934012149886061078639955022152845158881861852",
+              "-1.696144437825618955681328025521780248871362902478807697636287484419534137753046025402"
+            ]
+          },
+          "plus_Im_sign": 1
+        }
+      ],
+      "reality": "Conjugation symmetry and exactly one zero in the symmetric disk.",
+      "static_interpretation": "Oscillatory and boundary-prescription-dependent Fourier inverse; no decaying Yukawa assignment."
+    }
+  },
+  "eps0p01_Pop-Sxi_xi1over6_m0_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over6_m0",
+    "xi": "1/6",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12"
+  },
+  "eps0p01_Pop-Sxi_xi1over6_m0_census": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over6_m0",
+    "xi": "1/6",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "origin": "Degenerate; excluded from the nonzero census."
+  },
+  "eps0p01_Pop-Sxi_xi1over6_m0.1_raw": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over6_m0.1",
+    "xi": "1/6",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12"
+  },
+  "eps0p01_Pop-Sxi_xi1over6_m0.1_census": {
+    "epsilon": "0p01",
+    "population": "Pop-Sxi_xi1over6_m0.1",
+    "xi": "1/6",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "origin": "Degenerate; excluded from the nonzero census."
+  },
+  "eps0p001_Pop-S0_m0_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0",
+    "xi": "0",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p001_Pop-S0_m0_census": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0",
+    "xi": "0",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p001_Pop-S0_m0.01_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0.01",
+    "xi": "0",
+    "mass_over_kappa": "0.01",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p001_Pop-S0_m0.01_census": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0.01",
+    "xi": "0",
+    "mass_over_kappa": "0.01",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p001_Pop-S0_m0.1_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0.1",
+    "xi": "0",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p001_Pop-S0_m0.1_census": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0.1",
+    "xi": "0",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p001_Pop-S0_m0.5_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0.5",
+    "xi": "0",
+    "mass_over_kappa": "0.5",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0"
+  },
+  "eps0p001_Pop-S0_m0.5_census": {
+    "epsilon": "0p001",
+    "population": "Pop-S0_m0.5",
+    "xi": "0",
+    "mass_over_kappa": "0.5",
+    "H_origin_coefficient": "1/12",
+    "H_infinity_coefficient": "0",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p001_Pop-Sxi_xi-1over2_m0_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi-1over2_m0",
+    "xi": "-1/2",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4"
+  },
+  "eps0p001_Pop-Sxi_xi-1over2_m0_census": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi-1over2_m0",
+    "xi": "-1/2",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p001_Pop-Sxi_xi-1over2_m0.1_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi-1over2_m0.1",
+    "xi": "-1/2",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4"
+  },
+  "eps0p001_Pop-Sxi_xi-1over2_m0.1_census": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi-1over2_m0.1",
+    "xi": "-1/2",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/3",
+    "H_infinity_coefficient": "1/4",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "reason": "Positive Stieltjes function plus nonnegative constant."
+  },
+  "eps0p001_Pop-Sxi_xi1over12_m0_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over12_m0",
+    "xi": "1/12",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24"
+  },
+  "eps0p001_Pop-Sxi_xi1over12_m0_census": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over12_m0",
+    "xi": "1/12",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24",
+    "nonzero_physical_poles": 1,
+    "nonreal_physical_poles": 0,
+    "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+    "simple": true,
+    "residue_sign": -1,
+    "local_coordinate_source": "r3_real_circles8192_eps0p001.json",
+    "local_coordinate_key": "Pop-Sxi_xi1over12_m0_FW_root0_certified",
+    "preserved_local_certificate": null
+  },
+  "eps0p001_Pop-Sxi_xi1over12_m0.1_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over12_m0.1",
+    "xi": "1/12",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24"
+  },
+  "eps0p001_Pop-Sxi_xi1over12_m0.1_census": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over12_m0.1",
+    "xi": "1/12",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "1/24",
+    "H_infinity_coefficient": "-1/24",
+    "nonzero_physical_poles": 1,
+    "nonreal_physical_poles": 0,
+    "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+    "simple": true,
+    "residue_sign": -1,
+    "local_coordinate_source": "r3_real_circles8192_eps0p001.json",
+    "local_coordinate_key": "Pop-Sxi_xi1over12_m0.1_FW_root0_certified",
+    "preserved_local_certificate": {
+      "population": "Pop-Sxi_xi1over12_m0.1",
+      "channel": "FW",
+      "sheet": "physical",
+      "z_over_kappa2": {
+        "real": [
+          "-30.02501640295478363272913434886963495627544103823566888728176706850492382822079781603",
+          "-29.52651204745687095217901235078353699787630314737942367707275353418585832387979547387"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "comparison_center": {
+        "real": [
+          "-29.77576422520582729245407334982658597707587209280754628217726030134539107605029664495",
+          "-29.77576422520582729245407334982658597707587209280754628217726030134539107605029664495"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "disk_radius": "0.2492521777489563402750609990430489791995689454281226051045067671595327521705011710795",
+      "residue_times_hkappa2": {
+        "real": [
+          "-109.2359309942512352052968967542193714562116547687491596654857617247907030560927528212",
+          "76.12995427164318807817666735067629377496399023853320821220464495588062504614657946529"
+        ],
+        "imag": [
+          "0.0",
+          "0.0"
+        ]
+      },
+      "residue_error_bound": "92.68294263294721161477296809747262562464336006146918843174469703310065244924531758654",
+      "omega_over_ckappa": [
+        {
+          "k_over_kappa": ".01",
+          "plus": {
+            "real": [
+              "-1.293690745390363448591686908076486020119933172832618219365489369743522968404297164991e-107",
+              "6.172385878165228433567582610984916154720003628279759209188904758098605383490393470153e-107"
+            ],
+            "imag": [
+              "5.433821127664847135548430672250263019211094487917310495634254895838191985936911998088",
+              "5.479499648960184360231496481997444117127892515066555844554040187733654492783934651381"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-6.172385878165228433567582610984916154720003628279759209188904758098605383490393470153e-107",
+              "1.293690745390363448591686908076486020119933172832618219365489369743522968404297164991e-107"
+            ],
+            "imag": [
+              "-5.479499648960184360231496481997444117127892515066555844554040187733654492783934651381",
+              "-5.433821127664847135548430672250263019211094487917310495634254895838191985936911998088"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": ".1",
+          "plus": {
+            "real": [
+              "-1.293477445973861759524529490252293756014481720245767807658207275246936383836302806242e-107",
+              "6.171368195762438543563836192275369559461505194159676304877744463351472191706789049679e-107"
+            ],
+            "imag": [
+              "5.4329100901318872232764685887816670936254700852429354885491788963524391655981875548",
+              "5.478596207328551023620017317854857721472989022567048442024174693627205306035080506678"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-6.171368195762438543563836192275369559461505194159676304877744463351472191706789049679e-107",
+              "1.293477445973861759524529490252293756014481720245767807658207275246936383836302806242e-107"
+            ],
+            "imag": [
+              "-5.478596207328551023620017317854857721472989022567048442024174693627205306035080506678",
+              "-5.4329100901318872232764685887816670936254700852429354885491788963524391655981875548"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": ".5",
+          "plus": {
+            "real": [
+              "-1.288295745673016060519465749590433103214037606596685579093012737340179946286837710282e-107",
+              "6.14664555329491923527049336505620791437694260131983809394528609805244447024185561163e-107"
+            ],
+            "imag": [
+              "5.410777397699601442381198201471832237978130812986288623768374322205665970134060555957",
+              "5.456648825328122912291452959985839882623136343050908898523320755591129927747251631224"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-6.14664555329491923527049336505620791437694260131983809394528609805244447024185561163e-107",
+              "1.288295745673016060519465749590433103214037606596685579093012737340179946286837710282e-107"
+            ],
+            "imag": [
+              "-5.456648825328122912291452959985839882623136343050908898523320755591129927747251631224",
+              "-5.410777397699601442381198201471832237978130812986288623768374322205665970134060555957"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "1",
+          "plus": {
+            "real": [
+              "-1.271966885057190676887106480046177008839094415192984385665761823785554253989760007845e-107",
+              "6.068738194808531680431498324855280222541765093306169721591094004849959657608418443511e-107"
+            ],
+            "imag": [
+              "5.341021629562725423000000403957642128305434078772260778364341664020423174457538808296",
+              "5.387487021140262907902925662151330716876698276720471244186390765564996709078654030844"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-6.068738194808531680431498324855280222541765093306169721591094004849959657608418443511e-107",
+              "1.271966885057190676887106480046177008839094415192984385665761823785554253989760007845e-107"
+            ],
+            "imag": [
+              "-5.387487021140262907902925662151330716876698276720471244186390765564996709078654030844",
+              "-5.341021629562725423000000403957642128305434078772260778364341664020423174457538808296"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "2",
+          "plus": {
+            "real": [
+              "-1.204439732877362642946674118609560177912207677351642384058199879079379282422373024631e-107",
+              "5.746556373540484445605962997962520407548423108406741001226612936262931514319311475692e-107"
+            ],
+            "imag": [
+              "5.052376871083240060336750306837776588169971506396396014094737488252347759587687707046",
+              "5.101471983942946601970977251439804913709125374260811127660074389032857211619195430709"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-5.746556373540484445605962997962520407548423108406741001226612936262931514319311475692e-107",
+              "1.204439732877362642946674118609560177912207677351642384058199879079379282422373024631e-107"
+            ],
+            "imag": [
+              "-5.101471983942946601970977251439804913709125374260811127660074389032857211619195430709",
+              "-5.052376871083240060336750306837776588169971506396396014094737488252347759587687707046"
+            ]
+          },
+          "plus_Im_sign": 1
+        },
+        {
+          "k_over_kappa": "5",
+          "plus": {
+            "real": [
+              "-5.292468840672505914034676558691683812841830690111252368310679976998321458527156138614e-108",
+              "2.525113521078745418494179160692887190802148120733188991278088428337457724185026948835e-107"
+            ],
+            "imag": [
+              "2.127560116061793200153972512050575610947697506853299298778102701050054826107211351194",
+              "2.241654835819909102343332757731228779028412053581133674772139522318717486339894834959"
+            ]
+          },
+          "minus": {
+            "real": [
+              "-2.525113521078745418494179160692887190802148120733188991278088428337457724185026948835e-107",
+              "5.292468840672505914034676558691683812841830690111252368310679976998321458527156138614e-108"
+            ],
+            "imag": [
+              "-2.241654835819909102343332757731228779028412053581133674772139522318717486339894834959",
+              "-2.127560116061793200153972512050575610947697506853299298778102701050054826107211351194"
+            ]
+          },
+          "plus_Im_sign": 1
+        }
+      ],
+      "reality": "Conjugation symmetry and exactly one zero in the symmetric disk.",
+      "static_interpretation": "Oscillatory and boundary-prescription-dependent Fourier inverse; no decaying Yukawa assignment."
+    }
+  },
+  "eps0p001_Pop-Sxi_xi1over6_m0_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over6_m0",
+    "xi": "1/6",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12"
+  },
+  "eps0p001_Pop-Sxi_xi1over6_m0_census": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over6_m0",
+    "xi": "1/6",
+    "mass_over_kappa": "0",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "origin": "Degenerate; excluded from the nonzero census."
+  },
+  "eps0p001_Pop-Sxi_xi1over6_m0.1_raw": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over6_m0.1",
+    "xi": "1/6",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12"
+  },
+  "eps0p001_Pop-Sxi_xi1over6_m0.1_census": {
+    "epsilon": "0p001",
+    "population": "Pop-Sxi_xi1over6_m0.1",
+    "xi": "1/6",
+    "mass_over_kappa": "0.1",
+    "H_origin_coefficient": "0",
+    "H_infinity_coefficient": "-1/12",
+    "nonzero_physical_poles": 0,
+    "nonreal_physical_poles": 0,
+    "origin": "Degenerate; excluded from the nonzero census."
+  },
+  "catalog": [
+    {
+      "epsilon": "0p1",
+      "population": "Pop-S0_m0",
+      "xi": "0",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-S0_m0.01",
+      "xi": "0",
+      "mass_over_kappa": "0.01",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-S0_m0.1",
+      "xi": "0",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-S0_m0.5",
+      "xi": "0",
+      "mass_over_kappa": "0.5",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-Sxi_xi-1over2_m0",
+      "xi": "-1/2",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/3",
+      "H_infinity_coefficient": "1/4",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-Sxi_xi-1over2_m0.1",
+      "xi": "-1/2",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/3",
+      "H_infinity_coefficient": "1/4",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-Sxi_xi1over12_m0",
+      "xi": "1/12",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/24",
+      "H_infinity_coefficient": "-1/24",
+      "nonzero_physical_poles": 1,
+      "nonreal_physical_poles": 0,
+      "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+      "simple": true,
+      "residue_sign": -1,
+      "local_coordinate_source": "r3_real_circles8192_eps0p1.json",
+      "local_coordinate_key": "Pop-Sxi_xi1over12_m0_FW_root0_certified",
+      "preserved_local_certificate": null
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-Sxi_xi1over12_m0.1",
+      "xi": "1/12",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/24",
+      "H_infinity_coefficient": "-1/24",
+      "nonzero_physical_poles": 1,
+      "nonreal_physical_poles": 0,
+      "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+      "simple": true,
+      "residue_sign": -1,
+      "local_coordinate_source": "r3_real_circles8192_eps0p1.json",
+      "local_coordinate_key": "Pop-Sxi_xi1over12_m0.1_FW_root0_certified",
+      "preserved_local_certificate": {
+        "population": "Pop-Sxi_xi1over12_m0.1",
+        "channel": "FW",
+        "sheet": "physical",
+        "z_over_kappa2": {
+          "real": [
+            "-22.80793490526968059014402943354306538685587260580390041014745581845686915227187923413",
+            "-22.70945976299023100280435121796227199761629324396106610256021192256121919875784407819"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "comparison_center": {
+          "real": [
+            "-22.75869733412995579647419032575266869223608292488248325635383387050904417551486165616",
+            "-22.75869733412995579647419032575266869223608292488248325635383387050904417551486165616"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "disk_radius": "0.04923757113972479366983910779039669461978968092141715379362194794782497675701757797393",
+        "residue_times_hkappa2": {
+          "real": [
+            "-155.104499404506510013503600487439069302583189761662415264413340334989326413564441568",
+            "86.53666134885469826254502038777759939294346011646802313171460245718259440829081338214"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "residue_error_bound": "120.8205803766806040691076416074967336126898064292523887318271945450802368850062397996",
+        "omega_over_ckappa": [
+          {
+            "k_over_kappa": ".01",
+            "plus": {
+              "real": [
+                "-1.127539067007048338220742177240239940090808109487463684716237882603473149930726549694e-107",
+                "5.379652161130582126319725240959171028542084164242569562402268972040257066163547834255e-107"
+              ],
+              "imag": [
+                "4.765433848348986472666964577687464940268667735351085863684152553539573947989344378977",
+                "4.775754904229244529724245285424992468023846418691990640802627835916455110178408769552"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.379652161130582126319725240959171028542084164242569562402268972040257066163547834255e-107",
+                "1.127539067007048338220742177240239940090808109487463684716237882603473149930726549694e-107"
+              ],
+              "imag": [
+                "-4.775754904229244529724245285424992468023846418691990640802627835916455110178408769552",
+                "-4.765433848348986472666964577687464940268667735351085863684152553539573947989344378977"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": ".1",
+            "plus": {
+              "real": [
+                "-1.127294329871979495767358312405632720395258794037148795618257913917216611125472266655e-107",
+                "5.378484484820193339315475241903353773787350008597350952519078068201825455818037509074e-107"
+              ],
+              "imag": [
+                "4.764395004928771751556237490701708268759358043664563247253519938842752835773886409117",
+                "4.77471830637888842043873163712461619647589203860475176482418608366329834153779806044"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.378484484820193339315475241903353773787350008597350952519078068201825455818037509074e-107",
+                "1.127294329871979495767358312405632720395258794037148795618257913917216611125472266655e-107"
+              ],
+              "imag": [
+                "-4.77471830637888842043873163712461619647589203860475176482418608366329834153779806044",
+                "-4.764395004928771751556237490701708268759358043664563247253519938842752835773886409117"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": ".5",
+            "plus": {
+              "real": [
+                "-1.121344965315153736171192467263865595959887789108447304381327430711394613814704285665e-107",
+                "5.350099205026352443039387094414825530670727234674124401556382489065519668125693163655e-107"
+              ],
+              "imag": [
+                "4.73914124741922320801726920124248213124919476880487075714543694394903416964685767012",
+                "4.749519439403283523541905839663907359918307650349537577295874763475420304781182439445"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.350099205026352443039387094414825530670727234674124401556382489065519668125693163655e-107",
+                "1.121344965315153736171192467263865595959887789108447304381327430711394613814704285665e-107"
+              ],
+              "imag": [
+                "-4.749519439403283523541905839663907359918307650349537577295874763475420304781182439445",
+                "-4.73914124741922320801726920124248213124919476880487075714543694394903416964685767012"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "1",
+            "plus": {
+              "real": [
+                "-1.102546307236364279165497347959257466570729892881738196566007041179146843062966280552e-107",
+                "5.260408085207013707842634630360174772091196674271319518215939925658162272695497154425e-107"
+              ],
+              "imag": [
+                "4.65934112970817269852048674144550747632326878474478647703374414001548835642611532261",
+                "4.669896669656586800883765251300069846306722872166443949290591913682763794733584137257"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.260408085207013707842634630360174772091196674271319518215939925658162272695497154425e-107",
+                "1.102546307236364279165497347959257466570729892881738196566007041179146843062966280552e-107"
+              ],
+              "imag": [
+                "-4.669896669656586800883765251300069846306722872166443949290591913682763794733584137257",
+                "-4.65934112970817269852048674144550747632326878474478647703374414001548835642611532261"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "2",
+            "plus": {
+              "real": [
+                "-1.023906086050934426145104266564237098748893370753433786822871533772531584954027355711e-107",
+                "4.885204202493706237189275990357665960005753796983081896604119225178980632003281048684e-107"
+              ],
+              "imag": [
+                "4.325443302482443937785732079034898036530237659055798611460572153350491225188380414807",
+                "4.33681160592314415445904921936667254238865325810318938886514888093179824024559394706"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-4.885204202493706237189275990357665960005753796983081896604119225178980632003281048684e-107",
+                "1.023906086050934426145104266564237098748893370753433786822871533772531584954027355711e-107"
+              ],
+              "imag": [
+                "-4.33681160592314415445904921936667254238865325810318938886514888093179824024559394706",
+                "-4.325443302482443937785732079034898036530237659055798611460572153350491225188380414807"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "5",
+            "plus": {
+              "real": [
+                "1.480562425137933658838108387161205626692319666969271512128535133598206855455417419575",
+                "1.513453083848247010864269318944444665807331872410346361703561143154545806165852395528"
+              ],
+              "imag": [
+                "0.0",
+                "0.0"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-1.513453083848247010864269318944444665807331872410346361703561143154545806165852395528",
+                "-1.480562425137933658838108387161205626692319666969271512128535133598206855455417419575"
+              ],
+              "imag": [
+                "0.0",
+                "0.0"
+              ]
+            },
+            "plus_Im_sign": 0
+          }
+        ],
+        "reality": "Conjugation symmetry and exactly one zero in the symmetric disk.",
+        "static_interpretation": "Oscillatory and boundary-prescription-dependent Fourier inverse; no decaying Yukawa assignment."
+      }
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-Sxi_xi1over6_m0",
+      "xi": "1/6",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "0",
+      "H_infinity_coefficient": "-1/12",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "origin": "Degenerate; excluded from the nonzero census."
+    },
+    {
+      "epsilon": "0p1",
+      "population": "Pop-Sxi_xi1over6_m0.1",
+      "xi": "1/6",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "0",
+      "H_infinity_coefficient": "-1/12",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "origin": "Degenerate; excluded from the nonzero census."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-S0_m0",
+      "xi": "0",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-S0_m0.01",
+      "xi": "0",
+      "mass_over_kappa": "0.01",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-S0_m0.1",
+      "xi": "0",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-S0_m0.5",
+      "xi": "0",
+      "mass_over_kappa": "0.5",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-Sxi_xi-1over2_m0",
+      "xi": "-1/2",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/3",
+      "H_infinity_coefficient": "1/4",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-Sxi_xi-1over2_m0.1",
+      "xi": "-1/2",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/3",
+      "H_infinity_coefficient": "1/4",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-Sxi_xi1over12_m0",
+      "xi": "1/12",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/24",
+      "H_infinity_coefficient": "-1/24",
+      "nonzero_physical_poles": 1,
+      "nonreal_physical_poles": 0,
+      "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+      "simple": true,
+      "residue_sign": -1,
+      "local_coordinate_source": "r3_real_circles8192_eps0p01.json",
+      "local_coordinate_key": "Pop-Sxi_xi1over12_m0_FW_root0_certified",
+      "preserved_local_certificate": null
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-Sxi_xi1over12_m0.1",
+      "xi": "1/12",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/24",
+      "H_infinity_coefficient": "-1/24",
+      "nonzero_physical_poles": 1,
+      "nonreal_physical_poles": 0,
+      "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+      "simple": true,
+      "residue_sign": -1,
+      "local_coordinate_source": "r3_real_circles8192_eps0p01.json",
+      "local_coordinate_key": "Pop-Sxi_xi1over12_m0.1_FW_root0_certified",
+      "preserved_local_certificate": {
+        "population": "Pop-Sxi_xi1over12_m0.1",
+        "channel": "FW",
+        "sheet": "physical",
+        "z_over_kappa2": {
+          "real": [
+            "-28.17477624475867581487991089322285762670558855099078307796585747397084832980808933407",
+            "-27.87690595396678496720291481050224987327049438728224314958509733291925800313162584281"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "comparison_center": {
+          "real": [
+            "-28.02584109936273039104141285186255374998804146913651311377547740344505316646985758844",
+            "-28.02584109936273039104141285186255374998804146913651311377547740344505316646985758844"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "disk_radius": "0.1489351453959454238384980413603038767175470818542699641903800705257951633382317456266",
+        "residue_times_hkappa2": {
+          "real": [
+            "-3277.917575270776361795327525285797158899825281517708135880240168931969035472882011489",
+            "3232.43907338331692451119462594240873966895030864882773684982038245990293098924406448"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "residue_error_bound": "3255.17832432704664310814111597901655508433677695909865666332875389214209676213323837",
+        "omega_over_ckappa": [
+          {
+            "k_over_kappa": ".01",
+            "plus": {
+              "real": [
+                "-1.253196101126025779182042287442890458393483793976955226051452481119036441957581516364e-107",
+                "5.979180066583804536598824636472223435160136611302518838441679253557922298605863081401e-107"
+              ],
+              "imag": [
+                "5.279849046513241458583501519267993269815670829239975041246704587926546125024374847037",
+                "5.307982313907863409929913129510204543251165928358354134584321795839692473476378494441"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.979180066583804536598824636472223435160136611302518838441679253557922298605863081401e-107",
+                "1.253196101126025779182042287442890458393483793976955226051452481119036441957581516364e-107"
+              ],
+              "imag": [
+                "-5.307982313907863409929913129510204543251165928358354134584321795839692473476378494441",
+                "-5.279849046513241458583501519267993269815670829239975041246704587926546125024374847037"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": ".1",
+            "plus": {
+              "real": [
+                "-1.252975908153010941894593214697643898528883161987437086389091382423235796196141956958e-107",
+                "5.978129494024674190674958266024656405835643085557555862910470623389237253655367969255e-107"
+              ],
+              "imag": [
+                "5.278911436457973478965671276234906862943435758322555439283309310740045009274101511925",
+                "5.307049674231312093313789247256031099523466674290784836824979636934500147825536206951"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.978129494024674190674958266024656405835643085557555862910470623389237253655367969255e-107",
+                "1.252975908153010941894593214697643898528883161987437086389091382423235796196141956958e-107"
+              ],
+              "imag": [
+                "-5.307049674231312093313789247256031099523466674290784836824979636934500147825536206951",
+                "-5.278911436457973478965671276234906862943435758322555439283309310740045009274101511925"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": ".5",
+            "plus": {
+              "real": [
+                "-1.247626006256678878635242767451416224270525439995638887804335539985570809609144823171e-107",
+                "5.952604337388784896282224698104650561421446902166401087890464659571083713207167410812e-107"
+              ],
+              "imag": [
+                "5.256130321250300293699687414340663195872191075950042888844774730436697051117434393161",
+                "5.284389864947388210907215387000152190392351971801277388257902159372438858491980988126"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.952604337388784896282224698104650561421446902166401087890464659571083713207167410812e-107",
+                "1.247626006256678878635242767451416224270525439995638887804335539985570809609144823171e-107"
+              ],
+              "imag": [
+                "-5.284389864947388210907215387000152190392351971801277388257902159372438858491980988126",
+                "-5.256130321250300293699687414340663195872191075950042888844774730436697051117434393161"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "1",
+            "plus": {
+              "real": [
+                "-1.230757685269887138259204405118575953321775582213478697706865080776869558151266885754e-107",
+                "5.872123135356366731687961221496048658960806943642571435221604901972486216462105979236e-107"
+              ],
+              "imag": [
+                "5.184294161596811335706798355039764988759552588063456177706860726374518137406130466497",
+                "5.212943146127595722953970446458683787650732680383257604631680667547347811254441611662"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.872123135356366731687961221496048658960806943642571435221604901972486216462105979236e-107",
+                "1.230757685269887138259204405118575953321775582213478697706865080776869558151266885754e-107"
+              ],
+              "imag": [
+                "-5.212943146127595722953970446458683787650732680383257604631680667547347811254441611662",
+                "-5.184294161596811335706798355039764988759552588063456177706860726374518137406130466497"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "2",
+            "plus": {
+              "real": [
+                "-1.160835816686619435840603413055741056092789869918863030054376448591916202104912499255e-107",
+                "5.538515775362415167322859731963426335313908397752182467485230830733857292132780164835e-107"
+              ],
+              "imag": [
+                "4.886400101707471208127989446045995498930930724720921273978624989636866899447114491275",
+                "4.916785153406509770238343857519741671865385943333546868291661023287251716570609824942"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.538515775362415167322859731963426335313908397752182467485230830733857292132780164835e-107",
+                "1.160835816686619435840603413055741056092789869918863030054376448591916202104912499255e-107"
+              ],
+              "imag": [
+                "-4.916785153406509770238343857519741671865385943333546868291661023287251716570609824942",
+                "-4.886400101707471208127989446045995498930930724720921273978624989636866899447114491275"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "5",
+            "plus": {
+              "real": [
+                "-4.206744435590208666236345725918963264751256127180222974747304310783961977502581304883e-108",
+                "2.007098685664028516650293173350564464443117124332463099252149881966344806327659989829e-107"
+              ],
+              "imag": [
+                "1.696144437825618955681328025521780248871362902478807697636287484419534137753046025402",
+                "1.781790179779503615524273525195876384149934012149886061078639955022152845158881861852"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-2.007098685664028516650293173350564464443117124332463099252149881966344806327659989829e-107",
+                "4.206744435590208666236345725918963264751256127180222974747304310783961977502581304883e-108"
+              ],
+              "imag": [
+                "-1.781790179779503615524273525195876384149934012149886061078639955022152845158881861852",
+                "-1.696144437825618955681328025521780248871362902478807697636287484419534137753046025402"
+              ]
+            },
+            "plus_Im_sign": 1
+          }
+        ],
+        "reality": "Conjugation symmetry and exactly one zero in the symmetric disk.",
+        "static_interpretation": "Oscillatory and boundary-prescription-dependent Fourier inverse; no decaying Yukawa assignment."
+      }
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-Sxi_xi1over6_m0",
+      "xi": "1/6",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "0",
+      "H_infinity_coefficient": "-1/12",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "origin": "Degenerate; excluded from the nonzero census."
+    },
+    {
+      "epsilon": "0p01",
+      "population": "Pop-Sxi_xi1over6_m0.1",
+      "xi": "1/6",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "0",
+      "H_infinity_coefficient": "-1/12",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "origin": "Degenerate; excluded from the nonzero census."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-S0_m0",
+      "xi": "0",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-S0_m0.01",
+      "xi": "0",
+      "mass_over_kappa": "0.01",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-S0_m0.1",
+      "xi": "0",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-S0_m0.5",
+      "xi": "0",
+      "mass_over_kappa": "0.5",
+      "H_origin_coefficient": "1/12",
+      "H_infinity_coefficient": "0",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-Sxi_xi-1over2_m0",
+      "xi": "-1/2",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/3",
+      "H_infinity_coefficient": "1/4",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-Sxi_xi-1over2_m0.1",
+      "xi": "-1/2",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/3",
+      "H_infinity_coefficient": "1/4",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "reason": "Positive Stieltjes function plus nonnegative constant."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-Sxi_xi1over12_m0",
+      "xi": "1/12",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "1/24",
+      "H_infinity_coefficient": "-1/24",
+      "nonzero_physical_poles": 1,
+      "nonreal_physical_poles": 0,
+      "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+      "simple": true,
+      "residue_sign": -1,
+      "local_coordinate_source": "r3_real_circles8192_eps0p001.json",
+      "local_coordinate_key": "Pop-Sxi_xi1over12_m0_FW_root0_certified",
+      "preserved_local_certificate": null
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-Sxi_xi1over12_m0.1",
+      "xi": "1/12",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "1/24",
+      "H_infinity_coefficient": "-1/24",
+      "nonzero_physical_poles": 1,
+      "nonreal_physical_poles": 0,
+      "pole_location": "Euclidean q>0, Lorentzian z=-q<0",
+      "simple": true,
+      "residue_sign": -1,
+      "local_coordinate_source": "r3_real_circles8192_eps0p001.json",
+      "local_coordinate_key": "Pop-Sxi_xi1over12_m0.1_FW_root0_certified",
+      "preserved_local_certificate": {
+        "population": "Pop-Sxi_xi1over12_m0.1",
+        "channel": "FW",
+        "sheet": "physical",
+        "z_over_kappa2": {
+          "real": [
+            "-30.02501640295478363272913434886963495627544103823566888728176706850492382822079781603",
+            "-29.52651204745687095217901235078353699787630314737942367707275353418585832387979547387"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "comparison_center": {
+          "real": [
+            "-29.77576422520582729245407334982658597707587209280754628217726030134539107605029664495",
+            "-29.77576422520582729245407334982658597707587209280754628217726030134539107605029664495"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "disk_radius": "0.2492521777489563402750609990430489791995689454281226051045067671595327521705011710795",
+        "residue_times_hkappa2": {
+          "real": [
+            "-109.2359309942512352052968967542193714562116547687491596654857617247907030560927528212",
+            "76.12995427164318807817666735067629377496399023853320821220464495588062504614657946529"
+          ],
+          "imag": [
+            "0.0",
+            "0.0"
+          ]
+        },
+        "residue_error_bound": "92.68294263294721161477296809747262562464336006146918843174469703310065244924531758654",
+        "omega_over_ckappa": [
+          {
+            "k_over_kappa": ".01",
+            "plus": {
+              "real": [
+                "-1.293690745390363448591686908076486020119933172832618219365489369743522968404297164991e-107",
+                "6.172385878165228433567582610984916154720003628279759209188904758098605383490393470153e-107"
+              ],
+              "imag": [
+                "5.433821127664847135548430672250263019211094487917310495634254895838191985936911998088",
+                "5.479499648960184360231496481997444117127892515066555844554040187733654492783934651381"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-6.172385878165228433567582610984916154720003628279759209188904758098605383490393470153e-107",
+                "1.293690745390363448591686908076486020119933172832618219365489369743522968404297164991e-107"
+              ],
+              "imag": [
+                "-5.479499648960184360231496481997444117127892515066555844554040187733654492783934651381",
+                "-5.433821127664847135548430672250263019211094487917310495634254895838191985936911998088"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": ".1",
+            "plus": {
+              "real": [
+                "-1.293477445973861759524529490252293756014481720245767807658207275246936383836302806242e-107",
+                "6.171368195762438543563836192275369559461505194159676304877744463351472191706789049679e-107"
+              ],
+              "imag": [
+                "5.4329100901318872232764685887816670936254700852429354885491788963524391655981875548",
+                "5.478596207328551023620017317854857721472989022567048442024174693627205306035080506678"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-6.171368195762438543563836192275369559461505194159676304877744463351472191706789049679e-107",
+                "1.293477445973861759524529490252293756014481720245767807658207275246936383836302806242e-107"
+              ],
+              "imag": [
+                "-5.478596207328551023620017317854857721472989022567048442024174693627205306035080506678",
+                "-5.4329100901318872232764685887816670936254700852429354885491788963524391655981875548"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": ".5",
+            "plus": {
+              "real": [
+                "-1.288295745673016060519465749590433103214037606596685579093012737340179946286837710282e-107",
+                "6.14664555329491923527049336505620791437694260131983809394528609805244447024185561163e-107"
+              ],
+              "imag": [
+                "5.410777397699601442381198201471832237978130812986288623768374322205665970134060555957",
+                "5.456648825328122912291452959985839882623136343050908898523320755591129927747251631224"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-6.14664555329491923527049336505620791437694260131983809394528609805244447024185561163e-107",
+                "1.288295745673016060519465749590433103214037606596685579093012737340179946286837710282e-107"
+              ],
+              "imag": [
+                "-5.456648825328122912291452959985839882623136343050908898523320755591129927747251631224",
+                "-5.410777397699601442381198201471832237978130812986288623768374322205665970134060555957"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "1",
+            "plus": {
+              "real": [
+                "-1.271966885057190676887106480046177008839094415192984385665761823785554253989760007845e-107",
+                "6.068738194808531680431498324855280222541765093306169721591094004849959657608418443511e-107"
+              ],
+              "imag": [
+                "5.341021629562725423000000403957642128305434078772260778364341664020423174457538808296",
+                "5.387487021140262907902925662151330716876698276720471244186390765564996709078654030844"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-6.068738194808531680431498324855280222541765093306169721591094004849959657608418443511e-107",
+                "1.271966885057190676887106480046177008839094415192984385665761823785554253989760007845e-107"
+              ],
+              "imag": [
+                "-5.387487021140262907902925662151330716876698276720471244186390765564996709078654030844",
+                "-5.341021629562725423000000403957642128305434078772260778364341664020423174457538808296"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "2",
+            "plus": {
+              "real": [
+                "-1.204439732877362642946674118609560177912207677351642384058199879079379282422373024631e-107",
+                "5.746556373540484445605962997962520407548423108406741001226612936262931514319311475692e-107"
+              ],
+              "imag": [
+                "5.052376871083240060336750306837776588169971506396396014094737488252347759587687707046",
+                "5.101471983942946601970977251439804913709125374260811127660074389032857211619195430709"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-5.746556373540484445605962997962520407548423108406741001226612936262931514319311475692e-107",
+                "1.204439732877362642946674118609560177912207677351642384058199879079379282422373024631e-107"
+              ],
+              "imag": [
+                "-5.101471983942946601970977251439804913709125374260811127660074389032857211619195430709",
+                "-5.052376871083240060336750306837776588169971506396396014094737488252347759587687707046"
+              ]
+            },
+            "plus_Im_sign": 1
+          },
+          {
+            "k_over_kappa": "5",
+            "plus": {
+              "real": [
+                "-5.292468840672505914034676558691683812841830690111252368310679976998321458527156138614e-108",
+                "2.525113521078745418494179160692887190802148120733188991278088428337457724185026948835e-107"
+              ],
+              "imag": [
+                "2.127560116061793200153972512050575610947697506853299298778102701050054826107211351194",
+                "2.241654835819909102343332757731228779028412053581133674772139522318717486339894834959"
+              ]
+            },
+            "minus": {
+              "real": [
+                "-2.525113521078745418494179160692887190802148120733188991278088428337457724185026948835e-107",
+                "5.292468840672505914034676558691683812841830690111252368310679976998321458527156138614e-108"
+              ],
+              "imag": [
+                "-2.241654835819909102343332757731228779028412053581133674772139522318717486339894834959",
+                "-2.127560116061793200153972512050575610947697506853299298778102701050054826107211351194"
+              ]
+            },
+            "plus_Im_sign": 1
+          }
+        ],
+        "reality": "Conjugation symmetry and exactly one zero in the symmetric disk.",
+        "static_interpretation": "Oscillatory and boundary-prescription-dependent Fourier inverse; no decaying Yukawa assignment."
+      }
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-Sxi_xi1over6_m0",
+      "xi": "1/6",
+      "mass_over_kappa": "0",
+      "H_origin_coefficient": "0",
+      "H_infinity_coefficient": "-1/12",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "origin": "Degenerate; excluded from the nonzero census."
+    },
+    {
+      "epsilon": "0p001",
+      "population": "Pop-Sxi_xi1over6_m0.1",
+      "xi": "1/6",
+      "mass_over_kappa": "0.1",
+      "H_origin_coefficient": "0",
+      "H_infinity_coefficient": "-1/12",
+      "nonzero_physical_poles": 0,
+      "nonreal_physical_poles": 0,
+      "origin": "Degenerate; excluded from the nonzero census."
+    }
+  ],
+  "coverage": {
+    "scalar_preparations": 30,
+    "nonzero_physical_poles": 6,
+    "nonreal_physical_poles": 0,
+    "missing_local_coordinate_records": [
+      "Pop-Sxi_xi1over12_m0",
+      "Pop-Sxi_xi1over12_m0",
+      "Pop-Sxi_xi1over12_m0"
+    ],
+    "all_R3_channels_complete": false,
+    "adjacent_census_complete": false,
+    "independent_verification_complete": false
+  }
+}

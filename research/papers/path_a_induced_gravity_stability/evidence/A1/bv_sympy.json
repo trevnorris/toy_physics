@@ -1,0 +1,142 @@
+{
+  "master_function": {
+    "integral": "Integral(exp(-alpha*u*(1 - alpha)), (alpha, 0, 1))",
+    "closed": "sqrt(pi)*exp(-u/4)*erfi(sqrt(u)/2)/sqrt(u)",
+    "ODE_operand": "2*u*(1/(2*u) - sqrt(pi)*exp(-u/4)*erfi(sqrt(u)/2)/(4*sqrt(u)) - sqrt(pi)*exp(-u/4)*erfi(sqrt(u)/2)/(2*u**(3/2))) + sqrt(pi)*(u/2 + 1)*exp(-u/4)*erfi(sqrt(u)/2)/sqrt(u)",
+    "ODE_residual": "0",
+    "derivative_in_f_basis": "(-f*(u/2 + 1) + 1)/(2*u)",
+    "second_derivative_in_f_basis": "(f*u**2 + 4*f*u + 12*f - 2*u - 12)/(16*u**2)"
+  },
+  "metric_Duhamel_probes": {
+    "TT_heat_pair_after_a0": "f + u*xi - 1",
+    "TT_local_R_pair": "u*(xi - 1/6)",
+    "TT_C2_pair_over_Q4": 2,
+    "conformal_vertex_d": "-2*alpha*(1 - alpha) - 6*xi + 2",
+    "conformal_Gaussian_bubble_integrand": "4*alpha**4*u**2 - 8*alpha**3*u**2 - 24*alpha**2*u**2*xi + 12*alpha**2*u**2 + 24*alpha**2*u + 24*alpha*u**2*xi - 8*alpha*u**2 - 24*alpha*u + 36*u**2*xi**2 - 24*u**2*xi + 4*u**2 - 48*u*xi + 18*u + 24",
+    "conformal_bubble_in_f_basis": "(144*f*u**2*xi**2 - 72*f*u**2*xi + 9*f*u**2 - 144*f*u*xi + 36*f*u + 60*f - 48*u*xi + 14*u + 36)/4",
+    "conformal_contact": "-u*(8 - 36*xi) - 8",
+    "conformal_a0_pair": 16,
+    "conformal_a1_pair": "u*(2 - 12*xi)",
+    "conformal_R2_pair_over_Q4": 72,
+    "scalar_F_W": "(6*f + u - 6)/(12*u**2)",
+    "scalar_F_R": "(144*f*u**2*xi**2 - 72*f*u**2*xi + 9*f*u**2 - 144*f*u*xi + 36*f*u + 60*f + 144*u*xi - 26*u - 60)/(288*u**2)"
+  },
+  "universal_BV_coefficients": {
+    "Ricci2": "(6*f + u - 6)/(6*u**2)",
+    "R2": "(3*f*u**2 + 12*f*u - 12*f - 14*u + 12)/(96*u**2)",
+    "R_E": "-(f*u + 2*f - 2)/(4*u)",
+    "E2": "f/2",
+    "Omega2": "-(f - 1)/(2*u)",
+    "RE_probe_heat_remainder_over_s": "-4*f - 2*u*(f + (-f*(u/2 + 1) + 1)/(2*u)) + 4",
+    "connection_probe_heat_remainder_over_s": "2 - 2*f",
+    "scalar_reconstruction_difference": "0"
+  },
+  "signed_spin_form_factors": {
+    "scalar": {
+      "A1": "1/6 - xi",
+      "FW": "(6*f + u - 6)/(12*u**2)",
+      "FR": "(144*f*u**2*xi**2 - 72*f*u**2*xi + 9*f*u**2 - 144*f*u*xi + 36*f*u + 60*f + 144*u*xi - 26*u - 60)/(288*u**2)"
+    },
+    "Dirac": {
+      "A1": "1/3",
+      "FW": "-(3*f*u + 12*f - u - 12)/(6*u**2)",
+      "FR": "-(3*f*u + 30*f + 2*u - 30)/(36*u**2)"
+    },
+    "Maxwell": {
+      "A1": "-2/3",
+      "FW": "(3*f*u**2 + 12*f*u + 12*f - 10*u - 12)/(12*u**2)",
+      "FR": "-(3*f*u**2 + 12*f*u - 60*f - 22*u + 60)/(144*u**2)"
+    }
+  },
+  "scalar_FW_expansions": {
+    "small_u": "1/120 - u/1680 + u**2/30240 - u**3/665280 + u**4/17297280 + O(u**5)",
+    "large_positive_u": "12/u**5 + 2/u**4 + u**(-3) - 1/(2*u**2) + 1/(12*u) + O(u**(-6), (u, oo))",
+    "large_u_scope": "Positive real u; not a uniform complex-plane/Stokes-sector assertion"
+  },
+  "scalar_FR_expansions": {
+    "small_u": "1/72 - xi/6 + xi**2/2 + u*(-xi**2/12 + xi/30 - 17/5040) + u**2*(xi**2/120 - xi/280 + 1/2592) + u**3*(-xi**2/1680 + xi/3780 - 59/1995840) + u**4*(xi**2/30240 - xi/66528 + 89/51891840) + O(u**5)",
+    "large_positive_u": "(1680*xi**2 - 960*xi + 140)/u**5 + (120*xi**2 - 72*xi + 34/3)/u**4 + (12*xi**2 - 8*xi + 5/3)/u**3 + (2*xi**2 - 2*xi + 1/6)/u**2 + (xi**2 - 1/36)/u + O(u**(-6), (u, oo))",
+    "large_u_scope": "Positive real u; not a uniform complex-plane/Stokes-sector assertion"
+  },
+  "Dirac_FW_expansions": {
+    "small_u": "1/20 - u/168 + u**2/2160 - u**3/36960 + u**4/786240 + O(u**5)",
+    "large_positive_u": "-168/u**5 - 20/u**4 - 6/u**3 + u**(-2) + 1/(6*u) + O(u**(-6), (u, oo))",
+    "large_u_scope": "Positive real u; not a uniform complex-plane/Stokes-sector assertion"
+  },
+  "Dirac_FR_expansions": {
+    "small_u": "-u/2520 + u**2/22680 - u**3/332640 + u**4/6486480 + O(u**5)",
+    "large_positive_u": "-40/u**5 - 16/(3*u**4) - 2/u**3 + 2/(3*u**2) - 1/(18*u) + O(u**(-6), (u, oo))",
+    "large_u_scope": "Positive real u; not a uniform complex-plane/Stokes-sector assertion"
+  },
+  "Maxwell_FW_expansions": {
+    "small_u": "1/10 - 11*u/420 + 23*u**2/7560 - 13*u**3/55440 + 59*u**4/4324320 + O(u**5)",
+    "large_positive_u": "1104/u**5 + 88/u**4 + 12/u**3 + 2/u**2 - 1/(3*u) + O(u**(-6), (u, oo))",
+    "large_u_scope": "Positive real u; not a uniform complex-plane/Stokes-sector assertion"
+  },
+  "Maxwell_FR_expansions": {
+    "small_u": "u/630 - u**2/4536 + u**3/55440 - u**4/926640 + O(u**5)",
+    "large_positive_u": "-80/u**5 - 16/(3*u**4) - 2/(3*u**2) + 1/(9*u) + O(u**(-6), (u, oo))",
+    "large_u_scope": "Positive real u; not a uniform complex-plane/Stokes-sector assertion"
+  },
+  "local_limits": {
+    "scalar": {
+      "A1": "1/6 - xi",
+      "FW": "1/120",
+      "FR": "xi**2/2 - xi/6 + 1/72"
+    },
+    "Dirac": {
+      "A1": "1/3",
+      "FW": "1/20",
+      "FR": "0"
+    },
+    "Maxwell": {
+      "A1": "-2/3",
+      "FW": "1/10",
+      "FR": "0"
+    }
+  },
+  "master_large_u": {
+    "ansatz": "a1/u + a2/u**2 + a3/u**3 + a4/u**4 + a5/u**5 + a6/u**6 + a7/u**7 + a8/u**8 + a9/u**9",
+    "solved_coefficients": {
+      "a1": "2",
+      "a2": "4",
+      "a3": "24",
+      "a4": "240",
+      "a5": "3360",
+      "a6": "60480",
+      "a7": "1330560",
+      "a8": "34594560",
+      "a9": "1037836800"
+    },
+    "expansion": "2/u + 4/u**2 + 24/u**3 + 240/u**4 + 3360/u**5 + 60480/u**6 + 1330560/u**7 + 34594560/u**8 + 1037836800/u**9",
+    "ODE_remainder": "-17643225600/u**9"
+  },
+  "saved_E2_local_comparison": [
+    {
+      "key": "a1_R_coefficient",
+      "new_operand": "N0*(1/6 - xi) - 2*N1/3 + Nhalf/3",
+      "saved_E2_operand": "-N0*xi + N0/6 - 2*N1/3 + Nhalf/3",
+      "difference": "0"
+    },
+    {
+      "key": "a2_C2_coefficient",
+      "new_operand": "N0/120 + N1/10 + Nhalf/20",
+      "saved_E2_operand": "N0/120 + N1/10 + Nhalf/20",
+      "difference": "0"
+    },
+    {
+      "key": "a2_R2_coefficient",
+      "new_operand": "N0*(xi**2/2 - xi/6 + 1/72)",
+      "saved_E2_operand": "N0*xi**2/2 - N0*xi/6 + N0/72",
+      "difference": "0"
+    }
+  ],
+  "coverage": {
+    "route": "A, covariant quadratic-curvature heat trace",
+    "flat_space_full_momentum_Hessian": "Curvature expansion to quadratic order is exact for the flat-space metric two-point function",
+    "Route_B": "not computed by this script",
+    "Wolfram_crosscheck": "separate serial job required",
+    "regulated_s_integrals": "not evaluated here",
+    "pole_census": "not computed here"
+  }
+}

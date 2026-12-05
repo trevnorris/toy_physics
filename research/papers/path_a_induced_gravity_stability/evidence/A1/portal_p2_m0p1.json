@@ -1,0 +1,463 @@
+{
+  "scope": {
+    "portal": "P2",
+    "M_bulk_over_Lambda": "0.1",
+    "alpha_bulk": 1,
+    "coefficient_definition": "Delta c/c = coefficient*g_bulk^2 + O(g_bulk^4)",
+    "P1_sign_convention": "Supplied Zs-Z0 convention with the Euclidean loop numerator recorded by portal_algebra",
+    "P2_PV_sign": "+Tr log of the complex scalar operator",
+    "P2_proper_time_sign": "Literal user-supplied +integral ds/s Tr exp(-sP), opposite +Tr log",
+    "IR_prescription": "Common Lorentz-covariant IR limit M->0+; subtract the alpha=0 integrand before radial integration to make the speed difference IR-integrable. This adds a symmetry-proven zero to the regulated speed difference, not a UV counterterm.",
+    "alpha0_PV_control_operands": {
+      "P1_single_species_frequency_first_boundary_term": "1/(48*pi**2)",
+      "P2_single_species_frequency_first_boundary_term": "1/(120*pi**2)",
+      "weights": [
+        1,
+        "(m**2 - m2**2)/(-m1**2 + m2**2)",
+        "(-m**2 + m1**2)/(-m1**2 + m2**2)"
+      ],
+      "weight_sum": "0",
+      "mass_squared_moment": "0",
+      "P1_PV_covariant_speed": "0",
+      "P2_PV_covariant_speed": "0",
+      "massless_IR_definition": "Common Lorentz-covariant IR limit M->0+; subtract the alpha=0 integrand before radial integration to make the speed difference IR-integrable. This adds a symmetry-proven zero to the regulated speed difference, not a UV counterterm."
+    },
+    "alpha0_PT_control_operands": {
+      "P1_radial_operands": [
+        "sqrt(pi)/(4*u**(3/2))",
+        "-sqrt(pi)/(4*u**(3/2))"
+      ],
+      "P1_radial_sum": "0",
+      "P2_radial_operands": [
+        "-sqrt(pi)/(6*sqrt(u))",
+        "sqrt(pi)/(6*sqrt(u))"
+      ],
+      "P2_radial_sum": "0",
+      "scope": "Identities hold at every proper time before the lower cutoff and mass factor are integrated."
+    },
+    "bound_scope": "Leading one-loop bound only; finite-precision estimates are not exact decimal certificates."
+  },
+  "PV_20_40_dps40": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      20,
+      40
+    ],
+    "working_dps": 40,
+    "weights": [
+      "1.0",
+      "-1.333325",
+      "0.333325"
+    ],
+    "speed_coefficient": "0.007875469796798107713853828596104410509982",
+    "quadrature_error_estimate": "1.0e-46",
+    "g_bound_one_loop": "0.0000003563376937365081647026843376341153381622"
+  },
+  "PV_40_80_dps40": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      40,
+      80
+    ],
+    "working_dps": 40,
+    "weights": [
+      "1.0",
+      "-1.33333125",
+      "0.33333125"
+    ],
+    "speed_coefficient": "0.01326845141371500307693879840239836330098",
+    "quadrature_error_estimate": "1.0e-45",
+    "g_bound_one_loop": "0.0000002745300446835199895184554164805601147821"
+  },
+  "PV_80_160_dps40": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      80,
+      160
+    ],
+    "working_dps": 40,
+    "weights": [
+      "1.0",
+      "-1.3333328125",
+      "0.3333328125"
+    ],
+    "speed_coefficient": "0.0211163148968022695052196083130610577661",
+    "quadrature_error_estimate": "1.00000000001e-47",
+    "g_bound_one_loop": "0.0000002176160560385704301937721532730466894932"
+  },
+  "PV_160_320_dps40": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      160,
+      320
+    ],
+    "working_dps": 40,
+    "weights": [
+      "1.0",
+      "-1.333333203125",
+      "0.333333203125"
+    ],
+    "speed_coefficient": "0.03237501402041566759881763124970698894633",
+    "quadrature_error_estimate": "1.0001000001e-49",
+    "g_bound_one_loop": "0.0000001757498720101165982767478525531793717387"
+  },
+  "PT_1_dps40": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 1,
+    "working_dps": 40,
+    "speed_coefficient": "0.00005482388987344422175385927782549993079538",
+    "quadrature_error_estimate": "1.0e-42",
+    "g_bound_one_loop": "0.000004270857457136376968936992911881725017528"
+  },
+  "PT_2_dps40": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 2,
+    "working_dps": 40,
+    "speed_coefficient": "-0.0002714496994999427350887535381180831800376",
+    "quadrature_error_estimate": "1.0000000001e-42",
+    "g_bound_one_loop": "0.00000191935503977793431864101698445108456906"
+  },
+  "PT_4_dps40": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 4,
+    "working_dps": 40,
+    "speed_coefficient": "-0.001187135258618669254126979827880066028672",
+    "quadrature_error_estimate": "1.10000001e-47",
+    "g_bound_one_loop": "0.0000009178038983332515397782589522433087993369"
+  },
+  "PT_8_dps40": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 8,
+    "working_dps": 40,
+    "speed_coefficient": "-0.002964311147595164056124586916038222472775",
+    "quadrature_error_estimate": "1.000010001e-54",
+    "g_bound_one_loop": "0.0000005808153778845548445879186216696898960372"
+  },
+  "PV_20_40_dps60": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      20,
+      40
+    ],
+    "working_dps": 60,
+    "weights": [
+      "1.0",
+      "-1.333325",
+      "0.333325"
+    ],
+    "speed_coefficient": "0.00787546979679810771385382859610441050998171750968588801692618",
+    "quadrature_error_estimate": "1.0010100011e-63",
+    "g_bound_one_loop": "0.000000356337693736508164702684337634115338162245845006383983533425"
+  },
+  "PV_40_80_dps60": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      40,
+      80
+    ],
+    "working_dps": 60,
+    "weights": [
+      "1.0",
+      "-1.33333125",
+      "0.33333125"
+    ],
+    "speed_coefficient": "0.0132684514137150030769387984023983633009816845189122382462439",
+    "quadrature_error_estimate": "1.00000010021e-63",
+    "g_bound_one_loop": "0.000000274530044683519989518455416480560114782079294123696927655656"
+  },
+  "PV_80_160_dps60": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      80,
+      160
+    ],
+    "working_dps": 60,
+    "weights": [
+      "1.0",
+      "-1.3333328125",
+      "0.3333328125"
+    ],
+    "speed_coefficient": "0.0211163148968022695052196083130610577661011237314318560165775",
+    "quadrature_error_estimate": "1.00000010021e-62",
+    "g_bound_one_loop": "0.000000217616056038570430193772153273046689493170129635632826311168"
+  },
+  "PV_160_320_dps60": {
+    "regulator": "PV",
+    "mass_pair_over_Lambda": [
+      160,
+      320
+    ],
+    "working_dps": 60,
+    "weights": [
+      "1.0",
+      "-1.333333203125",
+      "0.333333203125"
+    ],
+    "speed_coefficient": "0.0323750140204156675988176312497069889463261660724737255041686",
+    "quadrature_error_estimate": "1.111e-70",
+    "g_bound_one_loop": "0.000000175749872010116598276747852553179371738676517062671458267607"
+  },
+  "PT_1_dps60": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 1,
+    "working_dps": 60,
+    "speed_coefficient": "0.0000548238898734442217538592778254999307953785452290008649845722",
+    "quadrature_error_estimate": "1.0000000001e-63",
+    "g_bound_one_loop": "0.00000427085745713637696893699291188172501752803293572315616022122"
+  },
+  "PT_2_dps60": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 2,
+    "working_dps": 60,
+    "speed_coefficient": "-0.000271449699499942735088753538118083180037619614227407309548719",
+    "quadrature_error_estimate": "1.00001e-73",
+    "g_bound_one_loop": "0.00000191935503977793431864101698445108456906018692523309191176937"
+  },
+  "PT_4_dps60": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 4,
+    "working_dps": 60,
+    "speed_coefficient": "-0.00118713525861866925412697982788006602867191975087143014762219",
+    "quadrature_error_estimate": "1.0000001e-73",
+    "g_bound_one_loop": "0.000000917803898333251539778258952243308799336876722368084206096842"
+  },
+  "PT_8_dps60": {
+    "regulator": "proper_time",
+    "Lambda_pt_over_Lambda": 8,
+    "working_dps": 60,
+    "speed_coefficient": "-0.00296431114759516405612458691603822247277476568982438011385541",
+    "quadrature_error_estimate": "1.0000000001e-63",
+    "g_bound_one_loop": "0.000000580815377884554844587918621669689896037211340305056976032923"
+  },
+  "precision_comparisons": [
+    {
+      "regulator": "PV",
+      "first": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          20,
+          40
+        ],
+        "working_dps": 40,
+        "weights": [
+          "1.0",
+          "-1.333325",
+          "0.333325"
+        ],
+        "speed_coefficient": "0.007875469796798107713853828596104410509982",
+        "quadrature_error_estimate": "1.0e-46",
+        "g_bound_one_loop": "0.0000003563376937365081647026843376341153381622"
+      },
+      "second": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          20,
+          40
+        ],
+        "working_dps": 60,
+        "weights": [
+          "1.0",
+          "-1.333325",
+          "0.333325"
+        ],
+        "speed_coefficient": "0.00787546979679810771385382859610441050998171750968588801692618",
+        "quadrature_error_estimate": "1.0010100011e-63",
+        "g_bound_one_loop": "0.000000356337693736508164702684337634115338162245845006383983533425"
+      },
+      "coefficient_difference": "-2.8249031411198307382e-43"
+    },
+    {
+      "regulator": "PV",
+      "first": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          40,
+          80
+        ],
+        "working_dps": 40,
+        "weights": [
+          "1.0",
+          "-1.33333125",
+          "0.33333125"
+        ],
+        "speed_coefficient": "0.01326845141371500307693879840239836330098",
+        "quadrature_error_estimate": "1.0e-45",
+        "g_bound_one_loop": "0.0000002745300446835199895184554164805601147821"
+      },
+      "second": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          40,
+          80
+        ],
+        "working_dps": 60,
+        "weights": [
+          "1.0",
+          "-1.33333125",
+          "0.33333125"
+        ],
+        "speed_coefficient": "0.0132684514137150030769387984023983633009816845189122382462439",
+        "quadrature_error_estimate": "1.00000010021e-63",
+        "g_bound_one_loop": "0.000000274530044683519989518455416480560114782079294123696927655656"
+      },
+      "coefficient_difference": "1.6845189122382462439e-42"
+    },
+    {
+      "regulator": "PV",
+      "first": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          80,
+          160
+        ],
+        "working_dps": 40,
+        "weights": [
+          "1.0",
+          "-1.3333328125",
+          "0.3333328125"
+        ],
+        "speed_coefficient": "0.0211163148968022695052196083130610577661",
+        "quadrature_error_estimate": "1.00000000001e-47",
+        "g_bound_one_loop": "0.0000002176160560385704301937721532730466894932"
+      },
+      "second": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          80,
+          160
+        ],
+        "working_dps": 60,
+        "weights": [
+          "1.0",
+          "-1.3333328125",
+          "0.3333328125"
+        ],
+        "speed_coefficient": "0.0211163148968022695052196083130610577661011237314318560165775",
+        "quadrature_error_estimate": "1.00000010021e-62",
+        "g_bound_one_loop": "0.000000217616056038570430193772153273046689493170129635632826311168"
+      },
+      "coefficient_difference": "1.1237314318560165775e-42"
+    },
+    {
+      "regulator": "PV",
+      "first": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          160,
+          320
+        ],
+        "working_dps": 40,
+        "weights": [
+          "1.0",
+          "-1.333333203125",
+          "0.333333203125"
+        ],
+        "speed_coefficient": "0.03237501402041566759881763124970698894633",
+        "quadrature_error_estimate": "1.0001000001e-49",
+        "g_bound_one_loop": "0.0000001757498720101165982767478525531793717387"
+      },
+      "second": {
+        "regulator": "PV",
+        "mass_pair_over_Lambda": [
+          160,
+          320
+        ],
+        "working_dps": 60,
+        "weights": [
+          "1.0",
+          "-1.333333203125",
+          "0.333333203125"
+        ],
+        "speed_coefficient": "0.0323750140204156675988176312497069889463261660724737255041686",
+        "quadrature_error_estimate": "1.111e-70",
+        "g_bound_one_loop": "0.000000175749872010116598276747852553179371738676517062671458267607"
+      },
+      "coefficient_difference": "-3.8339275262744958314e-42"
+    },
+    {
+      "regulator": "proper_time",
+      "first": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 1,
+        "working_dps": 40,
+        "speed_coefficient": "0.00005482388987344422175385927782549993079538",
+        "quadrature_error_estimate": "1.0e-42",
+        "g_bound_one_loop": "0.000004270857457136376968936992911881725017528"
+      },
+      "second": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 1,
+        "working_dps": 60,
+        "speed_coefficient": "0.0000548238898734442217538592778254999307953785452290008649845722",
+        "quadrature_error_estimate": "1.0000000001e-63",
+        "g_bound_one_loop": "0.00000427085745713637696893699291188172501752803293572315616022122"
+      },
+      "coefficient_difference": "-1.4547709991350154278e-45"
+    },
+    {
+      "regulator": "proper_time",
+      "first": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 2,
+        "working_dps": 40,
+        "speed_coefficient": "-0.0002714496994999427350887535381180831800376",
+        "quadrature_error_estimate": "1.0000000001e-42",
+        "g_bound_one_loop": "0.00000191935503977793431864101698445108456906"
+      },
+      "second": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 2,
+        "working_dps": 60,
+        "speed_coefficient": "-0.000271449699499942735088753538118083180037619614227407309548719",
+        "quadrature_error_estimate": "1.00001e-73",
+        "g_bound_one_loop": "0.00000191935503977793431864101698445108456906018692523309191176937"
+      },
+      "coefficient_difference": "-1.9614227407309548719e-44"
+    },
+    {
+      "regulator": "proper_time",
+      "first": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 4,
+        "working_dps": 40,
+        "speed_coefficient": "-0.001187135258618669254126979827880066028672",
+        "quadrature_error_estimate": "1.10000001e-47",
+        "g_bound_one_loop": "0.0000009178038983332515397782589522433087993369"
+      },
+      "second": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 4,
+        "working_dps": 60,
+        "speed_coefficient": "-0.00118713525861866925412697982788006602867191975087143014762219",
+        "quadrature_error_estimate": "1.0000001e-73",
+        "g_bound_one_loop": "0.000000917803898333251539778258952243308799336876722368084206096842"
+      },
+      "coefficient_difference": "8.024912856985237781e-44"
+    },
+    {
+      "regulator": "proper_time",
+      "first": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 8,
+        "working_dps": 40,
+        "speed_coefficient": "-0.002964311147595164056124586916038222472775",
+        "quadrature_error_estimate": "1.000010001e-54",
+        "g_bound_one_loop": "0.0000005808153778845548445879186216696898960372"
+      },
+      "second": {
+        "regulator": "proper_time",
+        "Lambda_pt_over_Lambda": 8,
+        "working_dps": 60,
+        "speed_coefficient": "-0.00296431114759516405612458691603822247277476568982438011385541",
+        "quadrature_error_estimate": "1.0000000001e-63",
+        "g_bound_one_loop": "0.000000580815377884554844587918621669689896037211340305056976032923"
+      },
+      "coefficient_difference": "2.3431017561988614459e-43"
+    }
+  ],
+  "coverage": {
+    "independent_Wolfram_numeric_check": "outstanding",
+    "P2_full_momentum_Pi": "Ward vertices derived; full finite-momentum polarization not sampled by this script",
+    "all_stage_A1_complete": false
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "vaclog": {
+    "tex": "-1.56974",
+    "value": "-1.5697444312936435",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "vacuum_log"
+  },
+  "planck5n2": {
+    "tex": "2.33",
+    "value": "2.3344660274802784",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "sqrt(gravity_5_2)"
+  },
+  "planck4n2": {
+    "tex": "2.61",
+    "value": "2.609032200648512",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "sqrt(gravity_4_2)"
+  },
+  "planck10n2": {
+    "tex": "1.65",
+    "value": "1.6494776365058674",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "sqrt(gravity_10_2)"
+  },
+  "planck20n2": {
+    "tex": "1.1662",
+    "value": "1.1662109820104587",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_scale_20_2"
+  },
+  "planck50n2": {
+    "tex": "0.7375",
+    "value": "0.7375212612395261",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_scale_50_2"
+  },
+  "planck100n2": {
+    "tex": "0.5215",
+    "value": "0.5214932466196903",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_scale_100_2"
+  },
+  "crossing2": {
+    "tex": "27.20",
+    "value": "27.199160850963164",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_crossing_2"
+  },
+  "first2": {
+    "tex": "28",
+    "value": "28",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_first_2"
+  },
+  "radius2": {
+    "tex": "512",
+    "value": "512",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selector": "common contour for both channels, ratio .05"
+  },
+  "margin2": {
+    "tex": "0.032",
+    "value": "0.032",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selector": "largest exterior remainder ratio, rounded upward to 0.001"
+  },
+  "PathB2lower": {
+    "tex": "0.43984375",
+    "value": "0.43984375",
+    "source": "evidence/A3a/transition_PathB2.jsonl",
+    "sha256": "55dbdd94a40c9951e229ae5cccbc8c6718764ed5e62d2043c283ed34faca6184",
+    "selector": "first detected complex spin-two birth, lower"
+  },
+  "PathB2upper": {
+    "tex": "0.440625",
+    "value": "0.440625",
+    "source": "evidence/A3a/transition_PathB2.jsonl",
+    "sha256": "55dbdd94a40c9951e229ae5cccbc8c6718764ed5e62d2043c283ed34faca6184",
+    "selector": "first detected complex spin-two birth, upper"
+  },
+  "Mix12lower": {
+    "tex": "0.39296875",
+    "value": "0.39296875",
+    "source": "evidence/A3a/transition_Mix12.jsonl",
+    "sha256": "4170e87a079043d1c69da82abaafb8d6c5f19791c16ebb684a142a03c78337f8",
+    "selector": "first detected complex spin-two birth, lower"
+  },
+  "Mix12upper": {
+    "tex": "0.39375",
+    "value": "0.39375",
+    "source": "evidence/A3a/transition_Mix12.jsonl",
+    "sha256": "4170e87a079043d1c69da82abaafb8d6c5f19791c16ebb684a142a03c78337f8",
+    "selector": "first detected complex spin-two birth, upper"
+  },
+  "Mix22lower": {
+    "tex": "0.6806640625",
+    "value": "0.6806640625",
+    "source": "evidence/A3a/transition_Mix22.jsonl",
+    "sha256": "6ec7ce62cddad6aed9fa5f4e3e6c9598bd80d6fb5e0a61512f8993e9f672ac99",
+    "selector": "first detected complex spin-two birth, lower"
+  },
+  "Mix22upper": {
+    "tex": "0.681640625",
+    "value": "0.681640625",
+    "source": "evidence/A3a/transition_Mix22.jsonl",
+    "sha256": "6ec7ce62cddad6aed9fa5f4e3e6c9598bd80d6fb5e0a61512f8993e9f672ac99",
+    "selector": "first detected complex spin-two birth, upper"
+  },
+  "planck5n3": {
+    "tex": "2.96",
+    "value": "2.958681797487384",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "sqrt(gravity_5_3)"
+  },
+  "planck4n3": {
+    "tex": "3.31",
+    "value": "3.306664560652904",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "sqrt(gravity_4_3)"
+  },
+  "planck10n3": {
+    "tex": "2.09",
+    "value": "2.0905335100378326",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "sqrt(gravity_10_3)"
+  },
+  "planck20n3": {
+    "tex": "1.4780",
+    "value": "1.4780455846806624",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_scale_20_3"
+  },
+  "planck50n3": {
+    "tex": "0.9347",
+    "value": "0.934727987129707",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_scale_50_3"
+  },
+  "planck100n3": {
+    "tex": "0.6609",
+    "value": "0.6609359734190057",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_scale_100_3"
+  },
+  "crossing3": {
+    "tex": "43.69",
+    "value": "43.68645191412806",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_crossing_3"
+  },
+  "first3": {
+    "tex": "44",
+    "value": "44",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "species_first_3"
+  },
+  "radius3": {
+    "tex": "768",
+    "value": "768",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selector": "common contour for both channels, ratio .05"
+  },
+  "margin3": {
+    "tex": "0.305",
+    "value": "0.305",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selector": "largest exterior remainder ratio, rounded upward to 0.001"
+  },
+  "PathB3lower": {
+    "tex": "0.2953125",
+    "value": "0.2953125",
+    "source": "evidence/A3a/transition_PathB3.jsonl",
+    "sha256": "02a5f812100edbdfed055c6581f04d4d04772669eece61e31bb9ee5b39cb8be0",
+    "selector": "first detected complex spin-two birth, lower"
+  },
+  "PathB3upper": {
+    "tex": "0.29609375",
+    "value": "0.29609375",
+    "source": "evidence/A3a/transition_PathB3.jsonl",
+    "sha256": "02a5f812100edbdfed055c6581f04d4d04772669eece61e31bb9ee5b39cb8be0",
+    "selector": "first detected complex spin-two birth, upper"
+  },
+  "Mix13lower": {
+    "tex": "0.25625",
+    "value": "0.25625",
+    "source": "evidence/A3a/transition_Mix13.jsonl",
+    "sha256": "7f92e48a4014184c4ecba6844aa5d7010818d3d5f3bff45bf35166923967abd4",
+    "selector": "first detected complex spin-two birth, lower"
+  },
+  "Mix13upper": {
+    "tex": "0.25703125",
+    "value": "0.25703125",
+    "source": "evidence/A3a/transition_Mix13.jsonl",
+    "sha256": "7f92e48a4014184c4ecba6844aa5d7010818d3d5f3bff45bf35166923967abd4",
+    "selector": "first detected complex spin-two birth, upper"
+  },
+  "Mix23lower": {
+    "tex": "0.43203125",
+    "value": "0.43203125",
+    "source": "evidence/A3a/transition_Mix23.jsonl",
+    "sha256": "828f2c08f4b26c57ad65aa6d5da4132f75f65bc2e2902ad1b0a8cb4c681a6f5b",
+    "selector": "first detected complex spin-two birth, lower"
+  },
+  "Mix23upper": {
+    "tex": "0.4328125",
+    "value": "0.4328125",
+    "source": "evidence/A3a/transition_Mix23.jsonl",
+    "sha256": "828f2c08f4b26c57ad65aa6d5da4132f75f65bc2e2902ad1b0a8cb4c681a6f5b",
+    "selector": "first detected complex spin-two birth, upper"
+  },
+  "species4n2": {
+    "tex": "0.393",
+    "value": "0.393359375",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species4n3": {
+    "tex": "0.257",
+    "value": "0.256640625",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species5n2": {
+    "tex": "0.446",
+    "value": "0.446484375",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species5n3": {
+    "tex": "0.290",
+    "value": "0.290234375",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species10n2": {
+    "tex": "0.681",
+    "value": "0.68115234375",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species10n3": {
+    "tex": "0.432",
+    "value": "0.432421875",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species20n2": {
+    "tex": "0.959",
+    "value": "0.958984375",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species20n3": {
+    "tex": "0.668",
+    "value": "0.668359375",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "species50n3": {
+    "tex": "0.954",
+    "value": "0.954296875",
+    "source": "results/species_scaling.json",
+    "sha256": "a396f26e06d30783710dab8598e968ea59bf815723709f356cadc1ea35adcd23",
+    "selector": "midpoint of first bracket"
+  },
+  "mass2": {
+    "tex": "0.3278",
+    "value": "0.32781874108508885",
+    "source": "evidence/A3a/gap_critical.jsonl",
+    "sha256": "3b2fe63ee3ae1d8aafe90f506bd6e80cfecc415ed1e344dd21debe2866f46720",
+    "selector": "minimal scalar gap midpoint"
+  },
+  "mass3": {
+    "tex": "0.2520",
+    "value": "0.25198977414056234",
+    "source": "evidence/A3a/gap_critical.jsonl",
+    "sha256": "3b2fe63ee3ae1d8aafe90f506bd6e80cfecc415ed1e344dd21debe2866f46720",
+    "selector": "minimal scalar gap midpoint"
+  },
+  "inv": {
+    "tex": "3.0329\\times10^{-13}",
+    "value": "3.0328517475197714e-13",
+    "source": "evidence/A3a/measure.jsonl",
+    "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285",
+    "selector": "largest positive-time inversion discrepancy"
+  },
+  "slip": {
+    "tex": "1.6242\\times10^{-6}",
+    "value": "1.6242044532654987e-06",
+    "source": "evidence/A3a/response_Mix13.jsonl",
+    "sha256": "80bb50f238c06ad7fc8966f935c9c9f45f4a41a800dcafc0f5ec23e051bfd2af",
+    "selector": "r=1000, absolute slip"
+  },
+  "tail": {
+    "tex": "1.62419\\times10^{-6}",
+    "value": "1.6241913376704512e-06",
+    "source": "results/sympy.json",
+    "sha256": "9d93e611e8403532bcbb96314f75aec3bf86b7f9cc97daa24ddc0fa9a184bbe2",
+    "selector": "mix_weight * gravity_4_3 / (6 pi 1000²)"
+  },
+  "power00": {
+    "tex": "0.75",
+    "value": "0.7540885484924142",
+    "source": "evidence/A1/portal_p2_m0.json",
+    "sha256": "6ca41df001c1e0f401fd097f40763c55335148ff030add03cc1d776774396efa",
+    "selector": "adjacent coefficient ratio at index 0"
+  },
+  "power02": {
+    "tex": "0.62",
+    "value": "0.6170071353961352",
+    "source": "evidence/A1/portal_p2_m0.json",
+    "sha256": "6ca41df001c1e0f401fd097f40763c55335148ff030add03cc1d776774396efa",
+    "selector": "adjacent coefficient ratio at index 2"
+  },
+  "power0p10": {
+    "tex": "0.75",
+    "value": "0.7525621083189454",
+    "source": "evidence/A1/portal_p2_m0p1.json",
+    "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6",
+    "selector": "adjacent coefficient ratio at index 0"
+  },
+  "power0p12": {
+    "tex": "0.62",
+    "value": "0.6165227321221977",
+    "source": "evidence/A1/portal_p2_m0p1.json",
+    "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6",
+    "selector": "adjacent coefficient ratio at index 2"
+  },
+  "power10": {
+    "tex": "0.77",
+    "value": "0.7707946542069279",
+    "source": "evidence/A1/portal_p2_m1.json",
+    "sha256": "fd96411ad1ba1bee578ca964e32a45a670059771da9ce466218c2d364990c791",
+    "selector": "adjacent coefficient ratio at index 0"
+  },
+  "power12": {
+    "tex": "0.62",
+    "value": "0.6224587099758215",
+    "source": "evidence/A1/portal_p2_m1.json",
+    "sha256": "fd96411ad1ba1bee578ca964e32a45a670059771da9ce466218c2d364990c791",
+    "selector": "adjacent coefficient ratio at index 2"
+  },
+  "power100": {
+    "tex": "1.52",
+    "value": "1.5215998272844589",
+    "source": "evidence/A1/portal_p2_m10.json",
+    "sha256": "cacd9edf5682e6d28d14f1a3bccc0d98398a60bb20eb620db84ccae40aaab8c5",
+    "selector": "adjacent coefficient ratio at index 0"
+  },
+  "power102": {
+    "tex": "0.79",
+    "value": "0.7860182894363779",
+    "source": "evidence/A1/portal_p2_m10.json",
+    "sha256": "cacd9edf5682e6d28d14f1a3bccc0d98398a60bb20eb620db84ccae40aaab8c5",
+    "selector": "adjacent coefficient ratio at index 2"
+  },
+  "matter": {
+    "tex": "4.916\\times10^{-7}",
+    "value": "4.916456008728304e-07",
+    "source": "evidence/A1/portal_p1_m0.json",
+    "sha256": "ecca4c35d15f09ef83be752e193bc37bc757e518cb39249330463a7e2504d6bb",
+    "selector": "PV(160,320), 60 digits"
+  },
+  "photon": {
+    "tex": "1.7575\\times10^{-7}",
+    "value": "1.757498720101166e-07",
+    "source": "evidence/A1/portal_p2_m0p1.json",
+    "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6",
+    "selector": "PV(160,320), 60 digits"
+  }
+}

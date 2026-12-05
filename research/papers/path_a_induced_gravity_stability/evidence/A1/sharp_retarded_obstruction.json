@@ -1,0 +1,125 @@
+{
+  "asymptotic_operands": {
+    "e_definition": "sqrt(pi)*exp(z/4)/sqrt(z)",
+    "J1_exponential_coefficients": [
+      "1",
+      "6",
+      "60",
+      "840",
+      "15120",
+      "332640",
+      "8648640",
+      "259459200",
+      "8821612800",
+      "335221286400"
+    ],
+    "K_over_h_exponential_multiplier": "-288288/z**5 - 11088/z**4 - 504/z**3 - 28/z**2 - 2/z + O(z**(-6), (z, oo))",
+    "K_over_h_algebraic": "-240/z**5 + 20/z**4 - 12/(5*z**3) + 1/(2*z**2) - 1/(3*z) - 1/4 + O(z**(-6), (z, oo))",
+    "derivation": "Differentiate J1(-z)=-integral f(-z)/z dz, then use the exact J2/J3 recurrence. The algebraic expansion follows the complementary-error-function integral."
+  },
+  "Rouche_uniform_bounds": {
+    "region": "leading zero z0=x+i*y with y>=500, 0<x<y/10; disk |z-z0|=200/y",
+    "leading_function": "L(z)=-1/4-2*sqrt(pi)*exp(z/4)*z^(-3/2)",
+    "contour_representation": "Jn(-z)=integral_(s=1 to 1+exp(i*pi/4)*infinity) ds s^(-n) f(-s*z), by analytic continuation from Re(z)<0, Im(z)>0",
+    "f_exact_split": "f(-Z)=sqrt(pi)*exp(Z/4)/sqrt(Z) - (2/Z)*integral_0^infinity exp(-t)*(1+4*t/Z)^(-1/2) dt",
+    "bound_domain": "For |arg(Z)|<=3*pi/4, |1+4*t/Z|>=1/sqrt(2); on s=1+exp(i*pi/4)*t, |s|>=1+t/sqrt(2).",
+    "J3_exponential_remainder_bound": "abs(leading exponential J3)*14*sqrt(2)/(Im(z)-Re(z))",
+    "J3_algebraic_bound": "2^(7/4)/(3*abs(z))",
+    "y_times_lower_abs_L": "11.6416075221918159768485916849645515195498894644014141356206",
+    "y_times_upper_exponential_remainder_of_K": "6.09627174572668671171884836582514966991101220271810965732865",
+    "y_times_upper_algebraic_remainder_of_K": "0.56104644732700463239333164947505664200696174429996297759089",
+    "y_times_upper_total_remainder": "6.65731819305369134411218001530020631191797394701807263491954",
+    "lower_minus_upper": "4.98428932913812463273641166966434520763191551738334150070109",
+    "zero_count_statement": "If the displayed lower-minus-upper is positive, Rouche gives the same zero count as L on every stated disk. L has one simple zero there, from its fixed-point equation and |Delta H|<0.102."
+  },
+  "leading_zero_construction": {
+    "index": "integer n>=20",
+    "Y_n": "8*pi*n+7*pi",
+    "seed": "6*log(Y_n)-4*log(8*sqrt(pi))+i*Y_n",
+    "fixed_point": "z=6*Log(z)-4*log(8*sqrt(pi))+i*(8*pi*n+4*pi)",
+    "map_domain": "unit disk around seed; for Y_n>=8*pi*20+7*pi>500, the seed displacement is <0.601 and the Lipschitz bound is <6/(Y_n-1)<0.013. Hence the unit disk maps strictly into itself.",
+    "root_location": "The leading zero lies at 0<Re(z)<Im(z)/10 with Im(z)>500; consecutive disks of radius 200/Im(z) are disjoint.",
+    "frequency_consequence": "Im(sqrt(z_n+k^2)) grows as sqrt(4*pi*n) for every fixed real k. Thus no finite horizontal omega contour lies above all physical-sheet poles."
+  },
+  "high_index_100": {
+    "leading_root": {
+      "real": "36.4215105180183468677171701296570443258659752362756289198787",
+      "imag": "2535.17907870721207906219126806708341901551462719487567485805"
+    },
+    "full_kernel_root": {
+      "real": "36.4213683483665105864953213547369365775830351244781594472495",
+      "imag": "2535.19906296906088106435735312780991763219076674247110960579"
+    },
+    "kernel_value": {
+      "real": "5.70925248771616790593216685725240809384088930170999920214244e-66",
+      "imag": "-8.21494983314844039130957265592176919176396500170390060006176e-68"
+    },
+    "distance_to_leading": "0.0199847675455929801291391806712121946896006948232194488460243",
+    "Rouche_disk_radius": "0.0788898905326987384121120635869302228215864970889106822327596",
+    "residue_times_h": {
+      "real": "16.0002178562035772122355206905996693453227944457348561370792",
+      "imag": "-0.0294498789283085560280203671206994461877195340316134023672831"
+    },
+    "omega_over_cLambda": {
+      "real": "35.8600197819728070300420138905917745561613515080049016511376",
+      "imag": "35.3485452376065193008566261588702650702684890388423366618967"
+    },
+    "individual_retarded_pole_term_magnitude_at_t1": "357064222884890.974355814532004251369103839626946724767006901"
+  },
+  "high_index_200": {
+    "leading_root": {
+      "real": "40.5540358675477037945239027469752229650970485130979951786374",
+      "imag": "5048.49119794246165546428846489059280059891541082143014388846"
+    },
+    "full_kernel_root": {
+      "real": "40.5539918001881400087366664098514357822688914270724362601005",
+      "imag": "5048.50123372976554628670635122916601578174619217734718329892"
+    },
+    "kernel_value": {
+      "real": "1.52317744622540943627673000203836927602970566894412053132435e-65",
+      "imag": "-2.58776443708413956620795719224303171093551113897703733776241e-66"
+    },
+    "distance_to_leading": "0.01003588405378993736478159240178512065221011297676665484584",
+    "Rouche_disk_radius": "0.0396157965139190537514876963578616242413411661934977868133385",
+    "residue_times_h": {
+      "real": "16.0000670475609952129277551677292016686685114885117931200625",
+      "imag": "-0.0147895002938733850100626749405683791493496435792345534501134"
+    },
+    "omega_over_cLambda": {
+      "real": "50.4441181185968728768269746435223675476165271614930328354093",
+      "imag": "50.0405341794306305915964959951880455847207551578351843195654"
+    },
+    "individual_retarded_pole_term_magnitude_at_t1": "607899265936334785391.394448717558258830037143692201964564131"
+  },
+  "high_index_400": {
+    "leading_root": {
+      "real": "44.6997437735375426241515914036397673386056661677348630869285",
+      "imag": "10075.0610202035519923343228018287702251362510321023264220202"
+    },
+    "full_kernel_root": {
+      "real": "44.699730639242456996451107491463115591317771009045792842093",
+      "imag": "10075.0660490856956824500827394829281871585066827756878173549"
+    },
+    "kernel_value": {
+      "real": "5.01447814959088546631594845245726948894747380186076917239219e-66",
+      "imag": "1.91446518911034073363566828839026895986039522773763436727185e-65"
+    },
+    "distance_to_leading": "0.00502889929555491202788531946270033562303026004567693741247163",
+    "Rouche_disk_radius": "0.0198509963958470685405142953602741922649587115340153355383321",
+    "residue_times_h": {
+      "real": "16.000019884827818101628972338659158363168037169209015388327",
+      "imag": "-0.00741097358466232986659945768547606894592444976551397602808499"
+    },
+    "omega_over_cLambda": {
+      "real": "71.1332022974710785609068103603037943282621905848596427246162",
+      "imag": "70.8183079327210575818038625609153349924742976395099876213216"
+    },
+    "individual_retarded_pole_term_magnitude_at_t1": "454427743784553833890045171531.951092216989132882024005480604"
+  },
+  "retarded_domain": {
+    "preparation": "R1 Pop-S0 m=0 xi=0 spin 2",
+    "ordinary_Bromwich_inverse": "No half-plane of analyticity exists for 1/K(omega^2-k^2), because of the proved sequence of upper-half-plane poles.",
+    "scope": "This obstructs a causal inverse of finite exponential order, the class required by an ordinary Bromwich/Laplace inversion. It does not claim that every broader generalized-function prescription is impossible.",
+    "no_new_prescription": "No poles are deleted, displaced, or assigned an ad-hoc causal contour. A direct classical response satisfying the requested ordinary Laplace prescription cannot be reported for this preparation."
+  }
+}

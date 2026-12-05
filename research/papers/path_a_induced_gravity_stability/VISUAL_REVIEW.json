@@ -1,0 +1,131 @@
+{
+  "renderer": "Poppler pdftoppm at 110 dpi",
+  "documents": [
+    {
+      "pdf": {
+        "path": "manuscript.pdf",
+        "bytes": 364508,
+        "sha256": "02edb676c336e07b19af262479d291b9ac87828d6930d55a7a279c8826fb2371"
+      },
+      "pages": [
+        {
+          "path": "visual/manuscript-01.png",
+          "bytes": 279688,
+          "sha256": "eee5ae559948fb988f729fe75a29f62f689b19f01daa63f2222c1d2285a4c4cc",
+          "observation": "The abstract distinguishes the three representative mixtures from the finite ratio scan at 100 scalars. The title, text and page number fit."
+        },
+        {
+          "path": "visual/manuscript-02.png",
+          "bytes": 311292,
+          "sha256": "7f17d96692744b1b895bd186d21134b82bb094947bb2a0d27dfac920507c79e5",
+          "observation": "The substrate paragraph precedes the notation table. All definitions, rule lines and the footer fit inside the margins."
+        },
+        {
+          "path": "visual/manuscript-03.png",
+          "bytes": 285843,
+          "sha256": "c0cfd7a7a8f3e1fcf00fed1a1a4fd84c69c14fe8c196749c187717e4031ff492",
+          "observation": "The two metric kernels, the signed volume term and the sharp-cutoff equation have legible integrals, limits and equation numbers."
+        },
+        {
+          "path": "visual/manuscript-04.png",
+          "bytes": 338038,
+          "sha256": "7f41cc50d5b2bfd9b0f5856badd29195f1423a2652d7deb9ab63cb839710394d",
+          "observation": "The conjecture and first scalaron thresholds are distinct from the contour argument below; the section heading clears both paragraphs."
+        },
+        {
+          "path": "visual/manuscript-05.png",
+          "bytes": 281399,
+          "sha256": "e75b7bba400fe5773ce489b9bbfa3fa1b7ebe87da1a8ca35f4db78c8713ad81e",
+          "observation": "The two tables retain readable brackets and scales. The six matched populations, exact radical, continuous crossings and first integer counts fit on the page."
+        },
+        {
+          "path": "visual/manuscript-06.png",
+          "bytes": 257425,
+          "sha256": "412aa1bf7e9175aa08e361477e8a071a1b2083e77a2b640d7c0984d5fa12860c",
+          "observation": "Equation (5) retains its numbering. Figure 1 shows three boundary arrows and the none ≤ 1 label; its axes and caption clear the retarded-response text."
+        },
+        {
+          "path": "visual/manuscript-07.png",
+          "bytes": 219534,
+          "sha256": "17a084075824d1852ff43dc6c8206de3a9cce136ea1e00835bafcef2d9b290ac",
+          "observation": "The finite-well equations and Figure 2 are fully visible. Both panel legends and the box limitation in the caption are readable."
+        },
+        {
+          "path": "visual/manuscript-08.png",
+          "bytes": 319009,
+          "sha256": "f34544ad7040b1a367ca3967ec1ffba4cf905f17017d12c01e8710dc46dda670",
+          "observation": "The conclusions identify the finite-ratio result and explain draining mouths before the appendix. The three angular-weight rows fit under their headings."
+        },
+        {
+          "path": "visual/manuscript-09.png",
+          "bytes": 265102,
+          "sha256": "20a6f64565a2b3d7c90c162bbccee9beacd1274cc107bb0aaf28bb9b7517dd29",
+          "observation": "The rigid-interval and portal discussion, doubling table and first four references fit within the page width."
+        },
+        {
+          "path": "visual/manuscript-10.png",
+          "bytes": 69413,
+          "sha256": "60a1e2f8e73ea5a19159d81ef7757cb54e159f70c33aab2fa39dda604934ff51",
+          "observation": "References five through nine continue in sequence; titles, journal details and page footer are complete."
+        }
+      ]
+    },
+    {
+      "pdf": {
+        "path": "figures/bilayer.pdf",
+        "bytes": 25861,
+        "sha256": "7f5d8646818b0abb91e3e59ee611052cd1ce1792f24e311177acaee5e7f9634a"
+      },
+      "pages": [
+        {
+          "path": "visual/bilayer-1.png",
+          "bytes": 31588,
+          "sha256": "67f8de4c8b4cfbb3d9ab05c9f27e1e34642442ddaf2aa34d1fada9001324df96",
+          "observation": "The rigid-interval legend, coinciding curves as keyed, three well depths and all finite-box axis labels are visible."
+        }
+      ]
+    },
+    {
+      "pdf": {
+        "path": "figures/stability.pdf",
+        "bytes": 27430,
+        "sha256": "edb781dd5404b62f661d817cfca0653db25008def7abb9f9c9efbb07a6fdcc72"
+      },
+      "pages": [
+        {
+          "path": "visual/stability-1.png",
+          "bytes": 37058,
+          "sha256": "b3ac8006b6f31fbf428ac58e16a24ba297081b34293bab2420c4253b3b1b8589",
+          "observation": "In panel A three colored arrows terminate at unity. The arrow at 50 clears the cubic-window square; both colors at 100 and the none ≤ 1 label are legible. Panel B retains its two distinguishable traces."
+        }
+      ]
+    }
+  ],
+  "inspected_spreads": [
+    {
+      "path": "visual/spread01.png",
+      "bytes": 702132,
+      "sha256": "1546d6dd04794a3938dfdfbe1a5157389bcacbf09520a2b0f5a6cf35f852525c"
+    },
+    {
+      "path": "visual/spread02.png",
+      "bytes": 728789,
+      "sha256": "9837e5983fa1194d63bd05db96aa32fb649ed0b7791185945e9978521ecf6f4c"
+    },
+    {
+      "path": "visual/spread03.png",
+      "bytes": 594529,
+      "sha256": "fb4dd4a9be29378fb3a23cbf10790624348f522273b9a69e46122d67f9f00c34"
+    },
+    {
+      "path": "visual/spread04.png",
+      "bytes": 621361,
+      "sha256": "a0779d125e5f8c1a6192517abdbae14c46169363af56b8435f62baa5339912bb"
+    },
+    {
+      "path": "visual/spread05.png",
+      "bytes": 368245,
+      "sha256": "632ad18578a13b8d6a9c06858a54998c4c3dc70974ee29eb902ebf5eda080d51"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  [
+    "two-routes",
+    "conditional_deduction",
+    "The scalar, Dirac and gauge-fixed Maxwell determinants use the same minimal metric coupling in both expansions.",
+    "The covariant and direct Hessians agree on the transverse block and satisfy the time-directed Ward identities.",
+    "The angular polynomials and signed a1 coefficients are fixed per species.",
+    "Change a bundle contact term and compare the transverse Hessians.",
+    "An extra nonminimal vertex changes the momentum dependence.",
+    "results/paired.json evidence/A1/tensor_compare.json"
+  ],
+  [
+    "vacuum-volume",
+    "conditional_deduction",
+    "A massless heat degree of freedom has the binomial proper-time window.",
+    "The cubic volume coefficient is finite and nonzero; the quadratic coefficient diverges logarithmically.",
+    "Window order and each species cutoff.",
+    "Vary the ultraviolet lower limit before subtracting any volume term.",
+    "An independently fixed cosmological counterterm changes the flat-background equation.",
+    "results/sympy.json results/wolfram.json"
+  ],
+  [
+    "sharp-step",
+    "exclusion",
+    "A proper-time step cuts the finite proper-time endpoint in the specified sharp families.",
+    "The simple high-index sequence has unbounded frequency growth.",
+    "The lower limit is 1/Lambda²; species content is fixed for each family.",
+    "Check a contour around the predicted next asymptotic zero.",
+    "A smooth window with a flat proper-time gap requires a separate endpoint proof.",
+    "evidence/A1/sharp_all_domains.json evidence/A1/sharp_retarded_obstruction.json"
+  ],
+  [
+    "massive-scalar",
+    "conditional_deduction",
+    "One minimally coupled real scalar is regulated at kappa.",
+    "The positive-residue real trace pole enters above a window-dependent scalar mass.",
+    "m/kappa and n=2,3.",
+    "Solve the trace equation at pair threshold independently.",
+    "Timelike pole positions move as the scalar curvature coupling changes.",
+    "evidence/A3a/gap_critical.jsonl evidence/A1/bv_sympy.json"
+  ],
+  [
+    "composite-sheet",
+    "conditional_deduction",
+    "Massless minimal scalars and composite species have separate binomial windows and positive induced A.",
+    "The Einstein origin is the only physical pole at the representative in all six cases.",
+    "r_comp=0.05; three specified particle counts; no bare Einstein term.",
+    "Enclose the upper bank and continue the exterior bound uniformly in angle.",
+    "A different composite spectral law can introduce a low-scale pole.",
+    "evidence/A3a/composite_global.jsonl evidence/A3a/measure.jsonl"
+  ],
+  [
+    "species-scaling",
+    "conditional_deduction",
+    "One Dirac and one Maxwell field share a cutoff at or below the fundamental scalar scale.",
+    "The first detected complex onset moves to larger ratios as the fundamental scalar count increases over the sampled grid.",
+    "Ns=4,5,10,20,50,100; n=2,3; scan ends at unit ratio.",
+    "Repeat the winding classification at intermediate scalar counts.",
+    "A fixed-G large-N energy scaling does not predict this dimensionless onset.",
+    "results/species_scaling.json results/species_probes.jsonl"
+  ],
+  [
+    "infrared-tail",
+    "conditional_deduction",
+    "Both windows approach unity at long proper time and all counted fields are massless.",
+    "The long-distance slip has the matter-loop coefficient (8 cW + 24 cR)/(6 pi) in Planck units.",
+    "cW and cR are fixed by the three angular heat traces.",
+    "Compare the large-radius spectral transform with the analytic threshold limit.",
+    "Gapped species cease to contribute at radii beyond their Compton length.",
+    "results/paired.json evidence/A3a/response_Mix13.jsonl"
+  ],
+  [
+    "matching-scale",
+    "conditional_deduction",
+    "The induced determinant provides the whole Einstein coefficient.",
+    "Matching G gives a super-Planckian scalar cutoff for the three small populations. With one Dirac and one Maxwell, the first sub-Planckian counts are 28 and 44 for orders two and three.",
+    "Unreduced Planck mass and ratio 1/20.",
+    "Fix the matter spectrum independently and solve for the induced coefficient.",
+    "A bare Einstein term would alter the inferred cutoff.",
+    "results/sympy.json results/wolfram.json"
+  ],
+  [
+    "finite-depth",
+    "conditional_deduction",
+    "Only the localized excess over the free bulk gravitates on the layer.",
+    "State conservation softens both curvature coefficients while A diverges linearly.",
+    "kappa, healing scale, well depths one through three.",
+    "Integrate the scattering phase shift and compare with the spectral heat trace.",
+    "A nonreflectionless profile can change finite-box pole locations.",
+    "evidence/A3a/asymptotics.jsonl evidence/A3a/measure.jsonl"
+  ],
+  [
+    "lorentz-portals",
+    "exclusion",
+    "The stipulated bulk dispersion and portal vertices couple to relativistic four-dimensional matter.",
+    "The charged photon calculation supplies no regulator-independent coupling bound.",
+    "Bulk mass and regulator masses; speed tolerance 1e-15.",
+    "Compare adjacent PV pairs at fixed bulk mass.",
+    "A neutral bulk can remove the charged portal without fixing matter propagation.",
+    "evidence/A1/portal_p1_m0.json evidence/A1/portal_p2_m0p1.json"
+  ],
+  [
+    "form-factor-disposition",
+    "conditional_deduction",
+    "P4-Path-A-form-factor is tested at quadratic metric order with stipulated spectra.",
+    "Conditionally discharged for the smooth representatives. The specified sharp families are retired. Microscopic binding and higher-loop stability remain open.",
+    "r_comp=0.05; no tuning of a bare Einstein coefficient.",
+    "Compute corrections to the inverse propagator from a specified microscopic composite.",
+    "A new higher-loop pole could invalidate the one-loop inference.",
+    "evidence/A3a/composite_global.jsonl evidence/A1/sharp_all_domains.json"
+  ],
+  [
+    "vacuum",
+    "open_obligation",
+    "P4-Path-A-vacuum remains open here.",
+    "Companion Paper 6B addresses the gravitational effect of an added volume term.",
+    "No cancellation law is calibrated in this paper.",
+    "Supply a covariant vacuum response and test fixed initial data.",
+    "Flat-space stability alone leaves constant stress undetermined.",
+    "results/sympy.json"
+  ],
+  [
+    "two-mouth",
+    "open_obligation",
+    "Local coupling to prescribed stress is an assumed input.",
+    "Two-mouth Newtonian free fall requires coupled microscopic dynamics.",
+    "No relative acceleration or inertial mass is fitted.",
+    "Evolve two independently prepared localized mouths.",
+    "Compare trajectories at different masses and separations.",
+    "evidence/P5/ledger.json"
+  ],
+  [
+    "R4",
+    "open_obligation",
+    "The separate R4 preparation is paused at step ten.",
+    "Its next step remains open.",
+    "No R4 parameter selected.",
+    "Use its own authorized continuation.",
+    "The present propagator places no new dynamical bound on R4.",
+    "evidence/P5/ledger.json"
+  ],
+  [
+    "R3",
+    "open_obligation",
+    "The separately designated blind R3 preparation is outside this study.",
+    "R3 remains blind and open.",
+    "No R3 initial value accessed.",
+    "Use its independently authorized blind protocol.",
+    "The similarly named rigid regulator supplies no R3 program result.",
+    "evidence/P5/ledger.json"
+  ]
+]

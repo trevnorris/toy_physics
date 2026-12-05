@@ -1,0 +1,13 @@
+ClearAll["Global`*"];dst=Last[$ScriptCommandLine];If[FileExistsQ[dst],Exit[4]];st=OpenWrite[dst];
+emit[tag_,p_]:=Module[{obj=<||>,line},AssociateTo[obj,{"object"->tag,"value"->p}];line=ExportString[obj,"RawJSON","Compact"->True];WriteString[st,line,"\n"];Print[line]];
+dec[v_]:=ToString[N[v,46],InputForm];pair[v_]:={dec[Re[v]],dec[Im[v]]};
+mw={0,0,1/24};mr={1/32,-1/16,5/288};vw={1/4,-1/2,1/12};
+mom[d_,z_]:=Module[{b,lr,lg},lg=If[Im[z]==0&&Re[z]>0,Log[z]-I Pi,Log[-z]];If[d==0,Return[Table[(lg-2Sum[1/(2i+1),{i,0,l}])/(2l+1),{l,0,2}]]];b=Sqrt[1-4d/z];lr=lg-Log[d]+2Log[(1+b)/2];Table[(Log[d]+b^(2l+1)lr-2Sum[b^(2i)/(2(l-i)+1),{i,0,l}])/(2l+1),{l,0,2}]];
+xlog[d_]:=If[d==0,0,d Log[d]];
+heavy[z_]:=Sum[(-1)^j Binomial[2,j](-xlog[1+j]/6-6z mr.mom[1+j,z]),{j,0,2}];
+lo=0;hi=4;Do[mid=(lo+hi)/2;If[Re[heavy[N[mid,95]]]>0,hi=mid,lo=mid],{100}];zp=N[(lo+hi)/2,82];step=10^-28;
+emit["heavy_gap",<|"m"->1,"xi"->0,"n"->2,"z"->dec[zp],"residue"->dec[Re[2step/(zp(heavy[zp+step]-heavy[zp-step]))]],"bracketWidth"->dec[hi-lo]|>];
+mix[z_]:=Sum[(-1)^j Binomial[2,j](5xlog[j]/12-xlog[j/4]/3-z(5mw.mom[j,z]+vw.mom[j/4,z])),{j,0,2}];
+zz=N[11231/10000+1053I/10000,95];Do[zz=N[zz-2step mix[zz]/(mix[zz+step]-mix[zz-step]),85],{4}];
+emit["mixed_nonreal",<|"population"->"PathB","n"->2,"r"->"1/2","z"->pair[zz],"absoluteResidual"->dec[Abs[mix[zz]]]|>];
+messages=$MessageList;emit["kernel_messages",<|"count"->Length[messages],"messages"->ToString[messages,InputForm]|>];Close[st];If[Length[messages]>0,Exit[2]];

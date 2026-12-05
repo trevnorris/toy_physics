@@ -1,0 +1,16 @@
+{
+  "LOCK_HEAD": "c7ed4d062c31494af4524557bdb432f7d8ecc9ad",
+  "branch": "ledger-v3-rebuild",
+  "stageA2": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+  "stageA1": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+  "inputs": {
+    "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+    "software/stage1_solver/tools/path_a_stage1_a1_r2_boundary.py": "dcf3d78ac3dee7689974cf132646bd1fc8d77d07a4de55f81118ed0b67199a33",
+    "software/stage1_solver/tools/path_a_stage1_a1_metric_kernel.py": "50403f8678e15b1192353363628a497083c05565a0b4a30afa5134350f55b452",
+    "software/stage1_solver/tools/path_a_stage1_a1_parent_config.json": "7fd17dccf84e984e2a22c63d96533f33958b25abc4d8ccdc19b25b8577e464d9",
+    "research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json": "b9c02ece7403099e9f4b1dc2fb1fd1fe7500993aa2c689f42d433d061c392479"
+  },
+  "scale": "kappa=1 in 1a/1b/1c; windows at kappa in 1a/1b per A1; Lambda_grav=1 in 2",
+  "uncertainty": "FEM decimal entries used as supplied, not continuum eigenvalue enclosures",
+  "arithmetic": "python-flint 0.8.0 / Arb complex balls"
+}

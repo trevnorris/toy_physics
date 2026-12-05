@@ -1,0 +1,50 @@
+{
+  "expressions": {
+    "bv0": "(6*f + u - 6)/(12*u**2)",
+    "bv1": "(144*f*u**2*x**2 - 72*f*u**2*x + 9*f*u**2 - 144*f*u*x + 36*f*u + 60*f + 144*u*x - 26*u - 60)/(288*u**2)",
+    "bv2": "-(3*f*u + 12*f - u - 12)/(6*u**2)",
+    "bv3": "-(3*f*u + 30*f + 2*u - 30)/(36*u**2)",
+    "bv4": "(3*f*u**2 + 12*f*u + 12*f - 10*u - 12)/(12*u**2)",
+    "bv5": "-(3*f*u**2 + 12*f*u - 60*f - 22*u + 60)/(144*u**2)",
+    "moment_min": "n/(24*(2*n + 3)**2*(2*n + 5))",
+    "moment_location": "(n + 1)/(2*(2*n + 3))",
+    "phi_origin": "1",
+    "psi_origin": "1",
+    "window": "gs*pop*wg + gx*wc",
+    "levinson": "-1",
+    "heat_lead": "2*j",
+    "well_log_derivative": "2*j/((-j + y)*(j + y))",
+    "shift_P": "(X**2*g**2 + 2*X**2*xi + 2*X*c*xi + 2*X*g*qz*xi - 2*delta*xi)/(2*xi)",
+    "shift_K": "(3*X*g**2 + 6*X*xi + c*xi + g*qz*xi)/xi",
+    "shift_slope": "1",
+    "phase_force": "beta*qz",
+    "window_small2": "1",
+    "window_small3": "1",
+    "pv_equivalence": "0",
+    "euler_lower": "prx - rvx",
+    "acoustic": "(eta + s)*(k**2*w + s**2)",
+    "time_det": "b**3",
+    "hydrostatic_power": "(w + 1)/w",
+    "unimod_fixed": "1",
+    "unimod_Hi": "0",
+    "global_trace": "0",
+    "dim0": "0",
+    "dim1": "0",
+    "dim2": "0",
+    "dim3": "0",
+    "dim4": "0",
+    "dim5": "0"
+  },
+  "masses": {
+    "heavy": [
+      "4"
+    ],
+    "bilayer": [
+      "0",
+      "17031588567420537/10000000000000000",
+      "202665682741619/40000000000000",
+      "9788817949028369/1000000000000000",
+      "396460181224703/25000000000000"
+    ]
+  }
+}

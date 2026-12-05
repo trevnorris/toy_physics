@@ -1,0 +1,34 @@
+{
+  "command": [
+    "python3",
+    "-B",
+    "assemble.py"
+  ],
+  "cwd": "/var/projects/toy_physics/research/papers/path_a_induced_gravity_vacuum",
+  "unit": "s11c-guard-9b7060e14f57",
+  "seconds": 0,
+  "requestedSecondsArgumentIgnored": 0,
+  "wallDeadlineSeconds": null,
+  "inactivityDeadlineSeconds": null,
+  "cpu": 7,
+  "memoryMax": 3221225472,
+  "swapMax": 0,
+  "tasksMax": 64,
+  "minimumHostAvailableBytes": 0,
+  "startedUtc": "2026-12-05T21:41:55.279969+00:00",
+  "pool": "paper6-path-a",
+  "priorityPolicy": "desktop-managed",
+  "logDirectory": "/var/projects/toy_physics/research/papers/path_a_induced_gravity_vacuum/_scratch/s11c/paper6_r2_publication_assembly",
+  "affinityEnforcement": "systemd-and-inherited-process",
+  "reservedBeforeBytes": 0,
+  "outstandingHeadroomBytes": 0,
+  "hostAvailableBytes": 55460212736,
+  "poolMemoryMax": 66571993088,
+  "poolMaxJobs": 8,
+  "activeUnits": [],
+  "owner": {
+    "pid": 1251826,
+    "startTicks": "377706448",
+    "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+  }
+}

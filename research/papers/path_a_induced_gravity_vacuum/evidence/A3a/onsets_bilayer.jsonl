@@ -1,0 +1,18 @@
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "xi": "0"}, "R": 50, "N_KK_crit": 2}
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "xi": "0"}, "R": 200, "N_KK_crit": 2}
+{"object": "onset_probe", "case": {"group": "bilayer", "n": 2, "eps": "0.01", "xi": "0", "N": 4}, "R": 50, "counts": [0, 1], "winding": ["[+/- 1.71e-24]", "[1.0000000000000000000000 +/- 2.54e-23]"]}
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.01", "xi": "0"}, "R": 50, "N_KK_crit": 4}
+{"object": "onset_probe", "case": {"group": "bilayer", "n": 2, "eps": "0.01", "xi": "0", "N": 4}, "R": 200, "counts": [0, 1], "winding": ["[+/- 1.71e-24]", "[1.0000000000000000000000 +/- 2.54e-23]"]}
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.01", "xi": "0"}, "R": 200, "N_KK_crit": 4}
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 3, "eps": "0.1", "xi": "0"}, "R": 50, "N_KK_crit": 2}
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 3, "eps": "0.1", "xi": "0"}, "R": 200, "N_KK_crit": 2}
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 3, "eps": "0.01", "xi": "0"}, "R": 50, "N_KK_crit": 3}
+{"object": "integer_onset", "base": {"group": "bilayer", "n": 3, "eps": "0.01", "xi": "0"}, "R": 200, "N_KK_crit": 3}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 2}, "parameter": "xi", "R": 50, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [1, 1, 1, 1, 1, 1], "first_positive": "0", "presence_transition_brackets": []}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 2}, "parameter": "xi", "R": 200, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [1, 1, 1, 1, 1, 1], "first_positive": "0", "presence_transition_brackets": []}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 5}, "parameter": "xi", "R": 50, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [3, 3, 3, 3, 3, 3], "first_positive": "0", "presence_transition_brackets": []}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 5}, "parameter": "xi", "R": 200, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [4, 4, 4, 4, 4, 4], "first_positive": "0", "presence_transition_brackets": []}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 10}, "parameter": "xi", "R": 50, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [3, 3, 3, 3, 3, 3], "first_positive": "0", "presence_transition_brackets": []}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 10}, "parameter": "xi", "R": 200, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [7, 7, 7, 7, 7, 7], "first_positive": "0", "presence_transition_brackets": []}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 20}, "parameter": "xi", "R": 50, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [3, 3, 3, 3, 3, 3], "first_positive": "0", "presence_transition_brackets": []}
+{"object": "continuous_onset", "base": {"group": "bilayer", "n": 2, "eps": "0.1", "N": 20}, "parameter": "xi", "R": 200, "ch": 1, "grid": ["0", "1/12", "1/8", "3/20", "47/300", "1/6"], "counts": [7, 7, 7, 7, 7, 7], "first_positive": "0", "presence_transition_brackets": []}

@@ -1,0 +1,1001 @@
+{
+  "schema_version": 4,
+  "scope": "Papers 1 through 6. New rows state scoped results and continuing obligations.",
+  "class_scope": "The class identifies the primary recorded statement. Every premise is an explicit model input. Conditional deductions and exclusions do not convert their premises into emergent material laws. Out-of-sample describes a test relative to each row calibration, or explicitly names an unperformed obligation; it never implies blinded data have been inspected.",
+  "class_definitions": {
+    "stipulated": "Explicit model input or selected sector",
+    "conditional_deduction": "Consequence conditional on the stated premises",
+    "exclusion": "Specified parent fails a necessary requirement in the stated domain",
+    "p4_obligation": "Unperformed independent test or derivation required of a future common microscopic parent",
+    "open_obligation": "Unperformed or unresolved obligation explicitly outside the claimed result."
+  },
+  "inherited_row_count": 72,
+  "inherited_source_sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06",
+  "inherited_commit": "4a771f08a8b25e5ca34afe72d04b162351464671",
+  "rows": [
+    {
+      "id": "P1-A",
+      "paper": "Paper 1",
+      "class": "conditional_deduction",
+      "premise": "Linear carrier action; density, carrier speed and imposed conversion drop",
+      "consequence": "Far-field kernel, carrier momentum and reactive inertia follow within that action",
+      "independent_test": "Measure dispersion, density and conversion energetics independently; a different kernel or nonreciprocal response rejects this model",
+      "calibrated_to": "Carrier density, dispersion and conversion drop; no universal gravity calibration.",
+      "out_of_sample": "Dressing, momentum and inertia at fixed carrier law."
+    },
+    {
+      "id": "P1-B",
+      "paper": "Paper 1",
+      "class": "stipulated",
+      "premise": "Mobile Gaussian conversion profile and capacity-equivalent width",
+      "consequence": "The chosen profile supplies its self-capacitance and the tested gliding response",
+      "independent_test": "Derive mobility and shape from a deformable defect; a rigid-wall response or different self-kernel changes the inference",
+      "calibrated_to": "Gaussian shape and capacity convention; no independent shape derivation.",
+      "out_of_sample": "Mobile versus rigid response and deformable self-kernel."
+    },
+    {
+      "id": "P1-C",
+      "paper": "Paper 1",
+      "class": "conditional_deduction",
+      "premise": "Linear perimeter opening energy and common rim parameter zeta",
+      "consequence": "Homogeneity makes the intake-to-inertia ratio independent of family radius",
+      "independent_test": "Measure the opening-energy law without fitting free fall; area or volume costs generally spoil this scaling",
+      "calibrated_to": "Linear rim cost and common rim ratio; not fitted separately to each mouth.",
+      "out_of_sample": "Radius and support variation at fixed parameters."
+    },
+    {
+      "id": "P1-D",
+      "paper": "Paper 1",
+      "class": "stipulated",
+      "premise": "Neutral confined mode, conserved action and inverse-radius support energy",
+      "consequence": "Radial virial balance and a support contribution to inertia",
+      "independent_test": "Obtain confinement, adiabatic conservation and shape stability from the same medium",
+      "calibrated_to": "Confinement and conserved action are assumed.",
+      "out_of_sample": "Shape stability and support stress from the medium."
+    },
+    {
+      "id": "P1-E",
+      "paper": "Paper 1",
+      "class": "stipulated",
+      "premise": "Equal carrier, rim and confined-mode speeds in the reference family",
+      "consequence": "Closed stationary stress gives the combined energy-inertia relation",
+      "independent_test": "Measure each cone independently; equality is not inferred from choosing common code units",
+      "calibrated_to": "Equal reference speeds are assigned, not measured.",
+      "out_of_sample": "Independent carrier, rim and confined-mode dispersion."
+    },
+    {
+      "id": "P1-F",
+      "paper": "Paper 1",
+      "class": "conditional_deduction",
+      "premise": "Common constitutive parameters across mouths; reciprocal response coefficient",
+      "consequence": "Conditional leading Newtonian free fall within that family",
+      "independent_test": "Vary support content and composition with constants held fixed; agreement within a stipulated homogeneous family does not establish universal matter coupling",
+      "calibrated_to": "Common reciprocal response within one homogeneous family.",
+      "out_of_sample": "Composition and support changes with constants held fixed."
+    },
+    {
+      "id": "P1-G",
+      "paper": "Paper 1",
+      "class": "stipulated",
+      "premise": "Fixed-drop rather than fixed-discharge ensemble; prescribed receiving-stream accounting",
+      "consequence": "Shielding, velocity-dependent intake and the retained scalar monopole follow in that ensemble",
+      "independent_test": "Measure source response and recoil capture; an open subsystem cannot discard reservoir momentum",
+      "calibrated_to": "Fixed-drop ensemble and receiving-stream prescription.",
+      "out_of_sample": "Alternative ensemble, recoil and reservoir accounting."
+    },
+    {
+      "id": "P1-H",
+      "paper": "Paper 1",
+      "class": "stipulated",
+      "premise": "Periodic return prescription, specified forcing and fixed-width numerical probes",
+      "consequence": "Saved experiments test dressing, momentum balance and impedance",
+      "independent_test": "An evolved open-domain limit, physical replenishment and general deformation remain open",
+      "calibrated_to": "Periodic forcing, return prescription and probe width.",
+      "out_of_sample": "Open domain, replenishment and deformations remain untested."
+    },
+    {
+      "id": "P2-A",
+      "paper": "Paper 2",
+      "class": "conditional_deduction",
+      "premise": "Isotropic angular curl law, face registration and independent angular/charge normalizations",
+      "consequence": "Registered face variables map to the dual Maxwell blocks",
+      "independent_test": "Measure anisotropy, face correlations, stiffness and inertia; registration and dimensional conversion are material inputs",
+      "calibrated_to": "Face registration and angular/charge normalizations.",
+      "out_of_sample": "Anisotropy and independent face correlations."
+    },
+    {
+      "id": "P2-B",
+      "paper": "Paper 2",
+      "class": "stipulated",
+      "premise": "Compact flux spacing, allowed sectors and shared handedness",
+      "consequence": "Conditional charged-sector ordering and selected sign",
+      "independent_test": "Derive charge spacing, sector accessibility and common handedness; trial upper bounds alone do not prove ordering",
+      "calibrated_to": "Compact spacing, allowed sectors and handedness.",
+      "out_of_sample": "Dynamical sector access and charge ordering."
+    },
+    {
+      "id": "P2-C",
+      "paper": "Paper 2",
+      "class": "conditional_deduction",
+      "premise": "History sheet and endpoint-completed coupling",
+      "consequence": "Charge continuity and the standard electromagnetic force under the completed action",
+      "independent_test": "Realize a physical compact string and freely evolving endpoint; the field map does not derive a microscopic charged throat",
+      "calibrated_to": "Endpoint completion and history sheet are stipulated.",
+      "out_of_sample": "Freely evolving physical endpoint and compact string."
+    },
+    {
+      "id": "P2-D",
+      "paper": "Paper 2",
+      "class": "exclusion",
+      "premise": "Mechanical attachment law and force projector",
+      "consequence": "Stiffness attachment can force a longitudinal magnetic error; fixed-operator offsets avoid that particular obstruction",
+      "independent_test": "Measure attachment dynamics with one fixed operator; successful transport does not establish the microscopic attachment",
+      "calibrated_to": "Specified mechanical attachment; no tuning to remove its magnetic error.",
+      "out_of_sample": "Alternative attachment with the same fixed field operator."
+    },
+    {
+      "id": "P2-E",
+      "paper": "Paper 2",
+      "class": "conditional_deduction",
+      "premise": "Gaussian charge cloud, body inertia and assigned support stresses",
+      "consequence": "Field inertia, magnetic startup and Maxwell conservation are tested",
+      "independent_test": "Derive finite deformable support and its universal stress coupling; avoid counting field energy twice",
+      "calibrated_to": "Cloud shape, body inertia and support stresses.",
+      "out_of_sample": "Deformable supports and complete stress coupling."
+    },
+    {
+      "id": "P2-F",
+      "paper": "Paper 2",
+      "class": "conditional_deduction",
+      "premise": "Positive bulk reference inertia and reversible relaxation with zero static shear",
+      "consequence": "Added inertia produces guided light and its linked dispersion/damping slopes",
+      "independent_test": "Determine bulk moduli, reference inertia and loss independently; the optical calibration does not fix tensor dynamics",
+      "calibrated_to": "Bulk inertia/loading fixes the optical reference speed.",
+      "out_of_sample": "Linked dispersion and damping; tensor speed is not calibrated."
+    },
+    {
+      "id": "P2-G",
+      "paper": "Paper 2",
+      "class": "exclusion",
+      "premise": "Local transition law, interface width and face traction matching",
+      "consequence": "Continuous zero/pole grading encounters the conditional critical-layer obstruction",
+      "independent_test": "Measure interface response; sharp coexistence or a nonlocal law must evade it without introducing forbidden loss",
+      "calibrated_to": "Continuous local grading and traction matching.",
+      "out_of_sample": "Loss and critical-layer tests at fixed interface law."
+    },
+    {
+      "id": "P2-H",
+      "paper": "Paper 2",
+      "class": "stipulated",
+      "premise": "Photon and astronomical identifications; Planck constant and SI scales imported",
+      "consequence": "Conditional width, loss and dispersion targets",
+      "independent_test": "These substitutions do not quantize the classical PDE or derive photons, spin, elementary charge or a unique SI calibration",
+      "calibrated_to": "Photon identification, Planck constant and SI substitutions.",
+      "out_of_sample": "Quantization, spin and elementary charge remain open."
+    },
+    {
+      "id": "P3-S1",
+      "paper": "Paper 3",
+      "class": "exclusion",
+      "premise": "Universal conformal Nordstrom-II matter law with closed supports",
+      "consequence": "Stationary trace WEP survives; retrograde perihelion and zero scalar bending exclude standalone relativistic gravity",
+      "independent_test": "Derive complete stress coupling; changing this matter law is a different model",
+      "calibrated_to": "Newtonian normalization only; no perihelion fit.",
+      "out_of_sample": "Perihelion sign and scalar light bending."
+    },
+    {
+      "id": "P3-S2",
+      "paper": "Paper 3",
+      "class": "exclusion",
+      "premise": "Reciprocal substrate-frame velocity intake kappa_sub and carrier speed",
+      "consequence": "Exact semi-conservative orbital PPN mapping; test-mass calibration yields excluded preferred-frame coefficients",
+      "independent_test": "Determine intake and both speeds independently; the orbital gamma coefficient does not specify photon coupling",
+      "calibrated_to": "A single test-mass orbit can set the intake coefficient.",
+      "out_of_sample": "Unequal masses and weak-field preferred-frame observations at the same coefficient."
+    },
+    {
+      "id": "P3-S3",
+      "paper": "Paper 3",
+      "class": "conditional_deduction",
+      "premise": "Finite elastic two-end toy, specified impulse and crossing speed",
+      "consequence": "Adiabatic loading leaves little ringing; relativistic mass assignment is conditional",
+      "independent_test": "Measure complete closed-stress inertia; stored Newtonian spring energy alone does not establish relativistic mass",
+      "calibrated_to": "Toy spring and specified impulse duration.",
+      "out_of_sample": "Adiabatic versus impulsive response; closed-stress mass remains conditional."
+    },
+    {
+      "id": "P3-C",
+      "paper": "Paper 3",
+      "class": "stipulated",
+      "premise": "Bohr clock ansatz, fixed charge and hbar, five thickness exponents",
+      "consequence": "Five matter responses must be chosen to match local clocks, rulers, coordinate mass and impedance",
+      "independent_test": "Measure each matter coefficient independently; matching light rays leaves unmatched clock laws distinguishable",
+      "calibrated_to": "Five responses are matched to local GR clocks, rulers and mass.",
+      "out_of_sample": "Independently measured constitutive responses; matching is not a prediction."
+    },
+    {
+      "id": "P3-H",
+      "paper": "Paper 3",
+      "class": "conditional_deduction",
+      "premise": "Slab gradient tension, ambient potential, logarithmic matter coupling and optical slope",
+      "consequence": "Matching fixes coupling per stiffness; overall softening preserves profile and range while reducing reciprocal force",
+      "independent_test": "Measure tension and ambient curvature; test whether another sector prevents the required soft limit",
+      "calibrated_to": "Leading optical amplitude; tension remains independently adjustable.",
+      "out_of_sample": "Force budget places an upper limit on tension; no independent lower bound is supplied."
+    },
+    {
+      "id": "P3-N",
+      "paper": "Paper 3",
+      "class": "stipulated",
+      "premise": "Added positive global thickness ansatz matched through quadratic optical order",
+      "consequence": "Isotropic optical matching and positivity; the nonlinear cross term is not a two-body GR test",
+      "independent_test": "Derive the nonlinear law and coordinate identification from the parent action; GR also has quadratic nonadditivity",
+      "calibrated_to": "Both leading and quadratic GR optical coefficients are fitted.",
+      "out_of_sample": "None for the fitted cross term; complete 2PN dynamics remain untested."
+    },
+    {
+      "id": "P3-D",
+      "paper": "Paper 3",
+      "class": "conditional_deduction",
+      "premise": "Specified drain-to-mass and push-to-drain identifications; prescribed flow budget",
+      "consequence": "Conditional density floor with fixed solid-angle normalization, far above the cosmological density scale",
+      "independent_test": "Measure conversion laws and density; explain why equilibrium substrate density does not gravitate as ordinary matter",
+      "calibrated_to": "Drain/push identifications and flow tolerance.",
+      "out_of_sample": "Independent conversion laws and medium-density measurement."
+    },
+    {
+      "id": "P3-T1",
+      "paper": "Paper 3",
+      "class": "exclusion",
+      "premise": "Unconstrained STF tensor elasticity with common kinetic/source normalization",
+      "consequence": "Five positive-kinetic gapless modes; no static dust force and order-one extra radiation",
+      "independent_test": "Derive universal stress coupling and remove or decouple unwanted modes; choosing a source that misses them is insufficient",
+      "calibrated_to": "Common kinetic/source normalization; no dust-force fit.",
+      "out_of_sample": "Static dust and unwanted radiation channels."
+    },
+    {
+      "id": "P3-FP",
+      "paper": "Paper 3",
+      "class": "stipulated",
+      "premise": "Fierz-Pauli kinetic ratios, universal metric coupling and imposed spatial TT projection",
+      "consequence": "Reference two-helicity propagation and metric optics; detunings reveal extra scalar/vector or ghost poles",
+      "independent_test": "Supply protected constraints locally in the material; nonlocal TT projection is not a microscopic mechanism",
+      "calibrated_to": "FP constraints, universal metric matter and TT projection.",
+      "out_of_sample": "Detuned actions diagnose fragility; medium constraints remain open."
+    },
+    {
+      "id": "P3-EH",
+      "paper": "Paper 3",
+      "class": "stipulated",
+      "premise": "Declared Einstein-Hilbert/Deser self-coupling and standard EIH reference action",
+      "consequence": "GR reference perihelion by construction; the naive beta-zero control differs",
+      "independent_test": "Derive nonlinear stress self-coupling from the same parent action; linear mode counting does not fix it",
+      "calibrated_to": "EH self-coupling and EIH action import GR.",
+      "out_of_sample": "Naive nonlinear control distinguishes an imposed completion."
+    },
+    {
+      "id": "P3-AE",
+      "paper": "Paper 3",
+      "class": "conditional_deduction",
+      "premise": "Einstein-aether comparator with universal metric matter and four coefficients",
+      "consequence": "Preferred-frame coefficients and cone speeds; exact zero-PPN cone limit is degenerate",
+      "independent_test": "Test finite allowed PPN coefficients, extra modes and radiative stability; a singular exact-zero limit is not a generic exclusion",
+      "calibrated_to": "Declared aether comparator and optional zero-PPN calibration.",
+      "out_of_sample": "Cones, extra modes and nonlinear stability remain separate tests."
+    },
+    {
+      "id": "P3-T3a",
+      "paper": "Paper 3",
+      "class": "exclusion",
+      "premise": "Missing electromagnetic-binding scalar drain and approximate composition contrast",
+      "consequence": "Severe conditional composition bound on a long-range scalar fraction",
+      "independent_test": "Derive material scalar charges; the approximate Pt-Ti contrast is not a measured MICROSCOPE charge",
+      "calibrated_to": "Assumed missing-binding contrast; not measured scalar charges.",
+      "out_of_sample": "Single-observable MICROSCOPE envelope."
+    },
+    {
+      "id": "P3-T3b",
+      "paper": "Paper 3",
+      "class": "conditional_deduction",
+      "premise": "Closed-stress tensor-scalar reference with linear Einstein-frame matter factor",
+      "consequence": "Trace WEP avoids the missing-binding bound; Cassini and orbital constraints remain",
+      "independent_test": "Fix curvature of the matter factor independently; scalar fraction alone does not determine all PPN coefficients",
+      "calibrated_to": "Linear Einstein-frame matter factor and one force calibration.",
+      "out_of_sample": "Cassini and orbital consequences; different curvature changes beta."
+    },
+    {
+      "id": "P3-R",
+      "paper": "Paper 3",
+      "class": "conditional_deduction",
+      "premise": "Prescribed Kepler orbit, radiative monopole coefficient and body sensitivity contrasts",
+      "consequence": "Multi-harmonic monopole/dipole diagnostics and separate power envelopes",
+      "independent_test": "Calculate compact-body sensitivities, finite-wavelength interference and refitted masses before a physical binary likelihood",
+      "calibrated_to": "Fixed Kepler orbits, illustrative budgets and charge contrasts.",
+      "out_of_sample": "Harmonic structure; illustrative sensitivity contrast is not a predicted neutron-star property."
+    },
+    {
+      "id": "P3-Y",
+      "paper": "Paper 3",
+      "class": "conditional_deduction",
+      "premise": "Yukawa range, uniform Earth MICROSCOPE transfer and separate solar Cassini force calibration",
+      "consequence": "Separate range-strength comparisons for laboratory and solar observables",
+      "independent_test": "A real finite-range ephemeris/radio-link fit is distinct; do not multiply heterogeneous likelihoods",
+      "calibrated_to": "One solar force radius; laboratory boundary is imported.",
+      "out_of_sample": "Separate composition, Cassini and laboratory comparisons; blank ranges have unplotted literature constraints."
+    },
+    {
+      "id": "P4",
+      "paper": "Handoff",
+      "class": "p4_obligation",
+      "premise": "One local parent action with constants fixed only from allowed leading, electromagnetic/light and first-post-Newtonian inputs",
+      "consequence": "Protected tensor constraints, universal stress coupling, nonlinear completion, common cones and residual-scalar control",
+      "independent_test": "Hold higher-order relativistic observables and blind radius three out of sample; this package launches no microscopic candidate",
+      "calibrated_to": "Allowed 0PN, electromagnetic/light and 1PN inputs only; fix once.",
+      "out_of_sample": "Complete 2PN and additional independent tests remain held out; no new run."
+    },
+    {
+      "id": "P4-VAC",
+      "paper": "Handoff",
+      "class": "p4_obligation",
+      "premise": "Dense equilibrium substrate under the conditional drain-to-mass normalization",
+      "consequence": "Background gravitational decoupling must coexist with universal gravity of localized energy",
+      "independent_test": "Derive vacuum stress and its response to matter loading; an analogy alone does not solve the cosmological-constant problem",
+      "calibrated_to": "No background-decoupling mechanism or vacuum counterterm fitted here.",
+      "out_of_sample": "Equilibrium vacuum stress and gravitational response to localized excitations."
+    },
+    {
+      "id": "P4-IR",
+      "paper": "Handoff",
+      "class": "p4_obligation",
+      "premise": "Emergent massless tensor sector in a substrate with a fundamental preferred frame",
+      "consequence": "Name the relaxed Weinberg-Witten premise and protect low-energy Lorentz symmetry against radiative corrections",
+      "independent_test": "Derive the gauge/stress structure and quantum corrections from the same action; tree-level speed matching is insufficient",
+      "calibrated_to": "No microscopic gauge symmetry or radiative cancellation imposed as a result.",
+      "out_of_sample": "Weinberg-Witten premise audit, loop-induced matter coefficients and common-cone stability."
+    },
+    {
+      "id": "P4-A1",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "One codimension-one embedding field in flat bulk; tension and curvature-square parent",
+      "consequence": "No tensor helicities; curvature-square branch has negative residue; stationary Killing norm is constant",
+      "independent_test": "Find a protected tensor representation and a nonconstant lapse from a different independently fixed parent",
+      "calibrated_to": "Parent action and stationary preparation; no gravity fit",
+      "out_of_sample": "Conserved-stress coupling and stationarity beyond flat embedding"
+    },
+    {
+      "id": "P4-A2",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Elastic displacement, Cosserat rotation and specified scalar/curl couplings",
+      "consequence": "Exterior isotropic elastic interaction cancels; generic photoelasticity splits cones",
+      "independent_test": "Measure elastic and photoelastic moduli independently; vary packet orientation and composition at fixed moduli",
+      "calibrated_to": "Material coefficients and prescribed packets; no autonomous defect",
+      "out_of_sample": "Microscopic particle stability and protected tensor sector remain absent"
+    },
+    {
+      "id": "P4-B-PV",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Spatially dispersive scalar QED with specified two-mass Pauli-Villars determinants",
+      "consequence": "Photon derivative coefficient depends on regulator mass and grows asymptotically as its square root",
+      "independent_test": "Vary regulator masses with all bare parameters fixed; compare covariant alpha=0",
+      "calibrated_to": "Regulator, dispersion and Coulomb gauge fixed; no counterterm tuning",
+      "out_of_sample": "On-shell massive scalar cone is not calculated"
+    },
+    {
+      "id": "P4-B-metric",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Zero bare EH and dispersive scalar determinant; two normalized preferred-vector prescriptions",
+      "consequence": "TT speed ratio grows with spatial cutoff; lapse/shift contacts are divergent and gauge kernel is broken",
+      "independent_test": "Use a covariant regulator and zero dispersion as a distinct preparation",
+      "calibrated_to": "Functional measure and preferred-vector response are inputs",
+      "out_of_sample": "Full finite constrained metric dynamics unestablished"
+    },
+    {
+      "id": "P4-C1",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Scalar-charge rank-two gauge symmetry and fixed electric/magnetic/curvature stiffnesses",
+      "consequence": "Generic five modes; biharmonic monopole, dipole continuity and vacuum tadpole obstruct universal gravity",
+      "independent_test": "Compare source continuity to ordinary conserved stress and measure all helicities",
+      "calibrated_to": "Stiffnesses fixed before source probes",
+      "out_of_sample": "No nonlinear closure or ordinary-matter universal coupling"
+    },
+    {
+      "id": "P4-C2",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Spatial-diffeomorphism ADM quadratic action with assigned probe couplings",
+      "consequence": "Tuned tensor/Newtonian locus exists; exact co-moving coefficients expose preferred-frame tuning",
+      "independent_test": "Independently measure all matter and tensor speeds; vary boost direction at fixed parameters",
+      "calibrated_to": "ADM couplings and source inertias supplied; no fit to preferred-frame bounds",
+      "out_of_sample": "Nonlinear completion, loops and strong coupling remain open"
+    },
+    {
+      "id": "P4-D-canonical",
+      "paper": "Paper 4",
+      "class": "stipulated",
+      "premise": "Restriction to the dynamically invariant div Pi=0 canonical sector",
+      "consequence": "Well-defined transverse Legendre reduction; the unprojected longitudinal coordinate persists",
+      "independent_test": "Derive a microscopic constraint or demonstrate the sector is prepared dynamically",
+      "calibrated_to": "Canonical sector selected explicitly; no projection claimed from the configuration action",
+      "out_of_sample": "Compact dual-EM realization and unprojected vacuum unresolved"
+    },
+    {
+      "id": "P4-D-force",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Fixed external drains in a barotropic medium",
+      "consequence": "Attractive fixed-source potential; point-drain bending has the wrong power and core dependence",
+      "independent_test": "Replace external drains by localized autonomous matter with independently derived inertia",
+      "calibrated_to": "Drain strengths fixed; no mass-to-drain identification",
+      "out_of_sample": "Free fall of mobile mouths not derived"
+    },
+    {
+      "id": "P4-D-loop",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Phonon loops with fixed density and cutoff; specified density exponents",
+      "consequence": "Cutoff shifts and D1-ii optical/scalar splitting; D1-i/iii equality is an algebraic identity",
+      "independent_test": "Measure phonon and probe self energies with the same physical microscopic regulator",
+      "calibrated_to": "No counterterms; reference speeds and exponents are inputs",
+      "out_of_sample": "Phonon speed renormalization and other-sector vacuum loops not computed"
+    },
+    {
+      "id": "P4-E1",
+      "paper": "Paper 4",
+      "class": "stipulated",
+      "premise": "Fundamental five-dimensional Einstein gravity and full reflected covering-space action",
+      "consequence": "DGP resonance, RS-II zero mode and two-face radion are consequences of imported gravity",
+      "independent_test": "Test junction normalization, brane bending and KK corrections at fixed bulk parameters",
+      "calibrated_to": "Five-dimensional spin-two, covariance and tensions are inputs",
+      "out_of_sample": "No microscopic emergence of gravity from a nongravitating medium"
+    },
+    {
+      "id": "P4-E1-vacuum",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Warped single brane or unstabilized two-face compactification",
+      "consequence": "Flat tensions are tuned; the two-face separation is a massless radion",
+      "independent_test": "Independently fix tension and separation; measure scalar response without adjusting a stabilizer",
+      "calibrated_to": "No stabilization sector supplied",
+      "out_of_sample": "Vacuum relaxation, EM localization and geometric throat stress unresolved"
+    },
+    {
+      "id": "P4-E2-EH",
+      "paper": "Paper 4",
+      "class": "conditional_deduction",
+      "premise": "Fundamental covariance, auxiliary metric/tetrad, positive-EH matter population and zero bare EH",
+      "consequence": "Heat kernel induces low-energy EH action; finite cubic Ward checks and coordinate-dependent quadratic stress",
+      "independent_test": "Measure population, nonminimal scalar couplings and matching scale independently",
+      "calibrated_to": "Covariance and metric coupling supplied; Newton coupling is cutoff dependent",
+      "out_of_sample": "No emergent covariance theorem or full nonlinear microscopic realization"
+    },
+    {
+      "id": "P4-E2-UV",
+      "paper": "Paper 4",
+      "class": "conditional_deduction",
+      "premise": "Ordinary nonnegative matter populations and local curvature truncation",
+      "consequence": "Positive Weyl coefficient forces a local tachyonic negative-residue pole",
+      "independent_test": "Compute the full nonlocal determinant and its spectral density with the same population",
+      "calibrated_to": "No fitted curvature counterterm or inferred UV pole prescription",
+      "out_of_sample": "Full nonlocal ultraviolet spectrum is unknown"
+    },
+    {
+      "id": "P4-E2-q",
+      "paper": "Paper 4",
+      "class": "exclusion",
+      "premise": "Nondegenerate four-form vacuum law with fixed integration constant mu_q",
+      "consequence": "q is constant and a vacuum shift passes into rho_q with unit coefficient",
+      "independent_test": "Add and independently test a specified relaxation law; do not reselect mu_q",
+      "calibrated_to": "Initial integration-constant sector selected externally",
+      "out_of_sample": "Dynamical relaxation absent from the fixed parent"
+    },
+    {
+      "id": "P4-probe-inertia",
+      "paper": "Paper 4",
+      "class": "stipulated",
+      "premise": "Adiabatic confined-wave action and coordinate inertia E_rest/c_local squared",
+      "consequence": "Wall impulses agree with the energy-gradient acceleration",
+      "independent_test": "Derive the translational action of a closed relativistic defect",
+      "calibrated_to": "Inertia relation stipulated; no radiation-pressure fit",
+      "out_of_sample": "Autonomous three-dimensional defect inertia and source strength remain open"
+    },
+    {
+      "id": "P4-probe-rim",
+      "paper": "Paper 4",
+      "class": "conditional_deduction",
+      "premise": "Live virial radius and covariant proper rim tension",
+      "consequence": "Universal clock scaling requires s=(1-p)/2 at q=1; a separate drain is bounded",
+      "independent_test": "Vary throat geometry and support energy at fixed proper tension",
+      "calibrated_to": "p,q,s describe the preparation; covariance fixes s only when assumed",
+      "out_of_sample": "Derive s_cov and confinement from the same material PDE"
+    },
+    {
+      "id": "P4-probe-EM",
+      "paper": "Paper 4",
+      "class": "conditional_deduction",
+      "premise": "Minimal scalar/Maxwell cavities and two-sided dual-EM compatibility",
+      "consequence": "Common local cone, Sagnac shift and boundary-dependent TT spectra; continuous mass drainage unnecessary",
+      "independent_test": "Construct a localized defect carrying conserved two-sided charge with the same action",
+      "calibrated_to": "Boundary conditions and shared metric are inputs",
+      "out_of_sample": "Joint charge quantization, inertia, stability and held-out tests unresolved"
+    },
+    {
+      "id": "P4-Path-A-form-factor",
+      "paper": "Paper 4",
+      "class": "p4_obligation",
+      "premise": "Fixed E2 matter population, covariance, regulator and matching prescription",
+      "consequence": "Open: determine the full nonlocal one-loop spectrum beyond the local curvature expansion",
+      "independent_test": "Compute spectral density and pole structure without replacing the determinant by its local truncation",
+      "calibrated_to": "Low-energy matching inputs only; no ultraviolet spectrum fitted",
+      "out_of_sample": "Full nonlocal form factor and its stability are unperformed obligations"
+    },
+    {
+      "id": "P4-Path-A-vacuum",
+      "paper": "Paper 4",
+      "class": "p4_obligation",
+      "premise": "A separately specified dynamical relaxation law beyond the nondynamical four-form parent",
+      "consequence": "Open: relax additive vacuum shifts at fixed initial data while localized excitations gravitate",
+      "independent_test": "Evolve a vacuum-energy perturbation without reselecting mu_q; test stability and local source response",
+      "calibrated_to": "No relaxation parameters or late-time equilibrium fitted in Paper 4",
+      "out_of_sample": "Vacuum relaxation mechanism and discriminating evolution test remain unperformed"
+    },
+    {
+      "id": "P4-Path-B-defect",
+      "paper": "Paper 4",
+      "class": "p4_obligation",
+      "premise": "One low-energy relativistic trapped-wave defect and dual-EM parent action",
+      "consequence": "Open: derive confinement, translational inertia and s_cov from the same field equations",
+      "independent_test": "Vary throat geometry and electromagnetic binding at fixed material parameters before held-out 2PN and third-radius tests",
+      "calibrated_to": "Only permitted leading gravity, light/charge and 1PN inputs; no held-out calibration",
+      "out_of_sample": "Autonomous defect stability, inertia, confinement and covariant rim scaling remain unperformed"
+    },
+    {
+      "id": "P5-parent",
+      "paper": "Paper 5",
+      "class": "stipulated",
+      "premise": "Classical covariant Friedberg-Lee-Maxwell parent with two oppositely charged scalar species; no extra terms.",
+      "consequence": "Defines the defects and their couplings.",
+      "independent_test": "Derive this effective action and its coefficients from an independently specified medium.",
+      "calibrated_to": "eta_w=1 and 2; alpha=0.010 (classical normalized coupling, not the laboratory fine-structure constant); state charges selected in B1.",
+      "out_of_sample": "No retuning between B1-B3 preparations."
+    },
+    {
+      "id": "P5-Path-B-disposition",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Explicit disposition of inherited P4-Path-B-defect, P4 and P4-probe-rim; inherited rows remain unchanged.",
+      "consequence": "Confinement, translational inertia and support stress are conditionally discharged for the supplied covariant parent. Assumed covariance fixes s_cov=-1/2, as qualified by P4-probe-rim.",
+      "independent_test": "B1 stress/BVP tests, B2 boosts and metric scaling, B3 optical/orbital 2PN tests. The latter are non-discriminating under the assumed Einstein-Hilbert exterior.",
+      "calibrated_to": "Ordinary Maxwell with two oppositely charged scalars replaces the dual-EM PDE premise; throat geometry is not varied.",
+      "out_of_sample": "R3 remains untouched and blind; asymptotic ell>=1 stability remains open. This is a scoped disposition, not unconditional closure of every inherited Path B requirement."
+    },
+    {
+      "id": "P5-EFT",
+      "paper": "Paper 5",
+      "class": "stipulated",
+      "premise": "Paper 4 E2 low-energy relativistic regime, E/(hbar c) much smaller than Lambda.",
+      "consequence": "All reported dynamics are conditional effective-field-theory consequences.",
+      "independent_test": "Determine cutoff, Lorentz restoration and corrections from microscopic laws.",
+      "calibrated_to": "No UV fit.",
+      "out_of_sample": "UV form factors and vacuum relaxation remain open."
+    },
+    {
+      "id": "P5-gravity",
+      "paper": "Paper 5",
+      "class": "stipulated",
+      "premise": "Einstein-Hilbert action with supplied positive G_ind and MTW/Wald Ricci convention.",
+      "consequence": "Stationary self-gravity and prescribed-background response are defined.",
+      "independent_test": "Derive G_ind independently; test any predicted material dependence.",
+      "calibrated_to": "G_ind is supplied; kappa is varied, not fitted to optical coefficients.",
+      "out_of_sample": "No derivation of Newtonian draining-mouth attraction."
+    },
+    {
+      "id": "P5-defect",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Fixed parent and nodeless charge-constrained BVP solutions.",
+      "consequence": "Neutral, charged and partial bound branches; exact-tail stress closure and first law.",
+      "independent_test": "Independent radial discretization, box checks, conserved-charge and stress measurements.",
+      "calibrated_to": "Material parameters fixed before later-stage probes.",
+      "out_of_sample": "Finite-time spherical perturbation controls; no blanket slope-only stability criterion."
+    },
+    {
+      "id": "P5-inertia",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Localized stationary total stress tensor with Coulomb tail.",
+      "consequence": "Laue cancellation gives E=gamma E0 and P=gamma v E0; EM sector alone has the four-thirds excess.",
+      "independent_test": "Direct boosted quadrature with separately retained matter and exterior EM stresses.",
+      "calibrated_to": "No inertial mass fit.",
+      "out_of_sample": "Uniform-metric scaling and live boosts."
+    },
+    {
+      "id": "P5-freefall",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Same classical covariant parent in weak static lapse/spatial gradients.",
+      "consequence": "Triple-limit central composition differences are ppm-scale with wider deterministic sensitivity envelopes.",
+      "independent_test": "Separate-BC, gradient, grid and box variations; disclose O(g^2) uniform boundary field.",
+      "calibrated_to": "No equivalence target imposed.",
+      "out_of_sample": "Not a MICROSCOPE-precision prediction."
+    },
+    {
+      "id": "P5-finite-3D",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Bound B1 states on two 3D grids through tau=12.",
+      "consequence": "Dipolar/quadrupolar preparations persist for the measured interval.",
+      "independent_test": "At least several oscillations and additional nonspherical mode families.",
+      "calibrated_to": "No damping or Gauss projection.",
+      "out_of_sample": "Asymptotic ell>=1 stability remains open."
+    },
+    {
+      "id": "P5-EM-dynamics",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Gauge-covariant scalar-Maxwell evolution of saved single/two-body initial states.",
+      "consequence": "Coulomb trend and magnetic sign reversal; centroid and preparation dependencies resolved.",
+      "independent_test": "Longer clean windows, improved separation and preparation matching.",
+      "calibrated_to": "Charges and material constants inherited from B1.",
+      "out_of_sample": "No exact finite-separation point-particle law."
+    },
+    {
+      "id": "P5-shift-TT",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Supplied shift and TT external metrics in the covariant parent.",
+      "consequence": "Uniform-curl response tests Coriolis/shift covariance; TT work uses densitized stress.",
+      "independent_test": "Self-consistent radiative gravity and longer tidal relaxation.",
+      "calibrated_to": "Prescribed metric amplitudes; no response coefficient retuning.",
+      "out_of_sample": "Static transient tide is not an equilibrium Love number."
+    },
+    {
+      "id": "P5-RN",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Spherical Einstein-Maxwell exterior of successful fixed-charge nonlinear BVP states.",
+      "consequence": "Isotropic, null and orbital RN consistency; spatial rho^-3 and higher fixed-endpoint fitted delay coefficients unresolved.",
+      "independent_test": "Interior/core-grazing rays and independent integration tolerances.",
+      "calibrated_to": "No fitted optical/2PN coefficients imposed.",
+      "out_of_sample": "Far-field Birkhoff agreement is non-discriminating for the assumed Einstein-Hilbert parent."
+    },
+    {
+      "id": "P5-endpoint-correction",
+      "paper": "Paper 5",
+      "class": "conditional_deduction",
+      "premise": "Areal endpoints R with flat chord b0 and conserved impact b=L/E; S=R/b0.",
+      "consequence": "New paired algebra/quadrature gives db/dm=2S-1/S, with 2S only the large-S limit.",
+      "independent_test": "Both independent CAS implementations and high-precision analytic RN quadrature.",
+      "calibrated_to": "No changes to B3 data or historical review.",
+      "out_of_sample": "Higher fixed-endpoint measurement coefficients remain excluded."
+    },
+    {
+      "id": "P5-Path-A-form-factor",
+      "paper": "Paper 5",
+      "class": "open_obligation",
+      "premise": "P4-Path-A-form-factor remains open.",
+      "consequence": "This paper does not discharge that obligation.",
+      "independent_test": "A separately authorized discriminating calculation is required.",
+      "calibrated_to": "No new calibration.",
+      "out_of_sample": "Unperformed; no blinded or paused evidence inspected."
+    },
+    {
+      "id": "P5-Path-A-vacuum",
+      "paper": "Paper 5",
+      "class": "open_obligation",
+      "premise": "P4-Path-A-vacuum remains open.",
+      "consequence": "This paper does not discharge that obligation.",
+      "independent_test": "A separately authorized discriminating calculation is required.",
+      "calibrated_to": "No new calibration.",
+      "out_of_sample": "Unperformed; no blinded or paused evidence inspected."
+    },
+    {
+      "id": "P5-R4",
+      "paper": "Paper 5",
+      "class": "open_obligation",
+      "premise": "paused R4 step 10 remains open.",
+      "consequence": "This paper does not discharge that obligation.",
+      "independent_test": "A separately authorized discriminating calculation is required.",
+      "calibrated_to": "No new calibration.",
+      "out_of_sample": "Unperformed; no blinded or paused evidence inspected."
+    },
+    {
+      "id": "P5-R3",
+      "paper": "Paper 5",
+      "class": "open_obligation",
+      "premise": "blind R3 remains open.",
+      "consequence": "This paper does not discharge that obligation.",
+      "independent_test": "A separately authorized discriminating calculation is required.",
+      "calibrated_to": "No new calibration.",
+      "out_of_sample": "Unperformed; no blinded or paused evidence inspected."
+    },
+    {
+      "id": "P5-draining-mouth",
+      "paper": "Paper 5",
+      "class": "open_obligation",
+      "premise": "Newtonian free fall of two draining mouths remains open.",
+      "consequence": "This paper does not discharge that obligation.",
+      "independent_test": "A separately authorized discriminating calculation is required.",
+      "calibrated_to": "No new calibration.",
+      "out_of_sample": "Unperformed; no blinded or paused evidence inspected."
+    },
+    {
+      "id": "P5-longtime-Love",
+      "paper": "Paper 5",
+      "class": "open_obligation",
+      "premise": "asymptotic nonspherical stability and equilibrium tidal Love response remains open.",
+      "consequence": "This paper does not discharge that obligation.",
+      "independent_test": "A separately authorized discriminating calculation is required.",
+      "calibrated_to": "No new calibration.",
+      "out_of_sample": "Unperformed; no blinded or paused evidence inspected."
+    },
+    {
+      "id": "P6-Path-A-form-factor-disposition",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Smooth windows and separate gravity and composite cutoffs at fixed populations.",
+      "consequence": "Conditionally discharges the form-factor obligation for both physical channels of the three mixed spectra at r_comp = 0.05. The sharp families are retired for finite-exponential-order retarded evolution. A material dissolution scale and a general nonscalar bilayer completion remain open.",
+      "independent_test": "Measure the composite dissolution scale and repeat at the measured species weights.",
+      "calibrated_to": "Both smooth windows; scalar multiplicities 5, 4, 10; r_comp = 0.05.",
+      "out_of_sample": "Determine a composite dissolution scale from the material and predict the corresponding pole census.",
+      "claim": "P6-Path-A-form-factor-disposition"
+    },
+    {
+      "id": "P6-Path-A-vacuum-disposition",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Flat stable exchange with a redshifting projection and a fixed calibration.",
+      "consequence": "Conditionally discharges homogeneous positive-shift relaxation for a redshifting reservoir at fixed rho_v0. Closed local stationary models are retired as self-cancellation mechanisms at fixed flux. Absolute calibration, a microscopic reservoir, and the rate hierarchy remain open.",
+      "independent_test": "Measure a microscopic static reservoir energy and the response to both signs of an offset.",
+      "calibrated_to": "rho_v0 = 0, fixed mu_0 and radiation or dust projection, eta > 0.",
+      "out_of_sample": "An independently prepared reservoir must predict absolute curvature and support local stress.",
+      "claim": "P6-Path-A-vacuum-disposition"
+    },
+    {
+      "id": "P6-Path-A-two-routes",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "E2 curvature, minimally coupled bundles with scalar curvature coupling and the Maxwell ghost subtraction.",
+      "consequence": "The A1 tensor comparison contains three ten-by-ten zero difference matrices and 39 vanishing dimension vectors. Paper 6 separately integrates six angular form factors and checks six action-density dimensions.",
+      "independent_test": "Change a curvature endomorphism or contact vertex and compare before transverse projection.",
+      "calibrated_to": "E2 metric, three bundle traces, Maxwell ghosts, curvature coupling xi.",
+      "out_of_sample": "Compare a fourth bundle or a different nonminimal coupling componentwise.",
+      "claim": "P6-Path-A-two-routes"
+    },
+    {
+      "id": "P6-Path-A-sharp-families",
+      "paper": "Paper 6",
+      "class": "exclusion",
+      "premise": "A sharp nonzero proper-time lower endpoint and ordinary finite-exponential-order retarded evolution.",
+      "consequence": "Strict Rouché margins give 128 upper families with unbounded frequency growth.",
+      "independent_test": "A new microscopic window must supply its own physical-sheet contour and high-frequency bound.",
+      "calibrated_to": "R1 or sharp R3, proper-time endpoint s = Lambda^-2.",
+      "out_of_sample": "Check the asymptotic remainder for a different endpoint singularity.",
+      "claim": "P6-Path-A-sharp-families"
+    },
+    {
+      "id": "P6-Path-A-scalar-gap",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "A single massive minimal real scalar and either of two smooth positive windows.",
+      "consequence": "A real spin-0 gap pole appears above a window-dependent mass threshold and has positive residue.",
+      "independent_test": "Determine the actual scalar mass and compare the pole with the pair threshold.",
+      "calibrated_to": "Single real scalar; xi = 0, m/kappa and the two smooth window orders.",
+      "out_of_sample": "Use a new mass near a threshold to test the subthreshold pole and its residue.",
+      "claim": "P6-Path-A-scalar-gap"
+    },
+    {
+      "id": "P6-Path-A-elementary-spin",
+      "paper": "Paper 6",
+      "class": "exclusion",
+      "premise": "Massless PathB, Mix1 and Mix2 mixtures at a shared gravitational cutoff.",
+      "consequence": "The elementary mixtures have Euclidean poles or growing nonreal spin-2 poles.",
+      "independent_test": "Compare fixed multiplicities with separate composite and fundamental cutoffs.",
+      "calibrated_to": "Elementary Dirac or Maxwell content persists to Lambda_grav, r_comp = 1.",
+      "out_of_sample": "Measure a separate compositeness scale before predicting the onset in a new population.",
+      "claim": "P6-Path-A-elementary-spin"
+    },
+    {
+      "id": "P6-Path-A-global-spectral",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Three mixtures at ratio 0.05, two smooth windows, minimal metric coupling.",
+      "consequence": "Zero winding and exterior dominance imply the GR long-range tail and analytic retarded support. Quadrature measures the finite-radius and positive-time corrections.",
+      "independent_test": "Obtain spectral and time profiles independently from a material dispersion relation.",
+      "calibrated_to": "Lambda_comp/Lambda_grav = 0.05; scalar, Dirac and Maxwell multiplicities fixed.",
+      "out_of_sample": "Reconstruct the force at a radius or the retarded waveform at a momentum outside the sampled set.",
+      "claim": "P6-Path-A-global-spectral"
+    },
+    {
+      "id": "P6-Path-A-rigid-bilayer",
+      "paper": "Paper 6",
+      "class": "exclusion",
+      "premise": "Rigid finite-energy transverse spectrum, specified window and thickness.",
+      "consequence": "Six Euclidean spin-2 poles coexist with absence of nonreal spin-2 poles across thirty preparations. Spin-0 growth limits the minimal model.",
+      "independent_test": "Include continuum and transverse boundary uncertainties in both spin channels.",
+      "calibrated_to": "Friedrichs endpoints, kappa, epsilon and the fixed transverse scalar spectrum.",
+      "out_of_sample": "A nonscalar infinite tower needs its own convergent enclosure.",
+      "claim": "P6-Path-A-rigid-bilayer"
+    },
+    {
+      "id": "P6-Path-A-well",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Reflectionless finite well and the scattering excess relative to a free transverse bulk.",
+      "consequence": "Levinson cancellation yields finite ultraviolet curvature integrals and a linear Einstein divergence. Finite-box spin-0 counts depend on depth and healing scale.",
+      "independent_test": "Measure the transverse phase shift and the healing scale independently of gravity.",
+      "calibrated_to": "nu = 1, 2, 3; Lambda_heal/kappa = 1, 2, 5; subtracted free continuum.",
+      "out_of_sample": "A different scattering phase shift predicts a different excess trace.",
+      "claim": "P6-Path-A-well"
+    },
+    {
+      "id": "P6-Path-A-portals",
+      "paper": "Paper 6",
+      "class": "exclusion",
+      "premise": "One-loop dispersive bulk with matter or charged gauge portal.",
+      "consequence": "A convergent matter sequence supplies a finite-scale boundary. The charged gauge coefficient has no regulator-independent limit in the scan.",
+      "independent_test": "Test neutral or insulating bulk response and compare both matter and photon speed shifts.",
+      "calibrated_to": "M_bulk/Lambda and Pauli–Villars mass pair, bare bulk dispersion and portal vertex.",
+      "out_of_sample": "A microscopic charged bulk must predict the photon coefficient without adjusting the UV masses.",
+      "claim": "P6-Path-A-portals"
+    },
+    {
+      "id": "P6-Path-A-stationary",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Fixed flux, fixed initial matter and an additive constant in a local stationary potential.",
+      "consequence": "Stationary expanding branches retain unit sensitivity. The damped wave has incompatible longitudinal characteristics during transfer.",
+      "independent_test": "Distinguish a rolling endpoint, a recollapse and a stationary minimum at fixed data.",
+      "calibrated_to": "mu_0 = sqrt(3)-1, q_i = sqrt(3); kinetic and quartic coefficients fixed.",
+      "out_of_sample": "A measured exchange law would fix a new stationary branch before shifting the energy.",
+      "claim": "P6-Path-A-stationary"
+    },
+    {
+      "id": "P6-Path-A-four-form",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Fixed-momentum four-form elimination with the shift or phase scalar coupling.",
+      "consequence": "The shift ensemble separates healthy, ghost and condensate endpoints. Every phase-conversion preparation turns around.",
+      "independent_test": "Test both current and metric constraints, including singular initial kinetic coefficients.",
+      "calibrated_to": "mu_0 fixed; c1, c2, kappa_X or beta_psi and initial scalar data held fixed.",
+      "out_of_sample": "Predict the endpoint for a separately prepared homogeneous current at the same flux.",
+      "claim": "P6-Path-A-four-form"
+    },
+    {
+      "id": "P6-Path-A-global-controls",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Full-trace integration constant or globally varied volume and matter scale.",
+      "consequence": "Unimodular shift response depends on ensemble. Only two independent global variations imply averaged-trace cancellation.",
+      "independent_test": "Check the single-variable volume law against nonlinear sigma at fixed volume.",
+      "calibrated_to": "Fixed Lambda_int or fixed H_i; one versus two independent global variables.",
+      "out_of_sample": "Specify global boundary conditions on a second spacetime and evaluate its trace average.",
+      "claim": "P6-Path-A-global-controls"
+    },
+    {
+      "id": "P6-Path-A-thickness",
+      "paper": "Paper 6",
+      "class": "exclusion",
+      "premise": "Fixed electromagnetic constants and either locked or mass-conserving stretching thickness.",
+      "consequence": "Stretching gives exponentially large drift. Constant thickness gives exact constancy by stipulation.",
+      "independent_test": "Measure the impedance and thickness separately while changing lateral volume.",
+      "calibrated_to": "e, c, hbar, Z0 fixed; H_thick fixed or H_thick proportional to a^-3.",
+      "out_of_sample": "An independent thickness measurement should track the predicted drift in alpha.",
+      "claim": "P6-Path-A-thickness"
+    },
+    {
+      "id": "P6-Path-A-transfer",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Homogeneous energy relaxation, with either parallel-only or free transverse momentum transfer.",
+      "consequence": "A unit-gradient velocity locks V2b. Free transverse exchange restores acoustic propagation in F1 for nonzero enthalpy.",
+      "independent_test": "Perturb pressure transversely during active transfer and measure acceleration and sound.",
+      "calibrated_to": "rho_v0 = 0, eta positive, w_p = 0 or 1/3; nonzero enthalpy for acoustic modes.",
+      "out_of_sample": "Drive a comoving modulation in an independently specified momentum-exchange model.",
+      "claim": "P6-Path-A-transfer"
+    },
+    {
+      "id": "P6-Path-A-bath",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Negative shift, fixed initial fractions and self-consistent flat FLRW evolution through the full lifetime.",
+      "consequence": "The comoving sign criterion selects 28 of 40 positive initial preparations. Its numerical thresholds are distinct from its certified fixed-grid signs.",
+      "independent_test": "Determine bath fractions and rates before applying the negative shift and compare both ordinary decelerating eras.",
+      "calibrated_to": "D = -0.5; eta = 10^-4, 1, 10^4, 10^8; fixed seed fraction f.",
+      "out_of_sample": "A bath fraction just outside the tested grid predicts a terminal sign from its own expansion history.",
+      "claim": "P6-Path-A-bath"
+    },
+    {
+      "id": "P6-Path-A-compact-source",
+      "paper": "Paper 6",
+      "class": "conditional_deduction",
+      "premise": "Empty unexcited equilibrium or a finite-radius radiation test bath on the specified weak-field metric.",
+      "consequence": "The empty bath preserves the reference exterior. The finite test bath develops a small hydrostatic enhancement.",
+      "independent_test": "Supply outer matching and test self-gravity of a nonempty reservoir.",
+      "calibrated_to": "rho_v0 = 0; empty equilibrium, or test radiation matched to a fixed outer lapse.",
+      "out_of_sample": "Resolve a new source and bath boundary, including reservoir self-gravity.",
+      "claim": "P6-Path-A-compact-source"
+    },
+    {
+      "id": "P6-Path-A-helmholtz",
+      "paper": "Paper 6",
+      "class": "exclusion",
+      "premise": "Five Eulerian variables, first-order local equations at nonzero enthalpy, invertible zeroth-order multiplier.",
+      "consequence": "Odd invertible time symbol precludes skew-adjointness independently of transfer rate.",
+      "independent_test": "Introduce material labels, constraints or bath degrees of freedom and repeat the variational test.",
+      "calibrated_to": "Five Eulerian fields; b nonzero, arbitrary eta, algebraic invertible multiplier.",
+      "out_of_sample": "Test an enlarged action with a material coordinate by eliminating its auxiliary fields.",
+      "claim": "P6-Path-A-helmholtz"
+    },
+    {
+      "id": "P6-Path-A-reservoir",
+      "paper": "Paper 6",
+      "class": "open_obligation",
+      "premise": "The effective sectors and fixed calibrations considered here.",
+      "consequence": "Microphysical bath, transverse momentum exchange, absolute calibration and Hubble-to-crossing rate hierarchy.",
+      "independent_test": "Derive energy, pressure, gain and rate from an independently measurable reservoir Hamiltonian.",
+      "calibrated_to": "Benchmark eta and rho_v0 supplied independently of the additive shift.",
+      "out_of_sample": "No material Hamiltonian has yet predicted both the calibration and the decay rate.",
+      "claim": "P6-Path-A-reservoir"
+    },
+    {
+      "id": "P6-Path-A-two-mouth",
+      "paper": "Paper 6",
+      "class": "open_obligation",
+      "premise": "The effective sectors and fixed calibrations considered here.",
+      "consequence": "Live coupled two-defect PDE and Newtonian acceleration of two draining mouths.",
+      "independent_test": "Measure both reciprocal accelerations without assigning them a gravitational force.",
+      "calibrated_to": "One-body stress normalization and G_ind; no mutual acceleration fitted.",
+      "out_of_sample": "No live two-mouth initial-value prediction has been compared with Newtonian free fall.",
+      "claim": "P6-Path-A-two-mouth"
+    },
+    {
+      "id": "P6-Path-A-R4",
+      "paper": "Paper 6",
+      "class": "open_obligation",
+      "premise": "The effective sectors and fixed calibrations considered here.",
+      "consequence": "R4 remains paused at step ten.",
+      "independent_test": "Resume only under a separate directive with the original fixed preparation.",
+      "calibrated_to": "R4 data fixed at its step-ten preparation; no Paper 6 fit.",
+      "out_of_sample": "No additional R4 trajectory or inference is included.",
+      "claim": "P6-Path-A-R4"
+    },
+    {
+      "id": "P6-Path-A-R3",
+      "paper": "Paper 6",
+      "class": "open_obligation",
+      "premise": "The effective sectors and fixed calibrations considered here.",
+      "consequence": "The independent R3 program remains blind.",
+      "independent_test": "Use its independent preparation under separate authorization.",
+      "calibrated_to": "Independent blind R3 preparation; no Paper 6 calibration.",
+      "out_of_sample": "No inference from the independent blind R3 preparation is included.",
+      "claim": "P6-Path-A-R3"
+    },
+    {
+      "id": "P6-Path-A-galactic",
+      "paper": "Paper 6",
+      "class": "open_obligation",
+      "premise": "The effective sectors and fixed calibrations considered here.",
+      "consequence": "Galactic-scale dynamics remain untested.",
+      "independent_test": "Test a fixed microscopic law against galactic observables.",
+      "calibrated_to": "Local G_ind, compact-source stress and assumed matter budget.",
+      "out_of_sample": "No galactic rotation or lensing data enter these fits.",
+      "claim": "P6-Path-A-galactic"
+    },
+    {
+      "id": "P6-Path-A-quantum",
+      "paper": "Paper 6",
+      "class": "open_obligation",
+      "premise": "The effective sectors and fixed calibrations considered here.",
+      "consequence": "Quantum and entanglement behavior remains untested.",
+      "independent_test": "Derive and test quantum observables of an explicit microscopic completion.",
+      "calibrated_to": "Fixed classical metric couplings and compact-source state.",
+      "out_of_sample": "No quantum-state or entanglement measurement enters the classical tests.",
+      "claim": "P6-Path-A-quantum"
+    }
+  ]
+}

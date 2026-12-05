@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "actual": {
+    "memory.max": "3221225472",
+    "memory.swap.max": "0",
+    "pids.max": "64",
+    "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-323b89cfcdfe.service",
+    "nice": 0,
+    "affinity": [
+      7
+    ],
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1"
+    },
+    "nativeAddressSpaceBytes": [
+      3221225472,
+      3221225472
+    ],
+    "systemd.CPUAffinity": "7",
+    "affinityEnforcement": "systemd-and-inherited-process"
+  }
+}

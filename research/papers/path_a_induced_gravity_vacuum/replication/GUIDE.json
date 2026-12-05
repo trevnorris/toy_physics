@@ -1,0 +1,180 @@
+{
+  "equations": {
+    "eq:kernels": [
+      "covariant-bv",
+      "flat-tensor",
+      "flat-tensor-wl",
+      "angular-kernel"
+    ],
+    "eq:sharp": [
+      "sharp-sequence",
+      "sharp-families"
+    ],
+    "eq:windows": [
+      "window-wl",
+      "euclidean-mixtures",
+      "global-contour"
+    ],
+    "eq:spectral": [
+      "response-Mix1-3"
+    ],
+    "eq:retarded": [
+      "response-Mix1-3",
+      "rigid-bromwich"
+    ],
+    "eq:well": [
+      "well-uv-wl",
+      "well-uv"
+    ],
+    "eq:wellA": [
+      "well-uv",
+      "well-uv-wl"
+    ],
+    "eq:vac": [
+      "A2-parents-py",
+      "A2-stationary-wl"
+    ],
+    "eq:reduced": [
+      "A3b-symbolic-py",
+      "A3b-symbolic-wl",
+      "A3b-controls-py"
+    ],
+    "eq:unimod": [
+      "A3b-controls-py",
+      "global-action",
+      "global-action-wl"
+    ],
+    "eq:euler": [
+      "A3b-controls-py",
+      "A3b-metric-py",
+      "A3b-metric-wl"
+    ],
+    "eq:bath": [
+      "A3b-symbolic-py",
+      "threshold-dust"
+    ],
+    "eq:log": [
+      "angular-kernel",
+      "off-axis-wl",
+      "well-uv"
+    ],
+    "eq:bound": [
+      "sharp-sequence",
+      "sharp-families"
+    ],
+    "eq:pertv": [
+      "A3b-symbolic-py",
+      "A3b-metric-wl"
+    ],
+    "eq:pertp": [
+      "A3b-metric-py",
+      "A3b-symbolic-wl"
+    ],
+    "eq:perte": [
+      "A3b-metric-py",
+      "A3b-symbolic-wl"
+    ],
+    "eq:threshold": [
+      "A3b-boundary-py",
+      "threshold-rad",
+      "bath-signs"
+    ]
+  },
+  "claims": {
+    "form-factor-disposition": [
+      "global-contour",
+      "sharp-families"
+    ],
+    "vacuum-disposition": [
+      "projection-flrw",
+      "threshold-dust"
+    ],
+    "two-routes": [
+      "covariant-bv",
+      "flat-tensor",
+      "flat-tensor-wl",
+      "parent-units",
+      "parent-units-wl"
+    ],
+    "sharp-families": [
+      "sharp-families"
+    ],
+    "scalar-gap": [
+      "scalaron-onset",
+      "off-axis-wl"
+    ],
+    "elementary-spin": [
+      "smooth-R2a-Pop-PathB",
+      "smooth-R2b2-Pop-Mix1",
+      "transition-Mix2-3"
+    ],
+    "global-spectral": [
+      "global-contour",
+      "zoom-Mix1-3",
+      "transition-Mix1-3",
+      "response-Mix1-3"
+    ],
+    "rigid-bilayer": [
+      "rigid-stieltjes",
+      "rigid-trace-disk",
+      "rigid-active-gap",
+      "rigid-cut",
+      "rigid-bromwich",
+      "capped-Pop-D_m0-0",
+      "box-bilayer-2-0p1"
+    ],
+    "well": [
+      "well-uv",
+      "well-uv-wl",
+      "box-PT-2-3"
+    ],
+    "portals": [
+      "portal-vertices",
+      "portal-P1-0",
+      "portal-P2-0.1"
+    ],
+    "stationary": [
+      "A2-stationary-py",
+      "A2-covariance-wl",
+      "ordinary-flrw"
+    ],
+    "four-form": [
+      "A3b-symbolic-py",
+      "flux-shift0",
+      "flux-phase1"
+    ],
+    "global-controls": [
+      "global-action",
+      "A3b-controls-wl"
+    ],
+    "thickness": [
+      "A2-parents-py",
+      "A2-stationary-py"
+    ],
+    "transfer": [
+      "A2-v2b_geodesic_lock-py",
+      "A2-v2b_geodesic_lock-wl",
+      "A3b-symbolic-py",
+      "A3b-metric-wl"
+    ],
+    "bath": [
+      "threshold-rad",
+      "threshold-dust",
+      "bath-signs"
+    ],
+    "compact-source": [
+      "compact-source",
+      "hydrostatic"
+    ],
+    "helmholtz": [
+      "A3b-controls-py",
+      "A3b-boundary-wl"
+    ],
+    "reservoir": [],
+    "two-mouth": [],
+    "R4": [],
+    "R3": [],
+    "galactic": [],
+    "quantum": []
+  }
+}

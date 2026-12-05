@@ -1,0 +1,1498 @@
+{
+  "units_and_poles": {
+    "source": "evidence/A1/path_a_stage1_a1_parent_config.json",
+    "values": {
+      "units": {
+        "time": "substrate t; x0=c*t",
+        "signature": "+---",
+        "Riemann": "opposite-standard Lorentzian; R_L -> +R_E",
+        "Lambda": "inverse length",
+        "M_bulk": "inverse length",
+        "bulk_dispersion": "omega^2=c^2*(k^2+alpha_bulk*k^4/Lambda^2+M_bulk^2)"
+      },
+      "metric": {
+        "K2": "z*(A/2+z*C_nl(-z))",
+        "K0s": "z*(-A+6*z*B_nl(-z))",
+        "rho_vac_total": 0,
+        "determinant": "Gamma_E=+hbar*c/2*Tr log P; log P=-integral ds/s*w(s Lambda^2)*exp(-sP)"
+      },
+      "metric_PV": {
+        "regulator_mass_squared_over_Lambda2": [
+          2,
+          4,
+          6
+        ],
+        "physical_weight": 1,
+        "cancel_moments": [
+          0,
+          1,
+          2
+        ],
+        "masses_are_absolute": true
+      },
+      "populations": {
+        "Pop-S0": {
+          "N0": 1,
+          "xi": [
+            "0"
+          ],
+          "m_over_Lambda": [
+            "0",
+            "0.01",
+            "0.1",
+            "0.5"
+          ]
+        },
+        "Pop-Sxi": {
+          "N0": 1,
+          "xi": [
+            "-1/2",
+            "1/12",
+            "1/6"
+          ],
+          "m_over_Lambda": [
+            "0",
+            "0.1"
+          ]
+        },
+        "Pop-D": {
+          "Nhalf": 1,
+          "m_over_Lambda": [
+            "0",
+            "0.1"
+          ]
+        },
+        "Pop-M": {
+          "N1": 1
+        },
+        "Pop-PathB": {
+          "N0": 5,
+          "N1": 1,
+          "xi": "0"
+        },
+        "Pop-Mix1": {
+          "N0": 4,
+          "Nhalf": 1,
+          "N1": 1,
+          "xi": "0"
+        },
+        "Pop-Mix2": {
+          "N0": 10,
+          "Nhalf": 1,
+          "N1": 1,
+          "xi": "0"
+        }
+      },
+      "portals": {
+        "M_bulk_over_Lambda": [
+          "0",
+          "0.1",
+          "1",
+          "10"
+        ],
+        "alpha_bulk": [
+          0,
+          1
+        ],
+        "P1": {
+          "brane": "massless Dirac with kinetic hbar*c*i*gamma.d",
+          "bulk": "real scalar; Euclidean denominator k4^2+kvec^2+alpha*kvec^4/Lambda^2+M_bulk^2",
+          "interaction": "-g_bulk*sqrt(hbar*c)*chi_B*bar(psi)*psi",
+          "speed_shift": "Zs-Z0 for self-energy normalized by the tree fermion kinetic coefficient"
+        },
+        "P2": {
+          "brane": "Maxwell -F^2/(4 mu0)",
+          "bulk": "complex charged scalar",
+          "D": "partial+i*q_bulk*Abar/hbar",
+          "g_bulk": "q_bulk*sqrt(mu0*c/hbar)",
+          "Euclidean_operator": "-D4^2-Dvec^2+alpha/Lambda^2*(Dvec^2)^2+M_bulk^2",
+          "proper_time_Gamma_sign_as_supplied": "+hbar*c integral_(1/Lambda_pt^2)^infinity ds/s Tr exp(-sP)",
+          "sign_note": "This supplied P2 proper-time sign is opposite +hbar*c Tr log P. Preserve the distinction in output; do not silently change it."
+        },
+        "PV": {
+          "mass_pairs_over_Lambda": [
+            [
+              20,
+              40
+            ],
+            [
+              40,
+              80
+            ],
+            [
+              80,
+              160
+            ],
+            [
+              160,
+              320
+            ]
+          ],
+          "weights": [
+            "1",
+            "-(M2^2-Mbulk^2)/(M2^2-M1^2)",
+            "(M1^2-Mbulk^2)/(M2^2-M1^2)"
+          ],
+          "regulated_lines": "bulk scalar only; same alpha and gauge-covariant vertices for all masses",
+          "cancel_moments": [
+            0,
+            1
+          ]
+        },
+        "proper_time": {
+          "Lambda_pt_over_Lambda": [
+            1,
+            2,
+            4,
+            8
+          ],
+          "P1_domain": "s1,s2>=0; s1+s2>=1/Lambda_pt^2; full propagators",
+          "P2": "full gauge-covariant operator heat trace"
+        },
+        "speed_shift_bound": "1e-15"
+      }
+    }
+  },
+  "fv_preparations": {
+    "source": "evidence/A3a/measure.jsonl",
+    "grid": [
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "0",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "0",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "0",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "0",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".1",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".1",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".1",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".1",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".5",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".5",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".5",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": ".5",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "1",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "1",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "1",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "1",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "2",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "2",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "2",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "2",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "5",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "5",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "5",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "5",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "10",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "10",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "10",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "10",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "20",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "20",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "20",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 2,
+        "m": "20",
+        "xi": "1/6"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 1,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 2,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 2,
+        "xi": "1/12"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 2,
+        "xi": "1/8"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 2,
+        "xi": "3/20"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 2,
+        "xi": "47/300"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 2,
+        "xi": "1/6"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 3,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 5,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 5,
+        "xi": "1/12"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 5,
+        "xi": "1/8"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 5,
+        "xi": "3/20"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 5,
+        "xi": "47/300"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 5,
+        "xi": "1/6"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 10,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 10,
+        "xi": "1/12"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 10,
+        "xi": "1/8"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 10,
+        "xi": "3/20"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 10,
+        "xi": "47/300"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 10,
+        "xi": "1/6"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 20,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 20,
+        "xi": "1/12"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 20,
+        "xi": "1/8"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 20,
+        "xi": "3/20"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 20,
+        "xi": "47/300"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 20,
+        "xi": "1/6"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.1",
+        "N": 50,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.01",
+        "N": 1,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.01",
+        "N": 2,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.01",
+        "N": 3,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.01",
+        "N": 5,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.01",
+        "N": 10,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.01",
+        "N": 20,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 2,
+        "eps": "0.01",
+        "N": 50,
+        "xi": "0"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "PathB",
+        "r": "1"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "PathB",
+        "r": ".5"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "PathB",
+        "r": ".3"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "PathB",
+        "r": ".2"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "PathB",
+        "r": ".1"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "PathB",
+        "r": ".05"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "PathB",
+        "r": ".01"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix1",
+        "r": "1"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix1",
+        "r": ".5"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix1",
+        "r": ".3"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix1",
+        "r": ".2"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix1",
+        "r": ".1"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix1",
+        "r": ".05"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix1",
+        "r": ".01"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix2",
+        "r": "1"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix2",
+        "r": ".5"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix2",
+        "r": ".3"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix2",
+        "r": ".2"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix2",
+        "r": ".1"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix2",
+        "r": ".05"
+      },
+      {
+        "group": "composite",
+        "n": 2,
+        "pop": "Mix2",
+        "r": ".01"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "0",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "0",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "0",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "0",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".1",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".1",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".1",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".1",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".5",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".5",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".5",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": ".5",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "1",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "1",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "1",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "1",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "2",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "2",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "2",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "2",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "5",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "5",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "5",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "5",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "10",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "10",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "10",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "10",
+        "xi": "1/6"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "20",
+        "xi": "0"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "20",
+        "xi": "-1/2"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "20",
+        "xi": "1/12"
+      },
+      {
+        "group": "heavy",
+        "n": 3,
+        "m": "20",
+        "xi": "1/6"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.1",
+        "N": 1,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.1",
+        "N": 2,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.1",
+        "N": 3,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.1",
+        "N": 5,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.1",
+        "N": 10,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.1",
+        "N": 20,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.1",
+        "N": 50,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.01",
+        "N": 1,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.01",
+        "N": 2,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.01",
+        "N": 3,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.01",
+        "N": 5,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.01",
+        "N": 10,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.01",
+        "N": 20,
+        "xi": "0"
+      },
+      {
+        "group": "bilayer",
+        "n": 3,
+        "eps": "0.01",
+        "N": 50,
+        "xi": "0"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "PathB",
+        "r": "1"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "PathB",
+        "r": ".5"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "PathB",
+        "r": ".3"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "PathB",
+        "r": ".2"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "PathB",
+        "r": ".1"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "PathB",
+        "r": ".05"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "PathB",
+        "r": ".01"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix1",
+        "r": "1"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix1",
+        "r": ".5"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix1",
+        "r": ".3"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix1",
+        "r": ".2"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix1",
+        "r": ".1"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix1",
+        "r": ".05"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix1",
+        "r": ".01"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix2",
+        "r": "1"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix2",
+        "r": ".5"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix2",
+        "r": ".3"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix2",
+        "r": ".2"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix2",
+        "r": ".1"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix2",
+        "r": ".05"
+      },
+      {
+        "group": "composite",
+        "n": 3,
+        "pop": "Mix2",
+        "r": ".01"
+      },
+      {
+        "group": "PT",
+        "nu": 1,
+        "L": 1,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 1,
+        "L": 1,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 1,
+        "L": 2,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 1,
+        "L": 2,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 1,
+        "L": 5,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 1,
+        "L": 5,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 2,
+        "L": 1,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 2,
+        "L": 1,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 2,
+        "L": 2,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 2,
+        "L": 2,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 2,
+        "L": 5,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 2,
+        "L": 5,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 3,
+        "L": 1,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 3,
+        "L": 1,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 3,
+        "L": 2,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 3,
+        "L": 2,
+        "n": 2,
+        "excess": true
+      },
+      {
+        "group": "PT",
+        "nu": 3,
+        "L": 5,
+        "n": 2,
+        "excess": false
+      },
+      {
+        "group": "PT",
+        "nu": 3,
+        "L": 5,
+        "n": 2,
+        "excess": true
+      }
+    ],
+    "box_domain": "symmetric rectangles at radii 50 and 200, height floor 1e-3 in kappa-squared units"
+  },
+  "static_radii": {
+    "source": "evidence/A3a/response_PathB2.jsonl",
+    "values": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ]
+  },
+  "causal_samples": {
+    "source": "evidence/A3a/response_PathB2.jsonl",
+    "positive_time_values": [
+      1.0,
+      3.0
+    ],
+    "wavenumbers": [
+      0.01,
+      0.1,
+      0.5,
+      1.0,
+      2.0,
+      5.0
+    ],
+    "negative_times": "analytic support"
+  },
+  "scalar_and_four_form": {
+    "source": "evidence/A2/path_a_stage2_a2_config.json",
+    "values": {
+      "c": 1,
+      "A": "1/6",
+      "eps0": 1,
+      "chi_inverse": 1,
+      "q_min": 1,
+      "q_initial": "sqrt(3)",
+      "q_dot_initial": 0,
+      "phi_initial": 0,
+      "phi_dot_initial": 0,
+      "mu_initial": "sqrt(3)-1",
+      "shifts": [
+        0,
+        -0.5,
+        0.1,
+        1,
+        10
+      ],
+      "K_abs": [
+        0.01,
+        1,
+        100
+      ],
+      "kinetic_signs": [
+        -1,
+        1
+      ],
+      "lambda4": [
+        0,
+        0.1,
+        1
+      ],
+      "Gamma_q": [
+        0.01,
+        0.1,
+        1,
+        10
+      ],
+      "f2_over_A": [
+        0.01,
+        1,
+        100
+      ],
+      "beta_over_mu_initial": [
+        0.1,
+        1,
+        10
+      ],
+      "m_phi": [
+        0,
+        0.1,
+        1
+      ],
+      "Gamma_freeze": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    }
+  },
+  "open_benchmark": {
+    "source": "evidence/A3b/manifest.json",
+    "initial": {
+      "signature": "+---",
+      "curvature": "opposite-standard Lorentzian",
+      "c": 1,
+      "sixA": 1,
+      "spatialCurvature": 0,
+      "a_i": 1e-07,
+      "initialRadiation": 1e+24,
+      "initialDust": 1e+20,
+      "Tobs": 10000.0,
+      "rhoVCalibration": 0,
+      "epsilon0": 1,
+      "xi": 1,
+      "qMin": 1,
+      "q0": "sqrt(3)",
+      "mu0": "sqrt(3)-1"
+    },
+    "grid": {
+      "shifts": [
+        0,
+        -0.5,
+        0.1,
+        1,
+        10
+      ],
+      "w": [
+        "1/3",
+        "0"
+      ],
+      "fractions": [
+        0,
+        0.01,
+        0.05,
+        0.1,
+        0.5,
+        5
+      ],
+      "rates": [
+        0.0001,
+        1,
+        10000.0,
+        100000000.0
+      ],
+      "gain": 1,
+      "c1": [
+        0,
+        1
+      ],
+      "c2": 1,
+      "kappaX": [
+        -1,
+        -0.1,
+        0.1,
+        1
+      ],
+      "Xi": [
+        0,
+        0.01,
+        1
+      ],
+      "betaOverMu0": [
+        0.1,
+        1,
+        10
+      ],
+      "psi_i": 0,
+      "psiDot_i": [
+        0,
+        1
+      ]
+    }
+  },
+  "rate_comparison": {
+    "source": "evidence/A2/stationary_sympy.jsonl",
+    "row": "open_bare_transport",
+    "ratio": "1/10000000000000000000000000000000000000000000000000000000000000",
+    "gain": 1
+  },
+  "dimensional_inventory": {
+    "source": "evidence/A1/parent_audit_sympy.json",
+    "named_checks": [
+      "C2",
+      "Dirac_5D_kinetic",
+      "Dirac_5D_portal_mass",
+      "EH",
+      "H_eff",
+      "K0s",
+      "K2",
+      "P1_Lifshitz",
+      "P1_Yukawa",
+      "P1_fermion",
+      "P1_scalar",
+      "P2_Lifshitz",
+      "P2_Maxwell",
+      "P2_covariant_D",
+      "P2_g_normalization",
+      "P2_scalar",
+      "PV_mass_ratio",
+      "R2",
+      "SL_eigenvalue",
+      "SUSY_superpotential",
+      "Schwinger_exponent",
+      "Schwinger_window",
+      "alpha_bulk",
+      "bulk_omega",
+      "g_bulk",
+      "kappa",
+      "r_Lambda",
+      "rho_vac",
+      "scalar_5D_curvature",
+      "scalar_5D_kinetic",
+      "self_energy",
+      "speed_shift",
+      "theta_5D_kinetic",
+      "theta_5D_potential",
+      "time_c_Lambda",
+      "u",
+      "vector_5D",
+      "xi",
+      "z_over_Lambda2"
+    ],
+    "expanded_count": 39,
+    "historical_prose_count": 38,
+    "historical_prose_source": "evidence/A1/report.md"
+  },
+  "continuum_dimensions": {
+    "source": "evidence/A3a/asymptotics.jsonl",
+    "rows": [
+      {
+        "object": "heat_trace",
+        "continuum": "-exp(a*j**2*k**2)*exp(-a*k**2*nu**2)*erfc(sqrt(a)*j*k)",
+        "residual": "0"
+      },
+      {
+        "object": "UV",
+        "regulated_A_over_h_a1_leading": "-2*Lambda*k*nu*(-2 + sqrt(2))*(nu + 1)",
+        "integral": "-2*sqrt(2)*sqrt(pi) + 4*sqrt(pi)",
+        "curvature_integrand_small_s": "a1D F(0)/sqrt(s); locally integrable",
+        "I1_integrand_small_s": "a1D/s^(3/2)",
+        "cutoff_substitution": "x=s Lambda^2"
+      }
+    ]
+  },
+  "labels_and_formulas": "Section, equation, channel and spin numbers identify objects. Rational coefficients, powers, eigenvalues at a stationary point and constant sign tests belong to the displayed formulas. See EQUATIONS.json and calculations/paired.json.",
+  "cosmological_scale_units": "Hubble and Planck rate orders are stipulated dimensional reference scales. The saved unit-gain ratio is the result of dividing them."
+}

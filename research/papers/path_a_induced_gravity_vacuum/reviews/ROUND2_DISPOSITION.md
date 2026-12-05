@@ -1,0 +1,12 @@
+# Paper 6 · Round 2 disposition
+
+The independent, AI-assisted technical review returned **SCOPED CLEAR** with zero blocking findings for the submitted bytes. The six notes below concern interpretation, notation and distribution. The pre-lock edits have separate package and clean-extraction checks. External peer review remains separate. [Verbatim Round 2 review](ROUND2_VERBATIM.md) · [Round 1 review](ROUND1_VERBATIM.md)
+
+| Note | Disposition and evidence |
+|---|---|
+| R2-N1 | Acknowledged. In the SymPy suite, `hydrostatic_power` integrates and differentiates the supplied exponent. `unimod_fixed`, `unimod_Hi`, `global_trace` and `window` encode the stated answers, and `L` is unused. Dimension rows 0–2 compare independent constants. Rows 3–5 check the assigned units of the compressibility and the two couplings. The [author report](../AUTHOR_REPORT.md) and derivation guide explain the scope of these checks. |
+| R2-N2 | Acknowledged. The tensor comparison has 300 entries, each compared with the two upstream engines whose results already agree. For momentum parallel to the time axis, 36 entries are nonzero (12 per field bundle) and 264 vanish by Ward identities and transversality. The package validation count includes 47 constant structural records for successful stream checks and expected control rejections. These counts describe coverage. The [author report](../AUTHOR_REPORT.md) and Zenodo derivation guide distinguish matrix entries, comparisons and structural records. |
+| R2-N3 | Corrected the 91 excluded annex chunks to 350,157,185 bytes (about 0.33 GiB). The package validator sums their encoded key sizes. [Reproducibility](../REPRODUCIBILITY.md) |
+| R2-N4 | Defined the angular form-factor weights, transverse width parameter and weight, contour bounds and regulator mass pair at first use. Calligraphic symbols distinguish propagator residues. Section 7 now names the resolved regimes and open questions. [Paper](../manuscript.pdf) · [Typesetting](../validation/TYPESET_CHECK.json) · [Page inspection](../VISUAL_REVIEW.json) |
+| R2-N5 | The scientific, transport and Zenodo ZIPs are deterministic local, gitignored products. The checkout retains scripts, inputs, receipts and digest records. [Repacking commands](../REPRODUCIBILITY.md) |
+| R2-N6 | Both verbatim reviews and both dispositions ship in the publication and deposit. The author report and reader guides distinguish the reviewed bytes from the separately tested pre-lock revision. [Author report](../AUTHOR_REPORT.md) · [Scientific rebuild](../release/STANDALONE_RESULT.json) |

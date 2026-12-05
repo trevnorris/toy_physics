@@ -1,0 +1,117 @@
+[
+  {
+    "symbols": "x^0,t,c",
+    "meaning": "length time coordinate, substrate time and low-energy propagation speed",
+    "units_or_scope": "length, time, speed"
+  },
+  {
+    "symbols": "g,A,G_ind",
+    "meaning": "metric, Einstein coefficient and metric Newton constant",
+    "units_or_scope": "signature +---, E2 curvature"
+  },
+  {
+    "symbols": "z,Q^2,s",
+    "meaning": "Lorentz invariant, Euclidean momentum squared, and spectral mass squared in the dispersion integral",
+    "units_or_scope": "inverse length squared"
+  },
+  {
+    "symbols": "s,u,f,I_l",
+    "meaning": "proper time, heat argument, angular heat average and its even moments",
+    "units_or_scope": "s has length squared in heat integrals"
+  },
+  {
+    "symbols": "h,B_nl,C_nl",
+    "meaning": "loop normalization and curvature response coefficients",
+    "units_or_scope": "mass length cubed per time squared"
+  },
+  {
+    "symbols": "H_2,H_0,K_j",
+    "meaning": "nonzero-pole factors and inverse graviton propagators",
+    "units_or_scope": "H_j=K_j/z"
+  },
+  {
+    "symbols": "\\mathcal R_j,D_j",
+    "meaning": "origin residue and Yukawa-weighted spectral integral",
+    "units_or_scope": "includes contact-free static inverse"
+  },
+  {
+    "symbols": "P,S",
+    "meaning": "potential ratios to -GM/r",
+    "units_or_scope": "dimensionless"
+  },
+  {
+    "symbols": "kappa,Lambda_heal,Lambda_grav,Lambda_comp",
+    "meaning": "transverse, healing, gravity and composite wavenumbers",
+    "units_or_scope": "inverse length"
+  },
+  {
+    "symbols": "r_comp",
+    "meaning": "composite cutoff divided by gravitational cutoff",
+    "units_or_scope": "dimensionless"
+  },
+  {
+    "symbols": "xi,xi_q",
+    "meaning": "scalar curvature coupling and inverse vacuum compressibility",
+    "units_or_scope": "distinct quantities"
+  },
+  {
+    "symbols": "epsilon,nu,N_KK",
+    "meaning": "bilayer thickness parameter, well depth and number of retained modes",
+    "units_or_scope": "dimensionless"
+  },
+  {
+    "symbols": "g_bulk,d",
+    "meaning": "portal coupling and one-loop fractional speed coefficient",
+    "units_or_scope": "dimensionless benchmark"
+  },
+  {
+    "symbols": "D,rho_v,rho_p,rho_v0",
+    "meaning": "additive shift, vacuum density, bath density and calibration density",
+    "units_or_scope": "energy per volume"
+  },
+  {
+    "symbols": "H,H_L,H_thick",
+    "meaning": "physical Hubble rate, conformal length-coordinate Hubble rate and material thickness",
+    "units_or_scope": "inverse time, inverse length, length"
+  },
+  {
+    "symbols": "q,mu_0",
+    "meaning": "four-form density and fixed canonical momentum",
+    "units_or_scope": "mass per volume and conjugate energy per mass"
+  },
+  {
+    "symbols": "X,P,K",
+    "meaning": "scalar kinetic invariant, pressure and temporal fluctuation coefficient",
+    "units_or_scope": "pressure and X have energy-density units"
+  },
+  {
+    "symbols": "b_X,d_X",
+    "meaning": "linear and quadratic coefficients of the flux-reduced pressure",
+    "units_or_scope": "dimensionless and inverse energy density"
+  },
+  {
+    "symbols": "eta,Q,b,h_nu^mu",
+    "meaning": "feedback rate, energy supply, bath enthalpy and transverse projector",
+    "units_or_scope": "Q has energy density per time"
+  },
+  {
+    "symbols": "Phi,Psi,gamma",
+    "meaning": "lapse potential, spatial potential and their ratio Psi/Phi",
+    "units_or_scope": "dimensionless for c=1"
+  },
+  {
+    "symbols": "Lambda_int,Lambda,M_4",
+    "meaning": "unimodular curvature constant, global vacuum multiplier and energy-density scale",
+    "units_or_scope": "inverse length squared and energy density"
+  },
+  {
+    "symbols": "Y,f,n",
+    "meaning": "rescaled scale factor, initial bath fraction and redshift power",
+    "units_or_scope": "dimensionless"
+  },
+  {
+    "symbols": "j,theta,w_p",
+    "meaning": "longitudinal momentum perturbation, velocity divergence and bath pressure ratio",
+    "units_or_scope": "j=bv"
+  }
+]

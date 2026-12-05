@@ -1,0 +1,16 @@
+{
+  "operands": "deposited",
+  "tensor_entries": {
+    "scalar": 100,
+    "Dirac": 100,
+    "Maxwell": 100
+  },
+  "direct_engine_comparisons": 600,
+  "analytic_residuals": {
+    "eq:threshold": "0",
+    "eq:bath": "0",
+    "eq:well": "0",
+    "eq:wellA": "0",
+    "eq:retarded": "0"
+  }
+}

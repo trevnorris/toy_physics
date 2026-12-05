@@ -1,0 +1,7 @@
+{"object":"q_literal","value":{"stationarity":"-(q*xi)","roots":"{{q -> 0}}","energies":"{(2*del + qi^2*xi)\/2}","curvatures":"{-xi}","H2_response_if_admissible":"{1\/(6*aa)}"}}
+{"object":"q_quartic","value":{"stationarity":"ll*q*(q^2 - qi^2) - q*xi","roots":"{{q -> 0}, {q -> -(Sqrt[ll*qi^2 + xi]\/Sqrt[ll])}, {q -> Sqrt[ll*qi^2 + xi]\/Sqrt[ll]}}","energies":"{(4*del + ll*qi^4 + 2*qi^2*xi)\/4, (4*del*ll - xi^2)\/(4*ll), (4*del*ll - xi^2)\/(4*ll)}","curvatures":"{-(ll*qi^2) - xi, 2*(ll*qi^2 + xi), 2*(ll*qi^2 + xi)}","H2_response_if_admissible":"{1\/(6*aa), 1\/(6*aa), 1\/(6*aa)}"}}
+{"object":"four_form_X","value":{"stationarity":"-qi + (-1 + (f2*mass^2)\/b^2)*xx","roots":"{{xx -> (b^2*qi)\/(-b^2 + f2*mass^2)}}","energies":"{(2*b^2*del - 2*del*f2*mass^2 + b^2*qi^2)\/(2*(b^2 - f2*mass^2))}","curvatures":"{-((b^2 - f2*mass^2)\/b^2)}","H2_response_if_admissible":"{(2*b^2 - 2*f2*mass^2)\/(12*aa*(b^2 - f2*mass^2))}"}}
+{"object":"four_form_flat_curvature","value":{"remaining_gradient":"-qi"}}
+{"object":"brane_transport","value":{"solution":"shift\/E^(gain*rate*ss*t)"}}
+{"object":"scalar_exchange","value":{"metric_mix":"Derivative[1][pot][0]","direct_source_mix":"0","inverse_propagator":"vol*(kin*kk + Derivative[2][pot][0])","exchange":"Derivative[1][pot][0]^2\/(kin*kk + Derivative[2][pot][0])"}}
+{"object":"kernel_messages","value":{"count":"0","messages":"{}"}}

@@ -1,0 +1,2508 @@
+{
+  "baseline": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+  "archive_sha256": "2c7ad66c26897ab3507d9a781e757b70e9b7b2b5dbd1044f9a1b869c9f59d37c",
+  "manuscript_sha256": "e07b4852eec014ed305365c63db36d4f6697de08276fcd46d12c89a01fe7f953",
+  "fresh_directory": true,
+  "build_uses_git": false,
+  "git_command_attempts": 0,
+  "all_payload_bytes_identical": true,
+  "rebuilt_products": 51,
+  "clean_validation": 707,
+  "fresh_serial_wolfram": {
+    "wolfram": {
+      "kernel_messages": 0,
+      "marker_lines": 0
+    },
+    "bounds": {
+      "kernel_messages": 0,
+      "marker_lines": 0
+    },
+    "boundary": {
+      "kernel_messages": 0,
+      "marker_lines": 0
+    }
+  },
+  "pool": "paper6-path-a",
+  "checks": [
+    {
+      "check": "detached archive checksum",
+      "passed": true
+    },
+    {
+      "check": "new extraction starts empty without Git metadata",
+      "passed": true
+    },
+    {
+      "check": "baseline",
+      "passed": true
+    },
+    {
+      "check": "ZIP membership",
+      "passed": true
+    },
+    {
+      "check": "safe AUTHOR_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "extract AUTHOR_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "safe BENCHMARKS.json",
+      "passed": true
+    },
+    {
+      "check": "extract BENCHMARKS.json",
+      "passed": true
+    },
+    {
+      "check": "safe CLAIM_EVIDENCE.json",
+      "passed": true
+    },
+    {
+      "check": "extract CLAIM_EVIDENCE.json",
+      "passed": true
+    },
+    {
+      "check": "safe CLAIM_EVIDENCE.md",
+      "passed": true
+    },
+    {
+      "check": "extract CLAIM_EVIDENCE.md",
+      "passed": true
+    },
+    {
+      "check": "safe EQUATIONS.json",
+      "passed": true
+    },
+    {
+      "check": "extract EQUATIONS.json",
+      "passed": true
+    },
+    {
+      "check": "safe LITERATURE.md",
+      "passed": true
+    },
+    {
+      "check": "extract LITERATURE.md",
+      "passed": true
+    },
+    {
+      "check": "safe LITERATURE_VERIFICATION.json",
+      "passed": true
+    },
+    {
+      "check": "extract LITERATURE_VERIFICATION.json",
+      "passed": true
+    },
+    {
+      "check": "safe NOTATION.json",
+      "passed": true
+    },
+    {
+      "check": "extract NOTATION.json",
+      "passed": true
+    },
+    {
+      "check": "safe NUMBER_PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "extract NUMBER_PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "safe OUTLINE.md",
+      "passed": true
+    },
+    {
+      "check": "extract OUTLINE.md",
+      "passed": true
+    },
+    {
+      "check": "safe PARAMETER_LEDGER.json",
+      "passed": true
+    },
+    {
+      "check": "extract PARAMETER_LEDGER.json",
+      "passed": true
+    },
+    {
+      "check": "safe README.md",
+      "passed": true
+    },
+    {
+      "check": "extract README.md",
+      "passed": true
+    },
+    {
+      "check": "safe REPRODUCIBILITY.md",
+      "passed": true
+    },
+    {
+      "check": "extract REPRODUCIBILITY.md",
+      "passed": true
+    },
+    {
+      "check": "safe SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "extract SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "safe VISUAL_REVIEW.json",
+      "passed": true
+    },
+    {
+      "check": "extract VISUAL_REVIEW.json",
+      "passed": true
+    },
+    {
+      "check": "safe appendices.tex",
+      "passed": true
+    },
+    {
+      "check": "extract appendices.tex",
+      "passed": true
+    },
+    {
+      "check": "safe assemble.py",
+      "passed": true
+    },
+    {
+      "check": "extract assemble.py",
+      "passed": true
+    },
+    {
+      "check": "safe boundary.wl",
+      "passed": true
+    },
+    {
+      "check": "extract boundary.wl",
+      "passed": true
+    },
+    {
+      "check": "safe boundary_controls.py",
+      "passed": true
+    },
+    {
+      "check": "extract boundary_controls.py",
+      "passed": true
+    },
+    {
+      "check": "safe bounds.py",
+      "passed": true
+    },
+    {
+      "check": "extract bounds.py",
+      "passed": true
+    },
+    {
+      "check": "safe bounds.wl",
+      "passed": true
+    },
+    {
+      "check": "extract bounds.wl",
+      "passed": true
+    },
+    {
+      "check": "safe build/BUILD_RESULT.json",
+      "passed": true
+    },
+    {
+      "check": "extract build/BUILD_RESULT.json",
+      "passed": true
+    },
+    {
+      "check": "safe build_paper.py",
+      "passed": true
+    },
+    {
+      "check": "extract build_paper.py",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/boundary.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/boundary.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/boundary.stderr",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/boundary.stderr",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/boundary.stdout",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/boundary.stdout",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/boundary_python.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/boundary_python.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/boundary_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/boundary_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/bounds.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/bounds.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/bounds.stderr",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/bounds.stderr",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/bounds.stdout",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/bounds.stdout",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/bounds_python.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/bounds_python.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/bounds_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/bounds_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/paired.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/paired.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/sympy.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/sympy.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/wolfram.stderr",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/wolfram.stderr",
+      "passed": true
+    },
+    {
+      "check": "safe calculations/wolfram.stdout",
+      "passed": true
+    },
+    {
+      "check": "extract calculations/wolfram.stdout",
+      "passed": true
+    },
+    {
+      "check": "safe capture_history.py",
+      "passed": true
+    },
+    {
+      "check": "extract capture_history.py",
+      "passed": true
+    },
+    {
+      "check": "safe catalog.py",
+      "passed": true
+    },
+    {
+      "check": "extract catalog.py",
+      "passed": true
+    },
+    {
+      "check": "safe catalog_inputs.json",
+      "passed": true
+    },
+    {
+      "check": "extract catalog_inputs.json",
+      "passed": true
+    },
+    {
+      "check": "safe certify_release.py",
+      "passed": true
+    },
+    {
+      "check": "extract certify_release.py",
+      "passed": true
+    },
+    {
+      "check": "safe common.py",
+      "passed": true
+    },
+    {
+      "check": "extract common.py",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/bv_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/bv_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/bv_wolfram_clean.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/bv_wolfram_clean.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/capped_report_summary.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/capped_report_summary.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/euclidean_monotonicity.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/euclidean_monotonicity.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/final_figure_data.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/final_figure_data.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/parent_audit_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/parent_audit_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/path_a_stage1_a1_parent_config.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/path_a_stage1_a1_parent_config.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/portal_p1_m0.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/portal_p1_m0.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/portal_p1_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/portal_p1_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/portal_p2_m0.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/portal_p2_m0.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/portal_p2_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/portal_p2_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/portal_p2_m1.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/portal_p2_m1.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/portal_p2_m10.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/portal_p2_m10.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/r3_scalar_cut_final_assessment_mesh65536.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/r3_scalar_cut_final_assessment_mesh65536.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/r3_scalar_stieltjes.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/r3_scalar_stieltjes.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/r3_spectrum.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/r3_spectrum.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/report.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/report.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/report_continuum_pole.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/report_continuum_pole.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/report_opus_review_r3.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/report_opus_review_r3.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/report_retarded_domain.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/report_retarded_domain.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/scalar_stieltjes_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/scalar_stieltjes_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/sharp_all_domains.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/sharp_all_domains.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/sharp_retarded_obstruction.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/sharp_retarded_obstruction.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A1/tensor_compare.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A1/tensor_compare.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/path_a_stage2_a2_config.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/path_a_stage2_a2_config.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/path_a_stage2_a2_projection_config.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/path_a_stage2_a2_projection_config.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/projected_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/projected_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/projection_summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/projection_summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/report.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/report.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/round1_figure_endpoints.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/round1_figure_endpoints.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/sources.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/sources.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/stationary_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/stationary_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/stationary_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/stationary_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/asymptotics.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/asymptotics.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/asymptotics_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/asymptotics_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/checks_clean_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/checks_clean_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/checks_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/checks_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/comparison_clean.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/comparison_clean.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/composite_global.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/composite_global.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/fem_winding_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/fem_winding_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/gap_critical.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/gap_critical.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/onsets_bilayer.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/onsets_bilayer.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/path_a_stage3_a3a_config.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/path_a_stage3_a3a_config.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/report.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/report.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/response_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/response_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/response_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/response_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/response_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/response_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/response_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/response_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/response_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/response_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/response_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/response_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/trace_bound.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/trace_bound.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/transition_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/transition_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/transition_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/transition_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/transition_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/transition_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/transition_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/transition_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/transition_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/transition_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/transition_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/transition_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/window_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/window_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3a/window_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3a/window_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/bath_budget_dust.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/bath_budget_dust.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/bath_budget_rad.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/bath_budget_rad.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/controls_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/controls_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/metric_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/metric_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/report.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/report.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/report_opus_review_r1.md",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/report_opus_review_r1.md",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/sign_controls_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/sign_controls_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/signs.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/signs.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/static.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/static.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/A3b/sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/A3b/sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "safe evidence/P5/ledger.json",
+      "passed": true
+    },
+    {
+      "check": "extract evidence/P5/ledger.json",
+      "passed": true
+    },
+    {
+      "check": "safe figures/FIGURE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "extract figures/FIGURE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "safe figures/bilayers.pdf",
+      "passed": true
+    },
+    {
+      "check": "extract figures/bilayers.pdf",
+      "passed": true
+    },
+    {
+      "check": "safe figures/dissolution.pdf",
+      "passed": true
+    },
+    {
+      "check": "extract figures/dissolution.pdf",
+      "passed": true
+    },
+    {
+      "check": "safe figures/vacuum.pdf",
+      "passed": true
+    },
+    {
+      "check": "extract figures/vacuum.pdf",
+      "passed": true
+    },
+    {
+      "check": "safe inventory.py",
+      "passed": true
+    },
+    {
+      "check": "extract inventory.py",
+      "passed": true
+    },
+    {
+      "check": "safe manuscript.pdf",
+      "passed": true
+    },
+    {
+      "check": "extract manuscript.pdf",
+      "passed": true
+    },
+    {
+      "check": "safe manuscript.tex",
+      "passed": true
+    },
+    {
+      "check": "extract manuscript.tex",
+      "passed": true
+    },
+    {
+      "check": "safe material.py",
+      "passed": true
+    },
+    {
+      "check": "extract material.py",
+      "passed": true
+    },
+    {
+      "check": "safe material.wl",
+      "passed": true
+    },
+    {
+      "check": "extract material.wl",
+      "passed": true
+    },
+    {
+      "check": "safe numbers.tex",
+      "passed": true
+    },
+    {
+      "check": "extract numbers.tex",
+      "passed": true
+    },
+    {
+      "check": "safe numerical_inputs.py",
+      "passed": true
+    },
+    {
+      "check": "extract numerical_inputs.py",
+      "passed": true
+    },
+    {
+      "check": "safe pack_release.py",
+      "passed": true
+    },
+    {
+      "check": "extract pack_release.py",
+      "passed": true
+    },
+    {
+      "check": "safe paired.py",
+      "passed": true
+    },
+    {
+      "check": "extract paired.py",
+      "passed": true
+    },
+    {
+      "check": "safe paired_claims.json",
+      "passed": true
+    },
+    {
+      "check": "extract paired_claims.json",
+      "passed": true
+    },
+    {
+      "check": "safe prepare_numbers.py",
+      "passed": true
+    },
+    {
+      "check": "extract prepare_numbers.py",
+      "passed": true
+    },
+    {
+      "check": "safe references.bib",
+      "passed": true
+    },
+    {
+      "check": "extract references.bib",
+      "passed": true
+    },
+    {
+      "check": "safe render_figures.py",
+      "passed": true
+    },
+    {
+      "check": "extract render_figures.py",
+      "passed": true
+    },
+    {
+      "check": "safe reproduce.py",
+      "passed": true
+    },
+    {
+      "check": "extract reproduce.py",
+      "passed": true
+    },
+    {
+      "check": "safe requirements.txt",
+      "passed": true
+    },
+    {
+      "check": "extract requirements.txt",
+      "passed": true
+    },
+    {
+      "check": "safe reviews/ROUND1_DISPOSITION.md",
+      "passed": true
+    },
+    {
+      "check": "extract reviews/ROUND1_DISPOSITION.md",
+      "passed": true
+    },
+    {
+      "check": "safe reviews/ROUND1_VERBATIM.md",
+      "passed": true
+    },
+    {
+      "check": "extract reviews/ROUND1_VERBATIM.md",
+      "passed": true
+    },
+    {
+      "check": "safe reviews/ROUND2_DISPOSITION.md",
+      "passed": true
+    },
+    {
+      "check": "extract reviews/ROUND2_DISPOSITION.md",
+      "passed": true
+    },
+    {
+      "check": "safe reviews/ROUND2_VERBATIM.md",
+      "passed": true
+    },
+    {
+      "check": "extract reviews/ROUND2_VERBATIM.md",
+      "passed": true
+    },
+    {
+      "check": "safe scripts/s11c_guarded_run.py",
+      "passed": true
+    },
+    {
+      "check": "extract scripts/s11c_guarded_run.py",
+      "passed": true
+    },
+    {
+      "check": "safe snapshot_baseline.py",
+      "passed": true
+    },
+    {
+      "check": "extract snapshot_baseline.py",
+      "passed": true
+    },
+    {
+      "check": "safe standalone_check.py",
+      "passed": true
+    },
+    {
+      "check": "extract standalone_check.py",
+      "passed": true
+    },
+    {
+      "check": "safe typeset.py",
+      "passed": true
+    },
+    {
+      "check": "extract typeset.py",
+      "passed": true
+    },
+    {
+      "check": "safe validate_package.py",
+      "passed": true
+    },
+    {
+      "check": "extract validate_package.py",
+      "passed": true
+    },
+    {
+      "check": "safe validation/ENVIRONMENT.json",
+      "passed": true
+    },
+    {
+      "check": "extract validation/ENVIRONMENT.json",
+      "passed": true
+    },
+    {
+      "check": "safe validation/PREPARATION_HISTORY.json",
+      "passed": true
+    },
+    {
+      "check": "extract validation/PREPARATION_HISTORY.json",
+      "passed": true
+    },
+    {
+      "check": "safe validation/TYPESET_CHECK.json",
+      "passed": true
+    },
+    {
+      "check": "extract validation/TYPESET_CHECK.json",
+      "passed": true
+    },
+    {
+      "check": "safe validation/VALIDATION.json",
+      "passed": true
+    },
+    {
+      "check": "extract validation/VALIDATION.json",
+      "passed": true
+    },
+    {
+      "check": "safe validation/rejected_wolfram/wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "extract validation/rejected_wolfram/wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "safe validation/rejected_wolfram/wolfram.stderr",
+      "passed": true
+    },
+    {
+      "check": "extract validation/rejected_wolfram/wolfram.stderr",
+      "passed": true
+    },
+    {
+      "check": "safe validation/rejected_wolfram/wolfram.stdout",
+      "passed": true
+    },
+    {
+      "check": "extract validation/rejected_wolfram/wolfram.stdout",
+      "passed": true
+    },
+    {
+      "check": "safe verify.wl",
+      "passed": true
+    },
+    {
+      "check": "extract verify.wl",
+      "passed": true
+    },
+    {
+      "check": "safe verify_sympy.py",
+      "passed": true
+    },
+    {
+      "check": "extract verify_sympy.py",
+      "passed": true
+    },
+    {
+      "check": "safe visual.py",
+      "passed": true
+    },
+    {
+      "check": "extract visual.py",
+      "passed": true
+    },
+    {
+      "check": "safe visual/bilayers-1.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/bilayers-1.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/dissolution-1.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/dissolution-1.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/inspection_notes.json",
+      "passed": true
+    },
+    {
+      "check": "extract visual/inspection_notes.json",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-01.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-01.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-02.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-02.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-03.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-03.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-04.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-04.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-05.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-05.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-06.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-06.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-07.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-07.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-08.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-08.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-09.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-09.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-10.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-10.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/manuscript-11.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/manuscript-11.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/spread01.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/spread01.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/spread02.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/spread02.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/spread03.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/spread03.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/spread04.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/spread04.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/spread05.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/spread05.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/spread06.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/spread06.png",
+      "passed": true
+    },
+    {
+      "check": "safe visual/vacuum-1.png",
+      "passed": true
+    },
+    {
+      "check": "extract visual/vacuum-1.png",
+      "passed": true
+    },
+    {
+      "check": "safe OUTPUT_HASHES.json",
+      "passed": true
+    },
+    {
+      "check": "extract OUTPUT_HASHES.json",
+      "passed": true
+    },
+    {
+      "check": "output index bound",
+      "passed": true
+    },
+    {
+      "check": "complete excision",
+      "passed": true
+    },
+    {
+      "check": "empty generated products",
+      "passed": true
+    },
+    {
+      "check": "Git command intercepted",
+      "passed": true
+    },
+    {
+      "check": "no Git metadata or attempted Git commands",
+      "passed": true
+    },
+    {
+      "check": "clean rebuild exit",
+      "passed": true
+    },
+    {
+      "check": "clean rebuild diagnostic markers",
+      "passed": true
+    },
+    {
+      "check": "preserved AUTHOR_REPORT.md",
+      "passed": true
+    },
+    {
+      "check": "rebuilt BENCHMARKS.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt CLAIM_EVIDENCE.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt CLAIM_EVIDENCE.md",
+      "passed": true
+    },
+    {
+      "check": "rebuilt EQUATIONS.json",
+      "passed": true
+    },
+    {
+      "check": "preserved LITERATURE.md",
+      "passed": true
+    },
+    {
+      "check": "preserved LITERATURE_VERIFICATION.json",
+      "passed": true
+    },
+    {
+      "check": "preserved NOTATION.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt NUMBER_PROVENANCE.json",
+      "passed": true
+    },
+    {
+      "check": "preserved OUTLINE.md",
+      "passed": true
+    },
+    {
+      "check": "rebuilt PARAMETER_LEDGER.json",
+      "passed": true
+    },
+    {
+      "check": "preserved README.md",
+      "passed": true
+    },
+    {
+      "check": "preserved REPRODUCIBILITY.md",
+      "passed": true
+    },
+    {
+      "check": "preserved SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt VISUAL_REVIEW.json",
+      "passed": true
+    },
+    {
+      "check": "preserved appendices.tex",
+      "passed": true
+    },
+    {
+      "check": "preserved assemble.py",
+      "passed": true
+    },
+    {
+      "check": "preserved boundary.wl",
+      "passed": true
+    },
+    {
+      "check": "preserved boundary_controls.py",
+      "passed": true
+    },
+    {
+      "check": "preserved bounds.py",
+      "passed": true
+    },
+    {
+      "check": "preserved bounds.wl",
+      "passed": true
+    },
+    {
+      "check": "rebuilt build/BUILD_RESULT.json",
+      "passed": true
+    },
+    {
+      "check": "preserved build_paper.py",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/boundary.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/boundary.stderr",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/boundary.stdout",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/boundary_python.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/boundary_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/bounds.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/bounds.stderr",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/bounds.stdout",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/bounds_python.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/bounds_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/paired.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/sympy.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/wolfram.stderr",
+      "passed": true
+    },
+    {
+      "check": "rebuilt calculations/wolfram.stdout",
+      "passed": true
+    },
+    {
+      "check": "preserved capture_history.py",
+      "passed": true
+    },
+    {
+      "check": "preserved catalog.py",
+      "passed": true
+    },
+    {
+      "check": "preserved catalog_inputs.json",
+      "passed": true
+    },
+    {
+      "check": "preserved certify_release.py",
+      "passed": true
+    },
+    {
+      "check": "preserved common.py",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/bv_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/bv_wolfram_clean.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/capped_report_summary.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/euclidean_monotonicity.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/final_figure_data.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/parent_audit_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/path_a_stage1_a1_parent_config.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/portal_p1_m0.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/portal_p1_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/portal_p2_m0.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/portal_p2_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/portal_p2_m1.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/portal_p2_m10.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/r3_scalar_cut_final_assessment_mesh65536.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/r3_scalar_stieltjes.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/r3_spectrum.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/report.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/report_continuum_pole.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/report_opus_review_r3.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/report_retarded_domain.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/scalar_stieltjes_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/sharp_all_domains.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/sharp_retarded_obstruction.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A1/tensor_compare.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/path_a_stage2_a2_config.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/path_a_stage2_a2_projection_config.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/projected_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/projection_summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/report.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/round1_figure_endpoints.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/sources.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/stationary_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/stationary_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/asymptotics.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/asymptotics_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/checks_clean_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/checks_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/comparison_clean.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/composite_global.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/fem_winding_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/gap_critical.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/onsets_bilayer.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/path_a_stage3_a3a_config.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/report.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/response_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/response_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/response_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/response_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/response_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/response_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/trace_bound.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/transition_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/transition_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/transition_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/transition_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/transition_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/transition_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/window_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3a/window_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/bath_budget_dust.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/bath_budget_rad.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/controls_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/metric_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/report.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/report_opus_review_r1.md",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/sign_controls_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/signs.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/static.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/A3b/sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "preserved evidence/P5/ledger.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt figures/FIGURE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt figures/bilayers.pdf",
+      "passed": true
+    },
+    {
+      "check": "rebuilt figures/dissolution.pdf",
+      "passed": true
+    },
+    {
+      "check": "rebuilt figures/vacuum.pdf",
+      "passed": true
+    },
+    {
+      "check": "preserved inventory.py",
+      "passed": true
+    },
+    {
+      "check": "rebuilt manuscript.pdf",
+      "passed": true
+    },
+    {
+      "check": "preserved manuscript.tex",
+      "passed": true
+    },
+    {
+      "check": "preserved material.py",
+      "passed": true
+    },
+    {
+      "check": "preserved material.wl",
+      "passed": true
+    },
+    {
+      "check": "rebuilt numbers.tex",
+      "passed": true
+    },
+    {
+      "check": "preserved numerical_inputs.py",
+      "passed": true
+    },
+    {
+      "check": "preserved pack_release.py",
+      "passed": true
+    },
+    {
+      "check": "preserved paired.py",
+      "passed": true
+    },
+    {
+      "check": "preserved paired_claims.json",
+      "passed": true
+    },
+    {
+      "check": "preserved prepare_numbers.py",
+      "passed": true
+    },
+    {
+      "check": "preserved references.bib",
+      "passed": true
+    },
+    {
+      "check": "preserved render_figures.py",
+      "passed": true
+    },
+    {
+      "check": "preserved reproduce.py",
+      "passed": true
+    },
+    {
+      "check": "preserved requirements.txt",
+      "passed": true
+    },
+    {
+      "check": "preserved reviews/ROUND1_DISPOSITION.md",
+      "passed": true
+    },
+    {
+      "check": "preserved reviews/ROUND1_VERBATIM.md",
+      "passed": true
+    },
+    {
+      "check": "preserved reviews/ROUND2_DISPOSITION.md",
+      "passed": true
+    },
+    {
+      "check": "preserved reviews/ROUND2_VERBATIM.md",
+      "passed": true
+    },
+    {
+      "check": "preserved scripts/s11c_guarded_run.py",
+      "passed": true
+    },
+    {
+      "check": "preserved snapshot_baseline.py",
+      "passed": true
+    },
+    {
+      "check": "preserved standalone_check.py",
+      "passed": true
+    },
+    {
+      "check": "preserved typeset.py",
+      "passed": true
+    },
+    {
+      "check": "preserved validate_package.py",
+      "passed": true
+    },
+    {
+      "check": "preserved validation/ENVIRONMENT.json",
+      "passed": true
+    },
+    {
+      "check": "preserved validation/PREPARATION_HISTORY.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt validation/TYPESET_CHECK.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt validation/VALIDATION.json",
+      "passed": true
+    },
+    {
+      "check": "preserved validation/rejected_wolfram/wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "preserved validation/rejected_wolfram/wolfram.stderr",
+      "passed": true
+    },
+    {
+      "check": "preserved validation/rejected_wolfram/wolfram.stdout",
+      "passed": true
+    },
+    {
+      "check": "preserved verify.wl",
+      "passed": true
+    },
+    {
+      "check": "preserved verify_sympy.py",
+      "passed": true
+    },
+    {
+      "check": "preserved visual.py",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/bilayers-1.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/dissolution-1.png",
+      "passed": true
+    },
+    {
+      "check": "preserved visual/inspection_notes.json",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-01.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-02.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-03.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-04.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-05.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-06.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-07.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-08.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-09.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-10.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/manuscript-11.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/spread01.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/spread02.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/spread03.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/spread04.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/spread05.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/spread06.png",
+      "passed": true
+    },
+    {
+      "check": "rebuilt visual/vacuum-1.png",
+      "passed": true
+    },
+    {
+      "check": "preserved OUTPUT_HASHES.json",
+      "passed": true
+    },
+    {
+      "check": "checkout hash verification without ignored typesetting logs",
+      "passed": true
+    }
+  ],
+  "total": 579,
+  "passed": true,
+  "guard_unit": "s11c-guard-323b89cfcdfe",
+  "assembly_guard": {
+    "id": "paper6_r2_publication_assembly",
+    "pool": "paper6-path-a",
+    "unit": "s11c-guard-9b7060e14f57",
+    "command": [
+      "python3",
+      "-B",
+      "assemble.py"
+    ],
+    "started": "2026-12-05T21:41:55.279969+00:00",
+    "outcome": {
+      "exitCode": 0,
+      "wallSeconds": 2.6906152493320405,
+      "unit": "s11c-guard-9b7060e14f57",
+      "stderrBytes": 0,
+      "limitsVerified": true,
+      "childOutcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 2.621312300208956,
+        "childPid": 1251836
+      }
+    },
+    "limits": {
+      "memory.max": "3221225472",
+      "memory.swap.max": "0",
+      "pids.max": "64",
+      "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-9b7060e14f57.service",
+      "nice": 0,
+      "affinity": [
+        7
+      ],
+      "threads": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "nativeAddressSpaceBytes": [
+        3221225472,
+        3221225472
+      ],
+      "systemd.CPUAffinity": "7",
+      "affinityEnforcement": "systemd-and-inherited-process"
+    },
+    "limitsVerified": true,
+    "duration": {
+      "verified": true,
+      "actual": {
+        "RuntimeMaxUSec": "infinity",
+        "Restart": "no"
+      },
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null
+    },
+    "RuntimeMaxUSec": "infinity",
+    "wallDeadlineSeconds": null,
+    "inactivityDeadlineSeconds": null,
+    "cpuDeadlineSeconds": null,
+    "resource_window": [
+      "2026-12-05T21:41:55.346231+00:00",
+      "2026-12-05T21:41:57.967077+00:00"
+    ],
+    "peak_bytes": 87175168,
+    "sampled_bytes": 84545536,
+    "swap_bytes": 0,
+    "receipt_sha256": {
+      "child-outcome.json": "aeb1cdb3e8a35a15485502e6656fd826080919e7ed1c71bf0b6da47ea7fd5373",
+      "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+      "effective-limits.json": "d29245522de7a531337c87d323d9f238188db860d4968f27566376e9b2c8b23e",
+      "invocation.json": "46d077a4dec1f01fc933c5d7bb1692a4953ab6e2c2a03d3a994e5ce8b8489ca0",
+      "limit-validation.json": "1c86de1e3f2afbf5ae87d19594c950beffd2d3e56b7a663aadcea2c4347dc8c2",
+      "outcome.json": "d1b1ef2d152cb759eda2ce1bf105d9527a307b5d95a7ffcefeeee424f5084ce9",
+      "resource-samples.jsonl": "6ff5101061636dbc8d57e0b05bc580521a35e1a03cb645704e92ec22609341dd",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "7402d362b98cd88981115d95bbcf369f44dab94387df553168d9a8aa6655607f"
+    }
+  },
+  "standalone_guard": {
+    "id": "paper6_r2_clean_rebuild",
+    "pool": "paper6-path-a",
+    "unit": "s11c-guard-323b89cfcdfe",
+    "command": [
+      "python3",
+      "-B",
+      "standalone_check.py"
+    ],
+    "started": "2026-12-05T21:42:04.033168+00:00",
+    "outcome": {
+      "exitCode": 0,
+      "wallSeconds": 18.944273508153856,
+      "unit": "s11c-guard-323b89cfcdfe",
+      "stderrBytes": 0,
+      "limitsVerified": true,
+      "childOutcome": {
+        "exitCode": 0,
+        "guardReason": null,
+        "wallSeconds": 18.87406272487715,
+        "childPid": 1252024
+      }
+    },
+    "limits": {
+      "memory.max": "3221225472",
+      "memory.swap.max": "0",
+      "pids.max": "64",
+      "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-323b89cfcdfe.service",
+      "nice": 0,
+      "affinity": [
+        7
+      ],
+      "threads": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "nativeAddressSpaceBytes": [
+        3221225472,
+        3221225472
+      ],
+      "systemd.CPUAffinity": "7",
+      "affinityEnforcement": "systemd-and-inherited-process"
+    },
+    "limitsVerified": true,
+    "duration": {
+      "verified": true,
+      "actual": {
+        "RuntimeMaxUSec": "infinity",
+        "Restart": "no"
+      },
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null
+    },
+    "RuntimeMaxUSec": "infinity",
+    "wallDeadlineSeconds": null,
+    "inactivityDeadlineSeconds": null,
+    "cpuDeadlineSeconds": null,
+    "resource_window": [
+      "2026-12-05T21:42:04.098776+00:00",
+      "2026-12-05T21:42:22.972322+00:00"
+    ],
+    "peak_bytes": 255062016,
+    "sampled_bytes": 224272384,
+    "swap_bytes": 0,
+    "receipt_sha256": {
+      "child-outcome.json": "c117a78435119c3fb3a3782f43e9ea468fe2983071f15d962d524c8b5033b233",
+      "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+      "effective-limits.json": "05bfae38c43087ae835b6f6b20ab5f2f5f44960db48d2b0fe25711c55c13ce39",
+      "invocation.json": "b1047cd07710fa42bf03d4c119cde126a168129eccaaad5fcc4b54b2f2d9b52c",
+      "limit-validation.json": "e8d8765e3ffc36f29f9a842b5ccfc42da882abb756a8914cb7b31ae75c712a5e",
+      "outcome.json": "038a9ada7585d0b74957054fc418950df2cb44a0eaa9e490d703b2cc013cf459",
+      "rebuild-result.json": "e81d454f157329bde42ba66e2a1deca299f104700099d8c721c77ea64127496f",
+      "resource-samples.jsonl": "d4c72c5b9b590a4b47d81726857fa5f6dd84f92d06e0aeaf999fe7fa7835d0b9",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "aca61adc2b3f9bb1c2d7697e14a508a64d9910533954d77554c1679f6cd9f0d0"
+    }
+  }
+}

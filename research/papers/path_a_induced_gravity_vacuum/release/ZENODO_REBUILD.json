@@ -1,0 +1,129 @@
+{
+  "archive": "paper6-zenodo.zip",
+  "sha256": "a9d35f4f2d75883a356c3979f227a6d9ef0304df380516158a5d74b7a1f22f15",
+  "bytes": 20572273,
+  "passed": true,
+  "outcome": {
+    "exitCode": 0,
+    "wallSeconds": 20.543990173842758,
+    "unit": "s11c-guard-c5a4d692296b",
+    "stderrBytes": 0,
+    "limitsVerified": true,
+    "childOutcome": {
+      "exitCode": 0,
+      "guardReason": null,
+      "wallSeconds": 20.473636196926236,
+      "childPid": 1253307
+    }
+  },
+  "swap_bytes": 0,
+  "peak_bytes": 269611008,
+  "pool": "paper6-path-a",
+  "limits": {
+    "verified": true,
+    "actual": {
+      "memory.max": "3221225472",
+      "memory.swap.max": "0",
+      "pids.max": "64",
+      "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c5a4d692296b.service",
+      "nice": 0,
+      "affinity": [
+        7
+      ],
+      "threads": {
+        "OPENBLAS_NUM_THREADS": "1",
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1",
+        "VECLIB_MAXIMUM_THREADS": "1",
+        "BLIS_NUM_THREADS": "1"
+      },
+      "nativeAddressSpaceBytes": [
+        3221225472,
+        3221225472
+      ],
+      "systemd.CPUAffinity": "7",
+      "affinityEnforcement": "systemd-and-inherited-process"
+    }
+  },
+  "duration": {
+    "verified": true,
+    "actual": {
+      "RuntimeMaxUSec": "infinity",
+      "Restart": "no"
+    },
+    "wallDeadlineSeconds": null,
+    "inactivityDeadlineSeconds": null
+  },
+  "receipt_sha256": {
+    "child-outcome.json": "ebda49cc7545bd8c247f2ca605d0498526cdc486f6f13907a977f11e67214e79",
+    "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+    "effective-limits.json": "f9afc5a16073846beec61bb00eb118c29e05f05820903739ffcdb6f055d78176",
+    "invocation.json": "bf8b1aadbaf6e1f74d544266db98ade236e3781f04adfd97fc53a54cd3d47e85",
+    "limit-validation.json": "850c50ba2ad64a887168a74a4fcf89303ce5a7319c61f5a835b97af2f995b77e",
+    "outcome.json": "d6c7ad3fbba85e9691b47a4b58f4a03ef98dc5bed8ac131bb4b5063fb31edd5a",
+    "reader-rebuild.json": "274a2d2aebbe8ad285c1b33551f3e0ba98c8f241868a9ac7fa71629c168eca2a",
+    "rebuild-result.json": "3ec4229baa35d55f1659944b28a4e7424b40baa42b102fb227a497c390b3ae96",
+    "resource-samples.jsonl": "d7638d62a81bcc7abbbb5edaf299f506c82af7a45de06394d9071767eeb5ebb3",
+    "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "aca61adc2b3f9bb1c2d7697e14a508a64d9910533954d77554c1679f6cd9f0d0"
+  },
+  "deposit_checksums_sha256": "86f8e8e581216d5d806676fa1e2699b4962120e03a5c821f1a4a24ecb8b24c98",
+  "checked_members": 324,
+  "source_audit": {
+    "baseline": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+    "python": 59,
+    "wolfram": 21,
+    "inputs": 25,
+    "recipes": 130,
+    "local_imports": 62,
+    "equations": 18,
+    "claims": 24,
+    "open_obligations": 6,
+    "packages": [
+      "flint",
+      "mpmath",
+      "numpy",
+      "scipy",
+      "sympy"
+    ],
+    "original_producers_executed_by_audit": 0
+  },
+  "analytic": {
+    "operands": "deposited",
+    "tensor_entries": {
+      "scalar": 100,
+      "Dirac": 100,
+      "Maxwell": 100
+    },
+    "direct_engine_comparisons": 600,
+    "analytic_residuals": {
+      "eq:threshold": "0",
+      "eq:bath": "0",
+      "eq:well": "0",
+      "eq:wellA": "0",
+      "eq:retarded": "0"
+    }
+  },
+  "publication_pdf_sha256": "e07b4852eec014ed305365c63db36d4f6697de08276fcd46d12c89a01fe7f953",
+  "publication_tests": 707,
+  "standalone_checks": 579,
+  "rebuilt_products": 51,
+  "fresh_serial_wolfram": {
+    "wolfram": {
+      "kernel_messages": 0,
+      "marker_lines": 0
+    },
+    "bounds": {
+      "kernel_messages": 0,
+      "marker_lines": 0
+    },
+    "boundary": {
+      "kernel_messages": 0,
+      "marker_lines": 0
+    }
+  },
+  "fresh_directory": true,
+  "git_command_attempts": 0,
+  "guard_unit": "s11c-guard-c5a4d692296b"
+}

@@ -1,0 +1,17 @@
+# Path A Stage A1 — capped results; Round 2 verdict `REVISE`
+
+Immutable baseline **`73289231ef96283fe8917db301374f5c97aece05`**, branch `ledger-v3-rebuild`. Papers 1–5 remain pinned at `356445e1`, `ba1431e7`, `54b09766`, `b1f8de4b`, `4a771f08`. This prose/label revision reuses all scientific results; no preregistration exposure, recomputation or new commit. Rounds 1 and 2 each have the literal verdict **`REVISE`**; clearance is not claimed.
+
+Independent derivations give **300 zero tensor differences** and **38 zero dimensional residual vectors**. Both portals and the bilayer Sturm verifier have clean Wolfram checks. The physical P2 proper-time result is the authorized negation of the preserved positive-integral output.
+
+The R2 census contains **44 physical-sheet and 776 oriented adjacent-sheet nonzero pole records**. The 44 total includes complex-conjugate pairs and rescaled duplicates: for all **9 massless preparations**, R2a and R2b3 have squared masses `(0,2,4,6)` and `(0,1,2,3)`, respectively, with weights `(1,−3,3,−1)`. They are algebraically identical under **Λ²→2Λ²** in R2b3, not independent regulator tests.
+
+For sharp windows, **128 preparation/channel families** have poles with unbounded positive Im(omega). This obstructs an ordinary retarded inverse of finite exponential order. All **16 R1 inner catalogs** are reconciled. Large annuli are retained through **pop06**, which was already active at the cap; **pop07–pop15 were not launched**. No finite list is presented as the infinite sharp spectrum.
+
+R3-smooth scalar spin 2 is classified across **30 preparations: 6 Euclidean poles and no nonreal poles**; this does not establish spin-0 stability. The ε=0.1 capped search found **30 unresolved upper-half-plane reference roots (candidate growing modes)**: spin 2 of Pop-D (m=0,0.1), PathB, Mix1 and Mix2, and spin 0 of PathB, Mix1 and Mix2. **Every root has `full_H_uncertainty = "+inf"` and `finite_H_error = "+inf"`.** These bounds make continuum Rouché certification impossible by construction; continuum certification remains unresolved. The finite seed search is not exhaustive.
+
+The scalar spin-2 response covers **6 momenta × 3 times × 2 meshes**, with independent cut comparison. The minimal-scalar static potentials in Panel B **coexist with physical-sheet spin-0 growing modes**, certified at ε=0.1 and counted at ε=0.01; ε=0.001 remains exploratory. The ε=0.01 spin-0 counts are **3 at R=50** and **6 at R=100**; **R=200 is incomplete**. Sharp static coverage remains **r0–r12**, with **r13–r16 stopped**. Euclidean poles receive no decaying Yukawa prescription.
+
+**P1 (Yukawa matter)** converges toward **d≈0.0042**; PV(160,320) gives **|g_bulk|<4.916456008728304e−7** in that convergent sequence. **P2 (photon gauge)** is power-UV-sensitive and **does not converge**: its coefficient grows with M_PV (local doubling exponent falling from 0.75 to 0.62 across the four prescribed PV pairs), and with Λ_pt/Λ in proper time. Its **1.757498720101166e−7** boundary is **scan-specific to PV(160,320), with no positive UV limit**; larger UV scales tighten decoupling further. These are one-loop statements.
+
+Read [methods](path_a_stage1_a1_methods.md), [sealed manifest](../../../research/pde_ledger_v3/_measurements/path_a_stage1_a1.json), and [inspected figure](figures/path_a_stage1_a1.png). All 942 original run records are preserved. Global/adjacent R3 coverage remains outside the cap. No commit, push, new review or Stage A2 work.

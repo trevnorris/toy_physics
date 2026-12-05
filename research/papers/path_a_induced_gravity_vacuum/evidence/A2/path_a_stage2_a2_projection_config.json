@@ -1,0 +1,14 @@
+{
+  "stageA1": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+  "V1b": "Written action with epsilon_prime minus beta phi held fixed",
+  "w_projection": [0.3333333333333333, 0, -1],
+  "rho_projection_initial_all_shifts": 0,
+  "pressure_perturbation": "w_projection delta rho_projection",
+  "anisotropic_stress_projection": 0,
+  "static_source_coupling": "metric only",
+  "gamma_b": 1,
+  "abs_feedback_gain": 1,
+  "V2a_exact": "P_vac = -rho_vac",
+  "gain_units": "dimensionless chemical potentials and sigma_brane times abs(chi_b_inverse) = 1",
+  "gamma_b_and_gain_basis": "fixed numerical benchmarks in the absence of specified magnitudes"
+}

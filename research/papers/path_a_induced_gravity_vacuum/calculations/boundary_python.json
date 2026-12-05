@@ -1,0 +1,27 @@
+{
+  "expressions": {
+    "vacuum_sign_determinant": "0",
+    "vacuum_sign_force": "2*rvx",
+    "dust_polynomial": "s**2*(eta + s)",
+    "empty_time_rank": "2",
+    "odd_skew_determinant": "0",
+    "transfer_time_symbol": "0",
+    "resonant_integral": "t",
+    "unstable_log_rate": "1",
+    "zero_rate_fraction": "1",
+    "conformal_einstein": "0",
+    "quadratic_volume_shift": "-1",
+    "dust_required_gradient": "0",
+    "projector_baseline": "0",
+    "ablate_projector": "5/4",
+    "ablate_legendre": "-g*mu/xi",
+    "ablate_phase_vertex": "-beta*qz",
+    "ablate_maxwell_contact": "-f/4",
+    "ablate_dim0": "unit1",
+    "ablate_dim1": "unit1",
+    "ablate_dim2": "-(unit0 + unit1 - 2*unit2)/2",
+    "ablate_dim3": "-unit0 + 3*unit1",
+    "ablate_dim4": "-unit0 + unit1 + 2*unit2",
+    "ablate_dim5": "-(unit0 + unit1 - 2*unit2)/2"
+  }
+}

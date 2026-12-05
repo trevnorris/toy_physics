@@ -1,0 +1,20 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "system": "Linux-7.2.6-76070206-generic-x86_64-with-glibc2.39",
+  "libraries": {
+    "sympy": "1.14.0",
+    "matplotlib": "3.6.3",
+    "Pillow": "10.2.0"
+  },
+  "binaries": {
+    "TeX": [
+      "pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)"
+    ],
+    "BibTeX": [
+      "BibTeX 0.99d (TeX Live 2023/Debian)"
+    ]
+  },
+  "wolframscript_sha256": "f4ca08bd1f5b3b2245c4e20de00448f2f6c9a313fcf12c7581111a68b557685e",
+  "rendering": "Poppler pdftoppm, 110 dpi; fixed SOURCE_DATE_EPOCH=1796428800",
+  "guarded_tasks": 64
+}

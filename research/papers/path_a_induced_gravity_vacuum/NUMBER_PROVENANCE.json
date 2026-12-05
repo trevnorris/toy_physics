@@ -1,0 +1,730 @@
+{
+  "tensor": {
+    "value": "300",
+    "tex": "300",
+    "source": "evidence/A1/tensor_compare.json",
+    "sha256": "cd6b96335805d1510b89f07820985654173c762ff69c783adadeb50e4782b45e",
+    "selection": "all entries in three direct_tensor difference matrices",
+    "format": null
+  },
+  "dimension": {
+    "value": "39",
+    "tex": "39",
+    "source": "evidence/A1/tensor_compare.json",
+    "sha256": "cd6b96335805d1510b89f07820985654173c762ff69c783adadeb50e4782b45e",
+    "selection": "length of updated parent zero four-vectors",
+    "format": null
+  },
+  "sharp": {
+    "value": "128",
+    "tex": "128",
+    "source": "evidence/A1/sharp_all_domains.json",
+    "sha256": "dd798bd53748c154afa6649ce3478579fab6d799237f9f9a232f65636bcf43b8",
+    "selection": "number of positive uniform family margins",
+    "format": null
+  },
+  "bilayers": {
+    "value": "30",
+    "tex": "30",
+    "source": "evidence/A1/r3_scalar_stieltjes.json",
+    "sha256": "7800aeb2e4db571c84f623912c6424ae189089441fa8dcfad34146e7a94e8bdc",
+    "selection": "coverage.scalar_preparations",
+    "format": null
+  },
+  "euclid": {
+    "value": "6",
+    "tex": "6",
+    "source": "evidence/A1/r3_scalar_stieltjes.json",
+    "sha256": "7800aeb2e4db571c84f623912c6424ae189089441fa8dcfad34146e7a94e8bdc",
+    "selection": "coverage.nonzero_physical_poles",
+    "format": null
+  },
+  "candidate": {
+    "value": "30",
+    "tex": "30",
+    "source": "evidence/A1/capped_report_summary.json",
+    "sha256": "a3cd87617ca9bafac75e73353486ee2b3b3f010a1f104cbd61e22f8a95e926e2",
+    "selection": "summary.comparison_root_count",
+    "format": null
+  },
+  "bilcut": {
+    "value": "1.1360011407126234e-07",
+    "tex": "1.14\\times10^{-7}",
+    "source": "evidence/A1/capped_report_summary.json",
+    "sha256": "a3cd87617ca9bafac75e73353486ee2b3b3f010a1f104cbd61e22f8a95e926e2",
+    "selection": "summary.cut_Bromwich_maximum_absolute_difference",
+    "format": ".2e"
+  },
+  "matterportal": {
+    "value": "4.91645600872830425285727526237882477041336834043076348404772E-7",
+    "tex": "4.916\\times10^{-7}",
+    "source": "evidence/A1/portal_p1_m0.json",
+    "sha256": "ecca4c35d15f09ef83be752e193bc37bc757e518cb39249330463a7e2504d6bb",
+    "selection": "PV_160_320_dps60.g_bound_one_loop",
+    "format": ".3e"
+  },
+  "photonportal": {
+    "value": "1.75749872010116598276747852553179371738676517062671458267607E-7",
+    "tex": "1.7575\\times10^{-7}",
+    "source": "evidence/A1/portal_p2_m0p1.json",
+    "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6",
+    "selection": "PV_160_320_dps60.g_bound_one_loop",
+    "format": ".4e"
+  },
+  "pv0lo": {
+    "value": "0.7540885484924142",
+    "tex": "0.75",
+    "source": "evidence/A1/portal_p2_m0.json",
+    "sha256": "6ca41df001c1e0f401fd097f40763c55335148ff030add03cc1d776774396efa",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 0",
+    "format": ".2f"
+  },
+  "pv0hi": {
+    "value": "0.6170071353961352",
+    "tex": "0.62",
+    "source": "evidence/A1/portal_p2_m0.json",
+    "sha256": "6ca41df001c1e0f401fd097f40763c55335148ff030add03cc1d776774396efa",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 2",
+    "format": ".2f"
+  },
+  "pv0p1lo": {
+    "value": "0.7525621083189454",
+    "tex": "0.75",
+    "source": "evidence/A1/portal_p2_m0p1.json",
+    "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 0",
+    "format": ".2f"
+  },
+  "pv0p1hi": {
+    "value": "0.6165227321221977",
+    "tex": "0.62",
+    "source": "evidence/A1/portal_p2_m0p1.json",
+    "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 2",
+    "format": ".2f"
+  },
+  "pv1lo": {
+    "value": "0.7707946542069279",
+    "tex": "0.77",
+    "source": "evidence/A1/portal_p2_m1.json",
+    "sha256": "fd96411ad1ba1bee578ca964e32a45a670059771da9ce466218c2d364990c791",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 0",
+    "format": ".2f"
+  },
+  "pv1hi": {
+    "value": "0.6224587099758215",
+    "tex": "0.62",
+    "source": "evidence/A1/portal_p2_m1.json",
+    "sha256": "fd96411ad1ba1bee578ca964e32a45a670059771da9ce466218c2d364990c791",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 2",
+    "format": ".2f"
+  },
+  "pv10lo": {
+    "value": "1.5215998272844589",
+    "tex": "1.52",
+    "source": "evidence/A1/portal_p2_m10.json",
+    "sha256": "cacd9edf5682e6d28d14f1a3bccc0d98398a60bb20eb620db84ccae40aaab8c5",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 0",
+    "format": ".2f"
+  },
+  "pv10hi": {
+    "value": "0.7860182894363779",
+    "tex": "0.79",
+    "source": "evidence/A1/portal_p2_m10.json",
+    "sha256": "cacd9edf5682e6d28d14f1a3bccc0d98398a60bb20eb620db84ccae40aaab8c5",
+    "selection": "adjacent log2 ratio of absolute dps60 PV coefficients, index 2",
+    "format": ".2f"
+  },
+  "scalaron2": {
+    "value": "0.32781874108508885",
+    "tex": "0.327819",
+    "source": "evidence/A3a/gap_critical.jsonl",
+    "sha256": "3b2fe63ee3ae1d8aafe90f506bd6e80cfecc415ed1e344dd21debe2866f46720",
+    "selection": "minimal scalar n=2, midpoint",
+    "format": ".6f"
+  },
+  "scalaron3": {
+    "value": "0.25198977414056234",
+    "tex": "0.251990",
+    "source": "evidence/A3a/gap_critical.jsonl",
+    "sha256": "3b2fe63ee3ae1d8aafe90f506bd6e80cfecc415ed1e344dd21debe2866f46720",
+    "selection": "minimal scalar n=3, midpoint",
+    "format": ".6f"
+  },
+  "spot": {
+    "value": "4.294906050450188013402797174617543992083917007360432380162713952604131434055E-53",
+    "tex": "4.295\\times10^{-53}",
+    "source": "evidence/A3a/comparison_clean.jsonl",
+    "sha256": "d782e2211e4917acd114ee993406c5fdb01d86332c587f964d137dc39b045320",
+    "selection": "verification.maximumAbsoluteDifference",
+    "format": ".3e"
+  },
+  "radius2": {
+    "value": "512",
+    "tex": "512",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selection": "r=.05 both channels n=2",
+    "format": null
+  },
+  "radius3": {
+    "value": "768",
+    "tex": "768",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selection": "r=.05 both channels n=3",
+    "format": null
+  },
+  "PathB2upperlower": {
+    "value": "0.43984375",
+    "tex": "0.43984375",
+    "source": "evidence/A3a/transition_PathB2.jsonl",
+    "sha256": "55dbdd94a40c9951e229ae5cccbc8c6718764ed5e62d2043c283ed34faca6184",
+    "selection": "first upper birth ch=0, lower exact rational",
+    "format": null
+  },
+  "PathB2upperupper": {
+    "value": "0.440625",
+    "tex": "0.440625",
+    "source": "evidence/A3a/transition_PathB2.jsonl",
+    "sha256": "55dbdd94a40c9951e229ae5cccbc8c6718764ed5e62d2043c283ed34faca6184",
+    "selection": "first upper birth ch=0, upper exact rational",
+    "format": null
+  },
+  "PathB2euclideanlower": {
+    "value": "0.8828125",
+    "tex": "0.8828125",
+    "source": "evidence/A3a/transition_PathB2.jsonl",
+    "sha256": "55dbdd94a40c9951e229ae5cccbc8c6718764ed5e62d2043c283ed34faca6184",
+    "selection": "first euclidean birth ch=0, lower exact rational",
+    "format": null
+  },
+  "PathB2euclideanupper": {
+    "value": "0.8837890625",
+    "tex": "0.8837890625",
+    "source": "evidence/A3a/transition_PathB2.jsonl",
+    "sha256": "55dbdd94a40c9951e229ae5cccbc8c6718764ed5e62d2043c283ed34faca6184",
+    "selection": "first euclidean birth ch=0, upper exact rational",
+    "format": null
+  },
+  "PathB3upperlower": {
+    "value": "0.2953125",
+    "tex": "0.2953125",
+    "source": "evidence/A3a/transition_PathB3.jsonl",
+    "sha256": "02a5f812100edbdfed055c6581f04d4d04772669eece61e31bb9ee5b39cb8be0",
+    "selection": "first upper birth ch=0, lower exact rational",
+    "format": null
+  },
+  "PathB3upperupper": {
+    "value": "0.29609375",
+    "tex": "0.29609375",
+    "source": "evidence/A3a/transition_PathB3.jsonl",
+    "sha256": "02a5f812100edbdfed055c6581f04d4d04772669eece61e31bb9ee5b39cb8be0",
+    "selection": "first upper birth ch=0, upper exact rational",
+    "format": null
+  },
+  "PathB3euclideanlower": {
+    "value": "0.8642578125",
+    "tex": "0.8642578125",
+    "source": "evidence/A3a/transition_PathB3.jsonl",
+    "sha256": "02a5f812100edbdfed055c6581f04d4d04772669eece61e31bb9ee5b39cb8be0",
+    "selection": "first euclidean birth ch=0, lower exact rational",
+    "format": null
+  },
+  "PathB3euclideanupper": {
+    "value": "0.865234375",
+    "tex": "0.865234375",
+    "source": "evidence/A3a/transition_PathB3.jsonl",
+    "sha256": "02a5f812100edbdfed055c6581f04d4d04772669eece61e31bb9ee5b39cb8be0",
+    "selection": "first euclidean birth ch=0, upper exact rational",
+    "format": null
+  },
+  "Mix12upperlower": {
+    "value": "0.39296875",
+    "tex": "0.39296875",
+    "source": "evidence/A3a/transition_Mix12.jsonl",
+    "sha256": "4170e87a079043d1c69da82abaafb8d6c5f19791c16ebb684a142a03c78337f8",
+    "selection": "first upper birth ch=0, lower exact rational",
+    "format": null
+  },
+  "Mix12upperupper": {
+    "value": "0.39375",
+    "tex": "0.39375",
+    "source": "evidence/A3a/transition_Mix12.jsonl",
+    "sha256": "4170e87a079043d1c69da82abaafb8d6c5f19791c16ebb684a142a03c78337f8",
+    "selection": "first upper birth ch=0, upper exact rational",
+    "format": null
+  },
+  "Mix12euclideanlower": {
+    "value": "0.8251953125",
+    "tex": "0.8251953125",
+    "source": "evidence/A3a/transition_Mix12.jsonl",
+    "sha256": "4170e87a079043d1c69da82abaafb8d6c5f19791c16ebb684a142a03c78337f8",
+    "selection": "first euclidean birth ch=0, lower exact rational",
+    "format": null
+  },
+  "Mix12euclideanupper": {
+    "value": "0.826171875",
+    "tex": "0.826171875",
+    "source": "evidence/A3a/transition_Mix12.jsonl",
+    "sha256": "4170e87a079043d1c69da82abaafb8d6c5f19791c16ebb684a142a03c78337f8",
+    "selection": "first euclidean birth ch=0, upper exact rational",
+    "format": null
+  },
+  "Mix13upperlower": {
+    "value": "0.25625",
+    "tex": "0.25625",
+    "source": "evidence/A3a/transition_Mix13.jsonl",
+    "sha256": "7f92e48a4014184c4ecba6844aa5d7010818d3d5f3bff45bf35166923967abd4",
+    "selection": "first upper birth ch=0, lower exact rational",
+    "format": null
+  },
+  "Mix13upperupper": {
+    "value": "0.25703125",
+    "tex": "0.25703125",
+    "source": "evidence/A3a/transition_Mix13.jsonl",
+    "sha256": "7f92e48a4014184c4ecba6844aa5d7010818d3d5f3bff45bf35166923967abd4",
+    "selection": "first upper birth ch=0, upper exact rational",
+    "format": null
+  },
+  "Mix13euclideanlower": {
+    "value": "0.8017578125",
+    "tex": "0.8017578125",
+    "source": "evidence/A3a/transition_Mix13.jsonl",
+    "sha256": "7f92e48a4014184c4ecba6844aa5d7010818d3d5f3bff45bf35166923967abd4",
+    "selection": "first euclidean birth ch=0, lower exact rational",
+    "format": null
+  },
+  "Mix13euclideanupper": {
+    "value": "0.802734375",
+    "tex": "0.802734375",
+    "source": "evidence/A3a/transition_Mix13.jsonl",
+    "sha256": "7f92e48a4014184c4ecba6844aa5d7010818d3d5f3bff45bf35166923967abd4",
+    "selection": "first euclidean birth ch=0, upper exact rational",
+    "format": null
+  },
+  "Mix22upperlower": {
+    "value": "0.6806640625",
+    "tex": "0.6806640625",
+    "source": "evidence/A3a/transition_Mix22.jsonl",
+    "sha256": "6ec7ce62cddad6aed9fa5f4e3e6c9598bd80d6fb5e0a61512f8993e9f672ac99",
+    "selection": "first upper birth ch=0, lower exact rational",
+    "format": null
+  },
+  "Mix22upperupper": {
+    "value": "0.681640625",
+    "tex": "0.681640625",
+    "source": "evidence/A3a/transition_Mix22.jsonl",
+    "sha256": "6ec7ce62cddad6aed9fa5f4e3e6c9598bd80d6fb5e0a61512f8993e9f672ac99",
+    "selection": "first upper birth ch=0, upper exact rational",
+    "format": null
+  },
+  "Mix23upperlower": {
+    "value": "0.43203125",
+    "tex": "0.43203125",
+    "source": "evidence/A3a/transition_Mix23.jsonl",
+    "sha256": "828f2c08f4b26c57ad65aa6d5da4132f75f65bc2e2902ad1b0a8cb4c681a6f5b",
+    "selection": "first upper birth ch=0, lower exact rational",
+    "format": null
+  },
+  "Mix23upperupper": {
+    "value": "0.4328125",
+    "tex": "0.4328125",
+    "source": "evidence/A3a/transition_Mix23.jsonl",
+    "sha256": "828f2c08f4b26c57ad65aa6d5da4132f75f65bc2e2902ad1b0a8cb4c681a6f5b",
+    "selection": "first upper birth ch=0, upper exact rational",
+    "format": null
+  },
+  "slip": {
+    "value": "1.6242044532654987e-06",
+    "tex": "1.6242\\times10^{-6}",
+    "source": "evidence/A3a/measure.jsonl",
+    "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285",
+    "selection": "max absolute large_r.gamma minus one",
+    "format": ".4e"
+  },
+  "cut": {
+    "value": "3.0328517475197714e-13",
+    "tex": "3.0329\\times10^{-13}",
+    "source": "evidence/A3a/measure.jsonl",
+    "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285",
+    "selection": "max maximum_absolute_cut_bromwich",
+    "format": ".4e"
+  },
+  "kk201": {
+    "value": "2",
+    "tex": "2",
+    "source": "evidence/A3a/onsets_bilayer.jsonl",
+    "sha256": "5f84e1c530b30bc29c619697f1c33c7240f773ada4b2bbe466664c8d18c74df5",
+    "selection": "{'group': 'bilayer', 'n': 2, 'eps': '0.1', 'xi': '0'} R=200",
+    "format": null
+  },
+  "kk2001": {
+    "value": "4",
+    "tex": "4",
+    "source": "evidence/A3a/onsets_bilayer.jsonl",
+    "sha256": "5f84e1c530b30bc29c619697f1c33c7240f773ada4b2bbe466664c8d18c74df5",
+    "selection": "{'group': 'bilayer', 'n': 2, 'eps': '0.01', 'xi': '0'} R=200",
+    "format": null
+  },
+  "kk301": {
+    "value": "2",
+    "tex": "2",
+    "source": "evidence/A3a/onsets_bilayer.jsonl",
+    "sha256": "5f84e1c530b30bc29c619697f1c33c7240f773ada4b2bbe466664c8d18c74df5",
+    "selection": "{'group': 'bilayer', 'n': 3, 'eps': '0.1', 'xi': '0'} R=200",
+    "format": null
+  },
+  "kk3001": {
+    "value": "3",
+    "tex": "3",
+    "source": "evidence/A3a/onsets_bilayer.jsonl",
+    "sha256": "5f84e1c530b30bc29c619697f1c33c7240f773ada4b2bbe466664c8d18c74df5",
+    "selection": "{'group': 'bilayer', 'n': 3, 'eps': '0.01', 'xi': '0'} R=200",
+    "format": null
+  },
+  "well1": {
+    "value": "0,0,0",
+    "tex": "0,0,0",
+    "source": "evidence/A3a/measure.jsonl",
+    "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285",
+    "selection": "PT nu=1, ch=1, both traces, L=1,2,5",
+    "format": null
+  },
+  "well2": {
+    "value": "1,0,0",
+    "tex": "1,0,0",
+    "source": "evidence/A3a/measure.jsonl",
+    "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285",
+    "selection": "PT nu=2, ch=1, both traces, L=1,2,5",
+    "format": null
+  },
+  "well3": {
+    "value": "2,1,0",
+    "tex": "2,1,0",
+    "source": "evidence/A3a/measure.jsonl",
+    "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285",
+    "selection": "PT nu=3, ch=1, both traces, L=1,2,5",
+    "format": null
+  },
+  "shiftturn": {
+    "value": "23",
+    "tex": "23",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "coverage.F2a1_turns",
+    "format": null
+  },
+  "phaseturn": {
+    "value": "60",
+    "tex": "60",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "coverage.F2a2_turns",
+    "format": null
+  },
+  "positive": {
+    "value": "28",
+    "tex": "28",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "coverage.positive_negative_shift",
+    "format": null
+  },
+  "phasefirst": {
+    "value": "0.39960899130634436",
+    "tex": "0.3996",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "coverage.phase_turn_range[0]",
+    "format": ".4f"
+  },
+  "phaselast": {
+    "value": "1418.5723290874942",
+    "tex": "1418.57",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "coverage.phase_turn_range[1]",
+    "format": ".2f"
+  },
+  "expanding": {
+    "value": "97",
+    "tex": "97",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "F2a1 Tobs",
+    "format": null
+  },
+  "ghost": {
+    "value": "24",
+    "tex": "24",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "F2a1 Tobs, K_i<0",
+    "format": null
+  },
+  "healthy": {
+    "value": "60",
+    "tex": "60",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "F2a1 Tobs, K_i>0, X_inf=0",
+    "format": null
+  },
+  "cond": {
+    "value": "13",
+    "tex": "13",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "F2a1 Tobs, nonzero X_inf",
+    "format": null
+  },
+  "allbath": {
+    "value": "48",
+    "tex": "48",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "F1 D=-0.5 allbath",
+    "format": null
+  },
+  "initbath": {
+    "value": "40",
+    "tex": "40",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "F1 D=-0.5 initbath",
+    "format": null
+  },
+  "slowdust": {
+    "value": "0.0001483132881916976",
+    "tex": "0.0001483",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.0 eta=0.0001",
+    "format": ".4g"
+  },
+  "unitdust": {
+    "value": "40.90300406287175",
+    "tex": "40.90",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.0 eta=1.0",
+    "format": ".2f"
+  },
+  "fastdust": {
+    "value": "3.9443986487214246e-08",
+    "tex": "3.944\\times10^{-8}",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.0 eta=10000.0",
+    "format": ".4g"
+  },
+  "rapiddust": {
+    "value": "1.90007591405729e-14",
+    "tex": "1.900\\times10^{-14}",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.0 eta=100000000.0",
+    "format": ".3e"
+  },
+  "slowrad": {
+    "value": "0.07737076793139028",
+    "tex": "0.07737",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.3333333333333333 eta=0.0001",
+    "format": ".4g"
+  },
+  "unitrad": {
+    "value": "72515.06920318893",
+    "tex": "7.252\\times10^{4}",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.3333333333333333 eta=1.0",
+    "format": ".4g"
+  },
+  "fastrad": {
+    "value": "1.1619366802249448e-07",
+    "tex": "1.162\\times10^{-7}",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.3333333333333333 eta=10000.0",
+    "format": ".4g"
+  },
+  "rapidrad": {
+    "value": "4.063035057912123e-16",
+    "tex": "4.063\\times10^{-16}",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selection": "bath_threshold w=0.3333333333333333 eta=100000000.0",
+    "format": ".4g"
+  },
+  "noise": {
+    "value": "-6.502911486556674e-13",
+    "tex": "-6.5\\times10^{-13}",
+    "source": "evidence/A3b/bath_budget_rad.jsonl",
+    "sha256": "0216e441bc7c40d24fdf46024f8a8ad6dbc86cb8a99c9087409b27dd755643ee",
+    "selection": "first positive-classified boundary probe eta=1e8 with negative numerical infimum",
+    "format": ".1e"
+  },
+  "dustchange": {
+    "value": "0.04580326288140841",
+    "tex": "0.0458",
+    "source": "evidence/A2/round1_figure_endpoints.jsonl",
+    "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4",
+    "selection": "100 times fractional_change w=0",
+    "format": ".4f"
+  },
+  "radchange": {
+    "value": "-34.81881431791591",
+    "tex": "-34.8",
+    "source": "evidence/A2/round1_figure_endpoints.jsonl",
+    "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4",
+    "selection": "100 times fractional_change w=0.3333333333333333",
+    "format": ".1f"
+  },
+  "coarsegamma": {
+    "value": "-6.470015634363335e-10",
+    "tex": "-6.47\\times10^{-10}",
+    "source": "evidence/A2/sources.jsonl",
+    "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc",
+    "selection": "grid 257 exterior_gamma_minus_one",
+    "format": ".2e"
+  },
+  "coarsegeff": {
+    "value": "8.464383638440154e-09",
+    "tex": "8.5\\times10^{-9}",
+    "source": "evidence/A2/sources.jsonl",
+    "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc",
+    "selection": "grid 257 exterior_Geff_over_G minus one",
+    "format": ".1e"
+  },
+  "cassini": {
+    "value": "9.014344826141496e-12",
+    "tex": "9.0\\times10^{-12}",
+    "source": "evidence/A2/sources.jsonl",
+    "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc",
+    "selection": "grid 513 exterior_gamma_minus_one",
+    "format": ".1e"
+  },
+  "geff": {
+    "value": "6.393219287303964e-11",
+    "tex": "6.4\\times10^{-11}",
+    "source": "evidence/A2/sources.jsonl",
+    "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc",
+    "selection": "grid 513 exterior_Geff_over_G minus one",
+    "format": ".1e"
+  },
+  "laue": {
+    "value": "-5.173545141777485e-18",
+    "tex": "-5.17\\times10^{-18}",
+    "source": "evidence/A2/sources.jsonl",
+    "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc",
+    "selection": "grid 513 spatial_trace_scaled",
+    "format": ".2e"
+  },
+  "hydroG": {
+    "value": "3.21278712815654e-09",
+    "tex": "3.21\\times10^{-9}",
+    "source": "evidence/A3b/static.jsonl",
+    "sha256": "e9afd4672e100376f33fe9eb66870e176f848c0d82e1e26ec0dc76d4c982561c",
+    "selection": "truncated_gaussian radiation_center_over_edge_minus_one",
+    "format": ".2e"
+  },
+  "hydroB": {
+    "value": "3.23844750118787e-07",
+    "tex": "3.24\\times10^{-7}",
+    "source": "evidence/A3b/static.jsonl",
+    "sha256": "e9afd4672e100376f33fe9eb66870e176f848c0d82e1e26ec0dc76d4c982561c",
+    "selection": "bound_neutral radiation_center_over_edge_minus_one",
+    "format": ".2e"
+  },
+  "ai": {
+    "value": "1E-7",
+    "tex": "10^{-7}",
+    "source": "evidence/A3b/manifest.json",
+    "sha256": "0b3f30fad2432896d7b853494819ca7a06f20c35061af1a3b38abf230a7e547c",
+    "selection": "conventions.a_i",
+    "format": ".0e"
+  },
+  "ri": {
+    "value": "1E+24",
+    "tex": "10^{24}",
+    "source": "evidence/A3b/manifest.json",
+    "sha256": "0b3f30fad2432896d7b853494819ca7a06f20c35061af1a3b38abf230a7e547c",
+    "selection": "conventions.initialRadiation",
+    "format": ".0e"
+  },
+  "mi": {
+    "value": "1E+20",
+    "tex": "10^{20}",
+    "source": "evidence/A3b/manifest.json",
+    "sha256": "0b3f30fad2432896d7b853494819ca7a06f20c35061af1a3b38abf230a7e547c",
+    "selection": "conventions.initialDust",
+    "format": ".0e"
+  },
+  "tobs": {
+    "value": "10000.0",
+    "tex": "10^{4}",
+    "source": "evidence/A3b/manifest.json",
+    "sha256": "0b3f30fad2432896d7b853494819ca7a06f20c35061af1a3b38abf230a7e547c",
+    "selection": "conventions.Tobs",
+    "format": ".0e"
+  },
+  "radsec": {
+    "value": "-1.4853115454497568e-10",
+    "tex": "-1.485\\times10^{-10}",
+    "source": "evidence/A2/round1_figure_endpoints.jsonl",
+    "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4",
+    "selection": "finite_time_comparison secant w=0.3333333333333333",
+    "format": ".3e"
+  },
+  "dustsec": {
+    "value": "2.2627850608207342e-13",
+    "tex": "2.263\\times10^{-13}",
+    "source": "evidence/A2/round1_figure_endpoints.jsonl",
+    "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4",
+    "selection": "finite_time_comparison secant w=0",
+    "format": ".3e"
+  },
+  "margin2": {
+    "value": "0.032",
+    "tex": "0.032",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selection": "outward upper of six exterior remainder fractions at ratio .05",
+    "format": null
+  },
+  "margin3": {
+    "value": "0.305",
+    "tex": "0.305",
+    "source": "evidence/A3a/composite_global.jsonl",
+    "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a",
+    "selection": "outward upper of six exterior remainder fractions at ratio .05",
+    "format": null
+  },
+  "diskre": {
+    "value": "91.868446103486047170080625200691399154270405300562572344235766588463998570448943207",
+    "tex": "91.87",
+    "source": "evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+    "sha256": "af9beafee8d228d3aeffa1c659707ca60af4b147e3d0d361b0249742feaf9b79",
+    "selection": "refined_comparison_zero.real",
+    "format": ".2f"
+  },
+  "diskim": {
+    "value": "10.98296045805735604592490861586570457553046179628415561700229958476257592905848342423",
+    "tex": "10.98",
+    "source": "evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+    "sha256": "af9beafee8d228d3aeffa1c659707ca60af4b147e3d0d361b0249742feaf9b79",
+    "selection": "refined_comparison_zero.imag",
+    "format": ".2f"
+  },
+  "diskrad": {
+    "value": "0.7321973638704904030616605743910469717020307864189437078001533056508383952705655616156",
+    "tex": "0.7322",
+    "source": "evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+    "sha256": "af9beafee8d228d3aeffa1c659707ca60af4b147e3d0d361b0249742feaf9b79",
+    "selection": "radius_1/5_certified_pole.disk_radius",
+    "format": ".4f"
+  }
+}

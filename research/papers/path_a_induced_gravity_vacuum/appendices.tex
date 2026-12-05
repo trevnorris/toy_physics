@@ -1,0 +1,53 @@
+\section{Angular weights and the gap residue}\label{app:bv}
+Write $v=|1-2\alpha|$, $T=(1-v^2)/4$ and $p=p_0+p_2v^2+p_4v^4$. Each form factor equals $\int_0^1p(v)e^{-uT}\dd v$. Integration by parts gives $I_0=f$, $uI_l=2[1-(2l-1)I_{l-1}]$ for $I_l=\int_0^1 v^{2l}e^{-uT}\dd v$. With $y=\xi-1/4$ the signed heat coefficients are
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}\toprule
+Bundle & $a_1$ & $(p_0,p_2,p_4)_W$ & $(p_0,p_2,p_4)_R$\\\midrule
+Real scalar & $1/6-\xi$ & $(0,0,1/24)$ & $(y^2/2,y/4,5/288)$\\
+Dirac & $1/3$ & $(0,1/4,-1/6)$ & $(0,1/24,-5/72)$\\
+Maxwell and ghosts & $-2/3$ & $(1/4,-1/2,1/12)$ & $(-1/48,1/24,5/144)$\\\bottomrule
+\end{tabular}
+\end{center}
+For $c_j=(-1)^j\binom nj$, $d_j=m^2+j\Lambda^2$, proper-time integration yields
+\begin{equation}\label{eq:log}
+ A/h=\sum_j a_1 c_j d_j\log d_j,\qquad
+ \{C,B\}/h=-\sum_j c_j\int_0^1p_{W,R}(v)\log(d_j-zT)\dd v .
+\end{equation}
+Sum over species and retained masses; the scale in the logarithms cancels. The upper lip uses $\log(-s)=\log s-i\pi$. The angular cut term of order $2l$ is proportional to $(1-4d_j/s)^{l+1/2}/(2l+1)$ when $s>4d_j$. For the finite well, the excess determinant replaces each log by $\log(x+\nu^2-j^2)-2\log(j+\sqrt{\nu^2+x})$ in $\kappa=1$ units.
+
+The normalized order-$l$ scalar curvature moment is a quadratic in $\xi$ with minimum $l/[24(2l+3)^2(2l+5)]$ at $\xi=(l+1)/[2(2l+3)]$. The coefficient of its completed square is $1/2$. Nonnegative angular moments and positive heat weights give $H'_0>0$ in the massive gap. Thus a zero $z_*$ below threshold has propagator residue $[z_*H'_0(z_*)]^{-1}>0$. The onset is the root of $H_0(4m^2,m)=0$. The massless pair threshold leaves an empty ordinary gap.
+
+\paragraph{Dimensions and an off-axis test.} In $(M,L,T,Q_{\rm el})$, $[h]=[B]=[C]=(1,3,-2,0)$, $[A]=(1,1,-2,0)$, and $[K_j]=(1,-1,-2,0)$. The same density dimension belongs to $X$, $D$ and the pressure. The charge exponent vanishes. With $[q]=ML^{-3}$, $[\xi_q]=[D]/[q]^2$, $[\kappa_X]=[q]^{-1}$ and $[\beta_\psi]=[D]/([\psi][q])$. At $z/\kappa^2=2+3i$ the largest absolute difference in normalized $A,H_2,H_0$ between independent angular evaluations was $\val{spot}$ across a scalar of mass $2\kappa$, $\xi=1/12$, and five minimal bilayer modes at $\epsilon=0.1$. The massive list is $[4]$; the bilayer list begins with the exact zero and uses the same four positive squared masses in both evaluations.
+
+\section{Contour certificates and domains}\label{app:contour}
+For Eq.~\eqref{eq:sharp}, $z=x+iy$, $0<x<y$, splitting the master kernel into an endpoint exponential and a Laplace remainder yields
+\begin{equation}\label{eq:bound}
+ |\mathcal R(z)|\le 2\sqrt\pi e^{x/4}|z|^{-3/2}\frac{14\sqrt2}{y-x}
+                  +\frac{2^{7/4}}{6|z|}.
+\end{equation}
+The leading zero satisfies $z=6\log z-4\log(8\sqrt\pi)+i(8\pi n+4\pi)$. Its derivative in the fixed-point map is $6/z$, which contracts on the large-index disks. More generally, for leading algebraic and exponential coefficients $D_0,E_0$ and powers $d,e$, use $z=4(d-e)\log z+4\log(-D_0/E_0)+8\pi i n$. The preparation-specific bounds compare the algebraic and exponential remainders with the minimum modulus of this leading sum on the circle. All strict margins are positive. Converting $z_n$ to $\omega=c\sqrt{k^2+z_n}$ takes the square root of an asymptotically imaginary sequence; the resulting growth rate is unbounded. This obstruction requires only one asymptotic sequence per family.
+
+For smooth mixed spectra, analytic angular integration and enclosed segment images give unambiguous phase increments on oriented contours. A simple Euclidean zero on the real boundary contributes a clockwise upper indentation with phase $-\pi$. At the representative the real axis contains no such zero. For the two-scale exterior, binomial cancellation determines the first surviving power and logarithm. The sum of the bounded higher terms divided by the lower bound on the leading modulus is strictly below one over the entire exterior for each channel. Across both channels and all three populations, outward upper bounds on these fractions are $\val{margin2}$ (R2b2) and $\val{margin3}$ (R2b3). This supplies the link between finite winding and global pole absence. Counts in the open rectangles with a positive imaginary floor alone cannot supply that link. In the dissolution zoom the rectangle spans $|\Re z|\le16\rc^2$ and $10^{-8}\rc^2\le\Im z\le16\rc^2$ in gravitational units. For a finite box bilayer the input eigenvalues carry finite-element discretization error, whereas the infinite-tower enclosure propagates spectral and tail uncertainties.
+
+\paragraph{Rigid-tower and finite-sum evidence.} With $\epsilon=0.1$ and a minimal massless scalar, the full rigid spin-0 kernel has a winding-one disk near $z/\kappa^2=\val{diskre}+\val{diskim}i$, of radius about $\val{diskrad}$. The proof uses lower and upper continuum eigenvalue enclosures and bounds the complete omitted tower. An auxiliary center is a comparison zero, while the disk encloses the physical zero. The finite-sum census uses the supplied eigenvalues exactly and makes a different statement. At $\epsilon=0.01$ the full-tower winding bound applies only to smaller boxes. Neither the smaller-box winding nor the unresolved fermionic candidates establish a global bilayer classification.
+
+\section{Fluid and metric variations}\label{app:fluid}
+With $ds^2=(1+2\Phi)\dd t^2-a^2(1-2\Psi)\dd\mathbf x^2$, $\theta=\nabla\cdot\mathbf v/a$ and $\vstar=0$, the freely exchanging fluid equations are
+\begin{align}
+ \delta\dot\rho_v&=-\eta\delta\rho_v+\Phi\dot{\bar\rho}_v,\label{eq:pertv}\\
+ \delta\dot\rho_p+3H(1+w_p)\delta\rho_p+b(\theta-3\dot\Psi)
+ &=\eta(\delta\rho_v+\Phi\bar\rho_v),\label{eq:pertp}\\
+ b(\dot\theta+2H\theta)+(w_p\dot{\bar\rho}_p-\dot{\bar\rho}_v)\theta
+ &=(k/a)^2(b\Phi+w_p\delta\rho_p-\delta\rho_v).\label{eq:perte}
+\end{align}
+For zero anisotropic stress the Einstein constraints have $\Phi=\Psi$,
+$(k/a)^2\Psi+3H(\dot\Psi+H\Phi)=-4\pi G\delta\rho_{\rm tot}$ and
+$(k/a)^2(\dot\Psi+H\Phi)=4\pi G\sum b_i\theta_i$. The lapse source, enthalpy derivative and metric terms prevent interpreting the fixed-metric acoustic factor as a complete gravitational dispersion relation. Freezing the transfer rate in the perturbation coefficients suppresses the time dependence that distinguishes locked dust from locked radiation. The symmetric covariant Hessian and its live-$Q$ consequence carry the physical exclusion.
+
+\paragraph{Threshold and branch data.} For Eq.~\eqref{eq:bath}, $Y=x^{n/2}$ obeys
+\begin{equation}\label{eq:threshold}
+ \ddot Y=\frac{nY}{4}\left[(n-4)\rho_{r,i}Y^{-8/n}+
+ (n-3)\rho_{m,i}Y^{-6/n}+nD e^{-\eta t}\right].
+\end{equation}
+For each initial velocity $V$, integrate to the lifetime $t_f(V)$. The least admissible $V$ makes $4V^2/n^2-\rho_{r,i}-\rho_{m,i}-D$ at least $|D|\eta\int_0^{t_f}e^{-\eta t}Y^2\dd t$. Dividing the left side by $\rho_{\rm ref}$ gives the critical fraction. The grid signs use separate outward-rounded inequalities. In the shift-symmetric condensate, $K(\delta\dot\psi-\dot\psi\Phi)$ carries a conserved comoving charge perturbation. The zero-charge preparation gives no excess linear scalar stress. Killing-time alignment instead gives $\delta\rho=-2X_*K\Phi$, which requires outer matching. Thus the static empty-bath Cassini comparison cannot be applied indiscriminately to a rolling scalar background.
+

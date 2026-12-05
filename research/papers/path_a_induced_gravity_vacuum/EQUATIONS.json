@@ -1,0 +1,92 @@
+{
+  "eq:kernels": {
+    "source": "manuscript.tex",
+    "line": 35,
+    "tex": "\\label{eq:kernels}\n K_2=zH_2,\\quad H_2=A/2+zC_{\\rm nl}(-z),\\qquad\n K_{0s}=zH_0,\\quad H_0=-A+6zB_{\\rm nl}(-z)."
+  },
+  "eq:sharp": {
+    "source": "manuscript.tex",
+    "line": 44,
+    "tex": "\\label{eq:sharp}\n K_2/h=-\\tfrac14-2\\sqrt\\pi e^{z/4}z^{-3/2}+\\mathcal R(z)."
+  },
+  "eq:windows": {
+    "source": "manuscript.tex",
+    "line": 55,
+    "tex": "\\label{eq:windows}\n w_c(N_0g_S+g_X)+(w_g-w_c)N_0g_S ."
+  },
+  "eq:spectral": {
+    "source": "manuscript.tex",
+    "line": 75,
+    "tex": "\\label{eq:spectral}\n \\rho_j(s)=\\frac{\\Im H_j(s+i0)}{\\pi s|H_j(s+i0)|^2},\\qquad\n D_j(r)=\\mathcal R_j+\\int_0^\\infty\\rho_j(s)e^{-r\\sqrt{s}}\\dd s ."
+  },
+  "eq:retarded": {
+    "source": "manuscript.tex",
+    "line": 85,
+    "tex": "\\label{eq:retarded}\n G_j(t,k)=-\\mathcal R_j\\frac{\\sin kt}{k}\n -2\\int_k^\\infty\\rho_j(\\omega^2-k^2)\\sin(\\omega t)\\dd\\omega ."
+  },
+  "eq:well": {
+    "source": "manuscript.tex",
+    "line": 97,
+    "tex": "\\label{eq:well}\n K_{\\rm exc}(s)=\\sum_{j=1}^{\\nu} e^{-sb_j}\\operatorname{erf}(j\\kappa\\sqrt{s})\n =\\nu(\\nu+1)\\kappa\\sqrt{s/\\pi}+O(s^{3/2})."
+  },
+  "eq:wellA": {
+    "source": "manuscript.tex",
+    "line": 102,
+    "tex": "\\label{eq:wellA}\n A/h=2(2-\\sqrt2)a_1\\nu(\\nu+1)\\kappa\\Lambda_{\\rm heal}+O(1)."
+  },
+  "eq:vac": {
+    "source": "manuscript.tex",
+    "line": 121,
+    "tex": "\\label{eq:vac}\n \\rho_q=\\epsilon_0+D+\\tfrac12\\xi_q(q_{\\min}^2-q^2),\\qquad\n V=\\rho_q+\\tfrac14\\lambda_4(q^2-q_0^2)^2 ."
+  },
+  "eq:reduced": {
+    "source": "manuscript.tex",
+    "line": 130,
+    "tex": "\\label{eq:reduced}\n P=c_1X+c_2 X^2+q_0 S+S^2/(2\\xi_q)-D,\\qquad \\rho=2XP_X-P ."
+  },
+  "eq:unimod": {
+    "source": "manuscript.tex",
+    "line": 141,
+    "tex": "\\label{eq:unimod}\n G_{\\mu\\nu}+\\Li g_{\\mu\\nu}=-T_{\\mu\\nu}/(2A),\\qquad H^2=\\Li/3+\\rho/(6A)."
+  },
+  "eq:euler": {
+    "source": "manuscript.tex",
+    "line": 156,
+    "tex": "\\label{eq:euler}\n \\mathcal D\\rho_p+b\\nabla_\\mu u^\\mu=-Q,\\qquad\n b a_\\nu=h_\\nu{}^\\mu\\partial_\\mu(P_p-\\rho_v)."
+  },
+  "eq:bath": {
+    "source": "manuscript.tex",
+    "line": 164,
+    "tex": "\\label{eq:bath}\n x^n\\rho_p(t)=f\\rho_{\\rm ref}-|D|\\eta\\int_0^t x(t')^n e^{-\\eta t'}\\dd t'."
+  },
+  "eq:log": {
+    "source": "appendices.tex",
+    "line": 12,
+    "tex": "\\label{eq:log}\n A/h=\\sum_j a_1 c_j d_j\\log d_j,\\qquad\n \\{C,B\\}/h=-\\sum_j c_j\\int_0^1p_{W,R}(v)\\log(d_j-zT)\\dd v ."
+  },
+  "eq:bound": {
+    "source": "appendices.tex",
+    "line": 24,
+    "tex": "\\label{eq:bound}\n |\\mathcal R(z)|\\le 2\\sqrt\\pi e^{x/4}|z|^{-3/2}\\frac{14\\sqrt2}{y-x}\n                  +\\frac{2^{7/4}}{6|z|}."
+  },
+  "eq:pertv": {
+    "source": "appendices.tex",
+    "line": 36,
+    "tex": "\\delta\\dot\\rho_v&=-\\eta\\delta\\rho_v+\\Phi\\dot{\\bar\\rho}_v,\\label{eq:pertv}"
+  },
+  "eq:pertp": {
+    "source": "appendices.tex",
+    "line": 36,
+    "tex": "\\delta\\dot\\rho_p+3H(1+w_p)\\delta\\rho_p+b(\\theta-3\\dot\\Psi)\n &=\\eta(\\delta\\rho_v+\\Phi\\bar\\rho_v),\\label{eq:pertp}"
+  },
+  "eq:perte": {
+    "source": "appendices.tex",
+    "line": 36,
+    "tex": "b(\\dot\\theta+2H\\theta)+(w_p\\dot{\\bar\\rho}_p-\\dot{\\bar\\rho}_v)\\theta\n &=(k/a)^2(b\\Phi+w_p\\delta\\rho_p-\\delta\\rho_v).\\label{eq:perte}"
+  },
+  "eq:threshold": {
+    "source": "appendices.tex",
+    "line": 48,
+    "tex": "\\label{eq:threshold}\n \\ddot Y=\\frac{nY}{4}\\left[(n-4)\\rho_{r,i}Y^{-8/n}+\n (n-3)\\rho_{m,i}Y^{-6/n}+nD e^{-\\eta t}\\right]."
+  }
+}

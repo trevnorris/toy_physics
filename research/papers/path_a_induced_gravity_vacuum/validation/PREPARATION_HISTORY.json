@@ -1,0 +1,2167 @@
+{
+  "scope": "Completed jobs before assembling the immutable scientific payload.",
+  "runs": [
+    {
+      "id": "paper6_path_a_assembly",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-8b088ebc249f",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/assemble.py"
+      ],
+      "started": "2026-12-05T20:13:05.752514+00:00",
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 1.240476646926254,
+        "unit": "s11c-guard-8b088ebc249f",
+        "stderrBytes": 7008,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 1.167640286963433,
+          "childPid": 1179115
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-8b088ebc249f.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:13:05.818755+00:00",
+        "2026-12-05T20:13:06.985920+00:00"
+      ],
+      "peak_bytes": 92684288,
+      "sampled_bytes": 12689408,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "953e0c16e8bec21e2bab1a8d2591485259975cfd59bfab9bd9a7aabfe02acf80",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "e5f9168f31a5350d2ed098a7d869482e8ea0cad4e3684cf804a8d4325de02076",
+        "invocation.json": "1cb006bf05d130a704f61b97e7c404401b328ad5d5e57e9bc6a21eb5097c00fd",
+        "limit-validation.json": "e1f852580211aa626f076fd10eb5d9686dfa337162e78449f99b6c9662fd4ac2",
+        "outcome.json": "fdd4f8e435d97b1c81212e3e4a97385bdfe0ca20460a382383f9379d92b10ebf",
+        "resource-samples.jsonl": "28ed68dece73f640a9663a7ea97e8fccf8ec8acdf2c24871485ee6bf4e01fa33",
+        "stderr": "585c1ee5e106f37794aeeafcff302290c3e88a6f66691f5207d5cdcbcadaa4e2",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_boundary",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-baeda32e9496",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/boundary_controls.py"
+      ],
+      "started": "2026-12-05T20:09:44.727262+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 2.0452406951226294,
+        "unit": "s11c-guard-baeda32e9496",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.9716882891952991,
+          "childPid": 1176320
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-baeda32e9496.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:09:44.798090+00:00",
+        "2026-12-05T20:09:46.769312+00:00"
+      ],
+      "peak_bytes": 200577024,
+      "sampled_bytes": 8908800,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "e6e046233bc2cb08b0efe835c399ab541f5383a23a2f51da1ae0acfabf5e397f",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "43cb16cb0f1164be3e8d24a931e0f61069744f592bb3adba6475408d2c99375d",
+        "invocation.json": "9dc179780d6fd6e48292b5dd23ea4e67c9ba573111b57921b0619fefee39490a",
+        "limit-validation.json": "eb295d5a3d3046021c33ae9640b2f93ff2a97ae2c4a94754881e078299df49d9",
+        "outcome.json": "2d43640b70b9bda076d6df04de59a83b051db7943b12b743cfd91eacceb50a5e",
+        "resource-samples.jsonl": "2be67cb53aece014122a13e6b21f6ca9dde8906ab1921a986ebfd6facc287161",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_certificate",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-ce742ed0170f",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/bounds.py"
+      ],
+      "started": "2026-12-05T20:05:20.108560+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 3.046365100890398,
+        "unit": "s11c-guard-ce742ed0170f",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 2.9709569080732763,
+          "childPid": 1172278
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-ce742ed0170f.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:05:20.180169+00:00",
+        "2026-12-05T20:05:23.150664+00:00"
+      ],
+      "peak_bytes": 185069568,
+      "sampled_bytes": 175632384,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "21a7a54509240c7e4951d14720c69d9208e9b7d462ec0c0d16b2837d126d36bd",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "9b336926f5c28d27914a2c74b2f56d8a2a617a0076e8adaaa5c45c9c256c9a0f",
+        "invocation.json": "25fc8110ae7cd933c36758a872e4f069ce22cc03b6f459b221827d9c52fa97b4",
+        "limit-validation.json": "58a1aaea495d5ab98879699bf79da67fb9057b0a99b38c2170da9f1f51c19fe6",
+        "outcome.json": "d234381e21780fc201c067c4743c25769ae672d22472a9b5d734801df076b6dc",
+        "resource-samples.jsonl": "ac34bfa413cc6e7dd59e53ce3d6a3e255084c2edcc2a75c90c8965312a7af2c0",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_compare",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-996493c9ac4e",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/paired.py",
+        "--saved"
+      ],
+      "started": "2026-12-05T19:52:49.821084+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.789555077906698,
+        "unit": "s11c-guard-996493c9ac4e",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.71824516588822,
+          "childPid": 1162017
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-996493c9ac4e.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T19:52:49.888256+00:00",
+        "2026-12-05T19:52:51.605949+00:00"
+      ],
+      "peak_bytes": 53092352,
+      "sampled_bytes": 8912896,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "06b5e1f15a3f922cfa782431bae2a9f85e92b7f5b9f95e457ea9a65af65c91db",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "81a20d35366c649030834c2e2ac1d9cdfe43cc6eb21a941882fd790a060397a9",
+        "invocation.json": "447a9450abffd193283c8e156a7e4f3f0b55affc292f8180664d5f47972308ae",
+        "limit-validation.json": "4d564cb1f852a22300884c6423a808a4864c6cd4ca437aa71d96a0c861be0b3e",
+        "outcome.json": "43b96786fdcef49a3fba800f47a64768ef93a67a7982e71d37c81500b9216c85",
+        "resource-samples.jsonl": "5edfcace5925e5332ffded3a902b18e5469dd56f486e8fedb22ea656e8135e0c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_config_export",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-dfa821166b02",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/snapshot_baseline.py"
+      ],
+      "started": "2026-12-05T20:07:56.417872+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.6876122481189668,
+        "unit": "s11c-guard-dfa821166b02",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.6180779687128961,
+          "childPid": 1174683
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-dfa821166b02.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:07:56.482860+00:00",
+        "2026-12-05T20:07:57.100408+00:00"
+      ],
+      "peak_bytes": 59715584,
+      "sampled_bytes": 28610560,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "2ee29e4707309331c9533ec0e1745c60c50cc631956a278f4f3926385a1d5c24",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "e856b02cd1c531ba5884555db5b95d515a1374be24ba78e77aeb00e904b53be4",
+        "invocation.json": "589c13be659c3716c9b68d6880d094bb75b23eb3c237ff335903a10e2b272bca",
+        "limit-validation.json": "2390b2d10097e64da80733516ae9d6d075b9e0d00cec91f092662b0cdf01a025",
+        "outcome.json": "41d75ee0745c9b5b99d94dbad3a6a746ffb47d5393ae53642eca9cda9067f8a7",
+        "resource-samples.jsonl": "5a1ba9288f284f2a558b2991d9f7eb054d0476427b7897d46edc64858b834390",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_final_typeset",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-0d53df3931a4",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/typeset.py"
+      ],
+      "started": "2026-12-05T20:04:10.798459+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 8.238005032762885,
+        "unit": "s11c-guard-0d53df3931a4",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 8.168002314399928,
+          "childPid": 1171207
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-0d53df3931a4.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:04:10.865027+00:00",
+        "2026-12-05T20:04:19.032559+00:00"
+      ],
+      "peak_bytes": 80789504,
+      "sampled_bytes": 62644224,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "744905ede092321a55de996f1f07fc742d78740fa8ed50c17d0cdeb6d123d93a",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "c45a2eef9d0679d6cd65ab920b410d28f8e6ff0448941c0c3f96d5f290fdf4db",
+        "invocation.json": "5300a0b147e852af813ec00c359ef5751866db6b27399a79ab421436d32ed437",
+        "limit-validation.json": "be5f2406f965fd986a238b732f7d0a789aab38ba3f552470f705eb622b04a102",
+        "outcome.json": "766d786cfe7c030e730c2b7c2fa9f6213f015c17a0bc273b84fca9d3936b5021",
+        "resource-samples.jsonl": "bc7f0f4ec8fdac9b46ddf92bc8d3f8bf26e533ac8aa8c2331f6c9507d290a59e",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_layout",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-9ec2a9c81ddc",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/typeset.py"
+      ],
+      "started": "2026-12-05T20:01:13.614398+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 8.190366969909519,
+        "unit": "s11c-guard-9ec2a9c81ddc",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 8.119619225151837,
+          "childPid": 1168610
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-9ec2a9c81ddc.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:01:13.682577+00:00",
+        "2026-12-05T20:01:21.801735+00:00"
+      ],
+      "peak_bytes": 80715776,
+      "sampled_bytes": 62271488,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "40f52f2ef1d3b97cd9292badf653125f416139893329e453ae46264aebac9a51",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "d14382259a757e2fdfd510eefa8fdd5a26e1ea81d448e09f3dc2e14c35a0390a",
+        "invocation.json": "bfa0a3095a02bfe3e730a69b19ae096c600b46573aed7a818ab2618f7b6555a3",
+        "limit-validation.json": "b846e7f4dfc4c32aa71a2bd1f9445682540a9ae1e6c680c79841f151e9e2ed2c",
+        "outcome.json": "8255c2ee8c280ac22b48231a89e5027e1de8a031b9dde25a2dc24768f05ec285",
+        "resource-samples.jsonl": "daa051cc57cfb0c4efa4a9ad24bbeb8e791d9e79e9f5b44f531854c039f38496",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_numbers",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-6d92bcbbe5dc",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/prepare_numbers.py"
+      ],
+      "started": "2026-12-05T19:55:18.445820+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.19095647800713778,
+        "unit": "s11c-guard-6d92bcbbe5dc",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.11598446872085333,
+          "childPid": 1164293
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-6d92bcbbe5dc.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T19:55:18.523646+00:00",
+        "2026-12-05T19:55:18.639159+00:00"
+      ],
+      "peak_bytes": 21757952,
+      "sampled_bytes": 8937472,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "679af7cfab05f5071a9f0489623a3ef1d083f2fd80ac6eef1aaef56f366c548c",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "19042d5b98c254462ce5c7849b943da051f706e5f776840723a3f84bc69c309b",
+        "invocation.json": "ef3a6c414407b0d8b3827f2a3857fceeefde528eaad4b85215cd5a6e6e6f80a3",
+        "limit-validation.json": "a2af0b2d40d24f50617f35375fb420b51f4c2f0bdad0ce1b28477307138574f7",
+        "outcome.json": "be45de46b12c05db35bb20eb9a2ae4e2549c997ca24946498cbf6819ee0a46d8",
+        "resource-samples.jsonl": "c50c39bc31972b927c5cad052e2f678bd68be4836f82733f1b95fd8e3a38bb6c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_pack",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-4e900957a7cc",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/assemble.py"
+      ],
+      "started": "2026-12-05T20:13:47.078924+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.8408611118793488,
+        "unit": "s11c-guard-4e900957a7cc",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.7696758382953703,
+          "childPid": 1180043
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-4e900957a7cc.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:13:47.152057+00:00",
+        "2026-12-05T20:13:48.921264+00:00"
+      ],
+      "peak_bytes": 86835200,
+      "sampled_bytes": 14876672,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "f8ef00051d3f1cf80c6bfca2647d6466c4c4d373851b60a2570a9fad248112e3",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "a6d8d4287faa5f62b365e568ddeca22c1371adc94f9ff2879af95e3c50ed45c9",
+        "invocation.json": "0e7e18cd15d947fbab71b0d06f543e85dbdccef7625106e2e50abf665bbad855",
+        "limit-validation.json": "24627b8ebb786c89c8c3445652b4250d199049f97a9655a06f9c8d78bd04df65",
+        "outcome.json": "cfc21d9b82eff86f94d9bc7b8b2804f313f5ad3306e806837da13d637bbad89b",
+        "resource-samples.jsonl": "0135bbfcf40cf7304d780c18eb752d402874195d76b516764f8488e751af8a9c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "5d012c5c768bf6d9985673bec67813ac187c692f701036b189fa66b7264d2939"
+      }
+    },
+    {
+      "id": "paper6_path_a_paired",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-4f391780422c",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/paired.py"
+      ],
+      "started": "2026-12-05T19:51:56.526349+00:00",
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 2.792198001872748,
+        "unit": "s11c-guard-4f391780422c",
+        "stderrBytes": 2029,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 2.719042021781206,
+          "childPid": 1161107
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-4f391780422c.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T19:51:56.594976+00:00",
+        "2026-12-05T19:51:59.313566+00:00"
+      ],
+      "peak_bytes": 179404800,
+      "sampled_bytes": 166834176,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "1ee5aa9190b15618be46acb4a06cd1ed9b1e1408d4fe06efee0f8a1dfeacfd5e",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "f620eaccb7d9538b1ac91eafb6632b271015e431be8ca389652e6befed45e8e7",
+        "invocation.json": "6d0006c8750cefada2b17772aed0adfe8140012137787ef0fa88831bb986ffe5",
+        "limit-validation.json": "ec6fc0f2fe335d4a5305c5408010e1b8c508c62fe0a418e8ac0f916f6a71d54c",
+        "outcome.json": "22ce52a32c7207f77153a31efaf30142f34c962e3c7fec51b2917f1143a70d24",
+        "resource-samples.jsonl": "afd5216cfda8f9a485ddf3bf0f25b9093b0f39c61ce34826c952dcfab0866384",
+        "stderr": "d531780cee75e195000752b68cc9f966a1f4bc326eb1ce21c58229a47fe68d53",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_pointer_export",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-a9915d4f3403",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/snapshot_baseline.py"
+      ],
+      "started": "2026-12-05T20:13:35.002184+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.8452437138184905,
+        "unit": "s11c-guard-a9915d4f3403",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.771541764959693,
+          "childPid": 1179628
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-a9915d4f3403.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:13:35.072748+00:00",
+        "2026-12-05T20:13:35.843814+00:00"
+      ],
+      "peak_bytes": 59674624,
+      "sampled_bytes": 28999680,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "88bbd39629ccb1136fb7576585495acc40a4cf46c2546b5b5e3fa9f4d3427304",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "b1f11fad53da5c517bb4ec21ef66a8b9306c4841894d6d16b4a2f8ff6566c2ed",
+        "invocation.json": "8659dd04e43ede29609666a1f0633f38478fd47db93831ccd381a30b7df269ca",
+        "limit-validation.json": "9b55f04e8a32b1272a448008218feee993b4eafdb935d302a6876069e6990105",
+        "outcome.json": "edcbcdbbe2fca86768a5054f0e171ec8e6c19979e89ac0bd07513e505fca2fcb",
+        "resource-samples.jsonl": "34e01dc22492fe322f3da93480af9d225077c438f72043cf361cfc2021c42037",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_release_assembly",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-d84c2c1e7022",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/assemble.py"
+      ],
+      "started": "2026-12-05T20:15:41.874372+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.9922910467721522,
+        "unit": "s11c-guard-d84c2c1e7022",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.9193016872741282,
+          "childPid": 1181386
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-d84c2c1e7022.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:15:41.945871+00:00",
+        "2026-12-05T20:15:43.864676+00:00"
+      ],
+      "peak_bytes": 87076864,
+      "sampled_bytes": 18001920,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "6f2879cf00b6f11821789ab6410278392e719eb41df8877573adf5a393aa1c0c",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "045289a53da9ca27bd6227151e9040cf31d2857e6065165b288b8731711301d5",
+        "invocation.json": "f40fd6567b023d3477fc50878f47a734f8aa404f4009a691dbb9c42b13660cc5",
+        "limit-validation.json": "3d5b391a5496e2de578e5337eee181be49335e0909c85f73dc6206848d309089",
+        "outcome.json": "137eb9f5c69dca379c08b4586ade21a38d746b7b7f9a2eb8dcabf142e2275be5",
+        "resource-samples.jsonl": "5da9a8790ee174a3a4e29de8f46fa0dcb7b9d80014f4a327d75917ecb1cbf503",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "5d012c5c768bf6d9985673bec67813ac187c692f701036b189fa66b7264d2939"
+      }
+    },
+    {
+      "id": "paper6_path_a_snapshot",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-a7d9a09601f9",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/snapshot_baseline.py"
+      ],
+      "started": "2026-12-05T19:49:48.304402+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.5883693327195942,
+        "unit": "s11c-guard-a7d9a09601f9",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.5169893470592797,
+          "childPid": 1159124
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-a7d9a09601f9.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T19:49:48.372514+00:00",
+        "2026-12-05T19:49:48.888997+00:00"
+      ],
+      "peak_bytes": 59781120,
+      "sampled_bytes": 27860992,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "31ec24c55dd96443435201674a005bb7f126305fce6b18700d00ee25a6508cd7",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "4f494ff83da58eb6c0c4db11765cd1c95a5765afae18886c7caf11fa247c847e",
+        "invocation.json": "37940d4ede576a3950acc79b3f4a00543ffbcbf6d03ee3ee61058d665371490d",
+        "limit-validation.json": "625d51d53ec1eba805a90f7555657ebf4655cd0c6911ec9f5d5d52977b346d2d",
+        "outcome.json": "cf450cce8e7184b18c3f857152a991e06899dd94cad083c7f1998937ba8be73b",
+        "resource-samples.jsonl": "24a1138a56235fc27272503073e25393ae27d31470093f0092f90b1211188ac2",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_sources",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-44f560e953d5",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/snapshot_baseline.py"
+      ],
+      "started": "2026-12-05T19:54:05.673636+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.6354484558105469,
+        "unit": "s11c-guard-44f560e953d5",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.5668968260288239,
+          "childPid": 1163111
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-44f560e953d5.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T19:54:05.741212+00:00",
+        "2026-12-05T19:54:06.307609+00:00"
+      ],
+      "peak_bytes": 59768832,
+      "sampled_bytes": 28684288,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "a9a8408ed07d154f3423613181a362295d9a33513c56e2d4b8d7bd3f7a7c3565",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "c5346f34ea28cc9f6b98536ede4f16d066d629d7dc2ff64b683bceaf31231d7c",
+        "invocation.json": "9d5eed32dbbbf5c86dc561de0e59530c5d2b57b37f21eeb199c9c16cae4fe739",
+        "limit-validation.json": "9403a452d446c7a2fc2a1d71f59b80e500984ce784ff94094343a5e626fc227b",
+        "outcome.json": "a94ffdaa489bb3680962997c197c0509a5cc9381a9fc89312acb7635b0369f29",
+        "resource-samples.jsonl": "d9c9e90e626816fd403626866bb1ada1c84c7797e44e59fa3ba5f71aa157a0d7",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_path_a_standalone",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-38dc0e5a0d16",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/standalone_check.py"
+      ],
+      "started": "2026-12-05T20:15:50.488475+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 22.052459777798504,
+        "unit": "s11c-guard-38dc0e5a0d16",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 21.973685242701322,
+          "childPid": 1181543
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-38dc0e5a0d16.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:15:50.562023+00:00",
+        "2026-12-05T20:16:12.535246+00:00"
+      ],
+      "peak_bytes": 334049280,
+      "sampled_bytes": 334049280,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "97daf49386e57be53e5cf09bb9c469e72c974dfcef00be7c8ac7fed0bbaf868a",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "cbb40c98f75e2ca4586f08ddb93575764ae69ef964a22508842ccc43b39ab370",
+        "invocation.json": "2d6ff9dbba3a7049d88a6d02db76c2a8867fbf57b4e120285ece1ccb8c4efda6",
+        "limit-validation.json": "fb87587189ca71db9dc2e14f5aba5e52f065ea4f50dcf79a560d84c2f7b26060",
+        "outcome.json": "2ab8f84d86bdc43f4231c0b7e09b62d308fa864d47b6d9d0cbb393e7758cd0b8",
+        "resource-samples.jsonl": "431fb69c97724be9180ef8cca33915d94402c5bc6d3a7188ef6cf2d6c024311d",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "7f60efe39ced27031789c90a238c0b8b50cb51a7ea712c8425a2943004166f56"
+      }
+    },
+    {
+      "id": "paper6_path_a_typeset",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-7098a79fa587",
+      "command": [
+        "python3",
+        "-B",
+        "research/papers/path_a_induced_gravity_vacuum/typeset.py"
+      ],
+      "started": "2026-12-05T20:00:39.616851+00:00",
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 5.240862058941275,
+        "unit": "s11c-guard-7098a79fa587",
+        "stderrBytes": 1182,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 5.1713466052897274,
+          "childPid": 1167930
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-7098a79fa587.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:00:39.684826+00:00",
+        "2026-12-05T20:00:44.855703+00:00"
+      ],
+      "peak_bytes": 81117184,
+      "sampled_bytes": 63094784,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "8f9c73b6e507e5c1910e933f2a0c502ba59070545f637fced37d884bbbcaae81",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "d651c83b01b3cfb860c17f9293ef37332fe5891aec46ab7abf4c94992406fac2",
+        "invocation.json": "a1f8e7ae1bcb24829e7523688c4229360b03e552a7253d0a32364408744b07d7",
+        "limit-validation.json": "15e21898452cc3f7fa6f27b03cab15ef50e3fc69c83cce6a470f1b93f553ed6b",
+        "outcome.json": "0d193e1aa396a9a85322b358c4f7252dd525bbd24163dbe57392cd398ac10fc7",
+        "resource-samples.jsonl": "7ea65810389dcb2ab8440f03822575d4216c37914a80dc2dd82e4d51f4be8e13",
+        "stderr": "aa1028ff2e49bd02ad3b59ab614dcd6adbabaea71790af421d892683be73272e",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_r1_assembly",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-2b73c7eb3566",
+      "command": [
+        "python3",
+        "-B",
+        "assemble.py"
+      ],
+      "started": "2026-12-05T20:51:06.594141+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 2.0703401677310467,
+        "unit": "s11c-guard-2b73c7eb3566",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 2.002605671994388,
+          "childPid": 1210285
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-2b73c7eb3566.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:51:06.660579+00:00",
+        "2026-12-05T20:51:08.662710+00:00"
+      ],
+      "peak_bytes": 86986752,
+      "sampled_bytes": 17969152,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "5da2fa5144075a20da457a765ee297af3a11903939c01a88e43f618e55fb7a87",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "cf29cb234dda37e4976476a547e562add3833d9c9ea038e4b5b1cf30d0ca852c",
+        "invocation.json": "744977584d4e3f68950afe8cff2458e2ac745d6be780aeadf5c2e5e2c23c46e5",
+        "limit-validation.json": "3f1cdd4b36a9a879df64d8562f587221e56f0a40cb5953d176ba24dcfcc2434a",
+        "outcome.json": "f823961eb75af5f4a6b85b546b4e7e03649219e8a391fb2179601aa694685fa2",
+        "resource-samples.jsonl": "de2323136e9861f10ac70dd095713c7a689ead1c3f153f7ff58247ddb7953b1a",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "42d0cd1e2822543d3c688d2b06d5643d66640b9721bfac62eb322c97290f60c1"
+      }
+    },
+    {
+      "id": "paper6_r1_attest",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-5d9fab8bb13e",
+      "command": [
+        "python3",
+        "-B",
+        "certify_release.py"
+      ],
+      "started": "2026-12-05T20:52:31.002455+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.6872179014608264,
+        "unit": "s11c-guard-5d9fab8bb13e",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.6182784289121628,
+          "childPid": 1211736
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-5d9fab8bb13e.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:52:31.068723+00:00",
+        "2026-12-05T20:52:32.686545+00:00"
+      ],
+      "peak_bytes": 147947520,
+      "sampled_bytes": 27590656,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "81042ed2fe77e2de9019b6895c23536f4bff97d581cab90f451adae113be1f96",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "b7f60f1013d9dc283269a46b78c490f6b1f72b379120f1f9940986cbd380e680",
+        "invocation.json": "12e809d4f0fefc46d009a3d42e36858a1cc5febdcc6592ff1fcfb13f7f098d38",
+        "limit-validation.json": "c1c6c2ac877047b5b70892bac3d15a94d2210b3eff182c1e4e84975795c99c40",
+        "outcome.json": "933497647bcd74668e0090462706beb6a5d4d925fe1ea2e9aabd78b307b37748",
+        "resource-samples.jsonl": "042ab0dd4289e504cfce94a4a89d64e920458915f262481488b8e6bb9882368c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "75665971a2267f96f519cf384eae22ed4dc688d103ee3efd6b010e17bb792775"
+      }
+    },
+    {
+      "id": "paper6_r1_boundaries",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-e3b5e6127b2f",
+      "command": [
+        "python3",
+        "-B",
+        "boundary_controls.py"
+      ],
+      "started": "2026-12-05T20:46:25.681882+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 2.3387509086169302,
+        "unit": "s11c-guard-e3b5e6127b2f",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 2.266863130964339,
+          "childPid": 1206629
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-e3b5e6127b2f.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:46:25.749752+00:00",
+        "2026-12-05T20:46:28.016150+00:00"
+      ],
+      "peak_bytes": 204386304,
+      "sampled_bytes": 175960064,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "0d860863935b0ef9f588cd65f2e44dd224580eae8d6b625fab4c5a80ca40f190",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "23213dd1f020f14a9adc6d42b57d04f5542128500531320cdc3d2846ce0cfc3b",
+        "invocation.json": "07757717a04cbbaf8bc12001de406dcb38f3c6c2837341b27da041fd617dc2e9",
+        "limit-validation.json": "ab3f707b078e38b40365e94e1ba87bf0928341fd73592f89683a361d1cb5f7b7",
+        "outcome.json": "a879ebebdb86d9028ff76b2c28a673161328955e1e619dd553191b47016d7614",
+        "resource-samples.jsonl": "26514dafa76f48827b05d3a02e11086c330f126ac8f69ef473116d60d24bb0b5",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_r1_bounds",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-a93127f3c9e1",
+      "command": [
+        "python3",
+        "-B",
+        "bounds.py"
+      ],
+      "started": "2026-12-05T20:49:43.812167+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 2.9894917979836464,
+        "unit": "s11c-guard-a93127f3c9e1",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 2.9213911527767777,
+          "childPid": 1209156
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-a93127f3c9e1.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:49:43.877395+00:00",
+        "2026-12-05T20:49:46.798322+00:00"
+      ],
+      "peak_bytes": 185020416,
+      "sampled_bytes": 175845376,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "7952505b88615ba7a9baa3525c656a0d848050833268c4b74a9fef8fa371619b",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "17726be145fb18a5c679c4ad0273cb4a2a94cc66bf7070c214ffe514ba40e595",
+        "invocation.json": "b6cf6e754c02ea7b7d8019a0327f56cdfb3475d68a8a735477fc850ef449c659",
+        "limit-validation.json": "a6e4914dcf7d369f7007770b48cd2572f6caac53164939ef1fac92930c011e58",
+        "outcome.json": "ceff03838812a139ca52370864e5ee5c8a0378add9faf90efa520a057ae2e57e",
+        "resource-samples.jsonl": "1c9e61cd6c6f3dae375ac9b4176b42ecee6baacbe1858cb1c2c0f18177654b3c",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_r1_clean_rebuild",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-ccf6cbe84a44",
+      "command": [
+        "python3",
+        "-B",
+        "standalone_check.py"
+      ],
+      "started": "2026-12-05T20:52:05.317367+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 18.88651479780674,
+        "unit": "s11c-guard-ccf6cbe84a44",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 18.822505785152316,
+          "childPid": 1211194
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-ccf6cbe84a44.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:52:05.379014+00:00",
+        "2026-12-05T20:52:24.201053+00:00"
+      ],
+      "peak_bytes": 254828544,
+      "sampled_bytes": 227446784,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "6331dd154bd799a156279fa6b9f6cd00d8648892364ae0d4a0a48e173b2bd0aa",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "0c6a4575d46fdc873bb6fc19a5283d283caeed302bbf438acc3939279f7281ff",
+        "invocation.json": "adbe830d8111dd09c50045ce8169322feb167039cefdd2060b7f85aa301da29a",
+        "limit-validation.json": "3ec93759b163f47c8ac17817faad437f1b250799f540c044535fdfd735845565",
+        "outcome.json": "d75ea7cfd6eac44e1b409f47d9176c36f8a8c340cdd5d34f4c589cbe147baecd",
+        "rebuild-result.json": "ddcac4710eaaee2094736767278dee377daf6950a8987d2c91fc6e474fd5eed2",
+        "resource-samples.jsonl": "1498dfdc9a18e563f88dcd7e8976d9305ca7466253c0e0a4894f9503349bd904",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e5809ea1df5df2cfd405d3f8c41667b598c0a5dd30895b715d6b372438a4b947"
+      }
+    },
+    {
+      "id": "paper6_r1_derivations",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-ccfe74f406bd",
+      "command": [
+        "python3",
+        "-B",
+        "paired.py"
+      ],
+      "started": "2026-12-05T20:46:10.234537+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 4.54526985110715,
+        "unit": "s11c-guard-ccfe74f406bd",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 4.467439244966954,
+          "childPid": 1206260
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-ccfe74f406bd.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:46:10.309318+00:00",
+        "2026-12-05T20:46:14.776294+00:00"
+      ],
+      "peak_bytes": 201494528,
+      "sampled_bytes": 153075712,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "0610ad33e1e702b57959e8ce0b4b917903596b36d11a74ac9467ed5839361d9c",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "78f17084905a4999684fa9b2d7857e56a991ea5a0cd1b5bee860a50326f514d2",
+        "invocation.json": "88bf51f2cb8077fb230e4806420f185beef91bd0100f75e683bbc843bdc4b416",
+        "limit-validation.json": "48286634fd5202e84499c8526f7a508c58d950586267e4d15595373de879e67d",
+        "outcome.json": "4e502f769af71b1864e8ce292d6f5a69eedfcbede9dc71d47633276a2962ec91",
+        "resource-samples.jsonl": "e939e6fb4e69ed000ff138a58b8e117f1fc8c99604a14e0fb7cbce0ba9cdaf49",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_r1_paired",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-61afbf100481",
+      "command": [
+        "python3",
+        "-B",
+        "paired.py"
+      ],
+      "started": "2026-12-05T20:44:32.423670+00:00",
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 3.087794307153672,
+        "unit": "s11c-guard-61afbf100481",
+        "stderrBytes": 505,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 3.0196481770835817,
+          "childPid": 1204822
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-61afbf100481.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:44:32.489983+00:00",
+        "2026-12-05T20:44:35.509168+00:00"
+      ],
+      "peak_bytes": 201433088,
+      "sampled_bytes": 145145856,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "faff50e39b19301de20ac16aa899a0a0cc08da9bf02cfc5502b5df0efe7d7f6e",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "512ce49ee4942bdabe1e94e45e5cf21b4d3bbaccb2a2f9e41083553e5350ef6b",
+        "invocation.json": "f07463b40326fc686ef9caa168cfa50d94eacacc3c69a440ba3d3d04107d1055",
+        "limit-validation.json": "00e34e23b3eafa0cefba93a44921630994e88521fbe88a5fe538563ffcf465b1",
+        "outcome.json": "ba2a1620cfb503b0b3feae4f529262aa367e25d8fcf5084060095708a2e7b5c2",
+        "resource-samples.jsonl": "6d8aa31347f07b83bfd8a9b5ce89c70874ad690efb4a3a66cbaed36b31fc0b0e",
+        "stderr": "093d9d3d792e3caf8c9169529078ce44b5608c04b8007d9cfd45677d36b73dc3",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_r1_publication_assembly",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-88ae981d27d7",
+      "command": [
+        "python3",
+        "-B",
+        "assemble.py"
+      ],
+      "started": "2026-12-05T20:51:55.311940+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 2.0394290322437882,
+        "unit": "s11c-guard-88ae981d27d7",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.9689898542128503,
+          "childPid": 1211029
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-88ae981d27d7.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:51:55.381629+00:00",
+        "2026-12-05T20:51:57.350165+00:00"
+      ],
+      "peak_bytes": 86962176,
+      "sampled_bytes": 17969152,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "155648126edd45dd8bccf28dc7300cc9eed623d08baa6ef22481282ff03c57fb",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "41d2b03e3ec33039bdc0273c91c806b558fb7293798eb4387c7a8160c721a1f3",
+        "invocation.json": "e4f7d84e4557007c226cd056e0683dfb1f31052a8394bfb8d705d4f9f5cd9f9e",
+        "limit-validation.json": "f96cbbc05baf1dc2695153403cd65074f7d6aae9ed38aacb52a143df041211b0",
+        "outcome.json": "8eb5fef5b420175901796b587ab3008a4cb3d41304025c5d56695f36709c7248",
+        "resource-samples.jsonl": "3f1373600f1b2e4638ff7b873995c8564f304f875c4abbb3cc6cd3cea2460722",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "42d0cd1e2822543d3c688d2b06d5643d66640b9721bfac62eb322c97290f60c1"
+      }
+    },
+    {
+      "id": "paper6_r1_standalone",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-0195905236d8",
+      "command": [
+        "python3",
+        "-B",
+        "standalone_check.py"
+      ],
+      "started": "2026-12-05T20:51:15.020093+00:00",
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 0.2859420431777835,
+        "unit": "s11c-guard-0195905236d8",
+        "stderrBytes": 678,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 0.21693419106304646,
+          "childPid": 1210516
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-0195905236d8.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:51:15.086274+00:00",
+        "2026-12-05T20:51:15.302739+00:00"
+      ],
+      "peak_bytes": 35422208,
+      "sampled_bytes": 8912896,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "5713f14ab2eca3eee2c77afea9a3612f3ac25b8f6ac04ae64afde19cf0a3d1a1",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "28a8b58aa8dc09ff774d61af09ffc91a33f8c7543369ad48f1227fecbbd6beb1",
+        "invocation.json": "f76a77eb339946b122c61561e4f150fe6912a7f92c3a9a84154c3bcfa163fac6",
+        "limit-validation.json": "b524cf12f2e1f547a8215fa23ddb1fcdab59016e973ed990fbb8914fbd875b0d",
+        "outcome.json": "7d2070754c8f868c84790bb70dbb99fdc810303f1aaa34ffa26b715858b51412",
+        "resource-samples.jsonl": "96f5652ff0dbdfc1a30009d7d3baf2fffcc7e7e5cc8567a4ecaa5472baa50317",
+        "stderr": "b5736081d039fb9e58785ba9c3be8ce580d63d0a99c046851d73732fbe059b81",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_r1_typeset",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-c8b65dd01947",
+      "command": [
+        "python3",
+        "-B",
+        "typeset.py"
+      ],
+      "started": "2026-12-05T20:42:24.338519+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 8.083976708818227,
+        "unit": "s11c-guard-c8b65dd01947",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 8.012304364237934,
+          "childPid": 1202737
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c8b65dd01947.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T20:42:24.407887+00:00",
+        "2026-12-05T20:42:32.419734+00:00"
+      ],
+      "peak_bytes": 80470016,
+      "sampled_bytes": 62382080,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "c2f9974680218ce1e1f04e8a73883f7d51da46c20bf56105fc96ce60ea83c8cb",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "2bd7717cacc47c8eac90bf5c2a916b132d24416222eb61fd498ab76cbab3bee7",
+        "invocation.json": "3429ed824d8dfcfb8265e199c0cf7ef014367bc8118422112286f23067521154",
+        "limit-validation.json": "ba04b66aefd108f4e018dca80b43546eec7746636943636854482d35fa7f841b",
+        "outcome.json": "2a1f7d9a5d985321d5fd894c7c69f4f8eecc603355f254edc1578a0f7eeeaa72",
+        "resource-samples.jsonl": "f0b8fdc25806dad1fa61c8120c512a42f4edb6481d83e3753e04da2c3bbaf19f",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "id": "paper6_r2_typeset",
+      "pool": "paper6-path-a",
+      "unit": "s11c-guard-f80cbb19d5c3",
+      "command": [
+        "python3",
+        "-B",
+        "typeset.py"
+      ],
+      "started": "2026-12-05T21:40:22.962455+00:00",
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 8.13622490502894,
+        "unit": "s11c-guard-f80cbb19d5c3",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 8.068338656798005,
+          "childPid": 1250205
+        }
+      },
+      "limits": {
+        "memory.max": "3221225472",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-f80cbb19d5c3.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          3221225472,
+          3221225472
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "limitsVerified": true,
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "RuntimeMaxUSec": "infinity",
+      "wallDeadlineSeconds": null,
+      "inactivityDeadlineSeconds": null,
+      "cpuDeadlineSeconds": null,
+      "resource_window": [
+        "2026-12-05T21:40:23.026854+00:00",
+        "2026-12-05T21:40:31.094731+00:00"
+      ],
+      "peak_bytes": 80330752,
+      "sampled_bytes": 62050304,
+      "swap_bytes": 0,
+      "receipt_sha256": {
+        "child-outcome.json": "6e2287c11a502e8a20cb2c4f44f958388f49e3fae72b2d8bfe6f367339ad2226",
+        "duration-validation.json": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244",
+        "effective-limits.json": "66b1a0f0fca1a40696f6f210f684029854e069da0fd84b26a4b159cc51f633d1",
+        "invocation.json": "64c1af79baef9524b22b835c28cca25cff20143ded3adffd528267b3c82705b0",
+        "limit-validation.json": "e0a6ef6e0b5730268890c82ae65f19a27b78bd79c53a382bd5a9b05439614de7",
+        "outcome.json": "0e44e2de9fc45c13e7a68f4f3848e9b27d06063b1d474464c1faa020a0e2ddca",
+        "resource-samples.jsonl": "e2d5c959ca6b57e45dffcfd2a371b0217d139559470d9f49106f674e7090e9b2",
+        "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}

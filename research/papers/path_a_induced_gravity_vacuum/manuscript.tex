@@ -1,0 +1,199 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,left=.93in,right=.93in,top=.83in,bottom=.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,graphicx,microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\val}[1]{\csname pval#1\endcsname}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\rc}{r_{\rm comp}}
+\newcommand{\Lg}{\Lambda_{\rm grav}}
+\newcommand{\Li}{\Lambda_{\rm int}}
+\newcommand{\vstar}{\rho_{v0}}
+\input{numbers.tex}
+\title{Nonlocal induced gravity and dynamical vacuum exchange\\[3pt]
+\large Stability and conservation in a brane--bulk substrate}
+\author{}\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We ask which matter spectra can induce a stable linear metric response and which local exchange laws can relax an additive vacuum energy. Abrupt proper-time cutoffs generate infinitely many growing modes. For three mixtures and two smooth regulators we certify a pole-free physical sheet at the composite-to-gravitational cutoff ratio $\rc=0.05$, below the measured onset brackets for complex spin-2 poles. Each mixture gives the Einstein long-distance force. A finite-depth transverse well softens the ultraviolet curvature coefficients while retaining a linearly divergent Einstein term. At fixed flux, closed local stationary branches retain unit vacuum sensitivity. An open fluid can remove the shift from the asymptotic Hubble rate, at the cost of a reservoir calibration. The direction of momentum transfer then decides whether radiation can propagate sound. We give the boundary for positive fluid density and identify precisely which variables obstruct a local variational realization.
+\end{abstract}
+
+\section{Conventions and questions}
+Can the induced metric propagate stably beyond the derivative expansion? Can a fixed material preparation reduce the gravitational effect of an added constant while retaining local gravity? We stipulate the matter content, its coupling to the metric and each regulator or exchange law. A pole count is a deduction for that preparation. A growing mode excludes it as a persistent linear vacuum under ordinary retarded evolution.
+
+We use substrate time $t$, $x^0=ct$, signature $(+,-,-,-)$ and the Lorentzian curvature convention denoted E2 here, with Riemann tensor opposite in sign to the standard Einstein--Hilbert convention. With $A=c^4/(16\pi G_{\rm ind})$, the field equation is $A G_{\mu\nu}=-T_{\mu\nu}/2$. Write $H_L=a'/a$, with prime denoting $\partial_{x^0}$, and $H=cH_L$. The flat cosmological benchmark has $c=6A=1$. The proper-time variable has units of length squared. A draining mouth is a localized opening through which substrate flows. Here its metric coupling is supplied as an effective input. No test below supplies the Newtonian acceleration of two draining mouths from their microscopic dynamics.
+
+\section{Induced kernels and the sharp-cutoff obstruction}
+Define $z=(\omega/c)^2-k^2=-Q^2$ and $h=\hbar c/(32\pi^2)$. The propagating metric channels factor as
+\begin{equation}\label{eq:kernels}
+ K_2=zH_2,\quad H_2=A/2+zC_{\rm nl}(-z),\qquad
+ K_{0s}=zH_0,\quad H_0=-A+6zB_{\rm nl}(-z).
+\end{equation}
+The Euclidean kernels are $-K_2(-Q^2)$ and $K_{0s}(-Q^2)$. Factor out the Einstein origin before counting zeros. A nonreal zero on the upper physical sheet produces a growing frequency at fixed real $k$.
+
+\paragraph{Two constructions.} In the covariant expansion through second order in curvature \cite{BV}, the scalar master is $f(u)=\int_0^1e^{-u\alpha(1-\alpha)}\dd\alpha$. In the flat calculation densitize the kinetic operator, vary it twice with respect to the ten symmetric metric components, and combine two linear vertices with the quadratic contact and volume terms. Longitudinal contractions implement the Ward identities before projection onto the transverse tensor and scalar. Across the real scalar, Dirac field and Maxwell field with ghosts, all $\val{tensor}$ entries of the three difference matrices vanish exactly. All \val{dimension} dimensional residuals vanish in the mass, length, time and electric-charge basis. In the angular average over $v=|1-2\alpha|$, the Weyl and scalar-curvature weights $p_W(v)$ and $p_R(v)$ multiply $e^{-u(1-v^2)/4}$. Appendix~\ref{app:bv} gives their coefficients for each field.
+
+\paragraph{A sharp lower limit changes the analytic class.} R1 denotes a step function in proper time for a four-dimensional field. R3 denotes the transverse bilayer spectrum; its sharp variant applies the same step to each mode. For the massless minimal scalar with sharp window and $\Lambda=1$, deformation of the proper-time contour through $s=1+e^{i\pi/4}t$ gives
+\begin{equation}\label{eq:sharp}
+ K_2/h=-\tfrac14-2\sqrt\pi e^{z/4}z^{-3/2}+\mathcal R(z).
+\end{equation}
+The endpoint exponential balances the algebraic term near $z_n=8\pi i n+O(\log n)$. For each preparation the leading balance has a simple zero. The uniform remainder on a circle of radius proportional to $1/\Im z_n$ is smaller than the leading function there (Appendix~\ref{app:contour}). Rouch\'e's theorem thus gives one physical zero per circle for all sufficiently large $n$, in all $\val{sharp}$ sharp R1 and bilayer families. Restoring units gives $\Im\omega\sim c\Lambda\sqrt{4\pi n}$. No right Laplace half-plane is free of poles. A finite sum of damped or growing residues cannot define an ordinary retarded inverse of finite exponential order.
+
+\paragraph{Smooth survivors and failures.} R2b2 and R2b3 denote $w_n(x)=(1-e^{-x})^n$ with $n=2,3$, respectively. A single massless minimal scalar (population S0) survives the physical-sheet tests. The massless three-subtraction Pauli--Villars (PV) window R2a equals R2b3 after $\Lambda^2\mapsto2\Lambda^2$. For a massive minimal scalar, positive Taylor moments make $H_0$ strictly increasing below $4m^2$. A positive-residue scalaron first enters that gap at $m/\kappa\simeq\val{scalaron2}$ and $\val{scalaron3}$, respectively. Elementary photons or fermions carried to the gravitational cutoff spoil the tested mixed spectra through Euclidean tachyons or growing complex spin-2 poles. This outcome depends on species, multiplicity and cutoff.
+
+\section{Composite dissolution and the global physical sheet}
+Let fundamental minimal scalars persist to $\Lg$, but cut off the photon and Dirac loops at $\Lambda_{\rm comp}=\rc\Lg$. The three massless mixtures (scalar, Dirac, Maxwell) are PathB $(5,0,1)$, Mix1 $(4,1,1)$ and Mix2 $(10,1,1)$. This is a hypothesis about ultraviolet matter content. Binding dynamics would have to supply $\rc$ independently. The same ratio enters both metric channels.
+
+\paragraph{Real and complex axes.} If $g_S$ denotes the scalar integrand and $g_X$ the signed composite contribution, the Euclidean combination is exactly
+\begin{equation}\label{eq:windows}
+ w_c(N_0g_S+g_X)+(w_g-w_c)N_0g_S .
+\end{equation}
+Both weights are nonnegative for $0<\rc\le1$. The equal-window sign identities exclude nonzero Euclidean spin-0 poles for all three populations and Euclidean spin-2 poles for Mix2. For the other two populations the spin-2 numerator can change sign.
+
+On the stipulated ratio grid and bisection, the first upper-sheet spin-2 births are bracketed below. The entries are exact terminating decimals of rational endpoints. A finite bracket records the change between adjacent preparations; it does not certify monotonicity on an unsampled parameter continuum.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}\toprule
+Mixture & R2b2 & R2b3\\\midrule
+PathB & $\val{PathB2upperlower}$--$\val{PathB2upperupper}$ & $\val{PathB3upperlower}$--$\val{PathB3upperupper}$\\
+Mix1  & $\val{Mix12upperlower}$--$\val{Mix12upperupper}$ & $\val{Mix13upperlower}$--$\val{Mix13upperupper}$\\
+Mix2  & $\val{Mix22upperlower}$--$\val{Mix22upperupper}$ & $\val{Mix23upperlower}$--$\val{Mix23upperupper}$\\\bottomrule
+\end{tabular}
+\end{center}
+The first Euclidean brackets are $\val{PathB2euclideanlower}$--$\val{PathB2euclideanupper}$ and $\val{PathB3euclideanlower}$--$\val{PathB3euclideanupper}$ for PathB, and $\val{Mix12euclideanlower}$--$\val{Mix12euclideanupper}$ and $\val{Mix13euclideanlower}$--$\val{Mix13euclideanupper}$ for Mix1.
+
+\paragraph{Whole-sheet argument at $\rc=0.05$.} Continue the physical logarithms from $Q^2>0$. Integrate the phase on the upper cut bank, enclosing each segment image in a half-plane excluding zero. Cover the origin by its nonzero $H_j(0)$ and control every active threshold on the bank. Close on an upper semicircle and expand in $t_z=-1/z$. The leading $t_z^p(a+b\log(-z))$ dominates the bounded remainder uniformly outside the circle. The argument principle counts zero upper zeros in both channels of each mixture. The enclosing radii in units of $\Lg^2$ are $\val{radius2}$ and $\val{radius3}$ for R2b2 and R2b3. Rouch\'e's exterior bound carries zero winding through $|z|/\Lg^2=10^6$ and beyond. Schwarz reflection closes the lower half. The real axis has only the Einstein origin as a propagator pole. Strict bounds persist in a neighborhood of the representative. The small dissolution-scale contours also resolve the moving thresholds near $|z|/\Lg^2\sim\rc^2$.
+
+\subsection*{The spatial force and the retarded inverse}
+The massless pole residues are $\mathcal R_2=2/A$ for spin two and $\mathcal R_0=-1/A$ for spin zero. The upright label R2 denotes a regulator family. In addition to $\mathcal R_j\delta(s)$, the upper bank gives the exact continuous spectral weight
+\begin{equation}\label{eq:spectral}
+ \rho_j(s)=\frac{\Im H_j(s+i0)}{\pi s|H_j(s+i0)|^2},\qquad
+ D_j(r)=\mathcal R_j+\int_0^\infty\rho_j(s)e^{-r\sqrt{s}}\dd s .
+\end{equation}
+For $\Phi=-(GM/r)P$ and $\Psi=-(GM/r)S$, tensor projection gives $P=A(2D_2+D_0)/3$, $S=A(D_2-D_0)/3$. Hence $G_{\rm eff}/G=P-rP'$ and $\gamma=S/P$. The delta functions give the exact GR $1/r$ terms. Continuum integrals correct both potentials at finite radius. In particular, at $r\Lg=1000$ the largest measured $|\gamma-1|$ is approximately $\val{slip}$ (Mix1, R2b3). Both $\gamma$ and the force ratio approach one.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/dissolution.pdf}
+\caption{Left, bracket midpoints for the first complex pole. Filled circles denote R2b2 and open squares R2b3. Right, the same populations at fixed $\rc=0.05$, with solid and dashed lines for the two windows. Lines join saved radii. Slip measures a ratio of potentials and differs from the radial force correction.}\end{figure}
+
+For $t>0$, in $c=\Lg=1$ units, inversion gives
+\begin{equation}\label{eq:retarded}
+ G_j(t,k)=-\mathcal R_j\frac{\sin kt}{k}
+ -2\int_k^\infty\rho_j(\omega^2-k^2)\sin(\omega t)\dd\omega .
+\end{equation}
+Polynomial contact terms have support at $t=0$. For $t<0$ the inverse contour closes in the regular right Laplace half-plane. Polynomial bounds, with the contact part removed in the distributional sense, give zero analytically. The numerical comparison samples positive times only. Across $k/\Lg=0.01,0.1,0.5,1,2,5$ and $tc\Lg=1,3$, the maximum absolute difference between upper-bank quadrature and Bromwich inversion is $\val{cut}$ in units of $c/(h\Lg^3)$. This agreement tests the cut normalization and reconstruction independently of the winding test.
+
+\section{Rigid and finite-depth transverse spectra}
+The rigid bilayer occupies $|w|<w_c$. Its dimensionless shape parameter $\epsilon$ fixes the width through $\sinh^2(\kappa w_c)=(1+\epsilon)/\epsilon$. With $x=\sinh^2(\kappa w)/\sinh^2(\kappa w_c)$, the transverse weight is $W(w)=[(1-x)/(1+x)]^2$ inside the layer and zero outside. The weighted operator $-(Wf')'=\lambda Wf$ has a constant zero mode under the Friedrichs finite-energy boundary condition. The full-tower scalar spin-2 Stieltjes construction excludes nonreal poles across $\val{bilayers}$ preparations; $\val{euclid}$ of them have Euclidean poles at $\xi=1/12$. The conformal origin is degenerate. For the minimal-scalar spin-2 time response, the maximum extrapolated cut--Bromwich difference is $\val{bilcut}$. The scalar spin-2 Stieltjes proof gives no full-tower classification for nonscalar matter or for the scalar trace channel. The capped mixed and Dirac search leaves $\val{candidate}$ candidate modes with unbounded full-kernel error. Its roots cannot establish continuum poles.
+
+To isolate mode number, retain the analytic zero mode and the lowest positive finite-element eigenvalues, with $\Lambda_{\rm heal}=\kappa$. The contour box has dimensionless size $R=200$, with $|\Re z|/\kappa^2\le R$ and $10^{-3}\le\Im z/\kappa^2\le R$. Within it, the first minimal spin-0 poles occur at $N_{\rm KK}=(\val{kk201},\val{kk2001})$ for R2b2 and $(\val{kk301},\val{kk3001})$ for R2b3, in order $\epsilon=0.1,0.01$. At $\xi=1/6$, R2b2, $\epsilon=0.1$, the massless trace cut cancels. Here $B(0)/h=-1/1080$, and each positive-order mass coefficient is bounded by $-3/2+\sum_{i=1}^{N-1}\kappa^2/\lambda_i<0$ through $N=20$. Positive angular moments exclude a trace zero throughout $0<z/\kappa^2<4$. The real-gap statement leaves the complex zeros intact.
+
+\paragraph{Finite depth.} On the whole transverse line let the potential be $\kappa^2[\nu^2-\nu(\nu+1)\operatorname{sech}^2(\kappa w)]$. Its bound mass squares are $b_j=(\nu^2-j^2)\kappa^2$, $1\le j\le\nu$. The four-dimensional bulk scattering continuum contributes an excess relative to the free bulk. Its one-dimensional shift density is $-(2/\pi)\sum_j j\kappa/(k_w^2+j^2\kappa^2)$. Each term integrates to minus one, cancelling one bound state at zero heat time. Heat weighting the continuum produces $-e^{-sb_j}\operatorname{erfc}(j\kappa\sqrt{s})$ per state. Adding the bound trace gives
+\begin{equation}\label{eq:well}
+ K_{\rm exc}(s)=\sum_{j=1}^{\nu} e^{-sb_j}\operatorname{erf}(j\kappa\sqrt{s})
+ =\nu(\nu+1)\kappa\sqrt{s/\pi}+O(s^{3/2}).
+\end{equation}
+At fixed nonzero Euclidean momentum, the UV integrands of $B_{\rm nl}$ and $C_{\rm nl}$ are $O(s^{-1/2})$ with unit window. The Einstein integral scales as $s^{-3/2}$. Integration by parts against R2b2 gives
+\begin{equation}\label{eq:wellA}
+ A/h=2(2-\sqrt2)a_1\nu(\nu+1)\kappa\Lambda_{\rm heal}+O(1).
+\end{equation}
+For healing ratios $1,2,5$, the upper-box spin-0 counts for depths one, two and three are $[\val{well1}]$, $[\val{well2}]$ and $[\val{well3}]$. Bound-only and full-excess counts coincide on this grid, although their ultraviolet power counting differs. Depth three retains one pole at ratio two. Box counts do not classify its exterior.
+
+\subsection*{Thickness, the transverse spectrum and Lorentz decoupling}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/bilayers.pdf}
+\caption{Upper-box counts of minimal-scalar spin-0 poles. Left, the two windows coincide at $\epsilon=0.1$ on the displayed mode grid. The integer onsets between grid points are given in the text. Right, both traces give the displayed counts at each depth. A vanishing count is specific to this search rectangle.}\end{figure}
+
+The continuum in Eq.~\eqref{eq:well} enters through the excess density of states. A finite sum of positive bound contributions alone approaches $\nu$ in the ultraviolet. Its uncancelled constant produces the usual logarithmic curvature divergence. For the full excess the cancellation occurs before the four-dimensional curvature integrals are evaluated. Agreement of a few pole counts consequently does little to discriminate the short-distance spectral laws. The linear Einstein divergence still requires a separate healing scale for the full excess trace.
+
+\paragraph{One-loop speed shifts.} A bulk with nonrelativistic high-momentum dispersion can communicate Lorentz breaking to brane matter. For a fixed bulk dispersive coefficient and brane regularization, let $\Delta c/c=d\,g_{\rm bulk}^2+O(g_{\rm bulk}^4)$. The speed tolerance $10^{-15}$ gives $|g_{\rm bulk}|<\sqrt{10^{-15}/|d|}$. The P1 Yukawa portal has a convergent sequence of matter-loop coefficients. With Pauli--Villars regulator masses $(160\Lambda,320\Lambda)$, denoted $\mathrm{PV}(160,320)$, the zero-bulk-mass boundary is about $\val{matterportal}$. For the charged P2 gauge portal, a Ward-consistent vertex and seagull combination removes the photon mass while the speed shift remains power sensitive. At $M_{\rm bulk}/\Lambda=0.1$ the same PV pair yields the scan-specific boundary $\val{photonportal}$.
+
+The local doubling exponent $\log_2|d(2M_{\rm PV})/d(M_{\rm PV})|$ falls from $\val{pv0p1lo}$ to $\val{pv0p1hi}$ at the two sampled masses at or below $0.1\Lambda$, from $\val{pv1lo}$ to $\val{pv1hi}$ at $\Lambda$, and from $\val{pv10lo}$ to $\val{pv10hi}$ at $10\Lambda$. These finite differences do not furnish a universal power or a positive regulator-independent coupling bound. Electrically neutral or insulating bulk degrees of freedom would suppress this portal. Its suppression remains a material requirement and must coexist with the dissipation postulated in the vacuum sector.
+
+\section{Fixed-flux vacuum sensitivity and global controls}
+Start at $a_i=\val{ai}$, $\rho_{r,i}=\val{ri}$, $\rho_{m,i}=\val{mi}$, with $\epsilon_0=\chi_q^{-1}=q_{\min}=1$, $q_0=\sqrt3$ and $\mu_0=\sqrt3-1$. Write $\xi_q=\chi_q^{-1}$ to distinguish inverse compressibility from curvature coupling $\xi$. Inject $D=\delta\Lambda\in\{0,-0.5,0.1,1,10\}$ with all material data held fixed. The initial expanding $H$ follows from the constraint at each $D$. The test asks whether $H_\infty^2$ changes where an expanding asymptote exists.
+
+\paragraph{Local stationary obstruction.} On a differentiable branch of stationary fields $X_i$ with energy $V_0(X_i)+D$, the chain rule gives $\dd V_*/\dd D=1+\sum_i V_{0,i}\,\dd X_i/\dd D=1$. Translation invariance, constant fields and the local Einstein equation then require a separate cancellation for a flat vacuum \cite{Weinberg}. In V1a, the scalarized vacuum model, the four-form amplitude is treated as an ordinary scalar with potential
+\begin{equation}\label{eq:vac}
+ \rho_q=\epsilon_0+D+\tfrac12\xi_q(q_{\min}^2-q^2),\qquad
+ V=\rho_q+\tfrac14\lambda_4(q^2-q_0^2)^2 .
+\end{equation}
+Choosing the bounded quartic shifts the extrema but leaves this derivative intact. Negative kinetic coefficient $K_q$ gives a ghost. Chemical relaxation $\dot q=-\Gamma_q(q-q_0)$ never leaves the prepared state. A bulk-damped wave can transfer energy before stationarity. Transfer parallel to the projection velocity locks that velocity to the scalar gradient; scalar and fluid characteristics are incompatible during transfer for the stated radiation and dust projections. Its stationary expanding branches still have unit additive sensitivity. In V1b, a scalar coupled linearly to a dynamical four-form, the Lorentz volume-form contraction is $-24$, so $\dd(\epsilon'-\beta\varphi)=0$. The fixed-flux potential has the form $D-\beta q_0\varphi+U(\varphi)-\beta^2\varphi^2/(2\xi_q)$. A rolling initial state with a tadpole has no static local-gravity test at that field value.
+
+Constant-density freezing (V2a) with $P_v=-\rho_v$ requires $Q=0$. In V2b, chemical-potential feedback transfers energy to a second fluid. A pure vacuum projection, $w_p=-1$, conserves $\rho_v+\rho_p$. Each retains the shift. A constant bilayer thickness is an independent stipulation. At fixed $e,c,\hbar,Z_0$, $\alpha\propto1/(Z_0H_{\rm thick})$ gives $\Delta\alpha/\alpha=0$. Fixed-mass stretching gives $(a/a_i)^3-1$, of order $e^{60}$ at twenty expansion e-folds, observationally excluded. This comparison supplies no thickness-locking force.
+
+\paragraph{Action-level superfluid.} F2a denotes a bulk scalar with kinetic pressure coupled to a four-form at fixed flux. Let $X=(\partial\psi)^2/2$. For coupling $qS$ and the fixed-momentum Legendre term $+\mu_0 q$, stationarity first gives $q=q_0+S/\xi_q$, then
+\begin{equation}\label{eq:reduced}
+ P=c_1X+c_2 X^2+q_0 S+S^2/(2\xi_q)-D,\qquad \rho=2XP_X-P .
+\end{equation}
+The sign and the ensemble matter: eliminating $q$ at fixed field strength would give a different metric variation. The quadratic coefficients are $K=P_X+2XP_{XX}$ in time and $P_X$ in space. A healthy wave requires both to be positive.
+
+\subsection*{Which expanding branches retain the shift?}
+For $S=\kappa_X X$, write $b_X=c_1+\kappa_Xq_0$, $d_X=c_2+\kappa_X^2/(2\xi_q)>0$. The Noether charge $a^3(b_X+d_X\dot\psi^2)\dot\psi$ is constant. On eternal expansion the initial cubic branch selects $X_\infty=0$ or $X_*=-b_X/(2d_X)>0$. The latter has $P_X=0$, $K=-2b_X>0$ and $c_s^2=0$. A spatial stabilizer at higher derivative order would be an additional assumption. Since $\rho=D+b_XX+3d_XX^2$ and each limiting $X$ is independent of $D$, the benchmark slope is one. Of $\val{expanding}$ expanding preparations, $\val{healthy}$ are healthy and tend to zero, $\val{cond}$ reach the condensate and $\val{ghost}$ occupy ghost branches. Another $\val{shiftturn}$ turn around. A one-sided slope applies at a zero-energy boundary.
+
+For phase conversion $S=\beta_\psi\psi$, the reduced potential is $V=D-\beta_\psi q_0\psi-\beta_\psi^2\psi^2/(2\xi_q)$. The initial tadpole $V'(0)=-\beta_\psi q_0$ forces the current even at $\dot\psi=0$. Its only stationary point is a maximum. All $\val{phaseturn}$ of $\val{phaseturn}$ histories turn around, between $t\simeq\val{phasefirst}$ and $\val{phaselast}$. On contraction the ordinary enthalpies and $\dot\psi^2 P_X$ keep $\dot H<0$. There is no expanding $H_\infty^2$ derivative for these data. The fixed-field partial derivative $\partial\rho/\partial D=1$ answers a different question.
+
+\paragraph{Unimodular boundary control.} F2b denotes the unimodular and four-volume comparison models. A fixed volume element gives the trace-free Einstein equation. Taking its divergence with conserved total stress fixes $R-T/(2A)=4\Li$ in the E2 convention. Reinstating the trace gives
+\begin{equation}\label{eq:unimod}
+ G_{\mu\nu}+\Li g_{\mu\nu}=-T_{\mu\nu}/(2A),\qquad H^2=\Li/3+\rho/(6A).
+\end{equation}
+The slope is one at fixed full-trace $\Li$. At fixed $H_i$, the constraint instead requires $\Delta\Li=-D/(2A)$ and gives zero slope. Calibration has moved into the integration constant.
+
+\paragraph{Four-volume control.} A single global variable with term $\sigma(\Lambda/M_4)$ fixes $\mathcal V_4=\sigma'(\Lambda/M_4)/M_4$, where $M_4=\mu^4$. This alone supplies no relation to the matter trace. For instance, a quadratic $\sigma$ changes the required four-volume when $\Lambda$ is shifted. Giving matter a second global scale $\ell$ yields the Ward identity $\ell\partial_\ell L_m^\ell=-T_m$ for $L_m^\ell=\ell^4 L_m(\ell^{-2}g^{\mu\nu})$. The scale and volume variations together imply $4\Lambda=-\langle T_m\rangle_4$ \cite{KP}. The trace-subtracted source is invariant under $T_{\mu\nu}\mapsto T_{\mu\nu}+Dg_{\mu\nu}$. This conditional cancellation uses a whole-history average, including future boundary data and a prescription if the volume is infinite. It furnishes no local retarded material law.
+
+\section{Interacting vacuum, radiation sound and bath positivity}
+Take $T_v^{\mu\nu}=\rho_v g^{\mu\nu}$ and $T_p^{\mu\nu}=b u^\mu u^\nu-P_pg^{\mu\nu}$ with $b=(1+w_p)\rho_p$. Let $\mathcal D=u^\mu\nabla_\mu$, $h_\nu{}^\mu=\delta_\nu^\mu-u_\nu u^\mu$, $Q=-\eta(\rho_v-\vstar)$ and $\eta>0$. The initial projection density and $\vstar=0$ are fixed across shifts. The derivative of the brane-only Friedmann constraint is $-Q$. Equal and opposite projection flux restores total conservation. In an expanding homogeneous solution, $\rho_v=\vstar+D e^{-\eta t}$, while the converted dust or radiation redshifts. Thus $H_\infty^2=\vstar/(6A)$ on the stable positive-shift branches. The shift slope vanishes and the calibration slope is one.
+
+\paragraph{Finite-time composition.} For an initially empty projection, $\eta=1$ and $D$ increased from one to ten, $H^2(10^4)$ changes by $\val{radchange}\%$ for radiation and $+\val{dustchange}\%$ for dust (about $+0.05\%$). The signed $H^2$ secants per unit shift are $\val{radsec}$ and $+\val{dustsec}$, respectively. Radiation keeps the larger-shift universe radiation dominated longer. The signed finite-time secant includes converted material as well as residual vacuum; radiation gives a negative value even though its density is positive. The zero asymptotic derivative places no bound on that fractional change.
+
+\paragraph{Geodesic lock.} Imposing the full vector equation $\partial_\mu\rho_v=Q u_\mu$ at $Q\ne0$ fixes $u_\mu=-\partial_\mu\log|\rho_v-\vstar|/\eta$. Its covariant derivative is symmetric. Normalization gives $a_\nu=u^\mu\nabla_\mu u_\nu=\partial_\nu(u^2)/2=0$. The transverse Euler equation then requires $w_p h_\nu{}^\mu\partial_\mu\rho_p=0$. Radiation cannot carry an independent comoving density gradient. For a fixed-metric time-displacement perturbation $\tau$, the evolving lock gives $\delta\rho_v=Q(t)\tau$ with a velocity gradient tied to $\tau$. For a radiation perturbation $\delta\rho_v=C e^{-\eta t}$ the pressure constraint fixes $\delta\rho_p=-C e^{-\eta t}$. Substitution into the live continuity equation leaves $-C b k^2/(D\eta)=0$, hence $C=0$ for $bk\ne0$. Freezing $Q$ can eliminate $\delta\rho_v$ even for dust, so that exclusion alone cannot discriminate between bath pressures. The live transfer condition and transverse identity restrict the V2b radiation result to homogeneous FLRW. No dynamical-metric mode census for locked V2b is inferred.
+
+\paragraph{Free transverse exchange.} In F1, the transverse-drag extension of V2b, retaining only $\mathcal D\rho_v=Q$ frees $f_\perp^\nu=h^{\nu\mu}\partial_\mu\rho_v$. Projection of the conserved sum gives
+\begin{equation}\label{eq:euler}
+ \mathcal D\rho_p+b\nabla_\mu u^\mu=-Q,\qquad
+ b a_\nu=h_\nu{}^\mu\partial_\mu(P_p-\rho_v).
+\end{equation}
+With $j=bv$ the local fixed-metric rows in variables $(\delta\rho_v,\delta\rho_p,j)$ are $(s+\eta,0,0)$, $(-\eta,s,ik)$ and $(-ik,ikw_p,s)$. Their determinant $(s+\eta)(s^2+w_pk^2)$ restores $c_s^2=w_p$ at nonzero enthalpy. Its block-triangular vacuum row makes this determinant insensitive to the sign of the vacuum gradient. Equation~\eqref{eq:euler} and the metric-coupled Euler equation in Appendix~\ref{app:fluid} fix that sign. A negative $b$ still signals negative inertia.
+
+\subsection*{Negative shifts and local gravity}
+Set $x=a/a_i$, $n=3(1+w_p)$. With $D<0$, integration of the bath equation gives
+\begin{equation}\label{eq:bath}
+ x^n\rho_p(t)=f\rho_{\rm ref}-|D|\eta\int_0^t x(t')^n e^{-\eta t'}\dd t'.
+\end{equation}
+The right side decreases for the whole lifetime, including contraction. The critical initial fraction $f_{\rm crit}$ therefore satisfies equality at the terminal surface on its own self-gravitating history. The reference density is initial ordinary radiation for $w_p=1/3$ and initial ordinary dust for $w_p=0$. The equation is exact; the entries below are numerical roots for $D=-0.5$.
+\begin{center}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+$\eta$ & $10^{-4}$ & $1$ & $10^4$ & $10^8$\\\midrule
+Radiation & $\val{slowrad}$ & $\val{unitrad}$ & $\val{fastrad}$ & $\val{rapidrad}$\\
+Dust & $\val{slowdust}$ & $\val{unitdust}$ & $\val{fastdust}$ & $\val{rapiddust}$\\\bottomrule
+\end{tabular}
+\end{center}
+Of $\val{initbath}$ positive-initial-bath preparations, $\val{positive}$ retain nonnegative density for life ($\val{positive}$ of $\val{allbath}$ total). Either fast rate permits $f=0.01,0.05,0.10$ with successive decelerating epochs exceeding $90\%$ ordinary radiation and $90\%$ ordinary matter. The unit-rate dilution peak exhausts even the largest supplied bath. A radiation boundary probe at $\eta=10^8$ gives a physical-density infimum of $\val{noise}$ from numerical cancellation. Its monotone comoving coefficient controls the sign.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/vacuum.pdf}
+\caption{Left, four sampled rates with $D=-0.5$. Lines join independently bracketed fractions. Right, classical endpoints and kinetic status of the fixed-flux model across all shifts. A stationary limit can retain the additive shift despite an unhealthy kinetic term.}\end{figure}
+
+At empty equilibrium $Q=0$ and staticity gives $\eta\delta\rho_v=0$. The unexcited bath adds no linear stress. The compact Gaussian gives $\gamma-1=0$. For the neutral bound defect, refining the radial grid from $N=257$ to $513$ moves $\gamma-1$ from $\val{coarsegamma}$ to $+\val{cassini}$ and $G_{\rm eff}/G-1$ from $\val{coarsegeff}$ to $\val{geff}$. Across these grids the respective magnitudes are below $10^{-9}$ and $10^{-8}$. Both slip estimates satisfy the Cassini comparator \cite{Cassini}; the two-grid range does not bound the continuum error. The refined integrated scaled von Laue trace is $\val{laue}$. For a finite radiation test bath, writing the static lapse as $\mathcal N$, hydrostatic balance gives $\rho_p(r)/\rho_p(R)=[\mathcal N(R)/\mathcal N(r)]^{(1+w_p)/w_p}$. Central enhancements are $\val{hydroG}$ and $\val{hydroB}$, respectively. Dust needs support to stay at rest in either potential. This finite-radius calculation neglects the bath's self-gravity.
+
+\subsection*{Variational obstruction in the specified variables}
+F2c denotes the Helmholtz test for a direct Eulerian action. At one local rest event the first-order material time symbol in $(\rho_v,\rho_p,\mathbf v)$ is $T^0=\operatorname{diag}(1,1,b,b,b)$. A zeroth-order multiplier $M$ for a regular, single-copy Euler--Lagrange system would have to satisfy the principal Helmholtz condition $MT^0=-(MT^0)^\mathsf{T}$. When $b\ne0$ and $M$ is invertible, its determinant is nonzero. Every odd-dimensional antisymmetric matrix has zero determinant. This proves the obstruction.
+
+The symbol is independent of $\eta$. It already applies at $\eta=0$ to a conservative Eulerian fluid, whose variational descriptions use Clebsch, Lin or Lagrangian variables. The proof excludes a direct non-degenerate first-order realization in these five variables with a zeroth-order multiplier. Constrained potentials, auxiliary bath degrees of freedom, a degenerate homogeneous action and a doubled Schwinger--Keldysh description change the variational problem. In particular the obstruction gives no uniqueness theorem for an open reservoir.
+
+\section{Resolved regimes and open questions}
+\paragraph{Form factors.} For the specified smooth regulators there are conditional physical-sheet survivors, including mixed spectra with a separate dissolution scale. Sharp proper-time families are retired in the ordinary finite-exponential-order retarded class. The proof for a finite-depth well separates two ultraviolet effects: scattering removes the curvature divergences, while the Einstein term still needs a healing scale. Neither a measured material dissolution scale nor an electrically insulating bulk follows from these calculations.
+
+\paragraph{Vacuum.} Local stationary closed models retain additive sensitivity. Stable redshifting exchange can remove a positive shift in homogeneous FLRW, and transverse momentum exchange permits radiation sound. The signed bath budget excludes portions of the negative-shift parameter grid. The surviving law requires a calibrated $\vstar$, a microscopic reservoir and a rate. For a Hubble rate of order $10^{-18}\,\mathrm{s}^{-1}$ against a stipulated Planck crossing rate of order $10^{43}\,\mathrm{s}^{-1}$, the required fraction at unit gain is of order $10^{-61}$. No action or scale calculation here predicts it.
+
+\paragraph{Open dynamical tests.} A minimally coupled compact source probes the metric response given its stress tensor. It supplies no independent acceleration law for two draining mouths. A live coupled two-defect PDE and emergent Newtonian free fall remain open. Galactic dynamics, quantum correlations and entanglement require separate predictions and tests. An independent material measurement of the scale separation, transverse exchange and linear rate would discriminate among the proposed effective parents.
+
+\appendix
+\input{appendices.tex}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}
+

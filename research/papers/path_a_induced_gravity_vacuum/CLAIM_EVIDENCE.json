@@ -1,0 +1,765 @@
+[
+  {
+    "id": "P6-Path-A-form-factor-disposition",
+    "module": "II",
+    "classification": "conditional_deduction",
+    "claim": "Conditionally discharges the form-factor obligation for both physical channels of the three mixed spectra at r_comp = 0.05. The sharp families are retired for finite-exponential-order retarded evolution. A material dissolution scale and a general nonscalar bilayer completion remain open.",
+    "premises": "Smooth windows and separate gravity and composite cutoffs at fixed populations.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/composite_global.jsonl",
+        "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a"
+      },
+      {
+        "path": "evidence/A3a/measure.jsonl",
+        "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285"
+      },
+      {
+        "path": "evidence/A3a/window_wolfram.jsonl",
+        "sha256": "cd50797bae49f6036109ff75128323e20f79cb73df2ea9c9b462dcdfe03234ec"
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "global_channels"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:kernels",
+      "eq:windows"
+    ],
+    "independent_test": "Measure the composite dissolution scale and repeat at the measured species weights.",
+    "parent_obligation": "P4-Path-A-form-factor"
+  },
+  {
+    "id": "P6-Path-A-vacuum-disposition",
+    "module": "V",
+    "classification": "conditional_deduction",
+    "claim": "Conditionally discharges homogeneous positive-shift relaxation for a redshifting reservoir at fixed rho_v0. Closed local stationary models are retired as self-cancellation mechanisms at fixed flux. Absolute calibration, a microscopic reservoir, and the rate hierarchy remain open.",
+    "premises": "Flat stable exchange with a redshifting projection and a fixed calibration.",
+    "evidence": [
+      {
+        "path": "evidence/A2/projected_sympy.jsonl",
+        "sha256": "fbf965fc29ba9949eeedb6030329f1b55d0ab554b018447ee91eb5bb726dec5b"
+      },
+      {
+        "path": "evidence/A2/round1_figure_endpoints.jsonl",
+        "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4"
+      },
+      {
+        "path": "evidence/A3b/measure.jsonl",
+        "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d"
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "negative_sign_agreement",
+          "positive_bath"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:euler",
+      "eq:bath"
+    ],
+    "independent_test": "Measure a microscopic static reservoir energy and the response to both signs of an offset.",
+    "parent_obligation": "P4-Path-A-vacuum"
+  },
+  {
+    "id": "P6-Path-A-two-routes",
+    "module": "I",
+    "classification": "conditional_deduction",
+    "claim": "The A1 tensor comparison contains three ten-by-ten zero difference matrices and 39 vanishing dimension vectors. Paper 6 separately integrates six angular form factors and checks six action-density dimensions.",
+    "premises": "E2 curvature, minimally coupled bundles with scalar curvature coupling and the Maxwell ghost subtraction.",
+    "evidence": [
+      {
+        "path": "evidence/A1/tensor_compare.json",
+        "sha256": "cd6b96335805d1510b89f07820985654173c762ff69c783adadeb50e4782b45e"
+      },
+      {
+        "path": "evidence/A1/parent_audit_sympy.json",
+        "sha256": "dd06dbc722d0e2df64ee8c2e2fcc39494b16509fcd19772441e7058c883ea356"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "bv0",
+          "bv1",
+          "bv2",
+          "bv3",
+          "bv4",
+          "bv5",
+          "dim0",
+          "dim1",
+          "dim2",
+          "dim3",
+          "dim4",
+          "dim5"
+        ],
+        "scope": "Six angular integrals and six density dimensions; the 300 tensor differences are in A1 tensor_compare.json."
+      }
+    ],
+    "equations": [
+      "eq:kernels",
+      "eq:log"
+    ],
+    "independent_test": "Change a curvature endomorphism or contact vertex and compare before transverse projection.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-sharp-families",
+    "module": "I",
+    "classification": "exclusion",
+    "claim": "Strict Rouché margins give 128 upper families with unbounded frequency growth.",
+    "premises": "A sharp nonzero proper-time lower endpoint and ordinary finite-exponential-order retarded evolution.",
+    "evidence": [
+      {
+        "path": "evidence/A1/sharp_all_domains.json",
+        "sha256": "dd798bd53748c154afa6649ce3478579fab6d799237f9f9a232f65636bcf43b8"
+      },
+      {
+        "path": "evidence/A1/sharp_retarded_obstruction.json",
+        "sha256": "449d186724f5a738f4d4b1c1e1ff87f00e94ecd2b4af55c51c17aa8d7ad2b1fd"
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "sharp"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:sharp",
+      "eq:bound"
+    ],
+    "independent_test": "A new microscopic window must supply its own physical-sheet contour and high-frequency bound.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-scalar-gap",
+    "module": "I",
+    "classification": "conditional_deduction",
+    "claim": "A real spin-0 gap pole appears above a window-dependent mass threshold and has positive residue.",
+    "premises": "A single massive minimal real scalar and either of two smooth positive windows.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/gap_critical.jsonl",
+        "sha256": "3b2fe63ee3ae1d8aafe90f506bd6e80cfecc415ed1e344dd21debe2866f46720"
+      },
+      {
+        "path": "evidence/A3a/checks_sympy.jsonl",
+        "sha256": "552571cb0e9b6a98b44cd029bd65d75848280d6239e30863ec3d6a365759eb5f"
+      },
+      {
+        "path": "evidence/A3a/checks_clean_wolfram.jsonl",
+        "sha256": "4de5b953ff56471aeadc368af2a42068e63e47a3785fc52475f16d3926aca313"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "moment_location",
+          "moment_min"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:kernels",
+      "eq:log"
+    ],
+    "independent_test": "Determine the actual scalar mass and compare the pole with the pair threshold.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-elementary-spin",
+    "module": "I",
+    "classification": "exclusion",
+    "claim": "The elementary mixtures have Euclidean poles or growing nonreal spin-2 poles.",
+    "premises": "Massless PathB, Mix1 and Mix2 mixtures at a shared gravitational cutoff.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/composite_global.jsonl",
+        "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a"
+      },
+      {
+        "path": "evidence/A3a/measure.jsonl",
+        "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285"
+      }
+    ],
+    "equations": [
+      "eq:windows"
+    ],
+    "independent_test": "Compare fixed multiplicities with separate composite and fundamental cutoffs.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-global-spectral",
+    "module": "II",
+    "classification": "conditional_deduction",
+    "claim": "Zero winding and exterior dominance imply the GR long-range tail and analytic retarded support. Quadrature measures the finite-radius and positive-time corrections.",
+    "premises": "Three mixtures at ratio 0.05, two smooth windows, minimal metric coupling.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/measure.jsonl",
+        "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285"
+      },
+      {
+        "path": "evidence/A3a/composite_global.jsonl",
+        "sha256": "a1bca3b8755e22f14fd6549e63b24865150785d2d089b1a5d6fbaedcf857088a"
+      },
+      {
+        "path": "evidence/A3a/response_Mix13.jsonl",
+        "sha256": "80bb50f238c06ad7fc8966f935c9c9f45f4a41a800dcafc0f5ec23e051bfd2af"
+      },
+      {
+        "path": "evidence/A3a/response_Mix23.jsonl",
+        "sha256": "7a4752ff51bbfde9c04c0fa3731ed26beb8b87f2dd6a00d4f5ba2862d3338ab8"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "window",
+          "phi_origin",
+          "psi_origin",
+          "window_small2",
+          "window_small3",
+          "pv_equivalence"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "global_channels"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:spectral",
+      "eq:retarded"
+    ],
+    "independent_test": "Obtain spectral and time profiles independently from a material dispersion relation.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-rigid-bilayer",
+    "module": "III",
+    "classification": "exclusion",
+    "claim": "Six Euclidean spin-2 poles coexist with absence of nonreal spin-2 poles across thirty preparations. Spin-0 growth limits the minimal model.",
+    "premises": "Rigid finite-energy transverse spectrum, specified window and thickness.",
+    "evidence": [
+      {
+        "path": "evidence/A1/r3_scalar_stieltjes.json",
+        "sha256": "7800aeb2e4db571c84f623912c6424ae189089441fa8dcfad34146e7a94e8bdc"
+      },
+      {
+        "path": "evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+        "sha256": "af9beafee8d228d3aeffa1c659707ca60af4b147e3d0d361b0249742feaf9b79"
+      },
+      {
+        "path": "evidence/A1/capped_report_summary.json",
+        "sha256": "a3cd87617ca9bafac75e73353486ee2b3b3f010a1f104cbd61e22f8a95e926e2"
+      },
+      {
+        "path": "evidence/A3a/onsets_bilayer.jsonl",
+        "sha256": "5f84e1c530b30bc29c619697f1c33c7240f773ada4b2bbe466664c8d18c74df5"
+      },
+      {
+        "path": "evidence/A3a/trace_bound.jsonl",
+        "sha256": "794dd33c6cbbb9ae91a0c1ce745d41efb02572fe4877f7fd001af66cad64494f"
+      },
+      {
+        "path": "evidence/A3a/fem_winding_wolfram.jsonl",
+        "sha256": "15eee3e6bd4bd35500c8feebd1752bc8d00efa73636b5c6b844364031c727501"
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "trace_gap"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:kernels"
+    ],
+    "independent_test": "Include continuum and transverse boundary uncertainties in both spin channels.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-well",
+    "module": "III",
+    "classification": "conditional_deduction",
+    "claim": "Levinson cancellation yields finite ultraviolet curvature integrals and a linear Einstein divergence. Finite-box spin-0 counts depend on depth and healing scale.",
+    "premises": "Reflectionless finite well and the scattering excess relative to a free transverse bulk.",
+    "evidence": [
+      {
+        "path": "evidence/A3a/measure.jsonl",
+        "sha256": "5d9756fbc6648b4e62e134ecf367d4ba22bc4e096ce2216e2a027281a8e4a285"
+      },
+      {
+        "path": "evidence/A3a/asymptotics.jsonl",
+        "sha256": "fd7b1e6793fc9d1b87e7c2bbe95d0050f87532e1719e43eb30f32556cba5646f"
+      },
+      {
+        "path": "evidence/A3a/asymptotics_wolfram.jsonl",
+        "sha256": "cf5638ba1000e61a27d27b7882b00457001cda6eabc89592d0c44f65c4538d93"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "levinson",
+          "well_log_derivative",
+          "heat_lead"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "well_pairs"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:well",
+      "eq:wellA"
+    ],
+    "independent_test": "Measure the transverse phase shift and the healing scale independently of gravity.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-portals",
+    "module": "III",
+    "classification": "exclusion",
+    "claim": "A convergent matter sequence supplies a finite-scale boundary. The charged gauge coefficient has no regulator-independent limit in the scan.",
+    "premises": "One-loop dispersive bulk with matter or charged gauge portal.",
+    "evidence": [
+      {
+        "path": "evidence/A1/portal_p1_m0.json",
+        "sha256": "ecca4c35d15f09ef83be752e193bc37bc757e518cb39249330463a7e2504d6bb"
+      },
+      {
+        "path": "evidence/A1/portal_p2_m0p1.json",
+        "sha256": "ef20884876125bb8c91e3a340e6303793aa4ac5871df5bdcd9c6b5dc158a97d6"
+      },
+      {
+        "path": "evidence/A1/portal_p2_m1.json",
+        "sha256": "fd96411ad1ba1bee578ca964e32a45a670059771da9ce466218c2d364990c791"
+      },
+      {
+        "path": "evidence/A1/portal_p2_m10.json",
+        "sha256": "cacd9edf5682e6d28d14f1a3bccc0d98398a60bb20eb620db84ccae40aaab8c5"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Test neutral or insulating bulk response and compare both matter and photon speed shifts.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-stationary",
+    "module": "IV",
+    "classification": "conditional_deduction",
+    "claim": "Stationary expanding branches retain unit sensitivity. The damped wave has incompatible longitudinal characteristics during transfer.",
+    "premises": "Fixed flux, fixed initial matter and an additive constant in a local stationary potential.",
+    "evidence": [
+      {
+        "path": "evidence/A2/summary.jsonl",
+        "sha256": "c5d18c43d4965635c9a07d8e9b55577a19056bb30e9479d2db4bf72d25d6d654"
+      },
+      {
+        "path": "evidence/A2/projection_summary.jsonl",
+        "sha256": "0a779a852151eb06c4484414cae6bcec44913f4b679728fe6804670c11df9893"
+      },
+      {
+        "path": "evidence/A2/stationary_sympy.jsonl",
+        "sha256": "cd38ab64a44f07f75139965ea8a07f912c031c3baf87e1a2ee1bf3669185a3de"
+      },
+      {
+        "path": "evidence/A2/stationary_wolfram.jsonl",
+        "sha256": "3c726f147744d38c42138158d2760051125a28d4d3439cd66b119fc669877150"
+      },
+      {
+        "path": "evidence/A2/projected_sympy.jsonl",
+        "sha256": "fbf965fc29ba9949eeedb6030329f1b55d0ab554b018447ee91eb5bb726dec5b"
+      }
+    ],
+    "equations": [
+      "eq:vac"
+    ],
+    "independent_test": "Distinguish a rolling endpoint, a recollapse and a stationary minimum at fixed data.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-four-form",
+    "module": "IV",
+    "classification": "conditional_deduction",
+    "claim": "The shift ensemble separates healthy, ghost and condensate endpoints. Every phase-conversion preparation turns around.",
+    "premises": "Fixed-momentum four-form elimination with the shift or phase scalar coupling.",
+    "evidence": [
+      {
+        "path": "evidence/A3b/measure.jsonl",
+        "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d"
+      },
+      {
+        "path": "evidence/A3b/sympy.jsonl",
+        "sha256": "208dfad66218982a669b47a8b02ed255be16c78238244cc0f9b0f18a1f45b495"
+      },
+      {
+        "path": "evidence/A3b/controls_wolfram.jsonl",
+        "sha256": "66494651ebefb1b1e952c330e67ab283c67d8237af13932d5cdc19c6580fff2e"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "shift_P",
+          "shift_K",
+          "shift_slope",
+          "phase_force"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "unit_slope",
+          "phase_turns"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:reduced"
+    ],
+    "independent_test": "Test both current and metric constraints, including singular initial kinetic coefficients.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-global-controls",
+    "module": "IV",
+    "classification": "conditional_deduction",
+    "claim": "Unimodular shift response depends on ensemble. Only two independent global variations imply averaged-trace cancellation.",
+    "premises": "Full-trace integration constant or globally varied volume and matter scale.",
+    "evidence": [
+      {
+        "path": "evidence/A3b/controls_wolfram.jsonl",
+        "sha256": "66494651ebefb1b1e952c330e67ab283c67d8237af13932d5cdc19c6580fff2e"
+      },
+      {
+        "path": "evidence/A3b/sympy.jsonl",
+        "sha256": "208dfad66218982a669b47a8b02ed255be16c78238244cc0f9b0f18a1f45b495"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "unimod_fixed",
+          "unimod_Hi",
+          "global_trace"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:unimod"
+    ],
+    "independent_test": "Check the single-variable volume law against nonlinear sigma at fixed volume.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-thickness",
+    "module": "IV",
+    "classification": "exclusion",
+    "claim": "Stretching gives exponentially large drift. Constant thickness gives exact constancy by stipulation.",
+    "premises": "Fixed electromagnetic constants and either locked or mass-conserving stretching thickness.",
+    "evidence": [
+      {
+        "path": "evidence/A2/report_methods.md",
+        "sha256": "2d37ffd855ac059493132bef56505ce4d7c65a405e22de002abdcc197ddf38d4"
+      },
+      {
+        "path": "evidence/A2/manifest.json",
+        "sha256": "685b6def7619465e6b609dc185c703bc5746944f93b04dfd05d0c180ec838907"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Measure the impedance and thickness separately while changing lateral volume.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-transfer",
+    "module": "V",
+    "classification": "conditional_deduction",
+    "claim": "A unit-gradient velocity locks V2b. Free transverse exchange restores acoustic propagation in F1 for nonzero enthalpy.",
+    "premises": "Homogeneous energy relaxation, with either parallel-only or free transverse momentum transfer.",
+    "evidence": [
+      {
+        "path": "evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+        "sha256": "8baa7730149501b9c172ec3ba16c084418b7b8325d56aa6116457e2d4ff9e1d4"
+      },
+      {
+        "path": "evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+        "sha256": "de8c8d2c5bc0c61b7716964a242c3356dce0f86f99e5bdbe567a48bd40cd03da"
+      },
+      {
+        "path": "evidence/A3b/metric_wolfram.jsonl",
+        "sha256": "ec38c324dbbaeaf2c1f5ae1ce73435b4c1c9f048d38ec35a79e753fff54816c5"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "euler_lower",
+          "acoustic"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:euler",
+      "eq:pertv",
+      "eq:pertp",
+      "eq:perte"
+    ],
+    "independent_test": "Perturb pressure transversely during active transfer and measure acceleration and sound.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-bath",
+    "module": "V",
+    "classification": "conditional_deduction",
+    "claim": "The comoving sign criterion selects 28 of 40 positive initial preparations. Its numerical thresholds are distinct from its certified fixed-grid signs.",
+    "premises": "Negative shift, fixed initial fractions and self-consistent flat FLRW evolution through the full lifetime.",
+    "evidence": [
+      {
+        "path": "evidence/A3b/signs.jsonl",
+        "sha256": "a1ee80d9c12775bb76e8dd5e1618ca62b07ad82f2421e1f20adc17b0990b8618"
+      },
+      {
+        "path": "evidence/A3b/bath_budget_rad.jsonl",
+        "sha256": "0216e441bc7c40d24fdf46024f8a8ad6dbc86cb8a99c9087409b27dd755643ee"
+      },
+      {
+        "path": "evidence/A3b/bath_budget_dust.jsonl",
+        "sha256": "b03e35a6aceb9c5df90b28622e43879730344a20d0baa634fd9dc2856842c759"
+      },
+      {
+        "path": "evidence/A3b/measure.jsonl",
+        "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d"
+      },
+      {
+        "path": "calculations/bounds.json",
+        "sha256": "3fc38da218703b9f063fb8e260b954d2843f60489cd034df93a0e8a24a4c183c",
+        "objects": [
+          "negative_sign_agreement",
+          "positive_bath"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:bath",
+      "eq:threshold"
+    ],
+    "independent_test": "Determine bath fractions and rates before applying the negative shift and compare both ordinary decelerating eras.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-compact-source",
+    "module": "V",
+    "classification": "conditional_deduction",
+    "claim": "The empty bath preserves the reference exterior. The finite test bath develops a small hydrostatic enhancement.",
+    "premises": "Empty unexcited equilibrium or a finite-radius radiation test bath on the specified weak-field metric.",
+    "evidence": [
+      {
+        "path": "evidence/A2/sources.jsonl",
+        "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc"
+      },
+      {
+        "path": "evidence/A3b/static.jsonl",
+        "sha256": "e9afd4672e100376f33fe9eb66870e176f848c0d82e1e26ec0dc76d4c982561c"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "hydrostatic_power"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:euler"
+    ],
+    "independent_test": "Supply outer matching and test self-gravity of a nonempty reservoir.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-helmholtz",
+    "module": "V",
+    "classification": "exclusion",
+    "claim": "Odd invertible time symbol precludes skew-adjointness independently of transfer rate.",
+    "premises": "Five Eulerian variables, first-order local equations at nonzero enthalpy, invertible zeroth-order multiplier.",
+    "evidence": [
+      {
+        "path": "evidence/A3b/controls_wolfram.jsonl",
+        "sha256": "66494651ebefb1b1e952c330e67ab283c67d8237af13932d5cdc19c6580fff2e"
+      },
+      {
+        "path": "evidence/A3b/sympy.jsonl",
+        "sha256": "208dfad66218982a669b47a8b02ed255be16c78238244cc0f9b0f18a1f45b495"
+      },
+      {
+        "path": "calculations/paired.json",
+        "sha256": "4e5b18b2ce763ee8b8be02ce21e45ded50c18088b7152bad8f142e07d70a7279",
+        "objects": [
+          "time_det"
+        ],
+        "scope": "Exact comparison of the named expressions or saved certificate counts."
+      }
+    ],
+    "equations": [
+      "eq:euler"
+    ],
+    "independent_test": "Introduce material labels, constraints or bath degrees of freedom and repeat the variational test.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-reservoir",
+    "module": "Scope",
+    "classification": "open_obligation",
+    "claim": "Microphysical bath, transverse momentum exchange, absolute calibration and Hubble-to-crossing rate hierarchy.",
+    "premises": "The effective sectors and fixed calibrations considered here.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      },
+      {
+        "path": "evidence/A3b/report_methods.md",
+        "sha256": "43eebd4e8db625f647d94507e296be980b5b7b67b091a00cf06ab3e83b320ccc"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Derive energy, pressure, gain and rate from an independently measurable reservoir Hamiltonian.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-two-mouth",
+    "module": "Scope",
+    "classification": "open_obligation",
+    "claim": "Live coupled two-defect PDE and Newtonian acceleration of two draining mouths.",
+    "premises": "The effective sectors and fixed calibrations considered here.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      },
+      {
+        "path": "evidence/A3b/report_methods.md",
+        "sha256": "43eebd4e8db625f647d94507e296be980b5b7b67b091a00cf06ab3e83b320ccc"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Measure both reciprocal accelerations without assigning them a gravitational force.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-R4",
+    "module": "Scope",
+    "classification": "open_obligation",
+    "claim": "R4 remains paused at step ten.",
+    "premises": "The effective sectors and fixed calibrations considered here.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      },
+      {
+        "path": "evidence/A3b/report_methods.md",
+        "sha256": "43eebd4e8db625f647d94507e296be980b5b7b67b091a00cf06ab3e83b320ccc"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Resume only under a separate directive with the original fixed preparation.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-R3",
+    "module": "Scope",
+    "classification": "open_obligation",
+    "claim": "The independent R3 program remains blind.",
+    "premises": "The effective sectors and fixed calibrations considered here.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      },
+      {
+        "path": "evidence/A3b/report_methods.md",
+        "sha256": "43eebd4e8db625f647d94507e296be980b5b7b67b091a00cf06ab3e83b320ccc"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Use its independent preparation under separate authorization.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-galactic",
+    "module": "Scope",
+    "classification": "open_obligation",
+    "claim": "Galactic-scale dynamics remain untested.",
+    "premises": "The effective sectors and fixed calibrations considered here.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      },
+      {
+        "path": "evidence/A3b/report_methods.md",
+        "sha256": "43eebd4e8db625f647d94507e296be980b5b7b67b091a00cf06ab3e83b320ccc"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Test a fixed microscopic law against galactic observables.",
+    "parent_obligation": ""
+  },
+  {
+    "id": "P6-Path-A-quantum",
+    "module": "Scope",
+    "classification": "open_obligation",
+    "claim": "Quantum and entanglement behavior remains untested.",
+    "premises": "The effective sectors and fixed calibrations considered here.",
+    "evidence": [
+      {
+        "path": "evidence/P5/ledger.json",
+        "sha256": "bc1763ea278a53c33815bf70954909973d75b6b4031b34484247e2c79b78dc06"
+      },
+      {
+        "path": "evidence/A3b/report_methods.md",
+        "sha256": "43eebd4e8db625f647d94507e296be980b5b7b67b091a00cf06ab3e83b320ccc"
+      }
+    ],
+    "equations": [],
+    "independent_test": "Derive and test quantum observables of an explicit microscopic completion.",
+    "parent_obligation": ""
+  }
+]

@@ -1,0 +1,4 @@
+{"object": "heat_decomposition", "difference": "0", "A1hash": "65310846f67f308d78cf67db05ef3725276b795e71245761d20273ef32fb6043", "model_signs": {"Pop-S0_m0_FW": 1, "Pop-S0_m0_FR": 1, "Pop-Mix2_FW": 1, "Pop-Mix2_FR": 1, "Pop-PathB_FR": 1, "Pop-Mix1_FR": 1}}
+{"object": "window_derivative", "n": 2, "dr": "4*r*t*(exp(r**2*t) - 1)*exp(-2*r**2*t)", "ratio_domain": "0<r<=1"}
+{"object": "window_derivative", "n": 3, "dr": "6*r*t*(exp(r**2*t) - 1)**2*exp(-3*r**2*t)", "ratio_domain": "0<r<=1"}
+{"object": "Newton_limits", "Phi": "1", "Psi": "1"}

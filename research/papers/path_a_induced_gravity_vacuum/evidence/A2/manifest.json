@@ -1,0 +1,4820 @@
+{
+  "stage": "P4-Path-A-vacuum / Stage A2",
+  "sealedUtc": "2026-12-05T04:02:04.561306+00:00",
+  "baseline": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+  "branch": "ledger-v3-rebuild",
+  "prelaunch": {
+    "pinned_utc": "2026-12-05T02:15:13.466304+00:00",
+    "branch": "ledger-v3-rebuild",
+    "commits": {
+      "paper1": "356445e17929ae54feb33262599758ed96f1658f",
+      "paper2": "ba1431e7a1ce667e629bd227e3ed23a64b9c630a",
+      "paper3": "54b09766abaa3a0e4f670e93dd2aadd636f6003b",
+      "paper4": "b1f8de4b8027e79da89f725dc736876db360d218",
+      "paper5": "4a771f08a8b25e5ca34afe72d04b162351464671",
+      "stage1A_to_1E": "185ad1a739e1005c70c2924758ba561adf6e4a87",
+      "stageB1": "645cfd8639bcbb47b545465717b967dee47261d7",
+      "stageB2": "9c444d7ab8e9e00d77bad2e566de4ddaafd8f70c",
+      "stageB3": "bd6919ee92966206599d221072aef507c47db816",
+      "stageA1": "276c43ad0232b651320075a1adbc07dbc217f2cd"
+    },
+    "sources": {
+      "scripts/s11c_guarded_run.py": "86be9b55a56f7a3538cdf3852b74562bdc8c5bab19c9ad894cbc2c3b6bbe257b",
+      "software/stage1_solver/tools/paper4_stage1e_foundations.py": "5296bd9bdde420a5f5f506d3db9b91e2a4d0fd95102f26db5ddc083569fa2a7f",
+      "software/stage1_solver/tools/paper4_stage1e_induced_metric.py": "9c3efeb809339a5b85ff3857581e61934da21032b3713cb7270920e7223e0ece",
+      "research/papers/microscopic_brane_spin2/appendices.tex": "8ddf21cf473ebb4fa4cc76521539dca16475a6fc4734177744ca08fb7bcd3f16"
+    },
+    "benchmark": {
+      "c": 1,
+      "A": "1/6",
+      "eps0": 1,
+      "chi_inverse": 1,
+      "q_min": 1,
+      "q_initial": "sqrt(3)",
+      "q_dot_initial": 0,
+      "phi_initial": 0,
+      "phi_dot_initial": 0,
+      "mu_initial": "sqrt(3)-1",
+      "shifts": [
+        0,
+        -0.5,
+        0.1,
+        1,
+        10
+      ],
+      "K_abs": [
+        0.01,
+        1,
+        100
+      ],
+      "kinetic_signs": [
+        -1,
+        1
+      ],
+      "lambda4": [
+        0,
+        0.1,
+        1
+      ],
+      "Gamma_q": [
+        0.01,
+        0.1,
+        1,
+        10
+      ],
+      "f2_over_A": [
+        0.01,
+        1,
+        100
+      ],
+      "beta_over_mu_initial": [
+        0.1,
+        1,
+        10
+      ],
+      "m_phi": [
+        0,
+        0.1,
+        1
+      ],
+      "Gamma_freeze": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    }
+  },
+  "projection": {
+    "stageA1": "276c43ad0232b651320075a1adbc07dbc217f2cd",
+    "V1b": "Written action with epsilon_prime minus beta phi held fixed",
+    "w_projection": [
+      0.3333333333333333,
+      0,
+      -1
+    ],
+    "rho_projection_initial_all_shifts": 0,
+    "pressure_perturbation": "w_projection delta rho_projection",
+    "anisotropic_stress_projection": 0,
+    "static_source_coupling": "metric only",
+    "gamma_b": 1,
+    "abs_feedback_gain": 1,
+    "V2a_exact": "P_vac = -rho_vac",
+    "gain_units": "dimensionless chemical potentials and sigma_brane times abs(chi_b_inverse) = 1",
+    "gamma_b_and_gain_basis": "fixed numerical benchmarks in the absence of specified magnitudes"
+  },
+  "status": "Stage A2 complete. Reports and geodesic-lock evidence revised following the existing Round 1 review.",
+  "stageComplete": true,
+  "reviewLaunched": true,
+  "figureVisuallyInspected": true,
+  "measurements": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+  "rawObjectFormat": "incremental JSON Lines",
+  "failedRunIds": [
+    "path_a_stage2_a2_feedback_frame",
+    "path_a_stage2_a2_sympy_covariance"
+  ],
+  "missingSupplementalSymPyObjects": [],
+  "evidenceForSameTopics": [
+    "projected_sympy.jsonl",
+    "parents_sympy.jsonl",
+    "covariance_wolfram.jsonl",
+    "stationary_sympy.jsonl",
+    "feedback_frame_clean_sympy.jsonl"
+  ],
+  "runCount": 30,
+  "wolframRunCount": 7,
+  "wolframSampleWindows": [
+    [
+      "2026-12-05T02:17:13.947715+00:00",
+      "2026-12-05T02:17:15.465590+00:00"
+    ],
+    [
+      "2026-12-05T02:19:46.149286+00:00",
+      "2026-12-05T02:19:48.718187+00:00"
+    ],
+    [
+      "2026-12-05T02:23:31.686273+00:00",
+      "2026-12-05T02:23:33.455067+00:00"
+    ],
+    [
+      "2026-12-05T02:26:03.138163+00:00",
+      "2026-12-05T02:26:05.509113+00:00"
+    ],
+    [
+      "2026-12-05T02:32:41.485018+00:00",
+      "2026-12-05T02:32:43.003462+00:00"
+    ],
+    [
+      "2026-12-05T02:44:01.285721+00:00",
+      "2026-12-05T02:44:02.753485+00:00"
+    ],
+    [
+      "2026-12-05T03:55:05.530590+00:00",
+      "2026-12-05T03:55:07.100061+00:00"
+    ]
+  ],
+  "hwmDefinition": "Sampled maximum of memory.current and kernel-maintained memory.peak for the guarded job cgroup.",
+  "deadlines": "No wall, CPU or inactivity timeout requested or set by A2. The guard verified RuntimeMaxUSec=infinity; it did not sample per-process RLIMIT_CPU.",
+  "immutableInputHashes": {
+    "research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/neutral_up.json.gz": "3ae4007f61a9b25e2c18a1016233391a8090ab5f47462cb0f67544586a41ee86",
+    "research/papers/microscopic_brane_spin2/manuscript.tex": "07a8baeb27dba2d07697d1f721cd8259dcd3cd6b6759850362e1b9308c663a77"
+  },
+  "runs": [
+    {
+      "id": "path_a_stage2_a2_common_flrw",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_cosmology.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/common_flrw.jsonl",
+          "common"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-3b98d14581f7",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:22:13.139995+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_common_flrw",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55653797888,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 447087,
+          "startTicks": "370748235",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 8.436688633169979,
+        "unit": "s11c-guard-3b98d14581f7",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 8.3695014747791,
+          "childPid": 447093
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-3b98d14581f7.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 71532544,
+      "kernelCgroupHWMBytes": 76836864,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 6,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/child-outcome.json",
+          "bytes": 99,
+          "sha256": "851ab4e4a29146d04b4e0080409e47b85bfdf9e56d5b5cb56bd73113c0ac4b49"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/effective-limits.json",
+          "bytes": 594,
+          "sha256": "43df548d7b9dec1ff1a80eea0c61703a9c7f8532b4fe4902a35a871bdc54aa82"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/invocation.json",
+          "bytes": 1068,
+          "sha256": "ebf514e6254d606ed29a7660f871886d966e862df886b39a58cb02e4e82504f9"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/limit-validation.json",
+          "bytes": 676,
+          "sha256": "235a3ec4d6cea51ed891a69619b5001af74831bbbd6c4f17a69d4383495b1d59"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/outcome.json",
+          "bytes": 267,
+          "sha256": "fb7080611ab273c64f1757e6ab5419d4929aa08cbd074b897e7238c6e885945f"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/resource-samples.jsonl",
+          "bytes": 2386,
+          "sha256": "bd69779b997184584c91f887343c458c20ba308088a7e28d3ecef1a906ca8bee"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_common_flrw/stdout",
+          "bytes": 7376666,
+          "sha256": "55a281d2abe9fa111bbe38b44187b4ac54062b8aa0bdb3eb81967759e2c21821"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_feedback_frame",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_feedback_frame.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/feedback_frame_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-27abf44217ed",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:44:27.743175+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_feedback_frame",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55548592128,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 467091,
+          "startTicks": "370881695",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 0.5863694432191551,
+        "unit": "s11c-guard-27abf44217ed",
+        "stderrBytes": 536,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 0.5165750212036073,
+          "childPid": 467097
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-27abf44217ed.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8933376,
+      "kernelCgroupHWMBytes": 70918144,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/child-outcome.json",
+          "bytes": 102,
+          "sha256": "76a81f45e89deb22e83c3aba63c5e939a7865210b15a42e3ddb59fdd4c094f48"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/effective-limits.json",
+          "bytes": 594,
+          "sha256": "9c60aefce85f1da534432a7ee33fda16a687b6fc4b5ce3cfc5fb0f8bf4cfd588"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/invocation.json",
+          "bytes": 1071,
+          "sha256": "4bbfe3f3c2ba329403c5e52c3043431023875452c39b2bca2c915375eeca8647"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/limit-validation.json",
+          "bytes": 676,
+          "sha256": "f536b16eddf5e48594efe720a195c817782485a8f8ffd8c62cb4251050cdc622"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/outcome.json",
+          "bytes": 273,
+          "sha256": "9d238b975bf500fa70881e3a26fa26226e95ed5ff27f38d49d3e4e2c700479a1"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "a2ba535bfa0e4124c1cd6825b1051ccfee5acbc91074f19d02c1fcf38c3a1315"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/stderr",
+          "bytes": 536,
+          "sha256": "74a7dbd3063a6a9bade66a938b398acfb667e9b2af98beb3e469879004183ae6"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame/stdout",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "failure": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/path_a_stage2_a2_feedback_frame.py\", line 28, in <module>\n    if __name__==\"__main__\":main(Path(sys.argv[1]))\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/path_a_stage2_a2_feedback_frame.py\", line 21, in main\n    s.factor(s.det(s.Matrix([[sl,s.I*kk*ent],[s.I*kk*w,ent*sl]])))})\n                                                     ^\nNameError: name 'w' is not defined\n"
+    },
+    {
+      "id": "path_a_stage2_a2_figure",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_figure.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+          "software/stage1_solver/reports/figures/path_a_stage2_a2.png"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-4d03c86950e3",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:27:20.884336+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_figure",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55626964992,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 452098,
+          "startTicks": "370779008",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.150486335158348,
+        "unit": "s11c-guard-4d03c86950e3",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.067483298946172,
+          "childPid": 452150
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-4d03c86950e3.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8982528,
+      "kernelCgroupHWMBytes": 89309184,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/child-outcome.json",
+          "bytes": 101,
+          "sha256": "406c38c72d5c16c6dcca5aedd87c35b5dd2b0595c0c9a4ecc62cc015325d0216"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/effective-limits.json",
+          "bytes": 594,
+          "sha256": "cd51e4df80f7be75df5d13c03bb24c981820bac7633d091c19019e16b69bf068"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/invocation.json",
+          "bytes": 1095,
+          "sha256": "1f68f3c600be12f04fd0b7094cc8dfd2f3a37c0a75ccf253233b46d06ecbf0b3"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/limit-validation.json",
+          "bytes": 676,
+          "sha256": "f89c440112ecf2ed655032d6933e0472923655ee3d821921b56725a98c92586d"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/outcome.json",
+          "bytes": 269,
+          "sha256": "be27e0a470fa4488c57db7e2d806bf59f90960e7eb7d894918899c8bab7fd97a"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "0b416ce5fdba039ca6c6fdaa0ade4407a027171c7d15d0d2ba376156a0dbd93b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_figure/stdout",
+          "bytes": 90,
+          "sha256": "2479f159cde135548ee325c48d8e2ff830a813a97280512a13b5695ce98ed953"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_invariant_flrw",
+      "invocation": {
+        "command": [
+          "python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_invariant.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/invariant_flrw.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-00d8d498a6cf",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:25:09.047284+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_invariant_flrw",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55397625856,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 449884,
+          "startTicks": "370765826",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 5.036464447155595,
+        "unit": "s11c-guard-00d8d498a6cf",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 4.96935759158805,
+          "childPid": 449890
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-00d8d498a6cf.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 65261568,
+      "kernelCgroupHWMBytes": 68145152,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 4,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/child-outcome.json",
+          "bytes": 100,
+          "sha256": "4b8b8d6cb0712dbc072cb3e5c36418e06559928954798297152690dc9b91abe7"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/effective-limits.json",
+          "bytes": 594,
+          "sha256": "bf5757e746dae8ea79e94dd8d4d32b97ca30b90915cc1dbb05f3394f1bc6efe7"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/invocation.json",
+          "bytes": 1070,
+          "sha256": "e8b5e512439b6c06f1315685ac26e9e5b10c970914c0b0112dd11e6cf480d200"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/limit-validation.json",
+          "bytes": 676,
+          "sha256": "0ea9abcdc8ec6ff851b16b22767d0b36167eeb61a2a38e44a115e56422772fc9"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/outcome.json",
+          "bytes": 268,
+          "sha256": "87e7f0c40765352a9ef615341f70a7bf9e58cb88402512a1071f5692c8398b63"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/resource-samples.jsonl",
+          "bytes": 1590,
+          "sha256": "4b3d8b199f6bebb6c0d7b0f2e23fffc1911fee898751cb1305eefbfc43e430a9"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_invariant_flrw/stdout",
+          "bytes": 10279918,
+          "sha256": "128a17c6a6e9d721790c16f14f6299eb63999126dd30b50b81fefd813910b342"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_measure",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_measure.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/summary.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-c6942b5c2a8b",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:27:11.949054+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_measure",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55617658880,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 451919,
+          "startTicks": "370778116",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.43371228920295835,
+        "unit": "s11c-guard-c6942b5c2a8b",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.36637292383238673,
+          "childPid": 451926
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c6942b5c2a8b.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 9175040,
+      "kernelCgroupHWMBytes": 27721728,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/child-outcome.json",
+          "bytes": 103,
+          "sha256": "3a4dd920d197677f736813f33234a170225cf5cc0b3e36a9ec837f308f75f6fb"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/effective-limits.json",
+          "bytes": 594,
+          "sha256": "1519787079abc023bc7ff63edd2d1ee21ea7d01778215bb9ae5498d3f0e1c7f2"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/invocation.json",
+          "bytes": 1110,
+          "sha256": "73c42bb2acadfef62432b14f30ae1cff15d6870c64bfc8290f03d93997a549a8"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/limit-validation.json",
+          "bytes": 676,
+          "sha256": "538dbf7342ddc25faee8acc901fae5db7f67bb48d31dbf7efa3e0d0999d15ad2"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/outcome.json",
+          "bytes": 273,
+          "sha256": "5e209719e056c78590960ca6db516a5cda08cb9d0b105b20848a39634b0f5a97"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "f99c9638af446984287b46de30af3ca025016dac786da09aebbe947a828b2a89"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_measure/stdout",
+          "bytes": 204373,
+          "sha256": "c5d18c43d4965635c9a07d8e9b55577a19056bb30e9479d2db4bf72d25d6d654"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_observables",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_observables.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/observables.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-7066998f7d82",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:42:37.539419+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_observables",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55849308160,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 465393,
+          "startTicks": "370870675",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.836472705937922,
+        "unit": "s11c-guard-7066998f7d82",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.7670417740009725,
+          "childPid": 465401
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-7066998f7d82.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 9674752,
+      "kernelCgroupHWMBytes": 29556736,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/child-outcome.json",
+          "bytes": 102,
+          "sha256": "55ab91fcd0b573644f7129f9566272d116dbdfc6ff912ca5e800d7061ca8ae7b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/effective-limits.json",
+          "bytes": 594,
+          "sha256": "df5c18cc4e48132611dc9bb8b6e19e690284a1679ed9a39552f0726878d81edf"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/invocation.json",
+          "bytes": 1122,
+          "sha256": "5cd5af1c763ec4902bbb8a5621133c0f1c65861b4441c1c790a26c3cf0464951"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/limit-validation.json",
+          "bytes": 676,
+          "sha256": "a6add196b3388033a095f4338e16e26fd055711d21f8b95802ede5a0f389a633"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/outcome.json",
+          "bytes": 270,
+          "sha256": "752cb86f7efd6c396eb8981c7074875484fa2f9cd85e83488ffaebd9832a3bd7"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "1b4818f1c63f7f2de6e79a2091b4154127164d963bd59ca27f063382f6cfb498"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_observables/stdout",
+          "bytes": 442790,
+          "sha256": "9f915a4c6cc78069f3f02e21ccc9336b36c5a9c83fae539662d3ae0d8be4fbe9"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_projected_figure",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_projected_figure.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+          "software/stage1_solver/reports/figures/path_a_stage2_a2.png"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-d9176a0d790d",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 6,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:41:35.912217+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_projected_figure",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 2147483648,
+        "outstandingHeadroomBytes": 1994314152,
+        "hostAvailableBytes": 55666618368,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [
+          "s11c-guard-49376fd12a26.service"
+        ],
+        "owner": {
+          "pid": 464468,
+          "startTicks": "370864512",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.6418484840542078,
+        "unit": "s11c-guard-d9176a0d790d",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.5680083828046918,
+          "childPid": 464476
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-d9176a0d790d.service",
+        "nice": 0,
+        "affinity": [
+          6
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "6",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 9191424,
+      "kernelCgroupHWMBytes": 79249408,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/child-outcome.json",
+          "bytes": 102,
+          "sha256": "137b0ef13505aeb06220a843c17137d5dfca01d051f3a1a3a170226208e57dbc"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/effective-limits.json",
+          "bytes": 594,
+          "sha256": "0c09b38819e58d6875b4ebee84007682ff9598b639805b142bcdd1e77ea10848"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/invocation.json",
+          "bytes": 1174,
+          "sha256": "6651d850ccc3e918c93321ea2f1689ac273e3771c106a126734a6f3400993bad"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/limit-validation.json",
+          "bytes": 676,
+          "sha256": "7eb96487e4ac959042aa0c1fc0669bc3230e21c98304a3ade55c94592333701b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/outcome.json",
+          "bytes": 271,
+          "sha256": "24f62ace76c3a316cb95ca4ba0763f130b05201501699c455cb68dac93af6543"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "3c1b5e88f844a868d62ce8a940525ed8c0dc255bec5d250a3d1ccc3a0c66fc67"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_figure/stdout",
+          "bytes": 111,
+          "sha256": "26884be9a9700f00d51d6fed7ad9618d755a8e6281c50c93e42bb6fa063dffdc"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_projected_measure",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_projected_measure.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projection.jsonl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projection_summary.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-f99c61d3d366",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:34:06.133478+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_projected_measure",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55724875776,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 458653,
+          "startTicks": "370819534",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.6838727239519358,
+        "unit": "s11c-guard-f99c61d3d366",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.6167073817923665,
+          "childPid": 458659
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-f99c61d3d366.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 9887744,
+      "kernelCgroupHWMBytes": 28770304,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/child-outcome.json",
+          "bytes": 102,
+          "sha256": "f8f559d1798ef0f7553bfd2a9aaa9cd5ca32fd0af71ac696a3617011d98c5ab7"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/effective-limits.json",
+          "bytes": 594,
+          "sha256": "8896e657f742a764f3f411c36c61f1b1d183fb67e7093971421924a622e33ce2"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/invocation.json",
+          "bytes": 1158,
+          "sha256": "7ddd03ae2575a3f346b4e4c3a74e0d1816e7ae466d6d46196551dbf768133f75"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/limit-validation.json",
+          "bytes": 676,
+          "sha256": "fce4eaf1ce0291ef36164464ce7d1427885164b4e0a8168367fcd58b8b75bcf3"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/outcome.json",
+          "bytes": 271,
+          "sha256": "57bb8f16263003f859cad207305e6536d475b5b0757dd18e45a39d8feb3413d9"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "4c2e1c274426aee29d73502cb01e99bb7d332b2b2f654b9cb571460bcf077c72"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projected_measure/stdout",
+          "bytes": 490605,
+          "sha256": "0a779a852151eb06c4484414cae6bcec44913f4b679728fe6804670c11df9893"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_projection",
+      "invocation": {
+        "command": [
+          "python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_projection.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projection.jsonl",
+          "software/stage1_solver/tools/path_a_stage2_a2_projection_config.json"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-2a30f4e7deb2",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:30:21.404648+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_projection",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55567474688,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 454489,
+          "startTicks": "370797061",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 62.208332187030464,
+        "unit": "s11c-guard-2a30f4e7deb2",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 62.132714728824794,
+          "childPid": 454495
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-2a30f4e7deb2.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 126812160,
+      "kernelCgroupHWMBytes": 128647168,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 33,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/child-outcome.json",
+          "bytes": 102,
+          "sha256": "bcc7a2fc1e19607c608d98bde60e8061c74bfa0719d4bc1a5907c3d1a512681c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/effective-limits.json",
+          "bytes": 594,
+          "sha256": "ab7ec2c83ccd47335201b501733ea4eb8ae35558931a8e82cf0607d74e3ba14a"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/invocation.json",
+          "bytes": 1205,
+          "sha256": "cf7bb30fd32eb853eaf720cc8dbfb2e290b6c388d74bc818d006bebc42d544be"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/limit-validation.json",
+          "bytes": 676,
+          "sha256": "397fda3845349356e5f1f9664f678fb6a6d70abd5e307b8f3a4639865f796b77"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/outcome.json",
+          "bytes": 271,
+          "sha256": "b60ed50d0460c25ecef4921dff3c670b068b5611d828c4c924821112fcc877ab"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/resource-samples.jsonl",
+          "bytes": 13163,
+          "sha256": "38d359a906fb2d268c17619c1b98e706209276cbef8079e2b4f1b526982fdb32"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_projection/stdout",
+          "bytes": 34366371,
+          "sha256": "7d932c0d17fed433ab02ddd461fb6875ecfe5e97905c8d6150693285ff43e623"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_sources",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_sources.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/sources.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-c200fdcf20e6",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:20:43.540813+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_sources",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55495450624,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 445870,
+          "startTicks": "370739275",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.4372857101261616,
+        "unit": "s11c-guard-c200fdcf20e6",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.3663168279454112,
+          "childPid": 445876
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c200fdcf20e6.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 10387456,
+      "kernelCgroupHWMBytes": 64114688,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/child-outcome.json",
+          "bytes": 102,
+          "sha256": "0cb34d22ea85378576ea0f0d8b09de7756b041e250f5ded02cd64839ca784f31"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/effective-limits.json",
+          "bytes": 594,
+          "sha256": "e884215629fb4e7db450e7c12b2ba1a0212d9f6a9851cdd7aa2de1bfe380679a"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/invocation.json",
+          "bytes": 1044,
+          "sha256": "2069832015efc622f459dabe1c914245160ef1bd0e5b427544f10265dff1bb7e"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/limit-validation.json",
+          "bytes": 676,
+          "sha256": "a6a57f934e9c9fc06bddd5922e6db08a5403ea11a4ca91e3d4558c6bbcb5c308"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/outcome.json",
+          "bytes": 271,
+          "sha256": "13664120fa547eb33e1e70f94bd02c7576b8f6afa71ed750f327409511b56878"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/resource-samples.jsonl",
+          "bytes": 794,
+          "sha256": "6213d690c958ae74dc95c6ddf815c6a42dfb53e398239a3c3f5b37cadbec3056"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sources/stdout",
+          "bytes": 233340,
+          "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_sympy_covariance",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_covariance.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/covariance_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-f68f7a5d96ee",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:44:04.077636+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_sympy_covariance",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55632617472,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 466691,
+          "startTicks": "370879329",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 1,
+        "wallSeconds": 0.7394130467437208,
+        "unit": "s11c-guard-f68f7a5d96ee",
+        "stderrBytes": 1125,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 1,
+          "guardReason": null,
+          "wallSeconds": 0.6668592551723123,
+          "childPid": 466697
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-f68f7a5d96ee.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8908800,
+      "kernelCgroupHWMBytes": 71696384,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/child-outcome.json",
+          "bytes": 102,
+          "sha256": "60d00ddd3437f72cc8b00031744d94a3d72084e65ed92420648ff2fa2bb470ca"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/effective-limits.json",
+          "bytes": 594,
+          "sha256": "e9bd908cc472456b200849201d29253d78980c6a5903596f23daff0f71fb8016"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/invocation.json",
+          "bytes": 1065,
+          "sha256": "9e2dcf729af24b8c0930bd4e081de2d8811a120b1a71d6cdad3251b52a45d8e3"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/limit-validation.json",
+          "bytes": 676,
+          "sha256": "721834316ee7b7ee3fb11b0a35fcedf08f60436fe6af5ef5c9f4d940bb77735d"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/outcome.json",
+          "bytes": 274,
+          "sha256": "610c7c060d5d5277c48099664e294d7f3bcb1164b59ab210b34742ade53f77e6"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "a11e3a75b3bbc52d9871bdad74eca6f1a0a140a65b49731f8057992b449d7551"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/stderr",
+          "bytes": 1125,
+          "sha256": "0a542939a9c369f34e5562e921adb71b919164c0e60c3ca67cf8d71795ac8c61"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_covariance/stdout",
+          "bytes": 1701,
+          "sha256": "2b55ef6d3f017f173683aea38732c7dff43a1f187460fd440291ddf39997f77e"
+        }
+      ],
+      "failure": "Traceback (most recent call last):\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/path_a_stage2_a2_covariance.py\", line 60, in <module>\n    if __name__==\"__main__\":main(Path(sys.argv[1]))\n                            ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/path_a_stage2_a2_covariance.py\", line 49, in main\n    emit(\"feedback_local_frame\",{\"vacuum_temporal\":(sl+rate)*dv,\n  File \"/var/projects/toy_physics/software/stage1_solver/tools/path_a_stage2_a2_covariance.py\", line 11, in emit\n    line=json.dumps({\"object\":k,\"value\":v},default=str)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/__init__.py\", line 238, in dumps\n    **kw).encode(obj)\n          ^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 200, in encode\n    chunks = self.iterencode(o, _one_shot=True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/encoder.py\", line 258, in iterencode\n    return _iterencode(o, 0)\n           ^^^^^^^^^^^^^^^^^\nTypeError: keys must be str, int, float, bool or None, not Symbol\n"
+    },
+    {
+      "id": "path_a_stage2_a2_sympy_parents",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_parents.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/parents_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-9f1efb4a2a48",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:17:04.738685+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_sympy_parents",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55537070080,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 442449,
+          "startTicks": "370717395",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.6838341499678791,
+        "unit": "s11c-guard-9f1efb4a2a48",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.616786960978061,
+          "childPid": 442457
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-9f1efb4a2a48.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8704000,
+      "kernelCgroupHWMBytes": 54853632,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/child-outcome.json",
+          "bytes": 101,
+          "sha256": "f33d604b5260c56fc9c3dd944b9b20acb58c8b219fe4bcd4610188556c77f916"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/effective-limits.json",
+          "bytes": 594,
+          "sha256": "e38cf398fa434cf52fced6b01782f2536c4df6972d2da947334ac780aa4c2fed"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/invocation.json",
+          "bytes": 1056,
+          "sha256": "2c11a66a8afc6e74c8974a838a8cb404f04c10d33fbc4ff4459dc369ce33c8fa"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/limit-validation.json",
+          "bytes": 676,
+          "sha256": "aa011ff8b69479a75a27d56c4e338995d235868b11f755d61a5cf2cdfabe4d54"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/outcome.json",
+          "bytes": 270,
+          "sha256": "d9d61dee8856afdf12649a40ab7171797d6df8f80c0162635977a44b1fa98834"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "2f7731db7ba7b26de60dbf083ccab3fac1c3adb7168687de5bf600644b097ab6"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_parents/stdout",
+          "bytes": 4999,
+          "sha256": "38f8a176ca76d56b7ffa8c64c516f172cb8daa636ba95e8730f2491500dc9e92"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_sympy_perturbations",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_flrw_perturbations.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/perturbations_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-114346e75954",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:23:29.091811+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_sympy_perturbations",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55655030784,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 448268,
+          "startTicks": "370755829",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.6919493260793388,
+        "unit": "s11c-guard-114346e75954",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.6166806197725236,
+          "childPid": 448274
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-114346e75954.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8826880,
+      "kernelCgroupHWMBytes": 54398976,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/child-outcome.json",
+          "bytes": 102,
+          "sha256": "f66e578dc25014e77554bd516d6b0ebad1e8eb8aa2b4a54683a6451f07dac1ea"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/effective-limits.json",
+          "bytes": 594,
+          "sha256": "f3d72d72afe06dcf6b3ee8dbe6a049b4569a267a3f666e26d3a45a72fb972bce"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/invocation.json",
+          "bytes": 1079,
+          "sha256": "ac79df6551444f782df6d63dc62139aad91b1da1f15b626621e651f9cef01284"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/limit-validation.json",
+          "bytes": 676,
+          "sha256": "b41f38b96aa77adfbaaf0401a4d4f3bef51994c19979ab78cf3f1ddf435c77a0"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/outcome.json",
+          "bytes": 271,
+          "sha256": "ae15f49ad6ab1287a4e3ad39ff782d9ccfb5e6279331603133da1deb2ec591ae"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "6848db53708d414d034296162cbe1a6a2121b5ad422f3e652c48c17629808cde"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_perturbations/stdout",
+          "bytes": 2391,
+          "sha256": "a6d16a3882c9e3a7f3e653fd8315cfef3edacba480f82ca38f515f62d7711a6e"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_sympy_projected",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_projected_identities.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projected_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-653bbaadc0d6",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:32:43.735479+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_sympy_projected",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55490220032,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 457531,
+          "startTicks": "370811294",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.5347162568941712,
+        "unit": "s11c-guard-653bbaadc0d6",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.46656957687810063,
+          "childPid": 457537
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-653bbaadc0d6.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 9404416,
+      "kernelCgroupHWMBytes": 55189504,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/child-outcome.json",
+          "bytes": 103,
+          "sha256": "782935c3db96698f0ff8c91e545c3b9ca9ae6ee591412070ea8b6a3105d39b2c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/effective-limits.json",
+          "bytes": 594,
+          "sha256": "c2d3803e4306e98ea501439d239f8d57a5e0c7cd016013fc6573b2fba64f43e4"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/invocation.json",
+          "bytes": 1073,
+          "sha256": "89b78135c9be123976a5a47c80345ab7b58959f7cbd925ecb6f95cfe1448c1bb"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/limit-validation.json",
+          "bytes": 676,
+          "sha256": "bebd3411453ca960cfb3dd1863c1dfe2337c0c0f5c2e1822b6ea7ef3711ee52e"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/outcome.json",
+          "bytes": 272,
+          "sha256": "fb2e46b5d69561b31feddba4fa2d2f7dac5ed9ba6bf8bdf5c763b5834c8827bb"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "d9c65f1b86f0fa78b8625cf1b63a780bf377b56ea774550befdc5f3c5d9b477e"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_projected/stdout",
+          "bytes": 1818,
+          "sha256": "fbf965fc29ba9949eeedb6030329f1b55d0ab554b018447ee91eb5bb726dec5b"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_sympy_response",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_response.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/response_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-e5770d57a2ad",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:19:44.449425+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_sympy_response",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55427932160,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 444704,
+          "startTicks": "370733366",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.8371781520545483,
+        "unit": "s11c-guard-e5770d57a2ad",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.7669553449377418,
+          "childPid": 444710
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-e5770d57a2ad.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8945664,
+      "kernelCgroupHWMBytes": 55185408,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/child-outcome.json",
+          "bytes": 102,
+          "sha256": "62c1c2fd1c501c6ae1e57794e1b8fc7da528f6e3f27acdeee82f9a77a301538c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/effective-limits.json",
+          "bytes": 594,
+          "sha256": "8326c5d68ac0aeee30902175ea40158e982ffc67b419e185be668be2cde97761"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/invocation.json",
+          "bytes": 1059,
+          "sha256": "9dcb4bfb33bce600cf901d136e967e973cb88346fcecfd9faa0513877d2bc86a"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/limit-validation.json",
+          "bytes": 676,
+          "sha256": "378baa95dfffd0942b11ad82796484364146ca878165742fc58977fc9b4388f6"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/outcome.json",
+          "bytes": 271,
+          "sha256": "d1bd5831e5397aae3cee2af7d102102e62b34996dcf8f3a14170786c1e0628fd"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "57fdb6dad2ddcc6f59fbb1b8767d47a848528286544ef49f536acf9af8ab3a0e"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_response/stdout",
+          "bytes": 1898,
+          "sha256": "0861e41d90efc8dee6a137eb7727cbe48c379060c7ccb3d8d83d5aad5a5fce0d"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_sympy_stationary",
+      "invocation": {
+        "command": [
+          "python3",
+          "software/stage1_solver/tools/path_a_stage2_a2_stationary.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/stationary_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-d476a1218b20",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:26:05.542232+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_sympy_stationary",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55657893888,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 450870,
+          "startTicks": "370771475",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.6341596818529069,
+        "unit": "s11c-guard-d476a1218b20",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.5667093931697309,
+          "childPid": 450902
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-d476a1218b20.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8912896,
+      "kernelCgroupHWMBytes": 54398976,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/child-outcome.json",
+          "bytes": 102,
+          "sha256": "7ab68292784be5f707fcb66bbd022b3063bfe6d98b0a64ea209c6e4a21309c5a"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/effective-limits.json",
+          "bytes": 594,
+          "sha256": "836c1c9dfc71ad286cd5043fe1a489a0c286073227ab31ed06ad083e97e1e3ef"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/invocation.json",
+          "bytes": 1065,
+          "sha256": "7cccbb366e8d9e6470f54f9467648358195f9ad0b6da5a1267162a774072c1bb"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/limit-validation.json",
+          "bytes": 676,
+          "sha256": "d7e03846fabfc019f862a8b992c72a457a67151b4f56c8039e7489623897ca83"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/outcome.json",
+          "bytes": 271,
+          "sha256": "9b1721feb3c884530a5126e94588aa03560bd25eb1f83a8f3a35f319fc82bdf2"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "280ac553e3de0353d73331ddab45528f61d82a6be4ce841393f604c6a9e2cf3b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_sympy_stationary/stdout",
+          "bytes": 1809,
+          "sha256": "cd38ab64a44f07f75139965ea8a07f912c031c3baf87e1a2ee1bf3669185a3de"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_turnarounds",
+      "invocation": {
+        "command": [
+          "python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_turnarounds.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/turnarounds.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-49376fd12a26",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:36:05.401157+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_turnarounds",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55435988992,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 460264,
+          "startTicks": "370831461",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 342.37328548403457,
+        "unit": "s11c-guard-49376fd12a26",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 342.3010449199937,
+          "childPid": 460270
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-49376fd12a26.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 286052352,
+      "kernelCgroupHWMBytes": 499138560,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 173,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/child-outcome.json",
+          "bytes": 101,
+          "sha256": "f6e6fe6e433bc423666322d3c0c5d9c1c792252d3d7c06151306b54e56f21b96"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/effective-limits.json",
+          "bytes": 594,
+          "sha256": "d7add4be9707eebb0d41983fe2ef853435fab08defd3951c896079179bc87967"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/invocation.json",
+          "bytes": 1132,
+          "sha256": "bff3c31aab93614a6fa7b58d7208525a7ea37f82b47e4a74c6888f30d20cc13c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/limit-validation.json",
+          "bytes": 676,
+          "sha256": "0df5baed5d86b69ce2c587b020a40d6cd6b7a938947ca0f6ea24d8473be36d1d"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/outcome.json",
+          "bytes": 270,
+          "sha256": "6cb7ae4afcfc759c484633f40d2a1cae6fd4cc92066e3dc0775a7081b6df7f2a"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/resource-samples.jsonl",
+          "bytes": 69121,
+          "sha256": "22a918d52033d669c2be0140c6408351aa71a53be349263ef2b0f20df2865506"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_turnarounds/stdout",
+          "bytes": 2038630,
+          "sha256": "6124b4ff9fe904ebdecd179f52c01e59e42f67edb48f7539d7e46672dbab1790"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_wolfram_covariance",
+      "invocation": {
+        "command": [
+          "wolframscript",
+          "-file",
+          "software/stage1_solver/tools/path_a_stage2_a2_covariance.wl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/covariance_wolfram.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-c8123723877a",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 64,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:44:01.222911+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_wolfram_covariance",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55720108032,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 466532,
+          "startTicks": "370879039",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.5339515539817512,
+        "unit": "s11c-guard-c8123723877a",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.468214113265276,
+          "childPid": 466538
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c8123723877a.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 9953280,
+      "kernelCgroupHWMBytes": 138014720,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/child-outcome.json",
+          "bytes": 101,
+          "sha256": "3695c93e87b920b3f601c8520906b6b18c9fc53036847cccce9512a52d63f3e8"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/effective-limits.json",
+          "bytes": 594,
+          "sha256": "68d345bf8434e1660d78c4fc791d0da71fe6512137c137bad97474664435e4af"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/invocation.json",
+          "bytes": 1088,
+          "sha256": "563eb6ddc418e495146aae6ca871ab1a2d081439eafd03875e4d48c2c818fc85"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/limit-validation.json",
+          "bytes": 676,
+          "sha256": "91fa47638258c4e8026b015335f55561325863f2f34749046549185bcee9c6f7"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/outcome.json",
+          "bytes": 270,
+          "sha256": "fb846675ba6a5c5ae85cab41dda0416e6758c06eb882a7a8b70b98eaa1e5840d"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/resource-samples.jsonl",
+          "bytes": 794,
+          "sha256": "e74328e7e24dfab22e7f6408f5db2da7fa6d9cddbef2c81095d9966f1479e96e"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_covariance/stdout",
+          "bytes": 4485,
+          "sha256": "3cf1c03037166c5a447e4741ac41bc10e22220304ca91344c3a8438f1fe73862"
+        }
+      ],
+      "wolframMessageCount": 0,
+      "kernelMessageMarkerLines": 0
+    },
+    {
+      "id": "path_a_stage2_a2_wolfram_parents",
+      "invocation": {
+        "command": [
+          "wolframscript",
+          "-file",
+          "software/stage1_solver/tools/path_a_stage2_a2_parents.wl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/parents_wolfram.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-7bd5d792eedd",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 64,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:17:13.883120+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_wolfram_parents",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55609782272,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 442655,
+          "startTicks": "370718309",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.616067939903587,
+        "unit": "s11c-guard-7bd5d792eedd",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.5183783401735127,
+          "childPid": 442662
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-7bd5d792eedd.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 124133376,
+      "kernelCgroupHWMBytes": 137998336,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/child-outcome.json",
+          "bytes": 102,
+          "sha256": "1753d33a50839d97cb739d6fa718626489228944c0f44aedd96c81308309c598"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/effective-limits.json",
+          "bytes": 594,
+          "sha256": "c460848d616ce933468eb20c96a59112aaa576aa717581aca1c7695b522b6b29"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/invocation.json",
+          "bytes": 1079,
+          "sha256": "0f6dd58a09c215f1febaaed426e86592bfe44f98df0e574158e6112a4554e4e5"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/limit-validation.json",
+          "bytes": 676,
+          "sha256": "859a2b1e753b1343b8c425695855075a27ecc6af6abc48481b9ddc548dc44d22"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/outcome.json",
+          "bytes": 270,
+          "sha256": "fd46d9b2de5759b1beae3f51dd6b22ceb02e71f87d863933bc7ce49d72e76ec9"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/resource-samples.jsonl",
+          "bytes": 797,
+          "sha256": "b07846f2bc1f3ebf680af6b74ebc0dc4dabd53600fdeea2a02d74b9c67609cff"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_parents/stdout",
+          "bytes": 4335,
+          "sha256": "dd4c7231d24fda4eace5b51192811c2f4c55b26a9c66df386ce62c4306d9fb55"
+        }
+      ],
+      "wolframMessageCount": 0,
+      "kernelMessageMarkerLines": 0
+    },
+    {
+      "id": "path_a_stage2_a2_wolfram_perturbations",
+      "invocation": {
+        "command": [
+          "wolframscript",
+          "-file",
+          "software/stage1_solver/tools/path_a_stage2_a2_flrw_perturbations.wl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/perturbations_wolfram.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-bb33107341b1",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 64,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:23:31.611289+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_wolfram_perturbations",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55565684736,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 448358,
+          "startTicks": "370756082",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.8465605583041906,
+        "unit": "s11c-guard-bb33107341b1",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.769277119077742,
+          "childPid": 448365
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-bb33107341b1.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 15421440,
+      "kernelCgroupHWMBytes": 137805824,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/child-outcome.json",
+          "bytes": 101,
+          "sha256": "d90bfb4e5d389ccdd24040cb354ec31b27141d1cd28ac0e4108329116688774b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/effective-limits.json",
+          "bytes": 594,
+          "sha256": "5e772df0085f8a2bfcd8ab3cfb5c5de396b3aac5bd6224d84be708cc42db3676"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/invocation.json",
+          "bytes": 1102,
+          "sha256": "37a6898e338e092a2f06cc9465017e33533a2cda4abe025ddc5ddb4b0d24287b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/limit-validation.json",
+          "bytes": 676,
+          "sha256": "847d1d0e67b658d7f8204335c05e66d05db48ab78a09a8e93efbe638f53cb961"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/outcome.json",
+          "bytes": 270,
+          "sha256": "d870b4fac71abcb4ab9f8888d927b55d5ef740f75f6d0d96105cb84337dde096"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/resource-samples.jsonl",
+          "bytes": 795,
+          "sha256": "d6f2a322f8b733ae758d5971dd89ad866dfa505b098877903c2d8e801859ac11"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_perturbations/stdout",
+          "bytes": 1323,
+          "sha256": "4783d854ddf15c0b3b7871a8b255f42f1df555528f88e6770bcb479102dd90d9"
+        }
+      ],
+      "wolframMessageCount": 0,
+      "kernelMessageMarkerLines": 0
+    },
+    {
+      "id": "path_a_stage2_a2_wolfram_projected",
+      "invocation": {
+        "command": [
+          "wolframscript",
+          "-file",
+          "software/stage1_solver/tools/path_a_stage2_a2_projected_identities.wl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projected_wolfram.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-9863b4ce32b5",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 64,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:32:41.416734+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_wolfram_projected",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55542611968,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 457440,
+          "startTicks": "370811062",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.5887100212275982,
+        "unit": "s11c-guard-9863b4ce32b5",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.5189070319756866,
+          "childPid": 457450
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-9863b4ce32b5.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8929280,
+      "kernelCgroupHWMBytes": 137748480,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/child-outcome.json",
+          "bytes": 102,
+          "sha256": "7ac708156a5f795a1840015e36a619007ea8b28f5d24226d9b8bb5c75c22b259"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/effective-limits.json",
+          "bytes": 594,
+          "sha256": "7bdc5b509f541f17ec4ab03e544c3db0c3589111759e8bf22d68a8e0f0e92377"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/invocation.json",
+          "bytes": 1096,
+          "sha256": "50897dd42d184aec62eb63fb5821db094fc8bab912135702c78cf43df3d03ad0"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/limit-validation.json",
+          "bytes": 676,
+          "sha256": "c97d260b35355fa8784ddd71b3eb1e56fc8339f28694ac404987f2a4aaba41a1"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/outcome.json",
+          "bytes": 271,
+          "sha256": "6767dc1274da839a6ca35f980357c31f086cc36c6e939aff64e06932f35bda5c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/resource-samples.jsonl",
+          "bytes": 794,
+          "sha256": "534058123568a104dd418dac72a9abde2f633acc4608b7a592d64b99761166d1"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_projected/stdout",
+          "bytes": 931,
+          "sha256": "633aa75f7de1d8a4dce0fd6deb75467237e2a80be9dcd501f7814a13185c66d8"
+        }
+      ],
+      "wolframMessageCount": 0,
+      "kernelMessageMarkerLines": 0
+    },
+    {
+      "id": "path_a_stage2_a2_wolfram_response",
+      "invocation": {
+        "command": [
+          "wolframscript",
+          "-file",
+          "software/stage1_solver/tools/path_a_stage2_a2_response.wl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/response_wolfram.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-d2db57cd99b9",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 64,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:19:46.079738+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_wolfram_response",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55554293760,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 444746,
+          "startTicks": "370733529",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 2.6419272390194237,
+        "unit": "s11c-guard-d2db57cd99b9",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 2.5693491138517857,
+          "childPid": 444752
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-d2db57cd99b9.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 171036672,
+      "kernelCgroupHWMBytes": 181145600,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 3,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/child-outcome.json",
+          "bytes": 102,
+          "sha256": "6248a734d40f83d3bf0af502113a0c936e04268ff464d37b1e5f775031488fb8"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/effective-limits.json",
+          "bytes": 594,
+          "sha256": "46de1f2bd55eea9507837d459f6029ca9af4566629345eb8918b5ecd496c9c3e"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/invocation.json",
+          "bytes": 1082,
+          "sha256": "2c710440b5cf7a8babf18d6f1d26a9b567dbb3e2571c598864ab74300a559b7a"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/limit-validation.json",
+          "bytes": 676,
+          "sha256": "e2e6d890e7378d031f480434e1adb9397fb837c21f2af12b2526a68480e6f4ed"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/outcome.json",
+          "bytes": 271,
+          "sha256": "efbfd2ed608751f702ed9e94c822f5436c76229e8262853c01ede6027ed1b349"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/resource-samples.jsonl",
+          "bytes": 1195,
+          "sha256": "cc1271b523afaf9944696b4304975e092be3d1ed137f7755ab5c504100e00b5b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_response/stdout",
+          "bytes": 1475,
+          "sha256": "dda2650b6d6a3249a5c32968a7a0a93ae994f9e6e4b5e5efc3b7082fc61a7dd2"
+        }
+      ],
+      "wolframMessageCount": 0,
+      "kernelMessageMarkerLines": 0
+    },
+    {
+      "id": "path_a_stage2_a2_wolfram_stationary",
+      "invocation": {
+        "command": [
+          "wolframscript",
+          "-file",
+          "software/stage1_solver/tools/path_a_stage2_a2_stationary.wl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/stationary_wolfram.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-a4871dd5931f",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 64,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T02:26:03.072754+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_wolfram_stationary",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55553941504,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 450790,
+          "startTicks": "370771228",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 2.43725354783237,
+        "unit": "s11c-guard-a4871dd5931f",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 2.371402152813971,
+          "childPid": 450796
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-a4871dd5931f.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 127086592,
+      "kernelCgroupHWMBytes": 138416128,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 3,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/child-outcome.json",
+          "bytes": 101,
+          "sha256": "06a8e8a4a41a5611f2b95f6dec51e35406327a8ee616f8faa4d7630058684d41"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/effective-limits.json",
+          "bytes": 594,
+          "sha256": "65e375d268f7bfc684a4605970facbe0db043b27a674e76a356a1956618a5118"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/invocation.json",
+          "bytes": 1088,
+          "sha256": "d134e014041330d749184c049288ab24c0b67dab486789ce620c5a0eb90ed5c0"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/limit-validation.json",
+          "bytes": 676,
+          "sha256": "b59c04ea9c6f80d975a90d085ef114a20ac74b5df6f155b8682dbc885c72f85c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/outcome.json",
+          "bytes": 268,
+          "sha256": "d2b51ab896d85e9a03bff9ab998806aa71e286ba822eb67c9dd22d3bd54cc96f"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/resource-samples.jsonl",
+          "bytes": 1195,
+          "sha256": "e9c73b7f6b1cdcee3ffc647a7a0a6229e736472d95d6df1fc04f2c7f72d3b4c4"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_wolfram_stationary/stdout",
+          "bytes": 1374,
+          "sha256": "3c726f147744d38c42138158d2760051125a28d4d3439cd66b119fc669877150"
+        }
+      ],
+      "wolframMessageCount": 0,
+      "kernelMessageMarkerLines": 0
+    },
+    {
+      "id": "path_a_stage2_a2_feedback_frame_clean",
+      "invocation": {
+        "command": [
+          "python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_feedback_frame_clean.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/feedback_frame_clean_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-726f766e5eec",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T03:01:00.363562+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_feedback_frame_clean",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55467159552,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 478479,
+          "startTicks": "370980957",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.4838169729337096,
+        "unit": "s11c-guard-726f766e5eec",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.41650446131825447,
+          "childPid": 478487
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-726f766e5eec.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8912896,
+      "kernelCgroupHWMBytes": 53878784,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/child-outcome.json",
+          "bytes": 103,
+          "sha256": "a4dd7f2e14f6a82e9c2211ddb9e7893e67ad8dce34236e6622af3ed0f2e4d519"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/effective-limits.json",
+          "bytes": 594,
+          "sha256": "d95f99cd364d2220cda91bce232ef78667fce5006b472cee7958f2b441f1e973"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/invocation.json",
+          "bytes": 1099,
+          "sha256": "26fe4f14ddbbc6b1e7267d59eaa85dc98ad1a8659316ebaa13cbd043179cecfa"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/limit-validation.json",
+          "bytes": 676,
+          "sha256": "2936038d0e88a20b307a85ecdb70cd91237fb99e6a77a8bc646a31e187f26f8c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/outcome.json",
+          "bytes": 272,
+          "sha256": "2bafa72541f47bd5cd1766f6f685840ffedca9d19f8c351ce0b93a5a7a801022"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "4d604ae3430604990d5d7a52312d8170d1afa8414427443f9567ad62a0ede009"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_feedback_frame_clean/stdout",
+          "bytes": 410,
+          "sha256": "485253573bb948c1efedbfea2037b87a10755fdebb2ced4d62428e4251f5eb14"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_seal_clean",
+      "invocation": {
+        "command": [
+          "/usr/bin/python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_seal_clean.py",
+          "--prepare"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-db9b13526458",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T03:02:41.907863+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_seal_clean",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55382708224,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 479902,
+          "startTicks": "370991113",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.3850030470639467,
+        "unit": "s11c-guard-db9b13526458",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.31635770993307233,
+          "childPid": 479908
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-db9b13526458.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8978432,
+      "kernelCgroupHWMBytes": 19570688,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/child-outcome.json",
+          "bytes": 103,
+          "sha256": "a46a27667e006d1af88df0567afcc597a599071452bebb667f26ea7e2b546942"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/effective-limits.json",
+          "bytes": 594,
+          "sha256": "2c0305ae2390aec15bba56316bc44c46e7425b728d2751abe92d2758b4419e27"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/invocation.json",
+          "bytes": 1006,
+          "sha256": "ace08092421ba2d194efbfdbe5aa532e9e21144a19748a996617fc9896e56299"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/limit-validation.json",
+          "bytes": 676,
+          "sha256": "cf0a33bb54c4b0916c143d199f5ee010b3035e62102160048804c1f1d07d7ee2"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/outcome.json",
+          "bytes": 272,
+          "sha256": "1347db2f7a9da727e07d56185a073f170a0f15b5123bf0107d9ed2d38ff75ea2"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "d426ce2c9fc3f37475d6ea92f9a6a530419454345d4da2daa406ade9b6131928"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_seal_clean/stdout",
+          "bytes": 65,
+          "sha256": "6053be3f9a6ac0ffd5cdd43e3c15852ecb47a0897e869d63870407715167a10f"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_v2b_geodesic_lock_sympy",
+      "invocation": {
+        "command": [
+          "python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_v2b_geodesic_lock.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-3355c0394668",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T03:54:56.753703+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55643582464,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 515441,
+          "startTicks": "371304594",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.0883009587414563,
+        "unit": "s11c-guard-3355c0394668",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.0176287828944623,
+          "childPid": 515447
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-3355c0394668.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8708096,
+      "kernelCgroupHWMBytes": 55021568,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/child-outcome.json",
+          "bytes": 102,
+          "sha256": "f710fee90e637cdcb1fada45804daa44dd3ab6eb876f026cb00f34188c15f337"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/effective-limits.json",
+          "bytes": 594,
+          "sha256": "df9ee09b90cc3472d8dec9410c3b45ce7826ff8a66817dfac756d7b31a4571ad"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/invocation.json",
+          "bytes": 1096,
+          "sha256": "a1387f558f61dc091a4d563dc081c3b9a17e4318954a320b32e958850aa81b9d"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/limit-validation.json",
+          "bytes": 676,
+          "sha256": "ac241d9408089a1e6d744ec4618c9fb386d807606089ec40b1bc69f8686f9a7e"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/outcome.json",
+          "bytes": 271,
+          "sha256": "a8488f6203a6220ad3b56f6517bd347c82c0ea39db893c0af03151417b182f0c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "a7920d6c238facb8b0b2f66ff2704ea3d37f5df4988ac82d4fdcec64f09a7aa9"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_sympy/stdout",
+          "bytes": 2918,
+          "sha256": "b9c7ed58531af6795518e86842f86d15465007578be04b54b49a47fdf07d041b"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_v2b_geodesic_lock_wolfram",
+      "invocation": {
+        "command": [
+          "wolframscript",
+          "-file",
+          "software/stage1_solver/tools/path_a_stage2_a2_v2b_geodesic_lock.wl",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_wolfram.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-5737bbb3c94a",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 64,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T03:55:05.462319+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55307259904,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 515632,
+          "startTicks": "371305467",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.642450866755098,
+        "unit": "s11c-guard-5737bbb3c94a",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.569945537019521,
+          "childPid": 515638
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "64",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-5737bbb3c94a.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 27193344,
+      "kernelCgroupHWMBytes": 143835136,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/child-outcome.json",
+          "bytes": 101,
+          "sha256": "080f7da5f53c022c956bccdc2f83c6124ba218f46b4795041e3ec0ea030266b0"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/effective-limits.json",
+          "bytes": 594,
+          "sha256": "722ba4c76a34d4b60ef419bbf40093b7a0377eb31742f2bb1148a7f9f1380bbd"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/invocation.json",
+          "bytes": 1109,
+          "sha256": "4ceec5202ccb5ff434f798f61391f4b6bb3a6f41d95b5e6ef1d18b020114386b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/limit-validation.json",
+          "bytes": 676,
+          "sha256": "5f00fbeeca70909a4e286a95c3043462fd3a63cf652c10707f18768ab7fec30c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/outcome.json",
+          "bytes": 269,
+          "sha256": "9356757ffe8cddb8fed7020f6b0e69992c24121481c91691680407fce38fbe15"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/resource-samples.jsonl",
+          "bytes": 795,
+          "sha256": "56c799b7d681ee0a2605ef14f20565ce4c43c92b29a6c41093e215a015c40378"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_geodesic_lock_wolfram/stdout",
+          "bytes": 1189,
+          "sha256": "de8c8d2c5bc0c61b7716964a242c3356dce0f86f99e5bdbe567a48bd40cd03da"
+        }
+      ],
+      "wolframMessageCount": 0,
+      "kernelMessageMarkerLines": 0
+    },
+    {
+      "id": "path_a_stage2_a2_v2b_fluid_jets",
+      "invocation": {
+        "command": [
+          "python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_v2b_geodesic_lock.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_sympy.jsonl",
+          "_scratch/path_a_stage2_a2/round1_sympy_first_output/v2b_geodesic_lock_sympy.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-228b839831df",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T03:56:01.825007+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55610720256,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 516476,
+          "startTicks": "371311104",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.5868069757707417,
+        "unit": "s11c-guard-228b839831df",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.5166081083007157,
+          "childPid": 516482
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-228b839831df.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8929280,
+      "kernelCgroupHWMBytes": 54403072,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/child-outcome.json",
+          "bytes": 102,
+          "sha256": "c6c76ea510032f8c30cb749f032ce2da754843533d5469cea2250a872699c4a7"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/effective-limits.json",
+          "bytes": 594,
+          "sha256": "f7ac7fc5ac6076d42f726302049390b15b4fed348674adb2e7b79d8ed506f7e2"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/invocation.json",
+          "bytes": 1176,
+          "sha256": "8ce20fbaa291e30ae23a6a71b720f3b4d940519ffc1d0b9092c4a3bdfd46b1cc"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/limit-validation.json",
+          "bytes": 676,
+          "sha256": "72e8b36ac686380810cd769f64e304e7419cacb9c537e29d8c8239016123e176"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/outcome.json",
+          "bytes": 271,
+          "sha256": "d73e1c7aba129f5521b122444c537c79ec429b0d9577dad7368c08944f8c6814"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "053f79468deb60e057e44f6bbbb42b7337eca4a666a9f917189349c70577f0c1"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_v2b_fluid_jets/stdout",
+          "bytes": 2450,
+          "sha256": "8baa7730149501b9c172ec3ba16c084418b7b8325d56aa6116457e2d4ff9e1d4"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_round1_figure",
+      "invocation": {
+        "command": [
+          "python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_round1_figure.py",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data",
+          "software/stage1_solver/reports/figures/path_a_stage2_a2.png",
+          "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/round1_figure_endpoints.jsonl"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-1545f0d66fad",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T03:57:00.078603+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_round1_figure",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55560486912,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 517265,
+          "startTicks": "371316929",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 1.6935748048126698,
+        "unit": "s11c-guard-1545f0d66fad",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 1.6182412691414356,
+          "childPid": 517271
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-1545f0d66fad.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 8994816,
+      "kernelCgroupHWMBytes": 79241216,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/child-outcome.json",
+          "bytes": 102,
+          "sha256": "d9d29cee929f87c9ceeb50fe8113ae07300b2e9f4863d1b4ab70208b8507b9fc"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/effective-limits.json",
+          "bytes": 594,
+          "sha256": "53d8d69c134c0a45a82603181eddff00bbbb848680cd97157a18cecd7fa34003"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/invocation.json",
+          "bytes": 1215,
+          "sha256": "1321df772805d3c9d44c4a5e4bd57e500d4cdb55312f80fd85f12dcdd98caa2f"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/limit-validation.json",
+          "bytes": 676,
+          "sha256": "f034ade783c1cb61c44281910e083f1cfa45d53505b3f33a90c54b960ec4725b"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/outcome.json",
+          "bytes": 271,
+          "sha256": "b930f25a9088a42312b951044e390c51ffc14c3620d2081adfa0350289831d4c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "e87a7f65dfe439f5e551e4b236742ce3039395da86dfb8c7ba3665b6cd8af54c"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_figure/stdout",
+          "bytes": 2251,
+          "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4"
+        }
+      ]
+    },
+    {
+      "id": "path_a_stage2_a2_round1_seal",
+      "invocation": {
+        "command": [
+          "/usr/bin/python3",
+          "-B",
+          "software/stage1_solver/tools/path_a_stage2_a2_round1_seal.py",
+          "--prepare"
+        ],
+        "cwd": "/var/projects/toy_physics",
+        "unit": "s11c-guard-c32e8c02d283",
+        "seconds": 0,
+        "requestedSecondsArgumentIgnored": 0,
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null,
+        "cpu": 7,
+        "memoryMax": 2147483648,
+        "swapMax": 0,
+        "tasksMax": 32,
+        "minimumHostAvailableBytes": 0,
+        "startedUtc": "2026-12-05T04:02:04.141276+00:00",
+        "pool": "path-a-stage2-a2",
+        "priorityPolicy": "desktop-managed",
+        "logDirectory": "/var/projects/toy_physics/_scratch/s11c/path_a_stage2_a2_round1_seal",
+        "affinityEnforcement": "systemd-and-inherited-process",
+        "reservedBeforeBytes": 0,
+        "outstandingHeadroomBytes": 0,
+        "hostAvailableBytes": 55816826880,
+        "poolMemoryMax": 66571993088,
+        "poolMaxJobs": 8,
+        "activeUnits": [],
+        "owner": {
+          "pid": 520798,
+          "startTicks": "371347336",
+          "bootId": "c3b7b2c7-a5fc-4b45-adf0-6cbde3d609bb"
+        }
+      },
+      "outcome": {
+        "exitCode": 0,
+        "wallSeconds": 0.3948179227299988,
+        "unit": "s11c-guard-c32e8c02d283",
+        "stderrBytes": 0,
+        "limitsVerified": true,
+        "childOutcome": {
+          "exitCode": 0,
+          "guardReason": null,
+          "wallSeconds": 0.31630657287314534,
+          "childPid": 520804
+        }
+      },
+      "limitsVerified": true,
+      "effectiveLimits": {
+        "memory.max": "2147483648",
+        "memory.swap.max": "0",
+        "pids.max": "32",
+        "group": "/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/s11c-guard-c32e8c02d283.service",
+        "nice": 0,
+        "affinity": [
+          7
+        ],
+        "threads": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "NUMEXPR_NUM_THREADS": "1",
+          "VECLIB_MAXIMUM_THREADS": "1",
+          "BLIS_NUM_THREADS": "1"
+        },
+        "nativeAddressSpaceBytes": [
+          2147483648,
+          2147483648
+        ],
+        "systemd.CPUAffinity": "7",
+        "affinityEnforcement": "systemd-and-inherited-process"
+      },
+      "duration": {
+        "verified": true,
+        "actual": {
+          "RuntimeMaxUSec": "infinity",
+          "Restart": "no"
+        },
+        "wallDeadlineSeconds": null,
+        "inactivityDeadlineSeconds": null
+      },
+      "cpuDeadlineRequested": null,
+      "sampledMemoryHWMBytes": 9060352,
+      "kernelCgroupHWMBytes": 19628032,
+      "sampledSwapHWMBytes": 0,
+      "sampleCount": 2,
+      "guardArtifacts": [
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/child-outcome.json",
+          "bytes": 103,
+          "sha256": "e668f6a2266ad35a765158e81b8868441c51f3c81886046a888236847b646f78"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/duration-validation.json",
+          "bytes": 164,
+          "sha256": "b7b9c58dd0ec33f07067967dd624c44127d7066971a4006f06ad57656809d244"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/effective-limits.json",
+          "bytes": 594,
+          "sha256": "57dd547fe950fb46e2d5dbeef7ac3f625b3ced4b16c1129b35bc7e668806d241"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/invocation.json",
+          "bytes": 1008,
+          "sha256": "7974fd18a7fda7b80aa3ebdcd81a29bd9d5d648bbc4ba328369e281f63eacd7f"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/limit-validation.json",
+          "bytes": 676,
+          "sha256": "279090700317ca1b70f873d0b3bf97757ac6a799a1084e2831c1e348e24b8ac8"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/outcome.json",
+          "bytes": 272,
+          "sha256": "8c674305a72ec017b26725e97d723192dc36d3d8362e7ae4657f3243b20b2563"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/resource-samples.jsonl",
+          "bytes": 793,
+          "sha256": "a21174e667ba88143dff33b5903149f4be59b40b3f71a0424d13136aea595bd9"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/stderr",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_scratch/s11c/path_a_stage2_a2_round1_seal/stdout",
+          "bytes": 65,
+          "sha256": "15f61d99455522616ef5ee0e38f385e824eb08f5651b7677093b1e00dd43a1a2"
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "_scratch/path_a_stage2_a2/analysis.prelaunch.sha256",
+      "bytes": 245,
+      "sha256": "ef5f9869e716a3e058f42f6b67c0f21ae0de42909dff66305a9de3e12d516234"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/cosmology.prelaunch.sha256",
+      "bytes": 125,
+      "sha256": "26bfc366be6f91fe91b6663f20534411b1c2ae9ed015481c60062497133fc945"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/covariance.prelaunch.sha256",
+      "bytes": 252,
+      "sha256": "c6fd0fccf56b8763b00a6044520f6a89a754794f99e0a85816f36be341b15180"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/feedback_frame.prelaunch.sha256",
+      "bytes": 130,
+      "sha256": "a93e4640bce7bf1ec7d80f5b16075e4de834c978d1c0e36afba04ab67e76b673"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/invariant.prelaunch.sha256",
+      "bytes": 250,
+      "sha256": "7d9bba5b52d914b78eec1f27652706cc225a7d90eeb5cf809aa2df025aa41f08"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/observables.prelaunch.sha256",
+      "bytes": 127,
+      "sha256": "7a1fc4601ba07a1dcf7fcdeb33c7b88945960f6c3a98339ae90c8adf63f65315"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/parents.prelaunch.sha256",
+      "bytes": 370,
+      "sha256": "d4339bb4985ed90b5fbef9a878abc09c974894670eec78aeb1102689feec2a97"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/perturbations.prelaunch.sha256",
+      "bytes": 268,
+      "sha256": "7689136e174e3677a2d1f814cfec026c9da48f33628782e70dfa21912403065f"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/pre_projection_figure.png",
+      "bytes": 205817,
+      "sha256": "89aa2ff10b62bbba2051486cb83e17033dff01192d042c760cd261204e7e46e2"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/projected_figure.prelaunch.sha256",
+      "bytes": 132,
+      "sha256": "37440f3ede28472d7bfb1d7a84e4783068e9cfc846ca6e577b0f0a3021ba02a3"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/projected_measure.prelaunch.sha256",
+      "bytes": 133,
+      "sha256": "7e90a6c185d2a2e06a5f8374fe92bf1becff8b6ea7e27f8146adb658fc58afc8"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/projection.prelaunch.sha256",
+      "bytes": 386,
+      "sha256": "6dfa2fb066d9343c5781ab036bfdc898c86a106218f3fbd5fc46174268f903c2"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/projection_identities.prelaunch.sha256",
+      "bytes": 272,
+      "sha256": "05e9b4b5dc29dad5664535541bab399fc13e271c7ca22f549abc41d60395d74a"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/response.prelaunch.sha256",
+      "bytes": 248,
+      "sha256": "97830da32da9a8f22dc1a08d906f266dd73945f381e5bab5a83696de04c1d77a"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/sources.prelaunch.sha256",
+      "bytes": 267,
+      "sha256": "23e45f1a2dd711cb3c1d02f2d6bc5d7cf2e3a3fe773b9011d66ab01c9d6e0001"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/stationary.prelaunch.sha256",
+      "bytes": 252,
+      "sha256": "b1ce256cd61ada791ac12c56f8c61acd88b38f91e955fe962199658e893ad964"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/turnarounds.prelaunch.sha256",
+      "bytes": 127,
+      "sha256": "e59289521837cfb2994f836b60b324aa4fc0af6a9caec6788f22cf9cbb058713"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/common_flrw.jsonl",
+      "bytes": 7376666,
+      "sha256": "55a281d2abe9fa111bbe38b44187b4ac54062b8aa0bdb3eb81967759e2c21821"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/covariance_sympy.jsonl",
+      "bytes": 1701,
+      "sha256": "2b55ef6d3f017f173683aea38732c7dff43a1f187460fd440291ddf39997f77e"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/covariance_wolfram.jsonl",
+      "bytes": 4485,
+      "sha256": "3cf1c03037166c5a447e4741ac41bc10e22220304ca91344c3a8438f1fe73862"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/feedback_frame_sympy.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/invariant_flrw.jsonl",
+      "bytes": 10279918,
+      "sha256": "128a17c6a6e9d721790c16f14f6299eb63999126dd30b50b81fefd813910b342"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/observables.jsonl",
+      "bytes": 442790,
+      "sha256": "9f915a4c6cc78069f3f02e21ccc9336b36c5a9c83fae539662d3ae0d8be4fbe9"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/parents_sympy.jsonl",
+      "bytes": 4999,
+      "sha256": "38f8a176ca76d56b7ffa8c64c516f172cb8daa636ba95e8730f2491500dc9e92"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/parents_wolfram.jsonl",
+      "bytes": 4335,
+      "sha256": "dd4c7231d24fda4eace5b51192811c2f4c55b26a9c66df386ce62c4306d9fb55"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/perturbations_sympy.jsonl",
+      "bytes": 2391,
+      "sha256": "a6d16a3882c9e3a7f3e653fd8315cfef3edacba480f82ca38f515f62d7711a6e"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/perturbations_wolfram.jsonl",
+      "bytes": 1323,
+      "sha256": "4783d854ddf15c0b3b7871a8b255f42f1df555528f88e6770bcb479102dd90d9"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projected_sympy.jsonl",
+      "bytes": 1818,
+      "sha256": "fbf965fc29ba9949eeedb6030329f1b55d0ab554b018447ee91eb5bb726dec5b"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projected_wolfram.jsonl",
+      "bytes": 931,
+      "sha256": "633aa75f7de1d8a4dce0fd6deb75467237e2a80be9dcd501f7814a13185c66d8"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projection.jsonl",
+      "bytes": 34366371,
+      "sha256": "7d932c0d17fed433ab02ddd461fb6875ecfe5e97905c8d6150693285ff43e623"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/projection_summary.jsonl",
+      "bytes": 490605,
+      "sha256": "0a779a852151eb06c4484414cae6bcec44913f4b679728fe6804670c11df9893"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/response_sympy.jsonl",
+      "bytes": 1898,
+      "sha256": "0861e41d90efc8dee6a137eb7727cbe48c379060c7ccb3d8d83d5aad5a5fce0d"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/response_wolfram.jsonl",
+      "bytes": 1475,
+      "sha256": "dda2650b6d6a3249a5c32968a7a0a93ae994f9e6e4b5e5efc3b7082fc61a7dd2"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/sources.jsonl",
+      "bytes": 233340,
+      "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/stationary_sympy.jsonl",
+      "bytes": 1809,
+      "sha256": "cd38ab64a44f07f75139965ea8a07f912c031c3baf87e1a2ee1bf3669185a3de"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/stationary_wolfram.jsonl",
+      "bytes": 1374,
+      "sha256": "3c726f147744d38c42138158d2760051125a28d4d3439cd66b119fc669877150"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/summary.jsonl",
+      "bytes": 204373,
+      "sha256": "c5d18c43d4965635c9a07d8e9b55577a19056bb30e9479d2db4bf72d25d6d654"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/turnarounds.jsonl",
+      "bytes": 2038630,
+      "sha256": "6124b4ff9fe904ebdecd179f52c01e59e42f67edb48f7539d7e46672dbab1790"
+    },
+    {
+      "path": "software/stage1_solver/reports/figures/path_a_stage2_a2.png",
+      "bytes": 259838,
+      "sha256": "6dbc116865ddf9de53ab9842114ebc50c35984963796faa494b60ecb88f29a3e"
+    },
+    {
+      "path": "software/stage1_solver/reports/path_a_stage2_a2.md",
+      "bytes": 4044,
+      "sha256": "2982e179f092b2ee76fc1c64bce0d12e1a6ba77425a203d01fc420b7f5a1646c"
+    },
+    {
+      "path": "software/stage1_solver/reports/path_a_stage2_a2_methods.md",
+      "bytes": 34019,
+      "sha256": "2d37ffd855ac059493132bef56505ce4d7c65a405e22de002abdcc197ddf38d4"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_config.json",
+      "bytes": 2032,
+      "sha256": "48df62adb5814acf772d8168991a732c41ba455786905a0eae4f724160230221"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_cosmology.py",
+      "bytes": 6824,
+      "sha256": "ecde6a6bab6de53e7e00276b148be6999942323b4d695d3e00501ec03534bccb"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_covariance.py",
+      "bytes": 3321,
+      "sha256": "da36530e2c0f9b5fc77e1284cfb91dbed4b5445ab8cebcafc72b6e1f0d3969d1"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_covariance.wl",
+      "bytes": 1872,
+      "sha256": "bf15a26dd4b3e7df02b6d497e345426bcc781aca1858393d8de2d4d08dcbd7af"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_feedback_frame.py",
+      "bytes": 1331,
+      "sha256": "81f0e6f00b2cfbbe1843eed68bc10bea2023e33bd96be4ab8e48488822472f93"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_figure.py",
+      "bytes": 3261,
+      "sha256": "5bd5a01f3d301084ef3c21deebad8493a30b678a1ec76488a80cd634b32fe84f"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_flrw_perturbations.py",
+      "bytes": 2999,
+      "sha256": "9379af3262457d9bc081bd902b9be60c5f8d7556812b6f3831a19590fad6d36e"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_flrw_perturbations.wl",
+      "bytes": 2050,
+      "sha256": "49eda50f5c1ddc60e2b3c5aa64256771230eb0a1a08d1d354f1da592b9ec4a9e"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_invariant.py",
+      "bytes": 1856,
+      "sha256": "90aacd8f744f24dea94f3ea210dae7dff8af1cf4b6d33f7e47a3c25a51df8b8b"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_measure.py",
+      "bytes": 4117,
+      "sha256": "3261387416e1153e3fa703e2e3e75f58de675fe533d7c6e66519c0c362dd0efa"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_observables.py",
+      "bytes": 5774,
+      "sha256": "849c36ace9ab749858fa877c0674fcc0b763700a82f8369de468251f6e63466a"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_parents.py",
+      "bytes": 6435,
+      "sha256": "3bda4aab8db0114b766e2f177a59564ce77ff83042b46aff217d4a4d6df657d3"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_parents.wl",
+      "bytes": 4941,
+      "sha256": "e56cbee9f88e36a33cbb1dc3684fe93942ed2d7cc557f2c72cae67f8fc840d54"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_projected_figure.py",
+      "bytes": 3657,
+      "sha256": "a1d3084c05759f8dbae7c035f2504b9177f14de88b782bd8f25d226070cf7473"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_projected_identities.py",
+      "bytes": 3582,
+      "sha256": "605261cc6875e2312569add2a0b27ba4138e9cc21e3cdba7cb92dff3e1321ea8"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_projected_identities.wl",
+      "bytes": 1940,
+      "sha256": "e5fe24cefaf87f859f2c0ccad6608856fda848c0469cfdfd9015729fa80f3825"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_projected_measure.py",
+      "bytes": 3396,
+      "sha256": "3eb07385fb53162505803f0174aaff9d4946077567d25135999b397d3b35766b"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_projection.py",
+      "bytes": 7320,
+      "sha256": "87c96125daab027e422f03bcc6ddc892cc3248f937969beb7de7d4b2a2c97ba6"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_projection_config.json",
+      "bytes": 638,
+      "sha256": "63085eaf0640029aac68bbc54eb227b34af13b80a8401709e2b58246c7f61323"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_response.py",
+      "bytes": 3124,
+      "sha256": "f40e77407dd9ba9b7736632fde06357e429d1f88f631d447485d574540014d50"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_response.wl",
+      "bytes": 2072,
+      "sha256": "01fa348c54ac110bc102fb4dc8a5bba47a9f4d390e161c6d5a9bada867463ef6"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_seal.py",
+      "bytes": 6408,
+      "sha256": "3111bd963ad33f4a66301739708d68f66d7fd3e5e4a2c152b53085e50dcbc0e9"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_sources.py",
+      "bytes": 4304,
+      "sha256": "eea9b232cda41d41cacddfdfd58bbcef59b3be82e8ab2f48627cef07b177186b"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_stationary.py",
+      "bytes": 2195,
+      "sha256": "689c4ab6661f3cb7404524d7adbe76fcb4f65bade0421ec242d05294d2d722fe"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_stationary.wl",
+      "bytes": 1580,
+      "sha256": "ecddedb55b88be83a863593ef786960269cc1e9634fc30b2122c5f1e9699cbd8"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_turnarounds.py",
+      "bytes": 4559,
+      "sha256": "034e1a02e42a68644253242c749b30d0be97a3ddf64753980458d44481b3231e"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_feedback_frame_clean.py",
+      "bytes": 2234,
+      "sha256": "1c2ee54b6c1276750ea2b0f0577eda55c2ae0b54dbdca506d408ebeebe1cb1b6"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_seal_clean.py",
+      "bytes": 8325,
+      "sha256": "5a53257a15dc0e9faf4dba612362475a8fe248e7d25d1b2c3f67c994772ede0c"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/feedback_frame_clean.prelaunch.sha256",
+      "bytes": 136,
+      "sha256": "1230005e93b71225aabaa907f8dfef88e34275174f531888cf67d0359af4ae2c"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_clean.prelaunch.sha256",
+      "bytes": 126,
+      "sha256": "51a3b923e1a7c2d5a887cbc578ef889261c7b9a345c3c5dd32d47a9c940fbbb5"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/feedback_frame_clean_sympy.jsonl",
+      "bytes": 410,
+      "sha256": "485253573bb948c1efedbfea2037b87a10755fdebb2ced4d62428e4251f5eb14"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_feedback_frame_clean/path_a_stage2_a2.json",
+      "bytes": 133767,
+      "sha256": "5c9b147b909e1ae5bbb98c9a68f256af8d681dadc238e5013986f7a9daa54bcb"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_feedback_frame_clean/path_a_stage2_a2.json.sha256",
+      "bytes": 125,
+      "sha256": "bdbadf9b691c08a0007294d13908af01a06fd40d43f1e0aff38e11f646bbc609"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_feedback_frame_clean/path_a_stage2_a2.md",
+      "bytes": 2833,
+      "sha256": "ec416c820b9e6325c13a313060b0db536050dda1fc1d263e8e742c82f8cbe472"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_feedback_frame_clean/path_a_stage2_a2_methods.md",
+      "bytes": 26804,
+      "sha256": "2c2ee6d56d9ffdbb350f5630492ba693969a10224f2e64aa7d009aed6d9d84b3"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/feedback_frame_clean_seal_payload.json",
+      "bytes": 141219,
+      "sha256": "298fe94c033ec1687734fa0b43552481cb60b5106b869ef5ca1fe455cf77b369"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_v2b_geodesic_lock.py",
+      "bytes": 5178,
+      "sha256": "dd3ceb013cb4a7e9c70a2f0e50710ff43e9b11aa316897d1dbea270b814e4943"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_round1_figure.py",
+      "bytes": 5709,
+      "sha256": "e9dd581328f9fb7f2f3ebedeef0c6db4438ab090459eeccebdae5ea33381e797"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_sympy.jsonl",
+      "bytes": 2450,
+      "sha256": "8baa7730149501b9c172ec3ba16c084418b7b8325d56aa6116457e2d4ff9e1d4"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/round1_sympy_first_output/v2b_geodesic_lock_sympy.jsonl",
+      "bytes": 2918,
+      "sha256": "b9c7ed58531af6795518e86842f86d15465007578be04b54b49a47fdf07d041b"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_round1_revision/path_a_stage2_a2_methods.md",
+      "bytes": 27257,
+      "sha256": "eb33fb3369281b61eeab1f9ad73ce14bf9891b1687e1bd038285b0a504c182cd"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/round1_figure.prelaunch.sha256",
+      "bytes": 129,
+      "sha256": "de1707f296c1f715f9d23861ef3d3e8ed67509acda9d716a87344ee3b0206641"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/geodesic_jets.prelaunch.sha256",
+      "bytes": 281,
+      "sha256": "342f28c39a6082f988c940120308bde79588a6f751d27cc233ce48a4632ea610"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_wolfram.jsonl",
+      "bytes": 1189,
+      "sha256": "de8c8d2c5bc0c61b7716964a242c3356dce0f86f99e5bdbe567a48bd40cd03da"
+    },
+    {
+      "path": "software/stage1_solver/reports/path_a_stage2_a2_opus_review_r1.md",
+      "bytes": 11151,
+      "sha256": "d54de18d66f64d387cf437d3c7330227e22250fc9a86e130d9ee3f44478d4fc3"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/round1_seal.prelaunch.sha256",
+      "bytes": 127,
+      "sha256": "2d755f36de3a8d5842ae5cd56e49ea1cb9ee2f0612fa2135aa23bf1779465d1d"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_v2b_geodesic_lock.wl",
+      "bytes": 3261,
+      "sha256": "4f7f7d305a5bb95cf28d102b4d704fbbe6a34e8ccd13f8f2e6c834acf7b4853b"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_round1_revision/path_a_stage2_a2.md",
+      "bytes": 2891,
+      "sha256": "b6b1f8a93b3abeffae5ebcb017a4ca5fe460129d338695f2687456bf4afaaae8"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_round1_revision/path_a_stage2_a2.json.sha256",
+      "bytes": 125,
+      "sha256": "2a3b69fd8110ae56a79ffea643196b15bc133c9ab5099fd585b7fcc9afcb5c53"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_round1_revision/path_a_stage2_a2.png",
+      "bytes": 240867,
+      "sha256": "928de4c996bc9b5e0d6a1e2ff11aad7d807f857d3f36bfca53ed829675217f04"
+    },
+    {
+      "path": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/round1_figure_endpoints.jsonl",
+      "bytes": 2251,
+      "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/geodesic_lock.prelaunch.sha256",
+      "bytes": 266,
+      "sha256": "201189612b78bcd5953eee30654691463101c12beaa3585521eb40649218a22a"
+    },
+    {
+      "path": "software/stage1_solver/tools/path_a_stage2_a2_round1_seal.py",
+      "bytes": 8682,
+      "sha256": "710cd938c32cf9a95555d12dd06f2450f1c4094dd4e4dcb6194a29fc385d9cda"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/round1_sympy_first_output/path_a_stage2_a2_v2b_geodesic_lock.py",
+      "bytes": 4670,
+      "sha256": "c2e25657b99346386686f6d9c575a25dd89ad312f18c4b9e60064859bf9ff907"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/seal_before_round1_revision/path_a_stage2_a2.json",
+      "bytes": 146200,
+      "sha256": "b0243dc9cdef82cf4b74ebabc2b1f49bf0f3dafd760d6b43a77bd505341570db"
+    },
+    {
+      "path": "_scratch/path_a_stage2_a2/round1_seal_payload.json",
+      "bytes": 171773,
+      "sha256": "3bcebf0421f7e1f050fde9e96520c6bb58aa15ef0234f987e1271e56b4ca8fcf"
+    }
+  ],
+  "seal": "The companion .json.sha256 authenticates the manifest itself; the manifest authenticates payloads, local guard artifacts and preserved prelaunch records.",
+  "previousSeal": {
+    "sha256": "b0243dc9cdef82cf4b74ebabc2b1f49bf0f3dafd760d6b43a77bd505341570db",
+    "archive": "_scratch/path_a_stage2_a2/seal_before_round1_revision/path_a_stage2_a2.json"
+  },
+  "supplementalSymPy": {
+    "output": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/feedback_frame_clean_sympy.jsonl",
+    "objects": [
+      "feedback_local_frame",
+      "static_initial_tadpoles"
+    ],
+    "run": "path_a_stage2_a2_feedback_frame_clean"
+  },
+  "sealProtocol": "Guarded preparation verifies the evidence. After guard exit the publisher binds its final receipt, hashes the completed manifest and publishes the pair.",
+  "round1Verdict": "REVISE",
+  "clearanceClaimed": false,
+  "round1Review": {
+    "report": "software/stage1_solver/reports/path_a_stage2_a2_opus_review_r1.md",
+    "reviewedManifestSHA256": "b0243dc9cdef82cf4b74ebabc2b1f49bf0f3dafd760d6b43a77bd505341570db",
+    "verdict": "REVISE",
+    "additionalReviewLaunched": false
+  },
+  "round1Evidence": {
+    "sympy": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_sympy.jsonl",
+    "wolfram": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_wolfram.jsonl",
+    "initialSymPyAttempt": "_scratch/path_a_stage2_a2/round1_sympy_first_output/v2b_geodesic_lock_sympy.jsonl",
+    "initialSymPySource": "_scratch/path_a_stage2_a2/round1_sympy_first_output/path_a_stage2_a2_v2b_geodesic_lock.py",
+    "finiteTimeComparisons": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/round1_figure_endpoints.jsonl",
+    "figure": "software/stage1_solver/reports/figures/path_a_stage2_a2.png"
+  },
+  "sealHistory": [
+    {
+      "sha256": "5c9b147b909e1ae5bbb98c9a68f256af8d681dadc238e5013986f7a9daa54bcb",
+      "archive": "_scratch/path_a_stage2_a2/seal_before_feedback_frame_clean/path_a_stage2_a2.json"
+    },
+    {
+      "sha256": "b0243dc9cdef82cf4b74ebabc2b1f49bf0f3dafd760d6b43a77bd505341570db",
+      "archive": "_scratch/path_a_stage2_a2/seal_before_round1_revision/path_a_stage2_a2.json"
+    }
+  ]
+}

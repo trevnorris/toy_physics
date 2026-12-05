@@ -1,0 +1,51 @@
+{
+	"expressions":{
+		"bv0":"(-6 + 6*f + u)\/(12*u^2)",
+		"bv1":"(-60 + 60*f - 26*u + 36*f*u + 9*f*u^2 + 144*u*x - 144*f*u*x - 72*f*u^2*x + 144*f*u^2*x^2)\/(288*u^2)",
+		"bv2":"-1\/6*(-12 + 12*f - u + 3*f*u)\/u^2",
+		"bv3":"-1\/36*(-30 + 30*f + 2*u + 3*f*u)\/u^2",
+		"bv4":"(-12 + 12*f - 10*u + 12*f*u + 3*f*u^2)\/(12*u^2)",
+		"bv5":"-1\/144*(60 - 60*f - 22*u + 12*f*u + 3*f*u^2)\/u^2",
+		"moment_min":"n\/(24*(3 + 2*n)^2*(5 + 2*n))",
+		"moment_location":"(1 + n)\/(2*(3 + 2*n))",
+		"phi_origin":"1",
+		"psi_origin":"1",
+		"window":"gx*wc + gs*pop*wg",
+		"window_small2":"1",
+		"window_small3":"1",
+		"pv_equivalence":"0",
+		"levinson":"-1",
+		"heat_lead":"2*j",
+		"well_log_derivative":"(-2*j)\/((j - y)*(j + y))",
+		"shift_P":"(g^2*X^2 - 2*delta*xi + 2*c*X*xi + 2*g*qz*X*xi + 2*X^2*xi)\/(2*xi)",
+		"shift_K":"(3*g^2*X + c*xi + g*qz*xi + 6*X*xi)\/xi",
+		"shift_slope":"1",
+		"phase_force":"beta*qz",
+		"euler_lower":"prx - rvx",
+		"acoustic":"(eta + s)*(s^2 + k^2*w)",
+		"time_det":"b^3",
+		"hydrostatic_power":"(1 + w)\/w",
+		"unimod_fixed":"1",
+		"unimod_Hi":"D[(3*delta + li + 3*rho)\/3 \/. -3*(delta - initial + ri), delta]",
+		"global_trace":"0",
+		"dim0":"0",
+		"dim1":"0",
+		"dim2":"0",
+		"dim3":"0",
+		"dim4":"0",
+		"dim5":"0"
+	},
+	"masses":{
+		"heavy":[
+			"4"
+		],
+		"bilayer":[
+			"0",
+			"17031588567420537\/10000000000000000",
+			"202665682741619\/40000000000000",
+			"9788817949028369\/1000000000000000",
+			"396460181224703\/25000000000000"
+		]
+	},
+	"kernel_messages":1
+}

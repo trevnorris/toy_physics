@@ -1,0 +1,32 @@
+{
+  "baseline": "73289231ef96283fe8917db301374f5c97aece05",
+  "provenance": "Explicit user-supplied Stage A1 parent operators and subsequent portal regulator specification; no preregistration accessed",
+  "units": {"time": "substrate t; x0=c*t", "signature": "+---", "Riemann": "opposite-standard Lorentzian; R_L -> +R_E", "Lambda": "inverse length", "M_bulk": "inverse length", "bulk_dispersion": "omega^2=c^2*(k^2+alpha_bulk*k^4/Lambda^2+M_bulk^2)"},
+  "metric": {"K2": "z*(A/2+z*C_nl(-z))", "K0s": "z*(-A+6*z*B_nl(-z))", "rho_vac_total": 0, "determinant": "Gamma_E=+hbar*c/2*Tr log P; log P=-integral ds/s*w(s Lambda^2)*exp(-sP)"},
+  "metric_PV": {"regulator_mass_squared_over_Lambda2": [2,4,6], "physical_weight": 1, "cancel_moments": [0,1,2], "masses_are_absolute": true},
+  "R3": {
+    "eps": ["0.1","0.01","0.001"], "kappa": "sqrt(1+eps)/l0", "a_squared": "eps/(1+eps)",
+    "y": "kappa*w", "y_c": "asinh(1/a)", "b": "(1-a^2*sinh(y)^2)/(1+a^2*sinh(y)^2)",
+    "W_prof": "b^2 for |y|<y_c; zero outside", "operator": "-(W_prof*f')'=lambda*W_prof*f", "domain": "Friedrichs; psi=b*f is Dirichlet at both endpoints; finite transverse kinetic energy",
+    "scalar_tower": {"mass_squared": "m0^2+lambda_n", "multiplicity": "1 for n>=0", "xi": "same xi at every level"},
+    "vector_tower": {"n0": "one massless Maxwell; vector minus two real scalar ghosts", "n_positive": "one Proca per n; vector minus one scalar ghost; equivalently Maxwell plus one xi=0 scalar", "Aw_zero_mode": "excluded by divergent integral 1/W_prof"},
+    "Dirac_tower": {"superpotential": "-d_w log b", "mass_squared": "mhalf^2+lambda_n", "multiplicity": "one 4-component Dirac at n=0; two at n>=1", "pair_mass_matrix": "W_sup*sigma3+mhalf*sigma1"},
+    "windows": ["sharp", "smooth_n2"], "cutoff": "kappa", "requested_initial_tail_criterion": "exp(-lambda_N/kappa^2)<1e-16", "verify": "double N and refine the Sturm-Liouville mesh",
+    "fem_elements": [256,512,1024], "eigenvalues_per_mesh": 80, "independent_FD_intervals": [512,1024], "gauss_points_per_element": 8
+  },
+  "populations": {
+    "Pop-S0": {"N0":1,"xi":["0"],"m_over_Lambda":["0","0.01","0.1","0.5"]},
+    "Pop-Sxi": {"N0":1,"xi":["-1/2","1/12","1/6"],"m_over_Lambda":["0","0.1"]},
+    "Pop-D": {"Nhalf":1,"m_over_Lambda":["0","0.1"]},
+    "Pop-M": {"N1":1}, "Pop-PathB": {"N0":5,"N1":1,"xi":"0"},
+    "Pop-Mix1": {"N0":4,"Nhalf":1,"N1":1,"xi":"0"}, "Pop-Mix2": {"N0":10,"Nhalf":1,"N1":1,"xi":"0"}
+  },
+  "portals": {
+    "M_bulk_over_Lambda": ["0","0.1","1","10"], "alpha_bulk": [0,1],
+    "P1": {"brane": "massless Dirac with kinetic hbar*c*i*gamma.d", "bulk": "real scalar; Euclidean denominator k4^2+kvec^2+alpha*kvec^4/Lambda^2+M_bulk^2", "interaction": "-g_bulk*sqrt(hbar*c)*chi_B*bar(psi)*psi", "speed_shift": "Zs-Z0 for self-energy normalized by the tree fermion kinetic coefficient"},
+    "P2": {"brane": "Maxwell -F^2/(4 mu0)", "bulk": "complex charged scalar", "D": "partial+i*q_bulk*Abar/hbar", "g_bulk": "q_bulk*sqrt(mu0*c/hbar)", "Euclidean_operator": "-D4^2-Dvec^2+alpha/Lambda^2*(Dvec^2)^2+M_bulk^2", "proper_time_Gamma_sign_as_supplied": "+hbar*c integral_(1/Lambda_pt^2)^infinity ds/s Tr exp(-sP)", "sign_note": "This supplied P2 proper-time sign is opposite +hbar*c Tr log P. Preserve the distinction in output; do not silently change it."},
+    "PV": {"mass_pairs_over_Lambda": [[20,40],[40,80],[80,160],[160,320]], "weights": ["1","-(M2^2-Mbulk^2)/(M2^2-M1^2)","(M1^2-Mbulk^2)/(M2^2-M1^2)"], "regulated_lines": "bulk scalar only; same alpha and gauge-covariant vertices for all masses", "cancel_moments": [0,1]},
+    "proper_time": {"Lambda_pt_over_Lambda": [1,2,4,8], "P1_domain": "s1,s2>=0; s1+s2>=1/Lambda_pt^2; full propagators", "P2": "full gauge-covariant operator heat trace"},
+    "speed_shift_bound": "1e-15"
+  }
+}

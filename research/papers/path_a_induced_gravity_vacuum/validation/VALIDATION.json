@@ -1,0 +1,2836 @@
+{
+  "baseline": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+  "total": 707,
+  "passed": 707,
+  "failures": [],
+  "checks": [
+    {
+      "check": "baseline + five immutable commits",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/P5/ledger.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/P5/ledger.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot scripts/s11c_guarded_run.py",
+      "passed": true
+    },
+    {
+      "check": "git blob scripts/s11c_guarded_run.py",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/path_a_stage1_a1_parent_config.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/path_a_stage1_a1_parent_config.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/path_a_stage2_a2_config.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/path_a_stage2_a2_config.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/path_a_stage2_a2_projection_config.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/path_a_stage2_a2_projection_config.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/path_a_stage3_a3a_config.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/path_a_stage3_a3a_config.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/report.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/report.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/report_opus_review_r3.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/report_opus_review_r3.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/report_continuum_pole.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/report_continuum_pole.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/report_retarded_domain.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/report_retarded_domain.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/r3_scalar_stieltjes.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/r3_scalar_stieltjes.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/r3_scalar_stieltjes.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/scalar_stieltjes_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/scalar_stieltjes_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/scalar_stieltjes_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/r3_pole_refined8192_eps0p1_s0_fr_n5.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/tensor_compare.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/tensor_compare.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/tensor_compare.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/parent_audit_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/parent_audit_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/parent_audit_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/bv_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/bv_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/bv_sympy.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/bv_wolfram_clean.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/bv_wolfram_clean.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/bv_wolfram_clean.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/sharp_all_domains.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/sharp_all_domains.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/sharp_all_domains.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/sharp_retarded_obstruction.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/sharp_retarded_obstruction.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/sharp_retarded_obstruction.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/capped_report_summary.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/capped_report_summary.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/capped_report_summary.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/final_figure_data.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/final_figure_data.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/final_figure_data.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/r3_spectrum.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/r3_spectrum.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/r3_spectrum.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/r3_scalar_cut_final_assessment_mesh65536.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/r3_scalar_cut_final_assessment_mesh65536.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/r3_scalar_cut_final_assessment_mesh65536.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/euclidean_monotonicity.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/euclidean_monotonicity.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/euclidean_monotonicity.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/portal_p1_m0.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/portal_p1_m0.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/portal_p1_m0.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/portal_p1_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/portal_p1_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/portal_p1_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/portal_p2_m0.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/portal_p2_m0.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/portal_p2_m0.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/portal_p2_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/portal_p2_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/portal_p2_m0p1.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/portal_p2_m1.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/portal_p2_m1.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/portal_p2_m1.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A1/portal_p2_m10.json",
+      "passed": true
+    },
+    {
+      "check": "annex object evidence/A1/portal_p2_m10.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A1/portal_p2_m10.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/report.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/report.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/projection_summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/projection_summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/round1_figure_endpoints.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/round1_figure_endpoints.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/sources.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/sources.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/stationary_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/stationary_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/stationary_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/stationary_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A2/projected_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A2/projected_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/report.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/report.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/report_opus_review_r2.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/comparison_clean.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/comparison_clean.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/checks_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/checks_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/checks_clean_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/checks_clean_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/composite_global.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/composite_global.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/gap_critical.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/gap_critical.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/onsets_bilayer.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/onsets_bilayer.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/trace_bound.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/trace_bound.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/fem_winding_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/fem_winding_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/asymptotics.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/asymptotics.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/asymptotics_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/asymptotics_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/window_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/window_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/window_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/window_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/transition_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/transition_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/transition_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/transition_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/transition_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/transition_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/transition_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/transition_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/transition_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/transition_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/transition_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/transition_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/response_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/response_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/response_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/response_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/response_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/response_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/response_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/response_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/response_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/response_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3a/response_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3a/response_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/manifest.json",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/report.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/report.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/report_methods.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/report_opus_review_r1.md",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/report_opus_review_r1.md",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/signs.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/signs.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/static.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/static.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/bath_budget_rad.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/bath_budget_rad.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/bath_budget_dust.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/bath_budget_dust.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/controls_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/controls_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/metric_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/metric_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "snapshot evidence/A3b/sign_controls_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "git blob evidence/A3b/sign_controls_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "exact evidence tree",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_boundary_assessment.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_d_m0_ch0.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_d_m0_ch1.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_d_m0p1_ch0.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_d_m0p1_ch1.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_mix1_ch0.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_mix1_ch1.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_mix2_ch0.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_mix2_ch1.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_pathb_ch0.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_complex_pathb_ch1.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer capped_final_assessment.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer exterior_join_assessment.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer final_seal_audit.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer milestone_assessment_1630.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer milestone_assessment_1715.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer milestone_assessment_1745.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer progress_accounting_1730.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_complex_mass_pilot.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_complex_mass_pilot_power.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_complex_spectral_transfer.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_dirac_axis_eps0p001.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_dirac_axis_eps0p01.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_dirac_axis_eps0p1.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_finite_mass_enclosed_eps0p01_s0_fr.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_scalar_cut_assessment.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_scalar_cut_final_assessment_mesh32768.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_scalar_cut_final_assessment_mesh65536.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_scalar_cut_response_mesh32768.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_scalar_time_pilot.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_cut_sign.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_assessment.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop00.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop01.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop02.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop03.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop04.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop05.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop06.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop07.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop08.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_eps0p1_pop09.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop00.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop01.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop02.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop03.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop04.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop05.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop06.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop07.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop08.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_outer_wolfram_eps0p1_pop09.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_real_sectors.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer r3_sharp_real_sectors_wolfram.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_pop00.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_pop01.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_pop02.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_pop03.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_pop04.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_pop05.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_pop06.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_wolfram_pop00.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_wolfram_pop01.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_wolfram_pop02.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_wolfram_pop03.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_wolfram_pop04.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_wolfram_pop05.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_catalog_wolfram_pop06.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_annular_pilot.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_membership_pop00.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_membership_pop01.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_membership_pop02.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_membership_pop03.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_membership_pop04.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_membership_pop05.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_numeric_wolfram_pop00.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_numeric_wolfram_pop01.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_numeric_wolfram_pop02.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_numeric_wolfram_pop03.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_numeric_wolfram_pop04.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_numeric_wolfram_pop05.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_pop01.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_global_match_wolfram_pop01.json.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_join_serialization_assessment.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_static_pop02_resume_r10.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_static_pop02_resume_r11.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_static_pop02_resume_r12.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_static_pop02_resume_r13.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_static_pop02_resume_r14.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_static_pop02_resume_r15.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "external raw pointer sharp_static_pop02_resume_r16.raw.jsonl",
+      "passed": true
+    },
+    {
+      "check": "sealed stage A1",
+      "passed": true
+    },
+    {
+      "check": "sealed stage A2",
+      "passed": true
+    },
+    {
+      "check": "sealed stage A3a",
+      "passed": true
+    },
+    {
+      "check": "sealed stage A3b",
+      "passed": true
+    },
+    {
+      "check": "lexically identical full inherited row array",
+      "passed": true
+    },
+    {
+      "check": "inherited class scope",
+      "passed": true
+    },
+    {
+      "check": "specific ledger calibrations",
+      "passed": true
+    },
+    {
+      "check": "distinct predictive tests",
+      "passed": true
+    },
+    {
+      "check": "Round 1 review bytes",
+      "passed": true
+    },
+    {
+      "check": "Round 2 review bytes",
+      "passed": true
+    },
+    {
+      "check": "excluded raw bytes",
+      "passed": true
+    },
+    {
+      "check": "compact annex disclosures",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-A",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-B",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-C",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-D",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-E",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-F",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-G",
+      "passed": true
+    },
+    {
+      "check": "inherited row P1-H",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-A",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-B",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-C",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-D",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-E",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-F",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-G",
+      "passed": true
+    },
+    {
+      "check": "inherited row P2-H",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-S1",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-S2",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-S3",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-C",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-H",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-N",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-D",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-T1",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-FP",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-EH",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-AE",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-T3a",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-T3b",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-R",
+      "passed": true
+    },
+    {
+      "check": "inherited row P3-Y",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-VAC",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-IR",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-A1",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-A2",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-B-PV",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-B-metric",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-C1",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-C2",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-D-canonical",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-D-force",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-D-loop",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-E1",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-E1-vacuum",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-E2-EH",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-E2-UV",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-E2-q",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-probe-inertia",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-probe-rim",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-probe-EM",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-Path-A-form-factor",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-Path-A-vacuum",
+      "passed": true
+    },
+    {
+      "check": "inherited row P4-Path-B-defect",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-parent",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-Path-B-disposition",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-EFT",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-gravity",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-defect",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-inertia",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-freefall",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-finite-3D",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-EM-dynamics",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-shift-TT",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-RN",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-endpoint-correction",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-Path-A-form-factor",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-Path-A-vacuum",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-R4",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-R3",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-draining-mouth",
+      "passed": true
+    },
+    {
+      "check": "inherited row P5-longtime-Love",
+      "passed": true
+    },
+    {
+      "check": "appended ledger matches claim catalog",
+      "passed": true
+    },
+    {
+      "check": "unique ledger identifiers",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-form-factor-disposition",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-vacuum-disposition",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-two-routes",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-sharp-families",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-scalar-gap",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-elementary-spin",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-global-spectral",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-rigid-bilayer",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-well",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-portals",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-stationary",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-four-form",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-global-controls",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-thickness",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-transfer",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-bath",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-compact-source",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-helmholtz",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-reservoir",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-two-mouth",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-R4",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-R3",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-galactic",
+      "passed": true
+    },
+    {
+      "check": "evidence P6-Path-A-quantum",
+      "passed": true
+    },
+    {
+      "check": "seven sections",
+      "passed": true
+    },
+    {
+      "check": "scientific prose separate from process",
+      "passed": true
+    },
+    {
+      "check": "equation eq:kernels",
+      "passed": true
+    },
+    {
+      "check": "equation eq:sharp",
+      "passed": true
+    },
+    {
+      "check": "equation eq:windows",
+      "passed": true
+    },
+    {
+      "check": "equation eq:spectral",
+      "passed": true
+    },
+    {
+      "check": "equation eq:retarded",
+      "passed": true
+    },
+    {
+      "check": "equation eq:well",
+      "passed": true
+    },
+    {
+      "check": "equation eq:wellA",
+      "passed": true
+    },
+    {
+      "check": "equation eq:vac",
+      "passed": true
+    },
+    {
+      "check": "equation eq:reduced",
+      "passed": true
+    },
+    {
+      "check": "equation eq:unimod",
+      "passed": true
+    },
+    {
+      "check": "equation eq:euler",
+      "passed": true
+    },
+    {
+      "check": "equation eq:bath",
+      "passed": true
+    },
+    {
+      "check": "equation eq:log",
+      "passed": true
+    },
+    {
+      "check": "equation eq:bound",
+      "passed": true
+    },
+    {
+      "check": "equation eq:pertv",
+      "passed": true
+    },
+    {
+      "check": "equation eq:pertp",
+      "passed": true
+    },
+    {
+      "check": "equation eq:perte",
+      "passed": true
+    },
+    {
+      "check": "equation eq:threshold",
+      "passed": true
+    },
+    {
+      "check": "equation catalog complete",
+      "passed": true
+    },
+    {
+      "check": "numeric macros resolve",
+      "passed": true
+    },
+    {
+      "check": "number tensor",
+      "passed": true
+    },
+    {
+      "check": "number dimension",
+      "passed": true
+    },
+    {
+      "check": "number sharp",
+      "passed": true
+    },
+    {
+      "check": "number bilayers",
+      "passed": true
+    },
+    {
+      "check": "number euclid",
+      "passed": true
+    },
+    {
+      "check": "number candidate",
+      "passed": true
+    },
+    {
+      "check": "number bilcut",
+      "passed": true
+    },
+    {
+      "check": "number matterportal",
+      "passed": true
+    },
+    {
+      "check": "number photonportal",
+      "passed": true
+    },
+    {
+      "check": "number pv0lo",
+      "passed": true
+    },
+    {
+      "check": "number pv0hi",
+      "passed": true
+    },
+    {
+      "check": "number pv0p1lo",
+      "passed": true
+    },
+    {
+      "check": "number pv0p1hi",
+      "passed": true
+    },
+    {
+      "check": "number pv1lo",
+      "passed": true
+    },
+    {
+      "check": "number pv1hi",
+      "passed": true
+    },
+    {
+      "check": "number pv10lo",
+      "passed": true
+    },
+    {
+      "check": "number pv10hi",
+      "passed": true
+    },
+    {
+      "check": "number scalaron2",
+      "passed": true
+    },
+    {
+      "check": "number scalaron3",
+      "passed": true
+    },
+    {
+      "check": "number spot",
+      "passed": true
+    },
+    {
+      "check": "number radius2",
+      "passed": true
+    },
+    {
+      "check": "number radius3",
+      "passed": true
+    },
+    {
+      "check": "number PathB2upperlower",
+      "passed": true
+    },
+    {
+      "check": "number PathB2upperupper",
+      "passed": true
+    },
+    {
+      "check": "number PathB2euclideanlower",
+      "passed": true
+    },
+    {
+      "check": "number PathB2euclideanupper",
+      "passed": true
+    },
+    {
+      "check": "number PathB3upperlower",
+      "passed": true
+    },
+    {
+      "check": "number PathB3upperupper",
+      "passed": true
+    },
+    {
+      "check": "number PathB3euclideanlower",
+      "passed": true
+    },
+    {
+      "check": "number PathB3euclideanupper",
+      "passed": true
+    },
+    {
+      "check": "number Mix12upperlower",
+      "passed": true
+    },
+    {
+      "check": "number Mix12upperupper",
+      "passed": true
+    },
+    {
+      "check": "number Mix12euclideanlower",
+      "passed": true
+    },
+    {
+      "check": "number Mix12euclideanupper",
+      "passed": true
+    },
+    {
+      "check": "number Mix13upperlower",
+      "passed": true
+    },
+    {
+      "check": "number Mix13upperupper",
+      "passed": true
+    },
+    {
+      "check": "number Mix13euclideanlower",
+      "passed": true
+    },
+    {
+      "check": "number Mix13euclideanupper",
+      "passed": true
+    },
+    {
+      "check": "number Mix22upperlower",
+      "passed": true
+    },
+    {
+      "check": "number Mix22upperupper",
+      "passed": true
+    },
+    {
+      "check": "number Mix23upperlower",
+      "passed": true
+    },
+    {
+      "check": "number Mix23upperupper",
+      "passed": true
+    },
+    {
+      "check": "number slip",
+      "passed": true
+    },
+    {
+      "check": "number cut",
+      "passed": true
+    },
+    {
+      "check": "number kk201",
+      "passed": true
+    },
+    {
+      "check": "number kk2001",
+      "passed": true
+    },
+    {
+      "check": "number kk301",
+      "passed": true
+    },
+    {
+      "check": "number kk3001",
+      "passed": true
+    },
+    {
+      "check": "number well1",
+      "passed": true
+    },
+    {
+      "check": "number well2",
+      "passed": true
+    },
+    {
+      "check": "number well3",
+      "passed": true
+    },
+    {
+      "check": "number shiftturn",
+      "passed": true
+    },
+    {
+      "check": "number phaseturn",
+      "passed": true
+    },
+    {
+      "check": "number positive",
+      "passed": true
+    },
+    {
+      "check": "number phasefirst",
+      "passed": true
+    },
+    {
+      "check": "number phaselast",
+      "passed": true
+    },
+    {
+      "check": "number expanding",
+      "passed": true
+    },
+    {
+      "check": "number ghost",
+      "passed": true
+    },
+    {
+      "check": "number healthy",
+      "passed": true
+    },
+    {
+      "check": "number cond",
+      "passed": true
+    },
+    {
+      "check": "number allbath",
+      "passed": true
+    },
+    {
+      "check": "number initbath",
+      "passed": true
+    },
+    {
+      "check": "number slowdust",
+      "passed": true
+    },
+    {
+      "check": "number unitdust",
+      "passed": true
+    },
+    {
+      "check": "number fastdust",
+      "passed": true
+    },
+    {
+      "check": "number rapiddust",
+      "passed": true
+    },
+    {
+      "check": "number slowrad",
+      "passed": true
+    },
+    {
+      "check": "number unitrad",
+      "passed": true
+    },
+    {
+      "check": "number fastrad",
+      "passed": true
+    },
+    {
+      "check": "number rapidrad",
+      "passed": true
+    },
+    {
+      "check": "number noise",
+      "passed": true
+    },
+    {
+      "check": "number dustchange",
+      "passed": true
+    },
+    {
+      "check": "number radchange",
+      "passed": true
+    },
+    {
+      "check": "number coarsegamma",
+      "passed": true
+    },
+    {
+      "check": "number coarsegeff",
+      "passed": true
+    },
+    {
+      "check": "number cassini",
+      "passed": true
+    },
+    {
+      "check": "number geff",
+      "passed": true
+    },
+    {
+      "check": "number laue",
+      "passed": true
+    },
+    {
+      "check": "number hydroG",
+      "passed": true
+    },
+    {
+      "check": "number hydroB",
+      "passed": true
+    },
+    {
+      "check": "number ai",
+      "passed": true
+    },
+    {
+      "check": "number ri",
+      "passed": true
+    },
+    {
+      "check": "number mi",
+      "passed": true
+    },
+    {
+      "check": "number tobs",
+      "passed": true
+    },
+    {
+      "check": "number radsec",
+      "passed": true
+    },
+    {
+      "check": "number dustsec",
+      "passed": true
+    },
+    {
+      "check": "number margin2",
+      "passed": true
+    },
+    {
+      "check": "number margin3",
+      "passed": true
+    },
+    {
+      "check": "number diskre",
+      "passed": true
+    },
+    {
+      "check": "number diskim",
+      "passed": true
+    },
+    {
+      "check": "number diskrad",
+      "passed": true
+    },
+    {
+      "check": "bibliography closure",
+      "passed": true
+    },
+    {
+      "check": "verified reference BV",
+      "passed": true
+    },
+    {
+      "check": "verified reference Weinberg",
+      "passed": true
+    },
+    {
+      "check": "verified reference KP",
+      "passed": true
+    },
+    {
+      "check": "verified reference Cassini",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions assemble.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions boundary_controls.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions bounds.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions build_paper.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions capture_history.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions catalog.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions certify_release.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions common.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions inventory.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions material.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions numerical_inputs.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions pack_release.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions paired.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions prepare_numbers.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions render_figures.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions reproduce.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions scripts/s11c_guarded_run.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions snapshot_baseline.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions standalone_check.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions typeset.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions validate_package.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions verify_sympy.py",
+      "passed": true
+    },
+    {
+      "check": "zero Python assertions visual.py",
+      "passed": true
+    },
+    {
+      "check": "no controlled Wolfram suppression in shared derivations",
+      "passed": true
+    },
+    {
+      "check": "unmasked diagnostics verify.wl",
+      "passed": true
+    },
+    {
+      "check": "unmasked diagnostics bounds.wl",
+      "passed": true
+    },
+    {
+      "check": "unmasked diagnostics boundary.wl",
+      "passed": true
+    },
+    {
+      "check": "kernel and streams wolfram",
+      "passed": true
+    },
+    {
+      "check": "kernel and streams bounds",
+      "passed": true
+    },
+    {
+      "check": "kernel and streams boundary",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/boundary.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/boundary.stderr",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/boundary.stdout",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/boundary_python.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/boundary_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/bounds.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/bounds.stderr",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/bounds.stdout",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/bounds_python.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/bounds_wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/paired.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/sympy.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/wolfram.json",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/wolfram.stderr",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan calculations/wolfram.stdout",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/projected_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/projection_summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/round1_figure_endpoints.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/sources.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/stationary_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/stationary_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/summary.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/asymptotics.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/asymptotics_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/checks_clean_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/checks_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/comparison_clean.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/composite_global.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/fem_winding_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/gap_critical.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/onsets_bilayer.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/response_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/response_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/response_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/response_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/response_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/response_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/trace_bound.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/transition_Mix12.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/transition_Mix13.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/transition_Mix22.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/transition_Mix23.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/transition_PathB2.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/transition_PathB3.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/window_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3a/window_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/bath_budget_dust.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/bath_budget_rad.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/controls_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/measure.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/metric_wolfram.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/sign_controls_sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/signs.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/static.jsonl",
+      "passed": true
+    },
+    {
+      "check": "message-marker scan evidence/A3b/sympy.jsonl",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt acoustic",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt bv0",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt bv1",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt bv2",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt bv3",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt bv4",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt bv5",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt dim0",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt dim1",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt dim2",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt dim3",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt dim4",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt dim5",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt euler_lower",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt global_trace",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt heat_lead",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt hydrostatic_power",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt levinson",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt moment_location",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt moment_min",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt phase_force",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt phi_origin",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt psi_origin",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt pv_equivalence",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt shift_K",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt shift_P",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt shift_slope",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt time_det",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt unimod_Hi",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt unimod_fixed",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt well_log_derivative",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt window",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt window_small2",
+      "passed": true
+    },
+    {
+      "check": "rejected corrupt window_small3",
+      "passed": true
+    },
+    {
+      "check": "rejected missing object",
+      "passed": true
+    },
+    {
+      "check": "rejected absent mass list",
+      "passed": true
+    },
+    {
+      "check": "rejected negative mass",
+      "passed": true
+    },
+    {
+      "check": "rejected truncated spectrum",
+      "passed": true
+    },
+    {
+      "check": "rejected different spectrum",
+      "passed": true
+    },
+    {
+      "check": "rejected guard stdout",
+      "passed": true
+    },
+    {
+      "check": "rejected guard stderr",
+      "passed": true
+    },
+    {
+      "check": "rejected guard object",
+      "passed": true
+    },
+    {
+      "check": "rejected guard count",
+      "passed": true
+    },
+    {
+      "check": "rejected guard missing summary",
+      "passed": true
+    },
+    {
+      "check": "paired completeness",
+      "passed": true
+    },
+    {
+      "check": "actual form ablation coverage",
+      "passed": true
+    },
+    {
+      "check": "angular to sealed bundle scalarFW",
+      "passed": true
+    },
+    {
+      "check": "angular to sealed bundle scalarFR",
+      "passed": true
+    },
+    {
+      "check": "angular to sealed bundle DiracFW",
+      "passed": true
+    },
+    {
+      "check": "angular to sealed bundle DiracFR",
+      "passed": true
+    },
+    {
+      "check": "angular to sealed bundle MaxwellFW",
+      "passed": true
+    },
+    {
+      "check": "angular to sealed bundle MaxwellFR",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control vacuum_sign_determinant",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control vacuum_sign_force",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control dust_polynomial",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control empty_time_rank",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control odd_skew_determinant",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control transfer_time_symbol",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control resonant_integral",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control unstable_log_rate",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control zero_rate_fraction",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control conformal_einstein",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control quadratic_volume_shift",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control dust_required_gradient",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control projector_baseline",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_projector",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_legendre",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_phase_vertex",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_maxwell_contact",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_dim0",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_dim1",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_dim2",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_dim3",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_dim4",
+      "passed": true
+    },
+    {
+      "check": "independent form or boundary control ablate_dim5",
+      "passed": true
+    },
+    {
+      "check": "certificate counts match",
+      "passed": true
+    },
+    {
+      "check": "build diagnostics",
+      "passed": true
+    },
+    {
+      "check": "nonignored typesetting evidence",
+      "passed": true
+    },
+    {
+      "check": "PDF coverage",
+      "passed": true
+    },
+    {
+      "check": "PDF hash manuscript.pdf",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-01.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-02.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-03.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-04.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-05.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-06.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-07.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-08.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-09.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-10.png",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/manuscript-11.png",
+      "passed": true
+    },
+    {
+      "check": "PDF hash figures/bilayers.pdf",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/bilayers-1.png",
+      "passed": true
+    },
+    {
+      "check": "PDF hash figures/dissolution.pdf",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/dissolution-1.png",
+      "passed": true
+    },
+    {
+      "check": "PDF hash figures/vacuum.pdf",
+      "passed": true
+    },
+    {
+      "check": "inspected visual/vacuum-1.png",
+      "passed": true
+    },
+    {
+      "check": "figure sources figures/dissolution.pdf",
+      "passed": true
+    },
+    {
+      "check": "vector paths figures/dissolution.pdf",
+      "passed": true
+    },
+    {
+      "check": "figure sources figures/bilayers.pdf",
+      "passed": true
+    },
+    {
+      "check": "vector paths figures/bilayers.pdf",
+      "passed": true
+    },
+    {
+      "check": "figure sources figures/vacuum.pdf",
+      "passed": true
+    },
+    {
+      "check": "vector paths figures/vacuum.pdf",
+      "passed": true
+    },
+    {
+      "check": "page coverage",
+      "passed": true
+    }
+  ]
+}

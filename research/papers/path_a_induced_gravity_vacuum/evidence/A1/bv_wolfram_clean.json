@@ -1,0 +1,91 @@
+{
+	"scope":{
+		"engine":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
+		"route":"A: covariant Duhamel heat trace",
+		"Route_B":"separate calculation required"
+	},
+	"Gaussian_operands":{
+		"normalization":"Pi^2\/s^2",
+		"l2":"2\/s",
+		"l4":"6\/s^2"
+	},
+	"Duhamel_operands":{
+		"conformal_vertex_square_average":"24 + 18*u - 24*alpha*u + 24*alpha^2*u + 4*u^2 - 8*alpha*u^2 + 12*alpha^2*u^2 - 8*alpha^3*u^2 + 4*alpha^4*u^2 - 48*u*xi - 24*u^2*xi + 24*alpha*u^2*xi - 24*alpha^2*u^2*xi + 36*u^2*xi^2",
+		"conformal_bubble":"(36 + 60*f + 14*u + 36*f*u + 9*f*u^2 - 48*u*xi - 144*f*u*xi - 72*f*u^2*xi + 144*f*u^2*xi^2)\/4",
+		"contact":"-8 - u*(8 - 36*xi)",
+		"TT_after_a0":"-1 + f + u*xi",
+		"mixed_RE_remainder":"-4*(-1 + f) - 2*(f + (1 - f*(1 + u\/2))\/(2*u))*u",
+		"connection_remainder":"2*(1 - f)"
+	},
+	"universal_BV_coefficients":{
+		"Ricci2":"(-6 + 6*f + u)\/(6*u^2)",
+		"R2":"(12 - 12*f - 14*u + 12*f*u + 3*f*u^2)\/(96*u^2)",
+		"R_E":"-1\/4*(-2 + 2*f + f*u)\/u",
+		"E2":"f\/2",
+		"Omega2":"(1 - f)\/(2*u)",
+		"scalar_reconstruction_difference":"0"
+	},
+	"signed_spin_form_factors":{
+		"scalar":{
+			"A1":"1\/6 - xi",
+			"FW":"(-6 + 6*f + u)\/(12*u^2)",
+			"FR":"(-60 + 60*f - 26*u + 36*f*u + 9*f*u^2 + 144*u*xi - 144*f*u*xi - 72*f*u^2*xi + 144*f*u^2*xi^2)\/(288*u^2)"
+		},
+		"Dirac":{
+			"A1":"1\/3",
+			"FW":"-1\/6*(-12 + 12*f - u + 3*f*u)\/u^2",
+			"FR":"-1\/36*(-30 + 30*f + 2*u + 3*f*u)\/u^2"
+		},
+		"Maxwell":{
+			"A1":"-2\/3",
+			"FW":"(-12 + 12*f - 10*u + 12*f*u + 3*f*u^2)\/(12*u^2)",
+			"FR":"-1\/144*(60 - 60*f - 22*u + 12*f*u + 3*f*u^2)\/u^2"
+		}
+	},
+	"scalar_limits":{
+		"A1":"1\/6 - xi",
+		"FW_local":"1\/120",
+		"FR_local":"(-1 + 6*xi)^2\/72",
+		"FW_small":"SeriesData[u, 0, {1\/120, -1\/1680, 1\/30240, -1\/665280}, 0, 4, 1]",
+		"FR_small":"SeriesData[u, 0, {(-1 + 6*xi)^2\/72, (-17 + 168*xi - 420*xi^2)\/5040, (35 - 324*xi + 756*xi^2)\/90720, (-59 + 528*xi - 1188*xi^2)\/1995840}, 0, 4, 1]",
+		"FW_large_positive_u":"SeriesData[u, Infinity, {1\/12, -1\/2, 1, 2, 12}, 1, 6, 1]",
+		"FR_large_positive_u":"SeriesData[u, Infinity, {(-1 + 36*xi^2)\/36, (1 - 12*xi + 12*xi^2)\/6, (5 - 24*xi + 36*xi^2)\/3, (2*(17 - 108*xi + 180*xi^2))\/3, 20*(7 - 48*xi + 84*xi^2)}, 1, 6, 1]"
+	},
+	"Dirac_limits":{
+		"A1":"1\/3",
+		"FW_local":"1\/20",
+		"FR_local":"0",
+		"FW_small":"SeriesData[u, 0, {1\/20, -1\/168, 1\/2160, -1\/36960}, 0, 4, 1]",
+		"FR_small":"SeriesData[u, 0, {-1\/2520, 1\/22680, -1\/332640}, 1, 4, 1]",
+		"FW_large_positive_u":"SeriesData[u, Infinity, {1\/6, 1, -6, -20, -168}, 1, 6, 1]",
+		"FR_large_positive_u":"SeriesData[u, Infinity, {-1\/18, 2\/3, -2, -16\/3, -40}, 1, 6, 1]"
+	},
+	"Maxwell_limits":{
+		"A1":"-2\/3",
+		"FW_local":"1\/10",
+		"FR_local":"0",
+		"FW_small":"SeriesData[u, 0, {1\/10, -11\/420, 23\/7560, -13\/55440}, 0, 4, 1]",
+		"FR_small":"SeriesData[u, 0, {1\/630, -1\/4536, 1\/55440}, 1, 4, 1]",
+		"FW_large_positive_u":"SeriesData[u, Infinity, {-1\/3, 2, 12, 88, 1104}, 1, 6, 1]",
+		"FR_large_positive_u":"SeriesData[u, Infinity, {1\/9, -2\/3, 0, -16\/3, -80}, 1, 6, 1]"
+	},
+	"master_large_u":{
+		"coefficients":[
+			"aa[1] -> 2",
+			"aa[2] -> 4",
+			"aa[3] -> 24",
+			"aa[4] -> 240",
+			"aa[5] -> 3360",
+			"aa[6] -> 60480",
+			"aa[7] -> 1330560",
+			"aa[8] -> 34594560",
+			"aa[9] -> 1037836800"
+		],
+		"series":"1037836800\/u^9 + 34594560\/u^8 + 1330560\/u^7 + 60480\/u^6 + 3360\/u^5 + 240\/u^4 + 24\/u^3 + 4\/u^2 + 2\/u",
+		"ODE_remainder":"-17643225600\/u^9"
+	},
+	"kernel_messages":{
+		"count":"0",
+		"messages":[]
+	}
+}

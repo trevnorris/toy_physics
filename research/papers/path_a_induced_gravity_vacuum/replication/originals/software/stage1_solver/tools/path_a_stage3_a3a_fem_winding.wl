@@ -1,0 +1,17 @@
+ClearAll["Global`*"];dst=Last[$ScriptCommandLine];If[FileExistsQ[dst],Exit[4]];st=OpenWrite[dst];
+emit[tag_,props_]:=Module[{o=<||>,line},AssociateTo[o,{"object"->tag,"value"->props}];line=ExportString[o,"RawJSON","Compact"->True];WriteString[st,line,"\n"];Print[line]];
+raw=Import["research/pde_ledger_v3/_measurements/path_a_stage1_a1_data/r3_spectrum.json","Text"];tail=Last[StringSplit[raw,"\"eps_0.1_FEM_1024\"",2]];block=First[StringSplit[Last[StringSplit[tail,"\"lambda_over_kappa2\": [",2]],"]",2]];
+decimal[s_]:=Module[{v=StringSplit[StringTrim[s],"."]},FromDigits[v[[1]]]+FromDigits[v[[2]]]/10^StringLength[v[[2]]]];
+levels=decimal /@ Take[Rest[StringSplit[block,","]],19];
+Do[upper=-3/2+Total[1/Take[levels,nn-1]];emit["conformal_trace_bound",<|"N"->nn,"upper"->ToString[N[upper,45],InputForm],"strictlyNegative"->TrueQ[upper<0],"massesAboveOne"->TrueQ[Min[levels]>1]|>],{nn,{2,5,10,20}}];
+p0={1/32,-1/16,5/288};pw={0,0,1/24};
+js[0,z_]:=Table[(Log[-z]-2Sum[1/(2i+1),{i,0,l}])/(2l+1),{l,0,2}];
+js[d_,z_]:=Module[{b=Sqrt[1-4d/z],v},v=Log[-z/d]+2Log[(1+b)/2];Table[(Log[d]+b^(2l+1)v-2Sum[b^(2i)/(2(l-i)+1),{i,0,l}])/(2l+1),{l,0,2}]];
+xlog[d_]:=If[d==0,0,d Log[d]];lev=First[levels];eh=N[Sum[(-1)^j Binomial[2,j](xlog[j]+xlog[j+lev])/6,{j,0,2}],80];
+hh[zz_]:=Module[{z=N[zz,80],curv},curv=-Sum[(-1)^j Binomial[2,j](js[j,z]+js[j+lev,z]),{j,0,2}];{eh/2+z pw.curv,-eh+6z p0.curv}];
+bottom=1/1000;thr=Flatten[Table[4(i+j),{j,{0,lev}},{i,0,2}]];
+Do[bottomNodes=Sort[DeleteDuplicates[Join[Subdivide[-50,50,4nn],Flatten[Table[d+v,{d,thr},{v,{-1/2,-1/10,-1/50,-1/1000,0,1/1000,1/50,1/10,1/2}}]]]]];
+path=Join[bottomNodes+I bottom,Rest[50+I Subdivide[bottom,50,nn]],Rest[Subdivide[50,-50,nn]+50I],Rest[-50+I Subdivide[50,bottom,nn]]];
+hs=hh /@ path;dd=Arg /@ #&;ws=Table[Total[Arg /@ (Rest[hs[[All,i]]]/Most[hs[[All,i]]])]/(2Pi),{i,2}];
+emit["independent_FEM_box",<|"R"->50,"floor"->"1/1000","eps"->"0.1","N"->2,"n"->2,"samples"->Length[path],"windings"->(ToString[N[#,38],InputForm]& /@ ws)|>],{nn,{24,48}}];
+msgs=$MessageList;emit["kernel_messages",<|"count"->Length[msgs],"messages"->ToString[msgs,InputForm]|>];Close[st];If[Length[msgs]>0,Exit[2]];

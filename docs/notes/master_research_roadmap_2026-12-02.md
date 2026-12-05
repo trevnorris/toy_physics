@@ -1,8 +1,8 @@
 # Master Research Roadmap — Brane, Defect, Gravity & Field Program
 
-**Last Updated:** 3 December 2026  
+**Last Updated:** 4 December 2026  
 **Repository:** `/var/projects/toy_physics` (branch `ledger-v3-rebuild`)  
-**Current Milestone:** **Paper 5 (`research/papers/path_b_relativistic_defect/`) `SCOPED CLEAR`** (Round 2 `0` blocking + verified `N1-R2`/`N2-R2` polish; locked baseline `bd6919ee`) — locking now, ready to move directly into **Path A** ([brane mechanics & Path A bridge](brane_mechanics_gravity_and_path_a_bridge_2026-12-03.md)).
+**Current Milestone:** **Path A Stage A1 (`P4-Path-A-form-factor`) `SCOPED CLEAR`** (Round 3 `0` blocking against pre-registration lock `73289231e` above locked Paper 5 `4a771f08`) — checkpointing Stage A1 and advancing directly into **Stage A2 (`P4-Path-A-vacuum`)** $\to$ **Paper 6** (modular one-section-per-proof catalog).
 
 > **Standing Protocol Across Every Phase**
 > - Fixed parent action & fixed material constants before launching calculations; zero mid-run patching or parameter retuning.
@@ -57,24 +57,17 @@ flowchart TD
   - Live two-body Coulomb (`0.99999` / `1.0028` total-partition at $d=28$), true 3D magnetic $\mathbf{v}\times\mathbf{B}$ sign reversal & kinematic explanation (`N7`), and frozen-source neutral gravity matching exact isotropic-RN static geodesics (`1.0012` / `0.9998` / `1.0004`),
   - 3D gravitomagnetic uniform-curl shift covariance Richardson-extrapolating to `1.0003` / `0.9958` (`N6`) and exact spin-2 TT work closure (`6.5e-4`–`7.6e-4` matched-flat),
   - Nonlinear self-binding continuation through $\kappa = 0.08\text{--}0.25$, core-grazing finite-size departures, isotropic RN $g_{00}$ ($1/\rho^3$) & $-g_{ij}$ ($1/\rho^2$), and exact-RN optical/orbital agreement to $\le 5\times 10^{-9}$ (`N1` non-discriminating Birkhoff exterior scope; `N2` fixed-endpoint Shapiro $c_1$ only).
-- [x] **Paper 5 Checkpoint (`SCOPED CLEAR` Round 2 + verified `N1-R2`/`N2-R2` polish — locking now):** `14` pp., `8` vector figures (`manuscript.pdf` SHA-256 `b3b9d1be...`), `157` paired SymPy+Wolfram rows (`0` Wolfram messages), `1,435/1,435` package checks, `1,156/1,156` standalone checks, `72`-row `PARAMETER_LEDGER.json` v3 (`54/54` byte-exact Paper 1–4 rows + `P5-Path-B-disposition`), zero replay of B1–B3 runs. Ready to pivot cleanly to **Path A** ([brane mechanics & Path A bridge](brane_mechanics_gravity_and_path_a_bridge_2026-12-03.md)).
+- [x] **Paper 5 Checkpoint (`4a771f08`, `SCOPED CLEAR` Round 2 + verified `N1-R2`/`N2-R2` polish):** `14` pp., `8` vector figures (`manuscript.pdf` SHA-256 `b3b9d1be...`), `157` paired SymPy+Wolfram rows (`0` Wolfram messages), `1,435/1,435` package checks, `1,156/1,156` standalone checks, `72`-row `PARAMETER_LEDGER.json` v3 (`54/54` byte-exact Paper 1–4 rows + `P5-Path-B-disposition`), zero replay of B1–B3 runs.
 
 ---
 
-## Phase 2 (Next After Paper 5 — Pause & Question-Check First!) — Revisiting the Right Large-Scale & Gravity Questions
+## Phase 2 (Active) — Path A: Nonlocal Induced Gravity Stability & Dynamical Vacuum Relaxation (`P4-Path-A-form-factor` & `P4-Path-A-vacuum`)
 
-> **Explicit Pause After Paper 5 (User Direction, 3 Dec 2026):** Do **not** launch Path A on autopilot. Step back first to verify we are asking the *right* physical questions before committing compute:
-> 1. **Classical metric stability vs. continuum UV ghosts (`P4-Path-A-form-factor` reframed):** Reframe the UV question in classical/nonlocal PDE terms — what actual microscopic brane/lattice or nonlocal form-factor dynamics yields stable low-energy metric ripples ($k \ll \Lambda$, no exponential short-wavelength runaway) while protecting Lorentz speed-locking?
-> 2. **Large-scale / Galactic Dark Matter & Vacuum Rethink (`P4-Path-A-vacuum` + galactic scale):** Evaluate whether the model's large-scale physics should be framed around:
->    - **Modified galactic-scale brane behavior** ($a \lesssim a_0 \approx 1.2\times 10^{-10}\,\mathrm{m/s}^2$, no dark matter particles needed — strictly checked against solar-system 1PN/2PN, equal lensing $\Psi=\Phi$, GW170817 $c_g = c$, Bullet Cluster & CMB peaks),
->    - **Electrically neutral `S_PathB` brane defects as dark matter** ($Q_+=Q_-, Q_{\rm em}=0$, already produced in Stage B1), and/or
->    - **Dynamical vacuum relaxation** beyond static `q`-theory ($\dot{q}=0$).
+**Preregistration:** [path_a_gravity_vacuum_preregistration_2026-12-03.md](path_a_gravity_vacuum_preregistration_2026-12-03.md) (locked at `73289231e`; galactic-scale dark matter deferred until after Path A per user direction, 3 Dec 2026).
 
-Addresses locked Paper 4 obligations **`P4-Path-A-form-factor`** and **`P4-Path-A-vacuum`** (reframed as decided at the post-Paper-5 checkpoint) under the same pre-registered blind-gate discipline:
-
-- [ ] **Stage A1 (`P4-Path-A-form-factor`):** Move beyond Paper 4's local 4-derivative truncation ($R + C^2$, which has an exponential classical runaway / local tachyonic spin-2 ghost $m_2^2 < 0$). Test full nonlocal 1-loop form factors $F_W(\Box/\Lambda^2), F_R(\Box/\Lambda^2)$ and/or explicit classical lattice/cutoff mechanisms for stable low-energy metric ripples without Lorentz-violating speed shifts.
-- [ ] **Stage A2 (`P4-Path-A-vacuum` & Galactic Scale):** Test concrete dynamical vacuum-relaxation laws and/or large-scale galactic-regime brane laws against FLRW cosmology, solar-system `0PN/1PN/2PN`, lensing, GW170817, and linear stability.
-- [ ] **Paper 6 Checkpoint:** Package either a surviving stable gravity/large-scale architecture or a sharp verified obstruction report, audited by independent Opus review.
+- [x] **Stage A1 (`P4-Path-A-form-factor`, `SCOPED CLEAR` Round 3, `0` blocking):** Dual Route A (BV heat kernel) = Route B (10×10 flat-space 1-loop, `300/300` exact zeros, `38/38` zero dimensions, `191` clean zero-message Wolfram runs, `16,679` verified hashes). Retired all `128` sharp-cutoff families (`R1`, `R3-sharp`) via Rouché proof ($\operatorname{Im}\omega \sim c\Lambda\sqrt{4\pi n} \to +\infty$). Proved 4D smooth minimal scalars (`R2a`/`R2b2`/`R2b3`, `Pop-S0`) clear `A-G1` pole-free on the physical sheet (`m=0.5` adds 1 healthy positive-residue scalaron `h*Res = +2.53 > 0`), whereas every fermion/photon-bearing 4D mix hits Euclidean tachyons or complex growing spin-2 poles (Cross-Sector Spin-Mix Catch). Proved 4+1D bilayer (`R3-smooth`) scalar spin-2 has `0` nonreal physical-sheet poles across `30` preparations with causal cut-matched $G_{\rm ret}$ (`1.14e-7`), while bilayer spin-0 develops complex growing modes ($91.87\pm 10.98i$ at $\epsilon=0.1$; `3`/`6` at $\epsilon=0.01$) and capped $\epsilon=0.1$ Dirac/mixed searches log `30` unresolved upper-half-plane candidate growing modes (`+inf` continuum bound) despite positive Dirac Euclidean axes. Verified Lorentz decoupling portals (`P1` convergent `|g_bulk| < 4.916e-7`; `P2` UV-divergent, `1.757e-7` scan-specific to `PV(160,320)`).
+- [ ] **Stage A2 (`P4-Path-A-vacuum` — Next):** Test covariant dynamical `q`-relaxation (`V1a`, `V1b`) and constant-$H_0$ $w$-face bulk-to-brane freezing (`V2`) at fixed initial data with zero manual $\mu_q$ reselection against FLRW radiation/matter deceleration $\to$ late-time expansion, $|\Delta\alpha/\alpha| < 10^{-6}$, linear ghost/gradient stability, and localized compact-source 1PN gravity (`|\gamma_{\rm PPN} - 1| < 2.3\times 10^{-5}`).
+- [ ] **Paper 6 Checkpoint (Modular "One Section Per Proof" Master Catalog):** Package the complete Path A record (`P4-Path-A-form-factor` + `P4-Path-A-vacuum` + `PARAMETER_LEDGER.json` v4) with one self-contained section per major proof so individual proofs can later be spun off into focused standalone papers cleanly, audited by independent Opus review.
 
 ---
 
@@ -123,6 +116,18 @@ If both Path B and Path A clear their gates without patching:
 ### Beyond-F: 3D Standing-Wave Atomic & Molecular Chemistry Playground *(User, 2 Dec 2026)*
 - **Core question:** Can a 3D/4D nonlinear field PDE reproduce atomic orbitals, covalent bonding, and simple molecular interactions directly in physical 3D space ($O(V)$ volume scaling rather than $3N$-dimensional configuration space)?
 - **Concrete tests:** One-electron prototypes ($\text{H}$, $\text{H}_2^+$) followed by multi-electron stress tests ($\text{He}$, $\text{H}_2$, $\text{Li}$) against exact energies and dissociation curves.
+
+### Beyond-G: Spontaneous Nucleation & Self-Emergence of the 3D Sheet From a Homogeneous 4D Superfluid *(User, 4 Dec 2026)*
+- **Core question:** Can a homogeneous 4D quantum superfluid **spontaneously nucleate** a self-limiting 3D hyper-bilayer sheet (or closed $S^3$ bubble) with **zero external seed** — or does the model mathematically forbid spontaneous self-emergence without a seed or initial boundary condition?
+- **Concrete tests:** Compare 4+1D Coleman–de Luccia false-vacuum $S^3$ bounce tunneling, Kibble–Zurek phase-quench topological trapping (plus 2D vortex-loop tearing rates), and Brazovskii/smectic finite-wavelength microphase self-assembly against the exact global-minimum surface-tension collapse obstruction.
+
+### Beyond-H: Primordial Photon Origin (Reheating) & the Runaway-Bulk Freezing Paradox *(User, 4 Dec 2026)*
+- **Core paradox:** If sheet nucleation settles into a lower-energy ordered state and releases latent heat into primordial trapped 3D photons (CMB), why has the entire 4D bulk not already frozen solid into that state — and how does violent early-time photon reheating stay separate from radiatively quiet late-time constant-$H_0$ expansion (`COBE/FIRAS` $|\Delta I/I| < 5\times 10^{-5}$)?
+- **Concrete tests:** Coupled 4+1D nucleation + gauge-field energy-budget test across self-limiting 3D-only frustration and supercooled metastable bulk fronts.
+
+### Phase 4 Real-Data Cross-Checks Deferred From Path A *(User, 3–4 Dec 2026)*
+- **Galactic-scale dark-matter discriminator:** Low-acceleration modified-brane gradient ($a \lesssim a_0$) vs. electrically neutral `S_PathB` defects ($Q_+ = Q_-$) checked against solar-system 1PN/2PN, equal lensing $\Psi=\Phi$, and GW170817 $c_g = c$.
+- **Extreme-field bilayer magnetic-pinch bounds:** Compare non-birefringent bilayer magnetic pinching ($\delta H/H_0 \sim -u_B/\mathcal{E}_{\rm slab}$, shifting impedance $\eta \propto 1/H$ and $\alpha_{\rm em} \propto 1/H$ while keeping $c_\parallel = c_\perp = c$) against magnetar X-ray lines ($B \sim 10^{11}\,\text{T}$), LHC grazing heavy-ion fields ($B \sim 10^{15}\,\text{T}$, `0.372 GeV` scale), and LHC light-by-light scattering; also investigate whether a `~50`-skin-width leaflet-tunneling bilayer ($e^{-H_0/\ell_0}$) or logarithmic running can mechanically generate the $m_e/M_{\rm Pl} \sim 10^{-22}$ ($F_{\rm grav}/F_{\rm elec} \sim 10^{-43}$) hierarchy.
 
 ---
 

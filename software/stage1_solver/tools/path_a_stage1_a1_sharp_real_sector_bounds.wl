@@ -1,0 +1,24 @@
+(* Independent endpoint recurrences and real-sector exclusion arithmetic. *)
+ClearAll["Global`*"];{input,out}=Take[$ScriptCommandLine,-2];data=Import[input,"RawJSON"];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[k_,v_]:=Module[{row=enc[v]},AssociateTo[objects,{k->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->k,"value"->row|>,"RawJSON","Compact"->True]]];
+number[t_String]:=Module[{p=StringSplit[ToLowerCase[t],"e"],m,e,d},m=First[p];e=If[Length[p]==2,ToExpression[p[[2]]],0];d=If[StringContainsQ[m,"."],StringLength[Last[StringSplit[m,".",All]]],0];ToExpression[StringReplace[m,"."->""]] 10^(e-d)];
+ival[p_List]:=Module[{v=number/@p,pad},pad=If[v=={0,0},0,10^-84(1+Max[Abs[v]])];N[Interval[{v[[1]]-pad,v[[2]]+pad}],100]];
+low[x_Interval]:=x[[1,1]];high[x_Interval]:=x[[1,2]];
+aa=1;bb=0;
+Do[aa=Expand[v aa/(n-1/2)];bb=Expand[(1+v bb)/(n-1/2)];poly=Sum[Pochhammer[1/2,j]/v^(j+1),{j,0,n}];emit["endpoint_n"<>ToString[n],<|"Ehalf"->aa,"exponential"->bb,"cancellation"->FullSimplify[bb-aa poly+1/v],"Taylor_coefficient_identity"->FullSimplify[Binomial[2(n+1),n+1](n+1)!/4^(n+1)-Pochhammer[1/2,n+1]]|>],{n,1,3}];
+emit["left_polynomial_tail",<|"residual"->FullSimplify[(1/v+(1/2)(1/(2v)+1/v^2))/.v->x/4]-(5/x+8/x^2)|>];
+keys=Select[Keys[data],StringEndsQ[#,"_sector_exclusions"]&];c=N[1/Sqrt[101],100];leftConstant=N[32 (3/8) 2^(5/2) 2,100];
+Do[base=StringDrop[key,-StringLength["_sector_exclusions"]];op=data[base<>"_operands"];radius=data[key]["radius"];x=N[radius,100];b=ToExpression/@op["b"];r=ToExpression[op["mass_squared"]];mom=Association[KeyValueMap[#1->ival[#2]&,op["moments"]]];dm=ival/@op["D_moduli"];degree=op["d"];exponent=ToExpression[op["e"]];pp=exponent+3/2;dl=low[dm[[degree+1]]];el=low[ival[op["E_modulus"]]];dlin=ToExpression[op["dlin"]];mon=op["monodromy"];isAdjacent=AssociationQ[mon];scale=If[StringContainsQ[base,"_FW_"],1,6];t=c x/4;t2=x/8;
+ exprem=Sqrt[3/2]Exp[-t]/t+Exp[-t2](5/(2x)+4/x^2)/t2;
+ la=mom["heat"]((Abs[4b[[2]]-2b[[1]]]/3+leftConstant Abs[b[[3]]]/3)/x+(Abs[b[[1]]]+leftConstant Abs[b[[2]]]/4)/x^2+leftConstant Abs[b[[1]]]/(5x^3));le=mom["heat"]exprem Sum[Abs[b[[p+1]]]x^p,{p,0,2}];jump=0;
+ If[isAdjacent,cs=ToExpression/@mon["inverse_z_coefficients"];jump=N[2Pi,100]scale(Abs[cs[[4]]]/x+Abs[cs[[5]]]/x^2+ToExpression[mon["degree5_absolute_sum"]]/(x^3(1-4r/x)))];
+ left=(Sum[dm[[j+1]]x^j,{j,0,degree-1}]+la+le+jump)/(dl x^degree);
+ vmin=x/4-r;vmax=x/4+r;amin=t-r;errs=Table[cn=N[Pochhammer[1/2,n+1]2^(n+3/2),100];tail=Sum[Binomial[2j,j]/4^j Sum[j!/(k!2^k)vmax^(n-j+k),{k,0,j}],{j,0,n}];(cn/vmin+(2Sqrt[3/2]vmax^(n+1)+Sqrt[Pi]vmax^(n+1/2))Exp[-amin]+Exp[-vmin/2]tail)/Pochhammer[1/2,n],{n,1,3}];
+ ex=4r/(x-4r)+x/(x-4r)(errs[[3-pp]]+Sum[Abs[b[[p+1]]/b[[pp+1]]]x^(p-pp)(1+errs[[3-p]]),{p,0,pp-1}]);
+ ne=mom["heat"]Sum[2Abs[b[[p+1]]]x^(p-1)/(3-p),{p,0,2}]+Abs[dlin]mom["I1"]x+Abs[b[[1]]]mom["I2"];
+ If[isAdjacent,bp=ToExpression/@mon["beta_polynomial"];ne+=N[2Pi,100]scale x^2 Sum[Abs[bp[[l+1]]](1+4r/x)^(l+1/2)/(2l+1),{l,0,2}]];
+ right=Interval[{ex,ex}]+ne Exp[-t]/(el x^exponent);
+ emit[base,<|"radius"->radius,"left_relative_remainder"->left,"right_relative_remainder"->right,"right_half_integer_errors"->errs,"raw_margins"->{1-high[left],1-high[right],t-r-8}|>];
+ If[Length[$MessageList]>0,emit["kernel_messages",<|"count"->Length[$MessageList],"messages"->$MessageList|>];Exit[2]],{key,keys}];
+emit["kernel_messages",<|"count"->Length[$MessageList],"messages"->$MessageList|>];emit["coverage",<|"independent_cases"->Length[keys],"finite_disk_complete"->False|>];If[Length[$MessageList]>0,Exit[2]];

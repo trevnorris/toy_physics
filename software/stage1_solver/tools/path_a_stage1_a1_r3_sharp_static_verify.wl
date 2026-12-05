@@ -1,0 +1,22 @@
+(* Independent high-precision sharp Fourier-kernel samples. No Fourier replay. *)
+ClearAll["Global`*"];{input,gridInput,out}=Take[$ScriptCommandLine,-3];data=Import[input,"RawJSON"];grid=Import[gridInput,"RawJSON"];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[k_,v_]:=Module[{row=enc[v]},AssociateTo[objects,{k->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->k,"value"->row|>,"RawJSON","Compact"->True]]];
+number[t_String]:=Module[{p=StringSplit[ToLowerCase[t],"e"],m,e,d},m=First[p];e=If[Length[p]==2,ToExpression[p[[2]]],0];d=If[StringContainsQ[m,"."],StringLength[Last[StringSplit[m,".",All]]],0];ToExpression[StringReplace[m,"."->""]] 10^(e-d)];
+eone[x_?NumericQ]:=If[x==0,1,Exp[-x]-x ExpIntegralE[1,x]];
+ein[x_?NumericQ]:=If[x==0,0,If[x<1/4,Sum[(-1)^(j+1)x^j/(j j!),{j,1,100}],ExpIntegralE[1,x]+Log[x]+EulerGamma]];
+scalar[xi_]:={1/6-xi,{{0,0,1/24},{(xi-1/4)^2/2,xi/4-1/16,5/288}}};
+dirac={1/3,{{0,1/4,-1/6},{0,1/24,-5/72}}};maxwell={-2/3,{{1/4,-1/2,1/12},{-1/48,1/24,5/144}}};
+form[name_String]:=Which[StringStartsQ[name,"Pop-S0"],{scalar[0],scalar[0]},StringStartsQ[name,"Pop-Sxi_xi-1over2"],{scalar[-1/2],scalar[-1/2]},name=="Pop-M",{maxwell,maxwell+scalar[0]},name=="Pop-Mix2",{10scalar[0]+dirac+maxwell,11scalar[0]+2dirac+maxwell}];
+names=data["scope"]["populations"];mass=number[data["scope"]["base_mass_over_kappa"]]^2;
+splits=N[Join[{0,1/2},Table[1-10^-j,{j,1,18}],{1}],180];
+emit["scope",<|"input"->input,"grid"->gridInput,"finite_positive_modes"->64,"zero_log_subtraction"->True,"working_precision"->120,"accuracy_goal"->45,"precision_goal"->45,"Ein_series_terms"->100,"Ein_series_remainder_for_x_le_1over4"->N[(1/4)^101/(101 101!),100],"finite_mesh_role"->"Independent verification of the same saved comparison eigenvalues. Continuum mesh error remains separate."|>];
+Do[lam=N[number/@Take[grid["Richardson_N"<>ToString[mesh]]["positive_lambda_over_kappa2"],64],180];m=N[mass,180];a0=eone[m];ap=Total[eone/@(lam+m)];
+ Do[key="mesh"<>ToString[mesh]<>"_degree24_segment"<>ToString[seg];row=data[key];k=N[number[First[row["sample_k"]]],180];q=k^2;
+  moments0=Table[If[mass==0,(-EulerGamma-Log[q/4]-PolyGamma[0,1]+PolyGamma[0,l+3/2])/(2l+1)+NIntegrate[b^(2l)ein[q(1-b^2)/4],Evaluate[Join[{b},splits]],WorkingPrecision->120,AccuracyGoal->45,PrecisionGoal->45,MaxRecursion->40],NIntegrate[b^(2l)ExpIntegralE[1,m+q(1-b^2)/4],Evaluate[Join[{b},splits]],WorkingPrecision->120,AccuracyGoal->45,PrecisionGoal->45,MaxRecursion->40]],{l,0,2}];
+  towerMoment[b_?NumericQ]:=Total[ExpIntegralE[1,# +m+q(1-b^2)/4]&/@lam];
+  momentsPlus=Table[NIntegrate[b^(2l)towerMoment[b],Evaluate[Join[{b},splits]],WorkingPrecision->120,AccuracyGoal->45,PrecisionGoal->45,MaxRecursion->40],{l,0,2}];
+  emit[key<>"_moments",<|"k"->k,"A_zero"->a0,"A_positive"->ap,"curvature_zero"->moments0,"curvature_positive"->momentsPlus|>];
+  Do[forms=form[name];aval=forms[[1,1]]a0+forms[[2,1]]ap;curv=forms[[1,2]].moments0+forms[[2,2]].momentsPlus;ke={q(aval/2-q curv[[1]]),q(aval+6q curv[[2]])};fval={-k/ke[[1]]+2/(aval k),k/ke[[2]]-1/(aval k)};saved=N[number/@row["regular_F_samples"][[1,index]],100];emit[key<>"_"<>name,<|"A"->aval,"kernel_E"->ke,"regular_F"->fval,"saved_regular_F"->saved,"difference"->fval-saved|>],{index,Length[names]},{name,{names[[index]]}}];
+  If[Length[$MessageList]>0,emit["kernel_messages",<|"count"->Length[$MessageList],"messages"->$MessageList|>];Exit[2]],{seg,{0,16,32}}],{mesh,{32768,65536}}];
+emit["kernel_messages",<|"count"->Length[$MessageList],"messages"->$MessageList|>];emit["coverage",<|"sample_nodes"->6,"populations"->Length[names],"completed_Fourier_jobs_replayed"->False|>];If[Length[$MessageList]>0,Exit[2]];

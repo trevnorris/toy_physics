@@ -1,0 +1,8 @@
+ClearAll["Global`*"];out=Last[$ScriptCommandLine];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[key_,value_]:=Module[{row=enc[value]},AssociateTo[objects,{key->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->key,"value"->row|>,"RawJSON","Compact"->True]]];
+ff[u_]=Integrate[Exp[-u(1-v^2)/4],{v,0,1},Assumptions->u>0];fw=(6f+u-6)/(12u^2);gg=Factor[u(1/6-xi)/2-u^2 fw];
+laplace=Integrate[Exp[-t(a+b)],{a,0,1},{b,0,1},Assumptions->t>0];weight=(1-Exp[-t])^2/t^2;
+emit["identities",<|"scalar_g"->gg,"scalar_difference"->Simplify[gg-((1-f)/2-xi u/2)],"fprime_zero"->Integrate[-(1-v^2)/4,{v,0,1}],"fsecond_zero"->Integrate[((1-v^2)/4)^2,{v,0,1}],"fsecond_positive_integral_identity"->FullSimplify[D[ff[u],{u,2}]-Integrate[((1-v^2)/4)^2 Exp[-u(1-v^2)/4],{v,0,1},Assumptions->u>0],u>0],"smooth_mixture"->laplace,"smooth_weight_difference"->FullSimplify[laplace-weight,t>0],"integration_by_parts_derivative_identity"->Simplify[D[h[s]g[q s],s]-D[h[s],s]g[q s]-q h[s]Derivative[1][g][q s]]|>];
+emit["scope",<|"scalar_concavity"->"Strict positivity of the displayed fsecond integral and positive regulator/tower measure gives Ksecond(q)<0 for q>0. Dominated convergence gives the two stated slope limits; no complex-sheet assertion follows.","slope_limits_over_I1"->{1/12-xi/2,-xi/2},"smooth_transfer"->"The positive Laplace mixture has negative derivative. After the vanishing endpoint term, the sign of g determines the sign of Kprime for the n=2 window, including the full 5D tower."|>];
+messages=$MessageList;emit["kernel_messages",<|"count"->Length[messages],"messages"->messages|>];If[Length[messages]>0,Exit[2]];

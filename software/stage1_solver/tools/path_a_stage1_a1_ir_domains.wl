@@ -1,0 +1,8 @@
+ClearAll["Global`*"];out=Last[$ScriptCommandLine];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[key_,value_]:=Module[{row=enc[value]},AssociateTo[objects,{key->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->key,"value"->row|>,"RawJSON","Compact"->True]]];
+polynomials=<|"scalar"->{v^4/24,(xi-1/4)^2/2+(xi/4-1/16)v^2+5 v^4/288},"Dirac"->{v^2/4-v^4/6,v^2/24-5 v^4/72},"Maxwell"->{1/4-v^2/2+v^4/12,-1/48+v^2/24+5 v^4/144}|>;
+Do[rows=Table[coeff=Table[Coefficient[poly,v,2 l],{l,0,2}];moments=Table[Integrate[poly ((1-v^2)/4)^n,{v,0,1}],{n,0,4}];constant=FullSimplify[Sum[2 coeff[[l+1]] Sum[1/(2 j+1),{j,0,l}]/(2 l+1),{l,0,2}]];mellin=FullSimplify[-4 Pi coeff[[2]]-6 Pi coeff[[3]]];<|"polynomial"->poly,"moments"->moments,"massless_log_coefficient"->-First[moments],"massless_constant"->constant,"continued_integral"->mellin|>,{poly,polynomials[spin]}];emit[spin,rows];If[spin=="scalar",emit["conformal_scalar",rows/.xi->1/6]],{spin,Keys[polynomials]}];
+Do[poly=polynomials["scalar"][[ch]]/.xi->1/6;b=Integrate[poly,{v,0,1}];curvature=b b0+Sum[Integrate[poly ((1-v^2)/4)^n,{v,0,1}] ss[n] z^n/n,{n,1,4}];kernel=If[ch==1,1,6]z^2 curvature;emit["conformal_massive_"<>ToString[ch-1],<|"A1"->(1/6-xi/.xi->1/6),"K_through_z6"->Expand[kernel],"G_Laurent"->Series[1/kernel,{z,0,0}]|>],{ch,1,2}];
+emit["Mellin_continuation_operands",Table[<|"l"->l,"regularized_beta"->FunctionExpand[4 Beta[l+1/2,beta]] ,"limit_beta_minus_half"->Limit[4 Beta[l+1/2,beta],beta->-1/2]|>,{l,0,2}]];
+messages=$MessageList;emit["kernel_messages",<|"count"->Length[messages],"messages"->messages|>];If[Length[messages]>0,Exit[2]];

@@ -1,0 +1,21 @@
+(* Independent conservative endpoint arithmetic for the full KK mass split. *)
+ClearAll["Global`*"];{input,out}=Take[$ScriptCommandLine,-2];data=Import[input,"RawJSON"];objects=<||>;journal=OpenWrite[out<>".raw.jsonl"];
+number[t_String]:=If[StringContainsQ[t,"/"],ToExpression[t],Module[{p=StringSplit[ToLowerCase[t],"e"],m,e,d},m=First[p];e=If[Length[p]==2,ToExpression[p[[2]]],0];d=If[StringContainsQ[m,"."],StringLength[Last[StringSplit[m,".",All]]],0];ToExpression[StringReplace[m,"."->""]]10^(e-d)]];
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[k_,v_]:=Module[{r=enc[v]},AssociateTo[objects,{k->r}];WriteString[journal,ExportString[<|"key"->k,"value"->r|>,"RawJSON","Compact"->True]<>"\n"];Print[ExportString[<|"key"->k,"value"->r|>,"RawJSON","Compact"->True]]];
+up[p_]:=N[number[Last[p]],200];uabs[p_]:=N[Max[Abs[number/@p]],200];labs[p_]:=N[Max[0,number[First[p]],-number[Last[p]]],200];
+aa=1;bb=0;algebra={};Do[aa=Expand[v aa/(n-1/2)];bb=Expand[(1+v bb)/(n-1/2)];AppendTo[algebra,<|"n"->n,"residual"->FullSimplify[bb-aa Sum[Pochhammer[1/2,j]/v^(j+1),{j,0,n}]+1/v]|>],{n,1,3}];emit["endpoint_algebra",algebra];
+emit["Gaussian_identity",<|"integral"->Integrate[Exp[-a x^2/2],{x,0,Infinity},Assumptions->a>0],"residual"->FullSimplify[Integrate[Exp[-a x^2/2],{x,0,Infinity},Assumptions->a>0]-Sqrt[Pi/(2a)],a>0]|>];
+c=N[1/Sqrt[101],200];leftC=32(3/8)2^(5/2)2;cases=0;
+Do[base=StringDrop[key,-StringLength["_physical_exterior"]];op=data[base<>"_operands"];R=data[key]["real_sector_radius"];row=data[base<>"_R"<>ToString[R]<>"_raw"];d=op["d"];e=number[op["e"]];pp=e+3/2;dl=labs[If[d==0,op["D0"],op["D1"]]];el=labs[op["E"]];sl=el/(4Sqrt[Pi]);sa=up/@op["S_absolute"];sr=up/@op["rheat_absolute"];hh=up[op["Hhalf"]];spectral=number[First[op["spectral_a"]]];pa=Total[Abs[number/@op["positive_beta_polynomial"]]];eh=number[op["positive_EH_absolute"]];levels=op["levels"];bp=number/@levels[[2]]["b"];
+ mm=c R/8;t=c R/4;t2=R/8;vmin=R/4-mm;vmax=R/4+mm;half=Association@Table[n->N[(Pochhammer[1/2,n+1]2^(n+3/2)/vmin+(2Sqrt[3/2]vmax^(n+1)+Sqrt[Pi]vmax^(n+1/2))Exp[-mm]+Exp[-vmin/2]Sum[Binomial[2j,j]/4^j Sum[j!/(k!2^k)vmax^(n-j+k),{k,0,j}],{j,0,n}])/Pochhammer[1/2,n],180],{n,1,3}];
+ low=Sum[(4sr[[p+1]]/(R-4mm)+R/(R-4mm)sa[[p+1]]half[3-p])R^(p-pp),{p,0,pp}]/sl;
+ lowpowers=Sum[sa[[p+1]]R^(p-pp),{p,0,pp-1}]/sl;missing=Abs[bp[[pp+1]]]hh Exp[-mm/2]/sl;nonexp=0;leftalg=0;
+ Do[b=number/@lev["b"];dc=number[lev["D1_coefficient"]];heat=up[lev["moments"]["heat"]];one=up[lev["moments"]["I1"]];two=up[lev["moments"]["I2"]];nonexp+=heat Sum[2Abs[b[[p+1]]]R^(p-1)/(3-p),{p,0,2}]+Abs[dc+2b[[3]]]one R+Abs[b[[1]]]two;
+ leftalg+=heat((Abs[4b[[2]]-2b[[1]]]/3+leftC Abs[b[[3]]]/3)/R+(Abs[b[[1]]]+leftC Abs[b[[2]]]/4)/R^2+leftC Abs[b[[1]]]/(5R^3)),{lev,levels}];
+ count=Sqrt[(R/4+3)/spectral];logbound=EulerGamma+Log[R/4]+4+2Log[3]+Pi;
+ high=R^(2-e)pa(count logbound Exp[-t]+count(R/2+1)Exp[-mm]+hh Exp[-mm-1/2])/el;higheh=R^(1-e)eh hh Exp[-mm/2-t]/el;right=low+lowpowers+missing+nonexp Exp[-t]/(el R^e)+high+higheh;
+ exprem=Sqrt[3/2]Exp[-t]/t+Exp[-t2](5/(2R)+4/R^2)/t2;leftexp=exprem Sum[sa[[p+1]]R^p,{p,0,2}];left=(If[d==1,uabs[op["D0"]],0]+leftalg+leftexp)/(dl R^d);pad=10^-75(1+Max[Abs[left],Abs[right]]);
+ emit[base<>"_raw",<|"radius"->R,"independent_left_upper"->N[left,150],"independent_right_upper"->N[right,150],"left_zero_exclusion_margin"->N[1-left,150],"right_zero_exclusion_margin"->N[1-right,150],"mass_split_monotonicity_margin"->N[mm-16,150],"left_excess_over_padded_saved_upper"->N[Max[0,left-number[Last[row["left_relative_remainder"]]]-pad],150],"right_excess_over_padded_saved_upper"->N[Max[0,right-number[Last[row["right_relative_remainder"]]]-pad],150],"serialization_padding"->N[pad,100]|>];cases++;
+ If[Length[$MessageList]>0,emit["kernel_messages",<|"count"->Length[$MessageList],"messages"->$MessageList|>];Export[out,objects,"RawJSON"];Close[journal];Exit[2]],{key,Select[Keys[data],StringEndsQ[#,"_physical_exterior"]&]}];
+emit["kernel_messages",<|"count"->Length[$MessageList],"messages"->$MessageList|>];emit["coverage",<|"independent_physical_exterior_cases"->cases,"finite_R3_census_complete"->False,"adjacent_atlas_complete"->False|>];Export[out,objects,"RawJSON"];Close[journal];If[Length[$MessageList]>0,Exit[2]];

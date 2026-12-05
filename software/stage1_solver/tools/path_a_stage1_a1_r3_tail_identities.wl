@@ -1,0 +1,14 @@
+ClearAll["Global`*"];out=Last[$ScriptCommandLine];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[key_,value_]:=Module[{row=enc[value]},AssociateTo[objects,{key->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->key,"value"->row|>,"RawJSON","Compact"->True]]];
+i1=Integrate[1/(x+a+b),{a,0,1},{b,0,1},Assumptions->x>0];i0=Integrate[1/(x+a+b)^2,{a,0,1},{b,0,1},Assumptions->x>0];
+emit["window_integrals",<|"I1_double_integral"->i1,"I0_double_integral"->i0,"I1_difference"->FullSimplify[i1-((x+2)Log[x+2]-2(x+1)Log[x+1]+x Log[x]),x>0],"I0_difference"->FullSimplify[i0-Log[(x+1)^2/(x(x+2))],x>0]|>];
+emit["mass_derivatives",<|"I0_prime"->Factor[D[i0,x]],"I0_second"->Factor[D[i0,{x,2}]],"first_rational_residual"->Factor[D[i0,x]+2/(x(x+1)(x+2))],"second_rational_residual"->Factor[D[i0,{x,2}]-2/(x(x+1)(x+2))(1/x+1/(x+1)+1/(x+2))]|>];
+v=4(2t^2+(3aa-2)t-aa)/((1+t)^2(1-t));ln=2(1-t)^3+4aa(3t-1);un=4aa(3+t+2t^2)+8t(1-t);
+emit["potential_bounds",<|"lower_identity"->Factor[(v+2)(1+t)^2(1-t)-ln],"upper_identity"->Factor[(8aa/(1-t)-v)(1+t)^2(1-t)-un],"lower_split_margin_t_below_one_third"->16/27-4/11,"profile_second_derivative"->D[aa Sinh[y]^2,{y,2}],"lower_counterexample_set"->Reduce[v< -2&&0<aa<=1/11&&0<=t<1,{aa,t},Reals],"upper_counterexample_set"->Reduce[v>8aa/(1-t)&&0<aa<=1/11&&0<=t<1,{aa,t},Reals]|>];
+weyl=(Pi/ell)^2;up=weyl(n+1)^4/n^2+8aa(n+1);
+emit["spectral_tail_quadratics",<|"upper_eigenvalue"->up,"upper_over_nplus1_squared"->Factor[up/(n+1)^2],"upper_ratio_derivative"->Factor[D[up/(n+1)^2,n]],"lower_ratio_derivative"->Factor[D[(weyl(n+1)^2-2)/(n+1)^2,n]]|>];
+emit["curvature_tail_remainder",<|"sum"->Sum[(j+pp+2)q^j,{j,0,Infinity},Assumptions->0<=q<1&&pp>=0],"closed_form"->(pp+2-(pp+1)q)/(1-q)^2|>];
+xx=-tt zz;first=2tt/(xx(xx+1)(xx+2));second=2tt^2/(xx(xx+1)(xx+2))(1/xx+1/(xx+1)+1/(xx+2));
+emit["massless_endpoint_cancellations",<|"first_residual"->Factor[first+2/(zz(xx+1)(xx+2))],"second_residual"->Factor[second-(2/(zz^2(xx+1)(xx+2))-2tt/(zz(xx+1)(xx+2))(1/(xx+1)+1/(xx+2)))]|>];
+messages=$MessageList;emit["kernel_messages",<|"count"->Length[messages],"messages"->messages|>];If[Length[messages]>0,Exit[2]];

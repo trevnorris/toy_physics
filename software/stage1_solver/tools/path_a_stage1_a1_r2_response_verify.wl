@@ -1,0 +1,26 @@
+(* Independent closed-log kernel and residue checks of the completed R2 catalogs. *)
+ClearAll["Global`*"];
+{directory,out}=Take[$ScriptCommandLine,-2];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];
+enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[key_,value_]:=Module[{row=enc[value]},AssociateTo[objects,{key->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->key,"value"->row|>,"RawJSON","Compact"->True]]];
+number[text_String]:=Module[{parts=StringSplit[ToLowerCase[text],"e"],mantissa,exponent,digits},mantissa=First[parts];exponent=If[Length[parts]==2,ToExpression[parts[[2]]],0];digits=If[StringContainsQ[mantissa,"."],StringLength[Last[StringSplit[mantissa,".",All]]],0];ToExpression[StringReplace[mantissa,"."->""]] 10^(exponent-digits)];
+readComplex[row_]:=N[number[row["real"]]+I number[row["imag"]],100];
+populations=Join[Table[{"Pop-S0_m"<>m,{{"scalar",0,number[m],1}}},{m,{"0","0.01","0.1","0.5"}}],Flatten[Table[{"Pop-Sxi_xi"<>StringReplace[x,"/"->"over"]<>"_m"<>m,{{"scalar",ToExpression[x],number[m],1}}},{x,{"-1/2","1/12","1/6"}},{m,{"0","0.1"}}],1],Table[{"Pop-D_m"<>m,{{"Dirac",0,number[m],1}}},{m,{"0","0.1"}}],{{"Pop-M",{{"Maxwell",0,0,1}}},{"Pop-PathB",{{"scalar",0,0,5},{"Maxwell",0,0,1}}},{"Pop-Mix1",{{"scalar",0,0,4},{"Dirac",0,0,1},{"Maxwell",0,0,1}}},{"Pop-Mix2",{{"scalar",0,0,10},{"Dirac",0,0,1},{"Maxwell",0,0,1}}}}];
+polynomial["scalar",x_]:={v^4/24,(x-1/4)^2/2+(x/4-1/16)v^2+5 v^4/288};
+polynomial["Dirac",x_]:={v^2/4-v^4/6,v^2/24-5 v^4/72};
+polynomial["Maxwell",x_]:={1/4-v^2/2+v^4/12,-1/48+v^2/24+5 v^4/144};
+einstein["scalar",x_]:=1/6-x;einstein["Dirac",x_]:=1/3;einstein["Maxwell",x_]:=-2/3;
+massSet["R2a",r_]:={{r,2,4,6},{1,-(r-4)(r-6)/8,(r-2)(r-6)/4,-(r-2)(r-4)/8}};
+massSet[reg_,r_]:=With[{n=ToExpression[StringTake[reg,-1]]},{Table[r+j,{j,0,n}],Table[(-1)^j Binomial[n,j],{j,0,n}]}];
+jm[l_,0,zz_,bank_]:=(If[bank,Log[zz]-I Pi,Log[-zz]]-2 Sum[1/(2 j+1),{j,0,l}])/(2 l+1);
+jm[l_,mass_,zz_,bank_]:=With[{b=Sqrt[1-4 mass/zz]},(Log[mass]+b^(2 l+1)(If[bank,Log[zz/mass]-I Pi,Log[-zz/mass]]+2 Log[(1+b)/2])-2 Sum[b^(2 j)/(2(l-j)+1),{j,0,l}])/(2 l+1)];
+makeKernel[species_,reg_,channel_,crossed_,bank_]:=Module[{aa=0,curv=0,set,poly,mass,weight,beta},Do[set=massSet[reg,item[[3]]^2];poly=polynomial[item[[1]],item[[2]]][[channel]];aa+=item[[4]]einstein[item[[1]],item[[2]]]Total[MapThread[If[#1==0,0,#2 #1 Log[#1]]&,{set[[1]],set[[2]]}]];Do[mass=set[[1,j]];weight=item[[4]]set[[2,j]];curv-=weight Sum[Coefficient[poly,v,2 l]jm[l,mass,z,bank],{l,0,2}];If[crossed=!=None&&mass<=crossed,beta=If[mass==0,1,Sqrt[1-4 mass/z]];curv+=2 Pi I weight Sum[Coefficient[poly,v,2 l]beta^(2 l+1)/(2 l+1),{l,0,2}]],{j,Length[set[[1]]]}],{item,species}];z(If[channel==1,aa/2,-aa]+If[channel==1,1,6]z curv)];
+emit["scope",<|"precision"->100,"kernel_route"->"Independent exact rational PV/window weights and closed beta-log integration; Wolfram analytic differentiation supplies residues.","coordinate_role"->"Coordinates from independently counted Python catalogs are supplied only as evaluation points. Kernels and derivatives are constructed here.","real_bank"->"Exact upper-bank logarithm for positive real coordinates, with no finite imaginary displacement."|>];
+count=0;
+Do[pop=populations[[index,1]];species=populations[[index,2]];filename=FileNameJoin[{directory,ToLowerCase[reg]<>"_pop"<>IntegerString[index-1,10,2]<>".json"}];data=Import[filename,"RawJSON"];keys=Select[Keys[data],StringEndsQ[#,"_catalog"]&];
+Do[row=data[key];If[!KeyExistsQ[row,"root_records"],Continue[]];channel=If[StringContainsQ[key,"_FW_"],1,2];crossed=If[StringContainsQ[key,"_physical_catalog"],None,ToExpression[First[StringSplit[Last[StringSplit[key,"_across_through_m2_"]],"_catalog"]]]];normal=makeKernel[species,reg,channel,crossed,False];upper=makeKernel[species,reg,channel,crossed,True];dn=D[normal,z];du=D[upper,z];
+Do[root=row["root_records"][[ri]];zz=readComplex[root["z_over_Lambda2"]];bank=Im[zz]==0&&Re[zz]>0;kk=N[If[bank,upper,normal]/.z->zz,85];der=N[If[bank,du,dn]/.z->zz,85];res=1/der;python=readComplex[root["residue_times_hLambda2"]];emit[key<>"_root"<>ToString[ri-1],<|"coordinate"->zz,"kernel"->kk,"derivative"->der,"Wolfram_residue"->res,"saved_Python_residue"->python,"residue_difference"->res-python,"Newton_displacement"->kk/der|>];count++,{ri,Length[row["root_records"]]}],{key,keys}];messages=$MessageList;If[Length[messages]>0,emit["kernel_messages",<|"count"->Length[messages],"messages"->messages|>];Exit[2]],{reg,{"R2a","R2b2","R2b3"}},{index,Length[populations]}];
+Do[inv=FullSimplify[InverseLaplaceTransform[(-p^2-k^2)^(-n),p,t,Assumptions->k>0&&t>0],k>0&&t>0];emit["origin_inverse_order"<>ToString[n],<|"inverse"->inv,"forward_residual"->FullSimplify[LaplaceTransform[inv,t,p,Assumptions->k>0&&p>0]-(-p^2-k^2)^(-n),k>0&&p>0]|>],{n,1,3}];
+emit["simple_pole_inverse",<|"inverse"->InverseLaplaceTransform[1/(-p^2-k^2-r),p,t],"frequency_square"->k^2+r|>];
+messages=$MessageList;emit["kernel_messages",<|"count"->Length[messages],"messages"->messages|>];emit["coverage",<|"preparations"->48,"root_evaluations"->count,"origin_inverse_orders"->{1,2,3}|>];If[Length[messages]>0,Exit[2]];

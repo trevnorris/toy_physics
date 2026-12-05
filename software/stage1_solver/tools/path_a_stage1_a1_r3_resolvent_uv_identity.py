@@ -1,0 +1,37 @@
+"""Exact resolvent identities for quantitative R3-smooth Euclidean UV bounds.
+
+The identities and scalar inequalities are new ingredients. No finite-axis
+zero count, global pole census, or real-time existence assertion is made.
+"""
+import json
+from pathlib import Path
+import sympy as s
+from path_a_stage1_a1_metric_kernel import populations
+from path_a_stage1_a1_r2_boundary import beta_weights
+D=Path('research/pde_ledger_v3/_measurements/path_a_stage1_a1_data');out={};saved_uv=json.loads((D/'r3_smooth_uv_sympy.json').read_text());saved_log=json.loads((D/'r3_uv_log_sympy.json').read_text())
+def emit(k,v):out[k]=v;(D/'r3_resolvent_uv_identity_sympy.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({'key':k,'value':v}),flush=True)
+delta,beta,q,R,L,u=s.symbols('delta beta q R L u',positive=True);A=s.atanh(1/s.sqrt(1+delta));h0=4/(1+delta)-4*A/(1+delta)**s.Rational(3,2);hJ0=4*A/s.sqrt(1+delta);hJ2=4*(s.sqrt(1+delta)*A-1)
+pr0=4*s.atanh(beta/s.sqrt(1+delta))/s.sqrt(1+delta);pr2=4*s.sqrt(1+delta)*s.atanh(beta/s.sqrt(1+delta))-4*beta
+identities={'beta_primitive_0':s.simplify(s.diff(pr0,beta)-4/(1+delta-beta**2)),'beta_primitive_2':s.simplify(s.diff(pr2,beta)-4*beta**2/(1+delta-beta**2)),'h0_relation':s.simplify(h0-4/delta-2*s.diff(hJ0,delta)),'h0_derivative':s.simplify(delta*s.diff(h0,delta)-((2-4*delta)/(1+delta)**2+6*delta*A/(1+delta)**s.Rational(5,2))),'hJ0_derivative':s.simplify(delta*s.diff(hJ0,delta)+2/(1+delta)+2*delta*A/(1+delta)**s.Rational(3,2)),'hJ2_derivative':s.simplify(delta*s.diff(hJ2,delta)-(2*delta*A/s.sqrt(1+delta)-2))}
+emit('micro_resolvent',{'h0':str(h0),'hJ0':str(hJ0),'hJ2':str(hJ2),'residuals':{k:str(v) for k,v in identities.items()},'meaning':'R=r+u+v_parameter, u,v_parameter in[0,1]. hJj=q int beta^(2j)/(R+q(1-beta²)/4) dbeta. h0=q[1/R-q/2 int(R+q(1-beta²)/4)^(-2) dbeta]. Smooth I1 kernels average these functions over the unit square.'})
+emit('mass_derivative_bounds',{'atanh_bound':'0<atanh(t)<=t/(1-t²) for0<t<1, by integrating the monotone integrand1/(1-v²). At t=(1+delta)^(-1/2), A<=sqrt(1+delta)/delta.','h0':'|delta*h0prime| <= (8+4delta)/(1+delta)^2 <=8.','hJ0':'-4/(1+delta)<=delta*hJ0prime<0, hence absolute value<=4.','hJ2':'-2<=delta*hJ2prime<=0, hence absolute value<=2.','h0_nonnegative_margin':str(s.factor(8-(8+4*delta)/(1+delta)**2)),'consequence':'|d_R K2tilde| <= (16|p0|+8|p2|+12|p4|)/R; K0tilde uses six times the same bound with its curvature polynomial. Integrating between two positive squared masses gives that coefficient times |log(R1/R2)|. Adding a common nonnegative base mass or Schwinger square shift decreases this logarithmic distance.'})
+theta0=4*L*s.sqrt(R)/(1+4*R/q);thetaJ0=2*L*s.sqrt(q)*s.atan(s.sqrt(q/(4*R)));thetaJ2=L*s.sqrt(q)*((1+4*R/q)*s.atan(s.sqrt(q/(4*R)))-s.sqrt(4*R/q));thetaRelation=s.simplify(theta0-q*L/s.sqrt(R)-q*s.diff(thetaJ0,R)/2)
+emit('theta_continuous',{'h0':str(theta0),'hJ0':str(thetaJ0),'hJ2':str(thetaJ2),'h0_derivative_relation_residual':str(thetaRelation),'bounds':'h0<=4L sqrt(R); 0<=pi L sqrt(q)-hJ0<=4L sqrt(R); 0<=(pi/2)L sqrt(q)-hJ2<=4L sqrt(R). The latter follows by beta²<=1 in the positive mass-subtraction integral. Averaging R=r+u+v gives an upper bound with sqrt(r+2).'})
+g=u/(s.exp(u)-1);identity=s.simplify(g-u*s.diff(g,u)/2-(u/(s.exp(u)-1)+u**2*s.exp(u)/(s.exp(u)-1)**2)/2)
+emit('theta_winding',{'W':'W(y)=2L/[sqrt(y)(exp(2Lsqrt(y))-1)]','derivative_residual':str(identity),'bounds':'0<W(y)<=1/y and 0<-Wprime(y)<=1/y². For u=2Lsqrt(y), -y²Wprime=[u/(exp(u)-1)+u²/(4sinh²(u/2))]/2<=1. W and -Wprime are decreasing: each y^(-1/2)exp(-2jLsqrt(y)) is completely monotone and their positive sums retain this property.','second_moment':str(s.gamma(5)*s.zeta(5)/8/L**4),'averaged_tail_integral':'For Ewind(x)=int_[0,1]^2 W(r+x+u+v) du dv, int_0^infinity Ewind(x) dx <= (3/2)zeta(5)/L^4. The triangular u+v density is <=u+v, and base mass r>=0 only decreases W.','hJ0_hJ2_upper':'8/3+6 zeta(5)/L^4','h0_absolute_upper':'4+16sqrt(2)+6sqrt(2) zeta(5)/L^4','h0_proof':'With the base mass already included in Ewind, rewrite h0=q[Ewind(q/4)-int_0^(q/4) I0wind(x)((1-4x/q)^(-1/2)-1) dx]. For x<=q/8 the parenthesis<=4sqrt(2)x/q. For q/8<=x<=q/4 use I0wind(q/8)<=64/q² and the exact square-root endpoint integral q/(2sqrt(2)). The first term qEwind(q/4)<=4.','hJ_proof':'Split beta at1/2. The first part is <=q W(3q/16)/2<=8/3; after x=q(1-beta²)/4 the second is <=4 int Ewind <=6zeta(5)/L^4. beta²<=1 transfers the bound to hJ2.'})
+t,aa,yy=s.symbols('t aa yy',positive=True);laplace=s.integrate(s.exp(-yy*t-aa**2/(4*t))/s.sqrt(t),(t,0,s.oo));emit('positive_Laplace_representation',{'integral':str(laplace),'residual':str(s.simplify(laplace-s.sqrt(s.pi/yy)*s.exp(-aa*s.sqrt(yy)))),'use':'Positive Laplace density proves complete monotonicity for each winding summand and hence its convergent positive sum.'})
+Ad=(s.log(1/delta)/2+s.log(s.sqrt(1+delta)+1));emit('single_mode_log_asymptote',{'atanh_log_identity_residual':str(s.simplify(s.diff(A-Ad,delta))),'constant_at_delta1':str(s.simplify((A-Ad).subs(delta,1))),'h0_target':'4-2log(q/R)','hJ0_target':'2log(q/R)','hJ2_target':'2log(q/R)-4','uniform_error_bounds_for_0_lt_delta_le_1':[15,9,11],'proof':'Use 0<=delta*log(1/delta)<=1, sqrt(1+delta)-1<=delta/2, 1-(1+delta)^(-1/2)<=delta/2, 1-(1+delta)^(-3/2)<=3delta/2, log(2)<1, log(1+sqrt(2))<1 and sqrt(2)<3/2 in the displayed exact logarithmic representation.','square_average_log':'int_[0,1]^2 log(r+u+v)du dv = [(r+2)^2log(r+2)-2(r+1)^2log(r+1)+r²logr]/2-3/2, with r²logr=0 at r=0.'})
+for name,species in populations():
+ for positive in [False,True]:
+  aa=s.Integer(0);poly=[[s.Integer(0)]*3 for _ in range(2)]
+  for spin,xi,m,n in species:
+   az,w,rr=beta_weights(spin,xi);mult=n*(2 if positive and spin=='Dirac' else 1);aa+=mult*s.Rational(az.numerator,az.denominator)
+   for ch,values in enumerate([w,rr]):poly[ch]=[a+mult*s.Rational(b.numerator,b.denominator) for a,b in zip(poly[ch],values)]
+   if positive and spin=='Maxwell':
+    az,w,rr=beta_weights('scalar','0');aa+=n*s.Rational(az.numerator,az.denominator)
+    for ch,values in enumerate([w,rr]):poly[ch]=[a+n*s.Rational(b.numerator,b.denominator) for a,b in zip(poly[ch],values)]
+  for ch,pp in enumerate(poly):
+   scale=1 if ch==0 else -6;ell=aa/2-2*sum(pp) if ch==0 else aa+12*sum(pp);logcoef=s.factor(scale*(-4*pp[0]+4*pp[1]+12*pp[2]));constant=s.factor(scale*(8*pp[0]-24*pp[2]));derivative=abs(scale)*(16*abs(pp[0])+8*abs(pp[1])+12*abs(pp[2]));bulk=s.factor(scale*s.pi*(2*pp[1]+3*pp[2]));key=name+('_positive_KK_' if positive else '_zero_mode_')+['FW','FR'][ch]
+   emit(key,{'species':species,'A1':str(aa),'polynomial':list(map(str,pp)),'local_q_I1_coefficient':str(s.factor(ell)),'single_mode_log_coefficient':str(logcoef),'single_mode_constant_before_log_mass_average':str(constant),'mass_derivative_norm_coefficient':str(derivative),'theta_continuous_sqrt_q_coefficient_over_length':str(bulk),'single_mode_uniform_log_remainder':str(abs(scale)*(30*abs(pp[0])+18*abs(pp[1])+66*abs(pp[2])))})
+   emit(key+'_saved_comparison',{'local_difference':str(s.simplify(ell-s.sympify(saved_uv[key]['linear_u_coefficient']))),'sqrt_difference':str(s.simplify(bulk/2-s.sympify(saved_uv[key]['sqrt_q_coefficient_over_transverse_length']))),'log_difference':str(s.simplify(logcoef-s.sympify(saved_log[key+'_constant']['gtilde_infinity'])))})
+emit('coverage',{'preparation_level_channels':64,'global_axis_count_complete':False,'quantitative_population_remainders_evaluated':False})

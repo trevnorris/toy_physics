@@ -1,0 +1,7 @@
+ClearAll["Global`*"];out=Last[$ScriptCommandLine];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];emit[k_,v_]:=Module[{row=enc[v]},AssociateTo[objects,{k->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->k,"value"->row|>,"RawJSON","Compact"->True]]];
+pol=p0+p2 b^2+p4 b^4;lhs=2q pol Efunc'[b]/b;rhs=2q(D[pol (Efunc[b]-ec)/b,b]-D[pol/b,b](Efunc[b]-ec));emit["integrand_identity",<|"lhs"->lhs,"rhs"->rhs,"difference"->FullSimplify[lhs-rhs]|>];emit["endpoint",<|"at_zero"->Limit[pol(e2 b^2+e4 b^4)/b,b->0]|>];
+cq2=2q((p0+p2+p4)e1-p0 ec+p0 dd-p2 j0-3p4 j2);k2=q aa e1/2-cq2;k0=q aa e1+6cq2;
+Do[av=row[[2]];w=row[[3]];r=row[[4]];emit[row[[1]],<|"spin2_local_coefficient"->Factor[av/2-2Total[w]],"spin0_local_coefficient"->Factor[av+12Total[r]],"K2_E"->Factor[k2/.Thread[{aa,p0,p2,p4}->Join[{av},w]]],"K0s_E"->Factor[k0/.Thread[{aa,p0,p2,p4}->Join[{av},r]]]|>],{row,{{"scalar",1/6-xi,{0,0,1/24},{(xi-1/4)^2/2,xi/4-1/16,5/288}},{"Dirac",1/3,{0,1/4,-1/6},{0,1/24,-5/72}},{"Maxwell",-2/3,{1/4,-1/2,1/12},{-1/48,1/24,5/144}}}}];
+i1[x_]:=(x+2)Log[x+2]-2(x+1)Log[x+1]+x Log[x];i0[x_]:=Log[(x+1)^2/(x(x+2))];emit["proper_time_identity",<|"difference"->FullSimplify[D[i1[x],x]+i0[x],Assumptions->x>0],"beta_chain_difference"->FullSimplify[D[i1[m+q(1-b^2)/4],b]-q b i0[m+q(1-b^2)/4]/2,Assumptions->m>0&&q>0&&0<b<1]|>];
+messages=$MessageList;emit["kernel_messages",<|"count"->Length[messages],"messages"->messages|>];If[Length[messages]>0,Exit[2]];

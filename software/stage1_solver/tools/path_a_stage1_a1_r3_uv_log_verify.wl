@@ -1,0 +1,12 @@
+(* Independent phase identities and logarithmic tower coefficient. *)
+ClearAll["Global`*"];{input,out}=Take[$ScriptCommandLine,-2];data=Import[input,"RawJSON"];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[key_,value_]:=Module[{row=enc[value]},AssociateTo[objects,{key->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->key,"value"->row|>,"RawJSON","Compact"->True]]];
+phase=k(dp^2-(uu-k^2)psi^2)/(dp^2+k^2 psi^2);target=k-uu/k*(k^2 psi^2/(dp^2+k^2 psi^2));near=Integrate[cc/dd*(k dd)^2,{dd,0,1/k},Assumptions->{cc>0,k>0}];far=Integrate[cc/dd,{dd,1/k,ll/2},Assumptions->{cc>0,k>0,ll>2/k}];
+emit["phase_identities",<|"theta_prime_residual"->Factor[phase-target],"profile_second_derivative"->TrigReduce[D[av Sinh[y]^2,{y,2}]],"near_integral"->near,"far_integral"->far,"total_integral_bound_residual"->FullSimplify[2 ll+2(near+far)-(2 ll+cc+2 cc Log[k ll/2]),Assumptions->{ll>2/k,k>0,cc>0}]|>];
+transform=Integrate[Exp[-a ss y^2]Cos[2 Pi hh y],{y,-Infinity,Infinity},Assumptions->{a>0,ss>0,Element[hh,Reals]}];emit["Gaussian_transform",<|"computed"->transform,"residual"->FullSimplify[transform-Sqrt[Pi/(a ss)]Exp[-Pi^2 hh^2/(a ss)],Assumptions->{a>0,ss>0,Element[hh,Reals]}]|>];
+Do[av=eps/(1+eps);ll=2 ArcSinh[1/Sqrt[av]];aa=(Pi/ll)^2;cc=4 av ll;jj=82;kk2=aa(jj/(jj-1))^2+8 av/jj+2/jj^2;beta=4 cc/ll;d0=2+2 cc/ll+beta Log[Sqrt[kk2]ll/2];dj=d0+beta Log[jj];emit["epsilon_"<>ToString[eps,InputForm],<|"length"->N[ll,100],"D0"->N[d0,100],"beta"->beta,"D_at_J"->N[dj,100],"monotonicity_margin"->N[2 dj-beta,100],"new_upper_quadratic_coefficient"->N[aa+dj/jj^2,100],"old_upper_quadratic_coefficient"->N[aa(jj/(jj-1))^2+8 av/jj,100]|>],{eps,{1/10,1/100,1/1000}}];
+values=<||>;keys=Select[Keys[data],AssociationQ[data[#]]&&KeyExistsQ[data[#],"g"]&];
+Do[g=ToExpression[data[key]["g"]];ell=ToExpression[data[key]["linear_u_coefficient"]];constant=Limit[(g/.f->2/u+4/u^2+24/u^3)-ell u,u->Infinity];AssociateTo[values,{key->constant}];emit[key<>"_constant",<|"gtilde_infinity"->constant|>],{key,keys}];
+Do[pos=StringReplace[key,"_zero_mode_"->"_positive_KK_"];emit[StringReplace[key,"_zero_mode_"->"_full_tower_"],<|"sqrt_q_coefficient_over_length"->data[pos]["sqrt_q_coefficient_over_transverse_length"],"log_q_coefficient"->Factor[values[key]-3 values[pos]/2]|>],{key,Select[Keys[values],StringContainsQ[#,"_zero_mode_"]&]}];
+messages=$MessageList;emit["kernel_messages",<|"count"->Length[messages],"messages"->messages|>];If[Length[messages]>0,Exit[2]];

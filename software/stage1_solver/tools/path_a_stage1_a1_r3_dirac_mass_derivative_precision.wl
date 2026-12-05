@@ -1,0 +1,10 @@
+(* Independent sharp derivative inequalities and recombined exterior bounds. *)
+ClearAll["Global`*"];{input,out}=Take[$ScriptCommandLine,-2];data=Import[input,"RawJSON"];objects=<||>;
+enc[x_Association]:=Association[KeyValueMap[#1->enc[#2]&,x]];enc[x_List]:=enc/@x;enc[x_String]:=x;enc[x_]:=ToString[x,InputForm];
+emit[k_,v_]:=Module[{row=enc[v]},AssociateTo[objects,{k->row}];Export[out,objects,"RawJSON"];Print[ExportString[<|"key"->k,"value"->row|>,"RawJSON","Compact"->True]]];
+number[t_String]:=If[StringContainsQ[t,"/"],ToExpression[t],Module[{p=StringSplit[ToLowerCase[t],"e"],m,e,d},m=First[p];e=If[Length[p]==2,ToExpression[p[[2]]],0];d=If[StringContainsQ[m,"."],StringLength[Last[StringSplit[m,".",All]]],0];ToExpression[StringReplace[m,"."->""]]10^(e-d)]];
+t=1/Sqrt[1+del];f=4-2(1+2del)ArcTanh[t]/Sqrt[1+del];dd=(1+2del)/(1+del)-del(3+2del)ArcTanh[t]/(1+del)^(3/2);
+up=FullSimplify[dd/.ArcTanh[t]->t,del>0];low=FullSimplify[dd/.ArcTanh[t]->t+t^3/(3(1-t^2)),del>0];
+emit["identity",<|"stable_Dirac_reduction_residual"->FullSimplify[(4ArcTanh[t]/Sqrt[1+del])/2-(4Sqrt[1+del]ArcTanh[t]-4)-f,del>0],"derivative_residual"->FullSimplify[del D[f,del]-dd,del>0],"upper_residual"->FullSimplify[up-1/(1+del)^2,del>0],"lower_residual"->FullSimplify[low+2del/(3(1+del)^2),del>0],"lower_plus_sixth"->Factor[low+1/6],"forbidden_mass_derivative_domain"->Reduce[del>0&&(up>1||low< -1/6),del,Reals],"forbidden_small_q_domain"->Reduce[del>0&&(up>2/(3del)||low< -2/(3del)),del,Reals]|>];
+Do[row=data[key];a=number/@row["a"];wind=number/@row["Cwind"];delta=(3/7)(number/@row["prior_Cdelta"]);mass=number[row["mass_squared"]];q=row["Q2_threshold"];margin={2Log[N[q/(Last[a]+mass+2),180]]-8-N[Last[wind]+Last[delta],180],2Log[N[q/(First[a]+mass+2),180]]-8-N[First[wind]+First[delta],180]};emit[key,<|"independent_signed_margin"->margin,"Python_margin"->row["signed_margin"],"threshold"->q|>],{key,Select[Keys[data],StringEndsQ[#,"_raw"]&&#=!= "identity_raw"&]}];
+emit["kernel_messages",<|"count"->Length[$MessageList],"messages"->$MessageList|>];If[Length[$MessageList]>0,Exit[2]];

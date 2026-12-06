@@ -2,7 +2,7 @@
 
 **Last Updated:** 6 December 2026  
 **Repository:** `/var/projects/toy_physics` (branch `ledger-v3-rebuild`)  
-**Current Milestone:** **MODEL M (SQUARE-1 MICROSCOPIC 4+1D SUBSTRATE PROGRAM) UNDERWAY ABOVE LOCKED GOAL 1 (`7676a470b`) — Stage M1 stopped honestly at M1.1 (`2460a2c7`, manifest `0d0ae876...`) exposing two structural obstructions of the hard-cut ordered band $\mathbf{1}_{\mathcal{B}}$ (`25/26` layer staircase + $C^S$ site-measure extensive pressure ambiguity)!** Checkpointing the M1.1 obstruction record permanently in git and launching the fail-fast **Stage M1b Pilot** (uniform everywhere-defined 5D lattice eliminating $\mathbf{1}_{\mathcal{B}}$: Candidate A vs. B homogeneous screen + hybrid compact-$U(1)$ confining-bulk/Coulomb-slab MC & interface-pinning control + quenched two-leaflet Wilson fermions).
+**Current Milestone:** **MODEL M STAGE M1b PILOT REVIEWED `SCOPED CLEAR` (Round 2, `0` blocking, `9ab91ebf...`, `7bd03343...`) ABOVE M1.1 CHECKPOINT (`68e731d5`)!** Resolved 5D compact-$U(1)$ $\beta_c \approx 0.747$, confirmed uniform-lattice `C^S` cancellation + smooth width force without staircase + clean exterior confinement ($a^2\sigma = 1.50$) vs. `30×` lower core, identified $N > 512$ primary-mass flavor hurdle, trapped $\pm 1$ flux sectors, and non-diagnostic untuned M1b.3 mass shift. Checkpointing Stage M1b locally and deciding on **Stage M1c** (thinner $H=2\text{–}3a$ wider $L_\parallel=12\text{–}16$ zero-flux $1/R$ Coulomb test + shifted bare mass $m_{\rm in} < m_c$ chiral two-leaflet test).
 
 > **Standing Protocol Across Every Phase**
 > - Fixed parent action & fixed material constants before launching calculations; zero mid-run patching or parameter retuning.

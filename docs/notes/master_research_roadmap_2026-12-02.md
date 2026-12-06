@@ -1,8 +1,8 @@
 # Master Research Roadmap — Brane, Defect, Gravity & Field Program
 
-**Last Updated:** 5 December 2026  
+**Last Updated:** 6 December 2026  
 **Repository:** `/var/projects/toy_physics` (branch `ledger-v3-rebuild`)  
-**Current Milestone:** **GOAL 1 (EM + RELATIVISTIC GRAVITY) 100% SEALED FOR EXTERNAL PUBLICATION — Combined Monograph (`48e02eba3`), Paper 6A (`b296c8260`), AND Paper 6B (`SCOPED CLEAR` Round 2 + external Claude review & verified final polish) ALL COMPLETE!** Locking Paper 6B now and launching **Phase 3 (Route 1: Atoms & Molecular Bonds Track — $\text{H} \to \text{H}_2^+ \to \text{He} \to \text{H}_2 \to \text{Li}/\text{He}_2$)** in flat 3+1D EM space ahead of the unified live coupled Gravity + EM + Real-Matter PDE in Phase 4!
+**Current Milestone:** **MODEL M (SQUARE-1 MICROSCOPIC 4+1D SUBSTRATE PROGRAM) UNDERWAY ABOVE LOCKED GOAL 1 (`7676a470b`) — Stage M1 stopped honestly at M1.1 (`2460a2c7`, manifest `0d0ae876...`) exposing two structural obstructions of the hard-cut ordered band $\mathbf{1}_{\mathcal{B}}$ (`25/26` layer staircase + $C^S$ site-measure extensive pressure ambiguity)!** Checkpointing the M1.1 obstruction record permanently in git and launching the fail-fast **Stage M1b Pilot** (uniform everywhere-defined 5D lattice eliminating $\mathbf{1}_{\mathcal{B}}$: Candidate A vs. B homogeneous screen + hybrid compact-$U(1)$ confining-bulk/Coulomb-slab MC & interface-pinning control + quenched two-leaflet Wilson fermions).
 
 > **Standing Protocol Across Every Phase**
 > - Fixed parent action & fixed material constants before launching calculations; zero mid-run patching or parameter retuning.

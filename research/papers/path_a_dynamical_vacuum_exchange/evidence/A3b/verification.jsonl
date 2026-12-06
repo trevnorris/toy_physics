@@ -1,0 +1,52 @@
+{"object": "dimensions", "terms": {"Euler": [0, 0, 0, 0], "Q_time": [0, 0, 0, 0], "Q_length": [0, 0, 0, 0], "shift_EL": [0, 0, 0, 0], "phase_force": [0, 0, 0, 0], "P_X": [0, 0, 0, 0], "K": [0, 0, 0, 0], "cs2": [0, 0, 0, 0], "UC": [0, 0, 0, 0], "global_volume": [0, 0, 0, 0], "Xi": [0, 0, 0, 0], "beta_over_mu": [0, 0, 0, 0], "flux": [0, 0, 0, 0], "hydrostatic": [0, 0, 0, 0], "time_rate": [0, 0, 0, 0]}, "agreement": true, "orientation": [-24, -24]}
+{"object": "bath_sign", "n": 3, "eta": 0.0001, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 0.0001, "f": 0.01, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 0.0001, "f": 0.05, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 0.0001, "f": 0.1, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 0.0001, "f": 0.5, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 0.0001, "f": 5.0, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 1.0, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 1.0, "f": 0.01, "proof": "interval loss witness in log scale", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 1.0, "f": 0.05, "proof": "interval loss witness in log scale", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 1.0, "f": 0.1, "proof": "interval loss witness in log scale", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 1.0, "f": 0.5, "proof": "interval loss witness in log scale", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 1.0, "f": 5.0, "proof": "interval loss witness in log scale", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 10000.0, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 10000.0, "f": 0.01, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 10000.0, "f": 0.05, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 10000.0, "f": 0.1, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 10000.0, "f": 0.5, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 10000.0, "f": 5.0, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 100000000.0, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 100000000.0, "f": 0.01, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 100000000.0, "f": 0.05, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 100000000.0, "f": 0.1, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 100000000.0, "f": 0.5, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 3, "eta": 100000000.0, "f": 5.0, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 0.0001, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 0.0001, "f": 0.01, "proof": "lifetime Raychaudhuri comparison", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 0.0001, "f": 0.05, "proof": "lifetime Raychaudhuri comparison", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 0.0001, "f": 0.1, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 0.0001, "f": 0.5, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 0.0001, "f": 5.0, "proof": "lifetime Raychaudhuri comparison", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 1.0, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 1.0, "f": 0.01, "proof": "ordinary-dust lower expansion bound", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 1.0, "f": 0.05, "proof": "ordinary-dust lower expansion bound", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 1.0, "f": 0.1, "proof": "ordinary-dust lower expansion bound", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 1.0, "f": 0.5, "proof": "ordinary-dust lower expansion bound", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 1.0, "f": 5.0, "proof": "ordinary-dust lower expansion bound", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 10000.0, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 10000.0, "f": 0.01, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 10000.0, "f": 0.05, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 10000.0, "f": 0.1, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 10000.0, "f": 0.5, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 10000.0, "f": 5.0, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 100000000.0, "f": 0.0, "proof": "negative initial derivative", "arb": false, "wolfram": false, "numerical": false, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 100000000.0, "f": 0.01, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 100000000.0, "f": 0.05, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 100000000.0, "f": 0.1, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 100000000.0, "f": 0.5, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "bath_sign", "n": 4, "eta": 100000000.0, "f": 5.0, "proof": "upper expanding-scale supersolution", "arb": true, "wolfram": true, "numerical": true, "agreement": true}
+{"object": "branch_limits", "count": 120, "signs_agree": true, "max_absolute_difference": "4.4776E-54"}
+{"object": "residuals", "projected_metric_control_residuals": ["0", "0", "0", "0", 0, 0, 0, 0, "0", 0, 0, "0", 0, "0", 0, "0", 0, "0", 0], "comparison_lemma_residuals": ["0", "0", "0", "0", 0, 0, 0, 0]}
+{"object": "verification", "complete": true, "stage_equation_conflicts": ["F1 projected vacuum sign", "time-varying enthalpy in velocity variables", "E2 unimodular trace sign and fixed-data slopes", "missing scale variation in the one-variable volume action", "direct Helmholtz obstruction does not imply uniqueness of a doubled completion"]}

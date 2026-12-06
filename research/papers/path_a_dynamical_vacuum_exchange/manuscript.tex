@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.92in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,array,graphicx,microtype}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\pdfinfoomitdate=1 \pdftrailerid{} \pdfsuppressptexinfo=15
+\raggedbottom\setlength{\emergencystretch}{2em}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\nv}[1]{\csname num#1\endcsname}
+\newcommand{\rf}{\rho_{\rm ref}}
+\newcommand{\fc}{f_{\rm crit}}
+\input{numbers.tex}
+\title{Dynamical Vacuum Exchange, Sound Propagation, and Positivity Boundaries in an Open-Brane Substrate}
+\author{}\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+The induced vacuum energy of order $h\Lambda^4$ in companion Paper~6A must be canceled to admit its flat background. Local exchange $Q=-\eta(\rho_v-\rho_{v0})$ relocates the tuning. An additive shift can decay, but the asymptotic Hubble rate squared retains unit sensitivity to the calibrated reference density $\rho_{v0}$ in gravitational units. This trades one vacuum datum for another, as in unimodular gravity. At unit gain, a Hubble-time response also requires a rate about $10^{-61}$ of a Planck crossing rate. We compute the physical costs of a local, retarded realization. Exchange parallel to the bath velocity removes the independent radiation sound wave. Allowing transverse momentum exchange restores $c_s^2=w_p$. A negative vacuum shift drains the bath; its lifetime positivity boundary has narrow peaks near two transfer rates and includes histories that recollapse. At empty equilibrium the vacuum adds no local stress. An isolated equilibrium source has $\gamma=1$; the small exterior slip of the stored defect quantifies its numerical equilibrium error.
+\end{abstract}
+
+\section{Introduction}
+Induced gravity associates Newton's constant with the curvature response of matter fluctuations \cite{Sakharov1967,Visser2002}. The same fluctuations change the energy of empty space. In a proper-time expansion, the volume term precedes the term linear in curvature. For a smooth cubic window it is finite and of order $h\Lambda^4$ per signed degree of freedom, where $h=\hbar c/(32\pi^2)$ and $\Lambda$ is an inverse length. For a quadratic window the volume integral diverges logarithmically even though the Einstein coefficient exists. Companion Paper~6A studied poles of the induced metric propagator around Minkowski space. Its flat solution presupposed that this volume contribution had been compensated. Here we ask what a local dynamical compensation can accomplish when the matter vacuum changes after calibration.
+
+The distinction between a family of flat solutions and a relaxation mechanism is essential. A four-form admits an integration constant conjugate to its flux. If this constant is selected anew after each change of the Lagrangian, the final curvature can be kept small by construction. A physical evolution must connect the preparations at the same flux momentum. Weinberg's argument for constant fields in a translation-invariant vacuum explains why this distinction survives changes of field coordinates \cite{Weinberg1989}. Henneaux and Teitelboim show how an integration constant enters covariant unimodular gravity \cite{HenneauxTeitelboim1989}. Kaloper and Padilla obtain a different constraint by varying two global quantities \cite{KaloperPadilla2014}. Its spacetime average brings in information unavailable on an initial surface.
+
+Four-form $q$-theory gives a concrete way to change the premises. In the conservative model of Klinkhamer and Volovik, the curvature couples to the four-form through a variable gravitational stiffness \cite{KlinkhamerVolovik2008}. Particle production can also drive relaxation at constant Newton coupling \cite{KlinkhamerVolovik2016}. Klinkhamer, Savelainen and Volovik find an expanding dissipative solution with initial chemical potential $\mu\ne\mu_0$ that approaches de Sitter space. Nearby initial data recollapse, and a Minkowski endpoint requires tuning \cite{KlinkhamerSavelainenVolovik2017}. Their dependence on initial data parallels the dependence on the reference density in our exchange law. We hold the stiffness fixed, reduce two local scalar--four-form actions at fixed flux momentum, and compare them with a specified open exchange law. The comparison isolates which input controls the remaining curvature.
+
+In the substrate interpretation the brane is a material layer, its vacuum density is a local stress, and energy lost to or supplied by the bulk appears in four dimensions as a projection fluid, called the bath. Matter shares a common metric, and the layer thickness $H_{\rm thick}$ is held fixed. Let $\kappa_B$ be the bulk magnetic stiffness per unit thickness, with SI units $\mathrm{A^2\,N^{-1}\,m^{-1}}$. Integrating a uniform stiffness across the layer gives the inverse vacuum permeability,
+\begin{equation}\label{eq:thickness}
+ (\mu_0^{\rm em})^{-1}=\kappa_B H_{\rm thick},\qquad
+ \alpha=\frac{e^2\mu_0^{\rm em}c}{4\pi\hbar}
+       =\frac{e^2c}{4\pi\hbar\,\kappa_B H_{\rm thick}} .
+\end{equation}
+The superscript distinguishes the SI permeability from the four-form chemical potential. At fixed $e,c,\hbar,\kappa_B$, constant thickness keeps $\alpha$ constant. Mass-conserving expansion at fixed layer density gives $H_{\rm thick}\propto a^{-3}$ and $\Delta\alpha/\alpha=(a/a_i)^3-1$, of order $e^{60}$ after twenty e-folds. This stretching history is observationally excluded. Supplying material from the bath at fixed thickness requires a constitutive law for the bulk.
+
+A time-dependent vacuum has a well-defined stress and no independently defined rest velocity. Its density gradient fixes its transfer four-vector. Wands, De-Santiago and Wang formulate the associated interacting-vacuum perturbation problem, including the geodesic choice of transfer parallel to the matter velocity \cite{Wands2012}. We compare that choice with prescribing only the energy transfer in the bath frame. Both prescriptions generate the same homogeneous scale factor. Their radiation perturbations differ. We also compute how much initial bath energy is needed to sustain a downward shift through the entire lifetime, and what compact-source gravity survives when the background is stationary.
+
+\begin{table}[htbp]\centering\small\setlength{\belowcaptionskip}{6pt}
+\caption{Notation and preparations. Densities have units of energy per volume.}\label{tab:notation}
+\begin{tabular}{@{}p{.24\linewidth}p{.71\linewidth}@{}}\toprule
+Quantity & Meaning\\\midrule
+$t,a,H,A$ & Substrate time, scale factor, $H=\dot a/a$, and $A=c^4/(16\pi G)$. With $x^0=ct$, signature $+---$ and opposite-standard curvature, $AG_{\mu\nu}=-T_{\mu\nu}/2$. Flat runs use $c=6A=1$.\\
+$\rho_v,\rho_{v0},D$ & Vacuum density, calibrated reference density, and additive shift $D=\delta\Lambda$. The reference is set to zero in the computations.\\
+$\rho_p,P_p,u^\mu,b$ & Bath density, pressure $P_p=w_p\rho_p$, unit four-velocity and enthalpy $b=\rho_p+P_p$. The adiabatic bath has zero anisotropic stress and $n=3(1+w_p)$.\\
+$Q,\eta,g$ & Proper-time transfer to the vacuum, $\eta=g\Gamma_{\rm freeze}>0$. Unit gain means $g=1$. The reference Planck crossing rate is $c/\ell_{\rm Pl}$, the inverse light transit time across one Planck length.\\
+$q,\mu_0,\xi,\psi,X$ & Four-form amplitude, fixed conjugate flux momentum, inverse vacuum susceptibility, bulk scalar and $X=\nabla_\mu\psi\nabla^\mu\psi/2$.\\
+$b_X,d_X$ & Linear and quadratic kinetic-pressure coefficients. They determine the current susceptibility $K=b_X+6d_XX$.\\
+$\Phi,\Psi,\mathcal N$ & Lapse and spatial potentials and $\mathcal N=\sqrt{g_{00}}$. Killing-time alignment fixes the rolling scalar's coordinate-time derivative. Outer matching fixes the scalar or bath data at the edge of the local solution.\\\bottomrule
+\end{tabular}\end{table}
+
+\section{Fixed-flux models and covariant controls}
+For a local homogeneous stationary vacuum write its energy as $U(\phi)+D$ after all conserved momenta have been fixed. Its field equation is $U_{,\phi}=0$. Along a differentiable branch the envelope derivative is $\dd(U+D)/\dd D=1+U_{,\phi}\,\dd\phi/\dd D=1$. Flatness also asks that $U+D=0$. This is the stationary adjustment obstruction in the present setting \cite{Weinberg1989}. For flat expanding solutions the corresponding slope is $1/(6A)$. A recollapsing solution has no expanding infinite-time slope.
+
+Take the four-form energy $\varepsilon(q)=\varepsilon_0+\xi(q-q_{\min})^2/2$. Its equilibrium values in benchmark units are $\varepsilon_0=\xi=q_{\min}=1$, $q_0=\sqrt{3}$ and $\mu_0=\varepsilon'(q_0)=\sqrt{3}-1$. Let $S=\kappa_X X$ for shift symmetry or $S=\beta\psi$ for phase conversion. In the latter case the Lorentzian contraction of the volume tensors is $-24$, so the interaction is $+Sq$. Variation of the three-form gives $\partial_\mu(\varepsilon'-S)=0$. Reducing at fixed momentum adds $+\mu_0q$ to the pressure. Its algebraic extremum is $q=q_0+S/\xi$. With the common zero of energy fixed at $D=0$ the resulting pressure and stress are
+\begin{equation}\label{eq:pressure}
+ P=c_1X+c_2X^2+q_0S+\frac{S^2}{2\xi}-D,\quad
+ T_{\mu\nu}=P_X\nabla_\mu\psi\nabla_\nu\psi-Pg_{\mu\nu},\quad \rho=2XP_X-P .
+\end{equation}
+These are constant-$A$ realizations of a four-form vacuum. If $A$ depended on $q$, variation of the parent $A(q)R-\varepsilon(q)+Sq$ would put $-A'(q)R$ in the conserved combination $\varepsilon'-S-A'R$. Constant stiffness removes that feedback at the outset.
+
+For derivative coupling define $b_X=c_1+\kappa_Xq_0$ and $d_X=c_2+\kappa_X^2/(2\xi)$. The conserved current is $a^3P_X\dot\psi$. For finite current in unlimited expansion, $X$ approaches zero or a root of $P_X$. The time and spatial coefficients of the quadratic scalar action are $K=P_X+2XP_{XX}$ and $P_X$. The normalized dispersion about a timelike background has $c_s^2=P_X/K$. Consequently
+\begin{equation}\label{eq:phase}
+ P_X=b_X+2d_XX,\qquad K=b_X+6d_XX,\qquad
+ X_*=-\frac{b_X}{2d_X},\qquad X_f=-\frac{b_X}{6d_X}.
+\end{equation}
+At zero, both coefficients are strictly positive exactly for $b_X>0$. At $X_*>0$, a positive time coefficient requires $b_X<0,d_X>0$; then $K_*=-2b_X$ and $c_s^2=0$. This marginal spatial sector would require higher gradients to decide its short-wavelength stability. When the positive fold $X_f$ exists the map $\dot\psi\mapsto P_X\dot\psi$ loses local invertibility there. For $b_X<0,d_X>0$, $K<0$ below the fold; between fold and condensate $K>0$ but $P_X<0$. For the opposite signs these inequalities reverse. The sign diagram is shown in Fig.~\ref{fig:phase}.
+
+For $c_2=1$, $c_1=0,1$, $\kappa_X=-1,-0.1,0.1,1$, and $X_i=0,0.01,1$, each preparation received each of $D=0,-0.5,0.1,1,10$ with fixed initial fields and ordinary fluids. The expanding endpoints split into $\nv{healthy}$ healthy zero branches, $\nv{cond}$ condensates and $\nv{ghost}$ zero branches with wrong-sign kinetic energy; $\nv{turns}$ turned around. The corresponding stationary energies are $D$ and $D+b_X^2/(4d_X)$, with unit additive slope on the expanding side. The separate phase-conversion potential is $D-\beta q_0\psi-\beta^2\psi^2/(2\xi)$. Its initial slope is $-\beta q_0$, so the prescribed $\psi_i=0$ is not stationary. All $\nv{phase}$ histories with $\dot\psi_i=0,1$ and $\beta/\mu_0=0.1,1,10$ in inverse benchmark field units reached maximum expansion. Static gravity around that initial field has no background solution.
+
+For unimodular variation the trace-free Einstein equation and contracted Bianchi identity give $R-T/(2A)=4\Lambda_{\rm int}$. In these conventions $H^2=\Lambda_{\rm int}/3+\rho/(6A)$. Fixing the full integration constant leaves the unit benchmark slope. Fixing initial $H_i$ instead enforces $\Delta\Lambda_{\rm int}=-D/(2A)$ and removes the slope by changing the constant \cite{HenneauxTeitelboim1989}. A single global multiplier with $\sigma(\Lambda/\mu^4)$ gives a volume constraint $\mathcal V_4=\sigma'/\mu^4$. It supplies no matter-trace equation for general $\sigma$. In the two-variable construction the rescaled matter pressure $\ell^4L_m(\ell^{-2}g^{\mu\nu})$ satisfies $\ell\partial_\ell L_m^\ell=-T_m$. Varying $\ell$ and $\Lambda$ gives $4\Lambda=-\langle T_m\rangle_4$: subtraction of the average trace cancels $Dg_{\mu\nu}$ \cite{KaloperPadilla2014}. The averaging domain includes the future and requires a prescription if its four-volume diverges.
+
+\section{Local vacuum transfer, sound and the positivity boundary}
+Let $\mathcal D=u^\mu\nabla_\mu$ and $h_\nu{}^\mu=\delta_\nu{}^\mu-u_\nu u^\mu$. Conservation of $b u^\mu u^\nu+(\rho_v-P_p)g^{\mu\nu}$ together with the scalar feedback law gives
+\begin{equation}\label{eq:balances}
+ \mathcal D\rho_v=Q=-\eta(\rho_v-\rho_{v0}),\qquad
+ \mathcal D\rho_p+b\nabla_\mu u^\mu=-Q,\qquad
+ b a_\nu=h_\nu{}^\mu\partial_\mu(P_p-\rho_v).
+\end{equation}
+Along a worldline the response to an initial displacement is $D e^{-\eta t}$ in proper time; a later impulse has the same response multiplied by a retarded step function. For positive shifts on unlimited expansion the bath redshifts and $H_\infty^2=\rho_{v0}/(6A)$. The slope with respect to $D$ vanishes at fixed reference. The slope with respect to the reference is $1/(6A)$, unity here. The finite-age predictions retain a composition dependence. At $t=10^4$, changing $D$ from 1 to 10 at unit rate changes $H^2$ by $\nv{radchange}\%$ with radiation and $\nv{dustchange}\%$ with dust for the initially empty bath. Converted energy maintains radiation domination longer in the first case.
+
+\paragraph{Which momentum law?} In the geodesic prescription \cite{Wands2012}, $\partial_\mu\rho_v=Q u_\mu$. Wherever $Q\ne0$, $u_\mu=-\partial_\mu\ln|\rho_v-\rho_{v0}|/\eta$. Torsion-free covariant derivatives commute on this scalar, hence $a_\nu=u^\mu\nabla_\nu u_\mu=\partial_\nu(u^2)/2=0$. Equation~(\ref{eq:balances}) now requires $h_\nu{}^\mu\partial_\mu P_p=0$. Radiation cannot support an independent comoving density gradient. To see the role of a live transfer rate, consider a homogeneous fixed-metric patch and a spatial Fourier mode. Write $\delta\rho_v=C e^{-\eta t}$. The spatial vacuum law fixes $v=ikC/(D\eta)$ and the pressure constraint gives $\delta\rho_p=-C e^{-\eta t}$ for radiation. Substitution in bath continuity leaves $-C b k^2/(D\eta)=0$. Freezing $Q$ can spuriously eliminate $\delta\rho_v$ even for dust. The evolving pressure constraint, which vanishes for dust, makes the distinction. This calculation does not count all dynamical-metric modes.
+
+Keeping only the scalar transfer law leaves $f_\perp^\nu=h^{\nu\mu}\partial_\mu\rho_v$ free to act on the vacuum and its negative on the bath. In a local inertial patch set $j=bv$. Perturbations proportional to $e^{st+ikx}$ satisfy
+\begin{equation}\label{eq:sound}
+ \begin{pmatrix}s+\eta&0&0\\-\eta&s&ik\\-ik&ikw_p&s\end{pmatrix}
+ \begin{pmatrix}\delta\rho_v\\\delta\rho_p\\j\end{pmatrix}=0,\qquad
+ \det=(s+\eta)(s^2+w_pk^2).
+\end{equation}
+The homogeneous transfer may evolve because $j$ includes the changing inertia. In velocity variables its time derivative also contains $\dot b\,v$. Radiation propagates with $c_s^2=1/3$; dust has a repeated zero acoustic root. Negative $b$ would still give negative inertia. The determinant is triangular in the vacuum row. The sign of the vacuum force follows from the transverse projection. In Newtonian gauge the independently linearized Euler divergence for $\theta=\nabla\cdot\mathbf v/a$ reads
+\[
+ b(\dot\theta+2H\theta)+(\dot P_p-\dot\rho_v)\theta
+       =(k/a)^2(b\Phi+w_p\delta\rho_p-\delta\rho_v).
+\]
+The metric potentials must also obey the Einstein constraints. Equation~(\ref{eq:sound}) establishes the local acoustic characteristic.
+
+\paragraph{A lifetime criterion.}
+Set $a_i=10^{-7}$, $\rho_{r,i}=10^{24}$ and $\rho_{m,i}=10^{20}$. Let $x=a/a_i$ and $f=\rho_{p,i}/\rf$, where $\rf$ is the initial ordinary radiation density for $n=4$ or ordinary matter density for $n=3$. With flat spatial sections and $D=-0.5$, integrating the bath balance gives
+\begin{equation}\label{eq:budget}
+ \rho_p x^n=f\rf-|D|\eta\int_0^t e^{-\eta u}x(u)^n\,\dd u .
+\end{equation}
+The right side decreases throughout contraction as well as expansion. The critical fraction sets it to zero at the crunch or in the infinite-age limit; $x(u)$ must be computed with the same initial bath. On the benchmark grid $\nv{pos}$ of $\nv{initial}$ positive initial baths ($\nv{pos}$ of $\nv{total}$ total) remain nonnegative for life. For either of the two fastest rates, $f=0.01,0.05,0.10$ also preserve both ordinary decelerating eras, each defined by a positive deceleration and over $90\%$ ordinary radiation or matter in the absolute energy budget.
+
+\begin{table}[htbp]\centering\small\setlength{\belowcaptionskip}{6pt}
+\caption{Critical fractions and the fate of the boundary history. C marks recollapse, with proper time at maximum expansion in parentheses. E marks continued expansion. A positive bath can coexist with a finite lifetime.}\label{tab:roots}
+\begin{tabular}{@{}ccccc@{}}\toprule
+$\eta$ & $\fc$, radiation & Fate & $\fc$, dust & Fate\\\midrule
+$10^{-4}$ & $\nv{r0}$ & C ($\nv{r0turn}$) & $\nv{m0}$ & C ($\nv{m0turn}$)\\
+$1$ & $\nv{r1}$ & C ($\nv{r1turn}$) & $\nv{m1}$ & E\\
+$10^4$ & $\nv{r2}$ & E & $\nv{m2}$ & E\\
+$10^8$ & $\nv{r3}$ & E & $\nv{m3}$ & E\\\bottomrule\end{tabular}\end{table}
+At the slow rate both boundary universes crunch near $t=\nv{r0end}$, long before a relaxation time. At unit rate the radiation history turns at $t=\nv{r1turn}$ and reaches the crunch near $t=\nv{r1end}$. Most of its displacement has decayed by the crunch. In all three cases survival of an expanding universe is the stronger requirement.
+
+\paragraph{Fast transfer during radiation domination.}
+For a small boundary bath with $H_i^{-1}\ll\eta^{-1}\ll t_{\rm eq}$, transfer samples a radiation scale factor $x\simeq(2H_i t)^{1/2}$. With $y=\eta t$, its moment in Eq.~(\ref{eq:budget}) is an Euler gamma integral, giving
+\begin{equation}\label{eq:moment}
+ \fc\simeq \frac{|D|}{\rf}\,
+ \Gamma(1+n/2)\left(\frac{2H_i}{\eta}\right)^{n/2}.
+\end{equation}
+Here $H_i^2=\rho_{r,i}+\rho_{m,i}+\fc\rf+D$ on each boundary history. At $10^8$ the formula gives $\nv{rasy}$ and $\nv{masy}$ for radiation and dust, below the computed roots by $\nv{rerr}\%$ and $\nv{merr}\%$. The approximation drops the 1 in $x=(1+2H_i t)^{1/2}$ and the ordinary matter contribution during transfer. In the literal $\eta\gg H_i$ limit the initial scale factor hardly changes and $\fc\to |D|/\rf$.
+
+\paragraph{Resolving the dilution peak.}
+A large initial bath also changes the expansion that dilutes it. In the bath-dominated limit set $Y=x^{n/2}$ and divide by its large initial velocity. On compact time intervals away from an endpoint the ordinary-fluid terms in the normalized equation recede. The limiting mode starts at zero with unit slope and obeys $\ddot Y+(n^2/4)|D|e^{-\eta t}Y=0$. The variable $z=n\sqrt{|D|}e^{-\eta t/2}/\eta$ reduces this to $z^2Y_{zz}+zY_z+z^2Y=0$. Its $J_0$ solution has zero late-time slope, whereas the second Bessel solution has a logarithmic term. The first marginal trajectory without an earlier zero therefore selects $\eta_*=n\sqrt{|D|}/j_{0,1}$, where $j_{0,1}$ is the first positive zero of $J_0$. This gives $\nv{rcenter}$ for radiation and $\nv{mcenter}$ for dust.
+
+Figure~\ref{fig:loss} resolves both sides using $\nv{points}$ forward roots and an independent inversion at fixed $f$. At $f=10^{18}$ the rate intervals failing positivity have widths $\nv{rwidth}$ and $\nv{mwidth}$ around the respective limiting rates. Quoting a finite maximum inferred from a coarse rate grid would conceal the narrowing peak. The Bessel result locates the large-bath limit; the finite scan does not prove a bound on the critical fraction at its exact center.
+
+We integrate in conformal time with $a$, $a'$, $\eta t$ and the accumulated transfer kept separate, using 64-bit significands at tolerances $2\times10^{-12}$ and $2.5\times10^{-13}$. Within $0.012$ of each limiting rate an order-18 Taylor integration uses 113-bit significands and tolerances $2\times10^{-21}$ and $2\times10^{-25}$. Relative widths of the initial-fraction brackets are below $3\times10^{-9}$; changing tolerance shifts roots by at most $5.2\times10^{-8}$ relatively. These are numerical convergence tests. They avoid inferring a tiny bath by subtracting two large initial Friedmann densities.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/positivity.pdf}
+\caption{Left: lifetime positivity at $D=-0.5$. Open downward triangles mark crunching boundary histories; filled circles mark expanding histories. Lines stop on either side of the limiting rate. Dashes show Eq.~(\ref{eq:moment}). Right: distance of each edge of the failing rate interval from $\eta_*$ at fixed bath fraction. Open squares and smaller filled circles show the nearly coincident flanks.}\label{fig:loss}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=.95\linewidth]{figures/phase.pdf}
+\caption{Stationary branches of $P=b_XX+d_XX^2-D$ for timelike $X\ge0$. At $b_X=0$ the zero solution has no quadratic kinetic term. At $d_X=0$ the sign of $b_X$ controls the entire branch and there is no finite fold. The numerical ensemble samples $d_X>0$; both lower quadrants follow from the analytic current susceptibility.}\label{fig:phase}\end{figure}
+
+\section{Local gravity and variational scope}
+At the empty equilibrium, a static perturbation obeys $0=-\eta\delta\rho_v$. The vacuum therefore adds zero local stress, and a minimally coupled source sees the Einstein potentials. For spherical energy density $\rho$, radial and tangential pressures $p_r,p_t$, the two Poisson sources are $4\pi G(\rho+p_r+2p_t)$ for $\Phi$ and $4\pi G\rho$ for $\Psi$ in natural units. We impose regularity at the center and $U+RU'=0$ at the exterior matching radius $R$ for each potential $U$. Define $M=\int4\pi r^2\rho\,\dd r$, $\gamma=\Psi/\Phi$ and $G_{\rm eff}/G=R^2\Phi'(R)/(GM)$.
+
+At this weak-field order, static stress conservation gives $p_r'+2(p_r-p_t)/r=0$. Integrating $(r^3p_r)'=r^2(p_r+2p_t)$ from the regular center gives the von Laue relation
+\begin{equation}\label{eq:laue}
+ \int_0^R (p_r+2p_t)\,4\pi r^2\,\dd r=4\pi R^3p_r(R).
+\end{equation}
+For an isolated equilibrium source with vanishing surface traction the integral is zero. Both potentials then have the same exterior mass and $\gamma=1$. Cassini radio tracking independently gave $\gamma-1=(2.1\pm2.3)\times10^{-5}$ \cite{Bertotti2003}.
+
+\begin{table}[htbp]\centering\small\setlength{\belowcaptionskip}{6pt}
+\caption{Numerical residuals for the stored neutral defect. $N$ counts starting nodes. The first two rows use archived boundary-value solutions and the third uses a new solve, all with the same mass normalization. The per-knot row resolves the stored profile's departure from exact equilibrium.}\label{tab:bvp}
+\begin{tabular}{@{}rccc@{}}\toprule
+$N$ & Final nodes & $\gamma-1$ & $G_{\rm eff}/G-1$\\\midrule
+257 & 513 & $\nv{dgamma0}$ & $\nv{dforce0}$\\
+513 & 2113 & $\nv{dgamma1}$ & $\nv{dforce1}$\\
+1025 & 8610 & $\nv{dgamma2}$ & $\nv{dforce2}$\\
+Aitken $\Delta^2$ & & $\nv{dgammalim}$ & $\nv{dforcelim}$\\
+Per-knot flux & & $\nv{fluxslip}$ & $\nv{fluxforce}$\\\bottomrule\end{tabular}\end{table}
+The pressureless Gaussian has zero slip on every grid. The neutral defect has surface term $4\pi R^3p_r(R)=\nv{surface}$ in the stored source units at $R=70$. Its Hermite-interpolated stress gives $\int(p_r+2p_t)\,\dd V/M=\nv{tracefrac}$. The corresponding $\gamma-1=\nv{fluxslip}$ measures the stored profile's residual equilibrium error. The three collocation tolerances are $10^{-7},10^{-9},10^{-11}$. The Aitken $\Delta^2$ estimate is empirical because their meshes are adaptive.
+
+Let $M_{\rm act}=\int(\rho+p_r+2p_t)\,\dd V$. In the direct flux row, $\gamma=M/M_{\rm act}$ and $G_{\rm eff}/G=M_{\rm act}/M$, so their product is unity by construction. Evaluating the ratios with 16- and 8-point Gauss rules on each Hermite interval checks quadrature agreement. The independent numerical check is the finest boundary-value solution, for which $|\gamma(G_{\rm eff}/G)-1|=\nv{fineproduct}$. Together with the small von Laue residual this shows how well the localized defect is resolved.
+
+With a nonzero radiation bath treated as a test fluid around the same source, static Euler balance integrates to $\rho_p(r)/\rho_p(R)=[\mathcal N(R)/\mathcal N(r)]^{(1+w_p)/w_p}$. The central excesses are $\nv{ghydro}$ for the Gaussian and $\nv{dhydro}$ for the defect. Static dust requires external support. A self-gravitating bath needs cosmological outer matching. At a timelike condensate a vanishing charge perturbation gives $\delta X=0$ and zero excess scalar stress. Killing-time alignment can instead give $\delta\rho=-2X_*K_*\Phi$; a force prediction then needs the charge data and the outer solution. The static Cassini comparison cannot be transferred to a rolling state by continuity alone.
+
+For the five Eulerian variables $(\rho_v,\rho_p,\mathbf v)$ the material time symbol in the rest frame is $\mathrm{diag}(1,1,b,b,b)$. A direct first-order variational system would need a skew time symbol after an invertible zeroth-order multiplier. Every odd-dimensional skew matrix is singular. This parity obstruction already holds at $\eta=0$ for $b\ne0$. Clebsch potentials or independent entropy and fluid labels change the variable space and remove this particular argument. It gives no uniqueness theorem for an open-system action. A Schwinger--Keldysh action with an explicit reservoir could relate the dissipative coefficient to vacuum-energy noise through a fluctuation--dissipation relation. Neither a noise spectrum nor a bath temperature follows from the mean relaxation law alone.
+
+\section{Conclusions and falsifiable directions}
+A fixed-flux stationary vacuum at constant stiffness retains the additive shift. Local, retarded exchange on a flat expanding branch removes its late-time slope at fixed $\rho_{v0}$, while leaving a unit benchmark slope to $\rho_{v0}$ itself. A geodesic radiation bath loses its independent longitudinal mode. Transverse drag restores it, subject to positive inertia and the lifetime energy budget. The positive-budget boundary includes recollapsing backgrounds. The empty equilibrium leaves the exterior Einstein field of an isolated static source unchanged.
+
+The rate and the reference density represent two independent costs. With gain $g=1$, a relaxation time comparable to $H_{\rm today}^{-1}$ requires $\Gamma_{\rm freeze}/(c/\ell_{\rm Pl})\sim10^{-18}\,{\rm s}^{-1}/10^{43}\,{\rm s}^{-1}\sim10^{-61}$. This is a ratio of inverse times. The external pressure exerted by the four-dimensional bulk on the three-dimensional brane layer could set $\rho_{v0}$, whose value would still have to reproduce the observed curvature. An independently measured relaxation rate or reference stress that conflicts with the required values, or a bath with negative inertia, would falsify the model.
+
+Three calculations could discriminate among continuations. First, derive $A(q)$ from the same microscopic spectrum as in the induced-gravity calculation and evolve a vacuum shift with its flux momentum fixed. Residual dependence on an adjustable reference density would defeat that mechanism. Second, predict the radiation supplied by QCD and electroweak vacuum changes and propagate it to the effective relativistic species count $\Delta N_{\rm eff}$ and light-element abundances from primordial nucleosynthesis. Third, derive the noise kernel of an explicit reservoir and compare its predicted vacuum-energy fluctuations with the dissipation needed for the computed response. These are independent empirical or microscopic inputs. Deriving Newtonian free fall of two localized defects that drain the surrounding medium also remains open.
+\setlength{\bibsep}{2pt plus .5pt}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

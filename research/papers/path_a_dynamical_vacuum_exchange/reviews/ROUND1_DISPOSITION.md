@@ -1,0 +1,16 @@
+# Paper 6B response to Round 1
+
+The independent local Claude Opus review returned **REVISE**. Its verbatim text has SHA-256 `02235c1ebcaf935b7abeaa2fc99c0f2d139179fbf1d909322801995d7a7c1b68`. The changes and verification below pertain to the revised package.
+
+| Finding | Change and evidence |
+|---|---|
+| B1 — Mass and pressure quadrature | [radial.py](../radial.py) integrates each of the 1,599 polynomial intervals defined by the 1,600 saved knots. The spherical integrands have degree at most 14. The 8- and 16-point rules at 50 decimal digits agree through binary64 rounding for both mass and trace. The numerical stress evaluator used for collocation gives a trace-to-mass ratio of −7.93013e−12 at eight points. Direct high-precision polynomial evaluation gives −7.93025e−12. Section 4 and Table 3 give the common mass normalization, an independent exterior-flux row and separate product residuals. [The radial record](../results/radial.json) retains the original smaller-grid force ratios. The compact-source ledger row specifies the check. |
+| N1 — Scope of paired controls | [derive.py](../derive.py) and [derive.wl](../derive.wl) differentiate the global function, mutate the metric argument in the matter-scale variation, and solve the pressure constraint in the live-transfer test. The missing-length-factor mutation exercises the dimensional construction. The curl is the exterior derivative of a one-form with a scalar potential. The inference of geodesicity additionally uses normalization and a torsion-free connection. [Reproducibility](../REPRODUCIBILITY.md) distinguishes the 24 dimensional components, six mutations, three comparator controls and the structural identities. |
+| N2 — Grid provenance | The [Table 3 caption](../manuscript.tex) identifies the archived 257- and 513-node solves, the new 1,025-node solve, and the force renormalization. The empirical Aitken Δ² estimate has no associated order. The order fields have been removed from the radial record. |
+| N3 — Tables | All three table environments in [manuscript.tex](../manuscript.tex) leave six points of space below the caption. [Visual inspection](../VISUAL_REVIEW.json) covers the three rules in context. |
+| N4 — Asymptotes | [figures.py](../figures.py) draws the high-rate dashes above the markers with a contrasting edge. Figure 1 and the text use the same initial Hubble rate including the prepared bath and shift, evaluated by [tables.py](../tables.py). |
+| N5 — Open obligations | [claim_inputs.json](../claim_inputs.json) and [catalog.py](../catalog.py) identify the Conclusions as the scope and motivation for the four proposed tests. Both evidence catalogs label their uncomputed status. The separate R3 and R4 rows specify independent comparisons and held-out or resolution tests. |
+| N6 — Computed slip | The [abstract](../manuscript.pdf) says that the three-grid calculation finds a slip below the stated scale. |
+| N7 — Reference-density sensitivity | The [vacuum-disposition row](../PARAMETER_LEDGER.json) separates the analytic derivative at fixed displacement from the numerical shift comparisons, all performed at zero reference density. |
+
+Both archives include this response and the verbatim review. The revision has had no subsequent review.

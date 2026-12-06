@@ -1,0 +1,146 @@
+{
+  "truncated_gaussian": {
+    "exterior_quadrature": {
+      "slip": 0.0,
+      "force": 0.0,
+      "product_minus_one": 0.0
+    },
+    "nodes": [
+      257,
+      646,
+      2230
+    ],
+    "R": 8.0,
+    "gamma": {
+      "values": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "limit": 0.0,
+      "status": "identical"
+    },
+    "force": {
+      "values": [
+        -4.3592341108372734e-12,
+        -2.7330192525331504e-11,
+        7.058797990566745e-13
+      ],
+      "limit": null,
+      "status": "no decreasing difference"
+    },
+    "archived_force_normalization": [
+      {
+        "grid": 257,
+        "energy_scaled": 9.999999999999999e-09,
+        "exterior_Geff_over_G": 0.9999999999956407
+      },
+      {
+        "grid": 513,
+        "energy_scaled": 9.999999999999999e-09,
+        "exterior_Geff_over_G": 0.9999999999726698
+      }
+    ],
+    "product_minus_one": [
+      -4.3592341108372734e-12,
+      -2.7330192525331504e-11,
+      7.058797990566745e-13
+    ],
+    "fine_tolerance": 1e-11,
+    "max_residual": 9.998028469284055e-12,
+    "central_radiation": 3.212787128160385e-09,
+    "energy": 0.9999999999999998,
+    "trace": 0.0,
+    "integrated_slip": -0.0,
+    "integrated_force": 0.0,
+    "quadrature": {
+      "intervals": 32,
+      "orders": [
+        8,
+        16
+      ],
+      "binary64_trace_ratios": [
+        0.0,
+        0.0
+      ],
+      "working_precision": "binary64 stress; extended accumulation",
+      "check_energy": 0.9999999999999999,
+      "check_trace": 0.0,
+      "relative_trace_difference": 0.0,
+      "mass_difference_over_mass": 7.052735132018208e-17,
+      "trace_difference_over_mass": 0.0
+    }
+  },
+  "bound_neutral": {
+    "exterior_quadrature": {
+      "slip": 7.930247903992537e-12,
+      "force": -7.930247903929647e-12,
+      "product_minus_one": -7.85843219698336e-63
+    },
+    "nodes": [
+      513,
+      2113,
+      8610
+    ],
+    "R": 70.0,
+    "gamma": {
+      "values": [
+        -6.470015634363335e-10,
+        9.014344826141496e-12,
+        7.924549905169442e-12
+      ],
+      "limit": 7.926357305354866e-12,
+      "status": "empirical Aitken delta-squared"
+    },
+    "force": {
+      "values": [
+        8.460813396790091e-09,
+        6.036195133139743e-11,
+        -7.403411217410394e-12
+      ],
+      "limit": -7.954511344749851e-12,
+      "status": "empirical Aitken delta-squared"
+    },
+    "archived_force_normalization": [
+      {
+        "grid": 257,
+        "energy_scaled": 1.1900989543133716e-06,
+        "exterior_Geff_over_G": 1.0000000084643836
+      },
+      {
+        "grid": 513,
+        "energy_scaled": 1.1900989543133716e-06,
+        "exterior_Geff_over_G": 1.0000000000639322
+      }
+    ],
+    "product_minus_one": [
+      7.813811827879599e-09,
+      6.937629615808306e-11,
+      5.211386877003797e-13
+    ],
+    "fine_tolerance": 1e-11,
+    "max_residual": 9.998268332299679e-12,
+    "central_radiation": 3.238447501192148e-07,
+    "energy": 119.00989543176205,
+    "trace": -9.437779737946175e-10,
+    "integrated_slip": 7.930247903992537e-12,
+    "integrated_force": -7.930247903929647e-12,
+    "quadrature": {
+      "intervals": 1599,
+      "orders": [
+        8,
+        16
+      ],
+      "binary64_trace_ratios": [
+        -7.930133945251012e-12,
+        -7.93014679061196e-12
+      ],
+      "working_precision": "50 decimal digits",
+      "check_energy": 119.00989543176205,
+      "check_trace": -9.437779737946175e-10,
+      "relative_trace_difference": -1.7599579427585715e-41,
+      "mass_difference_over_mass": 0.0,
+      "trace_difference_over_mass": 1.3956902786565497e-52
+    }
+  }
+}

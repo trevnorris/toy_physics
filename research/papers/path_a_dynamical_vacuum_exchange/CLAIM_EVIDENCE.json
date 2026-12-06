@@ -1,0 +1,356 @@
+[
+  {
+    "id": "P6B-fixed-flux",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "A is constant, and the canonical flux is held fixed when D changes.",
+    "consequence": "The two stationary derivative-coupled branches retain the additive curvature slope.",
+    "calibrated_to": "The same mu0=sqrt(3)-1, c2=1 and five shifts in every family.",
+    "independent_test": "Compare stationary stress from the reduced pressure with expanding scalar endpoints.",
+    "out_of_sample": "A microscopic q-dependent stiffness changes the curvature equation.",
+    "evidence": [
+      {
+        "path": "results/sympy.json",
+        "sha256": "8307116e36958b04b6989094cc52d0aa941d062315979654cdbf8ac4d31735cc"
+      },
+      {
+        "path": "results/wolfram.json",
+        "sha256": "121cd18b71cec3204d5aed80fb57c186055316e799d4c8a22a055eff281baf83"
+      },
+      {
+        "path": "evidence/A3b/measure.jsonl",
+        "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d"
+      }
+    ]
+  },
+  {
+    "id": "P6B-kinetic-branches",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "X is timelike and the closed scalar pressure is bX X+dX X²-D.",
+    "consequence": "K=bX+6dX X fixes the fold; a positive condensate with positive inertia requires bX<0 and dX>0.",
+    "calibrated_to": "bX=c1+kappa_X q0 and dX=c2+kappa_X²/(2xi).",
+    "independent_test": "Locate stationary and singular roots of the conserved current independently.",
+    "out_of_sample": "Higher spatial derivatives can change the marginal zero-sound branch.",
+    "evidence": [
+      {
+        "path": "results/paired.json",
+        "sha256": "6fd989c70c3c011a757ca38fe6ce4a4d90d8458f93e755243a3d48b3f69e4ff1"
+      },
+      {
+        "path": "evidence/A3b/measure.jsonl",
+        "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d"
+      }
+    ]
+  },
+  {
+    "id": "P6B-phase-conversion",
+    "paper": "Paper 6B",
+    "class": "exclusion",
+    "premise": "Phase coupling beta psi q is applied on the fixed initial field and ordinary-fluid grid.",
+    "consequence": "Every sampled expanding phase history turns; the initial field also fails the stationary-source equation.",
+    "calibrated_to": "beta/mu0=0.1,1,10 in benchmark field units; initial velocity 0 or 1.",
+    "independent_test": "Test the turning sign and the initial potential derivative.",
+    "out_of_sample": "A stabilizing potential adds independent physical input.",
+    "evidence": [
+      {
+        "path": "evidence/A3b/measure.jsonl",
+        "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d"
+      },
+      {
+        "path": "results/sympy.json",
+        "sha256": "8307116e36958b04b6989094cc52d0aa941d062315979654cdbf8ac4d31735cc"
+      }
+    ]
+  },
+  {
+    "id": "P6B-global-constraints",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "The full-trace integration constant and the matter-scale variation are distinguished.",
+    "consequence": "Fixed full-trace unimodular data retain the shift. Two global variations cancel the averaged trace.",
+    "calibrated_to": "6A=1; the fixed-H comparison changes Lambda_int by -D/(2A).",
+    "independent_test": "Vary the matter scale and the volume multiplier separately.",
+    "out_of_sample": "An infinite-volume cosmology needs an averaging prescription.",
+    "evidence": [
+      {
+        "path": "results/sympy.json",
+        "sha256": "8307116e36958b04b6989094cc52d0aa941d062315979654cdbf8ac4d31735cc"
+      },
+      {
+        "path": "results/wolfram.json",
+        "sha256": "121cd18b71cec3204d5aed80fb57c186055316e799d4c8a22a055eff281baf83"
+      }
+    ]
+  },
+  {
+    "id": "P6B-locked-sound",
+    "paper": "Paper 6B",
+    "class": "exclusion",
+    "premise": "A parallel exchange vector and linear feedback are imposed with Q nonzero.",
+    "consequence": "A normalised gradient velocity is geodesic and removes the independent comoving radiation wave.",
+    "calibrated_to": "w=1/3 and eta constant, k and enthalpy nonzero.",
+    "independent_test": "Solve the pressure constraint with evolving transfer.",
+    "out_of_sample": "Dust lacks the transverse pressure constraint.",
+    "evidence": [
+      {
+        "path": "evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+        "sha256": "8baa7730149501b9c172ec3ba16c084418b7b8325d56aa6116457e2d4ff9e1d4"
+      },
+      {
+        "path": "evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+        "sha256": "de8c8d2c5bc0c61b7716964a242c3356dce0f86f99e5bdbe567a48bd40cd03da"
+      },
+      {
+        "path": "results/paired.json",
+        "sha256": "6fd989c70c3c011a757ca38fe6ce4a4d90d8458f93e755243a3d48b3f69e4ff1"
+      }
+    ]
+  },
+  {
+    "id": "P6B-transverse-exchange",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "Only the material energy transfer is fixed. The total stress is covariantly conserved.",
+    "consequence": "Euler responds to the projected gradient of Pp-rhov; fixed-metric longitudinal sound has speed squared w.",
+    "calibrated_to": "g=1 and w=0 or 1/3; positive inertia is necessary.",
+    "independent_test": "Vary the stress sign in the force equation and compare the projected and Newtonian-gauge signs.",
+    "out_of_sample": "A noise or shear term can alter the local dispersion law.",
+    "evidence": [
+      {
+        "path": "results/paired.json",
+        "sha256": "6fd989c70c3c011a757ca38fe6ce4a4d90d8458f93e755243a3d48b3f69e4ff1"
+      },
+      {
+        "path": "evidence/A3b/metric_sympy.jsonl",
+        "sha256": "a42e0aa5f7124853ce88eb9a303eb3f3cc88658a29b598b5aa30293e6295146b"
+      },
+      {
+        "path": "evidence/A3b/metric_wolfram.jsonl",
+        "sha256": "ec38c324dbbaeaf2c1f5ae1ce73435b4c1c9f048d38ec35a79e753fff54816c5"
+      }
+    ]
+  },
+  {
+    "id": "P6B-finite-age",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "The ordinary matter and radiation abundances are held fixed across shifts.",
+    "consequence": "Dust and radiation conversion give opposite signed changes in H² at the common age.",
+    "calibrated_to": "D=1 to 10, eta=1, t=10000, flat geometry.",
+    "independent_test": "Compare paired endpoints and absolute H².",
+    "out_of_sample": "A different conversion epoch changes which component dominates today.",
+    "evidence": [
+      {
+        "path": "evidence/A2/round1_figure_endpoints.jsonl",
+        "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4"
+      }
+    ]
+  },
+  {
+    "id": "P6B-positivity",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "The negative shift drains a self-gravitating barotropic bath throughout expansion and contraction.",
+    "consequence": "The decreasing comoving budget fixes lifetime positivity; an admissible positive bath may still crunch.",
+    "calibrated_to": "D=-0.5; ai=1e-7; initial ordinary densities 1e24 and 1e20.",
+    "independent_test": "Independently compare eight boundary values and their lifetime domains to archived shooting results.",
+    "out_of_sample": "A different equation of state changes the dilution moment and the boundary.",
+    "evidence": [
+      {
+        "path": "results/scan.jsonl",
+        "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f"
+      },
+      {
+        "path": "evidence/A3b/bath_budget_rad.jsonl",
+        "sha256": "0216e441bc7c40d24fdf46024f8a8ad6dbc86cb8a99c9087409b27dd755643ee"
+      },
+      {
+        "path": "evidence/A3b/bath_budget_dust.jsonl",
+        "sha256": "b03e35a6aceb9c5df90b28622e43879730344a20d0baa634fd9dc2856842c759"
+      },
+      {
+        "path": "evidence/A3b/signs.jsonl",
+        "sha256": "a1ee80d9c12775bb76e8dd5e1618ca62b07ad82f2421e1f20adc17b0990b8618"
+      }
+    ]
+  },
+  {
+    "id": "P6B-dilution-peak",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "A sufficiently large prepared bath dominates the normalized scale-factor mode.",
+    "consequence": "Two-sided fixed-fraction scans narrow around the first Bessel marginal rate; the radiation-era fast limit is a gamma moment.",
+    "calibrated_to": "n=3,4; f through 1e18; eta from 1e-4 to 1e8.",
+    "independent_test": "Locate both band edges with the rate as the shooting parameter.",
+    "out_of_sample": "Very early transfer before one initial Hubble time saturates instead of following the intermediate power law.",
+    "evidence": [
+      {
+        "path": "results/ridge.json",
+        "sha256": "5ad2977a91fc683fc5da3c37817590bb24bffe0e5acf187e281f0fb1f4616329"
+      },
+      {
+        "path": "results/scan.jsonl",
+        "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f"
+      },
+      {
+        "path": "results/paired.json",
+        "sha256": "6fd989c70c3c011a757ca38fe6ce4a4d90d8458f93e755243a3d48b3f69e4ff1"
+      }
+    ]
+  },
+  {
+    "id": "P6B-compact-source",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "The vacuum is at empty equilibrium, with minimally coupled isolated sources.",
+    "consequence": "The empty equilibrium adds zero local stress. The von Laue relation gives gamma=1 for an isolated source in exact equilibrium. The stored neutral defect's +7.93e-12 per-knot slip measures residual collocation error in its equilibrium profile. Test radiation obeys lapse-weighted hydrostatics.",
+    "calibrated_to": "Fixed neutral profile; Gaussian R=8 and defect R=70; BVP tolerances 1e-7 through 1e-11.",
+    "independent_test": "Compare the stored surface term with the integrated spatial trace and the pressureless Gaussian control. The per-knot product is algebraically one for common masses and tests 8- versus 16-point quadrature agreement. The independently solved 1025-node BVP gives a product residual of 5.21e-13.",
+    "out_of_sample": "A rolling charge mode or cosmological outer bath requires new matching.",
+    "evidence": [
+      {
+        "path": "results/radial.json",
+        "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c"
+      },
+      {
+        "path": "evidence/A2/sources.jsonl",
+        "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc"
+      },
+      {
+        "path": "evidence/A3b/static.jsonl",
+        "sha256": "e9afd4672e100376f33fe9eb66870e176f848c0d82e1e26ec0dc76d4c982561c"
+      },
+      {
+        "path": "evidence/neutral_up.json.gz",
+        "sha256": "3ae4007f61a9b25e2c18a1016233391a8090ab5f47462cb0f67544586a41ee86"
+      }
+    ]
+  },
+  {
+    "id": "P6B-vacuum-disposition",
+    "paper": "Paper 6B",
+    "class": "conditional_deduction",
+    "premise": "P4-Path-A-vacuum is tested at constant stiffness and fixed initial controls.",
+    "consequence": "Conditionally resolved: homogeneous removal of a positive shift, local radiation sound with transverse drag and stationary weak-field response. Retired in this scope: retuned fixed-flux cancellation, geodesic radiation acoustics and fixed-mass thickness stretching. Microscopic calibration and rate remain open.",
+    "calibrated_to": "rho_v0=0, unit gain g=1, imposed constant thickness; compare with Hubble and Planck crossing rates.",
+    "independent_test": "Compare expanding histories at fixed rho_v0=0 across additive shifts. At fixed displacement D, differentiate H_inf²=rho_v0/(6A) analytically to obtain 1/(6A); the computations did not vary rho_v0.",
+    "out_of_sample": "Derive the reference density and transfer rate without fitting cosmological curvature.",
+    "evidence": [
+      {
+        "path": "manuscript.tex",
+        "sha256": "a9c34c63b78d912a84024b5ade1c1164d3a552b5d771c67379d0ea5052c726ce"
+      },
+      {
+        "path": "evidence/A2/round1_figure_endpoints.jsonl",
+        "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4"
+      },
+      {
+        "path": "evidence/A3b/measure.jsonl",
+        "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d"
+      }
+    ]
+  },
+  {
+    "id": "P6B-stiffness",
+    "paper": "Paper 6B",
+    "class": "open_obligation",
+    "premise": "The induced stiffness may depend on four-form density.",
+    "consequence": "Derive A(q) and test late curvature after transitions at fixed flux.",
+    "calibrated_to": "Use the induced spectrum to fix A(q); its derivative is uncalibrated.",
+    "independent_test": "Solve the coupled curvature-flux system for distinct shifts.",
+    "out_of_sample": "Laboratory and cosmological limits on changing G give separate constraints.",
+    "evidence": [
+      {
+        "path": "manuscript.tex",
+        "sha256": "a9c34c63b78d912a84024b5ade1c1164d3a552b5d771c67379d0ea5052c726ce"
+      }
+    ],
+    "evidence_role": "Scope and proposed tests in Conclusions; these predictions remain uncomputed."
+  },
+  {
+    "id": "P6B-thermal-history",
+    "paper": "Paper 6B",
+    "class": "open_obligation",
+    "premise": "Vacuum transfer may populate relativistic degrees of freedom during phase changes.",
+    "consequence": "Compute Delta N_eff and primordial light-element abundances.",
+    "calibrated_to": "Determine the QCD and electroweak stress changes and visible branching fractions independently.",
+    "independent_test": "Propagate thermal histories to BBN and recombination.",
+    "out_of_sample": "A hidden component need not thermalize with the electromagnetic bath.",
+    "evidence": [
+      {
+        "path": "manuscript.tex",
+        "sha256": "a9c34c63b78d912a84024b5ade1c1164d3a552b5d771c67379d0ea5052c726ce"
+      }
+    ],
+    "evidence_role": "Scope and proposed tests in Conclusions; these predictions remain uncomputed."
+  },
+  {
+    "id": "P6B-reservoir-noise",
+    "paper": "Paper 6B",
+    "class": "open_obligation",
+    "premise": "The present retarded law fixes a mean transfer but has no microscopic Hamiltonian.",
+    "consequence": "Construct an explicit reservoir and its Schwinger–Keldysh fluctuation–dissipation kernel.",
+    "calibrated_to": "Determine eta, the bath state and spectrum microscopically.",
+    "independent_test": "Test the noise correlation against the dissipative response.",
+    "out_of_sample": "A nonthermal reservoir need not obey the equilibrium fluctuation–dissipation law.",
+    "evidence": [
+      {
+        "path": "manuscript.tex",
+        "sha256": "a9c34c63b78d912a84024b5ade1c1164d3a552b5d771c67379d0ea5052c726ce"
+      }
+    ],
+    "evidence_role": "Scope and proposed tests in Conclusions; these predictions remain uncomputed."
+  },
+  {
+    "id": "P6B-two-defect",
+    "paper": "Paper 6B",
+    "class": "open_obligation",
+    "premise": "A prescribed stress sources the metric.",
+    "consequence": "A live derivation of Newtonian two-defect free fall remains open.",
+    "calibrated_to": "No relative acceleration was fitted.",
+    "independent_test": "Evolve two independently prepared draining defects.",
+    "out_of_sample": "Mass dependence would test universality of their motion.",
+    "evidence": [
+      {
+        "path": "manuscript.tex",
+        "sha256": "a9c34c63b78d912a84024b5ade1c1164d3a552b5d771c67379d0ea5052c726ce"
+      }
+    ],
+    "evidence_role": "Scope and proposed tests in Conclusions; these predictions remain uncomputed."
+  },
+  {
+    "id": "P6B-R4",
+    "paper": "Paper 6B",
+    "class": "open_obligation",
+    "premise": "The independent R4 preparation is paused at step ten.",
+    "consequence": "Its continuation remains open.",
+    "calibrated_to": "No R4 calibration in this sector.",
+    "independent_test": "Upon separate authorization, restart step ten from its archived initial state and compare its diagnostic to an independent integration at the same inputs.",
+    "out_of_sample": "Repeat the same diagnostic at finer resolution with the preparation held fixed and quantify its change against the discretization uncertainty.",
+    "evidence": [
+      {
+        "path": "evidence/parent_ledger.json",
+        "sha256": "1fa8853ab5abb72728632944797b6e6435a4c0f6fa82bcc3c768c3ecf63b017c"
+      }
+    ],
+    "evidence_role": "Inherited program status; these tests remain unperformed."
+  },
+  {
+    "id": "P6B-R3",
+    "paper": "Paper 6B",
+    "class": "open_obligation",
+    "premise": "The separate R3 preparation remains blind.",
+    "consequence": "No R3 result is assigned.",
+    "calibrated_to": "No R3 input used.",
+    "independent_test": "After a separately authorized blind test, compare the independently fixed prediction to the withheld observable with its uncertainty and the original parameters.",
+    "out_of_sample": "Apply those frozen parameters to a second held-out preparation; compare the new residual with its independently determined uncertainty.",
+    "evidence": [
+      {
+        "path": "evidence/parent_ledger.json",
+        "sha256": "1fa8853ab5abb72728632944797b6e6435a4c0f6fa82bcc3c768c3ecf63b017c"
+      }
+    ],
+    "evidence_role": "Inherited program status; these tests remain unperformed."
+  }
+]

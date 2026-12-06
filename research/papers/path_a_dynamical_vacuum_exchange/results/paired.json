@@ -1,0 +1,19 @@
+{
+  "objects": 57,
+  "dimensions": 24,
+  "ablations": [
+    "ablate_flux",
+    "ablate_vacuum",
+    "ablate_scale",
+    "ablate_power3",
+    "ablate_power4",
+    "ablate_dimension"
+  ],
+  "kernel_messages": 0,
+  "marker_lines": 0,
+  "controls": [
+    "kernel count",
+    "stream marker",
+    "corrupted force"
+  ]
+}

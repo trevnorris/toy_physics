@@ -1,0 +1,135 @@
+{
+  "baseline": "b296c8260e5b27d7c8956d614fff0b1f3e82facb",
+  "stages": {
+    "A2": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+    "A3b": "2dfc18470a78ed4efae8b4a4350295ae62956046"
+  },
+  "files": [
+    {
+      "path": "evidence/parent_ledger.json",
+      "source": "research/papers/path_a_induced_gravity_stability/PARAMETER_LEDGER.json",
+      "commit": "b296c8260e5b27d7c8956d614fff0b1f3e82facb",
+      "sha256": "1fa8853ab5abb72728632944797b6e6435a4c0f6fa82bcc3c768c3ecf63b017c",
+      "git_blob": "bb4d9925d8651393e7384715582dd104dc32f88c"
+    },
+    {
+      "path": "evidence/neutral_up.json.gz",
+      "source": "research/pde_ledger_v3/_measurements/path_b_stage1_b1_data/neutral_up.json.gz",
+      "commit": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+      "sha256": "3ae4007f61a9b25e2c18a1016233391a8090ab5f47462cb0f67544586a41ee86",
+      "git_blob": "6161b981b27a77cd9fd8770465f75df8a0884ce4"
+    },
+    {
+      "path": "evidence/A2/sources.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/sources.jsonl",
+      "commit": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+      "sha256": "3013e05bdb2be59a189dabbee87972dd42d95cb4676c153b3cfd7189059d05dc",
+      "git_blob": "3ab7747cfae1712cbf90a6cd215e8d9707964a29"
+    },
+    {
+      "path": "evidence/A2/round1_figure_endpoints.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/round1_figure_endpoints.jsonl",
+      "commit": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+      "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4",
+      "git_blob": "bfb4d38345cf382c831a6ea0a07d35144a20d433"
+    },
+    {
+      "path": "evidence/A2/v2b_geodesic_lock_sympy.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_sympy.jsonl",
+      "commit": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+      "sha256": "8baa7730149501b9c172ec3ba16c084418b7b8325d56aa6116457e2d4ff9e1d4",
+      "git_blob": "86ff6cbe2a8391319f1afb94653060808d36fb69"
+    },
+    {
+      "path": "evidence/A2/v2b_geodesic_lock_wolfram.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage2_a2_data/v2b_geodesic_lock_wolfram.jsonl",
+      "commit": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+      "sha256": "de8c8d2c5bc0c61b7716964a242c3356dce0f86f99e5bdbe567a48bd40cd03da",
+      "git_blob": "429393044937b965a84949496e7a3fe8b6c62b3a"
+    },
+    {
+      "path": "evidence/A2/manifest.sha256",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage2_a2.json.sha256",
+      "commit": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+      "sha256": "2abddbff0e74646b19166af767717bddfd7af9cee65c6e6e519a356142966191",
+      "git_blob": "72bda0580abd86ed2c3f34638c150d33df759382"
+    },
+    {
+      "path": "evidence/A2/manifest.json",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage2_a2.json",
+      "commit": "5e27d1d203c6c852937c25a1ee7c367474e8a203",
+      "sha256": "685b6def7619465e6b609dc185c703bc5746944f93b04dfd05d0c180ec838907",
+      "git_blob": "33e9e9e6a171f9b7f88fd6027cab92fb70fd2525"
+    },
+    {
+      "path": "evidence/A3b/measure.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_measure.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+      "git_blob": "6c9f543df646ff26bff45f17d4c47ee5cacf3b32"
+    },
+    {
+      "path": "evidence/A3b/signs.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_signs.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "a1ee80d9c12775bb76e8dd5e1618ca62b07ad82f2421e1f20adc17b0990b8618",
+      "git_blob": "add361436c02ce7f8c77da2ac2cba46d6ab07e54"
+    },
+    {
+      "path": "evidence/A3b/static.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_static.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "e9afd4672e100376f33fe9eb66870e176f848c0d82e1e26ec0dc76d4c982561c",
+      "git_blob": "44a490f082ec1f480a0c8833dbd96eb095951638"
+    },
+    {
+      "path": "evidence/A3b/bath_budget_rad.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_bath_budget_rad.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "0216e441bc7c40d24fdf46024f8a8ad6dbc86cb8a99c9087409b27dd755643ee",
+      "git_blob": "23e1f734cbc0984c0bea5b5c3df3bb546e4b1a46"
+    },
+    {
+      "path": "evidence/A3b/bath_budget_dust.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_bath_budget_dust.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "b03e35a6aceb9c5df90b28622e43879730344a20d0baa634fd9dc2856842c759",
+      "git_blob": "32c9918807bef77f10b45350b3df8bdffd820809"
+    },
+    {
+      "path": "evidence/A3b/verification.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_verification.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "218bba5ea07ca9063454556b231e6cb88563b7223dc0b40be4b5b970eff65e40",
+      "git_blob": "f2fd4fdde7827004b239ccc5970c5686e8ab0f65"
+    },
+    {
+      "path": "evidence/A3b/metric_sympy.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_metric_sympy.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "a42e0aa5f7124853ce88eb9a303eb3f3cc88658a29b598b5aa30293e6295146b",
+      "git_blob": "76459650543fb21f8b624f798910a6a1cbd5ec6a"
+    },
+    {
+      "path": "evidence/A3b/metric_wolfram.jsonl",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b_data/path_a_stage3_a3b_metric_wolfram.jsonl",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "ec38c324dbbaeaf2c1f5ae1ce73435b4c1c9f048d38ec35a79e753fff54816c5",
+      "git_blob": "66091d1de640ac5ad877c65daee2a84c1baf579f"
+    },
+    {
+      "path": "evidence/A3b/manifest.sha256",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b.json.sha256",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "5d76812b3ab20620bada4e2a3b575ba05333bf1b20c534025f1e7187236cdfaf",
+      "git_blob": "d5aee29eeaf515000540c45774eb18c7fdfc5417"
+    },
+    {
+      "path": "evidence/A3b/manifest.json",
+      "source": "research/pde_ledger_v3/_measurements/path_a_stage3_a3b.json",
+      "commit": "2dfc18470a78ed4efae8b4a4350295ae62956046",
+      "sha256": "0b3f30fad2432896d7b853494819ca7a06f20c35061af1a3b38abf230a7e547c",
+      "git_blob": "77436a4948aa7ca555729ff6c77819868fc3dd71"
+    }
+  ]
+}

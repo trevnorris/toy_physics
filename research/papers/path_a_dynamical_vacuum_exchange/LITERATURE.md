@@ -1,0 +1,12 @@
+# Literature
+
+- A. D. Sakharov, Dokl. Akad. Nauk SSSR 177, 70–71 (1967). Induced curvature and volume terms. [Vacuum Quantum Fluctuations in Curved Space and the Theory of Gravitation](https://www.mathnet.ru/eng/dan/v177/i1/p70)
+- M. Visser, Mod. Phys. Lett. A 17, 977–991 (2002). Heat coefficients and induced gravitational couplings. [Sakharov's Induced Gravity: A Modern Perspective](https://arxiv.org/abs/gr-qc/0204062)
+- S. Weinberg, Rev. Mod. Phys. 61, 1–23 (1989). Translation-invariant adjustment and tuning. [The cosmological constant problem](https://journals.aps.org/rmp/abstract/10.1103/RevModPhys.61.1)
+- M. Henneaux and C. Teitelboim, Phys. Lett. B 222, 195–199 (1989). Covariant unimodular theory and its integration constant. [The cosmological constant and general covariance](https://www.sciencedirect.com/science/article/pii/0370269389912513)
+- F. R. Klinkhamer and G. E. Volovik, Phys. Rev. D 78, 063528 (2008). Four-form dynamics with variable gravitational stiffness. [Dynamic vacuum variable and equilibrium approach in cosmology](https://arxiv.org/abs/0806.2805)
+- F. R. Klinkhamer and G. E. Volovik, Mod. Phys. Lett. A 31, 1650160 (2016). Section 4 sets G constant. Particle production supplies dissipative backreaction. [Dynamic cancellation of a cosmological constant and approach to the Minkowski vacuum](https://arxiv.org/pdf/1601.00601)
+- F. R. Klinkhamer, M. Savelainen and G. E. Volovik, “Relaxation of vacuum energy in q-theory,” J. Exp. Theor. Phys. 125, 268–277 (2017). Section IV, Figs. 2–3 show how nearby dissipative initial conditions with the same initial chemical potential can lead to de Sitter expansion or collapse. [Journal DOI](https://doi.org/10.1134/S1063776117080052) · [arXiv:1601.04676](https://arxiv.org/abs/1601.04676)
+- D. Wands and J. De-Santiago and Y. Wang, Class. Quant. Grav. 29, 145017 (2012). Covariant vacuum transfer, rest-frame perturbations and geodesic flows. [Inhomogeneous vacuum energy](https://arxiv.org/abs/1203.6776)
+- N. Kaloper and A. Padilla, Phys. Rev. Lett. 112, 091304 (2014). Two global variations and the historical trace. [Sequestering the Standard Model vacuum energy](https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.112.091304)
+- B. Bertotti and L. Iess and P. Tortora, Nature 425, 374–376 (2003). Solar-system time-delay precision on the metric slip. [A test of general relativity using radio links with the Cassini spacecraft](https://www.nature.com/articles/nature01997)

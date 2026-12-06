@@ -1,0 +1,50 @@
+root=DirectoryName[$InputFileName];Get[FileNameJoin[{root,"tensor.wl"}]];
+obj=<||>;emit[key_,value_]:=AssociateTo[obj,key->ToString[Factor[value],InputForm]];
+shift=reduced[g X];phase=reduced[beta phi];
+emit["shift",shift];emit["phase",phase];emit["shift_slope",D[2X D[shift,X]-shift,delta]];
+emit["phase_tadpole",-D[phase,phi]/.phi->0];emit["ablate_flux",reduced[g X,0]-shift];
+pr=bx X+dx X^2;cur=v (D[pr,X]/.X->v^2/2);kk=Expand[D[cur,v]]/.v^2->2X;
+rootX=X/.First[Solve[D[pr,X]==0,X]];
+emit["cs",D[pr,X]/kk];emit["star",rootX];emit["Kzero",kk/.X->0];emit["Kstar",kk/.X->rootX];
+emit["csstar",Simplify[D[pr,X]/kk/.X->rootX]];emit["fold",X/.First[Solve[kk==0,X]]];
+emit["euler",lowerForce[1]];emit["ablate_vacuum",lowerForce[-1]-lowerForce[1]];
+(* Static lapse connection in local inertial spatial coordinates. *)
+gammaX= D[(1+2pot potx),pot]/2;
+emit["newton_momentum",-(lowerForce[1]+b gammaX)];
+emit["acoustic",Det[symbolLong[1]]];emit["time_det",Det[First[symbols[1]]]];
+(* The exterior derivative of this exact one-form equals its antisymmetric covariant derivative for zero torsion. *)
+clock=-Log[aa[x,y]]/eta;
+emit["geodesic_curl",D[D[clock,x],y]-D[D[clock,y],x]];
+live=step Exp[-eta t];dv=amp Exp[-eta t];
+vv=velamp/.First[Solve[I k dv==-D[live,t] velamp,velamp]];
+bathRate=-D[live,t];
+pressurePert=deltap/.First[Solve[I k w deltap+vv w bathRate==0,deltap]];
+emit["live_radiation",Expand[D[pressurePert,t]+I k b vv-eta dv]];
+gr=DiagonalMatrix[{lapse^2,-1}];
+christ=Inverse[gr][[1,1]] D[gr[[1,1]],lapse]/2;
+emit["hydro_log_slope",lapse (drho/.First[Solve[w drho==-(1+w)christ,drho]])];
+(* div Ricci = dR/2; remove the trace on both sides before integrating. *)
+emit["trace_ratio",dr/dtr/.First[Solve[dr/2-dr/4==dtr/(8a),dr]]];
+unimod=(hh/.First[Solve[3hh-la==(other+delta)/(2a),hh]]);
+emit["unimod_fixed",D[unimod,delta]];li=la/.First[Solve[unimod==h0^2,la]];
+emit["unimod_initial",D[unimod/.la->li,delta]];
+lm=ell^4 matter[z/ell^2];tr=2z D[lm,z]-4lm;
+emit["scale_ward",Simplify[ell D[lm,ell]+tr]];
+badMatter=ell^4 (1 + z/ell + (z/ell)^2);
+emit["ablate_scale",ell D[badMatter,ell]+2z D[badMatter,z]-4badMatter];
+glob=sigma[la/ell^4];
+vr=-vol+D[glob,la];lr=-vol avg+ell D[glob,ell];
+emit["global_lambda",la/.First[Solve[((lr/.sigma'[la/ell^4]->sp)/.First[Solve[(vr/.sigma'[la/ell^4]->sp)==0,sp]])==0,la]]];
+emit["radiation_moment",Integrate[2v^(1+exponent) Exp[-v^2],{v,0,Infinity},Assumptions->exponent>0]];
+emit["fast_fraction",Integrate[ampd/ref (2hub v^2/rate)^(exponent/2) 2v Exp[-v^2],{v,0,Infinity},Assumptions->hub>0&&rate>0&&exponent>0&&ref>0&&ampd>0]];
+Do[mom=Integrate[2v Exp[-v^2]v^n,{v,0,Infinity}];emit["moment"<>ToString[n],mom];
+emit["ablate_power"<>ToString[n],Integrate[2v Exp[-v^2]v^(n+2),{v,0,Infinity}]-mom],{n,{3,4}}];
+{mass,len,time,charge}=IdentityMatrix[4];speed=len-time;newton=3len-mass-2time;stressdim=mass-len-2time;
+psi={1/2,1/2,-1,0};qden=mass-3len;
+dims={4speed-newton-2len,mass+2len-time+speed-4len,2psi-2len,{-1,5,-2,0}+2qden,
+ {-1,3,0,0}+stressdim+qden,{-1/2,3/2,-1,0}+psi+qden};
+Do[emit["dim"<>ToString[i-1]<>ToString[j-1],(dims[[i]]-stressdim)[[j]]],{i,6},{j,4}];
+emit["ablate_dimension",(2psi-len-stressdim)[[2]]];
+emit["bessel_first",Coefficient[Expand[zz D[zz D[ff[zz],zz],zz]],ff'[zz]]];
+Export[FileNameJoin[{root,"results","wolfram.json"}],<|"objects"->obj,"kernel_messages"->Length[$MessageList]|>,"RawJSON"];
+Exit[If[Length[$MessageList]==0,0,2]];

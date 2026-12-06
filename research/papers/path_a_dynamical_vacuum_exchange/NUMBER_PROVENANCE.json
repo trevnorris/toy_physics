@@ -1,0 +1,387 @@
+{
+  "points": {
+    "value": 162,
+    "tex": "162",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "number of forward roots"
+  },
+  "r0": {
+    "value": 0.07737076800721515,
+    "tex": "0.07737",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=0.0001, refined fraction"
+  },
+  "r0turn": {
+    "value": 1.4790831207874817,
+    "tex": "1.48",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=0.0001, turn"
+  },
+  "r0end": {
+    "value": 2.9583490424226584,
+    "tex": "2.96",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=0.0001, end"
+  },
+  "r1": {
+    "value": 72515.07141370064,
+    "tex": "7.252\\times10^{4}",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=1.0, refined fraction"
+  },
+  "r1turn": {
+    "value": 2.3727447295028243,
+    "tex": "2.37",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=1.0, turn"
+  },
+  "r1end": {
+    "value": 11.351675528363138,
+    "tex": "11.35",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=1.0, end"
+  },
+  "r2": {
+    "value": 1.1619366811786376e-07,
+    "tex": "1.162\\times10^{-7}",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=10000.0, refined fraction"
+  },
+  "r3": {
+    "value": 4.0630350569338766e-16,
+    "tex": "4.063\\times10^{-16}",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=4, eta=100000000.0, refined fraction"
+  },
+  "rasy": {
+    "value": 4.0004000000000023e-16,
+    "tex": "4\\times10^{-16}",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "gamma moment n=4, fast root H_i, eta=1e8"
+  },
+  "rerr": {
+    "value": 1.5415829806091084,
+    "tex": "1.54",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "relative asymptotic error n=4"
+  },
+  "rcenter": {
+    "value": 1.1761464841783782,
+    "tex": "1.1761465",
+    "source": "results/ridge.json",
+    "sha256": "5ad2977a91fc683fc5da3c37817590bb24bffe0e5acf187e281f0fb1f4616329",
+    "selector": "first Bessel zero n=4"
+  },
+  "rwidth": {
+    "value": 4.304506000751829e-06,
+    "tex": "4.30\\times10^{-6}",
+    "source": "results/ridge.json",
+    "sha256": "5ad2977a91fc683fc5da3c37817590bb24bffe0e5acf187e281f0fb1f4616329",
+    "selector": "failure band span at f=1e18 n=4"
+  },
+  "m0": {
+    "value": 0.00014831373704933786,
+    "tex": "0.0001483",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=3, eta=0.0001, refined fraction"
+  },
+  "m0turn": {
+    "value": 1.4792104005332005,
+    "tex": "1.48",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=3, eta=0.0001, turn"
+  },
+  "m0end": {
+    "value": 2.9584856659151733,
+    "tex": "2.96",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=3, eta=0.0001, end"
+  },
+  "m1": {
+    "value": 40.903129062925785,
+    "tex": "40.9",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=3, eta=1.0, refined fraction"
+  },
+  "m2": {
+    "value": 3.944405038355415e-08,
+    "tex": "3.944\\times10^{-8}",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=3, eta=10000.0, refined fraction"
+  },
+  "m3": {
+    "value": 1.9000759417034666e-14,
+    "tex": "1.9\\times10^{-14}",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "n=3, eta=100000000.0, refined fraction"
+  },
+  "masy": {
+    "value": 1.880112202051299e-14,
+    "tex": "1.88\\times10^{-14}",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "gamma moment n=3, fast root H_i, eta=1e8"
+  },
+  "merr": {
+    "value": 1.0506811445793913,
+    "tex": "1.05",
+    "source": "results/scan.jsonl",
+    "sha256": "5a452a1edef729dd58efb5590b5d061b736ba45488b655a7274951dde3d4b92f",
+    "selector": "relative asymptotic error n=3"
+  },
+  "mcenter": {
+    "value": 0.8821098631337837,
+    "tex": "0.8821099",
+    "source": "results/ridge.json",
+    "sha256": "5ad2977a91fc683fc5da3c37817590bb24bffe0e5acf187e281f0fb1f4616329",
+    "selector": "first Bessel zero n=3"
+  },
+  "mwidth": {
+    "value": 1.4144465598775469e-09,
+    "tex": "1.41\\times10^{-9}",
+    "source": "results/ridge.json",
+    "sha256": "5ad2977a91fc683fc5da3c37817590bb24bffe0e5acf187e281f0fb1f4616329",
+    "selector": "failure band span at f=1e18 n=3"
+  },
+  "healthy": {
+    "value": 60,
+    "tex": "60",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selector": "expanding zero current, positive K"
+  },
+  "cond": {
+    "value": 13,
+    "tex": "13",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selector": "expanding nonzero kinetic root"
+  },
+  "ghost": {
+    "value": 24,
+    "tex": "24",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selector": "expanding negative K"
+  },
+  "turns": {
+    "value": 23,
+    "tex": "23",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selector": "shift turnarounds"
+  },
+  "phase": {
+    "value": 60,
+    "tex": "60",
+    "source": "evidence/A3b/measure.jsonl",
+    "sha256": "5cb3cd1625e63707883d1dd56e4499d1d7c6cdc6080045aeb510e83ff9b5349d",
+    "selector": "phase turnarounds"
+  },
+  "pos": {
+    "value": 28,
+    "tex": "28",
+    "source": "evidence/A3b/signs.jsonl",
+    "sha256": "a1ee80d9c12775bb76e8dd5e1618ca62b07ad82f2421e1f20adc17b0990b8618",
+    "selector": "pos"
+  },
+  "initial": {
+    "value": 40,
+    "tex": "40",
+    "source": "evidence/A3b/signs.jsonl",
+    "sha256": "a1ee80d9c12775bb76e8dd5e1618ca62b07ad82f2421e1f20adc17b0990b8618",
+    "selector": "initial"
+  },
+  "total": {
+    "value": 48,
+    "tex": "48",
+    "source": "evidence/A3b/signs.jsonl",
+    "sha256": "a1ee80d9c12775bb76e8dd5e1618ca62b07ad82f2421e1f20adc17b0990b8618",
+    "selector": "total"
+  },
+  "dustchange": {
+    "value": 0.04580326288140841,
+    "tex": "+0.0458",
+    "source": "evidence/A2/round1_figure_endpoints.jsonl",
+    "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4",
+    "selector": "signed relative H^2 at t=1e4"
+  },
+  "radchange": {
+    "value": -34.81881431791591,
+    "tex": "-34.8",
+    "source": "evidence/A2/round1_figure_endpoints.jsonl",
+    "sha256": "36677f241364e6c3e88103d2a7114f5262c1c91899417a0c26edbc8f954c35a4",
+    "selector": "signed relative H^2 at t=1e4"
+  },
+  "ggamma0": {
+    "value": 0.0,
+    "tex": "0",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian gamma grid index 0"
+  },
+  "ggamma1": {
+    "value": 0.0,
+    "tex": "0",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian gamma grid index 1"
+  },
+  "ggamma2": {
+    "value": 0.0,
+    "tex": "0",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian gamma grid index 2"
+  },
+  "ggammalim": {
+    "value": 0.0,
+    "tex": "0",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian gamma empirical Aitken delta-squared"
+  },
+  "gforce0": {
+    "value": -4.3592341108372734e-12,
+    "tex": "-4.36\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian force grid index 0"
+  },
+  "gforce1": {
+    "value": -2.7330192525331504e-11,
+    "tex": "-2.73\\times10^{-11}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian force grid index 1"
+  },
+  "gforce2": {
+    "value": 7.058797990566745e-13,
+    "tex": "7.06\\times10^{-13}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian force grid index 2"
+  },
+  "ghydro": {
+    "value": 3.212787128160385e-09,
+    "tex": "3.21\\times10^{-9}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "truncated_gaussian hydrostatic center"
+  },
+  "dgamma0": {
+    "value": -6.470015634363335e-10,
+    "tex": "-6.47\\times10^{-10}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral gamma grid index 0"
+  },
+  "dgamma1": {
+    "value": 9.014344826141496e-12,
+    "tex": "9.01\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral gamma grid index 1"
+  },
+  "dgamma2": {
+    "value": 7.924549905169442e-12,
+    "tex": "7.92\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral gamma grid index 2"
+  },
+  "dgammalim": {
+    "value": 7.926357305354866e-12,
+    "tex": "7.93\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral gamma empirical Aitken delta-squared"
+  },
+  "dforce0": {
+    "value": 8.460813396790091e-09,
+    "tex": "8.46\\times10^{-9}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral force grid index 0"
+  },
+  "dforce1": {
+    "value": 6.036195133139743e-11,
+    "tex": "6.04\\times10^{-11}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral force grid index 1"
+  },
+  "dforce2": {
+    "value": -7.403411217410394e-12,
+    "tex": "-7.40\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral force grid index 2"
+  },
+  "dforcelim": {
+    "value": -7.954511344749851e-12,
+    "tex": "-7.95\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral force empirical Aitken delta-squared"
+  },
+  "dhydro": {
+    "value": 3.238447501192148e-07,
+    "tex": "3.24\\times10^{-7}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "bound_neutral hydrostatic center"
+  },
+  "surface": {
+    "value": -3.0791824879327206e-32,
+    "tex": "-3.08\\times10^{-32}",
+    "source": "evidence/neutral_up.json.gz",
+    "sha256": "3ae4007f61a9b25e2c18a1016233391a8090ab5f47462cb0f67544586a41ee86",
+    "selector": "row 0: surface_stress = 4 pi R^3 p_r(R), unscaled source units"
+  },
+  "fluxslip": {
+    "value": 7.930247903992537e-12,
+    "tex": "7.9302\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "neutral exterior Gauss flux slip"
+  },
+  "fluxforce": {
+    "value": -7.930247903929647e-12,
+    "tex": "-7.9302\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "neutral exterior Gauss flux force"
+  },
+  "tracefrac": {
+    "value": -7.930247903929647e-12,
+    "tex": "-7.9302\\times10^{-12}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "integrated spatial trace / mass"
+  },
+  "fineproduct": {
+    "value": 5.211386877003797e-13,
+    "tex": "5.21\\times10^{-13}",
+    "source": "results/radial.json",
+    "sha256": "cb6d1130313340875c8b9caaf8082e2c0487218d7c95273ec8ed8836a6dced3c",
+    "selector": "absolute 1025-node collocation product residual"
+  }
+}

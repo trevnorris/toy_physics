@@ -1,8 +1,8 @@
 # Master Research Roadmap — Brane, Defect, Gravity & Field Program
 
-**Last Updated:** 6 December 2026  
+**Last Updated:** 7 December 2026  
 **Repository:** `/var/projects/toy_physics` (branch `ledger-v3-rebuild`)  
-**Current Milestone:** **MODEL M STAGE M1b PILOT REVIEWED `SCOPED CLEAR` (Round 2, `0` blocking, `9ab91ebf...`, `7bd03343...`) ABOVE M1.1 CHECKPOINT (`68e731d5`)!** Resolved 5D compact-$U(1)$ $\beta_c \approx 0.747$, confirmed uniform-lattice `C^S` cancellation + smooth width force without staircase + clean exterior confinement ($a^2\sigma = 1.50$) vs. `30×` lower core, identified $N > 512$ primary-mass flavor hurdle, trapped $\pm 1$ flux sectors, and non-diagnostic untuned M1b.3 mass shift. Checkpointing Stage M1b locally and deciding on **Stage M1c** (thinner $H=2\text{–}3a$ wider $L_\parallel=12\text{–}16$ zero-flux $1/R$ Coulomb test + shifted bare mass $m_{\rm in} < m_c$ chiral two-leaflet test).
+**Current Milestone:** **MODEL M STAGE M1c REVIEWED `SCOPED CLEAR` (Round 2, `0` blocking, `53076de1...`, `c16d6954...`, wording-only `W1`–`W2`) ABOVE M1b CHECKPOINT (`c9f4b7bd7`)!** Verified massless 3+1D $1/R$ periodic Coulomb law at $H/a = 3$ on $8\times 16^3\times 16$ ($R > 3a$: $\Delta\chi^2 = +40.0$ vs. matched-cut homogeneous control $-30.9$, $m_\gamma a = 0\,[0, 0.136]$), exact excess-stiffness thickness scaling (`0.97 ± 0.10`, `1.04 ± 0.09`; $L_w = 16 \to 24$ invariant), strongly localized `±0.94`-chiral single-leaflet Weyl modes at shifted $m_{\rm in} \le -1.1$ (with deep-mass gap diagnosed as uncompensated leaflet holonomy, $r = 0.909\text{–}0.957$), and exact subcritical-bulk flavor thresholds (`A`: `304/199/94`; `B`: feasible at $g_\theta=10^{-6}$). Checkpointing Stage M1c locally, then launching **Stage M1c-ext** (leaflet-local holonomy twist + 6-mode tunneling/KK closure on saved M1c snapshots via GCP `physics-processing`) ahead of **Stage M1.4** (bulk shedding) and **Stage M1.5** (viability/gravity).
 
 > **Standing Protocol Across Every Phase**
 > - Fixed parent action & fixed material constants before launching calculations; zero mid-run patching or parameter retuning.

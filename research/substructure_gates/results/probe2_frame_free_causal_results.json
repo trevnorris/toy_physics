@@ -1,0 +1,753 @@
+{
+  "probe": "probe2_frame_free_causal",
+  "run_valid": true,
+  "checks_passed": 14,
+  "checks_total": 14,
+  "elapsed_seconds": 32.513,
+  "verdicts": {
+    "M1_fixed_grid_QCA": {
+      "unitarity_and_no_runaway": "pass",
+      "exact_lorentz_invariance": "fail",
+      "single_chirality_no_doublers": "fail",
+      "interacting_loop_lorentz_protection": "undetermined"
+    },
+    "M2_2D_BD_causal_set": {
+      "exact_lorentz_invariance": "pass",
+      "classical_retarded_stability": "pass",
+      "quantum_spectral_positivity": "pass",
+      "single_realization_bare_local_damping_tested_range": "fail",
+      "single_realization_smeared_damping_tested_range": "pass",
+      "interacting_loop_lorentz_protection": "undetermined"
+    },
+    "M2_4D_minimal_BD_L3": {
+      "exact_lorentz_invariance": "pass",
+      "classical_retarded_stability": "fail",
+      "quantum_spectral_positivity": "fail",
+      "interacting_loop_lorentz_protection": "undetermined"
+    },
+    "M2_4D_generalized_ASS_L5": {
+      "exact_lorentz_invariance": "pass",
+      "classical_retarded_stability_scanned_keyhole": "pass",
+      "global_classical_retarded_stability_unbounded_plane": "undetermined",
+      "quantum_spectral_positivity": "fail",
+      "interacting_loop_lorentz_protection": "undetermined"
+    }
+  },
+  "checks": [
+    {
+      "name": "C2_ghost_residues_s_and_omega",
+      "passed": true,
+      "detail": "s-residues=[+1.000000, -1.000000] (err=2.22e-16); w-residues=[+0.500000, -0.223607] (Cauchy err=2.78e-17, ghost sign<0 detected)",
+      "metric": {
+        "err_s": 2.220446049250313e-16,
+        "err_w_cauchy": 2.7755575615628914e-17
+      }
+    },
+    {
+      "name": "C3_tachyon_certified_winding_and_fail_closed",
+      "passed": true,
+      "detail": "UHP rect winding=+1.000000 (cert=True, segs=70); iso circle |w-i|=0.1 winding=+1.000000 (cert=True, segs=32, M'=2.2); root=+0.00e+00+1.000000000000i (|K|=0.00e+00); root-crossing fail-closed=True",
+      "metric": {
+        "rect_wind": 1.0,
+        "iso_wind": 1.0,
+        "root_res": 0.0
+      }
+    },
+    {
+      "name": "M1_exact_unitarity_zero_runaway",
+      "passed": true,
+      "detail": "Clifford err=0.00e+00; ||U1^dag U1 - I||=1.23e-15; ||Usym^dag Usym - I||=1.92e-15; max||eig|-1|=1.33e-15",
+      "metric": {
+        "max_unit_err_sym": 1.9178135574203977e-15,
+        "max_mod_dev": 1.3322676295501878e-15
+      }
+    },
+    {
+      "name": "M1_real_space_cubic_causal_support",
+      "passed": true,
+      "detail": "1-step causal support = 8 cube corners (+-1,+-1,+-1): L_inf radius=1, Euclidean diagonal reach=1.732051=sqrt(3), max leakage outside L_inf=1: 8.69e-17",
+      "metric": {
+        "n_support": 8,
+        "max_linf": 1,
+        "max_l2": 1.7320508075688772
+      }
+    },
+    {
+      "name": "M1_chiral_birefringence_and_cubic_anisotropy",
+      "passed": true,
+      "detail": "1-substep O(k) [111] chiral split=7.7207e-02 (leading 2k/3sqrt3=7.6980e-02, k-ratio=2.004); 2-substep sym kills O(k) split (5.6e-16) but keeps O(k^2) cubic aniso: [100]=1.000000, [111]=0.991041 (k^2 ratio=4.024); IR massive cone err=6.97e-05",
+      "metric": {
+        "chiral_split_k02": 0.07720703779085347,
+        "sym_aniso_111_k02": -0.008959401656664645,
+        "sym_aniso_k2_ratio": 4.023699712009554
+      }
+    },
+    {
+      "name": "M1_bz_doublers_and_usym_zero_modes",
+      "passed": true,
+      "detail": "U1 at {0,pi}^3: 4 w=0 + 4 w=pi cones (+ zero & pi Weyl modes at (+-pi/2)^3); Usym exact cos(arg lambda)=cos(2kx)cos(2ky)cos(2kz) (err=8.88e-16) gives 32 zero-quasienergy momenta on full periodic BZ {0,pi/2,pi,3pi/2}^3",
+      "metric": {
+        "u1_w0_cones": 4,
+        "u1_wpi_cones": 4,
+        "usym_disp_err": 8.881784197001252e-16,
+        "usym_full_bz_zeros": 32
+      }
+    },
+    {
+      "name": "M2_2D_BD_stable_and_spectrally_positive",
+      "passed": true,
+      "detail": "quad-vs-closed diff=2.84e-14; IR g2(-1e-5)/(-1e-5)=0.999942; UV g2(-1e4)=-1.999200; keyhole winding(R=60,200)=(+1.414e-16, +1.414e-16) [inner_cw=-0.9808]; Im[-1/g2(x+i0^+)] > 0 on (0,inf) (sampled grid min=1.15e-10; global inf=0)",
+      "metric": {
+        "g2_qdiff": 2.844793502339404e-14,
+        "winding_200": 1.4135798584282297e-16,
+        "sampled_grid_spec_min": 1.1460153690596572e-10
+      }
+    },
+    {
+      "name": "M2_4D_minimal_BD_runaway_detected",
+      "passed": true,
+      "detail": "moments err=3.75e-14; quad conv=1.64e-12; keyhole winding(R=80,200)=(+2.000000, +2.000000); runaway pair z*=+25.3840413101+-3.7952248169i (quad residual=7.72e-16, coarse-vs-fine |dz*|=4.40e-12) -> w_(k=0)=+-5.05223865+0.37559833i (Im w > 0 runaway!)",
+      "metric": {
+        "winding_200": 1.9999999999999334,
+        "z_star_real": 25.38404131011262,
+        "z_star_imag": 3.7952248169433522,
+        "coarse_vs_fine_dz": 4.395417682874785e-12
+      }
+    },
+    {
+      "name": "M2_4D_L4_generalized_sweep_all_unstable",
+      "passed": true,
+      "detail": "Scanned 201 L=4 1-param members over lam in [-1e4, 1e4]: 0 stable members found (winding range [+2.00, +6.00])",
+      "metric": {
+        "l4_stable_count": 0,
+        "min_winding": 1.9999999999999993
+      }
+    },
+    {
+      "name": "M2_4D_L5_clears_scanned_keyhole",
+      "passed": true,
+      "detail": "L=5 (b4=100, b5=-35, a=-1.500181): moments err=2.25e-13; scanned keyhole winding(R=120,1500)=(+0.000000, +0.000000) [inner_cw=-0.9826]; max|g-a|_(R=1500)=1.75e-05; sampled cut min|g|=0.0538 (finite-domain numerical evidence; global analytic stability remains undetermined)",
+      "metric": {
+        "winding_1500": 2.2263882770244617e-14,
+        "asymp_dev_1500": 1.745788527005478e-05
+      }
+    },
+    {
+      "name": "M2_4D_alexandrov_volume_spectral_obstruction",
+      "passed": true,
+      "detail": "Exact 4D sum rules (V4-regular rapidly decaying kernels): L3 I3=-1.632993 (-b0=-1.632993), I5=-1.09e-10; L5 I3=-1.562681 (-b0=-1.562681), I5=+4.99e-08 -> forces both signs (7 crossings on [0.01,200], bisected first at x=8.565928, min sampled Im[-1/g4]=-0.986 < 0)",
+      "metric": {
+        "L5_I5": 4.991856573198352e-08,
+        "L5_min_spectral_weight": -0.9855809177500707
+      }
+    },
+    {
+      "name": "D0_causal_layer_counter_exact",
+      "passed": true,
+      "detail": "Chunked vectorized vs. O(N^2) brute force on N=250 sprinkled events: max_diff=0",
+      "metric": {
+        "max_diff": 0
+      }
+    },
+    {
+      "name": "D1_bare_sprinkling_fluctuation_growth",
+      "passed": true,
+      "detail": "Bare (eps=1) real-part std over finite range rho=[30.0, 60.0, 120.0, 240.0]: [531.2, 1134.6, 2584.1, 5634.7] (4-point empirical log-log slope=+1.141; rapid growth with density)",
+      "metric": {
+        "bare_slope": 1.1408550287499084,
+        "std_rho240": 5634.700037034908
+      }
+    },
+    {
+      "name": "D2_smeared_damping_and_common_boost_covariance",
+      "passed": true,
+      "detail": "Common active boost (diamond+wave) exact continuum diff=1.80e-15 (tilted-diamond fixed-wave boundary shift=3.24e-03); 4-pt smeared std slopes: beta=0: -0.555, beta=0.6: -0.548; rho=320: beta=0 mean=+0.680+-0.061 (z=1.10), beta=0.6 mean=+0.582+-0.065 (z=0.48); MC boost diff z=1.11, std_b6/std_b0=1.065",
+      "metric": {
+        "common_boost_exact_diff": 1.8001047556827143e-15,
+        "slope_b0": -0.5546252433060432,
+        "slope_b6": -0.5476056024595567,
+        "z_boost_diff": 1.1059679650378769,
+        "std_boost_ratio": 1.065231375191308
+      }
+    }
+  ],
+  "section_A_controls": {
+    "C2_ghost": {
+      "k": 1.0,
+      "M": 2.0,
+      "s_poles": [
+        0.0,
+        4.0
+      ],
+      "res_s_formula": [
+        1.0,
+        -1.0
+      ],
+      "res_s_cauchy": [
+        1.0,
+        -1.0000000000000002
+      ],
+      "w_poles_positive": [
+        1.0,
+        2.23606797749979
+      ],
+      "res_w_formula": [
+        0.5,
+        -0.22360679774997888
+      ],
+      "res_w_exact": [
+        0.5,
+        -0.22360679774997896
+      ],
+      "res_w_cauchy": [
+        0.5,
+        -0.22360679774997894
+      ]
+    },
+    "C3_tachyon": {
+      "rect_winding": 1.0,
+      "rect_certified": true,
+      "rect_segments": 70,
+      "iso_radius": 0.1,
+      "iso_M_prime": 2.2,
+      "iso_winding": 1.0,
+      "iso_certified": true,
+      "iso_segments": 32,
+      "root_real": 0.0,
+      "root_imag": 1.0,
+      "root_residual": 0.0,
+      "root_crossing_failed_closed": true
+    }
+  },
+  "section_B_M1_QCA": {
+    "scope_note": "Free discrete-time unitary QCA (g=0, no interacting self-energy). Fixed step dt and cubic grid Z^3 are preferred-frame microscopic inputs.",
+    "clifford_err": 0.0,
+    "max_unitarity_err_1step": 1.2265069266821434e-15,
+    "max_unitarity_err_sym": 1.9178135574203977e-15,
+    "max_eigenvalue_modulus_dev": 1.3322676295501878e-15,
+    "causal_support_1step": {
+      "count": 8,
+      "max_linf": 1,
+      "max_euclidean": 1.7320508075688772,
+      "max_outside_leakage": 8.694409141350492e-17
+    },
+    "chiral_1substep_m0": {
+      "k=0.1": {
+        "[100]": {
+          "c_ph_low": 1.0000000000000002,
+          "c_ph_high": 1.0000000000000004,
+          "chiral_split": 1.3877787807814457e-16
+        },
+        "[110]": {
+          "c_ph_low": 0.9995829685982464,
+          "c_ph_high": 0.9995829685982486,
+          "chiral_split": 2.220446049250313e-15
+        },
+        "[111]": {
+          "c_ph_low": 0.9799999576607796,
+          "c_ph_high": 1.0185184528947075,
+          "chiral_split": 0.03851849523392792
+        }
+      },
+      "k=0.2": {
+        "[100]": {
+          "c_ph_low": 0.9999999999999998,
+          "c_ph_high": 1.0000000000000002,
+          "chiral_split": 4.163336342344337e-16
+        },
+        "[110]": {
+          "c_ph_low": 0.9983274903183017,
+          "c_ph_high": 0.9983274903183028,
+          "chiral_split": 1.1102230246251565e-15
+        },
+        "[111]": {
+          "c_ph_low": 0.9584326970292776,
+          "c_ph_high": 1.0356397348201312,
+          "chiral_split": 0.07720703779085347
+        }
+      }
+    },
+    "symmetric_2substep_m0": {
+      "k=0.1": {
+        "[100]": {
+          "c_ph": 1.0,
+          "v_grp": 1.000000000001694,
+          "chiral_split": 9.71445146547012e-16,
+          "anisotropy_vs_100": 0.0
+        },
+        "[110]": {
+          "c_ph": 0.9983274903183027,
+          "v_grp": 0.994970765625519,
+          "chiral_split": 1.1102230246251565e-15,
+          "anisotropy_vs_100": -0.0016725096816972984
+        },
+        "[111]": {
+          "c_ph": 0.9977733423719659,
+          "v_grp": 0.9933111745637212,
+          "chiral_split": 1.3877787807814457e-16,
+          "anisotropy_vs_100": -0.00222665762803409
+        }
+      },
+      "k=0.2": {
+        "[100]": {
+          "c_ph": 0.9999999999999998,
+          "v_grp": 1.0000000000023879,
+          "chiral_split": 2.7755575615628914e-16,
+          "anisotropy_vs_100": -2.220446049250313e-16
+        },
+        "[110]": {
+          "c_ph": 0.993239388442315,
+          "v_grp": 0.9795290745254203,
+          "chiral_split": 5.551115123125783e-16,
+          "anisotropy_vs_100": -0.006760611557685037
+        },
+        "[111]": {
+          "c_ph": 0.9910405983433354,
+          "v_grp": 0.9729820194384619,
+          "chiral_split": 2.7755575615628914e-16,
+          "anisotropy_vs_100": -0.008959401656664645
+        }
+      }
+    },
+    "ir_massive_check": {
+      "m": 0.05,
+      "k": 0.02,
+      "w_meas": 0.05384789269645332,
+      "w_rel": 0.05385164807134505,
+      "rel_err": 6.973556105013914e-05
+    },
+    "doublers_u1_w0": 4,
+    "doublers_u1_wpi": 4,
+    "u1_mid_octant_weyl_verified": true,
+    "usym_analytic_disp_err": 8.881784197001252e-16,
+    "usym_full_bz_zeros": 32
+  },
+  "section_C_M2_causal_sets": {
+    "BD_2D": {
+      "quad_vs_closed_max_diff": 2.844793502339404e-14,
+      "ir_ratio_z_minus_1e_neg5": 0.9999418553993746,
+      "uv_val_z_minus_1e4": -1.9992004796163836,
+      "keyhole_R60": {
+        "R": 60.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 1.4135798584282297e-16,
+        "converged_heuristic": true,
+        "segments": 192,
+        "max_darg": 0.1965423421761031,
+        "piece_windings": {
+          "outer_ccw": 4.1293364047837894e-08,
+          "bot_ray": 0.4903908860355143,
+          "inner_cw": -0.9807818133643925,
+          "top_ray": 0.4903908860355143
+        }
+      },
+      "keyhole_R200": {
+        "R": 200.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 1.4135798584282297e-16,
+        "converged_heuristic": true,
+        "segments": 192,
+        "max_darg": 0.1965423421761031,
+        "piece_windings": {
+          "outer_ccw": 3.317937132153975e-09,
+          "bot_ray": 0.49039090502322774,
+          "inner_cw": -0.9807818133643925,
+          "top_ray": 0.49039090502322774
+        }
+      },
+      "cut_im_formula_err": 1.1847120506836006e-12,
+      "min_sampled_grid_spectral_weight_Im_neg_inv_g": 1.1460153690596572e-10,
+      "global_spectral_weight_infimum": 0.0,
+      "classical_stability": "pass",
+      "quantum_spectral_positivity": "pass"
+    },
+    "BD_4D_minimal_L3": {
+      "a": -1.6329931618554523,
+      "b": [
+        1.6329931618554523,
+        -14.69693845669907,
+        26.127890589687237,
+        -13.063945294843618
+      ],
+      "moments": {
+        "M1": 6.137208953861792e-16,
+        "M3": 0.0,
+        "M5": 3.750785824492586e-14,
+        "const_err": 1.4654943925052066e-14,
+        "q2_coeff": -1.0000000000000009
+      },
+      "quad_convergence_max_diff": 1.6404867846159982e-12,
+      "ir_ratio_z_minus_1e_neg4": 0.9996210400187167,
+      "keyhole_R80": {
+        "R": 80.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 1.9999999999999334,
+        "converged_heuristic": true,
+        "segments": 292,
+        "max_darg": 0.19703252806087895,
+        "piece_windings": {
+          "outer_ccw": 0.025421524320070325,
+          "bot_ray": 1.4795944926939173,
+          "inner_cw": -0.9846105097079713,
+          "top_ray": 1.479594492693917
+        }
+      },
+      "keyhole_R200": {
+        "R": 200.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 1.9999999999999334,
+        "converged_heuristic": true,
+        "segments": 304,
+        "max_darg": 0.19703252806087895,
+        "piece_windings": {
+          "outer_ccw": 6.0574890175852084e-05,
+          "bot_ray": 1.4922749674088642,
+          "inner_cw": -0.9846105097079713,
+          "top_ray": 1.4922749674088647
+        }
+      },
+      "runaway_z_star": {
+        "real": 25.38404131011262,
+        "imag": 3.7952248169433522,
+        "quad_evaluator_residual": 7.724983288321294e-16,
+        "coarse_vs_fine_quad_diff": 4.395417682874785e-12
+      },
+      "runaway_omega_k0": {
+        "real": 5.052238653972472,
+        "imag": 0.37559833144058274
+      },
+      "cut_analysis": {
+        "label": "4D_L3_minimal",
+        "hankel_vs_K1_diff": 6.298714883001821e-10,
+        "sum_rule_k3": -1.632993161855563,
+        "expected_minus_b0": -1.6329931618554523,
+        "sum_rule_k3_err": 1.1080025785759062e-13,
+        "sum_rule_k5_laplacian_at_0": -1.0939485048894334e-10,
+        "im_g4_min": -5.0043739383276105,
+        "im_g4_max": 5.106454213453265,
+        "min_spectral_weight": -0.2882392657829298,
+        "sign_changes_0p01_to_200": 8,
+        "first_sign_flip_x_bisected": 9.396337974553614
+      },
+      "classical_stability": "fail",
+      "quantum_spectral_positivity": "fail"
+    },
+    "ASS_4D_L4_sweep": {
+      "n_scanned": 201,
+      "lam_range": [
+        -10000.0,
+        10000.0
+      ],
+      "keyhole_R_fixed_grid": 160.0,
+      "stable_count": 0,
+      "min_winding": 1.9999999999999993,
+      "max_winding": 6.000000000000001
+    },
+    "ASS_4D_stable_L5": {
+      "a": -1.500180661854927,
+      "b": [
+        1.5626806618546634,
+        -19.06412595669314,
+        65.31539058967756,
+        -112.81394529483906,
+        100.0,
+        -35.0
+      ],
+      "moments": {
+        "M1": -3.6823253723170756e-14,
+        "M3": 5.4281466563644024e-14,
+        "M5": -2.2504714946955514e-13,
+        "const_err": 0.0,
+        "q2_coeff": -1.0000000000001483
+      },
+      "quad_convergence_max_diff": 1.5026138289549631e-12,
+      "ir_ratio_z_minus_1e_neg4": 0.9996115518640103,
+      "keyhole_R120": {
+        "R": 120.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 2.2546598741930263e-14,
+        "converged_heuristic": true,
+        "segments": 308,
+        "max_darg": 0.19690810107168566,
+        "piece_windings": {
+          "outer_ccw": -0.01825581243630044,
+          "bot_ray": 0.5004160886933279,
+          "inner_cw": -0.9825763649503331,
+          "top_ray": 0.5004160886933281
+        }
+      },
+      "keyhole_R1500": {
+        "R": 1500.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 2.2263882770244617e-14,
+        "converged_heuristic": true,
+        "segments": 356,
+        "max_darg": 0.19690810107168566,
+        "piece_windings": {
+          "outer_ccw": -4.93680730170067e-13,
+          "bot_ray": 0.49128818247542444,
+          "inner_cw": -0.9825763649503331,
+          "top_ray": 0.49128818247542455
+        }
+      },
+      "outer_R1500_max_diff_from_a": 1.745788527005478e-05,
+      "min_abs_g_on_cut_0p05_to_500": 0.05375934938587933,
+      "cut_analysis": {
+        "label": "4D_L5_stable",
+        "hankel_vs_K1_diff": 4.5247905422485246e-10,
+        "sum_rule_k3": -1.5626806617998912,
+        "expected_minus_b0": -1.5626806618546634,
+        "sum_rule_k3_err": 5.477218678606732e-11,
+        "sum_rule_k5_laplacian_at_0": 4.991856573198352e-08,
+        "im_g4_min": -2.903477642706186,
+        "im_g4_max": 4.297011568362946,
+        "min_spectral_weight": -0.9855809177500707,
+        "sign_changes_0p01_to_200": 7,
+        "first_sign_flip_x_bisected": 8.565927696667885
+      },
+      "classical_stability_scanned_keyhole": "pass",
+      "global_classical_stability_unbounded_plane": "undetermined",
+      "quantum_spectral_positivity": "fail"
+    },
+    "interacting_loops_scope": "undetermined (free continuum-averaged retarded symbols only)"
+  },
+  "section_D_1p1D_sprinkling": {
+    "chunked_vs_bruteforce_diff": 0,
+    "plane_wave_unboosted": {
+      "omega": 0.8,
+      "k": 0.3,
+      "exact_Box": 0.5500000000000002
+    },
+    "plane_wave_common_boost_beta_0p6": {
+      "omega": 1.225,
+      "k": 0.9749999999999999,
+      "exact_Box": 0.5500000000000006
+    },
+    "bare_scaling": {
+      "L": 3.5,
+      "rows": [
+        {
+          "rho": 30.0,
+          "eps": 1.0,
+          "Lu": 3.5,
+          "Lv": 3.5,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 160,
+          "mean_real": 31.547458485878213,
+          "mean_imag": -6.113812319725786,
+          "std_real": 531.1983755927205,
+          "std_imag": 448.40553738493327,
+          "se_real": 41.9949189063648,
+          "se_imag": 35.449570339204286
+        },
+        {
+          "rho": 60.0,
+          "eps": 1.0,
+          "Lu": 3.5,
+          "Lv": 3.5,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 160,
+          "mean_real": 172.41755973746143,
+          "mean_imag": 71.8943559660264,
+          "std_real": 1134.5630103996152,
+          "std_imag": 844.8702701367695,
+          "se_real": 89.69508154600219,
+          "se_imag": 66.79285952484824
+        },
+        {
+          "rho": 120.0,
+          "eps": 1.0,
+          "Lu": 3.5,
+          "Lv": 3.5,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 160,
+          "mean_real": -6.396981427463004,
+          "mean_imag": -130.57822211221344,
+          "std_real": 2584.0581037725933,
+          "std_imag": 1708.894422912733,
+          "se_real": 204.28773035342837,
+          "se_imag": 135.09996642908175
+        },
+        {
+          "rho": 240.0,
+          "eps": 1.0,
+          "Lu": 3.5,
+          "Lv": 3.5,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 160,
+          "mean_real": -445.34981477020483,
+          "mean_imag": -232.16144489722245,
+          "std_real": 5634.700037034908,
+          "std_imag": 3470.958596225079,
+          "se_real": 445.4621512216357,
+          "se_imag": 274.4033707052991
+        }
+      ],
+      "std_loglog_slope_4pt": 1.1408550287499084
+    },
+    "smeared_boost_test": {
+      "rho_eff": 4.0,
+      "ell_k": 0.5,
+      "L_unboosted": 4.0,
+      "boost_beta": 0.6,
+      "boost_exp_eta": 2.0,
+      "exact_inf_past_mean": {
+        "real": 0.6216634723843223,
+        "imag": 0.11089897166057831
+      },
+      "exact_finite_diamond_b0": {
+        "real": 0.6133149596761758,
+        "imag": 0.12014212018825376
+      },
+      "exact_finite_diamond_common_boost_b6": {
+        "real": 0.6133149596761776,
+        "imag": 0.12014212018825406
+      },
+      "common_boost_exact_continuum_diff": 1.8001047556827143e-15,
+      "exact_finite_diamond_tilted_fixed_wave_b6": {
+        "real": 0.612666037630115,
+        "imag": 0.1169665280878031
+      },
+      "rows_beta_0": [
+        {
+          "rho": 40.0,
+          "eps": 0.1,
+          "Lu": 4.0,
+          "Lv": 4.0,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 240,
+          "mean_real": 0.7745062719140485,
+          "mean_imag": -0.17630196506656373,
+          "std_real": 3.6542260972509872,
+          "std_imag": 3.2111647293848713,
+          "se_real": 0.23587928029882663,
+          "se_imag": 0.2072797919806042
+        },
+        {
+          "rho": 80.0,
+          "eps": 0.05,
+          "Lu": 4.0,
+          "Lv": 4.0,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 240,
+          "mean_real": 0.45381318433015544,
+          "mean_imag": 0.03091689031469332,
+          "std_real": 2.568827015236199,
+          "std_imag": 2.5109223934915623,
+          "se_real": 0.16581707082162508,
+          "se_imag": 0.16207934356020146
+        },
+        {
+          "rho": 160.0,
+          "eps": 0.025,
+          "Lu": 4.0,
+          "Lv": 4.0,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 240,
+          "mean_real": 0.8558672032313379,
+          "mean_imag": 0.1206607533374613,
+          "std_real": 1.7656449344046228,
+          "std_imag": 1.7935939155699872,
+          "se_real": 0.11397189043774318,
+          "se_imag": 0.11577598941435853
+        },
+        {
+          "rho": 320.0,
+          "eps": 0.0125,
+          "Lu": 4.0,
+          "Lv": 4.0,
+          "w_eval": 0.8,
+          "k_eval": 0.3,
+          "n_trials": 360,
+          "mean_real": 0.6800756770264681,
+          "mean_imag": 0.10090597757789566,
+          "std_real": 1.149590400457084,
+          "std_imag": 1.1363965924830992,
+          "se_real": 0.060588734028490965,
+          "se_imag": 0.05989335929167957
+        }
+      ],
+      "rows_common_boost_beta_0p6": [
+        {
+          "rho": 40.0,
+          "eps": 0.1,
+          "Lu": 8.0,
+          "Lv": 2.0,
+          "w_eval": 1.225,
+          "k_eval": 0.9749999999999999,
+          "n_trials": 240,
+          "mean_real": 0.45948770501045194,
+          "mean_imag": 0.09532315944782636,
+          "std_real": 3.9064335106204977,
+          "std_imag": 3.6539261898998325,
+          "se_real": 0.2521591988283294,
+          "se_imag": 0.23585992136255285
+        },
+        {
+          "rho": 80.0,
+          "eps": 0.05,
+          "Lu": 8.0,
+          "Lv": 2.0,
+          "w_eval": 1.225,
+          "k_eval": 0.9749999999999999,
+          "n_trials": 240,
+          "mean_real": 0.6470028612195831,
+          "mean_imag": -0.11300851151678416,
+          "std_real": 2.41665108635223,
+          "std_imag": 2.5209424736016857,
+          "se_real": 0.15599415685060417,
+          "se_imag": 0.16272613695010432
+        },
+        {
+          "rho": 160.0,
+          "eps": 0.025,
+          "Lu": 8.0,
+          "Lv": 2.0,
+          "w_eval": 1.225,
+          "k_eval": 0.9749999999999999,
+          "n_trials": 240,
+          "mean_real": 0.38505532850974983,
+          "mean_imag": -0.0007219182262666453,
+          "std_real": 1.7625315767424787,
+          "std_imag": 1.7060875854311222,
+          "se_real": 0.11377092406480532,
+          "se_imag": 0.11012748009243266
+        },
+        {
+          "rho": 320.0,
+          "eps": 0.0125,
+          "Lu": 8.0,
+          "Lv": 2.0,
+          "w_eval": 1.225,
+          "k_eval": 0.9749999999999999,
+          "n_trials": 360,
+          "mean_real": 0.5821707225286731,
+          "mean_imag": 0.07799363484619194,
+          "std_real": 1.2245797631856261,
+          "std_imag": 1.13877067470838,
+          "se_real": 0.06454102047026983,
+          "se_imag": 0.0600184844114197
+        }
+      ],
+      "std_slope_4pt_beta_0": -0.5546252433060432,
+      "std_slope_4pt_common_boost_beta_0p6": -0.5476056024595567,
+      "rho320_z_b0_vs_exact": 1.1018668473729634,
+      "rho320_z_b6_vs_exact": 0.4825494998463923,
+      "rho320_z_boost_diff": 1.1059679650378769,
+      "rho320_std_boost_ratio": 1.065231375191308
+    }
+  }
+}

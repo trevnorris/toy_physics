@@ -1,0 +1,26 @@
+Probe Step 2 (Track 1 / Probe 1): Fixed-Grid Unitary QCA vs. Frame-Free Causal Sets
+
+=== Section A: Locked Analytic Pole & Winding Controls (C2 Ghost & C3 Tachyon) ===
+  [PASS] C2_ghost_residues_s_and_omega: s-residues=[+1.000000, -1.000000] (err=2.22e-16); w-residues=[+0.500000, -0.223607] (Cauchy err=2.78e-17, ghost sign<0 detected)
+  [PASS] C3_tachyon_certified_winding_and_fail_closed: UHP rect winding=+1.000000 (cert=True, segs=70); iso circle |w-i|=0.1 winding=+1.000000 (cert=True, segs=32, M'=2.2); root=+0.00e+00+1.000000000000i (|K|=0.00e+00); root-crossing fail-closed=True
+
+=== Section B: Model M1 — Fixed-Grid 3+1D Discrete Unitary Split-Step QCA ===
+  [PASS] M1_exact_unitarity_zero_runaway: Clifford err=0.00e+00; ||U1^dag U1 - I||=1.23e-15; ||Usym^dag Usym - I||=1.92e-15; max||eig|-1|=1.33e-15
+  [PASS] M1_real_space_cubic_causal_support: 1-step causal support = 8 cube corners (+-1,+-1,+-1): L_inf radius=1, Euclidean diagonal reach=1.732051=sqrt(3), max leakage outside L_inf=1: 8.69e-17
+  [PASS] M1_chiral_birefringence_and_cubic_anisotropy: 1-substep O(k) [111] chiral split=7.7207e-02 (leading 2k/3sqrt3=7.6980e-02, k-ratio=2.004); 2-substep sym kills O(k) split (5.6e-16) but keeps O(k^2) cubic aniso: [100]=1.000000, [111]=0.991041 (k^2 ratio=4.024); IR massive cone err=6.97e-05
+  [PASS] M1_bz_doublers_and_usym_zero_modes: U1 at {0,pi}^3: 4 w=0 + 4 w=pi cones (+ zero & pi Weyl modes at (+-pi/2)^3); Usym exact cos(arg lambda)=cos(2kx)cos(2ky)cos(2kz) (err=8.88e-16) gives 32 zero-quasienergy momenta on full periodic BZ {0,pi/2,pi,3pi/2}^3
+
+=== Section C: Model M2 — Frame-Free Local-Proper-Time Causal-Set Operators (2D & 4D) ===
+  [PASS] M2_2D_BD_stable_and_spectrally_positive: quad-vs-closed diff=2.84e-14; IR g2(-1e-5)/(-1e-5)=0.999942; UV g2(-1e4)=-1.999200; keyhole winding(R=60,200)=(+1.414e-16, +1.414e-16) [inner_cw=-0.9808]; Im[-1/g2(x+i0^+)] > 0 on (0,inf) (sampled grid min=1.15e-10; global inf=0)
+  [PASS] M2_4D_minimal_BD_runaway_detected: moments err=3.75e-14; quad conv=1.64e-12; keyhole winding(R=80,200)=(+2.000000, +2.000000); runaway pair z*=+25.3840413101+-3.7952248169i (quad residual=7.72e-16, coarse-vs-fine |dz*|=4.40e-12) -> w_(k=0)=+-5.05223865+0.37559833i (Im w > 0 runaway!)
+  [PASS] M2_4D_L4_generalized_sweep_all_unstable: Scanned 201 L=4 1-param members over lam in [-1e4, 1e4]: 0 stable members found (winding range [+2.00, +6.00])
+  [PASS] M2_4D_L5_clears_scanned_keyhole: L=5 (b4=100, b5=-35, a=-1.500181): moments err=2.25e-13; scanned keyhole winding(R=120,1500)=(+0.000000, +0.000000) [inner_cw=-0.9826]; max|g-a|_(R=1500)=1.75e-05; sampled cut min|g|=0.0538 (finite-domain numerical evidence; global analytic stability remains undetermined)
+  [PASS] M2_4D_alexandrov_volume_spectral_obstruction: Exact 4D sum rules (V4-regular rapidly decaying kernels): L3 I3=-1.632993 (-b0=-1.632993), I5=-1.09e-10; L5 I3=-1.562681 (-b0=-1.562681), I5=+4.99e-08 -> forces both signs (7 crossings on [0.01,200], bisected first at x=8.565928, min sampled Im[-1/g4]=-0.986 < 0)
+
+=== Section D: Real 1+1D Finite-Volume Poisson Sprinkling Test (Zero Grid!) ===
+  [PASS] D0_causal_layer_counter_exact: Chunked vectorized vs. O(N^2) brute force on N=250 sprinkled events: max_diff=0
+  [PASS] D1_bare_sprinkling_fluctuation_growth: Bare (eps=1) real-part std over finite range rho=[30.0, 60.0, 120.0, 240.0]: [531.2, 1134.6, 2584.1, 5634.7] (4-point empirical log-log slope=+1.141; rapid growth with density)
+  [PASS] D2_smeared_damping_and_common_boost_covariance: Common active boost (diamond+wave) exact continuum diff=1.80e-15 (tilted-diamond fixed-wave boundary shift=3.24e-03); 4-pt smeared std slopes: beta=0: -0.555, beta=0.6: -0.548; rho=320: beta=0 mean=+0.680+-0.061 (z=1.10), beta=0.6 mean=+0.582+-0.065 (z=0.48); MC boost diff z=1.11, std_b6/std_b0=1.065
+
+=== SUMMARY: 14/14 checks PASS | run_valid=True | 32.51s ===
+Results written to: /var/projects/toy_physics/research/substructure_gates/results/probe2_frame_free_causal_results.json

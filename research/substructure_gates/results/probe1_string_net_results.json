@@ -1,0 +1,405 @@
+{
+  "probe": "probe_string_net_fermion",
+  "run_valid": true,
+  "checks_passed": 15,
+  "checks_total": 15,
+  "elapsed_sec": 0.6107344659976661,
+  "section_A_constant_ray_control": {
+    "berry_constant_ray_64": 7.632783294297942e-16,
+    "berry_constant_ray_128": 6.938893903907233e-16,
+    "physical_u_2pi_spinor": -1.0,
+    "physical_u_4pi_spinor": 1.0,
+    "physical_u_2pi_vector": 1.0,
+    "berry_equator_abs": 3.141592653589793,
+    "checks": [
+      {
+        "name": "C1_constant_ray_berry_zero",
+        "status": "pass",
+        "passed": true,
+        "detail": "gamma_Berry(64)=7.633e-16, gamma_Berry(128)=6.939e-16 (constant ray -> 0)"
+      },
+      {
+        "name": "C1_physical_rotation_spinor_sign",
+        "status": "pass",
+        "passed": true,
+        "detail": "<up|U(2pi)|up>=-1.000000000000000, <up|U(4pi)|up>=+1.000000000000000, spin1=+1.000000000000000"
+      },
+      {
+        "name": "C1_equator_nontrivial_berry_pi",
+        "status": "pass",
+        "passed": true,
+        "detail": "|gamma_Berry(equator, N=256)|=3.141593 vs pi=3.141593"
+      }
+    ]
+  },
+  "section_B_ssh_fractional_control": {
+    "L": 400,
+    "delta": 0.35,
+    "bulk_gap": 1.4000000000000008,
+    "kink_mode_weight": 0.9999999909311873,
+    "sharp_strong_dimer_limit": {
+      "Q": 0.4999999999999927,
+      "Var": 0.5000000000000071
+    },
+    "sharp_delta035": {
+      "Q": 0.4999999999999697,
+      "Var": 0.50108574968894
+    },
+    "smooth_sweep": [
+      {
+        "ell_edge": 1.0,
+        "Q": 0.500000000000015,
+        "Var": 0.10598679565104874
+      },
+      {
+        "ell_edge": 2.0,
+        "Q": 0.5000000000000149,
+        "Var": 0.06104861569099285
+      },
+      {
+        "ell_edge": 4.0,
+        "Q": 0.49999999999985184,
+        "Var": 0.03245076855149165
+      },
+      {
+        "ell_edge": 8.0,
+        "Q": 0.499999660003554,
+        "Var": 0.016569955205497422
+      },
+      {
+        "ell_edge": 10.0,
+        "Q": 0.4999934378230676,
+        "Var": 0.013293404233479578
+      }
+    ],
+    "coherent_50_50_ell10": {
+      "Q": 6.0133024496694175e-09,
+      "Var": 0.2632868420995962
+    },
+    "full_box": {
+      "Q": 2.919886554764162e-14,
+      "Var": -1.1368683772161603e-13
+    },
+    "checks": [
+      {
+        "name": "C2_ssh_midgap_zero_modes",
+        "status": "pass",
+        "passed": true,
+        "detail": "bulk_gap=1.4000, unpinned_split=1.261e-15, kink_weight(+-25)=0.9999999909"
+      },
+      {
+        "name": "C2_ssh_sharp_strong_dimer_variance",
+        "status": "pass",
+        "passed": true,
+        "detail": "exact dimer limit (2 strong cuts): Q=0.500000, Var=0.500000 (0.25/cut); delta=0.35 sharp: Q=0.500000, Var=0.501086"
+      },
+      {
+        "name": "C2_ssh_smooth_window_vanishing_variance",
+        "status": "pass",
+        "passed": true,
+        "detail": "ell=1: Q=0.500000, Var=0.10599 -> ell=10: Q=0.499993, Var=0.01329"
+      },
+      {
+        "name": "C2_ssh_coherent_superposition_var_quarter",
+        "status": "pass",
+        "passed": true,
+        "detail": "coherent 50/50 kink+antikink on smooth window (ell=10): Q=6.013e-09, Var=0.263287 (>= 1/4)"
+      },
+      {
+        "name": "C2_ssh_finite_box_integer_counterexample",
+        "status": "pass",
+        "passed": true,
+        "detail": "full-box limit f=1: Q_tot=2.920e-14, Var_tot=-1.137e-13 (integer excess recovered)"
+      }
+    ]
+  },
+  "section_C_3d_bosonic_string_net": {
+    "torus_L3_fermionic": {
+      "L": 3,
+      "fermionic": true,
+      "n_qubits": 81,
+      "stencil_z_weights_xyz": [
+        7,
+        5,
+        3
+      ],
+      "stabilizer_rank": 78,
+      "minus_I_contradictions": 0,
+      "gsd": 8,
+      "comm_mismatches": 0,
+      "bu_mismatches": 0,
+      "cube_is_identity": true,
+      "exchange_signs_all_6_perms": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "double_exchange_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "open_3step_flipped_vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "open_3step_flipped_plaquettes": 0,
+      "disjoint_strings_commute": true,
+      "bare_JB0_polarized_string_z_flips": [
+        1
+      ]
+    },
+    "torus_L4_fermionic": {
+      "L": 4,
+      "fermionic": true,
+      "n_qubits": 192,
+      "stencil_z_weights_xyz": [
+        7,
+        5,
+        3
+      ],
+      "stabilizer_rank": 189,
+      "minus_I_contradictions": 0,
+      "gsd": 8,
+      "comm_mismatches": 0,
+      "bu_mismatches": 0,
+      "cube_is_identity": true,
+      "exchange_signs_all_6_perms": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "double_exchange_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "open_3step_flipped_vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "open_3step_flipped_plaquettes": 0,
+      "disjoint_strings_commute": true,
+      "bare_JB0_polarized_string_z_flips": [
+        1,
+        2
+      ]
+    },
+    "torus_L3_bosonic_control": {
+      "L": 3,
+      "fermionic": false,
+      "n_qubits": 81,
+      "stencil_z_weights_xyz": [
+        0,
+        0,
+        0
+      ],
+      "stabilizer_rank": 78,
+      "minus_I_contradictions": 0,
+      "gsd": 8,
+      "comm_mismatches": 0,
+      "bu_mismatches": 0,
+      "cube_is_identity": true,
+      "exchange_signs_all_6_perms": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "double_exchange_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "open_3step_flipped_vertices": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ],
+      "open_3step_flipped_plaquettes": 0,
+      "disjoint_strings_commute": true,
+      "bare_JB0_polarized_string_z_flips": [
+        1
+      ]
+    },
+    "dense_Q3_fermionic_S2_boundary": {
+      "fermionic": true,
+      "hilbert_dim": 4096,
+      "nonzero_loop_configs": 32,
+      "bipartite_entanglement_bits": 3.999999999999999,
+      "E0": -13.999999999999998,
+      "E_pair": -9.999999999999998,
+      "delta_E_pair": 4.0,
+      "pair_excited_vertices": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "pair_min_Bp": 0.9999999999999999,
+      "annihilation_vacuum_overlap": 0.9999999999999999,
+      "exchange_overlap_real": -0.9999999999999999,
+      "exchange_overlap_imag": 0.0,
+      "double_exchange_overlap_real": 0.9999999999999999
+    },
+    "dense_Q3_bosonic_control_S2_boundary": {
+      "fermionic": false,
+      "hilbert_dim": 4096,
+      "nonzero_loop_configs": 32,
+      "bipartite_entanglement_bits": 3.999999999999999,
+      "E0": -13.999999999999998,
+      "E_pair": -9.999999999999998,
+      "delta_E_pair": 4.0,
+      "pair_excited_vertices": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "pair_min_Bp": 0.9999999999999999,
+      "annihilation_vacuum_overlap": 0.9999999999999999,
+      "exchange_overlap_real": 0.9999999999999999,
+      "exchange_overlap_imag": 0.0,
+      "double_exchange_overlap_real": 0.9999999999999999
+    },
+    "honest_scope_note": "Purely commuting bosonic qubits on T^3 (L=3: 81q, L=4: 192q; local Z-stencil weights 7,5,3 for x,y,z) yield exact 3D pointlike Fermi exchange (-1) vs. +1 in the bosonic toric-code control, plus zero-flux pair creation/annihilation (verified also on the 4,096-dim Q3 S^2 cube boundary). Binary G_v occupancy is shared with the bosonic Z2 control (not a separate Pauli-exclusion test), the J_B=0 flip count does not prove a finite-J_B confining potential, and this minimal Z2 model does NOT yet supply internal SU(2) spin-1/2 (g=2), chiral light mass, or Lorentz invariance.",
+    "checks": [
+      {
+        "name": "T1A_3d_torus_exact_bosonic_commutation_and_gsd",
+        "status": "pass",
+        "passed": true,
+        "detail": "L=3 (81q): GSD=8, rank=78; L=4 (192q): GSD=8, rank=189; 0 anomalies"
+      },
+      {
+        "name": "T1A_3d_torus_matched_exchange_fermion_vs_boson",
+        "status": "pass",
+        "passed": true,
+        "detail": "Levin-Wen 3D all 6 perms: [-1, -1, -1, -1, -1, -1] (double=+1); Bosonic Toric Control: [1, 1, 1, 1, 1, 1]"
+      },
+      {
+        "name": "T1A_3d_torus_locality_and_zero_flux_string",
+        "status": "pass",
+        "passed": true,
+        "detail": "stencil Z-weights (x,y,z)=[7, 5, 3]; 3-step string flips ONLY [(0, 0, 0), (2, 1, 0)] (0 plaquettes); disjoint commute=True; bare J_B=0 Z-flips(L=1,2)=[1, 2]"
+      },
+      {
+        "name": "T1A_dense_4096_many_body_exchange_and_pair_creation",
+        "status": "pass",
+        "passed": true,
+        "detail": "4096-dim Q3 (S^2 cube boundary; 3D bulk evidence is T^3 above): S_ent=4.00 bits, dE_pair=4.0, fermion_exch=-1.000000000000, boson_exch=+1.000000000000"
+      }
+    ]
+  },
+  "section_D_emergent_light_and_rigid_grid_wall": {
+    "scope_note": "Separate linearized 3D lattice U(1) Maxwell/spin-ice collective-mode benchmark (NOT dynamically coupled to Section C's Z2 string-net).",
+    "max_longitudinal_eval": 1.1102230246251565e-15,
+    "max_transverse_deg_err": 1.3322676295501878e-15,
+    "max_transverse_ortho_err": 4.718447854656915e-16,
+    "lattice_coulomb": {
+      "64": {
+        "max_rel_err_R6_14": 0.05256167778004112,
+        "rel_err_R10": 0.012771426904160976,
+        "rel_err_R14": 0.05256167778004112,
+        "force_power_slope_lat": -2.083049144660717
+      },
+      "128": {
+        "max_rel_err_R6_14": 0.02037723610377154,
+        "rel_err_R10": 0.004819124454663132,
+        "rel_err_R14": 0.002651194704155046,
+        "force_power_slope_lat": -2.0269239354854314
+      },
+      "extrapolated_infinite_volume": {
+        "rel_err_R6": 0.020940996267092265,
+        "rel_err_R10": 0.007332060363066512,
+        "rel_err_R14": 0.004478874306685782,
+        "rel_err_vs_cubic_asymp_R14": 0.0008985625551424122,
+        "force_power_slope": -2.0191249979326122
+      }
+    },
+    "rigid_grid_cubic_anisotropy": {
+      "ka": 0.2,
+      "c_100": 0.9983341664682815,
+      "c_110": 0.9991668749752001,
+      "c_111": 0.9994445370296887,
+      "anisotropy_numeric": 0.0011122233403422722,
+      "anisotropy_analytic_ka2_over_36": 0.0011111111111111113
+    },
+    "checks": [
+      {
+        "name": "T1B_emergent_2_transverse_photons_0_longitudinal",
+        "status": "pass",
+        "passed": true,
+        "detail": "max |omega_L^2|=1.11e-15, max trans deg err=1.33e-15, max k.e_T=4.72e-16"
+      },
+      {
+        "name": "T1B_emergent_1_over_R_coulomb_force",
+        "status": "pass",
+        "passed": true,
+        "detail": "V->oo force rel_err vs 1/R^2: R=6 (2.0941e-02) -> R=14 (4.4789e-03); vs 1+1/(4R^2) asymp: 8.986e-04; force slope=-2.0191"
+      },
+      {
+        "name": "T1B_rigid_grid_cubic_photon_anisotropy",
+        "status": "pass",
+        "passed": true,
+        "detail": "separate lattice U(1) sector at ka=0.2: phase-speed (c_111-c_100)/c_100=1.112223e-03 vs exact (ka)^2/36=1.111111e-03"
+      }
+    ]
+  },
+  "verdict": {
+    "positive_emergent_structure": "PASS: Purely commuting bosonic qubits on T^3 (L=3,4) generate exact 3D pointlike Fermi exchange (-1) vs. +1 in the bosonic toric-code control, GSD=8, and zero-flux pair creation/annihilation (verified also on the 4,096-dim Q3 S^2 boundary). Separately, linearized 3D lattice U(1) gauge dynamics yields exact 2 massless transverse modes (0 longitudinal) and 1/R Coulomb force (matching 1+1/(4R^2)).",
+    "exposed_bottleneck_triggering_probe2": "RIGID_GRID_ANISOTROPY: The fixed cubic lattice imposes O(k^2 a^2)/36 photon phase-speed anisotropy (and lacks a dynamical relativistic coupling between sectors) \u2014 directly motivating Probe Step 2 (fixed-grid unitary QCA vs. frame-free local-proper-time causal networks).",
+    "experimental_direct_verdicts": "undetermined (toy lattice models lack physical scale calibration and detector response maps)"
+  }
+}

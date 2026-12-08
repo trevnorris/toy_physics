@@ -1,0 +1,34 @@
+**REVISE** — The scientific payloads and integrity checks pass. One Round 1 wording issue remains in the methods data index. Round 2 also introduced two minor labeling discrepancies. All three can be corrected without replaying any science.
+
+### Round 1 closure matrix
+
+| Item | Status | Verified result |
+|---|---|---|
+| B1 | Closed | The findings, methods, and figure identify `0.001209722` as the four-sector PV3 **matched-family slope**. The signed endpoint energies reproduce `0.0012097220440991786` as \(H/a\) goes from 5.5 to 6.5 and ε from `1.013942` to `0.600103`. The methods explicitly distinguish a fixed-ε opening force. [Findings L10](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e.md:10) · [Methods L174](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:174) · [Figure source L61](/var/projects/toy_physics/software/stage1_solver/scripts/m1e_figure.py:61) |
+| B2 | **Partially closed** | The derivation, column heading, and all four values are correct. The full shifted-excess loss includes the additional factor \(\operatorname{erf}(M\sqrt{x})\), so the isolated bound-state loss is an upper bound. The data-index description still suggests the CSV reports the common-shift calculation. [Methods L37](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:37) · [Table L39](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:39) · [Data index L258](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:258) |
+| B3 | Closed | The source evaluates \(\sqrt{2\pi/(S_0+N_zS_z)}\) at 256 counts. Independent sector sums give continuous unity crossings at approximately `16.04493`, `29.79487`, and `22.22845`. The first strictly sub-Planckian integers are **17 PV2, 30 PV3, and 23 G**. The staged PNG traces agree with the analytic curves to within two raster pixels. Visual inspection found zero clipped or overlapping labels. [Figure source L32](/var/projects/toy_physics/software/stage1_solver/scripts/m1e_figure.py:32) · [Staged figure](/var/projects/toy_physics/software/stage1_solver/reports/figures/model_m_stage1e.png) |
+| B4 | Closed | Direct counts give **220,320 per primary box**, **440,640 combined**, **230,202** with \(S>0\), and **68,800** with \(S>2\pi\). [Methods L99](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:99) |
+| B5 | Closed | Both local columns use the midplane delta profile in **55,080** G3 rows, **27,540 per variant**. Reconstructing all five observable columns matched every G3 row. The integrated coefficients and Planck ratios are independent of that profile. [Methods L92](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:92) · [Census implementation L40](/var/projects/toy_physics/software/stage1_solver/scripts/m1e_census_totals.py:40) |
+| N2 | Closed | The methods explicitly name the positive-mode Proca **site eigenvector density** convention for G1. It matches the implementation. [Methods L92](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:92) · [Site weighting L79](/var/projects/toy_physics/software/stage1_solver/scripts/m1e_census.py:79) |
+
+### Round 2 verification
+
+| Check | Independently verified result |
+|---|---|
+| Round 2 manifest and detached SHA-256 | Both match `5dbd866044887c2c84c323789e57fd11a79a68007f758955841655126f85ea4a`. |
+| Round 1 provenance | Archived manifest and detached digest match `eae4dcae23ad3dcd706d4e6870fdc10f539c672cc085d2568beb7007e8724f14`. Round 2 records that digest and the literal verdict `REVISE`. [Manifest L18](/var/projects/toy_physics/research/pde_ledger_v3/_measurements/model_m_stage1e.json:18) · [Round 1 verdict](/var/projects/toy_physics/_scratch/m1e_audit/m1e_codex_review_r1.md:3) |
+| Scientific preservation and replay | **58/58** scientific payloads match the authenticated Round 1 SHA-256 values and their staged annex pointers. **0** Round 2 science invocations. The four Round 2 runs generated the reports and figure, resealed, and verified the index. |
+| Payloads, inputs, first stop | **91/91** payloads, **63/63** locked inputs, and **6/6** preserved M1e.1 payloads matched. The six also match the original `af463d08…` stop manifest. |
+| Links and Python | **81/81** local links resolve, comprising 5 findings links and 76 methods links. **0** AST asserts across **29** staged Python scripts. |
+| Wolfram | **0** suppressions in the staged Wolfram script. **0** `::` occurrences across **110** stdout/stderr logs. **5** Wolfram invocations, maximum concurrency **1**. |
+| Guard limits | **0** observed swap bytes across **747** samples from **55** invocations, including all four Round 2 runs. **0** configured wall-clock, CPU-time, or inactivity deadlines found. **55/55** duration receipts record infinite runtime. Inherited `RLIMIT_CPU` is unrecorded. |
+| Git index | **93** staged additions on `master` above `7f3dd824cf36cba3e8c1cf8c69885ecbfd633967`. **0** ignored files, **0** process receipts, and **0** staged changes to Papers 1–6B or Stages M1.1–M1d. |
+
+### Blocking findings — 1
+
+**B2, data-index wording.** The entry for `thin_shift.csv` says “Fixed exterior with common bound/reference mass shift.” The file contains only `reg`, `m_b_over_Lambda`, and `one_minus_F_over_F0`. The generator evaluates the isolated loss without an \(M\)-dependent erf factor. A precise replacement is **“Isolated bound-state loss and upper bound on the full common-shift excess loss.”** The report generator contains the same index wording. [Methods L258](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:258) · [CSV header](/var/projects/toy_physics/research/pde_ledger_v3/_measurements/model_m_stage1e_data/thin_shift.csv:1) · [Shift calculation L82](/var/projects/toy_physics/software/stage1_solver/scripts/m1e_thin.py:82) · [Report generator L278](/var/projects/toy_physics/software/stage1_solver/scripts/m1e_reports.py:278)
+
+### Non-blocking notes
+
+- The revised methods call `R_force` a stored column. Its actual header in `vacuum_force.csv` is `ratio`. The reported value is correct. [Methods L174](/var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:174) · [CSV header](/var/projects/toy_physics/research/pde_ledger_v3/_measurements/model_m_stage1e_data/vacuum_force.csv:1)
+- The width panel puts the fine interval \(5.5\to6.5\) in the shared x-axis label. It applies only at \(\Delta H/a=0.5\). The plotted points at \(\Delta H/a=2\) use \(4\to8\). Prefixing the interval with “At \(\Delta H/a=0.5\)” would remove the ambiguity. [Figure source L64](/var/projects/toy_physics/software/stage1_solver/scripts/m1e_figure.py:64) · [Coarse and fine data L370](/var/projects/toy_physics/research/pde_ledger_v3/_measurements/model_m_stage1e_data/vacuum_force.csv:370)

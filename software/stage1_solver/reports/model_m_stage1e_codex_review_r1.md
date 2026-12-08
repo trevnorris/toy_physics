@@ -1,0 +1,49 @@
+## Verdict
+
+**REVISE** before sealing. The staged package passes the integrity checks. The headline numerical values reproduce for their specified preparations, including the fermion sign reversal and both disputed lattice calculations. Five corrections are needed to the interpretation, figure, and data descriptions.
+
+This was a blind, read-only audit of `master` at `7f3dd824cf36cba3e8c1cf8c69885ecbfd633967`. No files or commits were created.
+
+## Verification summary
+
+| Check | Independently verified result |
+|---|---|
+| Manifest and detached SHA-256 | Both match `eae4dcae23ad3dcd706d4e6870fdc10f539c672cc085d2568beb7007e8724f14` |
+| Payloads, pinned inputs, preserved M1e.1 data | **91/91**, **63/63**, **6/6** matched. The six also match the original stop manifest. All 58 staged data pointers identify the checked content. |
+| Git hygiene | 93 staged additions, 0 ignored files, 0 process receipts, 0 staged changes to locked work. The 374 apparent unstaged M1–M1c differences resolve to empty files matching their indexed annex keys. |
+| Links and scripts | 5 findings links and 75 methods links, **0 broken**. 29 Python scripts, **0 AST asserts**. One Wolfram script, **0 suppressions**. |
+| Execution receipts | 51 invocations, 102 stdout/stderr logs, **0 `::` occurrences**. Five Wolfram invocations, maximum concurrency **1**. All 738 swap samples were **0 bytes**. |
+| Deadlines | 0 configured wall-clock, CPU-time, or inactivity deadlines found. All 51 duration receipts record infinite systemd runtime. The receipts do not record inherited `RLIMIT_CPU`. |
+| Report fidelity | All **70 numerical methods-table rows** matched their sources at displayed precision across **301 checked entries**. The five findings-table rows matched the archived measurements. |
+| Independent numerical coverage | 63 continuum cases, 24 exact thin-wall deficits, 32 final-mesh comparisons, 216 gauge fits, 440,640 census rows, 1,220 area rows, 488 force rows, 45 lattice refinements, and 48 quenched cells. |
+
+## Blocking findings
+
+**B1. The matched-wall “opening force” needs a physical qualification.** The fine difference uses \(\epsilon=1.013942052958411\) at \(H/a=5.5\) and \(0.600103364688852\) at \(6.5\). Both the θ Hessian and its homogeneous reference change. The reported `0.001209722` correctly measures the energy slope along that retuned family. A mechanical opening pressure at fixed material bias requires a fixed-\(\epsilon\) deformation. Label the existing result as a matched-family slope in the findings, methods, and figure wherever it is called a force. [Findings](</var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e.md:10>) · [Width calculation](</var/projects/toy_physics/software/stage1_solver/scripts/m1e_tuning.py:70>)
+
+**B2. The common-mass-shift column measures the isolated bound-state loss.** Its heading \(1-F(m_b^2)/F(0)\) and its four numbers are correct. Shifting both PT operators at fixed well scale also multiplies their excess heat trace by \(e^{-\delta x}\), so the loss of the full excess contains the additional factor \(\operatorname{erf}(M\sqrt{x})\) in the integrand. At PV3, \(M=1\), and \(\delta=10^{-8}\), I obtain `2.128622387218834e-7` for the full loss and `2.136600697540054e-7` for the archived column. Identify the column as a bound-state result and upper bound, or supply the full shifted-excess calculation. [Methods](</var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:37>) · [Shift implementation](</var/projects/toy_physics/software/stage1_solver/scripts/m1e_thin.py:79>)
+
+**B3. The Planck panel displays incorrect threshold crossings.** Straight log–log segments between \(N_z=1\) and 94 cross unity at approximately **9.37, 20.21, and 14.21** for PV2, PV3, and G. Using the same sector data and \(S=S_0+N_zS_z\), the first strictly sub-Planckian integer counts are **17, 30, and 23**. The plotted markers are accurate. Plot the known formula between them or use markers alone. [Summary figure](</var/projects/toy_physics/software/stage1_solver/reports/figures/model_m_stage1e.png>) · [Plotting code](</var/projects/toy_physics/software/stage1_solver/scripts/m1e_figure.py:31>)
+
+**B4. The methods double the census size in prose.** They say “at each primary box” there are 440,640 configurations. I counted **220,320 per primary box**, **440,640 combined**. The reported 230,202 positive and 68,800 sub-Planckian counts are also combined. [Methods](</var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:99>)
+
+**B5. The G3 midplane assumption extends into the census.** The methods assign the delta profile only to a separate illustration. The observables generator also uses its peak and unit-normalized weights in **55,080 G3 census rows**, 27,540 for each G3 variant. Disclose that dependence for both local columns. The integrated G3 coefficients and Planck ratios are independent of this profile choice. [Gauge description](</var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e_methods.md:92>) · [Census implementation](</var/projects/toy_physics/software/stage1_solver/scripts/m1e_census_totals.py:40>)
+
+## Non-blocking notes
+
+**N1.** The finite-spacing θ exterior choice matters for the headline match. Using the archived tail-matched reference raises the primary PV3 \(S\) from `0.7510491999205242` to `0.7687773335737362` and gives \(\Lambda/M_{\rm Pl}=2.8588386774059495\). The methods correctly identify the extensive reference shift. [Exterior sensitivity](</var/projects/toy_physics/research/pde_ledger_v3/_measurements/model_m_stage1e_data/theta_exterior_sensitivity.csv>)
+
+**N2.** The G1 local number uses positive-mode Proca site profiles. Weighting the site-vector and bond-scalar Hodge blocks separately gives `−0.05088653434` for the primary peak diagnostic, compared with the archived `−0.04343043875`. Naming the profile convention would make the local result easier to reuse. Both prescriptions give the same integrated trace. [G1 implementation](</var/projects/toy_physics/software/stage1_solver/scripts/m1e_census.py:89>)
+
+## Independent spot-check log
+
+| Stage | Result |
+|---|---|
+| **M1e.1** | The reciprocal transverse metric eigenvalues give \(\det g=1\). Principal curvatures \(\pm t'/2\) give \(R_4=-(t')^2/2\) and zero contracted spin connection. The seagull and bubble cancel at \(q=0\). I recovered \(1/6-\xi,\ 1/3,\ -2/3,\ -1/2\) for scalar, Dirac, Maxwell, and Proca. At the worst archived point, PV2 Dirac with \(m/\Lambda=2\), I reproduced the route difference **`1.0229478789571e-43`** in \(h\Lambda^2\). An additional gauge parameter gave a normalized-matrix residual of `8.88e-16`. The positive TT spectral moment and signed Adler–Zee trace moment give the stated contact distinction, including **\(3h/128\)** at \(\xi=3/16\). |
+| **M1e.2** | Independent closed forms reproduced all 24 deficits to maximum relative error `3.14e-48`. All 24 leading-tail entries matched. The largest unextrapolated final-mesh errors were `6.978528157675079e-6` for the factorized operator and `1.8197405787789833e-6` for projected raw. |
+| **M1e.3** | The 30 matched native and 60 matched Fourier checks gave maxima `4.582766038894292e-15` and `3.177207689410459e-13`. The separate wide-wall Fourier maximum was `9.150337442383319e-7`. At \(m_{\rm out}a=0.30\), independent PV3 spectra gave F1 `−0.0552459550477`, F2 `+0.2147127774374`, and F3 `−0.01156245696` at \(s=0.25\), `+0.04787336045` at \(s=0.5\). All five census observables and all applicable Planck ratios reconstructed from the sector rows. The 216 four-box G1 intercepts agreed within `2.09e-17`. |
+| **M1e.4** | An independent \(96\times96\) full-spin construction with the projector normal hop matched the pinned flat symbol to `1.78e-15` and reproduced the \(q=0,\pm0.31\) witnesses. All **45/45** Duffy refinements passed. The plain tensor rule missed the fine θ slope by `2.5617108e-7` against `1.4112734e-7`. My independently constructed Gram spectrum and Bessel integral gave **`0.00411273433895497`**, within `4.77e-11` of Duffy. At the failed real finite-difference Wilson witness, my two-chirality contour result agreed with the analytic coefficient to **`5.33e-12`**. The archived two-radius maximum is `2.6017217e-11`. All three native slopes approach the reported finite zero-IR values over the sampled masses. |
+| **M1e.4 energy** | Independent homogeneous calculations recovered the M1b scalar and Wilson energy contrasts within `4.17e-17` and `2.66e-13`. Reconstructing the four signed PV3 energies with \(\rho=-h a_0V\) gave \(R_{\rm area}=0.00251627778952\), fine \(R_{\rm force}=0.00120972204415\), and \(\mathcal C=0.376147694780\). Both width steps reconciled from signed endpoint energies. The lattice three-sector and smooth PV3 slopes are `0.59724547535` and `0.0023788758995` in common \(\hbar c/a^2\) units. |
+| **M1e.5** | I rebuilt the clovers from all **16** zero-flux link files and used direct Fourier sums. All **1,152** complex amplitudes agreed within `2.28e-13`. Recomputing the \(1/(n-1)\) connected variance, all **192** deletion estimates, and all **48** jackknife errors gave maximum SE difference `1.67e-16`. The N14 limitation is justified. |
+
+The findings correctly scope the result to a prescribed-metric, one-loop response of \(\theta,z,\psi,a_M\). Resting \(\rho\) has zero wall excess, and the resting bulk \(\phi\) kinetic step is omitted. A dynamical metric, universal matter coupling, and Newtonian free fall of two draining mouths remain open. [Findings and scope](</var/projects/toy_physics/software/stage1_solver/reports/model_m_stage1e.md:15>)

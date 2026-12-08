@@ -1,0 +1,458 @@
+{
+  "part_a_layer_stack_range": {
+    "regime_1_massive_brane_K0_1_decoupled_bulk": {
+      "regime": "Massive decoupled brane (K0=1, b4=0)",
+      "max_abs_err_banded_vs_exact_discrete_formula": 0.0,
+      "finite_box_secant_exponent_k0p02_to_0p05_L120": 0.002288531471851836,
+      "infinite_continuum_secant_exponent_k0p02_to_0p05": 0.002288531471851836,
+      "k_scan": [
+        {
+          "k": 0.02,
+          "chi_inv_L60_h0p10": 1.0004,
+          "chi_inv_L60_h0p05": 1.0004,
+          "chi_inv_L120_h0p10": 1.0004,
+          "chi_inv_discrete_exact_L120_h0p10": 1.0004,
+          "chi_inv_infinite_continuum": 1.0004,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.0003998400639744103
+        },
+        {
+          "k": 0.05,
+          "chi_inv_L60_h0p10": 1.0025,
+          "chi_inv_L60_h0p05": 1.0025,
+          "chi_inv_L120_h0p10": 1.0025,
+          "chi_inv_discrete_exact_L120_h0p10": 1.0025,
+          "chi_inv_infinite_continuum": 1.0025,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.0024937655860349135
+        },
+        {
+          "k": 0.1,
+          "chi_inv_L60_h0p10": 1.01,
+          "chi_inv_L60_h0p05": 1.01,
+          "chi_inv_L120_h0p10": 1.01,
+          "chi_inv_discrete_exact_L120_h0p10": 1.01,
+          "chi_inv_infinite_continuum": 1.01,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.009900990099009903
+        },
+        {
+          "k": 0.25,
+          "chi_inv_L60_h0p10": 1.0625,
+          "chi_inv_L60_h0p05": 1.0625,
+          "chi_inv_L120_h0p10": 1.0625,
+          "chi_inv_discrete_exact_L120_h0p10": 1.0625,
+          "chi_inv_infinite_continuum": 1.0625,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.058823529411764705
+        },
+        {
+          "k": 0.5,
+          "chi_inv_L60_h0p10": 1.25,
+          "chi_inv_L60_h0p05": 1.25,
+          "chi_inv_L120_h0p10": 1.25,
+          "chi_inv_discrete_exact_L120_h0p10": 1.25,
+          "chi_inv_infinite_continuum": 1.25,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.2
+        },
+        {
+          "k": 1.0,
+          "chi_inv_L60_h0p10": 2.0,
+          "chi_inv_L60_h0p05": 2.0,
+          "chi_inv_L120_h0p10": 2.0,
+          "chi_inv_discrete_exact_L120_h0p10": 2.0,
+          "chi_inv_infinite_continuum": 2.0,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.5
+        }
+      ]
+    },
+    "regime_2_massless_brane_massless_bulk_K0_0": {
+      "regime": "Massless brane + massless coupled bulk (K0=0, m_bulk=0, b4=1)",
+      "max_abs_err_banded_vs_exact_discrete_formula": 2.753519634524082e-12,
+      "finite_box_secant_exponent_k0p02_to_0p05_L120": 0.9967163194556854,
+      "infinite_continuum_secant_exponent_k0p02_to_0p05": 1.0160890874745072,
+      "k_scan": [
+        {
+          "k": 0.02,
+          "chi_inv_L60_h0p10": 0.04834152926906013,
+          "chi_inv_L60_h0p05": 0.048361508642672385,
+          "chi_inv_L120_h0p10": 0.041023863890768356,
+          "chi_inv_discrete_exact_L120_h0p10": 0.04102386389202643,
+          "chi_inv_infinite_continuum": 0.0404,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 1.9979373612255547e-05,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.007317665378291774,
+          "b3k2_fraction_of_continuum_chi_inv": 0.009900990099009901
+        },
+        {
+          "k": 0.05,
+          "chi_inv_L60_h0p10": 0.10274729949804255,
+          "chi_inv_L60_h0p05": 0.10287206162192708,
+          "chi_inv_L120_h0p10": 0.10225154136896858,
+          "chi_inv_discrete_exact_L120_h0p10": 0.10225154136861564,
+          "chi_inv_infinite_continuum": 0.10250000000000001,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.00012476212388452812,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0004957581290739727,
+          "b3k2_fraction_of_continuum_chi_inv": 0.02439024390243903
+        },
+        {
+          "k": 0.1,
+          "chi_inv_L60_h0p10": 0.2090049578381501,
+          "chi_inv_L60_h0p05": 0.20950308273795296,
+          "chi_inv_L120_h0p10": 0.20900249999960077,
+          "chi_inv_discrete_exact_L120_h0p10": 0.20900249999968756,
+          "chi_inv_infinite_continuum": 0.21000000000000002,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0004981248998028598,
+          "depth_diff_L60_vs_L120_at_h0p10": 2.457838549324576e-06,
+          "b3k2_fraction_of_continuum_chi_inv": 0.04761904761904762
+        },
+        {
+          "k": 0.25,
+          "chi_inv_L60_h0p10": 0.556289060974388,
+          "chi_inv_L60_h0p05": 0.559384765529572,
+          "chi_inv_L120_h0p10": 0.5562890609743147,
+          "chi_inv_discrete_exact_L120_h0p10": 0.5562890609741924,
+          "chi_inv_infinite_continuum": 0.5625,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0030957045551839313,
+          "depth_diff_L60_vs_L120_at_h0p10": 7.327471962526033e-14,
+          "b3k2_fraction_of_continuum_chi_inv": 0.1111111111111111
+        },
+        {
+          "k": 0.5,
+          "chi_inv_L60_h0p10": 1.22531245118711,
+          "chi_inv_L60_h0p05": 1.2375781219486337,
+          "chi_inv_L120_h0p10": 1.22531245118711,
+          "chi_inv_discrete_exact_L120_h0p10": 1.225312451187118,
+          "chi_inv_infinite_continuum": 1.25,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.012265670761523628,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.2
+        },
+        {
+          "k": 1.0,
+          "chi_inv_L60_h0p10": 2.9024984394501,
+          "chi_inv_L60_h0p05": 2.950624902374227,
+          "chi_inv_L120_h0p10": 2.9024984394501,
+          "chi_inv_discrete_exact_L120_h0p10": 2.90249843945006,
+          "chi_inv_infinite_continuum": 3.0,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.04812646292412692,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.3333333333333333
+        }
+      ]
+    },
+    "regime_3_massless_brane_gapped_bulk_m_1": {
+      "regime": "Massless brane + gapped coupled bulk (K0=0, m_bulk=1, b4=1)",
+      "max_abs_err_banded_vs_exact_discrete_formula": 1.2390088954816747e-13,
+      "finite_box_secant_exponent_k0p02_to_0p05_L120": 0.0022891633413550843,
+      "infinite_continuum_secant_exponent_k0p02_to_0p05": 0.002287703850870599,
+      "k_scan": [
+        {
+          "k": 0.02,
+          "chi_inv_L60_h0p10": 1.903259898047831,
+          "chi_inv_L60_h0p05": 1.9514052373221906,
+          "chi_inv_L120_h0p10": 1.903259898047831,
+          "chi_inv_discrete_exact_L120_h0p10": 1.9032598980478195,
+          "chi_inv_infinite_continuum": 2.0007999600079978,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0481453392743596,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.000199920035983208
+        },
+        {
+          "k": 0.05,
+          "chi_inv_L60_h0p10": 1.9072562499902548,
+          "chi_inv_L60_h0p05": 1.9555006864273832,
+          "chi_inv_L120_h0p10": 1.9072562499902548,
+          "chi_inv_discrete_exact_L120_h0p10": 1.9072562499902737,
+          "chi_inv_infinite_continuum": 2.0049984394500786,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.04824443643712839,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.0012468837635034214
+        },
+        {
+          "k": 0.1,
+          "chi_inv_L60_h0p10": 1.9215111179817095,
+          "chi_inv_L60_h0p05": 1.9701094225383624,
+          "chi_inv_L120_h0p10": 1.9215111179817095,
+          "chi_inv_discrete_exact_L120_h0p10": 1.9215111179817124,
+          "chi_inv_infinite_continuum": 2.0199751242241777,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.04859830455665293,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.004950556014317629
+        },
+        {
+          "k": 0.25,
+          "chi_inv_L60_h0p10": 2.020538996846129,
+          "chi_inv_L60_h0p05": 2.0716121991662892,
+          "chi_inv_L120_h0p10": 2.020538996846129,
+          "chi_inv_discrete_exact_L120_h0p10": 2.0205389968461387,
+          "chi_inv_infinite_continuum": 2.1240528128088303,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.05107320232016033,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.02942488040932961
+        },
+        {
+          "k": 0.5,
+          "chi_inv_L60_h0p10": 2.364559108396119,
+          "chi_inv_L60_h0p05": 2.4244412710216765,
+          "chi_inv_L120_h0p10": 2.364559108396119,
+          "chi_inv_discrete_exact_L120_h0p10": 2.364559108396128,
+          "chi_inv_infinite_continuum": 2.48606797749979,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.059882162625557456,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.10056040392403998
+        },
+        {
+          "k": 1.0,
+          "chi_inv_L60_h0p10": 3.635489375751564,
+          "chi_inv_L60_h0p05": 3.730194339617013,
+          "chi_inv_L120_h0p10": 3.635489375751564,
+          "chi_inv_discrete_exact_L120_h0p10": 3.6354893757515674,
+          "chi_inv_infinite_continuum": 3.8284271247461903,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.09470496386544935,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 0.2612038749637414
+        }
+      ]
+    },
+    "regime_4_decoupled_massless_brane_only": {
+      "regime": "Strictly decoupled massless brane (K0=0, b4=0)",
+      "max_abs_err_banded_vs_exact_discrete_formula": 0.0,
+      "finite_box_secant_exponent_k0p02_to_0p05_L120": 2.0,
+      "infinite_continuum_secant_exponent_k0p02_to_0p05": 2.0,
+      "k_scan": [
+        {
+          "k": 0.02,
+          "chi_inv_L60_h0p10": 0.0004,
+          "chi_inv_L60_h0p05": 0.0004,
+          "chi_inv_L120_h0p10": 0.0004,
+          "chi_inv_discrete_exact_L120_h0p10": 0.0004,
+          "chi_inv_infinite_continuum": 0.0004,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 1.0
+        },
+        {
+          "k": 0.05,
+          "chi_inv_L60_h0p10": 0.0025000000000000005,
+          "chi_inv_L60_h0p05": 0.0025000000000000005,
+          "chi_inv_L120_h0p10": 0.0025000000000000005,
+          "chi_inv_discrete_exact_L120_h0p10": 0.0025000000000000005,
+          "chi_inv_infinite_continuum": 0.0025000000000000005,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 1.0
+        },
+        {
+          "k": 0.1,
+          "chi_inv_L60_h0p10": 0.010000000000000002,
+          "chi_inv_L60_h0p05": 0.010000000000000002,
+          "chi_inv_L120_h0p10": 0.010000000000000002,
+          "chi_inv_discrete_exact_L120_h0p10": 0.010000000000000002,
+          "chi_inv_infinite_continuum": 0.010000000000000002,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 1.0
+        },
+        {
+          "k": 0.25,
+          "chi_inv_L60_h0p10": 0.0625,
+          "chi_inv_L60_h0p05": 0.0625,
+          "chi_inv_L120_h0p10": 0.0625,
+          "chi_inv_discrete_exact_L120_h0p10": 0.0625,
+          "chi_inv_infinite_continuum": 0.0625,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 1.0
+        },
+        {
+          "k": 0.5,
+          "chi_inv_L60_h0p10": 0.25,
+          "chi_inv_L60_h0p05": 0.25,
+          "chi_inv_L120_h0p10": 0.25,
+          "chi_inv_discrete_exact_L120_h0p10": 0.25,
+          "chi_inv_infinite_continuum": 0.25,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 1.0
+        },
+        {
+          "k": 1.0,
+          "chi_inv_L60_h0p10": 1.0,
+          "chi_inv_L60_h0p05": 1.0,
+          "chi_inv_L120_h0p10": 1.0,
+          "chi_inv_discrete_exact_L120_h0p10": 1.0,
+          "chi_inv_infinite_continuum": 1.0,
+          "spacing_diff_h0p10_vs_h0p05_at_L60": 0.0,
+          "depth_diff_L60_vs_L120_at_h0p10": 0.0,
+          "b3k2_fraction_of_continuum_chi_inv": 1.0
+        }
+      ]
+    }
+  },
+  "part_b_equivalence_principle": {
+    "H0": 3.141592653589793,
+    "independent_boosted_inertial_mass_verification": {
+      "A1_strong_soliton_om0p72": {
+        "E_at_v0": 3711.7656370440245,
+        "E_at_v0p02": 3712.5082129178627,
+        "P_at_v0p02": 74.25016257051533,
+        "E_at_v0p04": 3714.7386174712296,
+        "P_at_v0p04": 148.58954132519213,
+        "M_inert_from_d2E_dP2_inv": 3711.765934206805,
+        "M_inert_from_dP_dv": 3711.764660324421,
+        "rel_diff_M_d2E_dP2_vs_E0": 8.005968306092677e-08,
+        "rel_diff_M_dP_dv_vs_E0": 2.631415070063906e-07,
+        "derrick_virial_rel_residual": 2.2740923923195616e-08
+      },
+      "A2_moderate_soliton_om0p80": {
+        "E_at_v0": 1554.7173222744536,
+        "E_at_v0p02": 1555.028359040542,
+        "P_at_v0p02": 31.10056655550264,
+        "E_at_v0p04": 1555.962590603656,
+        "P_at_v0p04": 62.23850237428071,
+        "M_inert_from_d2E_dP2_inv": 1554.7174467447098,
+        "M_inert_from_dP_dv": 1554.7169172478364,
+        "rel_diff_M_d2E_dP2_vs_E0": 8.005973459800807e-08,
+        "rel_diff_M_dP_dv_vs_E0": 2.605146359854462e-07,
+        "derrick_virial_rel_residual": 2.0114051917682612e-08
+      }
+    },
+    "convergence_checks_all4_fixedQ": {
+      "A1_Model_I": {
+        "Q_fixed": 4618.273095095084,
+        "R36_Q_residual": 7.226844900287688e-09,
+        "step_halving_ds1e-3_vs_5e-4_H0qM_rel_diff": 1.5081179098241878e-08,
+        "wall_R28_vs_R36_fixedQ_H0qM_rel_diff": 5.88190130525089e-08,
+        "wall_R28_vs_R36_fixedQ_E_rel_diff": 1.422961249331441e-08,
+        "wall_R28_vs_R36_fixedQ_M_rel_diff": 1.4228288313600344e-08,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true
+      },
+      "A2_Model_I": {
+        "Q_fixed": 1751.8443511393425,
+        "R36_Q_residual": 4.5929482439532876e-11,
+        "step_halving_ds1e-3_vs_5e-4_H0qM_rel_diff": 4.6761316228018224e-08,
+        "wall_R28_vs_R36_fixedQ_H0qM_rel_diff": 9.95551113994877e-09,
+        "wall_R28_vs_R36_fixedQ_E_rel_diff": 1.250441745446164e-08,
+        "wall_R28_vs_R36_fixedQ_M_rel_diff": 1.2504364827963078e-08,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true
+      },
+      "A1_Model_II": {
+        "Q_fixed": 4618.273095095084,
+        "R36_Q_residual": 7.226844900287688e-09,
+        "step_halving_ds1e-3_vs_5e-4_H0qM_rel_diff": 6.56476079855788e-08,
+        "wall_R28_vs_R36_fixedQ_H0qM_rel_diff": 3.640137771763742e-08,
+        "wall_R28_vs_R36_fixedQ_E_rel_diff": 1.422961249331441e-08,
+        "wall_R28_vs_R36_fixedQ_M_rel_diff": 1.4228288313600344e-08,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true
+      },
+      "A2_Model_II": {
+        "Q_fixed": 1751.8443511393425,
+        "R36_Q_residual": 4.5929482439532876e-11,
+        "step_halving_ds1e-3_vs_5e-4_H0qM_rel_diff": 4.360975851352823e-08,
+        "wall_R28_vs_R36_fixedQ_H0qM_rel_diff": 1.1662891140078517e-09,
+        "wall_R28_vs_R36_fixedQ_E_rel_diff": 1.250441745446164e-08,
+        "wall_R28_vs_R36_fixedQ_M_rel_diff": 1.2504364827963078e-08,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true
+      }
+    },
+    "model_I_fixed_3D_nonlinearity": {
+      "A1_strong_soliton": {
+        "particle": "A1_strong_soliton_om0p72",
+        "scale_nl_with_H": false,
+        "ds": 0.001,
+        "R_wall": 28.0,
+        "Q_fixed": 4618.273095095084,
+        "M_inertial_measured": 3711.765934206805,
+        "q_scalar_minus_dE_ds": 2041.7253387101937,
+        "q_over_M": 0.550068451217279,
+        "H0_q_over_M": 1.7280910053157192,
+        "Q_residual_max": 1.0346411727368832e-08,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true,
+        "max_bvp_rms_residual": 9.99915681308253e-11,
+        "stationary_FH_H0_q_exact": 6414.268187632061,
+        "H0_q_rel_err_vs_stationary_FH": 1.77277903287583e-07
+      },
+      "A2_moderate_soliton": {
+        "particle": "A2_moderate_soliton_om0p80",
+        "scale_nl_with_H": false,
+        "ds": 0.001,
+        "R_wall": 28.0,
+        "Q_fixed": 1751.8443511393425,
+        "M_inertial_measured": 1554.7174467447098,
+        "q_scalar_minus_dE_ds": 697.0367808659148,
+        "q_over_M": 0.44833663012232905,
+        "H0_q_over_M": 1.4084910635275132,
+        "Q_residual_max": 4.388311936054379e-11,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true,
+        "max_bvp_rms_residual": 9.995848347364324e-11,
+        "stationary_FH_H0_q_exact": 2189.805438924178,
+        "H0_q_rel_err_vs_stationary_FH": 8.727992675892964e-08
+      },
+      "A3_free_nw1_quantum_analytic_H0_q_over_M": 1.0,
+      "normalized_scalar_response_contrast_A1_vs_A2": 0.20378866854013097,
+      "normalized_scalar_response_contrast_A1_vs_free": 0.5337732530894496
+    },
+    "model_II_uniform_profile_thickness_scaling_hypothesis": {
+      "A1_strong_soliton": {
+        "particle": "A1_strong_soliton_om0p72",
+        "scale_nl_with_H": true,
+        "ds": 0.001,
+        "R_wall": 28.0,
+        "Q_fixed": 4618.273095095084,
+        "M_inertial_measured": 3711.765934206805,
+        "q_scalar_minus_dE_ds": 1918.663873927244,
+        "q_over_M": 0.516914026352057,
+        "H0_q_over_M": 1.623933307725143,
+        "Q_residual_max": 6.984009814914316e-09,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true,
+        "max_bvp_rms_residual": 9.999753381382137e-11
+      },
+      "A2_moderate_soliton": {
+        "particle": "A2_moderate_soliton_om0p80",
+        "scale_nl_with_H": true,
+        "ds": 0.001,
+        "R_wall": 28.0,
+        "Q_fixed": 1751.8443511393425,
+        "M_inertial_measured": 1554.7174467447098,
+        "q_scalar_minus_dE_ds": 648.258401456701,
+        "q_over_M": 0.41696219645185945,
+        "H0_q_over_M": 1.3099253731978258,
+        "Q_residual_max": 4.388311936054379e-11,
+        "all_bvp_success": true,
+        "all_nodeless_positive": true,
+        "max_bvp_rms_residual": 9.99779507116543e-11
+      },
+      "A3_free_nw1_quantum_analytic_H0_q_over_M": 1.0,
+      "normalized_scalar_response_contrast_A1_vs_A2": 0.21405798211693874,
+      "normalized_scalar_response_contrast_A1_vs_free": 0.475571010809014
+    },
+    "analytic_scaling_comparator_Skyrmion_E_propto_H": {
+      "note": "Analytic scaling comparator assuming E_B propto H and relativistic inertia M_B = E_B; not a relaxed 4D Skyrmion BVP.",
+      "Skyrmion_analytic_H0_q_over_M": -1.0,
+      "soliton_A1_Model_II_H0_q_over_M": 1.623933307725143,
+      "normalized_scalar_response_contrast_Skyrmion_vs_soliton": 2.0,
+      "opposite_sign_scalar_coupling": true
+    },
+    "experimental_reference_MICROSCOPE_PRL_129_121102": {
+      "eta_Ti_Pt_central": -1.5e-15,
+      "stat_uncertainty": 2.3e-15,
+      "syst_uncertainty": 1.5e-15,
+      "note": "Direct comparison against MICROSCOPE requires a full source model and total accelerations; our contrast measures the pure scalar-channel sensitivity ratio."
+    }
+  }
+}

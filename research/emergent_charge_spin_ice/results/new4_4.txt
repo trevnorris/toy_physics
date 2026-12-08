@@ -1,0 +1,958 @@
+{
+  "model_A_bosonic_6link_control": {
+    "model": "Bosonic 6-link control (bare hops + bare rings)",
+    "params": {
+      "hop_mode": "bosonic",
+      "ring_mode": "bare",
+      "t_hop": 0.5,
+      "g_ring": 0.35,
+      "U_crowd": 20.0,
+      "V_pin": 4.0,
+      "steps_per_leg": 200
+    },
+    "operator_algebra_and_symmetry": {
+      "n_states_total": 64,
+      "n_states_qtot_eq_4": 64,
+      "n_states_min_crowding_2defects": 24,
+      "H0_purely_real_hermiticity_err": 0.0,
+      "total_charge_commutator_err": 0.0,
+      "ring_flip_vertex_charge_commutator_err": 0.0,
+      "ring_flip_involution_B2_minus_Pdir_err": 0.0,
+      "single_hop_leaves_min_crowding_max_amp": 1.0,
+      "unweighted_6_perm_3rd_order_triangle_sum_max_abs": 6.0,
+      "g_ring_0_pinned_01_gap": 0.027112517169159744,
+      "S4_exact_diagonal_gauge_symmetries_out_of_24": 24,
+      "S4_diagonal_gauge_max_abs_err": 0.0,
+      "vertex_exchange_algebra_all4": {
+        "vertex_0": {
+          "incident_edges": [
+            0,
+            1,
+            2
+          ],
+          "sq_err_vs_minus_I": 2.0,
+          "sq_err_vs_plus_I": 0.0
+        },
+        "vertex_1": {
+          "incident_edges": [
+            0,
+            3,
+            4
+          ],
+          "sq_err_vs_minus_I": 2.0,
+          "sq_err_vs_plus_I": 0.0
+        },
+        "vertex_2": {
+          "incident_edges": [
+            1,
+            3,
+            5
+          ],
+          "sq_err_vs_minus_I": 2.0,
+          "sq_err_vs_plus_I": 0.0
+        },
+        "vertex_3": {
+          "incident_edges": [
+            2,
+            4,
+            5
+          ],
+          "sq_err_vs_minus_I": 2.0,
+          "sq_err_vs_plus_I": 0.0
+        }
+      },
+      "pinned_pair_E0_min_max_spread": [
+        -8.936666271261343,
+        -8.936666271261288,
+        5.5067062021407764e-14
+      ],
+      "pinned_pair_gap_min_max_spread": [
+        0.7231492364089345,
+        0.7231492364089984,
+        6.394884621840902e-14
+      ]
+    },
+    "all_4_vertex_exchanges": {
+      "exchange_via_vertex_0": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.7231492364089256,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.6031492364089246,
+        "min_step_overlap_abs": 0.9998262230671521,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002688895817528057,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4368425347186269,
+          1.946229415818887
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "exchange_via_vertex_1": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.7231492364089256,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.6031492364089246,
+        "min_step_overlap_abs": 0.9998262230671526,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002688895817528057,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4368425347186276,
+          1.946229415818887
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "exchange_via_vertex_2": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.7231492364089256,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.6031492364089246,
+        "min_step_overlap_abs": 0.9998262230671521,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002688895817528046,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.436842534718626,
+          1.946229415818887
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": -0.0,
+        "berry_phase_rad": -0.0
+      },
+      "exchange_via_vertex_3": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.7231492364089256,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.6031492364089246,
+        "min_step_overlap_abs": 0.9998262230671523,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002688895817528046,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.436842534718626,
+          1.946229415818887
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      }
+    },
+    "all_4_non_retracing_spectator_triangles": {
+      "tri_123_spec_0": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.7231492364089522,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.6031492364089512,
+        "min_step_overlap_abs": 0.9998262230671523,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0026888958175280368,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.436842534718626,
+          1.946229415818887
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "tri_023_spec_1": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.7231492364089256,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.6031492364089246,
+        "min_step_overlap_abs": 0.9998262230671521,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002688895817528046,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4368425347186269,
+          1.9462294158188858
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": -0.0,
+        "berry_phase_rad": -0.0
+      },
+      "tri_013_spec_2": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.723149236408954,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.603149236408953,
+        "min_step_overlap_abs": 0.9998262230671526,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002688895817528057,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4368425347186276,
+          1.946229415818887
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": -0.0,
+        "berry_phase_rad": -0.0
+      },
+      "tri_012_spec_3": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.7231492364089256,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.6031492364089246,
+        "min_step_overlap_abs": 0.9998262230671527,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002688895817528034,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.436842534718628,
+          1.946229415818887
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      }
+    },
+    "reversed_spectator_triangle_tri_123": {
+      "n_steps": 600,
+      "min_sampled_gap": 0.7231492364089522,
+      "max_step_H_op_norm": 0.060000000000002274,
+      "certified_continuous_gap_lower_bound": 0.6031492364089512,
+      "min_step_overlap_abs": 0.9998262230671523,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0026888958175280368,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.436842534718626,
+        1.946229415818887
+      ],
+      "berry_factor_real": 1.0,
+      "berry_factor_imag": -0.0,
+      "berry_phase_rad": -0.0
+    },
+    "genuinely_displaced_exchange_via_vertex_0": {
+      "n_steps": 1200,
+      "min_sampled_gap": 0.7231492364089256,
+      "max_step_H_op_norm": 0.1844332571733771,
+      "certified_continuous_gap_lower_bound": 0.354282722062198,
+      "min_step_overlap_abs": 0.9998240108867328,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0028105918322879294,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.4285408758218752,
+        1.946229415818887
+      ],
+      "berry_factor_real": 1.0,
+      "berry_factor_imag": 0.0,
+      "berry_phase_rad": 0.0,
+      "max_R4_distance_from_standard_curve_fwd_or_rev": 0.22000091313481757
+    }
+  },
+  "model_B_S4_symmetric_fermionic_6link_directed_rings": {
+    "model": "Exact S4-symmetric purely real fermionic 6-link hops + consistent directed rings",
+    "params": {
+      "hop_mode": "all12",
+      "ring_mode": "directed",
+      "t_hop": 0.5,
+      "g_ring": 0.35,
+      "U_crowd": 20.0,
+      "V_pin": 4.0,
+      "steps_per_leg": 200
+    },
+    "operator_algebra_and_symmetry": {
+      "n_states_total": 64,
+      "n_states_qtot_eq_4": 64,
+      "n_states_min_crowding_2defects": 24,
+      "H0_purely_real_hermiticity_err": 0.0,
+      "total_charge_commutator_err": 0.0,
+      "ring_flip_vertex_charge_commutator_err": 0.0,
+      "ring_flip_involution_B2_minus_Pdir_err": 0.0,
+      "single_hop_leaves_min_crowding_max_amp": 1.0,
+      "unweighted_6_perm_3rd_order_triangle_sum_max_abs": 0.0,
+      "g_ring_0_pinned_01_gap": 0.01088199856116212,
+      "S4_exact_diagonal_gauge_symmetries_out_of_24": 24,
+      "S4_diagonal_gauge_max_abs_err": 0.0,
+      "vertex_exchange_algebra_all4": {
+        "vertex_0": {
+          "incident_edges": [
+            0,
+            1,
+            2
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_1": {
+          "incident_edges": [
+            0,
+            3,
+            4
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_2": {
+          "incident_edges": [
+            1,
+            3,
+            5
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_3": {
+          "incident_edges": [
+            2,
+            4,
+            5
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        }
+      },
+      "pinned_pair_E0_min_max_spread": [
+        -8.903943775068273,
+        -8.903943775068214,
+        5.861977570020827e-14
+      ],
+      "pinned_pair_gap_min_max_spread": [
+        0.6786996500980322,
+        0.6786996500980802,
+        4.796163466380676e-14
+      ]
+    },
+    "all_4_vertex_exchanges": {
+      "exchange_via_vertex_0": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.5277746676588739,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.40777466765887294,
+        "min_step_overlap_abs": 0.9996227730907101,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217663,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4718928555703203,
+          1.9611602003357618
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "exchange_via_vertex_1": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.5277746676588739,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.40777466765887294,
+        "min_step_overlap_abs": 0.9996227730907101,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217663,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.471892855570318,
+          1.9611602003357618
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "exchange_via_vertex_2": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.5277746676588739,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.40777466765887294,
+        "min_step_overlap_abs": 0.9996227730907102,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217663,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4718928555703201,
+          1.9611602003357618
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "exchange_via_vertex_3": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.5277746676588739,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.40777466765887294,
+        "min_step_overlap_abs": 0.9996227730907101,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217663,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.471892855570318,
+          1.9611602003357618
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      }
+    },
+    "all_4_non_retracing_spectator_triangles": {
+      "tri_123_spec_0": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.5277746676588739,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.40777466765887294,
+        "min_step_overlap_abs": 0.9996227730907102,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217663,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4718928555703201,
+          1.9611602003357578
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": -0.0,
+        "berry_phase_rad": -0.0
+      },
+      "tri_023_spec_1": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.5277746676588739,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.40777466765887294,
+        "min_step_overlap_abs": 0.9996227730907109,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217622,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4718928555703203,
+          1.9611602003357618
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "tri_013_spec_2": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.5277746676588748,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.4077746676588738,
+        "min_step_overlap_abs": 0.9996227730907101,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217622,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.471892855570318,
+          1.9611602003357618
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "tri_012_spec_3": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.5277746676588739,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.40777466765887294,
+        "min_step_overlap_abs": 0.9996227730907107,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013035297173217663,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4718928555703208,
+          1.9611602003357589
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      }
+    },
+    "reversed_spectator_triangle_tri_123": {
+      "n_steps": 600,
+      "min_sampled_gap": 0.5277746676588739,
+      "max_step_H_op_norm": 0.060000000000002274,
+      "certified_continuous_gap_lower_bound": 0.40777466765887294,
+      "min_step_overlap_abs": 0.9996227730907102,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0013035297173217663,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.4718928555703201,
+        1.9611602003357578
+      ],
+      "berry_factor_real": 1.0,
+      "berry_factor_imag": 0.0,
+      "berry_phase_rad": 0.0
+    },
+    "genuinely_displaced_exchange_via_vertex_0": {
+      "n_steps": 1200,
+      "min_sampled_gap": 0.5210259157678925,
+      "max_step_H_op_norm": 0.1844332571733771,
+      "certified_continuous_gap_lower_bound": 0.3092133077109658,
+      "min_step_overlap_abs": 0.9996069372810928,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0013035297173217663,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.468693487921465,
+        1.9611602003357618
+      ],
+      "berry_factor_real": -1.0,
+      "berry_factor_imag": 0.0,
+      "berry_phase_rad": 3.141592653589793,
+      "max_R4_distance_from_standard_curve_fwd_or_rev": 0.22000091313481757
+    }
+  },
+  "model_C_failure_control_undirected_real_rings_bound_flux": {
+    "model": "Failure control 1: 4-pair signed hops + undirected real rings (bound pi-flux cancels exchange to +1)",
+    "params": {
+      "hop_mode": "four_pair",
+      "ring_mode": "undirected",
+      "t_hop": 0.5,
+      "g_ring": 0.35,
+      "U_crowd": 20.0,
+      "V_pin": 4.0,
+      "steps_per_leg": 200
+    },
+    "operator_algebra_and_symmetry": {
+      "n_states_total": 64,
+      "n_states_qtot_eq_4": 64,
+      "n_states_min_crowding_2defects": 24,
+      "H0_purely_real_hermiticity_err": 0.0,
+      "total_charge_commutator_err": 0.0,
+      "ring_flip_vertex_charge_commutator_err": 0.0,
+      "ring_flip_involution_B2_minus_Pdir_err": 0.0,
+      "single_hop_leaves_min_crowding_max_amp": 1.0,
+      "unweighted_6_perm_3rd_order_triangle_sum_max_abs": 6.0,
+      "g_ring_0_pinned_01_gap": 0.01799602812316259,
+      "S4_exact_diagonal_gauge_symmetries_out_of_24": 2,
+      "S4_diagonal_gauge_max_abs_err": 0.0,
+      "vertex_exchange_algebra_all4": {
+        "vertex_0": {
+          "incident_edges": [
+            0,
+            1,
+            2
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_1": {
+          "incident_edges": [
+            0,
+            3,
+            4
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_2": {
+          "incident_edges": [
+            1,
+            3,
+            5
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_3": {
+          "incident_edges": [
+            2,
+            4,
+            5
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        }
+      },
+      "pinned_pair_E0_min_max_spread": [
+        -8.90126205710519,
+        -8.897526646771102,
+        0.0037354103340891953
+      ],
+      "pinned_pair_gap_min_max_spread": [
+        0.6711889173704346,
+        0.6820327800872814,
+        0.010843862716846786
+      ]
+    },
+    "all_4_vertex_exchanges": {
+      "exchange_via_vertex_0": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.16411900954815994,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.04411900954815895,
+        "min_step_overlap_abs": 0.9974767669962351,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002267186107412065,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4556922623296573,
+          1.964114311584292
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "exchange_via_vertex_1": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.16411900954817682,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.044119009548175825,
+        "min_step_overlap_abs": 0.9974767669962369,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0022671861074120684,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.455692262329657,
+          1.964114311584292
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "exchange_via_vertex_2": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.1489818082125529,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.028981808212550142,
+        "min_step_overlap_abs": 0.9954668704717466,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0022671861074120684,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.455692262329657,
+          1.964114311584292
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "exchange_via_vertex_3": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.1489818082125529,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.028981808212550142,
+        "min_step_overlap_abs": 0.9954668704717466,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002267186107412065,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4556922623296573,
+          1.964114311584292
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      }
+    },
+    "all_4_non_retracing_spectator_triangles": {
+      "tri_123_spec_0": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.14898180821255647,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.02898180821255547,
+        "min_step_overlap_abs": 0.9954668704717471,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0022671861074120576,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.455692262329657,
+          1.964114311584292
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "tri_023_spec_1": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.1489818082125529,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.028981808212550142,
+        "min_step_overlap_abs": 0.9954668704717466,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002267186107412065,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4556922623296573,
+          1.9641143115842914
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "tri_013_spec_2": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.16411900954817948,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.04411900954817671,
+        "min_step_overlap_abs": 0.9974767669962399,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.002267186107412059,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.455692262329658,
+          1.9641143115842914
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      },
+      "tri_012_spec_3": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.1641190095481937,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.0441190095481927,
+        "min_step_overlap_abs": 0.9974767669962351,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0022671861074120684,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4556922623296589,
+          1.964114311584292
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      }
+    },
+    "reversed_spectator_triangle_tri_123": {
+      "n_steps": 600,
+      "min_sampled_gap": 0.14898180821255647,
+      "max_step_H_op_norm": 0.060000000000002274,
+      "certified_continuous_gap_lower_bound": 0.02898180821255547,
+      "min_step_overlap_abs": 0.9954668704717471,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0022671861074120576,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.455692262329657,
+        1.964114311584292
+      ],
+      "berry_factor_real": 1.0,
+      "berry_factor_imag": 0.0,
+      "berry_phase_rad": 0.0
+    },
+    "genuinely_displaced_exchange_via_vertex_0": {
+      "n_steps": 1200,
+      "min_sampled_gap": 0.17194254992070412,
+      "max_step_H_op_norm": 0.1844332571733771,
+      "certified_continuous_gap_lower_bound": 0.048846097432872604,
+      "min_step_overlap_abs": 0.9978503269644187,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0022933096472945304,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.4538045960950994,
+        1.964114311584292
+      ],
+      "berry_factor_real": 1.0,
+      "berry_factor_imag": 0.0,
+      "berry_phase_rad": 0.0,
+      "max_R4_distance_from_standard_curve_fwd_or_rev": 0.22000091313481757
+    }
+  },
+  "model_D_failure_control_all12_hops_bare_rings_mismatch": {
+    "model": "Failure control 2: all-12 signed hops + un-dressed bare rings (flux/symmetry mismatch)",
+    "params": {
+      "hop_mode": "all12",
+      "ring_mode": "bare",
+      "t_hop": 0.5,
+      "g_ring": 0.35,
+      "U_crowd": 20.0,
+      "V_pin": 4.0,
+      "steps_per_leg": 200
+    },
+    "operator_algebra_and_symmetry": {
+      "n_states_total": 64,
+      "n_states_qtot_eq_4": 64,
+      "n_states_min_crowding_2defects": 24,
+      "H0_purely_real_hermiticity_err": 0.0,
+      "total_charge_commutator_err": 0.0,
+      "ring_flip_vertex_charge_commutator_err": 0.0,
+      "ring_flip_involution_B2_minus_Pdir_err": 0.0,
+      "single_hop_leaves_min_crowding_max_amp": 1.0,
+      "unweighted_6_perm_3rd_order_triangle_sum_max_abs": 0.0,
+      "g_ring_0_pinned_01_gap": 0.01088199856116212,
+      "S4_exact_diagonal_gauge_symmetries_out_of_24": 2,
+      "S4_diagonal_gauge_max_abs_err": 0.0,
+      "vertex_exchange_algebra_all4": {
+        "vertex_0": {
+          "incident_edges": [
+            0,
+            1,
+            2
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_1": {
+          "incident_edges": [
+            0,
+            3,
+            4
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_2": {
+          "incident_edges": [
+            1,
+            3,
+            5
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        },
+        "vertex_3": {
+          "incident_edges": [
+            2,
+            4,
+            5
+          ],
+          "sq_err_vs_minus_I": 0.0,
+          "sq_err_vs_plus_I": 2.0
+        }
+      },
+      "pinned_pair_E0_min_max_spread": [
+        -8.905200587165792,
+        -8.888563700405768,
+        0.016636886760023728
+      ],
+      "pinned_pair_gap_min_max_spread": [
+        0.6617715631634269,
+        0.6812448433909353,
+        0.019473280227508383
+      ]
+    },
+    "all_4_vertex_exchanges": {
+      "exchange_via_vertex_0": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.11169345321073809,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": -0.008306546789262903,
+        "min_step_overlap_abs": 0.9936613490244172,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.001478235778123179,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4541726114851263,
+          1.967909038793791
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "exchange_via_vertex_1": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.11169345321073809,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": -0.008306546789262903,
+        "min_step_overlap_abs": 0.9936613490244168,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.001478235778123179,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4541726114851277,
+          1.967909038793791
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "exchange_via_vertex_2": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.11169345321073809,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": -0.008306546789262903,
+        "min_step_overlap_abs": 0.9936613490244172,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0014782357781231506,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4541726114851263,
+          1.967909038793791
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "exchange_via_vertex_3": {
+        "n_steps": 1200,
+        "min_sampled_gap": 0.11169345321073809,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": -0.008306546789262903,
+        "min_step_overlap_abs": 0.9936613490244168,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0014782357781231506,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4541726114851277,
+          1.967909038793791
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      }
+    },
+    "all_4_non_retracing_spectator_triangles": {
+      "tri_123_spec_0": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.16708482626973353,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.04708482626973076,
+        "min_step_overlap_abs": 0.9962517727324881,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013088719135205928,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4541726114851277,
+          1.967255846662023
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": -0.0,
+        "berry_phase_rad": -0.0
+      },
+      "tri_023_spec_1": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.11169345321073809,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": -0.008306546789262903,
+        "min_step_overlap_abs": 0.9936613490244172,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0014782357781231506,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4708516406438656,
+          1.967909038793791
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "tri_013_spec_2": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.11169345321073809,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": -0.008306546789262903,
+        "min_step_overlap_abs": 0.9936613490244168,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.001478235778123179,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4708516406438668,
+          1.967909038793791
+        ],
+        "berry_factor_real": -1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 3.141592653589793
+      },
+      "tri_012_spec_3": {
+        "n_steps": 600,
+        "min_sampled_gap": 0.16708482626971932,
+        "max_step_H_op_norm": 0.060000000000002274,
+        "certified_continuous_gap_lower_bound": 0.04708482626971833,
+        "min_step_overlap_abs": 0.9962517727324891,
+        "zero_overlap_hit": false,
+        "max_virtual_non_ice_weight": 0.0013088719135205878,
+        "weighted_pin_defect_occupation_min_max_ideal_2": [
+          1.4541726114851263,
+          1.967255846662022
+        ],
+        "berry_factor_real": 1.0,
+        "berry_factor_imag": 0.0,
+        "berry_phase_rad": 0.0
+      }
+    },
+    "reversed_spectator_triangle_tri_123": {
+      "n_steps": 600,
+      "min_sampled_gap": 0.16708482626973353,
+      "max_step_H_op_norm": 0.060000000000002274,
+      "certified_continuous_gap_lower_bound": 0.04708482626973076,
+      "min_step_overlap_abs": 0.9962517727324881,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0013088719135205928,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.4541726114851277,
+        1.967255846662023
+      ],
+      "berry_factor_real": 1.0,
+      "berry_factor_imag": -0.0,
+      "berry_phase_rad": -0.0
+    },
+    "genuinely_displaced_exchange_via_vertex_0": {
+      "n_steps": 1200,
+      "min_sampled_gap": 0.1347764552227826,
+      "max_step_H_op_norm": 0.1844332571733771,
+      "certified_continuous_gap_lower_bound": 0.014654556905600025,
+      "min_step_overlap_abs": 0.9959572004245819,
+      "zero_overlap_hit": false,
+      "max_virtual_non_ice_weight": 0.0014753949276278102,
+      "weighted_pin_defect_occupation_min_max_ideal_2": [
+        1.4492817963313906,
+        1.967909038793791
+      ],
+      "berry_factor_real": -1.0,
+      "berry_factor_imag": 0.0,
+      "berry_phase_rad": 3.141592653589793,
+      "max_R4_distance_from_standard_curve_fwd_or_rev": 0.22000091313481757
+    }
+  }
+}

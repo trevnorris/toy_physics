@@ -1,0 +1,376 @@
+{
+  "probe": "probe3_causal_propagator_sj",
+  "run_valid": true,
+  "checks_passed": 8,
+  "checks_total": 8,
+  "elapsed_seconds": 8.277,
+  "verdicts": {
+    "4D_smooth_interior_wave_operator_B4": {
+      "exact_lorentz_invariance": "pass",
+      "tau2_classical_stability_scanned_keyhole_heuristic": "pass",
+      "tau2_global_classical_stability_unbounded_plane": "undetermined",
+      "quantum_spectral_positivity": "fail"
+    },
+    "1p1D_johnston_path_sum_and_SJ": {
+      "exact_lorentz_invariance": "pass",
+      "continuum_averaged_massive_stability": "pass",
+      "single_realization_long_time_massive_stability": "undetermined",
+      "finite_diamond_SJ_positivity_and_CCR": "pass",
+      "interacting_QFT": "undetermined"
+    },
+    "3p1D_johnston_link_sum_and_SJ": {
+      "exact_lorentz_invariance": "pass",
+      "massless_m0_finite_range_std_bounded_tested_rhos": "pass",
+      "massless_m0_asymptotic_single_realization_convergence": "undetermined",
+      "finite_diamond_SJ_positivity_and_CCR": "pass",
+      "massive_m_gt_0_continuum_averaged_stability": "fail",
+      "interacting_QFT": "undetermined"
+    }
+  },
+  "checks": [
+    {
+      "name": "A1_4D_tau2_gaussian_heuristic_keyhole_zero_and_ghost_cut",
+      "passed": true,
+      "detail": "tau^2-Gaussian (a=-1): moments err=1.17e-14; heuristic keyhole(R=120,400)=(+1.51e-14, +1.50e-14); escapes I5=0 (I5=-15.278875 vs -48/pi=-15.278875); M1=0 gives int Im g4 dx=-5.07e-15; Gaussian transform exact cut (pi/8)x^2(6-x)e^(-x/2) (err=8.42e-15, negative for x>6)",
+      "metric": {
+        "winding_400": 1.4983946499339233e-14,
+        "I_dx": -5.070545051270425e-15,
+        "I5": -15.278874536822137,
+        "im_closed_err": 8.423817199343375e-15
+      }
+    },
+    {
+      "name": "A2_4D_cancelling_IR_pole_while_preserving_positive_cut",
+      "passed": true,
+      "detail": "Smooth positive-cut kernel M1=-0.63661977 (-2/pi=-0.63661977); max|g4_int(z) - (g2(z) + 2 + 8/z)|=6.25e-13 -> singular null-cone Huygens term (4/pi) delta(tau^2) cancels the +8/z IR pole while preserving the positive cut",
+      "metric": {
+        "M1_null": -0.6366197723675813,
+        "identity_diff": 6.252776074688882e-13
+      }
+    },
+    {
+      "name": "B1_2D_path_sum_boost_invariance_and_SJ_axioms",
+      "passed": true,
+      "detail": "N=350, nilpotent chain depth=31; exact series diff=1.25e-15; beta=0.6 combinatorial C diff=0.0e+00; SJ W>=0 (min_eig=-9.98e-15, CCR err=9.46e-15, +-lam pair err=3.55e-14)",
+      "metric": {
+        "series_err": 1.2490009027033011e-15,
+        "min_eig_W": -9.98152747691984e-15,
+        "ccr_err": 9.457712391025552e-15
+      }
+    },
+    {
+      "name": "B2_2D_ensemble_path_sum_matches_continuum_J0",
+      "passed": true,
+      "detail": "20-realization binned K_R vs (1/2)J_0(2*tau) across [0.1, 1.6]: max|mean_KR - exact|=0.0057; bin0=+0.4631 vs +0.4630, bin3=-0.0842 vs -0.0785",
+      "metric": {
+        "max_bin_err": 0.005704933746596905
+      }
+    },
+    {
+      "name": "C1_4D_link_matrix_boost_invariance_and_SJ_positivity",
+      "passed": true,
+      "detail": "Link brute-force diff=0; 3+1D boost(beta=0.6) C,L diff=0.0e+00; 4D diamond N=741, links=9927: SJ(m=0) min_eig=-2.39e-14, CCR=1.25e-14; SJ(m=2) min_eig=-1.89e-14, CCR=2.23e-14",
+      "metric": {
+        "N4": 741,
+        "sj4_m0_min_eig": -2.387112239783112e-14,
+        "sj4_m2_min_eig": -1.8942677629648122e-14
+      }
+    },
+    {
+      "name": "C2_4D_massless_link_response_finite_range_behavior",
+      "passed": true,
+      "detail": "4D apex m=0 link response across rho=[100.0, 200.0, 400.0, 800.0]: means=[0.3529, 0.3775, 0.3952, 0.4217] vs exact finite-rho [0.3482, 0.3825, 0.4099, 0.4314] (continuum=0.5000, max z=1.70); finite-range empirical stds=[0.0672, 0.0615, 0.0609, 0.0428] (4-pt log-slope=-0.197; bounded with negative fitted slope over tested range, does not prove asymptotic limit)",
+      "metric": {
+        "stds_4d": [
+          0.06723525127382712,
+          0.06154504454303906,
+          0.06088668070771703,
+          0.04277620498187077
+        ],
+        "std_slope_4d": -0.1972744046501426,
+        "max_z_4d": 1.7029573795358894
+      }
+    },
+    {
+      "name": "D1_4D_massive_johnston_UHP_runaway_poles",
+      "passed": true,
+      "detail": "IR z*K0(-1e-4)=-0.999621; Im K0(0^+)=-1.224745 (-sqrt(6)/2=-1.224745); heuristic keyhole winding(m^2=0.5)=+2.000000; m^2=0.01 Im(w)=6.2643e-04 vs 2-term (sqrt(6)/4 m^3 - 9/(8pi) m^5 ln m^2)=6.2886e-04 (rel_err=0.0039); m^2=1.0 w=+-0.930355+0.332095i (max |dz*|=4.21e-14)",
+      "metric": {
+        "im_k0_small": -1.2247448676415873,
+        "winding_m05": 2.0,
+        "m2_1_im_w": 0.33209456001735044
+      }
+    },
+    {
+      "name": "D2_volterra_time_domain_4D_explosion_vs_2D_bounded_control",
+      "passed": true,
+      "detail": "I_link(20)=19.960955 (<20, rad 48->96 diff=1.78e-13); 4D m^2=1 Volterra G_R(t,k=0): early(t<=5)=3.087 -> late(15<=t<=20)=540.00 (time rel_diff=5.98e-08, rad rel_diff=1.24e-13, peak log-slope=0.33226 vs pole Im w=0.33209); 2D control bounded: late=1.0001 (vs sin(t) max err=5.018e-04)",
+      "metric": {
+        "I_link_t20": 19.960955242815565,
+        "late_4d_800": 540.0032367067987,
+        "fitted_growth_rate": 0.3322644796976281,
+        "pole_growth_rate": 0.33209456001735044
+      }
+    }
+  ],
+  "section_A_4D_smooth_nogo": {
+    "tau2_gaussian_4D": {
+      "a": -1.0,
+      "c": [
+        0.954929658551372,
+        -2.864788975654116,
+        2.864788975654116,
+        -0.954929658551372
+      ],
+      "moment_max_err": 1.1657341758564144e-14,
+      "quad_convergence_max_diff": 1.2971845831597928e-12,
+      "ir_ratio_z_minus_1e_neg4": 0.9993253368423272,
+      "keyhole_R120": {
+        "R": 120.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 1.5054625492260646e-14,
+        "converged_heuristic": true,
+        "segments": 212,
+        "max_darg": 0.19975544005613016,
+        "piece_windings": {
+          "outer_ccw": -1.0985898484337387e-09,
+          "bot_ray": 0.4861731929743399,
+          "inner_cw": -0.9723463848500749,
+          "top_ray": 0.48617319297433986
+        }
+      },
+      "keyhole_R400": {
+        "R": 400.0,
+        "delta0": 0.04,
+        "eps": 0.0001,
+        "winding": 1.4983946499339233e-14,
+        "converged_heuristic": true,
+        "segments": 220,
+        "max_darg": 0.19607158338842548,
+        "piece_windings": {
+          "outer_ccw": -2.5384994706041587e-11,
+          "bot_ray": 0.48617319243773754,
+          "inner_cw": -0.9723463848500749,
+          "top_ray": 0.4861731924377373
+        }
+      },
+      "im_g4_closed_form_max_err": 8.423817199343375e-15,
+      "integral_Im_g4_dx": -5.070545051270425e-15,
+      "sum_rule_I5": -15.278874536822137,
+      "sum_rule_I5_exact": -15.278874536821952,
+      "sign_flip_exact_x": 6.0
+    },
+    "null_cone_huygens_identity": {
+      "M1_positive_cut_kernel": -0.6366197723675813,
+      "expected_M1": -0.6366197723675814,
+      "max_diff_g4int_vs_g2_plus_2_plus_8_over_z": 6.252776074688882e-13
+    }
+  },
+  "section_B_2D_johnston_sj": {
+    "rho": 80.0,
+    "L": 2.0,
+    "m": 2.0,
+    "single_realization_N": 350,
+    "nilpotent_depth": 31,
+    "series_vs_inv_max_err": 1.2490009027033011e-15,
+    "boost_beta_0p6_C_diff": 0.0,
+    "sj_vacuum": {
+      "dim": 350,
+      "n_pos_modes": 176,
+      "min_eig_W": -9.98152747691984e-15,
+      "max_eig_W": 36.881496243850464,
+      "herm_err": 1.6667795129466247e-16,
+      "ccr_err": 9.457712391025552e-15,
+      "pm_lambda_pair_err": 3.552713678800501e-14
+    },
+    "ensemble_20_bins": [
+      {
+        "tau_bin": [
+          0.1,
+          0.4
+        ],
+        "mean_KR": 0.46311112903459783,
+        "se_KR": 0.0006492847006763647,
+        "mean_exact_0p5_J0": 0.46304165828326405,
+        "abs_diff": 6.947075133378888e-05
+      },
+      {
+        "tau_bin": [
+          0.4,
+          0.8
+        ],
+        "mean_KR": 0.33439557661221586,
+        "se_KR": 0.002166083042036711,
+        "mean_exact_0p5_J0": 0.33461941299082704,
+        "abs_diff": 0.00022383637861117522
+      },
+      {
+        "tau_bin": [
+          0.8,
+          1.2
+        ],
+        "mean_KR": 0.11945230302241217,
+        "se_KR": 0.004184564305479265,
+        "mean_exact_0p5_J0": 0.1213606194960829,
+        "abs_diff": 0.0019083164736707348
+      },
+      {
+        "tau_bin": [
+          1.2,
+          1.6
+        ],
+        "mean_KR": -0.08417100233966283,
+        "se_KR": 0.0042947897254201235,
+        "mean_exact_0p5_J0": -0.07846606859306593,
+        "abs_diff": 0.005704933746596905
+      }
+    ]
+  },
+  "section_C_4D_johnston_sj": {
+    "link_bruteforce_diff": 0.0,
+    "boost_beta_0p6_CL_diff": 0.0,
+    "sj_diamond_N": 741,
+    "sj_diamond_links": 9927,
+    "sj_vacuum_m0": {
+      "dim": 741,
+      "n_pos_modes": 370,
+      "min_eig_W": -2.387112239783112e-14,
+      "max_eig_W": 40.83965067610164,
+      "herm_err": 4.454424009010536e-16,
+      "ccr_err": 1.2462284359592434e-14,
+      "pm_lambda_pair_err": 2.1316282072803006e-14
+    },
+    "sj_vacuum_m2": {
+      "dim": 741,
+      "n_pos_modes": 370,
+      "min_eig_W": -1.8942677629648122e-14,
+      "max_eig_W": 38.65512588611327,
+      "herm_err": 4.996003610813204e-16,
+      "ccr_err": 2.23433073284267e-14,
+      "pm_lambda_pair_err": 2.842170943040401e-14
+    },
+    "massless_apex_scaling": [
+      {
+        "rho": 100.0,
+        "n_trials": 50,
+        "mean_response": 0.35294275202511083,
+        "std_response": 0.06723525127382712,
+        "se_response": 0.009508500422100923,
+        "exact_finite_rho_expectation": 0.3481986959577248,
+        "continuum_limit_exact": 0.5,
+        "z_score_vs_finite_rho": 0.49892789154841605
+      },
+      {
+        "rho": 200.0,
+        "n_trials": 50,
+        "mean_response": 0.37747651706545376,
+        "std_response": 0.06154504454303906,
+        "se_response": 0.008703783668962208,
+        "exact_finite_rho_expectation": 0.38252830466952953,
+        "continuum_limit_exact": 0.5,
+        "z_score_vs_finite_rho": 0.5804128177140357
+      },
+      {
+        "rho": 400.0,
+        "n_trials": 50,
+        "mean_response": 0.39524130349203773,
+        "std_response": 0.06088668070771703,
+        "se_response": 0.00861067696247337,
+        "exact_finite_rho_expectation": 0.40990491936808143,
+        "continuum_limit_exact": 0.5,
+        "z_score_vs_finite_rho": 1.7029573795358894
+      },
+      {
+        "rho": 800.0,
+        "n_trials": 50,
+        "mean_response": 0.421674716848434,
+        "std_response": 0.04277620498187077,
+        "se_response": 0.006049468923221319,
+        "exact_finite_rho_expectation": 0.4313834864544119,
+        "continuum_limit_exact": 0.5,
+        "z_score_vs_finite_rho": 1.6048961866239329
+      }
+    ]
+  },
+  "section_D_4D_massive_runaway": {
+    "units": "rho = 1 (z and m^2 in units of rho^{1/2})",
+    "ir_z_times_K0": -0.999621282424822,
+    "im_K0_zero_plus": -1.2247448676415873,
+    "im_K0_zero_plus_exact": -1.224744871391589,
+    "keyhole_m2_0p5": {
+      "R": 120.0,
+      "delta0": 0.02,
+      "eps": 0.0001,
+      "winding": 2.0,
+      "converged_heuristic": true,
+      "segments": 216,
+      "max_darg": 0.1998391734538643,
+      "piece_windings": {
+        "outer_ccw": 4.4877168566377023e-08,
+        "bot_ray": 0.4969097703731236,
+        "inner_cw": 1.0061804143765842,
+        "top_ray": 0.4969097703731236
+      }
+    },
+    "uhp_runaway_poles": [
+      {
+        "m2": 0.01,
+        "z_star_real": 0.01020005362487488,
+        "z_star_imag": 0.0001265344242851176,
+        "quad_residual": 9.99233149760986e-16,
+        "coarse_vs_fine_dz": 3.471140604459642e-18,
+        "omega_k0_real": 0.10099725755295794,
+        "omega_k0_imag": 0.0006264250502978719,
+        "leading_im_omega_sqrt6_over_4_m3": 0.0006123724356957945,
+        "two_term_with_m5_log_m2": 0.0006288634866705816
+      },
+      {
+        "m2": 0.1,
+        "z_star_real": 0.10950509390866635,
+        "z_star_imag": 0.013775318824725684,
+        "quad_residual": 1.1569185025618933e-16,
+        "coarse_vs_fine_dz": 5.444379262168902e-16,
+        "omega_k0_real": 0.3315669071995325,
+        "omega_k0_imag": 0.020773060467756333,
+        "leading_im_omega_sqrt6_over_4_m3": 0.019364916731037084,
+        "two_term_with_m5_log_m2": 0.021972380835550448
+      },
+      {
+        "m2": 0.5,
+        "z_star_real": 0.4872011102625442,
+        "z_star_imag": 0.2500356587454805,
+        "quad_residual": 3.117730247262057e-16,
+        "coarse_vs_fine_dz": 1.2798420660306359e-14,
+        "omega_k0_real": 0.7193109986161532,
+        "omega_k0_imag": 0.17380219350636353,
+        "leading_im_omega_sqrt6_over_4_m3": 0.21650635094610965,
+        "two_term_with_m5_log_m2": 0.26038498723835757
+      },
+      {
+        "m2": 1.0,
+        "z_star_real": 0.7552741926243256,
+        "z_star_imag": 0.6179318698754138,
+        "quad_residual": 4.54605542006577e-16,
+        "coarse_vs_fine_dz": 4.209868505185695e-14,
+        "omega_k0_real": 0.9303553027835351,
+        "omega_k0_imag": 0.33209456001735044,
+        "leading_im_omega_sqrt6_over_4_m3": 0.6123724356957945,
+        "two_term_with_m5_log_m2": 0.6123724356957945
+      }
+    ],
+    "volterra_m2_1": {
+      "I_link_at_t20": 19.960955242815565,
+      "radial_Ig_48_vs_96_max_diff": 1.7763568394002505e-13,
+      "4D_early_max_t_le_5": 3.087270555994868,
+      "4D_late_max_Ns400": 540.0032044232727,
+      "4D_late_max_Ns800": 540.0032367067987,
+      "4D_time_400_vs_800_rel_diff": 5.978394911443996e-08,
+      "4D_radial_48_vs_96_rel_diff": 1.2358106249430268e-13,
+      "4D_peak_fitted_growth_rate": 0.3322644796976281,
+      "4D_pole_im_omega": 0.33209456001735044,
+      "2D_control_late_max": 1.0000726566985918,
+      "2D_control_vs_sin_t_max_err": 0.0005017656021024663
+    }
+  }
+}

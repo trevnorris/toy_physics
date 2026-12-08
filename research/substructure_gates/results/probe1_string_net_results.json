@@ -3,7 +3,7 @@
   "run_valid": true,
   "checks_passed": 15,
   "checks_total": 15,
-  "elapsed_sec": 0.6107344659976661,
+  "elapsed_sec": 0.5678462558425963,
   "section_A_constant_ray_control": {
     "berry_constant_ray_64": 7.632783294297942e-16,
     "berry_constant_ray_128": 6.938893903907233e-16,
@@ -332,7 +332,7 @@
         "name": "T1A_3d_torus_locality_and_zero_flux_string",
         "status": "pass",
         "passed": true,
-        "detail": "stencil Z-weights (x,y,z)=[7, 5, 3]; 3-step string flips ONLY [(0, 0, 0), (2, 1, 0)] (0 plaquettes); disjoint commute=True; bare J_B=0 Z-flips(L=1,2)=[1, 2]"
+        "detail": "stencil Z-weights (x,y,z)=[7, 5, 3]; 3-step string flips ONLY [(0, 0, 0), (2, 1, 0)] (0 plaquettes); disjoint commute=True; bare J_B=0 Z-flips(ell=1,2 on L=4)=[1, 2]"
       },
       {
         "name": "T1A_dense_4096_many_body_exchange_and_pair_creation",
@@ -384,7 +384,7 @@
         "detail": "max |omega_L^2|=1.11e-15, max trans deg err=1.33e-15, max k.e_T=4.72e-16"
       },
       {
-        "name": "T1B_emergent_1_over_R_coulomb_force",
+        "name": "T1B_emergent_1_over_R2_coulomb_force",
         "status": "pass",
         "passed": true,
         "detail": "V->oo force rel_err vs 1/R^2: R=6 (2.0941e-02) -> R=14 (4.4789e-03); vs 1+1/(4R^2) asymp: 8.986e-04; force slope=-2.0191"
@@ -393,12 +393,12 @@
         "name": "T1B_rigid_grid_cubic_photon_anisotropy",
         "status": "pass",
         "passed": true,
-        "detail": "separate lattice U(1) sector at ka=0.2: phase-speed (c_111-c_100)/c_100=1.112223e-03 vs exact (ka)^2/36=1.111111e-03"
+        "detail": "separate lattice U(1) sector at ka=0.2: phase-speed (c_111-c_100)/c_100=1.112223e-03 vs leading (ka)^2/36=1.111111e-03"
       }
     ]
   },
   "verdict": {
-    "positive_emergent_structure": "PASS: Purely commuting bosonic qubits on T^3 (L=3,4) generate exact 3D pointlike Fermi exchange (-1) vs. +1 in the bosonic toric-code control, GSD=8, and zero-flux pair creation/annihilation (verified also on the 4,096-dim Q3 S^2 boundary). Separately, linearized 3D lattice U(1) gauge dynamics yields exact 2 massless transverse modes (0 longitudinal) and 1/R Coulomb force (matching 1+1/(4R^2)).",
+    "positive_emergent_structure": "PASS: Purely commuting bosonic qubits on T^3 (L=3,4) generate exact 3D pointlike Fermi exchange (-1) vs. +1 in the bosonic toric-code control, GSD=8, and zero-flux pair creation/annihilation (verified also on the 4,096-dim Q3 S^2 boundary). Separately, linearized 3D lattice U(1) gauge dynamics yields exact 2 massless transverse modes (0 longitudinal) and 1/R^2 Coulomb force / 1/R potential (matching 1+1/(4R^2)).",
     "exposed_bottleneck_triggering_probe2": "RIGID_GRID_ANISOTROPY: The fixed cubic lattice imposes O(k^2 a^2)/36 photon phase-speed anisotropy (and lacks a dynamical relativistic coupling between sectors) \u2014 directly motivating Probe Step 2 (fixed-grid unitary QCA vs. frame-free local-proper-time causal networks).",
     "experimental_direct_verdicts": "undetermined (toy lattice models lack physical scale calibration and detector response maps)"
   }

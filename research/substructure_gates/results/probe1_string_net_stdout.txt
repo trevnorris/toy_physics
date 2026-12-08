@@ -11,12 +11,12 @@ PROBE 1: ENTANGLED NEUTRAL BOSONIC BACKGROUND -> EMERGENT FERMIONS & LIGHT
   [PASS] C2_ssh_finite_box_integer_counterexample: full-box limit f=1: Q_tot=2.920e-14, Var_tot=-1.137e-13 (integer excess recovered)
   [PASS] T1A_3d_torus_exact_bosonic_commutation_and_gsd: L=3 (81q): GSD=8, rank=78; L=4 (192q): GSD=8, rank=189; 0 anomalies
   [PASS] T1A_3d_torus_matched_exchange_fermion_vs_boson: Levin-Wen 3D all 6 perms: [-1, -1, -1, -1, -1, -1] (double=+1); Bosonic Toric Control: [1, 1, 1, 1, 1, 1]
-  [PASS] T1A_3d_torus_locality_and_zero_flux_string: stencil Z-weights (x,y,z)=[7, 5, 3]; 3-step string flips ONLY [(0, 0, 0), (2, 1, 0)] (0 plaquettes); disjoint commute=True; bare J_B=0 Z-flips(L=1,2)=[1, 2]
+  [PASS] T1A_3d_torus_locality_and_zero_flux_string: stencil Z-weights (x,y,z)=[7, 5, 3]; 3-step string flips ONLY [(0, 0, 0), (2, 1, 0)] (0 plaquettes); disjoint commute=True; bare J_B=0 Z-flips(ell=1,2 on L=4)=[1, 2]
   [PASS] T1A_dense_4096_many_body_exchange_and_pair_creation: 4096-dim Q3 (S^2 cube boundary; 3D bulk evidence is T^3 above): S_ent=4.00 bits, dE_pair=4.0, fermion_exch=-1.000000000000, boson_exch=+1.000000000000
   [PASS] T1B_emergent_2_transverse_photons_0_longitudinal: max |omega_L^2|=1.11e-15, max trans deg err=1.33e-15, max k.e_T=4.72e-16
-  [PASS] T1B_emergent_1_over_R_coulomb_force: V->oo force rel_err vs 1/R^2: R=6 (2.0941e-02) -> R=14 (4.4789e-03); vs 1+1/(4R^2) asymp: 8.986e-04; force slope=-2.0191
-  [PASS] T1B_rigid_grid_cubic_photon_anisotropy: separate lattice U(1) sector at ka=0.2: phase-speed (c_111-c_100)/c_100=1.112223e-03 vs exact (ka)^2/36=1.111111e-03
+  [PASS] T1B_emergent_1_over_R2_coulomb_force: V->oo force rel_err vs 1/R^2: R=6 (2.0941e-02) -> R=14 (4.4789e-03); vs 1+1/(4R^2) asymp: 8.986e-04; force slope=-2.0191
+  [PASS] T1B_rigid_grid_cubic_photon_anisotropy: separate lattice U(1) sector at ka=0.2: phase-speed (c_111-c_100)/c_100=1.112223e-03 vs leading (ka)^2/36=1.111111e-03
 ------------------------------------------------------------------------------
-TOTAL: 15/15 passed | run_valid=True | elapsed=0.611s
+TOTAL: 15/15 passed | run_valid=True | elapsed=0.568s
 JSON saved to: /var/projects/toy_physics/research/substructure_gates/results/probe1_string_net_results.json
 ==============================================================================

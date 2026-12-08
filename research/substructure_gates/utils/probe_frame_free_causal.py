@@ -15,8 +15,9 @@ Sections:
   B. Model M1 — Fixed-Grid 3+1D Discrete Unitary Split-Step QCA (both chiral 1-substep
      and parity-symmetric 2-substep): exact unitarity, real-space L_inf cubic lightcone,
      O(k) chiral birefringence vs. irreducible O(k^2 a^2) cubic anisotropy, and exact
-     full-BZ zero-quasienergy doubling (8 corners for U1, plus Weyl modes at (+-pi/2)^3;
-     32 zero-quasienergy momenta for Usym from cos(arg lambda) = prod cos(2 k_i)).
+     full-BZ Dirac/Weyl doubling (8 corners for U1: 4 at w=0 and 4 at w=pi, plus zero &
+     pi Weyl modes at (+-pi/2)^3; 32 zero-quasienergy momenta for Usym from
+     cos(arg lambda) = prod cos(2 k_i)).
   C. Model M2 — Frame-Free Lorentz-Invariant Local-Proper-Time Causal-Set Operators
      (Benincasa-Dowker & Aslanbeigi-Saravani-Sorkin):
        - Cleanly separates (i) exact Lorentz invariance, (ii) classical retarded stability
@@ -29,19 +30,19 @@ Sections:
          runaway pair cross-checked across coarse/fine quadrature).
        - 4D generalized ASS L=4 (1-param sweep): zero stable members found on scanned
          R=160 keyhole grid.
-       - 4D generalized ASS L=5 (explicit clean member b4=100, b5=-35): clears the
-         scanned keyhole (0 off-cut zeros across 0.04 <= |z| <= 1500, |Im z| >= 1e-4;
-         finite-domain numerical evidence, not a global analytic proof), YET STILL fails
-         quantum spectral positivity by an exact 4D Alexandrov-volume sum rule for any
-         rapidly decaying kernel f_4(tau) = F(V_4(tau)) that is C^1 in V_4 at V_4 = 0:
+       - 4D generalized ASS L=5 (explicit member b4=100, b5=-35): clears the scanned
+         keyhole (0 off-cut zeros across 0.04 <= |z| <= 1500, |Im z| >= 1e-4; finite-domain
+         numerical evidence, not a global analytic proof), YET STILL fails quantum spectral
+         positivity by an exact 4D Alexandrov-volume sum rule for any Schwartz-class radial
+         kernel f_4(tau) = F(V_4(tau)) that is C^1 in V_4 at V_4 = 0:
            (1 / 4pi^2) int_0^inf k^5 Im g4(k^2 + i0^+) dk = +nabla^2_{R^4} f_4(0) == 0.
   D. Real 1+1D Finite-Volume Poisson Sprinkling Test (literally zero grid):
        - Verifies bounded-memory vectorized causal-layer counter (with strict u,v checks)
          against O(N^2) brute force.
        - Measures finite-range bare fluctuation growth vs. mesoscopic nonlocality damping.
        - Tests BOTH (i) common active Lorentz boost of (diamond + plane wave) (exact
-         continuum expectation invariant to <1e-15!) and (ii) tilted finite diamond on
-         a fixed plane wave (quantifying the tiny ~0.1% finite-boundary shift).
+         continuum expectation invariant to ~1.8e-15!) and (ii) tilted finite diamond on
+         a fixed plane wave (quantifying the tiny ~0.11% real / ~0.52% complex boundary shift).
 
 Output JSON: research/substructure_gates/results/probe2_frame_free_causal_results.json
 """
@@ -445,7 +446,7 @@ def run_section_b_qca(checks):
             }
         chiral_m0[f"k={k0:.1f}"] = row
 
-    # Exact analytic prediction for chiral [111] O(k) split: Delta c_ph = 2 k / (3 sqrt(3))
+    # Leading-order analytic prediction for chiral [111] O(k) split: Delta c_ph = 2 k / (3 sqrt(3)) + O(k^3)
     pred_chiral_02 = 2.0 * 0.2 / (3.0 * math.sqrt(3.0))
     meas_chiral_02 = chiral_m0["k=0.2"]["[111]"]["chiral_split"]
     chiral_ratio_2to1 = chiral_m0["k=0.2"]["[111]"]["chiral_split"] / chiral_m0["k=0.1"]["[111]"]["chiral_split"]
@@ -660,12 +661,9 @@ def run_section_c_causal_sets(checks):
             ys = y[mid]
             zs = z[mid]
             out_arr[mid] = zs + 0.5 * (zs * zs) * np.exp(ys) * exp1(ys)
-        if np.any(large_pos | large_neg):
-            # Asymptotic expansion of e^y E1(y) = sum_{k=0}^{12} (-1)^k k! / y^{k+1} (+ exponentially small cut term for Re(y)<-400)
-            # Cancelled exact series: g2(z) = -2 + 2 * sum_{k=2}^{12} (-1)^k k! / y^{k-1} (+ (z^2/2)*exp(y)*(-i*pi*sgn(Im y)) for Re(y)<-400,
-            # where |exp(y)| < exp(-400) ~ 1e-174 underflows cleanly to 0 in IEEE-754 float64).
-            mask = large_pos | large_neg
-            yl = y[mask]
+        if np.any(large_pos):
+            # Cancelled exact asymptotic series for Re(y) > 400: g2(z) = -2 + 2 * sum_{k=2}^{12} (-1)^k k! / y^{k-1}
+            yl = y[large_pos]
             inv_y = 1.0 / yl
             s_asymp = np.zeros_like(yl)
             fact = 1.0
@@ -673,7 +671,22 @@ def run_section_c_causal_sets(checks):
                 fact *= k
                 sign = 1.0 if (k % 2 == 0) else -1.0
                 s_asymp += sign * fact * (inv_y ** (k - 1))
-            out_arr[mask] = -2.0 + 2.0 * s_asymp
+            out_arr[large_pos] = -2.0 + 2.0 * s_asymp
+        if np.any(large_neg):
+            # For Re(y) < -400 (Re(z) > 800), exp(y) never overflows and remains float64-representable
+            # down to Re(y) ~ -745; include the exact branch-cut jump -(i*pi/2)*z^2*exp(y)*sgn(Im y)
+            # (on upper cut z = x + i0^+ -> Im y < 0 -> +(i*pi/2)*x^2*exp(-x/2)).
+            yl = y[large_neg]
+            zl = z[large_neg]
+            inv_y = 1.0 / yl
+            s_asymp = np.zeros_like(yl)
+            fact = 1.0
+            for k in range(2, 13):
+                fact *= k
+                sign = 1.0 if (k % 2 == 0) else -1.0
+                s_asymp += sign * fact * (inv_y ** (k - 1))
+            sgn_imy = np.where(yl.imag > 0.0, 1.0, np.where(yl.imag < 0.0, -1.0, 0.0))
+            out_arr[large_neg] = -2.0 + 2.0 * s_asymp - 0.5j * math.pi * (zl * zl) * np.exp(yl) * sgn_imy
         return out_arr
 
     # Independent quadrature cross-check with tau = s^2 substitution (removes K0 ln(tau) singularity!)
@@ -927,7 +940,7 @@ def run_section_c_causal_sets(checks):
         metric={"l4_stable_count": l4_stable_count, "min_winding": float(l4_windings.min())},
     )
 
-    # --- 4D Generalized L=5 (explicit classically stable member b4=100.0, b5=-35.0) ---
+    # --- 4D Generalized L=5 (b4=100.0, b5=-35.0; clears scanned keyhole up to R=1500) ---
     A5, rhs5, _, _ = solve_4d_constraints(5)
     b4_sel, b5_sel = 100.0, -35.0
     b_4d_st = np.concatenate([
@@ -944,7 +957,7 @@ def run_section_c_causal_sets(checks):
     kh_4d_st_120 = keyhole_winding(g4_st_c, R=120.0, delta0=0.04, eps=1e-4)
     kh_4d_st_1500 = keyhole_winding(g4_st_c, R=1500.0, delta0=0.04, eps=1e-4)
 
-    # Verify outer-circle asymptotic saturation |g4(z) - a| << |a| at R=1500 and no cut zeros away from 0
+    # Sample outer-circle saturation at R=1500 and 500 grid points at Im z = 1e-6 along cut (finite-grid check only)
     z_out_1500 = 1500.0 * np.exp(1j * np.linspace(1e-3, 2.0 * np.pi - 1e-3, 180))
     asymp_dev_1500 = float(np.max(np.abs(g4_st_f(z_out_1500) - a_4d_st)))
     xs_cut_chk = np.geomspace(0.05, 500.0, 500)
@@ -977,13 +990,16 @@ def run_section_c_causal_sets(checks):
     )
 
     # --- C3. 4D Alexandrov-Volume Spectral-Sign Obstruction Sum Rule ---
-    # Analytic theorem: for any rapidly decaying, integrable radial kernel f_4(tau) = F(V_4(tau))
-    # that is C^1 in the 4D Alexandrov volume V_4 = (pi/24) tau^4 at V_4 = 0 (satisfied by all
-    # finite-layer ASS kernels; excludes non-V4-regular kernels such as exp(-tau^2)):
+    # Analytic theorem: for any Schwartz-class radial kernel f_4 in S(R^4) (smooth, rapidly
+    # decaying in all derivatives so differentiated Fourier inversion holds) of the form
+    # f_4(tau) = F(V_4(tau)) with F C^1 in the 4D Alexandrov volume V_4 = (pi/24) tau^4 at V_4 = 0
+    # (satisfied by all finite-layer ASS kernels; excludes discontinuous indicators such as the
+    # unit ball and non-V4-regular functions such as exp(-tau^2)):
     #   Im g4(k^2 + i0^+) = -(2 pi^2 / k) int_0^inf tau^2 f_4(tau) J1(k tau) dtau
     #   (1 / 4pi^2) int_0^inf k^3 Im g4(k^2 + i0^+) dk = -f_4(0) = -b_0
     #   (1 / 4pi^2) int_0^inf k^5 Im g4(k^2 + i0^+) dk = +nabla^2_{R^4} f_4(0) == 0 (identically!)
-    # Because k^5 > 0 on (0, inf), any nonzero kernel satisfying these hypotheses must take both signs!
+    # Because k^5 > 0 on (0, inf), for any nonzero kernel satisfying these hypotheses, Im g4(k^2 + i0^+)
+    # MUST take both positive and negative signs on (0, inf)!
     ked = np.linspace(0.0, 30.0, 60)
     tr_k, wr_k = leggauss(32)
     k_q = np.concatenate([0.5 * (b0 - a0) * tr_k + 0.5 * (b0 + a0) for a0, b0 in zip(ked[:-1], ked[1:])])
@@ -1043,7 +1059,7 @@ def run_section_c_causal_sets(checks):
         }
 
     cut_min = analyze_4d_cut("4D_L3_minimal", b_4d_min, f4_min_fine, g4_min_f)
-    cut_st = analyze_4d_cut("4D_L5_stable", b_4d_st, f4_st_fine, g4_st_f)
+    cut_st = analyze_4d_cut("4D_L5_scanned_clear", b_4d_st, f4_st_fine, g4_st_f)
 
     record_check(
         checks,
@@ -1096,7 +1112,7 @@ def run_section_c_causal_sets(checks):
         "min_winding": float(l4_windings.min()),
         "max_winding": float(l4_windings.max()),
     }
-    out["ASS_4D_stable_L5"] = {
+    out["ASS_4D_L5_scanned_clear"] = {
         "a": float(a_4d_st),
         "b": [float(x) for x in b_4d_st],
         "moments": mom_st,

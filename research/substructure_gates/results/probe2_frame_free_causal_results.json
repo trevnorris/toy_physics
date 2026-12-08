@@ -3,7 +3,7 @@
   "run_valid": true,
   "checks_passed": 14,
   "checks_total": 14,
-  "elapsed_seconds": 32.513,
+  "elapsed_seconds": 32.25,
   "verdicts": {
     "M1_fixed_grid_QCA": {
       "unitarity_and_no_runaway": "pass",
@@ -447,7 +447,7 @@
       "min_winding": 1.9999999999999993,
       "max_winding": 6.000000000000001
     },
-    "ASS_4D_stable_L5": {
+    "ASS_4D_L5_scanned_clear": {
       "a": -1.500180661854927,
       "b": [
         1.5626806618546634,
@@ -499,7 +499,7 @@
       "outer_R1500_max_diff_from_a": 1.745788527005478e-05,
       "min_abs_g_on_cut_0p05_to_500": 0.05375934938587933,
       "cut_analysis": {
-        "label": "4D_L5_stable",
+        "label": "4D_L5_scanned_clear",
         "hankel_vs_K1_diff": 4.5247905422485246e-10,
         "sum_rule_k3": -1.5626806617998912,
         "expected_minus_b0": -1.5626806618546634,

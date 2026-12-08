@@ -14,14 +14,15 @@ Sections:
      finite-box total-charge counterexample.
   C. Core Non-SM Test 1A: Exact translation-invariant 3D cubic-torus purely bosonic
      Levin-Wen / Chen-Kapustin string-net (L=3: 81 qubits, L=4: 192 qubits) + explicit
-     4,096-dim many-body state vector on the 12-qubit 3D cube Q3 vs. bosonic toric-code
-     control — verifying exact GSD=8, zero interior string tension, pair creation/annihilation,
-     exact matched 6-step T-junction exchange (-1 fermion vs. +1 boson), and confining field.
-  D. Core Non-SM Test 1B: 3D quantum spin ice / link ring-exchange collective modes
-     (Hermele-Fisher-Balents) — verifying exact 2 gapless transverse photon modes, 0
-     longitudinal propagating mode, 1/R lattice Coulomb potential, AND measuring the exact
-     rigid-grid Lorentz violation (cubic O(k^2 a^2) anisotropy and decoupled fermion vs.
-     photon speeds) that motivates Probe Step 2 (frame-free local proper time).
+     4,096-dim many-body state vector on the 12-qubit 3D cube boundary Q3 (S^2) vs.
+     bosonic toric-code control — verifying exact GSD=8, zero interior string tension,
+     pair creation/annihilation, exact matched 6-step T-junction exchange (-1 fermion
+     vs. +1 boson), and bare J_B=0 polarized-state link-flip counts (ell=1, 2 on L=4).
+  D. Core Non-SM Test 1B: Separate linearized 3D lattice U(1) spin-ice/Maxwell
+     collective-mode benchmark (Hermele-Fisher-Balents) — verifying exact 2 gapless
+     transverse photon modes, 0 longitudinal propagating mode, 1/R^2 Coulomb force
+     (1/R potential), and finite-ka rigid-grid cubic O(k^2 a^2) photon anisotropy
+     that motivates Probe Step 2 (frame-free local proper time).
 """
 
 import json
@@ -117,34 +118,19 @@ def build_ssh_ring(L, delta, kink_pos=None, antikink_pos=None, pin_eps=0.0):
     Build periodic L-site spinless SSH Hamiltonian (L even).
     For defect-free ring: bond (i, i+1) has hopping 1 - delta (even i), 1 + delta (odd i).
     For kink at kink_pos (even) and antikink at antikink_pos (even):
-      For kink_pos <= i < antikink_pos, dimerization flips (1 + delta on even, 1 - delta on odd).
-      At kink_pos: two weak bonds (1 - delta) meet -> localized zero mode on kink_pos!
-      WAIT: verify bond pattern explicitly:
-        i = kink_pos - 1 (odd): before kink -> 1 + delta (strong)? Wait:
-        If i even -> weak (1-delta), i odd -> strong (1+delta) outside [kink, antikink):
-        At i = kink_pos - 1 (odd): strong (1+delta).
-        At i = kink_pos (even, inside flipped): strong (1+delta) -> two STRONG bonds meet (antikink/domain)!
-        Let's check opposite: outside [kink, antikink): even -> strong (1+delta), odd -> weak (1-delta).
-        Then at kink_pos (even): bond (kink-1, kink) is odd -> weak (1-delta);
-        bond (kink, kink+1) is even inside flipped -> weak (1-delta)!
-        Two WEAK bonds meet at kink_pos (even) -> localized zero mode on EVEN sublattice at kink_pos!
-        At antikink_pos (even): bond (ak-1, ak) is odd inside flipped -> strong (1+delta);
-        bond (ak, ak+1) is even outside -> strong (1+delta)!
-        Wait: then zero mode at antikink sits on ODD sublattice near antikink_pos-1 / antikink_pos+1?
-        Even cleaner: put kink at EVEN site x_K and antikink at ODD site x_A!
-        Let's verify:
-          outside [x_K, x_A): bond (i, i+1) = 1 + delta if i even, 1 - delta if i odd.
-          inside  [x_K, x_A): bond (i, i+1) = 1 - delta if i even, 1 + delta if i odd.
-        Check junctions when x_K is EVEN and x_A is ODD:
-          - At x_K (even): left bond (x_K-1, x_K) is odd outside -> WEAK (1-delta).
-                           right bond (x_K, x_K+1) is even inside -> WEAK (1-delta).
-            => Isolated weak-bond junction at x_K -> exponentially localized mid-gap mode
-               (exponentially small finite-ring hybridization O(exp(-d/xi))).
-          - At x_A (odd):  left bond (x_A-1, x_A) is even inside -> WEAK (1-delta).
-                           right bond (x_A, x_A+1) is odd outside -> WEAK (1-delta).
-            => Isolated weak-bond junction at x_A -> partner mid-gap mode at x_A.
-        Check dimer count: EVERY bond outside/inside is properly alternating, and we have exact
-        particle-hole symmetry (chiral sublattice symmetry)!
+      Kink at EVEN site x_K and antikink at ODD site x_A:
+        outside [x_K, x_A): bond (i, i+1) = 1 + delta if i even, 1 - delta if i odd.
+        inside  [x_K, x_A): bond (i, i+1) = 1 - delta if i even, 1 + delta if i odd.
+      Junction check (even x_K, odd x_A):
+        - At x_K (even): left bond (x_K-1, x_K) is odd outside -> WEAK (1-delta);
+                         right bond (x_K, x_K+1) is even inside -> WEAK (1-delta).
+          => Isolated weak-bond junction at x_K -> exponentially localized mid-gap mode
+             with exponentially small finite-ring hybridization O(exp(-d/xi)) (near-zero
+             numerical splitting on the finite ring, not an exact zero eigenvalue).
+        - At x_A (odd):  left bond (x_A-1, x_A) is even inside -> WEAK (1-delta);
+                         right bond (x_A, x_A+1) is odd outside -> WEAK (1-delta).
+          => Partner weak-bond junction at x_A -> partner mid-gap mode at x_A.
+      Every bond outside/inside alternates properly with exact chiral sublattice symmetry.
     """
     H = np.zeros((L, L), dtype=np.float64)
     for i in range(L):
@@ -631,7 +617,7 @@ def run_test_1a_3d_string_net():
          and t3_f_L4["stencil_z_weights_xyz"] == [7, 5, 3]
          and t3_f_L4["bare_JB0_polarized_string_z_flips"] == [1, 2]),
         f"stencil Z-weights (x,y,z)={t3_f_L4['stencil_z_weights_xyz']}; 3-step string flips ONLY "
-        f"{t3_f_L4['open_3step_flipped_vertices']} (0 plaquettes); disjoint commute=True; bare J_B=0 Z-flips(L=1,2)={t3_f_L4['bare_JB0_polarized_string_z_flips']}",
+        f"{t3_f_L4['open_3step_flipped_vertices']} (0 plaquettes); disjoint commute=True; bare J_B=0 Z-flips(ell=1,2 on L=4)={t3_f_L4['bare_JB0_polarized_string_z_flips']}",
     ))
     checks.append(make_check(
         "T1A_dense_4096_many_body_exchange_and_pair_creation",
@@ -744,7 +730,7 @@ def run_test_1b_emergent_light_and_rigid_grid_wall():
     c_110 = omega_photon(np.array([ka, ka, 0.0]) / math.sqrt(2.0)) / ka
     c_111 = omega_photon(np.array([ka, ka, ka]) / math.sqrt(3.0)) / ka
     aniso_num = (c_111 - c_100) / c_100
-    aniso_analytic = (ka ** 2) / 36.0  # exact leading O(k^2 a^2) cubic phase-speed splitting!
+    aniso_analytic = (ka ** 2) / 36.0  # leading O(k^2 a^2) cubic phase-speed splitting (+ O((ka)^4))
 
     checks.append(make_check(
         "T1B_emergent_2_transverse_photons_0_longitudinal",
@@ -752,7 +738,7 @@ def run_test_1b_emergent_light_and_rigid_grid_wall():
         f"max |omega_L^2|={max_long_eval:.2e}, max trans deg err={max_trans_deg_err:.2e}, max k.e_T={max_ortho_err:.2e}",
     ))
     checks.append(make_check(
-        "T1B_emergent_1_over_R_coulomb_force",
+        "T1B_emergent_1_over_R2_coulomb_force",
         (coulomb_results["extrapolated_infinite_volume"]["rel_err_R14"] < 0.005
          and coulomb_results["extrapolated_infinite_volume"]["rel_err_R14"] < 0.25 * coulomb_results["extrapolated_infinite_volume"]["rel_err_R6"]
          and coulomb_results["extrapolated_infinite_volume"]["rel_err_vs_cubic_asymp_R14"] < 0.001
@@ -764,7 +750,7 @@ def run_test_1b_emergent_light_and_rigid_grid_wall():
     checks.append(make_check(
         "T1B_rigid_grid_cubic_photon_anisotropy",
         abs(aniso_num - aniso_analytic) / aniso_analytic < 0.01,
-        f"separate lattice U(1) sector at ka={ka}: phase-speed (c_111-c_100)/c_100={aniso_num:.6e} vs exact (ka)^2/36={aniso_analytic:.6e}",
+        f"separate lattice U(1) sector at ka={ka}: phase-speed (c_111-c_100)/c_100={aniso_num:.6e} vs leading (ka)^2/36={aniso_analytic:.6e}",
     ))
     return {
         "scope_note": "Separate linearized 3D lattice U(1) Maxwell/spin-ice collective-mode benchmark (NOT dynamically coupled to Section C's Z2 string-net).",
@@ -812,7 +798,7 @@ def main():
                 "PASS: Purely commuting bosonic qubits on T^3 (L=3,4) generate exact 3D pointlike Fermi exchange (-1) "
                 "vs. +1 in the bosonic toric-code control, GSD=8, and zero-flux pair creation/annihilation (verified "
                 "also on the 4,096-dim Q3 S^2 boundary). Separately, linearized 3D lattice U(1) gauge dynamics yields "
-                "exact 2 massless transverse modes (0 longitudinal) and 1/R Coulomb force (matching 1+1/(4R^2))."
+                "exact 2 massless transverse modes (0 longitudinal) and 1/R^2 Coulomb force / 1/R potential (matching 1+1/(4R^2))."
             ),
             "exposed_bottleneck_triggering_probe2": (
                 "RIGID_GRID_ANISOTROPY: The fixed cubic lattice imposes O(k^2 a^2)/36 photon phase-speed anisotropy "

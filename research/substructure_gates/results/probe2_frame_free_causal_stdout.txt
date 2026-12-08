@@ -22,5 +22,5 @@ Probe Step 2 (Track 1 / Probe 1): Fixed-Grid Unitary QCA vs. Frame-Free Causal S
   [PASS] D1_bare_sprinkling_fluctuation_growth: Bare (eps=1) real-part std over finite range rho=[30.0, 60.0, 120.0, 240.0]: [531.2, 1134.6, 2584.1, 5634.7] (4-point empirical log-log slope=+1.141; rapid growth with density)
   [PASS] D2_smeared_damping_and_common_boost_covariance: Common active boost (diamond+wave) exact continuum diff=1.80e-15 (tilted-diamond fixed-wave boundary shift=3.24e-03); 4-pt smeared std slopes: beta=0: -0.555, beta=0.6: -0.548; rho=320: beta=0 mean=+0.680+-0.061 (z=1.10), beta=0.6 mean=+0.582+-0.065 (z=0.48); MC boost diff z=1.11, std_b6/std_b0=1.065
 
-=== SUMMARY: 14/14 checks PASS | run_valid=True | 32.51s ===
+=== SUMMARY: 14/14 checks PASS | run_valid=True | 32.25s ===
 Results written to: /var/projects/toy_physics/research/substructure_gates/results/probe2_frame_free_causal_results.json

@@ -1,0 +1,134 @@
+{
+  "archive": {
+    "deterministic_repack": true,
+    "extracted_shards_verified": 160,
+    "members": 161,
+    "path": "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/shard_results.tar.zst",
+    "unified_sha256": "be95ca40fc3905b1ac18e222f145dbfb4591ebef87cf46d21e37011964d4d51f"
+  },
+  "branch": "master",
+  "cloud": {
+    "binary_sha256": {
+      "000\u2013053": "741b7f479585f6879b9bfdba7b9b1156a58d2d6179920567c639f8d287c0fd49",
+      "054\u2013159": "a0722aef6a4eb837e5cfef2339b6f441c74c699a41bf0733ce1d65876455c71b"
+    },
+    "compiler_handoff": "g++ 12.2.0 -O3 -std=c++17 -march=native -fcx-limited-range",
+    "machines": {
+      "000\u2013053": "c2d-highcpu-32",
+      "054\u2013159": "n2-custom-64-81920"
+    },
+    "source_sha256": {
+      "m1c_ext_solve.cpp": "0a4cfa878578d8df2f28a4a243e183cd15f0febe776469dbf85cf6b75535ac63",
+      "m1c_ext_worker.py": "37762642cf34abd1bfc860747de690d8f6ff70fb6691e1ff0eb004db978b2ae3"
+    },
+    "swap_telemetry": "unavailable for remote shards"
+  },
+  "counts": {
+    "broken_links": 0,
+    "directional_pairs": 128,
+    "hash_mismatches": 0,
+    "ignored_payloads": 0,
+    "local_guards_through_seal": 22,
+    "local_report_links": 21,
+    "local_swap_bytes": 0,
+    "paired_snapshots": 16,
+    "phase2_csv_rows": {
+      "comparisons": 256,
+      "coordinate_evaluations": 7070,
+      "modes": 1536,
+      "replicas": 64,
+      "velocities": 128,
+      "velocity_summary": 32,
+      "width_fits": 16
+    },
+    "phase2_tables": 7,
+    "preseal_payloads": 37,
+    "prior_sealed_payloads": 3457,
+    "python_asserts": 0,
+    "python_scripts_checked": 13,
+    "shards": 160,
+    "six_mode_leaflet": 160,
+    "six_mode_minimum": 96,
+    "wolfram_kernels": 1,
+    "wolfram_messages": 0
+  },
+  "lock": "d550d3236d1befef690f2ca882091246cc8ac8d0",
+  "numerical_diagnostics": {
+    "Brent": {
+      "levels": 12604,
+      "max_adjoint": 4.5008323264449005e-16,
+      "max_floor_only_normal": 9.998111257311698e-12,
+      "max_left": 6.948803597343366e-06,
+      "max_normal": 4.918364299642519e-07,
+      "max_plaquette": 8.95090418262362e-16,
+      "max_relative": 0.3071207265579555,
+      "normal_floor_only": 776,
+      "queries": 6302
+    },
+    "full": {
+      "levels": 2048,
+      "max_adjoint": 4.289092831728206e-16,
+      "max_floor_only_normal": 9.684592968699895e-13,
+      "max_left": 1.7897061564309986e-06,
+      "max_normal": 1.1190235805391695e-06,
+      "max_plaquette": 8.005932084973442e-16,
+      "max_relative": 0.013730046332039437,
+      "normal_floor_only": 89,
+      "queries": 512
+    }
+  },
+  "parent_manifest": "research/pde_ledger_v3/_measurements/model_m_stage1c.json",
+  "parent_sha256": "53076de1efbbb1049286c567bab8c8193c3617e86765eae401a91cdeaa0c7843",
+  "review_status": "Round 1 REVISE; revised text awaits Round 2",
+  "revision": {
+    "added_verbatim_reviews": 1,
+    "archive_verification": "Compressed bytes match the audited Round 1 archive.",
+    "changed_editorial_files": 4,
+    "failed_prepublication_attempts": 1,
+    "preserved_payloads": 32,
+    "shard_replays": 0,
+    "solver_replays": 0
+  },
+  "round1_review": "software/stage1_solver/reports/model_m_stage1c_ext_opus_review_r1.md",
+  "schema": "model-m-stage1c-ext/phase2/v2",
+  "sha256": {
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/cloud_inputs.sha256": "3585895658047b10319e8ccec1a7d2e8ec5402f122943a27265a160a45cd7533",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/design_checks.json": "ae91536e3e5096d5d5228dad09360afecfbeb91b54659e4dd3c616e5d612c2fd",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/flat_unit.json": "be0fa4277ca87de69323a0d4892dacd223a7b9e9ac105164956ac6670e97219f",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/flat_unit_v2.json": "db6c66da9615793e17e736d2f4c342a50dcb7328e6c5fce72740470b62fb4667",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/meanfield.json": "a41c56c130ab74ba7ec541913831abc2dbbacfe312f1ed134c42bc8d5c6486ed",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase1.json": "c3dee343e8be7085be102db6f4d6dffd1fb32092a8ce3b5574e53ea92aed60e2",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase1.md": "229043378fd068805b7f5f74a56043bff25afab72a992efb587df7b31bdd105b",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/comparisons.csv": "83aec03cf319e1d4c7f14b0a8d3e33ea3888fc21882a69a28163d8345b35810e",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/coordinate_evaluations.csv": "f79d1133b7b52b2b82777f59ad466d5c0adf4587984965b8dc02ba5d27b54125",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/diagnostics.json": "7a9d1173840e056501ce3ca2cb49feb354418f09a92a7962707945b04ef7ee29",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/modes.csv": "9cf36f00c7b3e5535f172820bdb3066bafcc5c91d7fef38da7cde1c8a52dfdaf",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/replicas.csv": "a930187d57d182fd92f994e798bad0f671fb8060627558b01d5455726241161c",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/velocities.csv": "7f911f47dca5e98e23a7cd665496c092728b6a04a7ee5628e4bb7b64250d90c6",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/velocity_summary.csv": "820243bb4d466a69ae10bc70377c2adafdd0c6fb01a230161c88b740eaa8ab95",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/phase2/width_fits.csv": "e97d74c4ce59690be0a76b2796a1046a9cd863ecced09740acd71fc028dd582b",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/shard_results.tar.zst": "612138ab763cc30b4824292f45d16f4892c581a650ce45eac26dd800ae7e8a18",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/shards.json": "dc33287e12e31c55e472fb8f814e9ef4c8f744e1a6ac852630ac5c98d12c3c4b",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/sources.json": "6c3ead13e893ca233e114c0731ced93fe14a988c18085aa333a7c882151ff445",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/sympy.json": "fc7db49933ea4932b6ca5dc78c8226ee63963b8132d5aa82dd3d7c309746763c",
+    "research/pde_ledger_v3/_measurements/model_m_stage1c_ext_data/wolfram.json": "0d34bed1c693070b417ab9c41f55b39a1300512f551f11544593452d37355b48",
+    "software/stage1_solver/reports/figures/model_m_stage1c_ext.png": "fa56ddbb09fc62b533beb37ea47e8cd3f723733943465d715529385084014270",
+    "software/stage1_solver/reports/model_m_stage1c_ext.md": "a87b439fba0684db81a92503f18ef5bde8ca1668e1c77643ac862f1d11896a6e",
+    "software/stage1_solver/reports/model_m_stage1c_ext_methods.md": "109180ca962c90c13114d7ad154e7db4a8e3d7bf0370da81829c926bc5db9b03",
+    "software/stage1_solver/reports/model_m_stage1c_ext_opus_review_r1.md": "fecf078fa5c02b68c5e75e8e3d18ef59f3c2dab087d616f0be1bf07113f3987d",
+    "software/stage1_solver/scripts/m1c_ext_archive.py": "7fbd3b91e49f19ba6ae399994b224aeb484b34c5da8aeac5150141a5956ed259",
+    "software/stage1_solver/scripts/m1c_ext_cloud_runner.py": "c8a007e7383abc7bf48ad348c02c46285fe749b294163553c547f9b5a0722347",
+    "software/stage1_solver/scripts/m1c_ext_controls.py": "0127cdf1a9e424c270584185c2f1b1ce1e7935dbc3b408cb482cd7bd335e4bfb",
+    "software/stage1_solver/scripts/m1c_ext_design_check.py": "c5342d86005b2a1e8512d71e0f56a36744ad0e0e1d09f0e74a4499ddb1cdf7e1",
+    "software/stage1_solver/scripts/m1c_ext_flat.py": "ac6d204667df47539f307d9662e01391185a9cb175d65890d8cec21a8829e349",
+    "software/stage1_solver/scripts/m1c_ext_phase1.py": "be6a5c7c0f0207559dcaf21d24b102df8874d9b1931a76e3cf3d2b7e5c53cb4c",
+    "software/stage1_solver/scripts/m1c_ext_phase2_report.py": "1e0f71cbcd62a942f5644d15da0c02cbb38726b14c0cde58bc26d93f242fa5fa",
+    "software/stage1_solver/scripts/m1c_ext_postprocess.py": "0959dd5b43d65c5f89e01d1a442a442353e8530836296d4594e6e9026ada46ab",
+    "software/stage1_solver/scripts/m1c_ext_seal.py": "6ddbb0a6774b9ad56b3fa296be11a761cb9e150290425bb9a8e820556f672446",
+    "software/stage1_solver/scripts/m1c_ext_solve.cpp": "0a4cfa878578d8df2f28a4a243e183cd15f0febe776469dbf85cf6b75535ac63",
+    "software/stage1_solver/scripts/m1c_ext_sympy.py": "fb9dd877240a7d520f03bcff8ed0354274a9587ddb245c69692b776bf887bd50",
+    "software/stage1_solver/scripts/m1c_ext_wolfram.wl": "e5edc589d39d6dd60e1b8c5d4a9ad676ec9e747129fe1dcd9f088558e9b9a229",
+    "software/stage1_solver/scripts/m1c_ext_worker.py": "37762642cf34abd1bfc860747de690d8f6ff70fb6691e1ff0eb004db978b2ae3"
+  },
+  "superseded_manifest_sha256": "25ca4e1d043c4d8620737cd26d9caa8f6851350cd2103b2b86920a96bfc00db2"
+}

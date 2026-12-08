@@ -1,0 +1,83 @@
+==============================================================================
+PART 1: Z_3 VS U(1) JUNCTION TOPOLOGY, 120-DEG STEINER TREE & M1d ESCAPE
+==============================================================================
+U(1) equal-magnitude 3-leg junction solutions (s_i in {+1,-1}): 0 (IMPOSSIBLE!)
+Z_3 junction algebra: 1+1+1 = 0 (mod 3) [True], 1+2 = 0 (mod 3) [True], single/pair confined [True]
+  Steiner [equilateral]: angles = [120.0, 120.0, 120.0] deg, |sum e_hat| = 2.48e-16, L_Y/L_Delta = 0.577350
+  Steiner [scalene_acute]: angles = [120.0, 120.0, 120.0] deg, |sum e_hat| = 3.76e-11, L_Y/L_Delta = 0.576201
+Charge check: Q_p = 1, Q_n = 0, Q_pi+ = 1 (vs M1d same-spot return tube = 0)
+
+==============================================================================
+PART 2: MECHANISM C — 120-DEG Y-GRAPH SPECTRUM, MESON RATIO & BREATHING MODES
+==============================================================================
+Quantum Star-Graph Eigenvalues k*R / pi (numerical FD vs exact):
+  3-leg Y-junction (Baryon): [0.5     0.99999 0.99999 1.49997 1.99992 1.99992]  (exact [0.5, 1, 1, 1.5, 2, 2], max rel err=4.11e-05)
+  2-leg straight (Meson):    [0.5     0.99999 1.49997 1.99992 2.49984 2.99972]  (exact [0.5, 1, 1.5, 2, 2.5, 3], max rel err=9.25e-05)
+
+Virial equilibrium at Lattice QCD sigma = 0.18 GeV^2 (0.912 GeV/fm):
+  Regime C1 (1 collective standing wave on graph):
+    M_B = 1842.0 MeV,  M_M = 1504.0 MeV,  R_B = 0.337 fm
+    M_B/M_M = sqrt(3/2) = 1.2247  (PDG: M_p/M_rho = 1.2103, spin-avg (N+Delta)/2 / rho = 1.3995)
+    Y-graph excitations: M(E)/M_0 = 1.4142, M(A1*)/M_0 = 1.7321  (PDG Roper N*(1440)/N = 1.5347)
+  Regime C2 (N_q endpoint modes, k_q = pi/(2R)):
+    M_B = 3190.4 MeV,  M_M = 2126.9 MeV,  R_B = R_M = 0.583 fm,  M_B/M_M = 1.5000
+
+1D Relativistic Salpeter Radial Breathing Model (m_q = 3.5 MeV, sigma = 0.18 GeV^2):
+  Baryon (3 legs): E0 = 1640.5 MeV, E1(breath) = 2447.2 MeV, R_rms = 0.335 fm
+  Meson  (2 legs): E0 = 1339.5 MeV, E1(breath) = 1998.1 MeV, R_rms = 0.410 fm
+  Salpeter M_B / M_M       = 1.2248  (exact massless scaling sqrt(3/2) = 1.2247)
+  Salpeter E1/E0 (Roper)   = 1.4917  (PDG N*(1440)/N = 1.5347)
+  Dynamical wave+tube mass = 99.36% of baryon mass (virial T/V = 1.0003)
+  Sigma-independent M*R/(hbar*c): C1 = 3.1416 (= pi), Salpeter = 2.7843 (vs real proton 3.9984)
+
+==============================================================================
+PART 3: MECHANISM A — 3D TREFOIL KNOT (3_1) EXNER-SEBA QUANTUM WAVEGUIDE
+==============================================================================
+Trefoil [moderate_trefoil] (a=2.0, b=1.0, scaled to r_rms=0.8409 fm):
+  Arc-length |dr/ds|-1 err:         2.21e-06;  120-deg symmetry err (kappa/prob): 1.64e-14 / 3.26e-12
+  Loop length L = 11.511 fm,  max non-overlapping tube radius r_tube <= 0.300 fm
+  Tension energy alone at r_p=0.84 fm: sigma*L = 10.50 GeV (11.2x proton mass!)
+  Exner-Seba ground E0 = -0.6193 fm^-2 (< 0 bound: True),  E1,2 (deg) = -0.3243, -0.3243 fm^-2
+  3-lobe localization contrast max(|psi0|^2)/min(|psi0|^2) = 1.2296  (prob in top-30% bends = 32.2% vs 30% uniform)
+  Virial n=1 loop at sigma=0.18 GeV^2: M1 = 2126.9 MeV, L1 = 1.166 fm -> R_rms = 0.085 fm
+  Sigma-independent M*R_rms/(hbar*c):  0.9180  (vs real proton 3.9984 -> 4.36x too compact!)
+Trefoil [tight_trefoil] (a=1.35, b=0.85, scaled to r_rms=0.8409 fm):
+  Arc-length |dr/ds|-1 err:         2.18e-06;  120-deg symmetry err (kappa/prob): 1.12e-14 / 1.22e-10
+  Loop length L = 12.368 fm,  max non-overlapping tube radius r_tube <= 0.220 fm
+  Tension energy alone at r_p=0.84 fm: sigma*L = 11.28 GeV (12.0x proton mass!)
+  Exner-Seba ground E0 = -0.6906 fm^-2 (< 0 bound: True),  E1,2 (deg) = -0.4447, -0.4447 fm^-2
+  3-lobe localization contrast max(|psi0|^2)/min(|psi0|^2) = 1.5587  (prob in top-30% bends = 34.8% vs 30% uniform)
+  Virial n=1 loop at sigma=0.18 GeV^2: M1 = 2126.9 MeV, L1 = 1.166 fm -> R_rms = 0.079 fm
+  Sigma-independent M*R_rms/(hbar*c):  0.8544  (vs real proton 3.9984 -> 4.68x too compact!)
+
+==============================================================================
+PART 4: HEAD-TO-HEAD SCATTERING TEST (ELASTIC G_E, HIGH-Q^2 DIS & NEUTRON)
+==============================================================================
+Elastic Form Factor G_E^p(Q) comparison (all matched to r_p = 0.8409 fm):
+  Q (fm^-1) | Q^2 (GeV^2) | Dipole (Exp) | C (Salpeter) |  A (Trefoil) | A (r_t=0.15)
+       0.00 |       0.000 |      1.00000 |      1.00000 |      1.00000 |      1.00000
+       0.50 |       0.010 |      0.97118 |      0.97108 |      0.97089 |      0.96816
+       1.00 |       0.039 |      0.89180 |      0.89043 |      0.88768 |      0.87775
+       2.00 |       0.156 |      0.65489 |      0.64041 |      0.61066 |      0.58379
+       3.00 |       0.350 |      0.42700 |      0.38807 |      0.30691 |      0.27735
+       4.00 |       0.623 |      0.26493 |      0.20777 |      0.10004 |      0.08356
+       5.00 |       0.973 |      0.16349 |      0.10277 |      0.02782 |      0.02100
+       7.50 |       2.190 |      0.05372 |      0.01595 |      0.05848 |      0.03106
+      10.00 |       3.894 |      0.02105 |      0.00292 |     -0.02696 |     -0.00875
+      15.00 |       8.761 |      0.00492 |      0.00024 |     -0.02633 |     -0.00209
+
+Oscillation / zero-crossing diagnostic (real proton G_E^p stays > 0 through Q^2 ~ 8 GeV^2):
+  Mechanism A (rigid trefoil loop):     min G_E = -0.0270 (UNPHYSICAL ZERO CROSSING!)
+  Mechanism C (rigid fixed-R tripod):   min G_E = -0.2078 (fixed-R also crosses zero)
+  Mechanism C (quantum Salpeter cloud): min G_E(Q<=7.5) = +0.0160 (stays positive!)
+
+High-Q^2 Incoherent / DIS Scattering & Neutron Internal Charge Test:
+  Mechanism C incoherent point-throat sum: S_inc(p) = 1.0000, S_inc(n) = 0.6667 (flat Bjorken plateau, 3 spin-1/2 centers!)
+  Mechanism A transverse tube suppression at Q=15 fm^-1 (r_tube=0.15 fm): |f_tube|^2 = 6.3297e-03 (158x suppressed; and 1 loop != 3 pointlike quarks!)
+  Mechanism A symmetric neutral trefoil:   G_E^n(Q) === 0, <r_n^2> === 0 (FAILS JLab/PDG!)
+  Mechanism C neutron (R_u=0.769 fm, R_d=0.875 fm, 13% split): <r_n^2> = -0.1161 fm^2 (PDG -0.1161), peak G_E^n = +0.0571 (matches JLab +0.04..0.06!)
+
+==============================================================================
+TEST A VS C COMPLETE: 25/25 checks passed | Verdict: MECHANISM_C_WINS_MECHANISM_A_KILLED_BY_SCATTERING
+==============================================================================
+Saved JSON to: /var/projects/toy_physics/_scratch/substructure_gates/test_A_vs_C_results.json

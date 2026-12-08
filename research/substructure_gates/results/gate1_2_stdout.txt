@@ -1,0 +1,105 @@
+==============================================================================
+PART 1: CONTINUITY, FLUX DIVERGENCE & 4D HARMONIC BULK EXTENSION (TEST 1A)
+==============================================================================
+3D div(v) for v_r = -A r^(-p):           A*r**(-p - 1)*(p - 2)
+  p=2 (3D incompressible sink):          0
+  p=1/2 (PG v_r = -sqrt(2GM/r)):         -3*sqrt(2)*sqrt(G)*sqrt(M)/(2*r**(3/2))  (NEGATIVE everywhere!)
+4D div(v) for v_R = -A R^(-p), p=3:      0
+Total PG empty-space fluid loss in r<R:  4*sqrt(2)*pi*sqrt(G)*sqrt(M)*R**(3/2)*rho0  -> infinity as R^(3/2)
+Zero-sink compressible steady rho(r):    rho(r) ~ r^(-3/2), d(ln rho)/dr = -3/(2*r) < 0
+Barotropic Bernoulli (weak field):       d(ln rho)/dr = G*M/(c0**2*r**2) > 0 (OPPOSITE SIGN!)
+4D harmonic extension Phi4(R4, th):      -4*sqrt(G)*sqrt(M)*sqrt(R4)*sin(3*th/2)/sin(th)
+  4D Laplacian lap4(Phi4):               0
+  Axis limit th->0 (r=0, w>0):           -6*sqrt(G)*sqrt(M)*sqrt(R4)  (regular!)
+  Brane value Phi4(r, w=0):              -2*sqrt(2)*sqrt(G)*sqrt(M)*sqrt(r)  (matches PG phi = -2*sqrt(2)*sqrt(G)*sqrt(M)*sqrt(r))
+  Brane radial velocity v_r(r, 0):       -sqrt(2)*sqrt(G)*sqrt(M)/sqrt(r)
+  Normal bulk velocity v_w(r, 0+):       -3*sqrt(2)*sqrt(G)*sqrt(M)/sqrt(r)  (RATIO v_w / |v_r| = -3)
+  Integrated 2-sided bulk flux in r<R:   -48*sqrt(2)*pi*sqrt(G)*sqrt(M)*R**(5/2)*rho0/5  -> diverges as R^(5/2)!
+  Slab-continuity ratio (-2 v_w / div3): -4*r  (NEGATIVE! 4D harmonic inflow has OPPOSITE sign to brane depletion!)
+
+==============================================================================
+PART 2: BAROTROPIC SUPERFLUID ACOUSTIC METRIC & EXACT PPN (gamma, beta)
+==============================================================================
+BARE acoustic PG metric (Omega = 1):
+  U_eff / (GM/c0^2 r) = n/2 + 1/2
+  gamma_PPN(n)        = 2/(n + 1)
+  beta_PPN(n)         = 2/(n + 1)
+    n=1 (isothermal):       gamma = 1,  beta = 1
+    n=2 (GP BEC, P~rho^2):  gamma = 2/3,  beta = 2/3
+    n=5/3 (ideal gas):      gamma = 3/4,  beta = 3/4
+
+FIXED-CAVITY trapped-wave metric (omega_rest ~ c_s(r), Omega = c_s^-2):
+  U_eff/(GM/r) = 1,  gamma(n) = n/2 + 1/2,  beta(n) = 2 - n
+    n=1 (isothermal):       gamma = 1,  beta = 1
+    n=2 (GP BEC, P~rho^2):  gamma = 3/2,  beta = 0
+
+FULL UNRUH acoustic PG metric (Omega_d = (rho/c_s)^(2/(d-1))):
+  d=3: U_eff/(GM/r) = n/4 + 5/4,  gamma(n) = (n + 1)/(n + 5),  beta(n) = (-n**2 - 2*n + 47)/(n + 5)**2
+    n=1 (isothermal, d=3):  gamma = 1/3,  beta = 11/9
+    n=2 (GP BEC, d=3):      gamma = 3/7,  beta = 39/49
+    n=3 (stiff, d=3):       gamma = 1/2,  beta = 1/2
+  d=4: U_eff/(GM/r) = n/3 + 1,  gamma(n) = 1/2,  beta(n) = (-n**2 + 3*n + 36)/(2*(n + 3)**2)
+  Solutions of gamma_Unruh = 1:  d=3 => n = [];  d=4 => n = []
+  Null ray check [PG_n1_isothermal]: num=4.000022231665e-06, pred=4.000000000000e-06, rel_err=5.56e-06
+  Null ray check [PG_n2_GP_BEC]: num=5.000020301349e-06, pred=5.000000000000e-06, rel_err=4.06e-06
+  Null ray check [PG_n53_ideal]: num=4.666703438350e-06, pred=4.666666666667e-06, rel_err=7.88e-06
+  Branch A (3D incompressible sink v_r ~ r^-2): exact coeff = 15*pi/16 * A^2/b^4
+    b=10: num=7.3637748187e-05, pred=7.3631077819e-05, rel_err=9.06e-05
+    bending slope d(ln dth)/d(ln b) = -4.000116 (exact weak-field -4.0!)
+
+==============================================================================
+PART 3: TWO-BODY SUPERPOSITION, CAUSTIC TOPOLOGY & LENSE-THIRRING CURL (TEST 1C)
+==============================================================================
+Linear PG velocity superposition (v = v1 + v2):
+  Far-field effective mass M_eff = 2*sqrt(M1)*sqrt(M2) + M1 + M2  (vs true M1 + M2!)
+  For N identical masses m:        M_eff = N^2 * m = N * M_true  (violates 0PN additivity by factor N!)
+  Equal-mass midpoint potential:   Phi_PG(0) = 0  (vs Newton = -4*G*m/d_sep; REPULSIVE BARRIER!)
+  Numerical binary acceleration ratio a_PG / a_Newton at r=50d: 1.99940005 (expected ~2.0000!)
+
+Nonlinear eikonal patching |grad phi|^2 = 2 U:
+  Smooth C^1 solution at midpoint: |v(0)|^2 = 0 != 2 U(0) = 8*G*m/d_sep (IMPOSSIBLE)
+  Viscosity caustic jump at x=0:   Delta v_x(0) = 4*sqrt(2)*sqrt(G)*sqrt(m)/sqrt(d_sep) (codim-1 shock sheet across entire midplane!)
+
+Lense-Thirring frame-dragging vorticity check (r > 0):
+  curl(v_LT) = (+1) * (2G / (c^2 r^3)) * [3 (J.r_hat) r_hat - J]
+  On spin axis (0, 0, r): curl(v_LT) = [0, 0, 4*G*Jz/(c_sym**2*r**3)]  (!= 0 everywhere outside body!)
+
+==============================================================================
+PART 4: MOVING-SOURCE PREFERRED-FRAME 0PN/1PN DESTRUCTION (TEST 1D)
+==============================================================================
+Moving PG river v(x, t) = v_PG(x - u t) exact leading acceleration:
+  xddot = -(GM / R^2) R_hat + sqrt(2GM / R^3) * [u - (3/2)(u.R_hat) R_hat]
+  Earth orbit (v_orb=29.78 km/s) at u_CMB=369.82 km/s:
+    |a_PF| / |a_Newton| (parallel to u):      8.78x Newtonian gravity! (scales as R^(-3/2)!)
+    |a_PF| / |a_Newton| (perpendicular to u): 17.56x Newtonian gravity! (scales as R^(-3/2)!)
+
+Full relativistic PG geodesic ODE verification (v_orb/c = 1e-3, 1 orbit):
+  u/v_orb = 0.0: ax(0) = +0.000e+00, ay(0) = -1.00000000, max |dR/R0| = 1.162e-12 (stable circular!)
+  u/v_orb = 0.1: ax(0) = +0.14142112 (pred +0.14142136, rel_err=1.70e-06), max |dR/R0| = 0.6397
+  u/v_orb = 1.0: ax(0) = +1.41421358 (pred +1.41421356, rel_err=1.33e-08), max |dR/R0| = 3.0921 (R(T)=4.09, UNBOUND!)
+
+True Lorentz-boosted PG metric (spatial anisotropy required at O(eps^2) = Newtonian order!):
+  g_00 = eps_s**2*(2*u_s*vx_s + vx_s**2 + vy_s**2 + vz_s**2) - 1
+  g_xx = 2*eps_s**2*u_s*vx_s + 1  (NON-FLAT at O(u*v/c^2) = O(eps^2)!)
+  g_xy = eps_s**2*u_s*vy_s  (OFF-DIAGONAL SHEAR at O(u*v/c^2) = O(eps^2)!)
+  g_yy = 1
+
+After full (t, x) gauge map from TRUE Lorentz-boosted PG to boosted Schwarzschild:
+  g_00' = eps_s**2*vx_s**2 + eps_s**2*vy_s**2 + eps_s**2*vz_s**2 - 1  (2 u vx CANCELS EXACTLY! Pure Newtonian -1 + v^2!)
+  g_0x' = 0
+  g_xx' = eps_s**2*vx_s**2 + 1  (Recovers static Schwarzschild 1 + vx^2!)
+  g_xy' = eps_s**2*vx_s*vy_s  (Recovers static Schwarzschild vx*vy!)
+
+==============================================================================
+PART 5: LOCKED REPO CROSS-CHECKS (EP, SPIN-2, MIXED INFLOW) & GATE 1 SUMMARY
+==============================================================================
+Locked cross-checks:
+  Mixed lattice + direct inflow Cassini cap (gamma = 1 - 2f):  f <= 1.15e-05
+  Scalar PV (g_0i = 0 in preferred frame, gamma = 1):          alpha_1 = -8, alpha_2 = -1
+  Experimental bounds:  |alpha_1| < 4e-5, |alpha_2| < 2e-9, |gamma-1| < 2.3e-5, MICROSCOPE < 1e-15
+  Spin-2 GW census (Paper 2 / Stage 1A / 1D / M1d):            0 helicity-+/-2 modes in fluid/elastic brane
+
+==============================================================================
+GATE 1 VERIFICATION COMPLETE: 49/49 checks passed | Verdict: KILLED_BOTH_DRAINING_FLOW_BRANCHES
+==============================================================================
+Saved results JSON to: /var/projects/toy_physics/_scratch/substructure_gates/gate1_results.json

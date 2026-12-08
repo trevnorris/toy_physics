@@ -1,0 +1,70 @@
+==============================================================================
+PART 1: DIRECT 2D (x, w) BOUNCING-RAY SIMULATION IN A w-PROTRUDING THROAT
+==============================================================================
+2D w-throat ray simulation (width 2a=0.1, depth L_w=1.0, g=0.001, T=2000.0):
+  Cap bounces (w=0, L_w):          1999
+  Side-wall hits (left / right):   100 / 0  (whispering-gallery trapped on near wall!)
+  Max ray Hamiltonian error:       9.992e-15
+  Time-averaged horizontal force:  F_avg = -1.000016667445e-03
+  Leading prediction (-g * E0):    F_0   = -1.000000000000e-03  (ratio = 1.0000166674)
+  Refined pred (<x> = -a/3):       F_ref = -1.000016666944e-03  (ratio = 1.0000000005)
+  Prior E-probe horizontal ratio:  1.0000000017
+
+==============================================================================
+PART 2: MOVING w-THROAT KINEMATICS, SR TIME DILATION & WALL-SQUEEZING TEST
+==============================================================================
+Fixed-L_w orthogonal w-bouncing wave moving at velocity v along the brane:
+  Vertical speed v_w:       sqrt(c**2 - v**2)
+  Bounce clock dilation:    f(v)/f(0) = sqrt(c**2 - v**2)/c  (EXACT 1/gamma with NO L_w contraction!)
+  Wave energy E(v):         J*c**2*sqrt(1/(c**2 - v**2))/L  (EXACT gamma * E0)
+  Wave momentum p(v):       J*v/(L*sqrt(c**2 - v**2))  (EXACT gamma * m0 * v)
+  Longitudinal inertia:     dp/dv = J*c**2/(L*(c**2 - v**2)**(3/2))  (EXACT gamma^3 * m0, ZERO steady drag!)
+
+Dynamic virial throat length L_w(v) comparison:
+  (A) Non-relativistic wall (H_wall = sig * L, zero wall inertia):
+      Squeezed throat length: L_NR(v)/L0 = -(c**2 - v**2)**(1/4)/sqrt(c)  (shrinks by 1/sqrt(gamma)!)
+      Energy expansion:       H_NR/E0    = -1 - v**2/(4*c**2) - 9*v**4/(32*c**4)  (kinetic term is 1/4 v^2/c^2 instead of 1/2!)
+      Inertial/rest mass:     m_in / (E0/c^2) = -1/2  (ONLY 1/2! Violates E=mc^2 by 2x!)
+      Clock dilation ratio:   f_NR(v)/f0 = -(c**2 - v**2)**(1/4)/sqrt(c)  (gamma^(-1/2), FAILS SR time dilation!)
+  (B) Relativistic brane wall (L_wall = -sig * L * sqrt(1 - v^2/c^2)):
+      Throat length:          L_rel(v)/L0 = 1  (constant, no squeezing!)
+      Total momentum:         p_rel(v)    = 1 * gamma * (E0/c^2) * v
+      Total energy:           H_rel(v)    = 1 * gamma * E0
+
+==============================================================================
+PART 3: 1PN VELOCITY-DEPENDENT FORCE / 'DRAG' OF MOVING w-THROAT VS EXACT GR
+==============================================================================
+Exact all-orders Hamiltonian comparison (w-throat vs. isotropic Schwarzschild GR):
+  H_throat^2 - H_GR^2 = 0  (EXACT ALL-ORDERS IDENTITY!)
+
+Exact velocity-dependent acceleration a(v) at U0=0 (c0=1, g_acc = dU/dx):
+  General exact:            ax = g_acc*(-3*vx**2 + vy**2 + 1)
+                            ay = -4*g_acc*vx*vy
+  1PN expansion:            ax = -3*g_acc*vx**2 + g_acc*vy**2 + g_acc
+                            ay = -4*g_acc*vx*vy
+  Transverse (v perp g):    ax = g_acc*(vy**2 + 1)  (v=0 -> 1*g;  v->c -> 2*g_acc = 2*g light bending!)
+  Longitudinal (v || g):    ax = g_acc*(1 - 3*vx**2)  (exact GR radial coordinate braking at v^2/c^2!)
+  Time-reversal symmetry (v -> -v): a(-v) == a(+v) is True (100% CONSERVATIVE, ZERO DRAG!)
+
+==============================================================================
+PART 4: DRAG BUDGET — NON-DRAINING CASE 1 w-THROAT VS. DRAINING MOUTH
+==============================================================================
+Naive draining-mouth momentum-accretion drag (F = -D * v):
+  At rho0 = 5.0e+03 kg/m^3:  D/M = 2.0478e-03 s^-1  =>  stopping time tau = 488.3 s (8.14 min!)
+Non-draining Case 1 w-protruding throat (D = 0):
+  Accretion drag:               0 (no fluid intake!)
+  Uniform-space wave drag:      0 (exact waveguide momentum conservation)
+  Inviscid bulk fluid drag:     0 for v < c_bulk (D'Alembert / Landau superfluidity)
+  Gravitational 1PN force:      100% conservative (a(-v) = a(+v), exact GR)
+  ONLY TWO real remaining drag/damping hazards to guard against:
+    (1) Bulk acoustic radiation if the w-standing wave shakes the protruding wall in a GAPLESS bulk;
+    (2) Non-covariant wall tension (gives 1/2 inertia, L_w ~ gamma^(-1/2) squeezing, wrong time dilation).
+
+==============================================================================
+w-THROAT REASSESSMENT COMPLETE: 16/20 checks passed
+==============================================================================
+  FAILED: part2_sr_energy -> J*c**2*sqrt(1/(c**2 - v**2))/L
+  FAILED: part2_nr_wall_squeezing_exact -> -(c**2 - v**2)**(1/4)/sqrt(c)
+  FAILED: part2_nr_wall_half_inertia -> -1/2
+  FAILED: part2_nr_wall_wrong_clock -> -(c**2 - v**2)**(1/4)/sqrt(c)
+Saved JSON to: /var/projects/toy_physics/_scratch/substructure_gates/w_throat_reassessment.json

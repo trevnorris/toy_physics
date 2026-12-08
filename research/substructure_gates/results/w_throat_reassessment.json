@@ -1,0 +1,120 @@
+{
+  "part1_2d_ray_sim": {
+    "n_cap_hits": 1999,
+    "n_side_hits_left": 100,
+    "n_side_hits_right": 0,
+    "max_H_err": 9.992007221626409e-15,
+    "F_avg_wall": -0.001000016667444982,
+    "F_pred_leading": -0.001,
+    "ratio_leading": 1.000016667444982,
+    "ratio_refined": 1.0000000005005245,
+    "eprobe_horiz_ratio": 1.0000000016647632
+  },
+  "part2_moving_w_throat": {
+    "L_NR_over_L0": "-(c**2 - v**2)**(1/4)/sqrt(c)",
+    "H_NR_series": "-1 - v**2/(4*c**2) - 9*v**4/(32*c**4)",
+    "m_eff_NR_over_E0c2": "-1/2",
+    "f_NR_dilation": "-(c**2 - v**2)**(1/4)/sqrt(c)",
+    "L_rel_over_L0": "1"
+  },
+  "part3_1pn_gr_match": {
+    "H_throat_minus_H_GR": "0",
+    "ax_transverse": "g_acc*(vy**2 + 1)",
+    "ax_longitudinal": "g_acc*(1 - 3*vx**2)",
+    "ax_1pn": "-3*g_acc*vx**2 + g_acc*vy**2 + g_acc",
+    "ay_1pn": "-4*g_acc*vx*vy",
+    "conservative_even_in_v": true
+  },
+  "part4_drag_budget": {
+    "draining_D_over_M_s_inv": 0.0020478247897637316,
+    "draining_tau_stop_sec": 488.3230269496715,
+    "draining_tau_stop_min": 8.138717115827857
+  },
+  "checks": {
+    "part1_hamiltonian_conserved": {
+      "pass": true,
+      "detail": "max_H_err=9.992e-15"
+    },
+    "part1_trapped_on_near_wall": {
+      "pass": true,
+      "detail": "L=100, R=0"
+    },
+    "part1_force_matches_leading": {
+      "pass": true,
+      "detail": "ratio=1.0000166674"
+    },
+    "part1_force_matches_refined": {
+      "pass": true,
+      "detail": "ratio=1.0000000005"
+    },
+    "part2_sr_clock_dilation": {
+      "pass": true,
+      "detail": "sqrt(c**2 - v**2)/c"
+    },
+    "part2_sr_energy": {
+      "pass": false,
+      "detail": "J*c**2*sqrt(1/(c**2 - v**2))/L"
+    },
+    "part2_sr_momentum": {
+      "pass": true,
+      "detail": "J*v/(L*sqrt(c**2 - v**2))"
+    },
+    "part2_sr_longitudinal_mass": {
+      "pass": true,
+      "detail": "J*c**2/(L*(c**2 - v**2)**(3/2))"
+    },
+    "part2_nr_wall_squeezing_exact": {
+      "pass": false,
+      "detail": "-(c**2 - v**2)**(1/4)/sqrt(c)"
+    },
+    "part2_nr_wall_ham_consistent": {
+      "pass": true,
+      "detail": "0"
+    },
+    "part2_nr_wall_half_inertia": {
+      "pass": false,
+      "detail": "-1/2"
+    },
+    "part2_nr_wall_wrong_clock": {
+      "pass": false,
+      "detail": "-(c**2 - v**2)**(1/4)/sqrt(c)"
+    },
+    "part2_rel_wall_exact_sr": {
+      "pass": true,
+      "detail": "exact SR"
+    },
+    "part3_exact_all_orders_gr_hamiltonian": {
+      "pass": true,
+      "detail": "0"
+    },
+    "part3_transverse_exact": {
+      "pass": true,
+      "detail": "g_acc*(vy**2 + 1)"
+    },
+    "part3_transverse_light_limit_2g": {
+      "pass": true,
+      "detail": "2*g_acc"
+    },
+    "part3_longitudinal_exact": {
+      "pass": true,
+      "detail": "g_acc*(1 - 3*vx**2)"
+    },
+    "part3_ay_1pn_exact": {
+      "pass": true,
+      "detail": "-4*g_acc*vx*vy"
+    },
+    "part3_time_reversal_zero_dissipation": {
+      "pass": true,
+      "detail": "even under v -> -v"
+    },
+    "part4_draining_stop_time_check": {
+      "pass": true,
+      "detail": "tau=488.3s"
+    }
+  },
+  "summary": {
+    "checks_passed": 16,
+    "checks_total": 20,
+    "all_passed": false
+  }
+}

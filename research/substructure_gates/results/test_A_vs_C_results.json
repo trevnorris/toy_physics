@@ -1,0 +1,283 @@
+{
+  "part1_topology_steiner": {
+    "u1_symmetric_solutions": 0,
+    "z3_baryon_meson_ok": true,
+    "steiner_equilateral": {
+      "angles_deg": [
+        119.99999999999999,
+        119.99999999999999,
+        120.00000000000001
+      ],
+      "max_ang_err": 1.4210854715202004e-14,
+      "force_sum": 2.482534153247273e-16,
+      "L_Y": 3.0,
+      "L_Delta": 5.196152422706632,
+      "ratio": 0.5773502691896257
+    },
+    "steiner_scalene": {
+      "angles_deg": [
+        119.99999999991887,
+        120.00000000219205,
+        119.99999999788909
+      ],
+      "max_ang_err": 2.1920527615293395e-09,
+      "force_sum": 3.757011693048232e-11,
+      "L_Y": 2.2846041139145905,
+      "L_Delta": 3.964943868130356,
+      "ratio": 0.5762008719159701
+    }
+  },
+  "part2_mechanism_c": {
+    "y_graph_ks_over_pi": [
+      0.4999987148972217,
+      0.9999897191950888,
+      0.9999897191982885,
+      1.4999653024132826,
+      1.9999177543114877,
+      1.9999177543132045
+    ],
+    "meson_graph_ks_over_pi": [
+      0.4999987148966353,
+      0.9999897191918508,
+      1.4999653024129422,
+      1.9999177543100815,
+      2.499839365004137,
+      2.9997224250809205
+    ],
+    "C1_M_B_MeV": 1841.9880743036792,
+    "C1_M_M_MeV": 1503.9769647786004,
+    "C1_R_B_fm": 0.33654994873625543,
+    "C1_MB_over_MM": 1.224744871391589,
+    "C2_M_B_MeV": 3190.4169316299285,
+    "C2_M_M_MeV": 2126.9446210866195,
+    "C2_R_B_fm": 0.5829216104958954,
+    "C2_MB_over_MM": 1.5,
+    "salpeter_B_E0_MeV": 1640.4976735043515,
+    "salpeter_B_E1_MeV": 2447.1675432821144,
+    "salpeter_B_R_rms_fm": 0.33491149181310625,
+    "salpeter_MB_over_MM": 1.224750547415914,
+    "salpeter_E1_over_E0": 1.491722653927691,
+    "salpeter_dynamic_mass_frac": 0.9935995032668529
+  },
+  "part3_mechanism_a_trefoil": {
+    "moderate_trefoil": {
+      "L_fm_at_rp": 11.511173950036154,
+      "max_r_tube_fm": 0.3001315655528798,
+      "E_tension_at_rp_GeV": 10.500395368166835,
+      "E0_fm_inv2": -0.6192748443134016,
+      "E1_fm_inv2": -0.32425160658496005,
+      "E2_fm_inv2": -0.3242516065837614,
+      "prob_contrast_max_over_min": 1.2296022027502485,
+      "frac_in_top30_bends": 0.32211613486213986,
+      "virial_n1_M_MeV": 2126.9446210866195,
+      "virial_n1_R_rms_fm": 0.08516573277297386,
+      "dimless_MR_n1": 0.9179829177702107,
+      "dimless_MR_proton": 3.9984036810406693
+    },
+    "tight_trefoil": {
+      "L_fm_at_rp": 12.367642748767114,
+      "max_r_tube_fm": 0.22041141209453996,
+      "E_tension_at_rp_GeV": 11.28165895137815,
+      "E0_fm_inv2": -0.6905913282553785,
+      "E1_fm_inv2": -0.44467532566404444,
+      "E2_fm_inv2": -0.4446753256634362,
+      "prob_contrast_max_over_min": 1.558660866912579,
+      "frac_in_top30_bends": 0.34753404604050553,
+      "virial_n1_M_MeV": 2126.9446210866195,
+      "virial_n1_R_rms_fm": 0.07926794009551458,
+      "dimless_MR_n1": 0.8544118927325921,
+      "dimless_MR_proton": 3.9984036810406693
+    }
+  },
+  "part4_scattering_and_neutron": {
+    "Q_grid_fm_inv": [
+      0.0,
+      0.5,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      7.5,
+      10.0,
+      15.0
+    ],
+    "Q2_GeV2": [
+      0.0,
+      0.009734484298445496,
+      0.03893793719378198,
+      0.15575174877512793,
+      0.3504414347440379,
+      0.6230069951005117,
+      0.9734484298445495,
+      2.190258967150236,
+      3.893793719378198,
+      8.761035868600944
+    ],
+    "G_dipole": [
+      1.0,
+      0.9711754624158935,
+      0.8918025732310639,
+      0.6548938396803602,
+      0.42699933701542275,
+      0.2649330713676171,
+      0.1634927473727375,
+      0.05371810376526838,
+      0.021049074147978956,
+      0.004918815495736752
+    ],
+    "G_C_salpeter": [
+      1.0000000000000002,
+      0.9710801707224683,
+      0.8904299361744046,
+      0.6404097482220886,
+      0.3880717198542057,
+      0.20777275763278832,
+      0.10277119408320938,
+      0.015950079761142405,
+      0.0029222855550282137,
+      0.00024383964823260757
+    ],
+    "G_A_wire": [
+      0.9999999999999999,
+      0.9708893158880731,
+      0.8876789950042969,
+      0.6106614822680648,
+      0.306907895507236,
+      0.10004149433668759,
+      0.027818816331737686,
+      0.05848066349673617,
+      -0.026956631441630918,
+      -0.02632740223829261
+    ],
+    "G_A_tube": [
+      0.9999999999999999,
+      0.9681625260328162,
+      0.8777485696876384,
+      0.5837908393007382,
+      0.27735483742505646,
+      0.08356168012450461,
+      0.02099874424765417,
+      0.031058845936203634,
+      -0.008751536909195145,
+      -0.002094595187905728
+    ],
+    "A_min_GE": -0.026956631441630918,
+    "C_salp_min_GE_Qle75": 0.015950079761142405,
+    "A_tube_suppression_Q15": 0.006329715427485747,
+    "C_S_inc_proton": 1.0,
+    "C_S_inc_neutron": 0.6666666666666667,
+    "C_neutron_Ru_fm": 0.7687735752482651,
+    "C_neutron_Rd_fm": 0.8747358515574859,
+    "C_neutron_r2_fm2": -0.1160999836269383,
+    "C_neutron_GE_peak": 0.05709170509838882
+  },
+  "checks": {
+    "part1_u1_forbids_symmetric_y_junction": {
+      "pass": true,
+      "detail": "n_sol=0"
+    },
+    "part1_z3_allows_baryon_and_meson": {
+      "pass": true,
+      "detail": "Z3 mod 3"
+    },
+    "part1_steiner_equilateral_120deg": {
+      "pass": true,
+      "detail": "err=1.42e-14"
+    },
+    "part1_steiner_scalene_120deg": {
+      "pass": true,
+      "detail": "err=2.19e-09, ratio=0.5762"
+    },
+    "part1_em_charge_closure": {
+      "pass": true,
+      "detail": "Qp=1, Qn=0, Qpi+=1"
+    },
+    "part2_y_graph_eigenvalues_exact": {
+      "pass": true,
+      "detail": "max_rel_err=4.11e-05"
+    },
+    "part2_meson_graph_eigenvalues_exact": {
+      "pass": true,
+      "detail": "max_rel_err=9.25e-05"
+    },
+    "part2_c1_ratio_sqrt_3_2": {
+      "pass": true,
+      "detail": "sqrt(6)/2"
+    },
+    "part2_c2_ratio_3_2": {
+      "pass": true,
+      "detail": "3/2"
+    },
+    "part2_salpeter_virial_theorem": {
+      "pass": true,
+      "detail": "T/V=1.0003"
+    },
+    "part2_salpeter_dynamic_mass_gt_95pct": {
+      "pass": true,
+      "detail": "frac=0.9936"
+    },
+    "part2_salpeter_mass_ratio_matches_sqrt32": {
+      "pass": true,
+      "detail": "ratio=1.2248"
+    },
+    "part3_moderate_trefoil_unit_speed": {
+      "pass": true,
+      "detail": "err=2.21e-06"
+    },
+    "part3_moderate_trefoil_120deg_symmetry": {
+      "pass": true,
+      "detail": "1.64e-14"
+    },
+    "part3_moderate_trefoil_exner_seba_bound": {
+      "pass": true,
+      "detail": "E0=-0.6193"
+    },
+    "part3_moderate_trefoil_compactness_mismatch": {
+      "pass": true,
+      "detail": "tref=0.9180 vs p=3.9984"
+    },
+    "part3_tight_trefoil_unit_speed": {
+      "pass": true,
+      "detail": "err=2.18e-06"
+    },
+    "part3_tight_trefoil_120deg_symmetry": {
+      "pass": true,
+      "detail": "1.12e-14"
+    },
+    "part3_tight_trefoil_exner_seba_bound": {
+      "pass": true,
+      "detail": "E0=-0.6906"
+    },
+    "part3_tight_trefoil_compactness_mismatch": {
+      "pass": true,
+      "detail": "tref=0.8544 vs p=3.9984"
+    },
+    "part4_radius_matched_A_and_C": {
+      "pass": true,
+      "detail": "rA=0.8409, rC=0.8409"
+    },
+    "part4_trefoil_unphysical_zero_crossing": {
+      "pass": true,
+      "detail": "min=-0.0270"
+    },
+    "part4_salpeter_C_positive_monotone_band": {
+      "pass": true,
+      "detail": "min=0.0160"
+    },
+    "part4_C_incoherent_sum_exact": {
+      "pass": true,
+      "detail": "p=1.0, n=0.6666666666666667"
+    },
+    "part4_neutron_r2_exact_match": {
+      "pass": true,
+      "detail": "r2=-0.1161, peak=0.0571"
+    }
+  },
+  "summary": {
+    "checks_passed": 25,
+    "checks_total": 25,
+    "all_passed": true,
+    "verdict": "MECHANISM_C_WINS_MECHANISM_A_KILLED_BY_SCATTERING"
+  }
+}

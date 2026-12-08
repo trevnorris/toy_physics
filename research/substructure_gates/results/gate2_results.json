@@ -1,0 +1,180 @@
+{
+  "part1_superfluid_vortex": {
+    "dof_4d_theta": 1,
+    "dof_4d_KR": 1,
+    "dof_4d_Maxwell": 2,
+    "dof_5d_Maxwell": 3,
+    "mu_vort": "log((R_cut/xi)**(pi*f**2*n_sym**2))",
+    "E_unhiggsed_vort": "R_sep*log((R_sep/xi)**(pi*f**2*n_sym**2))",
+    "G4_unconfined": "1/(4*pi**2*r**2)"
+  },
+  "part2_slab_maxwell": {
+    "pmc_n0_massless_photons": 2,
+    "pmc_n1_proca_dofs": 3,
+    "pmc_m1_H": 3.1415926535897913,
+    "unconfined_5d_massless_dofs": 3,
+    "pec_photon_gap_H": 3.1415603554869085,
+    "neu_evals_over_pi2": [
+      1.0371664764362583e-12,
+      0.9999794384939212,
+      3.9996710240115214,
+      8.99833462753683
+    ],
+    "dir_evals_over_pi2": [
+      0.9999794384947885,
+      3.9996710240123776,
+      8.998334627539522,
+      15.994736903630063
+    ]
+  },
+  "part3_coulomb_crossover": {
+    "Phi_exact": "coth(pi*R_s/H_s)/(4*pi*H_s*R_s)",
+    "crossover_table": [
+      {
+        "R_over_H": 0.05,
+        "dev_from_3D_Coulomb": 5.418471674585137,
+        "dev_from_4D_G4": 0.008211173007542195,
+        "img_rel_err": 3.477830785737333e-16
+      },
+      {
+        "R_over_H": 0.2,
+        "dev_from_3D_Coulomb": 0.7956760973950604,
+        "dev_from_4D_G4": 0.12825656716062245,
+        "img_rel_err": 1.5538964975112783e-16
+      },
+      {
+        "R_over_H": 0.5,
+        "dev_from_3D_Coulomb": 0.09033141072736828,
+        "dev_from_4D_G4": 0.7126885749596479,
+        "img_rel_err": 3.1989067394489246e-16
+      },
+      {
+        "R_over_H": 1.0,
+        "dev_from_3D_Coulomb": 0.003741873197321363,
+        "dev_from_4D_G4": 2.153348094937163,
+        "img_rel_err": 2.0849195940576047e-15
+      },
+      {
+        "R_over_H": 2.0,
+        "dev_from_3D_Coulomb": 6.974709035718122e-06,
+        "dev_from_4D_G4": 5.283229130568921,
+        "img_rel_err": 1.4125768893807018e-14
+      },
+      {
+        "R_over_H": 5.0,
+        "dev_from_3D_Coulomb": 4.5560282255237754e-14,
+        "dev_from_4D_G4": 14.707963267949683,
+        "img_rel_err": 2.138499372841445e-13
+      },
+      {
+        "R_over_H": 10.0,
+        "dev_from_3D_Coulomb": 0.0,
+        "dev_from_4D_G4": 30.415926535897935,
+        "img_rel_err": 1.7020798270282124e-12
+      }
+    ],
+    "H0_m_at_1TeV": 6.199209919796971e-19,
+    "m1_TeV_at_1e19m": 6.19920991979697
+  },
+  "part4_coexistence_rg": {
+    "b0_qed_1e": "-4/3",
+    "b0_qed_sm": "-32/3",
+    "b0_qcd_nf6": "7",
+    "b0_qcd_nf3": "9",
+    "Lambda_1loop_GeV": 0.08782708014552361,
+    "r_conf_fm": 2.246766943328212
+  },
+  "part5_fractional_charge_data": {
+    "dis_ratio_frac": 0.2777777777777778,
+    "dis_ratio_int": 0.5,
+    "R_uds_frac": 2.0,
+    "R_udsc_frac": 3.3333333333333335,
+    "Rgg_uds_frac": 0.6666666666666666,
+    "Rgg_uds_int": 4.0,
+    "Rgg_udsc_frac": 1.2592592592592593,
+    "Rgg_udsc_int": 6.0
+  },
+  "checks": {
+    "part1_4d_kalb_ramond_duality_only_1_dof": {
+      "pass": true,
+      "detail": "theta=1, B=1, A=2"
+    },
+    "part1_5d_unconfined_maxwell_3_dofs": {
+      "pass": true,
+      "detail": "5D A=3, B=3"
+    },
+    "part1_vortex_line_tension_exact": {
+      "pass": true,
+      "detail": "log((R_cut/xi)**(pi*f**2*n_sym**2))"
+    },
+    "part1_higgsed_tube_constant_force": {
+      "pass": true,
+      "detail": "-sigma_s"
+    },
+    "part1_4d_greens_function_1_over_r2": {
+      "pass": true,
+      "detail": "lap4=0, flux=1"
+    },
+    "part2_pmc_exact_2_massless_photons": {
+      "pass": true,
+      "detail": "trans=2, gauge=1"
+    },
+    "part2_pmc_n1_3_proca_at_pi_over_H": {
+      "pass": true,
+      "detail": "n=3, m1=3.141593"
+    },
+    "part2_unconfined_5d_has_3_massless": {
+      "pass": true,
+      "detail": "n=3"
+    },
+    "part2_w_laplacian_neumann_zero_dirichlet_gapped": {
+      "pass": true,
+      "detail": "neu0=1.02e-11, dir0=3.14156, errs=(1.85e-12,5.94e-12)"
+    },
+    "part3_exact_kk_coth_identity": {
+      "pass": true,
+      "detail": "0"
+    },
+    "part3_small_R_recovers_exact_4d_G4": {
+      "pass": true,
+      "detail": "1/(4*pi**2*R_s**2)"
+    },
+    "part3_image_sum_matches_exact_coth": {
+      "pass": true,
+      "detail": "max_err=1.70e-12"
+    },
+    "part3_coulomb_exponentially_exact_at_5H": {
+      "pass": true,
+      "detail": "dev(5H)=4.556e-14"
+    },
+    "part3_H0_bound_sub_attometer": {
+      "pass": true,
+      "detail": "H0(1TeV)=6.199e-19 m, m1(1e-19m)=6.20 TeV"
+    },
+    "part4_qed_ir_free_qcd_ir_confining": {
+      "pass": true,
+      "detail": "QED=-32/3, QCD6=7"
+    },
+    "part4_qcd_confinement_scale_sub_fm": {
+      "pass": true,
+      "detail": "Lambda=0.088 GeV"
+    },
+    "part5_dis_5_18_exact": {
+      "pass": true,
+      "detail": "5/18 vs 1/2"
+    },
+    "part5_Rgg_ratio_exact": {
+      "pass": true,
+      "detail": "34/27 vs 6"
+    },
+    "part5_color_avg_blindness_verified": {
+      "pass": true,
+      "detail": "True"
+    }
+  },
+  "summary": {
+    "checks_passed": 19,
+    "checks_total": 19,
+    "all_passed": true
+  }
+}

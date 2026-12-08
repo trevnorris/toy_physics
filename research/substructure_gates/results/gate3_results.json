@@ -1,0 +1,177 @@
+{
+  "part1_u3_quotient": {
+    "u3_quotient_err": 3.554447978966673e-16,
+    "all_sm_states_valid": true,
+    "free_fractional_singlet_forbidden": true
+  },
+  "part2_bosonic_and_dyon": {
+    "alpha_m": 34.258999771,
+    "mag_to_elec_force_ratio": 4694.716261237511,
+    "screened_dyon_Lz_over_half_hbar": {
+      "xi_0.0": 1.0,
+      "xi_0.5": 0.7216320834483989,
+      "xi_1.0": 0.5284822353142307,
+      "xi_2.0": 0.29699707514508095,
+      "xi_5.0": 0.07676578544043897,
+      "xi_10.0": 0.019990012015452256
+    }
+  },
+  "part3_skyrmion_compactness": {
+    "best_lam": 1.4523000000000001,
+    "B_norm": 1.0000000000000062,
+    "M_over_M_Bogomolny": 1.2431983778048796,
+    "x_rms": 1.08406026161478,
+    "C_MR_Skyrme": 79.8077110966012,
+    "MR_proton": 3.998404056048688,
+    "MR_electron_max": 2.5896050756169176e-07,
+    "e2_proton": 19.959891491173842,
+    "e2_electron_min": 308184872.8520457
+  },
+  "part4_domain_wall_fermions": {
+    "max_clifford_err": 0.0,
+    "dirac_720deg_err": 2.4492935982947064e-16,
+    "dirac_g2_err": 0.0,
+    "mass_scan": [
+      {
+        "M0_H0": 2.0,
+        "m_transfer": 0.13794793269035055,
+        "m_secular": 0.13794793269035055,
+        "transfer_rel_err": 2.0343928980047074e-48,
+        "m_fourier": 0.13776676380806752,
+        "fourier_rel_err": 0.001313313499881876,
+        "g5_L": -0.9999999999999984,
+        "g5_R": 0.9999999999999989,
+        "w_mean_L": 1.0498977354988892,
+        "w_mean_R": -1.0498977354988854
+      },
+      {
+        "M0_H0": 4.0,
+        "m_transfer": 0.018327949005874134,
+        "m_secular": 0.018327949005874134,
+        "transfer_rel_err": 8.795371567531662e-49,
+        "m_fourier": 0.018325306728807444,
+        "fourier_rel_err": 0.0001441665439947917,
+        "g5_L": -1.0000000000000013,
+        "g5_R": 1.0000000000000013,
+        "w_mean_L": 2.00302207116044,
+        "w_mean_R": -2.0030220711604336
+      },
+      {
+        "M0_H0": 6.0,
+        "m_transfer": 0.002478797868781376,
+        "m_secular": 0.002478797868781376,
+        "transfer_rel_err": 7.932932236249734e-47,
+        "m_fourier": 0.00249245339195227,
+        "fourier_rel_err": 0.005508929688408806,
+        "g5_L": -1.0000000000000016,
+        "g5_R": 1.0000000000000016,
+        "w_mean_L": 3.00011879554517,
+        "w_mean_R": -3.000118795545173
+      },
+      {
+        "M0_H0": 10.0,
+        "m_transfer": 4.539993023036601e-05,
+        "m_secular": 4.539993023036601e-05,
+        "transfer_rel_err": 1.2128640860550795e-44
+      },
+      {
+        "M0_H0": 18.0603,
+        "m_transfer": 1.4338752499718562e-08,
+        "m_secular": 1.4338752499718562e-08,
+        "transfer_rel_err": 3.952999439156932e-37
+      }
+    ],
+    "max_transfer_err": 3.952999439156932e-37,
+    "max_fourier_err_le6": 0.005508929688408806,
+    "dirac_cone_max_err": 4.2408796164409286e-14,
+    "M0_H0_electron": 18.060306803168352,
+    "M0_electron_TeV": 35.63785806566788
+  },
+  "checks": {
+    "part1_u3_matrix_quotient_invariant": {
+      "pass": true,
+      "detail": "err=3.55e-16"
+    },
+    "part1_u3_all_sm_states_allowed": {
+      "pass": true,
+      "detail": "10/10 SM states"
+    },
+    "part1_u3_forbids_free_fractional_singlet": {
+      "pass": true,
+      "detail": "t=0, Q=1/3 forbidden"
+    },
+    "part2_bosonic_so3_2pi_plus_one": {
+      "pass": true,
+      "detail": "err=4.44e-16"
+    },
+    "part2_spinor_su2_720deg": {
+      "pass": true,
+      "detail": "2pi=1.22e-16, 4pi=2.45e-16"
+    },
+    "part2_dyon_angular_integrals_exact": {
+      "pass": true,
+      "detail": "closed=2*(-xi_s + exp(xi_s) - 1)*exp(-xi_s)/xi_s**2"
+    },
+    "part2_dyon_magnetic_force_4694x": {
+      "pass": true,
+      "detail": "ratio=4694.7"
+    },
+    "part2_screened_dyon_loses_half_integer_spin": {
+      "pass": true,
+      "detail": "xi=1:0.528482, xi=10:0.019990, quad_err=5.55e-16"
+    },
+    "part3_skyrme_bogomolny_identity_exact": {
+      "pass": true,
+      "detail": "diff=6*Fp_s*sin(F_s)**2, int=3*pi"
+    },
+    "part3_skyrme_baryon_number_1": {
+      "pass": true,
+      "detail": "B=1.0000000000"
+    },
+    "part3_skyrme_near_exact_anw": {
+      "pass": true,
+      "detail": "ratio=1.2432"
+    },
+    "part3_skyrme_electron_coupling_blowup": {
+      "pass": true,
+      "detail": "e2_min=3.08e+08"
+    },
+    "part4_cl5_clifford_exact": {
+      "pass": true,
+      "detail": "cliff=0.00e+00"
+    },
+    "part4_dirac_720deg_exact": {
+      "pass": true,
+      "detail": "2pi=1.22e-16"
+    },
+    "part4_dirac_g_equals_2_exact": {
+      "pass": true,
+      "detail": "err=0.00e+00"
+    },
+    "part4_transfer_matrix_matches_secular_to_1e12": {
+      "pass": true,
+      "detail": "max_tm_err=3.95e-37"
+    },
+    "part4_fourier_matches_secular_le6": {
+      "pass": true,
+      "detail": "max_fft_err=5.51e-03"
+    },
+    "part4_chiral_faces_separated": {
+      "pass": true,
+      "detail": "wL=3.000, wR=-3.000"
+    },
+    "part4_exact_relativistic_dirac_cone": {
+      "pass": true,
+      "detail": "max_cone_err=4.24e-14"
+    },
+    "part4_electron_hierarchy_self_consistent": {
+      "pass": true,
+      "detail": "x=18.0603, M0=35.64 TeV"
+    }
+  },
+  "summary": {
+    "checks_passed": 20,
+    "checks_total": 20,
+    "all_passed": true
+  }
+}

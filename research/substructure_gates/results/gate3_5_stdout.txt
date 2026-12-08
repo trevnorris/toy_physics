@@ -1,0 +1,53 @@
+==============================================================================
+PART 1: U(3) = [SU(3) x U(1)] / Z_3 SINGLE-LINK CHARGE-TRIALITY LOCK
+==============================================================================
+U(3) matrix center-quotient invariance error: 3.55e-16, |det(V_k)-1| max err: 1.65e-15
+All 10 SM color-triality / EM-charge states satisfy (3*Q_EM + t) = 0 (mod 3): True
+Isolated color-singlet fractional charge (t=0, Q=+1/3) forbidden by U(3):     True
+  Honest scope: U(3) locks Q_EM mod 1 to triality (-t/3 mod 1); the +1 split (Q_u - Q_d = 1) requires weak isospin SU(2)_L.
+
+==============================================================================
+PART 2: BOSONIC STANDING WAVES & CHARGE-MONOPOLE DYON KILL TEST (TEST 3A)
+==============================================================================
+360-deg rotation check: bosonic SO(3) |R(2pi) - I| = 4.44e-16 (+1 ALWAYS!)
+Spin-1/2 SU(2) check:   |U(2pi) + I| = 1.22e-16 (-1!),  |U(4pi) - I| = 2.45e-16 (+1!)
+
+EM Dyon spin-from-isospin check:
+  Unscreened minimal Dirac dyon (n_D=1): L_z(0) = -(1/2)*hbar (unscreened limit ratio = 1)
+  Magnetic coupling alpha_m = 34.26,  magnetic/electric force ratio = 4694.7x  (KILLS EM dyon electron!)
+  Exact screened ratio L_z(xi)/L_z(0) = 2*(-xi_s + exp(xi_s) - 1)*exp(-xi_s)/xi_s**2  (decays as 2/xi^2; note radial field needs compensating magnetic charge):
+    mu*d =  0.0  =>  L_z(mu*d) / L_z(0) = 1.000000  (quad diff = 0.00e+00)
+    mu*d =  0.5  =>  L_z(mu*d) / L_z(0) = 0.721632  (quad diff = 5.55e-16)
+    mu*d =  1.0  =>  L_z(mu*d) / L_z(0) = 0.528482  (quad diff = 2.22e-16)
+    mu*d =  2.0  =>  L_z(mu*d) / L_z(0) = 0.296997  (quad diff = 1.11e-16)
+    mu*d =  5.0  =>  L_z(mu*d) / L_z(0) = 0.076766  (quad diff = 3.05e-16)
+    mu*d = 10.0  =>  L_z(mu*d) / L_z(0) = 0.019990  (quad diff = 1.28e-16)
+
+==============================================================================
+PART 3: BOSONIC TOPOLOGICAL SKYRMION / HOPFION SOLITON COMPACTNESS KILL (TEST 3B)
+==============================================================================
+SU(2) B=1 Skyrmion (Atiyah-Manton profile, lam=1.4523):
+  Baryon number B = 1.0000000000,  M_Sk / M_Bogomolny = 1.2432 (exact B=1 hedgehog = 1.2322)
+  Dimensionless M_Sk * R_B = 79.81 / e_Sk^2  (F_pi cancels identically!)
+  Proton   (M*r = 3.9984):          needs e_Sk^2 = 19.96 (e_Sk = 4.47; ANW classic e=5.45 -> e^2=29.7 -> VIABLE!)
+  Electron (M*r < 2.590e-07):    needs e_Sk^2 > 3.08e+08  (8 ORDERS OF MAGNITUDE PAST SEMICLASSICAL BREAKDOWN!)
+
+==============================================================================
+PART 4: SURVIVING MECHANISM — 4+1D DOMAIN-WALL CHIRAL FERMIONS ON BILAYER H_0
+==============================================================================
+Exact 4+1D Bilayer Domain-Wall Chiral Fermion Spectrum (M_0 = 1):
+  Exact continuum secular equation: m_eff = M_0 * exp(-sqrt(M_0^2 - m_eff^2) * H_0)
+  M_0*H_0 =  2.0000: m_tm = 1.379479e-01, m_sec = 1.379479e-01 (tm_err=2.03e-48), m_fft = 1.377668e-01 (fft_err=1.31e-03), <w>_L=+1.050, <w>_R=-1.050
+  M_0*H_0 =  4.0000: m_tm = 1.832795e-02, m_sec = 1.832795e-02 (tm_err=8.80e-49), m_fft = 1.832531e-02 (fft_err=1.44e-04), <w>_L=+2.003, <w>_R=-2.003
+  M_0*H_0 =  6.0000: m_tm = 2.478798e-03, m_sec = 2.478798e-03 (tm_err=7.93e-47), m_fft = 2.492453e-03 (fft_err=5.51e-03), <w>_L=+3.000, <w>_R=-3.000
+  M_0*H_0 = 10.0000: m_tm = 4.539993e-05, m_sec = 4.539993e-05 (tm_err=1.21e-44)  [50-digit exact transfer matrix!]
+  M_0*H_0 = 18.0603: m_tm = 1.433875e-08, m_sec = 1.433875e-08 (tm_err=3.95e-37)  [50-digit exact transfer matrix!]
+  Relativistic Dirac cone E = sqrt(px^2 + m_eff^2) check (full 4x4, M_0*H_0=6): max rel err = 4.24e-14!
+  Self-consistent electron size-vs-mass hierarchy at H_0 = 1e-19 m (hbar*c/H_0 = 1.973 TeV):
+    Exact root of x*exp(-x) = m_e*H_0/(hbar*c) = 2.5896e-07:  M_0*H_0/(hbar*c) = 18.0603
+    => Bulk fermion gap M_0 = 35.64 TeV,  reproduced m_e = 0.510999 MeV (compare locked Stage M1d m*H_0 = 16.59!)
+
+==============================================================================
+GATE 3 VERIFICATION COMPLETE: 20/20 checks passed
+==============================================================================
+Saved JSON to: /var/projects/toy_physics/research/substructure_gates/results/gate3_results.json

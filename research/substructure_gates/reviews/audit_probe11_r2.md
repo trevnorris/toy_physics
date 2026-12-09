@@ -1,0 +1,33 @@
+All seven requested predicates independently recompute to `True`. Both R1 Blockers are corrected in the saved measurements. **Round 2 still finds two Major defects:** the script publishes the wrong completed BIon speed in its opening summary, and the general Fresnel classifier can accept a genuinely complex spectrum.
+
+### Blockers
+
+No remaining Blocker in the archived preparations. For the naive BIon at \(e_0=2\), dividing magnetic stiffness by transverse permittivity gives \(v^2=3/5\) at \(\kappa=0.5\) and \(-2/5\) at \(\kappa=7/4\). At the imposed LEP radius, I independently recover `7203.371121206069 MeV` for D3b, `6692.350453502071 MeV` for the uniform ball, and `7199.822737054771 MeV` for the hollow shell. The revised Coulomb conclusion is explicitly profile-specific. [BIon measurements](/var/projects/toy_physics/research/substructure_gates/results/probe11_3d_dbi_brane_throat_results.json:2105) · [Coulomb benchmarks](/var/projects/toy_physics/research/substructure_gates/results/probe11_3d_dbi_brane_throat_results.json:2367)
+
+### Major
+
+- **P11C gives two answers for the completed mode.** The opening summary says \(v^2=1/5\). The completed action gives \(\epsilon_\perp=1+\kappa e_0^2=8\) and \(\mu^{-1}_{zz}=1\), hence **\(v^2=1/8\)**. The measured ratio is `0.12499999653055312`, and stdout reports it correctly. The gate checks unit stiffness and only \(0<v^2<1\), so the erroneous \(1/5\) would also pass. [Conflicting summary](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:60) · [Gate](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:975) · [Archived output](/var/projects/toy_physics/research/substructure_gates/results/probe11_3d_dbi_brane_throat_stdout.txt:23)
+- **The tilted-cone repair works on the R1 control, but the general classifier still fails.** The four negative control roots agree with \((-1,-1,-3/5,-3/5)\) to `4.440892098500626e-16`. A counterexample is a pure magnetic background with \(b=2^{30}\), \(\kappa=-1/2\), and perpendicular propagation. One physical branch has \(v^2=1/(1-b^2/2)<0\). Its imaginary speed magnitude is `1.3170890159654384e-9`, below the classifier’s absolute `1e-8` cutoff. It therefore passes the reality test. At the electric threshold, real roots alone also miss a defective zero-speed block: for \(\kappa=4,\ e=1/2\), the transverse block is \(\left(\begin{smallmatrix}0&0\\1&0\end{smallmatrix}\right)\). Neither defect changes the archived sweep decisions. [Classifier](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:744)
+
+### Minor
+
+- **Boost and causality wording exceeds the numerical checks.** P11C evaluates the full Lorentz-completed \(\Delta\) at all 27 specified exterior points. Both correction invariants vanish on this BIon, so the boost is a consistency check. P11B compares integrated matched-node energies and saves no pointwise Hamiltonian residual. Its separate shell errors improve from `0.021615850057088687` to `0.011056114443974113`. The magnetic sweep also includes exactly luminal axial propagation, contrary to “strictly subluminally.” [Boost calculation](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:624) · [Completed determinant check](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:931) · [Axial spectrum](/var/projects/toy_physics/research/substructure_gates/results/probe11_3d_dbi_brane_throat_results.json:245)
+- **P11D matches the sinh profile and \(R=1.5\), but the integration domains differ.** The Cartesian sums use stencil interiors of finite cubes. The single radial reference approximates all space. The separately advertised \(r\le7.5\) reference is absent, so the reported discrepancies include domain truncation. The equivariance, SU(2) double cover, D3a mesh steepening, and D3b two-mesh radial stationarity are appropriately scoped. The assertion that the true \(B=2\) minimizer is toroidal remains unsupported for this functional. [Advertised domains](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:65) · [Radial reference](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:1141) · [Archived scope](/var/projects/toy_physics/research/substructure_gates/results/probe11_3d_dbi_brane_throat_results.json:2153)
+
+### Predicate and provenance verification
+
+| Predicate | Independent result |
+|---|---|
+| P11A | `True` · 11/11 clauses, rebuilt from symbolic residuals and numerical errors |
+| P11B | `True` · 12/12, including both shell comparisons and the control minimum \(\Delta\) |
+| P11C | `True` · 26/26, rebuilding classifications from complex spectra and speeds from stiffness/permittivity |
+| P11D | `True` · 31/31, rebuilding convergence from gradient norms, sweep tests from energies, and refinement and scale comparisons from individual records |
+| `all_modules_passed` | `True` · 4/4 independently passing modules |
+| `run_valid` | `True` · 10/10 clauses |
+| `all_modules_executed_ok` | `True` · all four saved `passed` fields have Boolean type, which is the entire implemented test |
+
+Every implemented predicate had sufficient saved measurements. I verified all 35 distinct magnetic field/angle pairs for both couplings, all five electric spectra, the tilted spectrum, and the P11A symbolic residuals. The P11A/B exterior, imposed-superposition, and physical-input qualifications are present. The radial sweep is rationalized, the stereographic coefficient and dual-tensor signs are corrected, and stdout assigns the FD errors `6.93e-08` and `9.01e-08` to N240 and N480 respectively. [Predicate driver](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:1653) · [FD output](/var/projects/toy_physics/research/substructure_gates/results/probe11_3d_dbi_brane_throat_stdout.txt:29)
+
+The script SHA-256 is `a38cbd9aabdc6eba7287a77c6e0ca8c2b750765bdb46eba7fd675daaab4eb4b6`, matching JSON and stdout. I found **0 AST `Assert` nodes and 0 script-level RNG calls**. The isolated formatter reproduced **all 3,496 bytes across 33 lines**, including the final newline, from JSON with zero external constants. Only the four authorized files were inspected. No files were changed, no commit was created, and the production script was never run. [Formatter](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_brane_throat.py:1596) · [Archived stdout](/var/projects/toy_physics/research/substructure_gates/results/probe11_3d_dbi_brane_throat_stdout.txt:1)
+
+NEEDS REVISION

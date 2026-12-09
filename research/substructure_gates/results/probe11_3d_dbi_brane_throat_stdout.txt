@@ -1,0 +1,33 @@
+=== PROBE 11: 3+1D RELATIVISTIC DBI BRANE, BION THROAT, BIREFRINGENCE & S^3 WRAPPING ===
+script_sha256: 9ebcb8d9331afb9e78e1f95790a48975aac5d86f77c2c8a02626317db766e556
+
+[P11A] Exact 3+1D DBI Determinant, Vacuum Seal, Head-On Superposition & BIon Pin: PASS
+  4x4 symbolic vector identity exact: True (max num err = 4.441e-16)
+  Free circular wave seal exact: True | Two parallel waves exact: True
+  Imposed head-on superpositions: parallel E Delta = -4*E1*E2 + 1 | crossed E Delta = -4*E1**2*E2**2 + 1
+  Exterior BIon exact: True | Isotropic doorway exact: True
+  Cross-Hessian (w <-> EM): vacuum max = 0.000e+00, BIon r_NL err = 4.666e-08, B-block err = 6.077e-09
+
+[P11B] 3+1D BIon Exterior Energy, Finite-w Cap vs LEP Wall, & v=0.99c Boost: PASS
+  Plain BI (w=0) for m_e: r_BI = 3.4831 fm (34831.1x LEP 1e-4 fm); at r_NL: U = 0.05396 MeV (quad err = 1.286e-16)
+  BIon exterior capped at r_core = r_e (2.8179 fm): U = 0.51100 MeV (err = 2.570e-08), w_max = 386.16 fm vs bar_lambda_C = 386.16 fm (err = 1.472e-16)
+  HONEST KILL WALL (BIon at LEP 1e-4 fm): U = 14399.6 MeV (28179.4x m_e), w_max = 10881737.7 fm
+  3D Boost (v=0.99c, gamma=7.0888): c_w=c max|Delta-1| = 2.274e-13, ptwise H'/(gamma^2 H) err = 1.11e-13, matched-node U(0.99)/U(0) vs gamma err = 3.759e-16, abs shell err = 0.0216 -> 0.0111
+  Anisotropic imposed boost (v=0.99c, r_core=0.5): c_w=c max|Delta-1| = 7.276e-12 vs c_w=10c min(Delta) = -9687.268 (real-branch fail = True)
+
+[P11C] 3+1D Magnetar Birefringence, Causality & BIon Radial-Magnetic Check: PASS
+  Constitutive Hessian FD err = 1.710e-08 | Exact-Q controls: tilted=True (err=0.00e+00), tiny_im=False, slow90/45=True/True (split=1.314e-19), jordan=False, xJordan/xIm=False/False, micro=-1.096e-193 (err=3.69e-40)
+  Pure DBI (kappa=1, 35 pts): max |v_fast - v_slow| = 0.000e+00 (exact ZERO birefringence), max |v| = 1.000000
+  QED-matched (kappa=7/4, 35 pts): weak-field (n_par-1)/(n_perp-1) = 1.749967 (err vs 1.75 = 3.281e-05), all hyperbolic in B = True, max |v|_B = 1.000000
+  Electric causality: kappa=-0.5 v_fast = 1.0607 (SUPERLUMINAL!); pure DBI e=0.99 biref = 0.00e+00; kappa=7/4 e_crit = 0.7559 (e=0.75 hyp=True, e=0.77 hyp=False, max_imag=0.1938)
+  BIon radial-B v^2 = invmu_zz/eps_perp (e0=2.0): pure DBI = 0.2000, naive k=0.5 = 0.6000 (subluminal!), naive k=-0.5 = 1.4000 (SUPERLUMINAL!), naive k=7/4 = -0.4000 (UNSTABLE!), cov-completed k=7/4: invmu_zz=1.0000, v^2=0.1250 (boosted max|Delta-1|=6.66e-14, max|V|=5.00e-16)
+
+[P11D] True 3D Geometric DBI Wrapping S^3 (SU(2)) & Radial Relaxation: PASS
+  3D Cartesian check (sinh R=1.5, radial ref E_full=60.9488, E_r<=7.5=60.8376): N=29 (B=0.97460, E=60.1538, err=0.0130) -> N=41 (B=0.99336, E=60.7009, err=0.0041); equivar err=1.92e-16, SU(2) 360/720 err=1.73e-16/3.46e-16
+  Derrick sweep (R=2.0 -> 0.001): D1 trace DBI collapses E = 111.085 -> 0.003099; D2 det DBI approaches floor 2pi^2 = 19.7392 (19.7419)
+  D3a pure DBI+Coulomb mesh steepening (beta_sk=0): E(N480) = 23.10166, max|f'| = 258.9 -> 505.3 (dilation res = -0.290)
+  D3b smooth DBI+Skyrme4+Coulomb (beta_sk=0.25, N=480): E = 60.08304 (geom=36.3798, sk4=23.1806, coul=0.5227), r_rms = 0.82619, max|f'|=2.43, |grad|=5.44e-12, FD err(N240/N480)=6.93e-08/9.01e-08
+  D3b radial Virial & refinement (240->480): dE/dlam = 7.53e-04 -> 1.87e-04 (4.02x), d2E/dlam2 = 53.913, E_drift = 9.21e-06, r_drift = 9.80e-06; B=2 sph trial E = 155.5122 (dE/dlam=19.48)
+  HONEST SCALE WALL (D3b at Schwinger T): M = 1.5554 MeV, R_rms = 53.23 fm (532349x LEP); Coulomb at R_rms=1e-4 fm: D3b=7203.4 MeV (uniform ball=6692.4 MeV, hollow shell=7199.8 MeV)
+
+OVERALL: 4/4 PASS | all_modules_passed=True | run_valid=True | all_modules_executed_ok=True

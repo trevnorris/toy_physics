@@ -1,0 +1,20 @@
+The R3 Major’s numerical requirements and the R3 sign-change Minor are resolved. All six predicates reproduce from the saved JSON with **zero missing predicate inputs and zero numerical regressions found**. One Minor wording issue remains in the source.
+
+**Fixed-width convergence.** At \(\epsilon=0.00625\) GeV and \(Q^2=18\) GeV², each comparison changes one grid dimension from the common baseline \((N_z,N_\perp)=(2048,24)\). All 12 independently recomputed relative drifts pass the strict `< 5e-4` gate. The four row maxima match the JSON exactly. [Refinement records](/var/projects/toy_physics/research/substructure_gates/results/probe10_3d_nonlinear_3kink_proton_results.json:1318) · [Drift gate](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_nonlinear_3kink_proton.py:1346)
+
+| Current | Refinement | External violation | Off-shell bound | \(R\) |
+|---|---|---:|---:|---:|
+| Scalar | \(N_z\) 2048→4096 | 6.3941963077569385e-12 | 0.00013431775487364445 | 2.1468160115768503e-12 |
+| Scalar | \(N_\perp\) 24→32 | 1.8243809833140142e-09 | 0.00010431572361440945 | 4.5259621823948445e-10 |
+| Spin-½ | \(N_z\) 2048→4096 | 1.941461301765018e-12 | 9.866941933873655e-05 | 1.9039834799452045e-12 |
+| Spin-½ | \(N_\perp\) 24→32 | 1.4426140987753665e-08 | 7.370550729167114e-05 | 1.4245056699033347e-10 |
+
+**Signed component.** Spin-½ `q_dot_S0_norm` is `+0.00012483502702349334` at \(\epsilon=0.10\) and `−9.524836691009706e-06` at \(\epsilon=0.05\). The script computes the signed time component separately from the maximum-absolute violation, and P10D explicitly requires both signs. [Component definition](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_nonlinear_3kink_proton.py:1227) · [Saved measurements](/var/projects/toy_physics/research/substructure_gates/results/probe10_3d_nonlinear_3kink_proton_results.json:1218) · [Sign gate](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_nonlinear_3kink_proton.py:1376)
+
+**Predicate and provenance checks.** P10A, P10B, P10C, P10D, `run_valid`, and `all_modules_executed_ok` each independently evaluated to `true` from saved measurements and solver statuses. Saved pass flags were used only for comparison. Coverage included all four P10A states, ten flux-tube solves, five paired wall comparisons, four P10C relaxations, all **224 tensor inequalities** across 32 records, and all nine `run_valid` conditions. The script SHA-256 matches `47aeafcd02ea840b93b0af3f41853597a6b8762a069241f1579f0f07d114ed87`. Static inspection found **0 AST asserts and 0 script-level RNG calls**. Applying the formatter to the JSON reproduced **all 2,947 stdout bytes**, including the final newline. [Aggregate predicates](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_nonlinear_3kink_proton.py:1452) · [Formatter](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_nonlinear_3kink_proton.py:1485) · [Archived stdout](/var/projects/toy_physics/research/substructure_gates/results/probe10_3d_nonlinear_3kink_proton_stdout.txt:1)
+
+**Remaining findings — 0 Blockers, 0 Majors, 1 Minor.** The JSON scope note and stdout accurately identify the seven-width \(N_z\epsilon=12.8\) paired sweep and the separate endpoint refinements. The source comment goes further, saying the checks are “proving” the diagnostics are “already converged in V!” The evidence establishes stability to the stated tolerance under the two tested refinements. An error bound to the iterated continuum limit remains open. [Source comment](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_nonlinear_3kink_proton.py:1314) · [JSON scope note](/var/projects/toy_physics/research/substructure_gates/results/probe10_3d_nonlinear_3kink_proton_results.json:618) · [Printed scope](/var/projects/toy_physics/research/substructure_gates/results/probe10_3d_nonlinear_3kink_proton_stdout.txt:29)
+
+Verdict scope is the blind, read-only verification of the four named files for the R3 findings, finite-grid diagnostics, six coded predicates, script provenance, and stdout. No production rerun, edits, or commit.
+
+**SCOPED CLEAR**

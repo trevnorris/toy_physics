@@ -1,0 +1,32 @@
+=== PROBE 10: 3+1D NONLINEAR HOST STANDING WAVE + 3 FRACTIONAL KINKS (PROTON/NEUTRON) ===
+script_sha256=d43ae2d7d904aab8...  elapsed=16.48s  run_valid=True  modules_ok=True
+
+[P10A] Nonlinear Period-3 Self-Consistent 3-Kink Fractionalization: PASS
+  Complex Var_c ctrl ok=True  SSH ok=True Q_occ=+0.50000 Var_smooth=0.01753 vs 2-strong-cut=0.50109
+  L=36 grad FD err=4.36e-09  L=183 PoU err=2.2e-16  |D_vac|=1.0628
+  delta_minus    : W=-1.000 grad=1.1e-08 Qs=[-0.33323, -0.33323, -0.33353] sum=-1.0000 core|D|=[0.565, 0.565, 0.565] grand_med_share=0.807
+  neutron        : W=-1.000 grad=5.4e-08 Qs=[0.66677, -0.33323, -0.33353] sum=-0.0000 core|D|=[0.281, 0.565, 0.565] grand_med_share=0.738
+  proton         : W=-1.000 grad=5.6e-08 Qs=[0.66677, 0.66677, -0.33353] sum=+1.0000 core|D|=[0.281, 0.281, 0.565] grand_med_share=0.681
+  delta_plus_plus: W=-1.000 grad=3.2e-08 Qs=[0.66677, 0.66677, 0.66647] sum=+2.0000 core|D|=[0.281, 0.281, 0.281] grand_med_share=0.632
+  L=363 smooth ramp Var_c (4 ramps): [0.06375, 0.03403, 0.01738, 0.00874] vs sharp_step=0.30079
+  Charge moments: avg q^2/kink=0.27788 (5/18=0.27778) vs integer=0.83333 (ratio=2.999x); proton q^4 ratio=7.36x
+  Grand-potential crossover mu*=-0.7248 inside gap [-1.7268936644698445, -0.4220235514779551] (Omega_n - Omega_p = mu - mu*; at midgap=-0.3497)
+
+[P10B] True 3D Nonlinear Abelian Condensate Flux Tube & Pinned 1D String Breaking: PASS
+  3D grad FD err=2.12e-08  3D U(1) gauge-inv err=0.00e+00
+  Frozen (v=1) dE/dR=[5.0121, 4.8316, 4.8027, 4.7977] sigma_3D=4.8099 (lin_err=6.41e-04) core/bulk|D|=0.550
+  Melted (v=0) raw dE/dR=[0.3306, 0.1273, 0.0878, 0.0756] (bg floor=0.0699) -> bg-sub dE/dR=[0.2606, 0.0574, 0.0179, 0.0056]
+  Common-2-anchor 1D string breaking (fd_err=6.8e-09): sigma_pin=0.07984 E_broken=5.9297 L_break=36.73 sites (walls 2 vs 4)
+
+[P10C] Unrescaled Globally Bounded 3D Proton vs Neutron Geometry & Magnetism: PASS
+  Origin barrier: p=3396.8 MeV, n=3395.2 MeV (global extended minimum)
+  Pure 3D EM (unrescaled r_p=0.8406 fm): <r_n^2>=-0.000247 fm^2 (0.21% of -0.116 fm^2); E_n-E_p=-0.325 MeV; rigid-orbital ratio=-2859.7
+  Imposed 200 MeV/fm^2 occ-pull (r_p=0.7367 fm): <r_n^2>=-0.10334 fm^2; rigid-orbital ratio=-5.25 (3.60x off -1.460)
+  Imposed 4:-1 Spin-1/2 ref (own P10A charges): mu_p/mu_n=-1.5001 (exp -1.460, rel_err=2.74%)
+
+[P10D] 3+1D Relativistic Constituent Current DIS Diagnostic: PASS
+  Probe 2 complex off-diag ED err=1.72e-16  grid_diff(24v32 s0/s12)=7.42e-06/6.65e-06
+  Paired N_z*eps=12.8 tail (0.025..0.00625) s0 ext_viol=[0.000167, 8e-05, 3.9e-05] s12 ext_viol=[3.5e-05, 2.6e-05, 1.5e-05] (fixed-eps=0.00625 max grid drift=1.34e-04)
+  Spin-0 scalar current R(Q^2=[2,6,18,50]): [33.149, 86.817, 247.966, 677.745] (GROWS >600)
+  Spin-1/2 ref current  R(Q^2=[2,6,18,50]): [0.2522, 0.0853, 0.0286, 0.0103] (DROPS <0.02)
+Saved JSON: /var/projects/toy_physics/research/substructure_gates/results/probe10_3d_nonlinear_3kink_proton_results.json

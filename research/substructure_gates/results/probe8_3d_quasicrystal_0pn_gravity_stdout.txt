@@ -1,0 +1,16 @@
+Probe Step 8 (Track 1 / Path 2 in True 3+1D — 0PN Gravity Priority): 3D Periodic Icosahedral Approximant QC 5/3 — 0PN Free Fall, Live Two-Body Mutual Attraction, 3D Light Bending & Imposed 2x Radiation Sourcing
+
+=== Section A0: QC 5/3 Plaquette Substrate, Seam Dedup & Shared L_0 Certification ===
+  [PASS] A0_qc_5_3_mesh_seam_cert_and_shared_L0_ewald: QC 5/3 (N=2440, L=13.4626, E=17080, F=29280, tets=14640): seam_dedup=True, min_torus_dist=0.6497, chi=0, opp2=True, canon_tet_eq(1e-5==1e-6)=True, vol_err=0.0e+00, vol_sum_err=4.5e-13, d1@d0=0.0e+00; shared L0 (det v0): n_zero=1, solve_resid=3.4e-14, harm_B=7.7e-16, shell1 eps=0.9711, shell-fit Ewald eps=0.9828, rel RMS=1.34%
+
+=== Section A: 0PN Newtonian Free Fall, Distance Shape, Two-Direction Check & WEP ===
+  [PASS] A1_0pn_free_fall_width_trend_shape_two_dir_and_wep: Width trend (sig 1.1->1.5->2.0): 0.698->0.822->0.892; R=(2.8,3.6,4.4) a_net/Ewald=(0.804,0.819,0.831) (shape spread=3.24%, mean=0.818, deficit=18.2%); R=3.6 2-dir axis vs (1,1,1) net diff=1.42% (raw=2.34%, Ewald-norm=1.92%); WEP 6-prep spread: net=1.45% / raw=5.82% (Q_signs_ok=True, +Q/-Q err=0.0e+00, 4xE err=0.0e+00, max dQ=3.7e-15)
+
+=== Section B: Live Dynamical Two-Body Mutual Free Fall (ZERO Fixed External Field) ===
+  [PASS] B1_live_two_body_mutual_free_fall_and_bare_energy_balance: Live 2-body (E1=12,Q1=+2.0 vs E2=6,Q2=-1.0, R0=4.0, ZERO fixed field): disp=(+0.0053, -0.0103); self-force-controlled a_mut=(+0.00155, -0.00330) vs Ewald=(+0.00213, -0.00425) (ratios 0.729/0.775); approx bare-energy balance |aB/aA|=2.126 (bare E1/E2=2.0, bal_err=3.06%); Strang 2nd-order (dH1/dH2/6vec/phi)=3.84/3.96/4.00/4.00, 6-vec time-rev=2.2e-15, edge-flip+relabel max 6-field diff=4.2e-16
+
+=== Section C: 3D Maxwell Light Bending & Imposed 2x Radiation-Sourcing Response ===
+  [PASS] C1_3d_maxwell_light_bending_and_imposed_2x_radiation_sourcing: Inhomogeneous-well Gauss max div(D) across 10 runs+Tolman photon=2.1e-15, Lan120v160 (all 3 preps)=2.0e-11; single-carrier dual-pol bending (alpha=2/alpha=1): pol_z=1.9856, pol_y=1.9872, pol diff=0.60%, vs calibrated c0^2 ray est=(1.085,1.078); Verlet 2nd-order (dE1/dE2/2vec)=4.00/4.00/4.00, 2-vec time-rev=6.6e-16; imposed 2x radiation source (RMS r=2.173 vs 2.181, diff=0.34%): source=1.9912, frozen-field detector ratio=1.9200 (net=-0.00489/-0.00255, raw=-0.00483/-0.00249, ctrl=+0.00006)
+
+=== SUMMARY: 4/4 checks PASS | run_valid=True | 45.43s ===
+Results written to: /var/projects/toy_physics/research/substructure_gates/results/probe8_3d_quasicrystal_0pn_gravity_results.json

@@ -1,0 +1,588 @@
+{
+  "probe": "probe8_3d_quasicrystal_0pn_gravity",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-7.2.6-76070206-generic-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "explicit_script_rng": false,
+    "eigsh_deterministic_v0": true,
+    "qhull_dependency_note": "SciPy bundled Qhull initializes an internal PRNG; mesh coordinates use deterministic sine tie-breaking with no random joggle and are verified to identical canonical periodic tetrahedron sets at eps_tie=1e-5 vs 1e-6.",
+    "uses_expm_multiply": false,
+    "script_sha256": "79e65ea8009724ecf04ac22798ba749bd18db46c18ef54eae17677bb4d87746b"
+  },
+  "run_valid": true,
+  "checks_passed": 4,
+  "checks_total": 4,
+  "elapsed_seconds": 45.431,
+  "verdicts": {
+    "3p1D_qc_5_3_shared_substrate": {
+      "periodic_T3_mesh_seam_dedup_chi0_opposite_faces_and_canon_tet_identity": "pass",
+      "shared_L0_nullity_sparse_solve_and_single_shell_ewald_fit": "pass"
+    },
+    "3p1D_0pn_free_fall_and_weak_equivalence_principle": {
+      "imposed_scalar_optical_metric_material_law_not_derived_from_spin2_GR": "model_input",
+      "finite_mesh_width_trend_toward_reference": "pass",
+      "0pn_radial_shape_matches_periodic_convolved_ewald": "pass",
+      "0pn_absolute_normalization_in_0p75_to_1p05_band_not_continuum_unity": "pass",
+      "two_direction_R3p6_axis_vs_body_diagonal_agreement": "pass",
+      "weak_equivalence_principle_mass_charge_amplitude_and_u1_signs": "pass"
+    },
+    "3p1D_live_dynamical_two_body_mutual_gravity": {
+      "live_two_body_mutual_attraction_self_force_controlled_and_approx_bare_energy_balance": "pass",
+      "symplectic_3split_2nd_order_and_6vec_time_reversibility": "pass",
+      "edge_flip_and_vertex_relabeling_6field_invariance": "pass"
+    },
+    "3p1D_maxwell_light_bending_and_imposed_2x_radiation_sourcing": {
+      "inhomogeneous_well_local_gauss_and_lanczos_cert_all_3_preps": "pass",
+      "single_carrier_dual_pol_2x_bending_and_calibrated_c0_sq_ray_estimate": "pass",
+      "maxwell_symplectic_2nd_order_and_2vec_reversibility": "pass",
+      "imposed_alpha_n_2_radiation_coupling_2x_source_law": "model_input",
+      "tolman_matched_rms_source_and_frozen_field_detector_response": "pass",
+      "spin2_gravitomagnetism_g0i_gw_polarizations_and_ppn_alpha1_alpha2": "not_supplied_by_scalar_stiffness_field_open",
+      "independent_force_law_for_two_draining_mouths": "not_supplied_by_this_probe"
+    }
+  },
+  "checks": [
+    {
+      "name": "A0_qc_5_3_mesh_seam_cert_and_shared_L0_ewald",
+      "passed": true,
+      "detail": "QC 5/3 (N=2440, L=13.4626, E=17080, F=29280, tets=14640): seam_dedup=True, min_torus_dist=0.6497, chi=0, opp2=True, canon_tet_eq(1e-5==1e-6)=True, vol_err=0.0e+00, vol_sum_err=4.5e-13, d1@d0=0.0e+00; shared L0 (det v0): n_zero=1, solve_resid=3.4e-14, harm_B=7.7e-16, shell1 eps=0.9711, shell-fit Ewald eps=0.9828, rel RMS=1.34%",
+      "metric": {
+        "N": 2440,
+        "L": 13.462630994530578,
+        "min_toroidal_pair_dist": 0.6497327114477355,
+        "solve_resid": 3.4086093441831804e-14,
+        "shell1_eps_mean": 0.9711280658898522,
+        "ewald_eps_eff": 0.9828363519785276,
+        "ewald_pointwise_rms": 0.013403356378448639
+      }
+    },
+    {
+      "name": "A1_0pn_free_fall_width_trend_shape_two_dir_and_wep",
+      "passed": true,
+      "detail": "Width trend (sig 1.1->1.5->2.0): 0.698->0.822->0.892; R=(2.8,3.6,4.4) a_net/Ewald=(0.804,0.819,0.831) (shape spread=3.24%, mean=0.818, deficit=18.2%); R=3.6 2-dir axis vs (1,1,1) net diff=1.42% (raw=2.34%, Ewald-norm=1.92%); WEP 6-prep spread: net=1.45% / raw=5.82% (Q_signs_ok=True, +Q/-Q err=0.0e+00, 4xE err=0.0e+00, max dQ=3.7e-15)",
+      "metric": {
+        "width_trend_sig2_ratio": 0.8919796237366714,
+        "dist_shape_spread": 0.032436519806406744,
+        "dist_mean_ratio_to_ewald": 0.8179039480046629,
+        "two_dir_ewald_norm_diff": 0.019197118860691982,
+        "wep_6prep_net_spread": 0.014508999102899033,
+        "wep_6prep_raw_spread": 0.05821086961236327
+      }
+    },
+    {
+      "name": "B1_live_two_body_mutual_free_fall_and_bare_energy_balance",
+      "passed": true,
+      "detail": "Live 2-body (E1=12,Q1=+2.0 vs E2=6,Q2=-1.0, R0=4.0, ZERO fixed field): disp=(+0.0053, -0.0103); self-force-controlled a_mut=(+0.00155, -0.00330) vs Ewald=(+0.00213, -0.00425) (ratios 0.729/0.775); approx bare-energy balance |aB/aA|=2.126 (bare E1/E2=2.0, bal_err=3.06%); Strang 2nd-order (dH1/dH2/6vec/phi)=3.84/3.96/4.00/4.00, 6-vec time-rev=2.2e-15, edge-flip+relabel max 6-field diff=4.2e-16",
+      "metric": {
+        "aA_mut_over_ewald": 0.7288572359426564,
+        "aB_mut_over_ewald": 0.7749067964375121,
+        "bare_accel_ratio": 2.126360988747812,
+        "bare_energy_balance_err": 0.030622863363720918,
+        "time_rev_6vec_abs_max": 2.2369204299080074e-15,
+        "gauge_6field_max_err": 4.2276033262255756e-16
+      }
+    },
+    {
+      "name": "C1_3d_maxwell_light_bending_and_imposed_2x_radiation_sourcing",
+      "passed": true,
+      "detail": "Inhomogeneous-well Gauss max div(D) across 10 runs+Tolman photon=2.1e-15, Lan120v160 (all 3 preps)=2.0e-11; single-carrier dual-pol bending (alpha=2/alpha=1): pol_z=1.9856, pol_y=1.9872, pol diff=0.60%, vs calibrated c0^2 ray est=(1.085,1.078); Verlet 2nd-order (dE1/dE2/2vec)=4.00/4.00/4.00, 2-vec time-rev=6.6e-16; imposed 2x radiation source (RMS r=2.173 vs 2.181, diff=0.34%): source=1.9912, frozen-field detector ratio=1.9200 (net=-0.00489/-0.00255, raw=-0.00483/-0.00249, ctrl=+0.00006)",
+      "metric": {
+        "ratio_alpha2_over_alpha1_polz": 1.9856459553770927,
+        "ratio_alpha2_over_alpha1_poly": 1.987190518843898,
+        "pol_single_carrier_rel_diff": 0.005983038505571914,
+        "calibrated_ray_est_ratio_alpha2": 1.0776278600019902,
+        "tolman_rms_r_rel_diff": 0.003381273921123689,
+        "tolman_integrated_source_ratio": 1.9911530428112565,
+        "tolman_frozen_field_detector_ratio": 1.9200401619949414
+      }
+    }
+  ],
+  "section_A0_qc53_substrate": {
+    "N": 2440,
+    "L": 13.462630994530578,
+    "E": 17080,
+    "F": 29280,
+    "n_tets": 14640,
+    "periodic_seam_dedup_selftest": {
+      "face_pair_out": 1,
+      "edge_pair_out": 1,
+      "corner_pair_out": 1,
+      "non_dup_control_out": 2,
+      "combined_8_to_5_out": 5,
+      "passed": true
+    },
+    "min_toroidal_pair_dist_ckdtree": 0.6497327114477355,
+    "euler_chi": 0,
+    "all_faces_2_opposite_tets": true,
+    "tie_break_canon_tet_set_equal_1e5_vs_1e6": true,
+    "min_vol": 0.12060119778029216,
+    "vol_err": 0.0,
+    "vertex_vol_sum_err": 4.547473508864641e-13,
+    "d1d0_err": 0.0,
+    "edge_vtx_avg_rowsum_err": 0.0,
+    "face_vtx_avg_rowsum_err": 0.0,
+    "eigsh_deterministic_v0": true,
+    "L0_n_zero_evals": 1,
+    "L0_max_zero_eval": 3.0070347253885465e-16,
+    "L0_first_nz_eval": 0.20939492950540037,
+    "L0_shell1_eps_mean": 0.9711280658898522,
+    "L0_sparse_solve_rel_resid": 3.4086093441831804e-14,
+    "max_harm_B_norm": 7.65296547666905e-16,
+    "L0_single_shell_ewald_fit": {
+      "r_min": 2.2,
+      "r_max": 6.462062877374677,
+      "n_vertices_in_shell": 1125,
+      "fit_slope_inv_eps_eff": 0.9828363519785276,
+      "fit_offset_b_ew": -4.315105500954809e-05,
+      "residual_rms_norm_by_a_over_4pir": 0.013403356378448639
+    },
+    "predicates": {
+      "qc53_seam_topo_and_canon_tet_ok": true,
+      "shared_L0_and_ewald_ok": true
+    }
+  },
+  "section_A1_0pn_free_fall_and_wep": {
+    "source_params": {
+      "E_src": 12.0,
+      "sig_src": 0.85,
+      "gamma_g": 0.3,
+      "c_phi": 1.0
+    },
+    "finite_mesh_width_trend_cosine_well": [
+      {
+        "sigma": 1.1,
+        "a_raw": -0.005993380550162951,
+        "a_zero_grav_baseline": 0.00010303954235410039,
+        "a_net": -0.006096420092517051,
+        "a_initial_gaussian_avg_ref": -0.008739043101992085,
+        "ratio_net_to_ref": 0.6976072804958884
+      },
+      {
+        "sigma": 1.5,
+        "a_raw": -0.006800003948388952,
+        "a_zero_grav_baseline": -1.2105838775282674e-05,
+        "a_net": -0.006787898109613669,
+        "a_initial_gaussian_avg_ref": -0.008257874459731853,
+        "ratio_net_to_ref": 0.8219909545384495
+      },
+      {
+        "sigma": 2.0,
+        "a_raw": -0.006697718288335255,
+        "a_zero_grav_baseline": -1.3955912098479298e-06,
+        "a_net": -0.006696322697125407,
+        "a_initial_gaussian_avg_ref": -0.007507259716397157,
+        "ratio_net_to_ref": 0.8919796237366714
+      }
+    ],
+    "distance_scaling_rows": [
+      {
+        "R": 2.8,
+        "a_raw": -0.00617002903285601,
+        "a_zero_grav_baseline": 0.00018576027946468144,
+        "a_net": -0.006355789312320692,
+        "a_exact_periodic_conv_ewald": -0.007904442331198792,
+        "ratio_raw_to_ewald": 0.7805773986740264,
+        "ratio_net_to_ewald": 0.804078143151785,
+        "disp_raw_end": -0.019314416748455798,
+        "max_rel_dE": 1.8504591670891937e-06,
+        "max_dQ": 3.3306690738754704e-15
+      },
+      {
+        "R": 3.6,
+        "a_raw": -0.004387236274992396,
+        "a_zero_grav_baseline": 0.00012595942208632412,
+        "a_net": -0.0045131956970787205,
+        "a_exact_periodic_conv_ewald": -0.005510445212604971,
+        "ratio_raw_to_ewald": 0.7961672978721811,
+        "ratio_net_to_ewald": 0.8190256001012272,
+        "disp_raw_end": -0.0137130502442524,
+        "max_rel_dE": 1.8859573426910777e-06,
+        "max_dQ": 3.663735981263021e-15
+      },
+      {
+        "R": 4.4,
+        "a_raw": -0.002860993486501592,
+        "a_zero_grav_baseline": 5.1768001422539336e-05,
+        "a_net": -0.0029127614879241315,
+        "a_exact_periodic_conv_ewald": -0.0035067819411531776,
+        "ratio_raw_to_ewald": 0.8158458479915569,
+        "ratio_net_to_ewald": 0.8306081007609766,
+        "disp_raw_end": -0.008934950878064285,
+        "max_rel_dE": 1.9351041732534332e-06,
+        "max_dQ": 1.8318679906315067e-15
+      }
+    ],
+    "mean_distance_ratio_net_to_ewald": 0.8179039480046629,
+    "systematic_amplitude_deficit_vs_ewald_ref": 0.18209605199533707,
+    "distance_ratio_spread": 0.032436519806406744,
+    "two_direction_R3p6_axis_vs_body_diag": {
+      "a_raw_axis": -0.004387236274992396,
+      "a_net_axis": -0.0045131956970787205,
+      "a_ewald_axis": -0.005510445212604971,
+      "a_raw_body_diag": -0.004285946641794938,
+      "a_net_body_diag": -0.0045777011552970825,
+      "a_ewald_body_diag": -0.005697540481653107,
+      "raw_accel_rel_diff": 0.023356969216320213,
+      "net_accel_rel_diff": 0.014191219912808539,
+      "ewald_normalized_rel_diff": 0.019197118860691982
+    },
+    "weak_equivalence_principle_R3p6": {
+      "M4_plusQ": {
+        "M": 4.0,
+        "charge_sign_label": 1,
+        "Q0": 0.25000000000000006,
+        "E_target": 1.0,
+        "a_raw": -0.004211753682999157,
+        "a_zero_grav": 0.0002531333781559082,
+        "a_net": -0.004464887061155065,
+        "ratio_net_to_ewald": 0.8102588609250257,
+        "max_rel_dE": 1.946077824293196e-06,
+        "max_dQ": 2.8865798640254062e-15
+      },
+      "M6_plusQ": {
+        "M": 6.0,
+        "charge_sign_label": 1,
+        "Q0": 0.16666666666666644,
+        "E_target": 1.0,
+        "a_raw": -0.004387236274992396,
+        "a_zero_grav": 0.00012595942208632412,
+        "a_net": -0.0045131956970787205,
+        "ratio_net_to_ewald": 0.8190256001012272,
+        "max_rel_dE": 1.8859573426910777e-06,
+        "max_dQ": 3.663735981263021e-15
+      },
+      "M10_plusQ": {
+        "M": 10.0,
+        "charge_sign_label": 1,
+        "Q0": 0.10000000000000013,
+        "E_target": 1.0,
+        "a_raw": -0.004466305699371279,
+        "a_zero_grav": 4.870263483398611e-05,
+        "a_net": -0.004515008334205265,
+        "ratio_net_to_ewald": 0.8193545457774128,
+        "max_rel_dE": 4.6121218876704035e-07,
+        "max_dQ": 3.608224830031754e-15
+      },
+      "M6_minusQ": {
+        "M": 6.0,
+        "charge_sign_label": -1,
+        "Q0": -0.16666666666666644,
+        "E_target": 1.0,
+        "a_raw": -0.004387236274992396,
+        "a_zero_grav": 0.00012595942208632412,
+        "a_net": -0.0045131956970787205,
+        "ratio_net_to_ewald": 0.8190256001012272,
+        "max_rel_dE": 1.8859573426910777e-06,
+        "max_dQ": 3.663735981263021e-15
+      },
+      "M6_neutral_Q0": {
+        "M": 6.0,
+        "charge_sign_label": 0,
+        "Q0": -0.0,
+        "E_target": 1.0,
+        "a_raw": -0.0043978074963548245,
+        "a_zero_grav": 0.00013249043811070822,
+        "a_net": -0.004530297934465533,
+        "ratio_net_to_ewald": 0.8221292036626402,
+        "max_rel_dE": 0.00022457459569456885,
+        "max_dQ": 0.0
+      },
+      "M6_plusQ_4xE": {
+        "M": 6.0,
+        "charge_sign_label": 1,
+        "Q0": 0.6666666666666657,
+        "E_target": 4.0,
+        "a_raw": -0.004387236274992396,
+        "a_zero_grav": 0.00012595942208632412,
+        "a_net": -0.0045131956970787205,
+        "ratio_net_to_ewald": 0.8190256001012272,
+        "max_rel_dE": 1.8859573426910777e-06,
+        "max_dQ": 3.663735981263021e-15
+      }
+    },
+    "wep_6prep_raw_rel_spread": 0.05821086961236327,
+    "wep_6prep_net_rel_spread": 0.014508999102899033,
+    "wep_charge_signs_verified": true,
+    "wep_plusQ_minusQ_diff": 0.0,
+    "wep_1xE_4xE_diff": 0.0,
+    "wep_symmetry_note": "+Q/-Q and 1xE/4xE equalities follow from charge conjugation and linearity in the prescribed external field; M in {4, 6, 10} and neutral Q=0 test mass/phase-content universality.",
+    "max_wep_dQ": 3.663735981263021e-15,
+    "max_wep_rel_dE": 0.00022457459569456885,
+    "predicates": {
+      "finite_mesh_width_trend_ok": true,
+      "distance_radial_shape_matches_periodic_ewald_ok": true,
+      "distance_amplitude_within_0p75_to_1p05_band_ok": true,
+      "two_direction_R3p6_agreement_ok": true,
+      "weak_equivalence_principle_and_u1_charge_ok": true
+    }
+  },
+  "section_B_live_two_body_gravity": {
+    "params": {
+      "E1": 12.0,
+      "E2": 6.0,
+      "M": 6.0,
+      "sigma": 1.5,
+      "R0": 4.0,
+      "gamma_d": 0.6,
+      "c_phi": 2.0
+    },
+    "two_body_run": {
+      "H0": 17.898419554222173,
+      "H_end": 17.898398016797604,
+      "Q1_0": 1.9999999999999982,
+      "Q2_0": -1.0000000000000004,
+      "dt": 0.005,
+      "T_end": 2.5,
+      "max_rel_dH": 1.7188770030196127e-06,
+      "max_dQ1": 2.4424906541753468e-15,
+      "max_dQ2": 2.6645352591003745e-15,
+      "aA": 0.0016750666752350363,
+      "aB": -0.0032911233276172705,
+      "disp_A_end": 0.005277904691353363,
+      "disp_B_end": -0.010314176510778594
+    },
+    "single_body_A_self_force_control": {
+      "H0": 11.922375923581306,
+      "H_end": 11.92236088209376,
+      "Q1_0": 1.9999999999999982,
+      "Q2_0": -0.0,
+      "dt": 0.005,
+      "T_end": 2.5,
+      "max_rel_dH": 1.7014026530075444e-06,
+      "max_dQ1": 3.3306690738754728e-15,
+      "max_dQ2": 0.0,
+      "aA": 0.00012528362657150802,
+      "aB": 0.0,
+      "disp_A_end": 0.00039739021105678063,
+      "disp_B_end": 0.0
+    },
+    "single_body_B_self_force_control": {
+      "H0": 6.006477894767722,
+      "H_end": 6.006472411771828,
+      "Q1_0": -0.0,
+      "Q2_0": -1.0000000000000004,
+      "dt": 0.005,
+      "T_end": 2.5,
+      "max_rel_dH": 1.8284746274712412e-06,
+      "max_dQ1": 0.0,
+      "max_dQ2": 2.886579864025406e-15,
+      "aA": 0.0,
+      "aB": 4.27488808350855e-06,
+      "disp_A_end": 0.0,
+      "disp_B_end": 1.2864052724381736e-05
+    },
+    "mutual_accelerations": {
+      "aA_mut": 0.0015497830486635284,
+      "aB_mut": -0.003295398215700779,
+      "aA_ewald_exact": 0.002126319081759736,
+      "aB_ewald_exact": -0.004252638163519472,
+      "ratio_aA_to_ewald": 0.7288572359426564,
+      "ratio_aB_to_ewald": 0.7749067964375121,
+      "dispA_mut_end": 0.004880514480296583,
+      "dispB_mut_end": -0.010327040563502976,
+      "accel_ratio_abs_aB_over_aA_vs_bare_E1_over_E2": 2.126360988747812,
+      "bare_energy_weighted_accel_balance_err": 0.030622863363720918,
+      "balance_scope_note": "Compares E1*aA_mut + E2*aB_mut using bare rest energies E1=12, E2=6; no independent total matter+field momentum is measured."
+    },
+    "symplectic_3split_dt_convergence": {
+      "T_conv": 1.5,
+      "dH_dt001": 6.598479571965909e-06,
+      "dH_dt0005": 1.7188770030196127e-06,
+      "dH_dt00025": 4.340443176455935e-07,
+      "dH_ratio_001_0005": 3.838831725815241,
+      "dH_ratio_0005_00025": 3.9601417024496395,
+      "full_6vec_order_ratio": 4.000439564318769,
+      "phi_sector_order_ratio": 4.0030558884922804
+    },
+    "dual_momentum_6vec_time_reversibility": {
+      "H0": 17.898419554222173,
+      "H_end": 17.89840957702061,
+      "Q1_0": 1.9999999999999982,
+      "Q2_0": -1.0000000000000004,
+      "dt": 0.005,
+      "T_end": 1.5,
+      "max_rel_dH": 1.7188770030196127e-06,
+      "max_dQ1": 2.4424906541753468e-15,
+      "max_dQ2": 2.2204460492503123e-15,
+      "time_rev_psi1_abs": 3.133270345627982e-16,
+      "time_rev_pi1_abs": 2.2369204299080074e-15,
+      "time_rev_psi2_abs": 2.582487767620556e-16,
+      "time_rev_pi2_abs": 1.5478001947291389e-15,
+      "time_rev_phi_abs": 1.8882095246940512e-16,
+      "time_rev_pi_phi_abs": 6.955730258235179e-16,
+      "time_rev_6vec_abs_max": 2.2369204299080074e-15
+    },
+    "edge_flip_and_vertex_relabel_invariance": {
+      "n_edges_flipped": 5694,
+      "n_vertices_permuted": 2440,
+      "max_abs_psi1_diff": 3.469446951953614e-17,
+      "max_abs_pi1_diff": 3.1401849173675503e-16,
+      "max_abs_psi2_diff": 3.1031676915590914e-17,
+      "max_abs_pi2_diff": 4.2276033262255756e-16,
+      "max_abs_phi_diff": 1.3877787807814457e-16,
+      "max_abs_pi_phi_diff": 3.9107172361552145e-16,
+      "max_abs_all_6fields_diff": 4.2276033262255756e-16,
+      "abs_endpoint_H_diff": 0.0
+    },
+    "predicates": {
+      "live_two_body_mutual_attraction_and_approx_bare_energy_balance_ok": true,
+      "symplectic_2nd_order_and_6vec_reversibility_ok": true,
+      "edge_flip_and_vertex_relabeling_6field_invariance_ok": true
+    }
+  },
+  "section_C_light_bending_and_tolman": {
+    "params": {
+      "E_src": 10.0,
+      "sig_src": 0.85,
+      "g_weak": 0.15,
+      "b_imp": 3.0,
+      "sig_L": 1.6,
+      "kx_ph": 1.8668521211737101
+    },
+    "lanczos_and_gauss_cert": {
+      "n_em_runs_aggregated": 10,
+      "n_photon_preps_certified": 3,
+      "includes_refinement_reversal_return_leg_and_tolman_photon": true,
+      "tolman_photon_div_D": 2.1458097953017524e-15,
+      "max_div_D_all_runs": 2.1458097953017524e-15,
+      "max_lan_120_160_diff": 2.0472505664021308e-11,
+      "min_pos_lanczos_ritz_eval": 0.20697002779824206,
+      "max_discarded_zero_ritz_weight": 0.0,
+      "per_prep_lanczos": {
+        "pol_z_lens": {
+          "lan_120_160_diff": 1.9474802124251696e-11,
+          "min_pos_ritz_eval": 0.20723628548387768,
+          "discarded_zero_ritz_weight": 0.0,
+          "div_D": 7.526598978829815e-16
+        },
+        "pol_y_lens": {
+          "lan_120_160_diff": 2.0472505664021308e-11,
+          "min_pos_ritz_eval": 0.20697002779824206,
+          "discarded_zero_ritz_weight": 0.0,
+          "div_D": 7.983649315494861e-16
+        },
+        "tolman_centered": {
+          "lan_120_160_diff": 1.7646839964076816e-11,
+          "min_pos_ritz_eval": 0.20732619860475104,
+          "discarded_zero_ritz_weight": 0.0,
+          "div_D": 2.1458097953017524e-15
+        }
+      }
+    },
+    "single_carrier_dual_polarization_light_bending": {
+      "pol_z": {
+        "alpha0": {
+          "alpha_n": 0.0,
+          "dt": 0.01,
+          "T_end": 4.5,
+          "dx": 3.1774544319772726,
+          "dy": -0.01658869704774979,
+          "max_rel_dE": 2.353410846422936e-06,
+          "max_div_D": 1.0464617276797143e-15
+        },
+        "alpha1": {
+          "alpha_n": 1.0,
+          "dt": 0.01,
+          "T_end": 4.5,
+          "dx": 3.1711675722142676,
+          "dy": -0.023223851192364364,
+          "max_rel_dE": 2.352464042910869e-06,
+          "max_div_D": 1.110975807165886e-15
+        },
+        "alpha2": {
+          "alpha_n": 2.0,
+          "dt": 0.01,
+          "T_end": 4.5,
+          "dx": 3.1648016862264354,
+          "dy": -0.029763764038307272,
+          "max_rel_dE": 2.347888326182944e-06,
+          "max_div_D": 1.0632338554383182e-15
+        },
+        "dy1_net": -0.0066351541446145745,
+        "dy2_net": -0.013175066990557482,
+        "ratio_alpha2_over_alpha1": 1.9856459553770927,
+        "free_speed_c0": 0.7061009848838383
+      },
+      "pol_y": {
+        "alpha0": {
+          "alpha_n": 0.0,
+          "dt": 0.01,
+          "T_end": 4.5,
+          "dx": 3.196902623199822,
+          "dy": -0.01922461580239343,
+          "max_rel_dE": 4.119892611398338e-06,
+          "max_div_D": 1.1117946017452219e-15
+        },
+        "alpha1": {
+          "alpha_n": 1.0,
+          "dt": 0.01,
+          "T_end": 4.5,
+          "dx": 3.1899980837315285,
+          "dy": -0.025894399256889855,
+          "max_rel_dE": 4.179436600109483e-06,
+          "max_div_D": 1.1325610628789368e-15
+        },
+        "alpha2": {
+          "alpha_n": 2.0,
+          "dt": 0.01,
+          "T_end": 4.5,
+          "dx": 3.1689700984088214,
+          "dy": -0.03247874624591063,
+          "max_rel_dE": 4.225918699753965e-06,
+          "max_div_D": 1.2254372487785626e-15
+        },
+        "dy1_net": -0.006669783454496425,
+        "dy2_net": -0.013254130443517198,
+        "ratio_alpha2_over_alpha1": 1.987190518843898,
+        "free_speed_c0": 0.710422805155516
+      }
+    },
+    "pol_z_vs_pol_y_single_carrier_rel_diff": 0.005983038505571914,
+    "calibrated_c0_sq_ray_optics_estimate": {
+      "c0_avg": 0.7082618950196772,
+      "dy_ray_alpha1": -0.006131336803510692,
+      "dy_ray_alpha2": -0.012262673607021385,
+      "measured_over_ray_alpha1": 1.0849948408879475,
+      "measured_over_ray_alpha2": 1.0776278600019902,
+      "scope_note": "Single carrier frequency kx_ph=4*(2*pi/L) only (not broadband achromaticity). c0_avg is measured longitudinal centroid speed dx/T; the calibrated c0^2 ray estimate does not separate 3D packet diffraction from lattice dispersion, and weak-field doubling (alpha=2 vs alpha=1) holds already at linear order in coupling."
+    },
+    "maxwell_dt_2nd_order_convergence": {
+      "dE_ratio_001_0005": 3.9952114997642667,
+      "dE_ratio_0005_00025": 3.9988032899845387,
+      "full_2vec_order_ratio": 4.000478667183591
+    },
+    "maxwell_2vec_time_reversibility": {
+      "alpha_n": 2.0,
+      "dt": 0.01,
+      "T_end": 2.5,
+      "dx": 1.8422185164245555,
+      "dy": 0.008570525134000917,
+      "max_rel_dE": 1.8518857434010117e-06,
+      "max_div_D": 9.764892414302955e-16,
+      "time_rev_psiD_abs": 5.246456540817562e-16,
+      "time_rev_psiB_abs": 6.603641774865649e-16,
+      "time_rev_2vec_abs_max": 6.603641774865649e-16
+    },
+    "imposed_2x_radiation_sourcing_tolman_test": {
+      "source_rms_radius_EM": 2.1732305766949334,
+      "source_rms_radius_rest_matched": 2.1805913088944138,
+      "source_rms_radius_rel_diff": 0.003381273921123689,
+      "integrated_source_ratio_EM_over_rest": 1.9911530428112565,
+      "detector_raw_accel_from_EM": -0.004830919376538565,
+      "detector_raw_accel_from_rest": -0.00248761092767365,
+      "detector_zero_grav_control_accel": 5.93522872623939e-05,
+      "detector_net_accel_from_EM": -0.0048902716638009585,
+      "detector_net_accel_from_rest": -0.002546963214936044,
+      "frozen_field_detector_net_accel_ratio_EM_over_rest": 1.9200401619949414,
+      "scope_note": "Factor 2 in S_EM = 2 g E_EM is an input of the chosen alpha_n=2 optical-metric coupling; the ~1.92x live detector acceleration ratio is its measured consequence in two frozen sourced fields at equal bare energy and ~0.34% matched RMS radius (higher moments unmatched)."
+    },
+    "predicates": {
+      "inhomogeneous_maxwell_gauss_and_lanczos_ok": true,
+      "single_carrier_dual_pol_2x_bending_and_calibrated_ray_est_ok": true,
+      "maxwell_symplectic_2nd_order_and_reversibility_ok": true,
+      "tolman_source_and_frozen_field_detector_ok": true
+    }
+  }
+}

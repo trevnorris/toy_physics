@@ -1,0 +1,16 @@
+Probe Step 9 (Kill-First Stress Test): Locating the Three Hard Physical Failure Walls of the Static 3+1D QC 5/3 Scalar-Stiffness Plaquette Medium
+
+=== Section K0: QC 5/3 Plaquette Substrate Certification ===
+  [PASS] K0_qc_5_3_substrate_certified: QC 5/3 (N=2440, L=13.4626, E=17080, F=29280, tets=14640): seam_dedup=True, min_torus_dist=0.6497, chi=0, canon_tet_eq=True, d1@d0=0.0e+00, L0 n_zero=1, solve_resid=3.4e-14, Ewald eps=0.9828
+
+=== Section K1: KILL WALL 1 — Parallel vs. Antiparallel 3D Light Beams & Gauge-Invariant 4D Riemann ===
+  [PASS] K1_kill_wall_1_parallel_light_and_4d_riemann_spin2: Live 3+1D Maxwell beams (div=7.8e-15, Strang dH=3.88/3.98, 6vec=4.00, rev=2.4e-15; loc_dx=+1.42/-1.44): dy_par=-0.02989, dy_anti=-0.02956, ratio=1.0113 (direction-insensitive scalar vs 0.0 null-ray GR -> KILL); Gauge-inv 4D Riemann+Ricci: scalar=(R_0yxy=-4w, dR_sp=-4w^2; PPN a1=-8, a2=-1), scalar+vec(c_v=4)=(R_0yxy=0, dR_sp=+4w^2 -> STILL KILLED), vac_spin2_GR=(all 4 diffs=0, max|Ric|=0)
+
+=== Section K2: KILL WALL 2 — Fixed Rest-Frame UV Dispersion & Boosted-Packet Breakdown ===
+  [PASS] K2_kill_wall_2_preferred_frame_dispersion_and_boost_turnover: QC 5/3 trial-field Rayleigh trend (n_k=1->6): Maxwell c_ph=1.0049->0.9303 (xi2=0.0100, cond. GRB090510 group-vel a_max~1.07e-26 m), Scalar c_ph=0.9911->0.7522 (xi2=0.0341); 5 sampled boosted packets (M=2, Lan=8.8e-15, dH=1.6e-09, dQ=5.5e-15): v_meas peaks at 0.366c (n_k=4) then drops to 0.0190c at n_k=8 vs exact continuum energy-centroid 0.875c (97.8% shortfall -> KILL)
+
+=== Section K3: KILL WALL 3 — 3+1D Derrick Disperse-vs-Collapse & Classical Non-Quantization ===
+  [PASS] K3_kill_wall_3_derrick_concentration_and_classical_non_quantization: Free lam=0 dissolves (rms 1.964->2.319, pk=0.65x); Cubic 25x-peak bifurcation: lam=20 disperses (rms->2.279) while lam=80 concentrates onto 1 vertex (top1 4.3%->57.1% vs dt/2 56.6%, t=3.5300 vs 3.5275, dH ratio=4.29x -> KILL); Bounded Q-balls (om_min^2=0.6850>0) at Q=(35.0,52.5,75.0): E/(MQ)=(0.890,0.846,0.811), N_eff=(28.8,48.5,68.7), rms=(1.632,1.965,2.126), max secant err=2.44%, max live T=6 (1.09+ rot) drift=0.00036% (continuous Q, spin-0 -> KILL)
+
+=== SUMMARY: 4/4 kill-wall checks PASS | run_valid=True | 59.16s ===
+Results written to: /var/projects/toy_physics/research/substructure_gates/results/probe9_3d_quasicrystal_kill_walls_results.json

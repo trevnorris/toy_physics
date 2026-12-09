@@ -1,0 +1,588 @@
+{
+  "probe": "probe9_3d_quasicrystal_kill_walls",
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-7.2.6-76070206-generic-x86_64-with-glibc2.39",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "sympy": "1.14.0",
+    "explicit_script_rng": false,
+    "eigsh_deterministic_v0": true,
+    "qhull_dependency_note": "SciPy bundled Qhull initializes an internal PRNG; mesh coordinates use deterministic sine tie-breaking with no random joggle and are verified to identical canonical periodic tetrahedron sets at eps_tie=1e-5 vs 1e-6.",
+    "uses_expm_multiply": false,
+    "script_sha256": "8d0676e2c9d1fc2946b634ff33d217f44c498bc8d59a6949b156583b02b1f556"
+  },
+  "run_valid": true,
+  "checks_passed": 4,
+  "checks_total": 4,
+  "elapsed_seconds": 59.159,
+  "verdicts": {
+    "K0_qc53_substrate": {
+      "qc53_mesh_seam_and_shared_L0_certified": "pass"
+    },
+    "K1_spin2_gravity_and_preferred_frame_wall": {
+      "coupled_3d_maxwell_phi_integrator_verified": "pass",
+      "probe8_scalar_medium_fails_parallel_light_beam_cancellation": "killed_as_predicted",
+      "scalar_and_scalar_plus_vector_fail_gauge_invariant_4d_riemann_isotropy": "killed_as_predicted"
+    },
+    "K2_preferred_rest_frame_and_lorentz_wall": {
+      "lanczos_and_symplectic_boost_evolution_verified": "pass",
+      "qc53_trial_rayleigh_uv_droop_and_conditional_grb_sub_1e_25m_scale": "killed_as_predicted",
+      "qc53_sampled_boosted_massive_packets_turnover_and_high_k_shortfall": "killed_as_predicted"
+    },
+    "K3_stable_discrete_particle_wall": {
+      "3d_cubic_disperse_vs_25x_peak_concentration_bifurcation": "killed_as_predicted",
+      "bounded_classical_qball_admits_continuous_Q_spin0_samples": "killed_as_predicted"
+    }
+  },
+  "checks": [
+    {
+      "name": "K0_qc_5_3_substrate_certified",
+      "passed": true,
+      "detail": "QC 5/3 (N=2440, L=13.4626, E=17080, F=29280, tets=14640): seam_dedup=True, min_torus_dist=0.6497, chi=0, canon_tet_eq=True, d1@d0=0.0e+00, L0 n_zero=1, solve_resid=3.4e-14, Ewald eps=0.9828",
+      "metric": {
+        "N": 2440,
+        "L": 13.462630994530578,
+        "min_toroidal_pair_dist": 0.6497327114477355,
+        "solve_resid": 3.4086093441831804e-14,
+        "ewald_eps_eff": 0.9828363519785276
+      }
+    },
+    {
+      "name": "K1_kill_wall_1_parallel_light_and_4d_riemann_spin2",
+      "passed": true,
+      "detail": "Live 3+1D Maxwell beams (div=7.8e-15, Strang dH=3.88/3.98, 6vec=4.00, rev=2.4e-15; loc_dx=+1.42/-1.44): dy_par=-0.02989, dy_anti=-0.02956, ratio=1.0113 (direction-insensitive scalar vs 0.0 null-ray GR -> KILL); Gauge-inv 4D Riemann+Ricci: scalar=(R_0yxy=-4w, dR_sp=-4w^2; PPN a1=-8, a2=-1), scalar+vec(c_v=4)=(R_0yxy=0, dR_sp=+4w^2 -> STILL KILLED), vac_spin2_GR=(all 4 diffs=0, max|Ric|=0)",
+      "metric": {
+        "dy_par_over_dy_anti": 1.0112518716858054,
+        "scalar_ppn_alpha1": -8.0,
+        "scalar_ppn_alpha2": -1.0,
+        "scalar_plus_vec_dR_spatial_w2": 4.0,
+        "vac_spin2_GR_max_abs_Ricci": 0.0
+      }
+    },
+    {
+      "name": "K2_kill_wall_2_preferred_frame_dispersion_and_boost_turnover",
+      "passed": true,
+      "detail": "QC 5/3 trial-field Rayleigh trend (n_k=1->6): Maxwell c_ph=1.0049->0.9303 (xi2=0.0100, cond. GRB090510 group-vel a_max~1.07e-26 m), Scalar c_ph=0.9911->0.7522 (xi2=0.0341); 5 sampled boosted packets (M=2, Lan=8.8e-15, dH=1.6e-09, dQ=5.5e-15): v_meas peaks at 0.366c (n_k=4) then drops to 0.0190c at n_k=8 vs exact continuum energy-centroid 0.875c (97.8% shortfall -> KILL)",
+      "metric": {
+        "xi2_maxwell": 0.010034024596720014,
+        "xi2_scalar": 0.03405706144573731,
+        "a_max_grb090510_group_vel_m": 1.0714959635711603e-26,
+        "boosted_v_peak_meas": 0.36617761127626736,
+        "boosted_nk_peak_meas": 4,
+        "boosted_nk8_shortfall": 0.9782325389148864
+      }
+    },
+    {
+      "name": "K3_kill_wall_3_derrick_concentration_and_classical_non_quantization",
+      "passed": true,
+      "detail": "Free lam=0 dissolves (rms 1.964->2.319, pk=0.65x); Cubic 25x-peak bifurcation: lam=20 disperses (rms->2.279) while lam=80 concentrates onto 1 vertex (top1 4.3%->57.1% vs dt/2 56.6%, t=3.5300 vs 3.5275, dH ratio=4.29x -> KILL); Bounded Q-balls (om_min^2=0.6850>0) at Q=(35.0,52.5,75.0): E/(MQ)=(0.890,0.846,0.811), N_eff=(28.8,48.5,68.7), rms=(1.632,1.965,2.126), max secant err=2.44%, max live T=6 (1.09+ rot) drift=0.00036% (continuous Q, spin-0 -> KILL)",
+      "metric": {
+        "derrick_lam80_top1_frac": 0.5711620071424737,
+        "derrick_lam80_top1_diff_dt2": 0.005096110587680447,
+        "derrick_lam80_dH_conv_ratio": 4.28601365510491,
+        "qball_min_participation_N_eff": 28.807760672260745,
+        "qball_max_E_over_MQ": 0.8903562547589059,
+        "qball_max_live_rms_drift": 3.6374259231431767e-06,
+        "qball_max_first_law_rel_err": 0.02436789622333557
+      }
+    }
+  ],
+  "section_K0_substrate": {
+    "N": 2440,
+    "L": 13.462630994530578,
+    "E": 17080,
+    "F": 29280,
+    "n_tets": 14640,
+    "seam_dedup_selftest_ok": true,
+    "min_toroidal_pair_dist_ckdtree": 0.6497327114477355,
+    "euler_chi": 0,
+    "all_faces_have_2_opposite_tets": true,
+    "vol_err": 0.0,
+    "vertex_vol_sum_err": 4.547473508864641e-13,
+    "tie_break_canon_tet_set_equal_1e5_vs_1e6": true,
+    "d1d0_err": 0.0,
+    "eigsh_deterministic_v0": true,
+    "L0_n_zero_evals": 1,
+    "L0_max_zero_eval": 3.0070347253885465e-16,
+    "L0_first_nz_eval": 0.20939492950540037,
+    "L0_sparse_solve_rel_resid": 3.4086093441831804e-14,
+    "max_harm_B_norm": 7.65296547666905e-16,
+    "L0_ewald_eps_eff": 0.9828363519785276,
+    "predicates": {
+      "qc53_substrate_certified_ok": true
+    }
+  },
+  "section_K1_spin2_and_parallel_light": {
+    "K1A_live_parallel_vs_antiparallel_3d_light_beams": {
+      "params": {
+        "E1": 40.0,
+        "E2": 1.0,
+        "g_em": 0.25,
+        "c_phi": 2.0,
+        "d_sep": 3.1999999999999993,
+        "kx": 1.8668521211737101
+      },
+      "localized_beam_direction_control_dx": {
+        "plus_vel": 1.4217791030153704,
+        "minus_vel": -1.4420496941326268
+      },
+      "per_prep_lanczos": {
+        "cyl_beam1": {
+          "lan_120_160_diff": 7.714309586484132e-12,
+          "min_pos_ritz_eval": 0.2074417604598013,
+          "discarded_zero_ritz_weight": 0.0,
+          "div_D": 5.802313005856854e-16
+        },
+        "test_photon2": {
+          "lan_120_160_diff": 2.2838367663782747e-11,
+          "min_pos_ritz_eval": 0.20724179239023816,
+          "discarded_zero_ritz_weight": 0.0,
+          "div_D": 1.0105991441901054e-15
+        },
+        "loc_beam1_ctrl": {
+          "lan_120_160_diff": 2.7073008597620487e-11,
+          "min_pos_ritz_eval": 0.2072783765748074,
+          "discarded_zero_ritz_weight": 0.0,
+          "div_D": 8.485277382844402e-16
+        }
+      },
+      "max_div_D_all_runs": 7.80486562793466e-15,
+      "parallel_run": {
+        "dt": 0.01,
+        "T_end": 4.0,
+        "dx": 2.8222868124015843,
+        "dy": -0.030048968879125226,
+        "max_rel_dH": 8.82125989760187e-07,
+        "max_div_D": 7.145368765719318e-15
+      },
+      "antiparallel_run": {
+        "dt": 0.01,
+        "T_end": 4.0,
+        "dx": 2.8223571944673242,
+        "dy": -0.029716391598693548,
+        "max_rel_dH": 8.560759847392931e-07,
+        "max_div_D": 7.80486562793466e-15
+      },
+      "single_beam_control": {
+        "dt": 0.01,
+        "T_end": 4.0,
+        "dx": 2.838714080671221,
+        "dy": -0.00015888421516763174,
+        "max_rel_dH": 1.377523873264892e-06,
+        "max_div_D": 1.4262346072674082e-15
+      },
+      "dy_parallel_net": -0.029890084663957595,
+      "dy_antiparallel_net": -0.029557507383525916,
+      "ratio_dy_parallel_over_dy_antiparallel": 1.0112518716858054,
+      "aligned_null_ray_spin2_GR_benchmark_ratio": 0.0,
+      "scope_note": "Establishes direction-insensitive attraction (ratio 1.0113) for this finite-width cylindrical source beam and diffracting test photon coupled via Probe 8's scalar field, contrasted with the aligned null-ray / null-dust GR benchmark (0.0); no matched finite-packet GR or tuned-vector beam evolution is run.",
+      "symplectic_verification": {
+        "dH_ratio_002_001": 3.8800614693144806,
+        "dH_ratio_001_0005": 3.9785192833499314,
+        "full_6vec_order_ratio": 4.002189252049831,
+        "time_rev_6vec_abs_max": 2.37374205726669e-15
+      }
+    },
+    "K1B_gauge_invariant_4d_riemann_and_ppn_theorem": {
+      "symbolic_formulas": {
+        "R_0yxy_at_010": "w*(c_v - 4)",
+        "Delta_R_spatial_at_010": "w**2*(c_phi**2*(2*c_v - h_aniso - 4) - c_phi**2 + 1)/c_phi**2",
+        "Delta_R_00_tr_at_010": "-w**2 + w**2/c_phi**2",
+        "Delta_R_00_rad": "-w**2 + w**2/c_phi**2"
+      },
+      "case_evaluations": {
+        "pure_scalar_probe8_cphi1": {
+          "R_0yxy_coeff_w": -4.0,
+          "Delta_R_spatial_coeff_w2": -4.0,
+          "Delta_R_00_tr_coeff_w2": 0.0,
+          "Delta_R_00_rad_coeff_w2": 0.0,
+          "exterior_Ricci_yy_coeff_w2": 0.0,
+          "exterior_Ricci_max_abs_coeff_O1_to_Ow2": 4.0
+        },
+        "pure_scalar_probe8_B1_cphi2": {
+          "R_0yxy_coeff_w": -4.0,
+          "Delta_R_spatial_coeff_w2": -4.75,
+          "Delta_R_00_tr_coeff_w2": -0.75,
+          "Delta_R_00_rad_coeff_w2": -0.75,
+          "exterior_Ricci_yy_coeff_w2": -0.75,
+          "exterior_Ricci_max_abs_coeff_O1_to_Ow2": 4.75
+        },
+        "scalar_plus_tuned_vector_cv4": {
+          "R_0yxy_coeff_w": 0.0,
+          "Delta_R_spatial_coeff_w2": 4.0,
+          "Delta_R_00_tr_coeff_w2": 0.0,
+          "Delta_R_00_rad_coeff_w2": 0.0,
+          "exterior_Ricci_yy_coeff_w2": 4.0,
+          "exterior_Ricci_max_abs_coeff_O1_to_Ow2": 4.0
+        },
+        "scalar_plus_half_vector_cv2": {
+          "R_0yxy_coeff_w": -2.0,
+          "Delta_R_spatial_coeff_w2": 0.0,
+          "Delta_R_00_tr_coeff_w2": 0.0,
+          "Delta_R_00_rad_coeff_w2": 0.0,
+          "exterior_Ricci_yy_coeff_w2": 2.0,
+          "exterior_Ricci_max_abs_coeff_O1_to_Ow2": 2.0
+        },
+        "full_vacuum_spin2_GR_cv4_haniso4": {
+          "R_0yxy_coeff_w": 0.0,
+          "Delta_R_spatial_coeff_w2": 0.0,
+          "Delta_R_00_tr_coeff_w2": 0.0,
+          "Delta_R_00_rad_coeff_w2": 0.0,
+          "exterior_Ricci_yy_coeff_w2": 0.0,
+          "exterior_Ricci_max_abs_coeff_O1_to_Ow2": 0.0
+        }
+      },
+      "standard_ppn_g0i_zero_solution": {
+        "alpha_1": -8.0,
+        "alpha_2": -1.0,
+        "exp_bound_alpha_1": 0.0001,
+        "exp_bound_alpha_2": 1e-09,
+        "violation_factor_alpha_2": 999999999.9999999
+      },
+      "ansatz_scope_note": "Within the isotropic-plus-anisotropic boosted ansatz (arbitrary b_00, b_perp), zeroing all four gauge-invariant curvature differences requires (c_phi=1, c_v=4, h_aniso=4), and setting (b_00=3/2, b_perp=-1/2) additionally zeroes all 10 exterior vacuum 4D Ricci components R_{mu nu}(0,1,0) == 0. Other non-ansatz spatial couplings and radiative TT mode counts are external to this static calculation."
+    },
+    "predicates": {
+      "k1a_coupled_maxwell_integrator_and_gauss_ok": true,
+      "k1a_parallel_beam_kill_confirmed": true,
+      "k1b_gauge_invariant_riemann_spin2_kill_confirmed": true
+    }
+  },
+  "section_K2_preferred_frame_and_boosts": {
+    "K2A_trial_plane_wave_uv_dispersion_trend": {
+      "a_mean": 1.0,
+      "dispersion_rows": [
+        {
+          "n_k": 1,
+          "k": 0.46671303029342753,
+          "k_a": 0.46671303029342753,
+          "c_ph_scalar": 0.9911262768437777,
+          "c_ph_maxwell": 1.0048915002209207,
+          "speed_mismatch_rel": 0.013698218538137403
+        },
+        {
+          "n_k": 2,
+          "k": 0.9334260605868551,
+          "k_a": 0.9334260605868551,
+          "c_ph_scalar": 0.9677570425488407,
+          "c_ph_maxwell": 0.9981625592590688,
+          "speed_mismatch_rel": 0.030461487889104997
+        },
+        {
+          "n_k": 3,
+          "k": 1.4001390908802827,
+          "k_a": 1.4001390908802827,
+          "c_ph_scalar": 0.9300873784726323,
+          "c_ph_maxwell": 0.9870745542305449,
+          "speed_mismatch_rel": 0.05773340576319063
+        },
+        {
+          "n_k": 4,
+          "k": 1.8668521211737101,
+          "k_a": 1.8668521211737101,
+          "c_ph_scalar": 0.8799452675796511,
+          "c_ph_maxwell": 0.9718625531168905,
+          "speed_mismatch_rel": 0.09457848256674636
+        },
+        {
+          "n_k": 5,
+          "k": 2.3335651514671376,
+          "k_a": 2.3335651514671376,
+          "c_ph_scalar": 0.8197198986114859,
+          "c_ph_maxwell": 0.9527932159905452,
+          "speed_mismatch_rel": 0.13966652485105424
+        },
+        {
+          "n_k": 6,
+          "k": 2.8002781817605653,
+          "k_a": 2.8002781817605653,
+          "c_ph_scalar": 0.752216191780836,
+          "c_ph_maxwell": 0.9303284224542873,
+          "speed_mismatch_rel": 0.19145091816455068
+        }
+      ],
+      "quadratic_fit_nk1_to_4": {
+        "c0_maxwell": 1.0070047786837943,
+        "xi2_maxwell": 0.010034024596720014,
+        "c0_scalar": 0.9977408870745696,
+        "xi2_scalar": 0.03405706144573731
+      },
+      "grb090510_E_QG2_gev": 130000000000.0,
+      "group_velocity_conversion_formula": "v_g/c_0 = 1 - 3*xi2*(k*a)^2 = 1 - (3/2)*(E/E_QG,2)^2 => E_lat = sqrt(2*xi2)*E_QG,2",
+      "conditional_min_lattice_energy_gev": 18416026481.549606,
+      "conditional_max_lattice_spacing_m": 1.0714959635711603e-26,
+      "scope_note": "Rayleigh quotients measure trial plane-wave RMS frequencies on the irregular QC 5/3 mesh; the GRB spacing limit is conditional on identifying this trial-field trend with the propagating IR dispersion branch."
+    },
+    "K2B_live_boosted_massive_packets": {
+      "M": 2.0,
+      "sigma": 1.8,
+      "T_end": 2.5,
+      "dt": 0.005,
+      "max_lan_120_160_diff": 8.750856802143547e-15,
+      "max_rel_dH": 1.6191136218649486e-09,
+      "max_rel_dQ": 5.487903640149348e-15,
+      "boost_rows": [
+        {
+          "n_k": 0,
+          "kx": 0.0,
+          "om_lat_mean": 2.1039581255817033,
+          "om_cont_l2_exact": 2.110785063533315,
+          "om_rel_err": -0.0032343122327120636,
+          "v_meas_energy_centroid": -0.00024100179744195315,
+          "v_cont_energy_centroid_exact": 1.2438183263435361e-17,
+          "v_shortfall_frac": 0.0,
+          "lan_120_160_diff": 3.222662817082947e-15,
+          "min_pos_ritz_eval": 4.0000000000000036,
+          "discarded_zero_ritz_weight": 0.0,
+          "max_rel_dH": 3.8909268373399797e-10,
+          "max_rel_dQ": 5.487903640149348e-15
+        },
+        {
+          "n_k": 2,
+          "kx": 0.9334260605868551,
+          "om_lat_mean": 2.2676740753638462,
+          "om_cont_l2_exact": 2.30306731701256,
+          "om_rel_err": -0.015367871094026259,
+          "v_meas_energy_centroid": 0.3242353401748705,
+          "v_cont_energy_centroid_exact": 0.41447278687109584,
+          "v_shortfall_frac": 0.21771621576759848,
+          "lan_120_160_diff": 4.806077929544685e-15,
+          "min_pos_ritz_eval": 4.000000000000003,
+          "discarded_zero_ritz_weight": 0.0,
+          "max_rel_dH": 5.342750477059e-10,
+          "max_rel_dQ": 5.091701484592327e-15
+        },
+        {
+          "n_k": 4,
+          "kx": 1.8668521211737101,
+          "om_lat_mean": 2.6119225987640258,
+          "om_cont_l2_exact": 2.80673667863371,
+          "om_rel_err": -0.06940946094184998,
+          "v_meas_energy_centroid": 0.36617761127626736,
+          "v_cont_energy_centroid_exact": 0.6720247797770311,
+          "v_shortfall_frac": 0.455112932892504,
+          "lan_120_160_diff": 7.167975942527974e-15,
+          "min_pos_ritz_eval": 4.000000000000001,
+          "discarded_zero_ritz_weight": 0.0,
+          "max_rel_dH": 9.365870009369194e-10,
+          "max_rel_dQ": 3.40047756438271e-15
+        },
+        {
+          "n_k": 6,
+          "kx": 2.8002781817605653,
+          "om_lat_mean": 2.8962865291735387,
+          "om_cont_l2_exact": 3.493445654394296,
+          "om_rel_err": -0.17093700154448074,
+          "v_meas_energy_centroid": 0.2115052749023608,
+          "v_cont_energy_centroid_exact": 0.8050510590101652,
+          "v_shortfall_frac": 0.737277191880956,
+          "lan_120_160_diff": 8.750856802143547e-15,
+          "min_pos_ritz_eval": 3.9999999999999964,
+          "discarded_zero_ritz_weight": 0.0,
+          "max_rel_dH": 1.3831142887983738e-09,
+          "max_rel_dQ": 5.3665692907764396e-15
+        },
+        {
+          "n_k": 8,
+          "kx": 3.7337042423474203,
+          "om_lat_mean": 3.003001836313986,
+          "om_cont_l2_exact": 4.276093569755922,
+          "om_rel_err": -0.29772307660578246,
+          "v_meas_energy_centroid": 0.01904307049534566,
+          "v_cont_energy_centroid_exact": 0.874841141136521,
+          "v_shortfall_frac": 0.9782325389148864,
+          "lan_120_160_diff": 7.839275238783266e-15,
+          "min_pos_ritz_eval": 3.999999999999996,
+          "discarded_zero_ritz_weight": 0.0,
+          "max_rel_dH": 1.6191136218649486e-09,
+          "max_rel_dQ": 4.584334694330345e-15
+        }
+      ],
+      "sampled_v_peak_meas": 0.36617761127626736,
+      "sampled_nk_peak_meas": 4,
+      "scope_note": "Samples one fixed-width Gaussian envelope (sigma=1.8) rephased along (1,0,0) at n_k in {0, 2, 4, 6, 8}; establishes strong turnover and 97.8% high-k velocity shortfall relative to the matched infinite-volume continuum energy-centroid velocity for these preparations."
+    },
+    "predicates": {
+      "k2_lanczos_and_symplectic_ok": true,
+      "k2a_uv_dispersion_droop_kill_confirmed": true,
+      "k2b_boosted_velocity_turnover_kill_confirmed": true
+    }
+  },
+  "section_K3_derrick_and_non_quantization": {
+    "K3AB_derrick_disperse_vs_concentration_on_qc53": {
+      "params": {
+        "M": 2.0,
+        "sigma": 1.6,
+        "stop_peak_mult": 25.0
+      },
+      "lambda_sweep_dt0005": [
+        {
+          "lam": 0.0,
+          "dt": 0.005,
+          "rms_0": 1.9641326583611416,
+          "rms_end": 2.3190049031989326,
+          "peak_0": 0.022062396677565172,
+          "peak_end": 0.014242102592634122,
+          "peak_ratio": 0.6455374182949327,
+          "top1_vtx_frac_0": 0.04305186306339324,
+          "top1_vtx_frac_end": 0.02926837140291685,
+          "max_rel_dH": 1.915180417956121e-06,
+          "max_rel_dQ": 3.885780586188042e-15,
+          "collapsed_25x": false,
+          "t_stop": 4.0
+        },
+        {
+          "lam": 20.0,
+          "dt": 0.005,
+          "rms_0": 1.9641326583611416,
+          "rms_end": 2.279116173652542,
+          "peak_0": 0.022062396677565172,
+          "peak_end": 0.01753277352432791,
+          "peak_ratio": 0.7946903403362632,
+          "top1_vtx_frac_0": 0.04305186306339324,
+          "top1_vtx_frac_end": 0.03615706369145033,
+          "max_rel_dH": 1.3564311734307893e-06,
+          "max_rel_dQ": 3.552713678800496e-15,
+          "collapsed_25x": false,
+          "t_stop": 4.0
+        },
+        {
+          "lam": 40.0,
+          "dt": 0.005,
+          "rms_0": 1.9641326583611416,
+          "rms_end": 2.2188516979870094,
+          "peak_0": 0.022062396677565172,
+          "peak_end": 0.024364032583057874,
+          "peak_ratio": 1.104323929042269,
+          "top1_vtx_frac_0": 0.04305186306339324,
+          "top1_vtx_frac_end": 0.04970158730938838,
+          "max_rel_dH": 8.084984516534649e-07,
+          "max_rel_dQ": 4.329869796038105e-15,
+          "collapsed_25x": false,
+          "t_stop": 4.0
+        },
+        {
+          "lam": 80.0,
+          "dt": 0.005,
+          "rms_0": 1.9641326583611416,
+          "rms_end": 1.4109227655584555,
+          "peak_0": 0.022062396677565172,
+          "peak_end": 0.5691146468329513,
+          "peak_ratio": 25.79568553454907,
+          "top1_vtx_frac_0": 0.04305186306339324,
+          "top1_vtx_frac_end": 0.5711620071424737,
+          "max_rel_dH": 0.0015412790160238665,
+          "max_rel_dQ": 3.885780586188042e-15,
+          "collapsed_25x": true,
+          "t_stop": 3.5300000000000002
+        },
+        {
+          "lam": 120.0,
+          "dt": 0.005,
+          "rms_0": 1.9641326583611416,
+          "rms_end": 1.3572214272663743,
+          "peak_0": 0.022062396677565172,
+          "peak_end": 0.5517788415705692,
+          "peak_ratio": 25.009922975941347,
+          "top1_vtx_frac_0": 0.04305186306339324,
+          "top1_vtx_frac_end": 0.526514431097815,
+          "max_rel_dH": 0.003702302866012832,
+          "max_rel_dQ": 4.5519144009631355e-15,
+          "collapsed_25x": true,
+          "t_stop": 1.68
+        }
+      ],
+      "lam80_dt00025_convergence_check": {
+        "lam": 80.0,
+        "dt": 0.0025,
+        "rms_0": 1.9641326583611416,
+        "rms_end": 1.4189045038617918,
+        "peak_0": 0.022062396677565172,
+        "peak_end": 0.5577074653464373,
+        "peak_ratio": 25.278643725663738,
+        "top1_vtx_frac_0": 0.04305186306339324,
+        "top1_vtx_frac_end": 0.5660658965547932,
+        "max_rel_dH": 0.0003596066508533184,
+        "max_rel_dQ": 4.329869796038105e-15,
+        "collapsed_25x": true,
+        "t_stop": 3.5275
+      },
+      "lam80_dH_refinement_ratio": 4.28601365510491,
+      "lam80_collapse_time_diff": 0.002500000000000391,
+      "lam80_top1_frac_diff": 0.005096110587680447,
+      "scope_note": "Establishes resolved finite-time concentration through the 25x peak |psi|^2 threshold (converged under dt -> dt/2 in crossing time, top-1 vertex weight, and dH) vs. subcritical dispersion; halting at 25x does not directly prove mathematical blowup to infinity."
+    },
+    "K3C_bounded_classical_qball_continuous_spectrum": {
+      "params": {
+        "M": 1.6,
+        "a": 6.0,
+        "b": 3.6,
+        "omega_min_sq_positive": 0.6850000000000005,
+        "T_live": 6.0
+      },
+      "qball_solutions": [
+        {
+          "Q_target": 35.0,
+          "Q_meas": 34.999999999999844,
+          "E_total": 49.85995026649873,
+          "E_over_M_Q": 0.8903562547589059,
+          "omega": 1.3050316142846041,
+          "phase_rotations_in_T_live": 1.2462133938275428,
+          "participation_N_eff": 28.807760672260745,
+          "top1_vtx_frac": 0.06262353045596598,
+          "rms_init": 1.6316704677832605,
+          "rms_live_end": 1.631676402863718,
+          "rms_rel_drift_live": 3.6374259231431767e-06,
+          "euler_lagrange_grad_norm": 2.920800078935947e-07,
+          "live_max_rel_dH": 4.627453371932104e-11,
+          "live_max_rel_dQ": 6.090366306515172e-15
+        },
+        {
+          "Q_target": 52.5,
+          "Q_meas": 52.50000000000002,
+          "E_total": 71.08259850821142,
+          "E_over_M_Q": 0.8462214108120407,
+          "omega": 1.1809930910830364,
+          "phase_rotations_in_T_live": 1.1277653292194534,
+          "participation_N_eff": 48.45285404494071,
+          "top1_vtx_frac": 0.045408432443647194,
+          "rms_init": 1.964871749803087,
+          "rms_live_end": 1.9648754996187816,
+          "rms_rel_drift_live": 1.908427710356205e-06,
+          "euler_lagrange_grad_norm": 3.701063263373517e-07,
+          "live_max_rel_dH": 3.065717888408851e-11,
+          "live_max_rel_dQ": 3.518878310430971e-15
+        },
+        {
+          "Q_target": 75.0,
+          "Q_meas": 75.00000000000006,
+          "E_total": 97.282953381917,
+          "E_over_M_Q": 0.8106912781826416,
+          "omega": 1.143121747966385,
+          "phase_rotations_in_T_live": 1.0916008604681877,
+          "participation_N_eff": 68.72992075933458,
+          "top1_vtx_frac": 0.03124258154776142,
+          "rms_init": 2.1259641644530127,
+          "rms_live_end": 2.1259683095521074,
+          "rms_rel_drift_live": 1.9497502187196235e-06,
+          "euler_lagrange_grad_norm": 4.360911294230032e-07,
+          "live_max_rel_dH": 2.5809710520385802e-11,
+          "live_max_rel_dQ": 5.873819948950157e-15
+        }
+      ],
+      "first_law_dEdQ_check": {
+        "dEdQ_01": 1.2127227566692966,
+        "om_mid_01": 1.2430123526838202,
+        "rel_err_01": 0.02436789622333557,
+        "dEdQ_12": 1.164460216609137,
+        "om_mid_12": 1.1620574195247109,
+        "rel_err_12": 0.002067709429890989
+      },
+      "scope_note": "Demonstrates three approximate stationary multi-vertex (N_eff > 15) spin-0 solutions at continuous-parameter charges Q in {35.0, 52.5, 75.0} obeying dE/dQ = omega and persisting over unperturbed T=6.0 (> 1 full phase rotation); classical phase space admits continuous Q without charge/mass quantization or spin-1/2 statistics (existence of a stable branch for every Q >= Q_min is not exhaustively proven by three samples)."
+    },
+    "predicates": {
+      "k3ab_derrick_concentration_bifurcation_kill_confirmed": true,
+      "k3c_classical_qball_continuous_non_quantization_kill_confirmed": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Probe Step 6 (Track 1 / Path 2 in True 3+1D): 3D Stealthy Hyperuniform Unitary & Grid-Free Delaunay Maxwell
+
+=== Section A: 3D Stealthy Hyperuniform Disordered Point Clouds (L=8, N=512, 4 realizations) ===
+  [PASS] A1_3D_stealthy_hyperuniform_zero_S_soft_exclusion_and_disorder: 4 random-start 3D Stealthy HU clouds (L=8, N=512, M_k=462, K_cut=4.7124, chi_finite=0.3014): worst S(0<|k|<=K_cut)=1.92e-16, soft-exclusion min_r=0.5996 (r_cut=0.60); absent cubic Bragg peaks: max S(2pi)=6.71 vs Cubic=512; 3D Poisson mean S=0.9988
+
+=== Section B: True 3+1D Scalar & Massive Bipartite Unitary Network (L=8, N=512) ===
+  [PASS] B1_3p1D_bipartite_unitary_dephasing_mass_gap_and_isotropy: B@B^T==Lg err=3.11e-15, U(4) norm err=6.66e-16, complex pure-pos err=7.84e-15; m=0 k1 dephasing HU=8.69e-06 vs Poisson=0.235 (27059x); m=1 min_E_all=1.0, min_E_retained=1.2504, dephasing gain=15379x; 3D (3,0,0) vs (2,2,1) RMS split (4 realizations): HU=0.131% vs Gauss-Cubic=0.731% (5.6x) & NN-Cubic=14.72% (112x); rest-frame UV downturn E/k: 0.956->0.706
+
+=== Section C: Long-Wavelength 3D 2-Point Vector Bond Longitudinal No-Go Theorem ===
+  [PASS] C1_3D_long_wavelength_2point_vector_bond_nogo_verified: O(k^2) isotropic affine-displacement PSD bond bound w_L^2/w_T^2=(2a+3b)/(4a+b)>=1/2 (max S^2 err=2.16e-09); 3D Stealthy HU trial-state Rayleigh ratio at k1 (pure transverse springs a=1,b=0): R_L/R_T=0.51479 (continuum O(k^2) limit 0.50000; motivates multi-body curl couplings d1 d0=0)
+
+=== Section D: Grid-Free 3+1D Simplicial Maxwell Cochain Model on 3D Periodic Delaunay ===
+  [PASS] D1_3D_delaunay_topology_12mode_multiplet_and_lanczos_sign_cert: L=6 (N=216) orientable closed T^3: chi=0, 2 opp-oriented tets/face, d1@d0=0.0, PSD min_ev=-8.0e-14, EXACT nullity=218,218==N+2=218 (max_zero HU=8.0e-14 Poi=8.4e-14, first_nz HU=0.9138 Poi=0.8844); 12-mode lowest photon multiplet gap ev[13]/ev[12]=1.563, 12 PW states proj in V12 min=0.9783, min_sv(V12^H PW12)=0.9618, max|<p1|p2>|=0.0157; Lanczos vs eigh: ||dpsi_B||=1.39e-12, complex |dC(8)|=2.18e-14, <H>=+1.023959; 12-mode spread HU=17.47% vs Poisson=18.15%
+  [PASS] D2_3p1D_delaunay_maxwell_gauss_law_lanczos_isotropy_and_coherence: L=8 (N=512, 4+4 orientable T^3 meshes, chi=0, 2 opp-oriented tets/face): HU w_L=4.5e-16, Gauss div(t=8)=1.8e-15, U(8) err=2.7e-15, Lanczos 120v180 vec diff HU=6.2e-15 Poi=8.7e-08; pol ov=0.009, cross_t8=0.025; phase min_ov=0.914, dt_ref=3.2e-04; (3,0,0) vs (2,2,1) RMS split: HU w=0.25%/c_ph=0.24%, Poi w=0.48%/c_ph=0.51% (both crush Cubic Yee=14.72%); coherence k3 |C(8)| HU=0.692 vs Poi=0.436 (1.59x)
+
+=== SUMMARY: 5/5 checks PASS | run_valid=True | 170.26s ===
+Results written to: /var/projects/toy_physics/research/substructure_gates/results/probe6_3d_hyperuniform_unitary_results.json

@@ -1,0 +1,439 @@
+{
+  "probe": "probe6_3d_hyperuniform_unitary",
+  "run_valid": true,
+  "checks_passed": 5,
+  "checks_total": 5,
+  "elapsed_seconds": 170.257,
+  "verdicts": {
+    "3p1D_stealthy_hyperuniform_bipartite_scalar_and_massive": {
+      "exact_unitarity_and_massive_gap": "pass",
+      "coherent_3D_wave_propagation_vs_poisson_sample": "pass",
+      "3D_directional_isotropy_vs_cubic_pair_sample": "pass",
+      "preferred_rest_frame_by_construction_and_uv_downturn": "observed",
+      "lorentz_boost_invariance_test": "not_tested_static_mesh_rest_frame"
+    },
+    "3p1D_long_wavelength_2point_vector_bond_networks": {
+      "zero_longitudinal_mode_O_k2_isotropic_PSD": "fail",
+      "finding": "w_L^2 / w_T^2 = (2a + 3b) / (4a + b) >= 1/2 in O(k^2) isotropic affine-displacement limit"
+    },
+    "3p1D_simplicial_delaunay_maxwell_cochain_model": {
+      "imposed_cochain_curl_hamiltonian_not_emergent_from_scalar": "model_input",
+      "exact_unitarity_and_dynamical_gauss_law": "pass",
+      "L6_isolated_12mode_lowest_transverse_multiplet_count": "pass",
+      "L8_sample_isotropy_vs_cubic_yee_both_HU_and_poisson": "pass",
+      "L8_sample_coherence_gain_HU_vs_poisson": "pass",
+      "preferred_rest_frame_by_construction_and_uv_downturn": "observed",
+      "lorentz_boost_invariance_test": "not_tested_static_mesh_rest_frame"
+    }
+  },
+  "checks": [
+    {
+      "name": "A1_3D_stealthy_hyperuniform_zero_S_soft_exclusion_and_disorder",
+      "passed": true,
+      "detail": "4 random-start 3D Stealthy HU clouds (L=8, N=512, M_k=462, K_cut=4.7124, chi_finite=0.3014): worst S(0<|k|<=K_cut)=1.92e-16, soft-exclusion min_r=0.5996 (r_cut=0.60); absent cubic Bragg peaks: max S(2pi)=6.71 vs Cubic=512; 3D Poisson mean S=0.9988",
+      "metric": {
+        "worst_hu_S": 1.920164195981275e-16,
+        "min_hu_r": 0.599563014642735,
+        "max_hu_bragg": 6.706770548818401,
+        "mean_poi_S": 0.9988331931275791
+      }
+    },
+    {
+      "name": "B1_3p1D_bipartite_unitary_dephasing_mass_gap_and_isotropy",
+      "passed": true,
+      "detail": "B@B^T==Lg err=3.11e-15, U(4) norm err=6.66e-16, complex pure-pos err=7.84e-15; m=0 k1 dephasing HU=8.69e-06 vs Poisson=0.235 (27059x); m=1 min_E_all=1.0, min_E_retained=1.2504, dephasing gain=15379x; 3D (3,0,0) vs (2,2,1) RMS split (4 realizations): HU=0.131% vs Gauss-Cubic=0.731% (5.6x) & NN-Cubic=14.72% (112x); rest-frame UV downturn E/k: 0.956->0.706",
+      "metric": {
+        "deph_ratio_m0": 27059.182620347157,
+        "deph_ratio_m1": 15379.381393954003,
+        "iso_gain_g_m0": 5.567747572487671,
+        "iso_gain_nn_m0": 112.15816281311378,
+        "hu_m0_rms_split": 0.0013127920072755976
+      }
+    },
+    {
+      "name": "C1_3D_long_wavelength_2point_vector_bond_nogo_verified",
+      "passed": true,
+      "detail": "O(k^2) isotropic affine-displacement PSD bond bound w_L^2/w_T^2=(2a+3b)/(4a+b)>=1/2 (max S^2 err=2.16e-09); 3D Stealthy HU trial-state Rayleigh ratio at k1 (pure transverse springs a=1,b=0): R_L/R_T=0.51479 (continuum O(k^2) limit 0.50000; motivates multi-body curl couplings d1 d0=0)",
+      "metric": {
+        "max_sph_err": 2.1605655042833405e-09,
+        "graph_rayleigh_ratio": 0.5147851951239274
+      }
+    },
+    {
+      "name": "D1_3D_delaunay_topology_12mode_multiplet_and_lanczos_sign_cert",
+      "passed": true,
+      "detail": "L=6 (N=216) orientable closed T^3: chi=0, 2 opp-oriented tets/face, d1@d0=0.0, PSD min_ev=-8.0e-14, EXACT nullity=218,218==N+2=218 (max_zero HU=8.0e-14 Poi=8.4e-14, first_nz HU=0.9138 Poi=0.8844); 12-mode lowest photon multiplet gap ev[13]/ev[12]=1.563, 12 PW states proj in V12 min=0.9783, min_sv(V12^H PW12)=0.9618, max|<p1|p2>|=0.0157; Lanczos vs eigh: ||dpsi_B||=1.39e-12, complex |dC(8)|=2.18e-14, <H>=+1.023959; 12-mode spread HU=17.47% vs Poisson=18.15%",
+      "metric": {
+        "gap_13_over_12": 1.5629179835025826,
+        "min_proj_V12": 0.9783223961359173,
+        "min_sv_V12": 0.9618310345455602,
+        "psiB_vec_err": 1.3949628585361313e-12,
+        "complex_C8_err": 2.1812863011555054e-14
+      }
+    },
+    {
+      "name": "D2_3p1D_delaunay_maxwell_gauss_law_lanczos_isotropy_and_coherence",
+      "passed": true,
+      "detail": "L=8 (N=512, 4+4 orientable T^3 meshes, chi=0, 2 opp-oriented tets/face): HU w_L=4.5e-16, Gauss div(t=8)=1.8e-15, U(8) err=2.7e-15, Lanczos 120v180 vec diff HU=6.2e-15 Poi=8.7e-08; pol ov=0.009, cross_t8=0.025; phase min_ov=0.914, dt_ref=3.2e-04; (3,0,0) vs (2,2,1) RMS split: HU w=0.25%/c_ph=0.24%, Poi w=0.48%/c_ph=0.51% (both crush Cubic Yee=14.72%); coherence k3 |C(8)| HU=0.692 vs Poi=0.436 (1.59x)",
+      "metric": {
+        "yee_dir_split": 0.14724033969177175,
+        "hu_dir_split_w_rms": 0.002465714482753865,
+        "poi_dir_split_w_rms": 0.004756244601833995,
+        "hu_iso_gain_w": 59.715080850449674,
+        "poi_iso_gain_w": 30.95726818486086,
+        "k3_coh_gain": 1.5856860403769069
+      }
+    }
+  ],
+  "section_A_3d_stealthy_hu": {
+    "L": 8.0,
+    "N": 512,
+    "n_realizations": 4,
+    "n2_cut": 36,
+    "K_cut": 4.71238898038469,
+    "Mk_halfspace": 462,
+    "chi_finite": 0.3013698630136986,
+    "worst_S_in_exclusion": 1.920164195981275e-16,
+    "min_pair_dist": 0.599563014642735,
+    "max_hu_cubic_bragg_S_2pi": 6.706770548818401,
+    "cubic_bragg_S_2pi": 512.0,
+    "poisson_mean_S": 0.9988331931275791,
+    "realizations": [
+      {
+        "N": 512,
+        "L": 8.0,
+        "n2_cut": 36,
+        "K_cut": 4.71238898038469,
+        "Mk_halfspace": 462,
+        "chi_finite": 0.3013698630136986,
+        "max_S_in_exclusion": 1.5885173288690205e-16,
+        "min_pair_dist": 0.5997692389893795,
+        "max_cubic_bragg_S_2pi": 1.6351446959061393,
+        "nit": 700
+      },
+      {
+        "N": 512,
+        "L": 8.0,
+        "n2_cut": 36,
+        "K_cut": 4.71238898038469,
+        "Mk_halfspace": 462,
+        "chi_finite": 0.3013698630136986,
+        "max_S_in_exclusion": 1.920164195981275e-16,
+        "min_pair_dist": 0.5998074179192838,
+        "max_cubic_bragg_S_2pi": 6.706770548818401,
+        "nit": 700
+      },
+      {
+        "N": 512,
+        "L": 8.0,
+        "n2_cut": 36,
+        "K_cut": 4.71238898038469,
+        "Mk_halfspace": 462,
+        "chi_finite": 0.3013698630136986,
+        "max_S_in_exclusion": 9.12886424005794e-19,
+        "min_pair_dist": 0.599563014642735,
+        "max_cubic_bragg_S_2pi": 2.9290849400716596,
+        "nit": 700
+      },
+      {
+        "N": 512,
+        "L": 8.0,
+        "n2_cut": 36,
+        "K_cut": 4.71238898038469,
+        "Mk_halfspace": 462,
+        "chi_finite": 0.3013698630136986,
+        "max_S_in_exclusion": 5.39264786923723e-26,
+        "min_pair_dist": 0.5999992754668131,
+        "max_cubic_bragg_S_2pi": 0.9620112116522932,
+        "nit": 666
+      }
+    ]
+  },
+  "section_B_3d_scalar_bipartite": {
+    "B_BT_eq_Lg_err": 3.1086244689504383e-15,
+    "unitary_norm_err": 6.661338147750939e-16,
+    "pure_positive_branch_expm_vs_eigh_complex_err": 7.83946394196532e-15,
+    "cubic_nn_m0_dir_split": 0.14724033969177092,
+    "cubic_gauss_m0_dir_split": 0.007309294511689926,
+    "cubic_nn_m1_dir_split": 0.11756209070828665,
+    "cubic_gauss_m1_dir_split": 0.005380662974339414,
+    "hu_m0": {
+      "min_E_all_modes_const_vertex": 0.0,
+      "min_E_retained_nonzero": 0.7506815522335952,
+      "k1_mean_abs_C10": 0.9999913095366951,
+      "k1_mean_dephasing": 8.690463304872331e-06,
+      "k2_mean_abs_C10": 0.9994643993982607,
+      "k3a_mean_abs_C10": 0.957849136327106,
+      "k1_mean_E_ratio": 0.9562040300605037,
+      "k2_mean_E_ratio": 0.8462848349337418,
+      "k3a_mean_E_ratio": 0.705581371977539,
+      "k3b_mean_E_ratio": 0.7061428951877224,
+      "dir_split_signed_mean": -0.0007954380648236377,
+      "dir_split_rms": 0.0013127920072755976,
+      "per_realization_splits": [
+        -5.677855643751989e-05,
+        -0.002503820466469444,
+        0.00015225975307957078,
+        -0.0007734129894671576
+      ]
+    },
+    "poisson_m0": {
+      "min_E_all_modes_const_vertex": 0.0,
+      "min_E_retained_nonzero": 0.6269936182775281,
+      "k1_mean_abs_C10": 0.764843166378034,
+      "k1_mean_dephasing": 0.2351568336219661,
+      "k2_mean_abs_C10": 0.40176043078421714,
+      "k3a_mean_abs_C10": 0.18710584782426148,
+      "k1_mean_E_ratio": 0.9369540074754077,
+      "k2_mean_E_ratio": 0.8380408644064857,
+      "k3a_mean_E_ratio": 0.7024429543020949,
+      "k3b_mean_E_ratio": 0.7029005267172623,
+      "dir_split_signed_mean": -0.0006386431593507704,
+      "dir_split_rms": 0.00533171536194738,
+      "per_realization_splits": [
+        0.0074648866382960605,
+        -0.002255117403250092,
+        -0.0005090295648825675,
+        -0.007255312307566483
+      ]
+    },
+    "hu_m1": {
+      "min_E_all_modes_const_vertex": 1.0,
+      "min_E_retained_nonzero": 1.250409050216704,
+      "k1_mean_abs_C10": 0.9999908550094763,
+      "k1_mean_dephasing": 9.14499052370732e-06,
+      "k2_mean_abs_C10": 0.9992637112572066,
+      "k3a_mean_abs_C10": 0.9679292955285329,
+      "k1_mean_E_ratio": 0.9835221168629257,
+      "k2_mean_E_ratio": 0.8933391328342604,
+      "k3a_mean_E_ratio": 0.757975585234963,
+      "k3b_mean_E_ratio": 0.7584081953930639,
+      "dir_split_signed_mean": -0.0005705400112412291,
+      "dir_split_rms": 0.0009493658889246161,
+      "per_realization_splits": [
+        -3.7276119783387345e-05,
+        -0.0018120668992285943,
+        0.0001201484055760239,
+        -0.0005529654315289585
+      ]
+    },
+    "poisson_m1": {
+      "min_E_all_modes_const_vertex": 1.0,
+      "min_E_retained_nonzero": 1.180305467817864,
+      "k1_mean_abs_C10": 0.85935570289181,
+      "k1_mean_dephasing": 0.14064429710819001,
+      "k2_mean_abs_C10": 0.4661474807356425,
+      "k3a_mean_abs_C10": 0.2547171060876774,
+      "k1_mean_E_ratio": 0.9803195583370151,
+      "k2_mean_E_ratio": 0.890786799639026,
+      "k3a_mean_E_ratio": 0.7577656603118863,
+      "k3b_mean_E_ratio": 0.758170868696211,
+      "dir_split_signed_mean": -0.0005271033141401482,
+      "dir_split_rms": 0.003625019536551232,
+      "per_realization_splits": [
+        0.005069323517975063,
+        -0.0019637523048811256,
+        -0.00043721281149961623,
+        -0.004776771658154913
+      ]
+    },
+    "dephasing_suppression_m0": 27059.182620347157,
+    "dephasing_suppression_m1": 15379.381393954003,
+    "isotropy_rms_gain_m0_vs_gauss_cubic": 5.567747572487671,
+    "isotropy_rms_gain_m0_vs_nn_cubic": 112.15816281311378,
+    "isotropy_rms_gain_m1_vs_gauss_cubic": 5.667638828307074,
+    "isotropy_rms_gain_m1_vs_nn_cubic": 123.83222536197697
+  },
+  "section_C_3d_2point_nogo": {
+    "hypotheses": "O(k^2) long-wavelength limit, isotropic 3D bond distribution, affine plane-wave displacements, nonzero PSD M(rhat)=a P_perp + b P_par",
+    "spherical_quadrature_cases": [
+      {
+        "a": 1.0,
+        "b": 0.0,
+        "wL2_over_wT2_num": 0.5000000021605655,
+        "wL2_over_wT2_exact": 0.5,
+        "abs_err": 2.1605655042833405e-09
+      },
+      {
+        "a": 1.0,
+        "b": 1.0,
+        "wL2_over_wT2_num": 1.0,
+        "wL2_over_wT2_exact": 1.0,
+        "abs_err": 0.0
+      },
+      {
+        "a": 0.0,
+        "b": 1.0,
+        "wL2_over_wT2_num": 3.0000000000091633,
+        "wL2_over_wT2_exact": 3.0,
+        "abs_err": 9.163336756046192e-12
+      },
+      {
+        "a": 2.0,
+        "b": 0.5,
+        "wL2_over_wT2_num": 0.6470588249647096,
+        "wL2_over_wT2_exact": 0.6470588235294118,
+        "abs_err": 1.4352977695253344e-09
+      }
+    ],
+    "discrete_3D_hu_k1_trial_rayleigh_ratio_pure_trans": 0.5147851951239274
+  },
+  "section_D_3d_delaunay_maxwell": {
+    "D1_L6_topology_12mode_and_lanczos_audit": {
+      "N": 216,
+      "hu6_euler_chi": 0,
+      "poi6_euler_chi": 0,
+      "hu6_all_faces_2_opposite_tets": true,
+      "poi6_all_faces_2_opposite_tets": true,
+      "exact_expected_nullity_N_plus_2": 218,
+      "hu6_min_eval": -8.028393327488803e-14,
+      "poi6_min_eval": -8.417163038173168e-14,
+      "hu6_nullity": 218,
+      "poi6_nullity": 218,
+      "hu6_max_zero_eval": 8.028393327488803e-14,
+      "poi6_max_zero_eval": 8.417163038173168e-14,
+      "hu6_first_nz_eval": 0.9137835829543393,
+      "poi6_first_nz_eval": 0.884391096241842,
+      "hu6_12th_nz_eval": 1.087355971587824,
+      "hu6_13th_nz_eval": 1.6994482024635336,
+      "hu6_gap_13_over_12": 1.5629179835025826,
+      "hu6_first12_eval_spread": 0.17474645950309828,
+      "poi6_first12_eval_spread": 0.18154569072201648,
+      "hu6_12pw_min_proj_in_V12": 0.9783223961359173,
+      "hu6_12pw_mean_proj_in_V12": 0.9797326912993402,
+      "hu6_12pw_min_sv_in_V12": 0.9618310345455602,
+      "hu6_12pw_max_pol_overlap": 0.015738465077935738,
+      "hu6_harm_B_err": 6.031498434396729e-16,
+      "hu6_zero_mode_leak": 1.3322676295501878e-15,
+      "hu6_lanczos_vs_eigh_psiB_vec_err": 1.3949628585361313e-12,
+      "hu6_lanczos_vs_eigh_complex_C8_err": 2.1812863011555054e-14,
+      "hu6_w_mean_exact": 1.0239591978259837,
+      "hu6_w_mean_lanczos": 1.0239591978259783
+    },
+    "D2_L8_maxwell_comparison": {
+      "metric_weight_note": "Strictly positive diagonal barycentric weights W_1=V_e/l_e^2, W_2=V_f/A_f^2 (lumped approximation, not exact circumcentric Euclidean Hodge star)",
+      "cubic_yee_modes": {
+        "k1_100": {
+          "kmag": 0.7853981633974483,
+          "w_yee": 0.7653668647301796,
+          "w_over_k": 0.9744953584044327
+        },
+        "k2_200": {
+          "kmag": 1.5707963267948966,
+          "w_yee": 1.414213562373095,
+          "w_over_k": 0.9003163161571061
+        },
+        "k3a_300": {
+          "kmag": 2.356194490192345,
+          "w_yee": 1.8477590650225735,
+          "w_over_k": 0.7842133035765372
+        },
+        "k3b_221": {
+          "kmag": 2.356194490192345,
+          "w_yee": 2.141444941535249,
+          "w_over_k": 0.9088574608119191
+        }
+      },
+      "cubic_yee_dir_split": 0.14724033969177175,
+      "hu_delaunay_maxwell": {
+        "max_vol_err": 0.0,
+        "max_d1d0_err": 0.0,
+        "all_euler_chi_zero": true,
+        "all_faces_2_opposite_tets": true,
+        "max_w_L": 4.473269052510193e-16,
+        "max_harm_B": 6.600907862941606e-16,
+        "max_div0": 2.143341793400332e-16,
+        "max_div_t8": 1.79436932318544e-15,
+        "max_unitary_norm_err": 2.6645352591003757e-15,
+        "max_lan_120_180_vec_diff": 6.154816844054651e-15,
+        "all_pos_energy_sign": true,
+        "max_pol_init_overlap": 0.008654991882304107,
+        "max_pol_cross_mix_t8": 0.024900144046557084,
+        "min_phase_overlap_0_2": 0.9141795099411822,
+        "max_phase_fit_resid": 0.00857091287834873,
+        "max_cph_dt_refine_diff": 0.00031605214962326933,
+        "mean_E": 3946.5,
+        "mean_F": 6869.0,
+        "k1_mean_w_over_k": 0.9752169758264613,
+        "k1_mean_c_phase": 0.9611837755777342,
+        "k1_mean_pol_split": 0.0006188938907607817,
+        "k1_mean_abs_C_t8": 0.9837756202746257,
+        "k2_mean_abs_C_t8": 0.8818281614968316,
+        "k3a_mean_w_over_k": 0.9218969760731328,
+        "k3b_mean_w_over_k": 0.923293910216048,
+        "k3a_mean_c_phase": 0.9017262158571605,
+        "k3b_mean_c_phase": 0.902646342550856,
+        "k3a_mean_abs_C_t8": 0.6919409717046217,
+        "k3b_mean_abs_C_t8": 0.6953571973740935,
+        "dir_split_w_signed_mean": -0.0015162185242723215,
+        "dir_split_w_rms": 0.002465714482753865,
+        "dir_split_cph_signed_mean": -0.0010223985489047393,
+        "dir_split_cph_rms": 0.002361989928015309,
+        "per_realization_splits_w": [
+          -0.0009174963369653758,
+          -0.0019532808000686046,
+          0.0011011693145980737,
+          -0.004295266274653379
+        ],
+        "per_realization_splits_cph": [
+          -7.456991895056392e-05,
+          -0.0021787346123334607,
+          0.0018994392953005392,
+          -0.003735728959635471
+        ]
+      },
+      "poisson_delaunay_maxwell": {
+        "max_vol_err": 5.684341886080802e-14,
+        "max_d1d0_err": 0.0,
+        "all_euler_chi_zero": true,
+        "all_faces_2_opposite_tets": true,
+        "max_w_L": 4.852861431775911e-16,
+        "max_harm_B": 8.655067965580721e-16,
+        "max_div0": 3.9585310766269723e-16,
+        "max_div_t8": 5.216931822621193e-16,
+        "max_unitary_norm_err": 2.6645352591003757e-15,
+        "max_lan_120_180_vec_diff": 8.671027028110105e-08,
+        "all_pos_energy_sign": true,
+        "max_pol_init_overlap": 0.019716849738988795,
+        "max_pol_cross_mix_t8": 0.05701391367396175,
+        "min_phase_overlap_0_2": 0.8193953934484464,
+        "max_phase_fit_resid": 0.008712149968397734,
+        "max_cph_dt_refine_diff": 0.00034379545494034325,
+        "mean_E": 3966.25,
+        "mean_F": 6908.5,
+        "k1_mean_w_over_k": 0.980647140986348,
+        "k1_mean_c_phase": 0.9605431260254517,
+        "k1_mean_pol_split": 0.0022153157308152567,
+        "k1_mean_abs_C_t8": 0.9769999397718123,
+        "k2_mean_abs_C_t8": 0.8137835228741848,
+        "k3a_mean_w_over_k": 0.8976649748903944,
+        "k3b_mean_w_over_k": 0.8960144840348401,
+        "k3a_mean_c_phase": 0.8750591425593934,
+        "k3b_mean_c_phase": 0.8740545662328733,
+        "k3a_mean_abs_C_t8": 0.43636694407686905,
+        "k3b_mean_abs_C_t8": 0.4246976943518824,
+        "dir_split_w_signed_mean": 0.0018399871167163846,
+        "dir_split_w_rms": 0.004756244601833995,
+        "dir_split_cph_signed_mean": 0.0011442006219569483,
+        "dir_split_cph_rms": 0.005147359213271944,
+        "per_realization_splits_w": [
+          0.007641079949438804,
+          0.0034116666546113185,
+          -0.00445824704014429,
+          0.0007654489029597058
+        ],
+        "per_realization_splits_cph": [
+          0.007547915860944328,
+          0.0030743398622719207,
+          -0.006285001563076576,
+          0.00023954832768812134
+        ]
+      },
+      "hu_isotropy_rms_gain_w_vs_yee": 59.715080850449674,
+      "hu_isotropy_rms_gain_cph_vs_yee": 62.33741217325692,
+      "poi_isotropy_rms_gain_w_vs_yee": 30.95726818486086,
+      "poi_isotropy_rms_gain_cph_vs_yee": 28.605025138352,
+      "k3_coherence_gain_hu_vs_poisson": 1.5856860403769069
+    }
+  }
+}

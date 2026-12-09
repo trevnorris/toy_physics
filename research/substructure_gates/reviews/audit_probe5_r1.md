@@ -1,0 +1,42 @@
+## Round 1 audit
+
+The seven PASS lines and summary in stdout agree with the JSON. The chiral runaway survives independent derivation. The universal 5D obstruction has an explicit counterexample, and the wall and finite-diamond verdicts exceed what their tests establish.
+
+### Blocker
+
+**C1 — A smooth, integrable \(M_1=0\) kernel can produce exactly the disputed leading \(1/(-z)\) power.** Take
+\[
+f(\tau)=\frac{2-\tau^2}{4\pi^2(1+\tau^2)^{5/2}},\qquad
+g(\tau)=\frac{\tau^2}{(1+\tau^2)^{3/2}}.
+\]
+Then \(4\pi^2\tau f=g'\) and \(g(0)=g(\infty)=0\), so \(M_1=0\). Integration by parts in the probe’s own exact transform gives
+\[
+K_5(q)=\frac1q\int_0^\infty
+\frac{\tau^3}{(1+\tau^2)^{3/2}}e^{-q\tau}\,d\tau ,
+\qquad \lim_{q\downarrow0}q^2K_5(q)=1.
+\]
+The missing hypothesis is moment decay. This example has divergent \(M_3\). For the two rapidly decaying kernels actually tested, the transform and the coefficients \(4\pi^2M_1/q^3-2\pi^2M_3/q+(4/3)\pi^2M_4\) are correct. Even within that class, the \(M_1=0\) conclusion of leading \(q^{-1}\) requires \(M_3\ne0\). [Claim and formula](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:44) · [Saved verdict](/var/projects/toy_physics/research/substructure_gates/results/probe5_3d_massless_causal_mass_results.json:24)
+
+### Major
+
+- **C1 — The bulk exponent does not decide brane trapping.** Even for the tested positive kernel, restricting both endpoints to a brane integrates over transverse momentum. Its leading bulk factor gives \(\int dk_w\,(Q^2+k_w^2)^{-3/2}/(2\pi)=1/(\pi Q^2)\), where \(Q\) is the brane spacelike momentum magnitude. This yields a brane \(Q^{-2}\) response. Establishing a normalizable trapped massive mode requires a specified transverse operator and boundary conditions. The probe computes neither. [5D calculation](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:642)
+
+- **B1 — The periodic example uses the wrong mode and misclassifies the singularity.** Period \(L_z=2\) gives \(k_z=2\pi n/L_z=\pi n\), including zero. The chosen \(\pi/2\) is the first Dirichlet mode at that width, or the first nonzero periodic mode at period four. The numerical check also evaluates \(K_0(-z_{\rm near})\) after constructing positive \(z_{\rm near}\), so it repeats a spacelike residue check. Analytically, \(K_0=-1/z+[\sqrt6/(2\pi)]\log(-z)+O(1)\). There is a massless pole **term at a branch point**. Off-cut analyticity does establish absence of free UHP poles for a prescribed real spatial momentum. The reported conjugate zeros near \(25.384041\pm3.795225i\) have strong numerical support. The finite, offset keyhole and midpoint tests do not certify an exact zero count or track a particular large-mass branch. [Mode and residue test](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:414) · [Bessel expansion](https://dlmf.nist.gov/10.31.E1)
+
+- **B2 — The calculation locates a wall-pole crossing, but does not establish a global stability threshold or the hard-boundary limit.** The planar integral gives \(K_{\rm wall}(t)=\tfrac12\operatorname{erf}(\sqrt{c_4}t^2)\) for \(t>0\) at zero parallel momentum. With \(e^{i\omega t}\), its UV transform is \(-2i\sqrt{c_4/\pi}/\omega^3\), giving the stated large-positive-\(\lambda\) UHP root. The saved branch crosses at \(\lambda=3.4431401875718746\), and the independent time-domain formulation supports growth at \(10\). Following one root and observing decay at \(1.5\) through \(t=18\) cannot exclude other UHP roots below the crossing. The large-coupling root escapes to infinity, so its trajectory alone cannot determine the spectrum of an imposed Dirichlet boundary. [Pole search and bisection](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:491) · [Saved wall results](/var/projects/toy_physics/research/substructure_gates/results/probe5_3d_massless_causal_mass_results.json:227)
+
+- **D1/D2 — The \(4259\times\) comparison uses an unenforced proper-time cut, and the samples do not establish instability.** The discrete maximum uses every target with \(t>0\). This permits arbitrarily small positive \(\tau\). The continuum comparator is a grid maximum on \(2.5\le\tau\le12\). A valid comparison survives: the global smooth timelike KG bound is \(9/(8\pi)\), and the saved \(T=12\) median exceeds it by **274.6 times**. That median uses two diamonds. The causal matrix, link extraction and triangular Dyson solve are correct. Each finite matrix is strictly triangular before adding the identity, so its inverse exists for every mass. Increasing maxima over larger samples demonstrate large finite responses. They do not establish an ensemble pole, a variance growth rate, or an infinite-volume instability. In 1+1D the bounded \(\tfrac12J_0(m\tau)\) mean applies to fixed causal endpoints. The reported statistics are medians of realization maxima. The massless entries in both dimensions are zero or the stated amplitude. [Discrete selection and comparator](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:795) · [Saved diamond statistics](/var/projects/toy_physics/research/substructure_gates/results/probe5_3d_massless_causal_mass_results.json:351)
+
+### Minor
+
+- **A1/A2 — The dispersion, both asymptotic coefficients, and the Volterra feedback signs check out.** The Weyl matrix product gives \(zI\). Writing \(a=\sqrt6/(2\pi)\), the positive-frequency branch has \(\log(-z)=\log z-i\pi\) on the upper lip. Iterating \(1=-m\omega K_0(\omega^2)\) gives \(\operatorname{Im}\omega=\pi a m^3-4\pi a^2m^5\log(m^2)+O(m^5)\), twice the scalar rate at leading order. The time-domain normalization needs one phase stated explicitly: \(\widehat{I'}=-i\omega K_0\), so the header’s \(S_0=-\omega K_0\) corresponds to \(-iI'\). The real coupled recurrence gives the correct denominator after rephasing. Its vanishing endpoint terms and the separate continuum trapezoid yielding \(\cos(mt)\) are consistent. The short peak fit and one-mass two-term tolerance corroborate the derivation. They do not independently measure the logarithmic coefficient. [Dispersion check](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:219) · [Volterra equations and control](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:288)
+
+- **C1 — The numerical cross-check shares inputs.** The diamond volume \(\pi^2T^5/160\), binomial standard error, radial Jacobian and Laplace prefactors check out. The large-\(t\) tail uses the same quadrature moments as the direct transform and drops an exponentially small remainder. The IR evaluator explicitly subtracts \(M_1\). An independent analytic control is available here: the stated kernel has \(\alpha=5c_5/2\) and \(M_{3,\mathrm{sub}}=-M_{3,\mathrm{pos}}\) by gamma-function recurrence. The reported \(10^{-12}\) agreement measures consistency for these preparations. [Moment construction and IR checks](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:647)
+
+- **Implementation — Failed checks still emit hard-coded physics verdicts.** Consumers reading `verdicts` alone can receive a pass after its supporting check fails. A valid empty Poisson draw also raises in both discrete samplers. Neither issue explains the saved numbers. [Verdict construction](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:922) · [4D sampler](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:763) · [2D sampler](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_massless_causal_mass.py:862)
+
+**Comment-or-Label.** The probe imposes Weyl propagation, a chirality-flip parameter \(m\), a transverse momentum, or a wall coupling in the respective preparations. Poisson links in the finite-density sprinkling are almost surely timelike. “Massless” describes the free propagator’s IR behavior. No calculation here derives a microscopic rest mass.
+
+I read all three files and matched every printed check to the JSON. They were untracked at HEAD `7d2aa6c65ab8af1af482c9eb5846d71fa34de432`. No files were edited or committed. Independent verification covered the derivations, code and saved-number consistency. A fresh numerical replay was unavailable because the required guard could not access the systemd user bus.
+
+REVISE REQUIRED

@@ -1,0 +1,19 @@
+Probe Step 5 (Track 1 / Path 1 in True 3+1D & 4+1D): IR-Massless Causal Links & Emergent Mass Tests
+
+=== Section A: 3+1D Chiral Zig-Zag Dirac Mass Coupling (1 - m^2 z K_0^2 = 0) ===
+  [PASS] A1_3p1D_chiral_zigzag_UHP_runaway_is_2x_worse_than_scalar: m^2=0.001 Im(w_zig)/Im(w_sc)=2.01377 (exact IR limit=2.0, 2-term rel=2.15e-04); m^2=0.01 Im(w_zig)=1.312454e-03 vs 2-term (sqrt(6)/2 m^3 - 6/pi m^5 ln m^2)=1.312697e-03 (rel=1.85e-04); m^2=0.50 w=+-0.63391+0.28373i, heuristic keyhole winding=+2.000000 (max |dz*|=4.04e-15)
+  [PASS] A2_chiral_zigzag_volterra_explosion_vs_continuum_cos_control: 4D chiral Volterra m^2=0.50: early(t<=4)=1.420 -> late(14<=t<=18)=86.40 (rad diff=1.82e-14, time rel=1.29e-07, peak log-slope=0.28405 vs pole Im w=0.28373, rel=0.0012); continuum cos(mt) control late=1.0000 (max err=2.33e-04)
+
+=== Section B: 3+1D IR-Massless (m=0) Trapping: Prescribed Momentum vs. Dynamical Mirror Wall ===
+  [PASS] B1_3p1D_massless_prescribed_kz_branch_pole_and_K0_zeros: Free m=0 K0(z) is pole-free on C\[0,inf) with -1/z + (sqrt(6)/(2pi))ln(-z) branch-point pole (z*K0(-1e-4)=-0.999621, log coeff=0.389459 vs exact 0.389848); periodic L_z=4 first nonzero mode k_z=pi/2 puts singularity at real w=+-1.86210 (timelike upper-lip z=+3.724e-04+3.724e-07i: z*K0=-1.00122-0.00046i); heuristic keyhole(R=120) winding=+2.000000 corroborates complex ZEROS of K0 at z_0=+25.384041+-3.795225i (|z0*K0|=3.59e-16, cf diff=2.27e-11)
+  [PASS] B2_3p1D_planar_mirror_wall_UHP_runaway_above_lambda_c: K_wall(t)=(1/2)erf(sqrt(c4)t^2) err=5.55e-16; tracked branch crosses UHP at lam_c=3.443140 (w_c=1.37025); heuristic UHP semicircle(R=30,y>=1e-3, arc cf=1.4e-16) winding: lam=(1.5,3.4)->(-2.1e-16,+1.1e-16), lam=(3.5,10.0)->(+2.000000,+2.000000); Volterra lam=1.5 decays 0.424->3.47e-03, lam=10.0 explodes 0.698->1000.9 (peak slope=0.52371 vs pole Im w=0.52397, time rel=1.55e-06); lam=1000 cube-root asym err=0.0035
+
+=== Section C: 4+1D (d=5 = 4D Space + Time) Bulk Link Propagator Moment-Decay Obstruction ===
+  [PASS] C1_4p1D_bulk_link_moment_obstruction_and_powerlaw_sharpness: 5D V5(2) MC=1.96768 vs exact pi^2/5=1.97392 (z=0.36); Gamma-moment err=4.44e-16; spacelike vs analytic-tail Laplace rel err=(1.52e-16, 1.59e-14); finite-moment bulk IR slopes: positive f5=-3.000000 (-3: 1/(-z)^{3/2}), M1=0/M3!=0 f5=-1.000006 (-1: 1/(-z)^{1/2}); counterexample (divergent-M3 1/tau^3): resolved F(1e-5)=0.99998000, (1-F)/q=1.999823 (exact ->2.0, cf diff=1.14e-13); brane k_w-integral gives Q^(-2)/pi (err=0.0e+00)
+
+=== Section D: Real Discrete 3+1D Finite-Diamond Impulses & 1+1D Maxima Control ===
+  [PASS] D1_discrete_3p1D_diamond_massless_bounded_vs_large_massive_response: Real 3+1D diamonds T=[6,8,10,12] (n_tr=[6,5,4,4], mean N=[171, 539, 1315, 2712]): m=0 impulse entries identically 0 or a4=0.06497 (err=0.0e+00); m^2=4 medians=[0.144, 0.44, 0.88, 3.459]; m^2=9 all-top medians=[0.42, 4.98, 12.63, 87.8] (T=12 exceeds global KG bound 9/(8pi)=0.3581 by 245.2x); enforced tau>=2.5 T=12 median=87.80 vs 2000-pt grid KG(tau>=2.5)=0.0231 (3802x; finite-sample realization maxima, not an infinite-volume proof)
+  [PASS] D2_1p1D_realization_maxima_subUV_vs_superUV_sign_problem: 1+1D medians of single-realization maxima (rho=1, T=[10,20,30]): m=0 entries 0 or 0.5; sub-UV m^2=0.25 medians=[0.5, 0.5, 0.5]; super-UV m^2=4.0 medians=['4.40e+01', '3.01e+05', '4.79e+08'] (realization maxima grow sharply at large m^2/rho even though the fixed-endpoint 1+1D ensemble mean (1/2)J_0(m tau) is bounded)
+
+=== SUMMARY: 7/7 checks PASS | run_valid=True | 63.63s ===
+Results written to: /var/projects/toy_physics/research/substructure_gates/results/probe5_3d_massless_causal_mass_results.json

@@ -1,0 +1,14 @@
+Probe Step 7 (Track 1 / Path 2 in True 3+1D): Zero-Randomness 3D Periodic Icosahedral Approximant — Unified Light, Non-Circular 1/R Coulomb & Orientation-Invariant Parametric Amplification
+
+=== Section A: 100% Deterministic 3D Periodic Icosahedral Approximants (QC 2/1 & QC 3/2) ===
+  [PASS] A1_qc_2_1_zero_rng_topology_12mode_multiplet_and_lanczos_cert: QC 2/1 (N=136, L=5.1426, 0 RNG): chi=0, opp2=True, canon_tet_eq(1e-5==1e-6)=True, vol_err=0.0e+00 (min_vol=0.1206), d1@d0=0.0e+00; nullity=138 vs N+2=138 (max_zero=5.3e-14, first_nz=1.2974); 12-mode w^2 gap=1.580 (w gap=1.257), w^2 spread=17.28%, min proj=0.9787, principal_cos=0.9839; Lanczos vs dense eigh(H): ||dpsi_B||=1.06e-14, ||dpsi(8)||=2.24e-14, |dC(8)|=2.75e-15
+  [PASS] A2_qc_3_2_matched_N_L_maxwell_isotropy_and_coherence: QC 3/2 (N=576, L=8.3203, E=4032, F=6912, 0 RNG, canon_tet_eq=True): chi=0, opp2=True, vol_err=0.0e+00; w_L=4.3e-16, div(t=8)=4.5e-16, Lan120v180(all8)=5.8e-15; (3,0,0)v(2,2,1) split: w=0.195%, c_ph=0.075% vs Yee=13.54% (69.5x/180.3x); matched-(N,L,|k|,t) |C(8)| k1=0.9917 (HU=[0.9838,0.9839], Poi=[0.9762,0.9767]), k3=0.7452 (HU=[0.6944,0.6870], Poi=[0.4325,0.4902]); HU maxS=1.3e-15
+
+=== Section B: Unified 3D 1/R Coulomb Law from EXACT SAME (d_0, W_1) Operator ===
+  [PASS] B1_unified_noncircular_3D_coulomb_from_same_light_operator: Ewald cert: cutoff(coul/gen)=0.0e+00/0.0e+00, gen_b2=8.2e-17, alpha_inv=1.5e-16; L0 pinv resid=4.4e-15 (n_zero=1, vol_sum_err=0.0e+00); SAME (d0,W1) on QC 3/2: eps_eff(vol)=0.9742 (dipole=0.9798), NON-CIRCULAR p*=-1.0421 (beta*=1.9579), pointwise rel RMS=2.33% (HU=2.92%, Poi=5.26%); radius-controlled r in [2.90,3.10] dir bias: QC=0.38% (dr=0.009, n=507/125) vs Cubic=6.00% (dr=0.0e+00, exact r=3.0) (HU=0.14%, Poi=0.31%)
+
+=== Section C: Orientation-Invariant Symplectic Parametric Amplification on QC 3/2 (0 RNG) ===
+  [PASS] C1_qc_3_2_orientation_invariant_symplectic_parametric_amplification: Edge-flip+relabel inv (T=45): |drho_s|=2.8e-17, |drho_b|=1.3e-18, |dH(45)|=1.4e-14; all-17-run local Gauss ||G^T E - rho_b||_inf=6.7e-15, div(D)=3.7e-14, |sum(rho_b)|=1.1e-17; FIXED k2 two-sided detune (H_EM_0=50, T=60): Om=0.20w2 gain=1.70x, Om=0.72w2 PEAK gain=20189x (rho_b=0.0257, grad_frac=26.8%), Om=1.25w2 high-gap gain=1.09x; FIXED Om=0.72w2 multi-k: k1=1.18x, k2=20189x, k3=1.08x; Verlet 2nd-order full/s-sector (res/det)=4.00(4.00)/4.00(4.00), T=45 4-vec time-rev abs max=4.7e-14 (s_rel=5.1e-12)
+
+=== SUMMARY: 4/4 checks PASS | run_valid=True | 196.09s ===
+Results written to: /var/projects/toy_physics/research/substructure_gates/results/probe7_3d_quasicrystal_light_charge_results.json

@@ -1,0 +1,24 @@
+=== PROBE 15: BRANE-BULK PHOTON DERIVATION, 3+1D FLUX TRANSPORT, MOMENTUM BALANCE & PARTICLE BRIDGE ===
+script_sha256: e76f0865fc6eacace0e1d34a4e2ec1083f5c04a18f691179fafa3361bfc25308
+
+[P15A] 3+1D Brane-Bulk Maxwell Derivation & 4+1D Slab Localization Gate: PASS
+  Rotational brane + indep phi (all_sym=True, Gauss/Ampere/gaugeEB=True/True/True) | theta pre-sub d_t(divE)=0=True (static-charge CE=True) | Cauchy 1L kill=True
+  4+1D slab Z=sech^2(w/a) (all_sym=True): flat-bulk kill=True, 0-mode/SUSY-gap/sum-rule=True/True/True (quad drift=2.23e-16, Bessel diff=3.57e-16)
+  4D->3D Coulomb crossover (min excess=1.75e-11 > 0): x=1e-3 4D err=4.26e-06 | bench(10TeV, r=1e-4fm, x=5.07) excess=3.71e-04 | x=20 excess=1.75e-11
+
+[P15B] Exact 3+1D Vector-Maxwell Flux Transport, Polarization Eraser & Retarded Switching: PASS
+  Inst DBI-causality=True | Maxwell(an)/divS(an)/spec=4.39e-15/4.01e-15/8.35e-10 | |<S>|/<u> in [0.8597, 0.999999]
+  Polarization: V(same/circ/erased45)=0.9694/0.9694/0.9694 | cross y=0 (same/orth_xy)=0.5000/5.16e-15 (off-plane y=+-0.75: +2.1633e-03, antisym err=1.73e-18)
+  3+1D streamlines (41 solver calls, 0 failed): no-cross min(x_up)=0.0056, 3D flux-tube conservation err=6.99e-12
+  Retarded MZ BS2 switch (unit err=3.14e-16): tail(0.60L)=7.69e-13 (dark P2/P1=3.84e-13/3.84e-13, max rel=3.02e-14), mid(1.00L,dphi=0) P1/P2=0.7500/0.2500, max err=4.22e-15 | Bell ref: 75% vs <=50% (CHSH 2.8284 vs <=2)
+
+[P15C] Source-Free Momentum Conservation, Stress Sign Check & Phase-Gradient Energy Audit: PASS
+  Vacuum div<T>=0 (an/FD): 2.37e-15/2.03e-10 | Center <T_zz>/<u>=1.0000 (sign_ok=True) | max|d(Sx/Sz)|=0.6310
+  6-face vacuum Gauss cancellation (n16/n24): 2.47e-10/1.84e-14 | Drain ODE/IC=True (e^-1=0.3679) | Phase-mod (delta_e=0 iff |grad(th0+dth)|^2=|grad th0|^2): |Psi|^2 inv=True, delta_e(unif/rev-2kx/aligned+dk)=0/0/+ & e_final(cancel-kx)=0 (True/True/True/True)
+
+[P15D] Combining Brane+Bulk Photon Equations -> Particles: PASS
+  3+1D Ranada Hopfion (global Maxwell/null-BI=True/True, t0_sym=True): E=19.739209, Jz=-9.869604, R_rms(10)=10.049876 (max err=1.26e-15, u0(10)=1.54e-07)
+  Stress trace T_ii: Maxwell>0=True, Deser static BI=True/True, pure-field BI T_ii<0 for 0.8660<|E|<1 (B=0) / |B|>1.7321 (E=0) (null>0=True), local BIon T_ii=0=True
+  Massive gamma=E/m=True | Spin-1 rep (360->+I: True) vs Spin-1/2 rep (360->-I, 720->+I: True/True)
+
+OVERALL: 4/4 PASS | all_modules_passed=True | run_valid=True | all_modules_executed_ok=True

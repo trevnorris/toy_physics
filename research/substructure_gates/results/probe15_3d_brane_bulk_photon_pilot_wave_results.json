@@ -1,0 +1,485 @@
+{
+  "probe": "Probe 15",
+  "script": "/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py",
+  "script_sha256": "e76f0865fc6eacace0e1d34a4e2ec1083f5c04a18f691179fafa3361bfc25308",
+  "elapsed_seconds": 19.972580939065665,
+  "modules": {
+    "P15A": {
+      "module": "P15A",
+      "title": "3+1D Brane-Bulk Maxwell Derivation & 4+1D Slab Localization Gate",
+      "passed": true,
+      "scope_note": "Varying the MacCullagh rotational elastic brane action with independent (u, phi) derives free vacuum Maxwell equations and local potential gauge redundancy (u -> u + grad chi, phi -> phi - d_t chi); compact global U(1) topology and matter couplings are not determined by the free quadratic action. Substituting phi = -d(theta)/dt BEFORE variation yields d_t(div E) = 0 rather than div E = 0, permitting static background charges unless Gauss is enforced initially or by an independent scalar multiplier. 4+1D localization uses a prescribed confining profile Z(w) = sech^2(w/a) and input 10 TeV gap benchmark at r = 1e-4 fm (not an experimental exclusion test); dynamical generation of Z(w) remains open.",
+      "brane_maxwell_symbolic": {
+        "all_maxwell_symbolic_ok": true,
+        "divB_zero": true,
+        "faraday_exact": true,
+        "gauge_E_invariant": true,
+        "gauge_B_invariant": true,
+        "gauss_independent_phi_exact": true,
+        "ampere_maxwell_exact": true,
+        "theta_pre_substitution_gives_dt_divE": true,
+        "theta_static_charge_counterexample_verified": true,
+        "cauchy_has_2_transverse": true,
+        "cauchy_has_1_longitudinal_kill": true,
+        "maccullagh_has_2_transverse": true,
+        "maccullagh_longitudinal_zero_temporal_gauge": true
+      },
+      "bulk_localization_4d": {
+        "all_slab_symbolic_ok": true,
+        "flat_bulk_norm_diverges_kill": true,
+        "sech2_norm_equals_2a": true,
+        "poschl_teller_Veff_exact": true,
+        "zero_mode_massless_exact": true,
+        "zero_mode_unit_norm": true,
+        "susy_factorization_no_massive_bound_states": true,
+        "continuum_eigenstates_exact": true,
+        "diagonal_sum_rule_w0_exact": true,
+        "benchmark_m_gap_TeV": 10.0,
+        "benchmark_r_fm": 0.0001,
+        "benchmark_a_fm": 1.973269804e-05,
+        "benchmark_x_r_over_a": 5.067730717679396,
+        "all_crossover_finite": true,
+        "min_excess_over_3D_positive": 1.7458765871009693e-11,
+        "max_quad_rel_drift": 2.23154170340014e-16,
+        "max_bessel_rel_diff": 3.571562120521756e-16,
+        "short_x1e_minus_3_4d_rel_err": 4.261843576998764e-06,
+        "bench_10TeV_excess_over_3D": 0.0003713089931155096,
+        "long_x10_excess_over_3D": 1.0399785816913791e-06,
+        "long_x20_excess_over_3D": 1.7458765871009693e-11,
+        "crossover_table": [
+          {
+            "x_r_over_a": 0.001,
+            "V_exact_over_V3D_n32": 636.6224855414691,
+            "V_exact_over_V3D_n64": 636.6224855414691,
+            "V_bessel_ref": 636.6224855414689,
+            "excess_over_3D": 635.6224855414691,
+            "asym_4D_2_over_pi_x": 636.6197723675813,
+            "rel_err_vs_4D_asym": 4.261843576998764e-06,
+            "quad_rel_drift": 0.0,
+            "bessel_rel_diff": 3.571562120521756e-16
+          },
+          {
+            "x_r_over_a": 0.01,
+            "V_exact_over_V3D_n32": 63.68177970211941,
+            "V_exact_over_V3D_n64": 63.68177970211942,
+            "V_bessel_ref": 63.68177970211941,
+            "excess_over_3D": 62.68177970211942,
+            "asym_4D_2_over_pi_x": 63.66197723675813,
+            "rel_err_vs_4D_asym": 0.00031105639850993744,
+            "quad_rel_drift": 2.23154170340014e-16,
+            "bessel_rel_diff": 2.23154170340014e-16
+          },
+          {
+            "x_r_over_a": 0.1,
+            "V_exact_over_V3D_n32": 6.490981071640806,
+            "V_exact_over_V3D_n64": 6.490981071640807,
+            "V_bessel_ref": 6.490981071640807,
+            "excess_over_3D": 5.490981071640807,
+            "asym_4D_2_over_pi_x": 6.366197723675814,
+            "rel_err_vs_4D_asym": 0.01960092246285799,
+            "quad_rel_drift": 1.3683269291611247e-16,
+            "bessel_rel_diff": 0.0
+          },
+          {
+            "x_r_over_a": 1.0,
+            "V_exact_over_V3D_n32": 1.1741923808699126,
+            "V_exact_over_V3D_n64": 1.1741923808699126,
+            "V_bessel_ref": 1.1741923808699126,
+            "excess_over_3D": 0.17419238086991257,
+            "asym_4D_2_over_pi_x": 0.6366197723675814,
+            "rel_err_vs_4D_asym": 0.8444170788210129,
+            "quad_rel_drift": 0.0,
+            "bessel_rel_diff": 0.0
+          },
+          {
+            "x_r_over_a": 5.067730717679396,
+            "V_exact_over_V3D_n32": 1.0003713089931154,
+            "V_exact_over_V3D_n64": 1.0003713089931154,
+            "V_bessel_ref": 1.0003713089931154,
+            "excess_over_3D": 0.0003713089931155096,
+            "asym_4D_2_over_pi_x": 0.1256222573442302,
+            "rel_err_vs_4D_asym": 6.963328554524358,
+            "quad_rel_drift": 0.0,
+            "bessel_rel_diff": 0.0
+          },
+          {
+            "x_r_over_a": 10.0,
+            "V_exact_over_V3D_n32": 1.0000010399785817,
+            "V_exact_over_V3D_n64": 1.0000010399785817,
+            "V_bessel_ref": 1.0000010399785817,
+            "excess_over_3D": 1.0399785816913791e-06,
+            "asym_4D_2_over_pi_x": 0.06366197723675814,
+            "rel_err_vs_4D_asym": 14.707979603894326,
+            "quad_rel_drift": 0.0,
+            "bessel_rel_diff": 0.0
+          },
+          {
+            "x_r_over_a": 20.0,
+            "V_exact_over_V3D_n32": 1.0000000000174587,
+            "V_exact_over_V3D_n64": 1.0000000000174587,
+            "V_bessel_ref": 1.0000000000174587,
+            "excess_over_3D": 1.7458765871009693e-11,
+            "asym_4D_2_over_pi_x": 0.03183098861837907,
+            "rel_err_vs_4D_asym": 30.415926536446413,
+            "quad_rel_drift": 0.0,
+            "bessel_rel_diff": 0.0
+          }
+        ]
+      }
+    },
+    "P15B": {
+      "module": "P15B",
+      "title": "Exact 3+1D Vector-Maxwell Flux Transport, Polarization Eraser & Retarded Switching",
+      "passed": true,
+      "scope_note": "Proves deterministic 3+1D Poynting flux-measure transport (<S_z> det J = const) and symmetry-plane no-crossing on regular forward-flow regions (S_z > 0) for prescribed propagating angular spectra (no aperture boundary-value problem is solved). Interpreting transported flux as discrete single-photon counts or anti-bunching g^(2)(0)=0 requires an initial sampling law and single-click detector model not derived from linear Maxwell alone. Polarization erasure uses a mode-by-mode (e1+e2)/sqrt(2) projection (not a spatially inhomogeneous lab polarizer); orth_xy has exact zero z-flux cross term on y=0 and antisymmetric off-plane cross terms at y=+-0.75. The retarded BS2 calculation dynamically splits pre-switch (OFF) and post-switch (ON) pulse fractions at t_sw = 0.60 L and 1.00 L. Two-photon Bell/CHSH values are analytical reference bounds outside single-space factorizable fields.",
+      "causality_dbi_link": {
+        "exact_inst_1_minus_v2_equals_dbi_invariants": true,
+        "min_cycle_avg_v_over_c_interference_zone": 0.8596539360562692,
+        "max_cycle_avg_v_over_c_interference_zone": 0.9999986330294781,
+        "circ_plus_inst_energy_variation": 5.551115123125783e-17,
+        "linear_inst_energy_variation": 1.0
+      },
+      "maxwell_field_verification": {
+        "all_finite": true,
+        "max_analytic_maxwell_res": 4.392412046864969e-15,
+        "max_analytic_divS_res": 4.011978002369496e-15,
+        "max_fd_divS_res": 9.735572503981847e-11,
+        "angular_spectrum_quad_drift": 8.352731334313795e-10
+      },
+      "polarization_which_way": {
+        "visibility_same_y": 0.9693514059342843,
+        "visibility_circ_plus": 0.9693514059342841,
+        "visibility_erased_45": 0.9693514059342843,
+        "cross_term_same_y_rel": 0.5000000000000003,
+        "cross_term_orth_xy_y0_rel": 5.164618382753128e-15,
+        "orth_xy_offplane_y_plus_075": 0.0021632538118200144,
+        "orth_xy_offplane_y_minus_075": -0.002163253811820016,
+        "orth_xy_offplane_antisym_err": 1.734723475976807e-18,
+        "circ_vs_same_y_rel_diff": 9.771021639681153e-15,
+        "erased_45_vs_half_same_y_rel_diff": 6.002199007232709e-15
+      },
+      "trajectories_and_flux_transport": {
+        "ode_solver_calls": 41,
+        "ode_failed_calls": 0,
+        "upper_slit_min_x_no_crossing": 0.005594611042234652,
+        "max_upper_lower_mirror_diff": 1.4381384971784428e-10,
+        "max_ode_tol_drift": 3.7346126191550866e-10,
+        "max_3d_flux_tube_rel_err": 6.990075185342448e-12,
+        "sample_slope_changes_dx_dz": [
+          0.00028026630861831275,
+          0.0008544076548922711,
+          0.0022673444567427614,
+          0.005273383870623255,
+          0.010951622316759625,
+          0.020754850157880523,
+          0.03520571897613185,
+          0.04669050620279704,
+          0.1880756010329284,
+          0.23040406955423115,
+          0.26024120183166843,
+          0.28363995963987576,
+          0.43535566307854145,
+          0.5442133526451048,
+          0.6015196646857153,
+          0.6310055989278144
+        ],
+        "flux_tube_records": [
+          {
+            "x0": 1.5,
+            "y0": 0.4,
+            "x_end": 0.36875161840391685,
+            "y_end": 0.5659623862692579,
+            "det_J": 2.3197618954919808,
+            "Sz_end_over_Sz_0": 0.4310787249054832,
+            "flux_conservation_ratio": 0.9999999999930099,
+            "rel_err": 6.990075185342448e-12
+          },
+          {
+            "x0": 1.9,
+            "y0": 0.3,
+            "x_end": 1.808876998858016,
+            "y_end": 0.4283259692130492,
+            "det_J": 12.598217519194453,
+            "Sz_end_over_Sz_0": 0.07937630847157956,
+            "flux_conservation_ratio": 0.9999999999956368,
+            "rel_err": 4.363176486776865e-12
+          },
+          {
+            "x0": 2.0,
+            "y0": -0.6,
+            "x_end": 4.551326187867393,
+            "y_end": -0.8464343934024767,
+            "det_J": 18.312040867454584,
+            "Sz_end_over_Sz_0": 0.05460887769069894,
+            "flux_conservation_ratio": 0.9999999999979079,
+            "rel_err": 2.092104267603645e-12
+          },
+          {
+            "x0": 2.3,
+            "y0": 0.8,
+            "x_end": 6.776398604259542,
+            "y_end": 1.1439448344510093,
+            "det_J": 8.89103084546116,
+            "Sz_end_over_Sz_0": 0.11247289739320161,
+            "flux_conservation_ratio": 1.0000000000013434,
+            "rel_err": 1.3433698597964394e-12
+          },
+          {
+            "x0": 2.6,
+            "y0": -0.2,
+            "x_end": 10.023642148050085,
+            "y_end": -0.2884609715045095,
+            "det_J": 84.91150999628196,
+            "Sz_end_over_Sz_0": 0.011776966397686313,
+            "flux_conservation_ratio": 1.000000000003018,
+            "rel_err": 3.0180302701410255e-12
+          }
+        ]
+      },
+      "mach_zehnder_retarded_switching": {
+        "bs2_unitarity_err": 3.1401849173675503e-16,
+        "pre_switch_tail_frac_t060": 7.687298972140176e-13,
+        "pre_switch_tail_frac_t100": 0.5,
+        "early_dphi0_dark_port_P_D2": 3.843649486070204e-13,
+        "early_dphipi_dark_port_P_D1": 3.843649486070204e-13,
+        "early_dark_port_max_rel_err": 3.021095593377307e-14,
+        "early_switch_dark_port_verified": true,
+        "mid_pulse_dphi0_P_D1": 0.7500000000000042,
+        "mid_pulse_dphi0_P_D2": 0.25000000000000144,
+        "mid_switch_split_verified": true,
+        "max_port_prob_err": 4.218847493575595e-15,
+        "max_port_sum_err": 5.773159728050814e-15,
+        "phase_records": [
+          {
+            "t_switch_over_L": 0.6,
+            "pre_switch_tail_frac": 7.687298972140176e-13,
+            "dphi_rad": 0.0,
+            "P_D1_num": 0.999999999999614,
+            "P_D2_num": 3.843649486070204e-13,
+            "P_D1_exact": 0.9999999999996156,
+            "P_D2_exact": 3.843649486070088e-13,
+            "port_sum_err": 1.6653345369377348e-15,
+            "max_err": 1.6653345369377348e-15
+          },
+          {
+            "t_switch_over_L": 0.6,
+            "pre_switch_tail_frac": 7.687298972140176e-13,
+            "dphi_rad": 1.5707963267948966,
+            "P_D1_num": 0.49999999999999917,
+            "P_D2_num": 0.49999999999999917,
+            "P_D1_exact": 0.5000000000000001,
+            "P_D2_exact": 0.4999999999999999,
+            "port_sum_err": 1.6653345369377348e-15,
+            "max_err": 9.43689570931383e-16
+          },
+          {
+            "t_switch_over_L": 0.6,
+            "pre_switch_tail_frac": 7.687298972140176e-13,
+            "dphi_rad": 3.141592653589793,
+            "P_D1_num": 3.843649486070204e-13,
+            "P_D2_num": 0.999999999999614,
+            "P_D1_exact": 3.843649486070088e-13,
+            "P_D2_exact": 0.9999999999996156,
+            "port_sum_err": 1.6653345369377348e-15,
+            "max_err": 1.6653345369377348e-15
+          },
+          {
+            "t_switch_over_L": 1.0,
+            "pre_switch_tail_frac": 0.5,
+            "dphi_rad": 0.0,
+            "P_D1_num": 0.7500000000000042,
+            "P_D2_num": 0.25000000000000144,
+            "P_D1_exact": 0.75,
+            "P_D2_exact": 0.25,
+            "port_sum_err": 5.773159728050814e-15,
+            "max_err": 4.218847493575595e-15
+          },
+          {
+            "t_switch_over_L": 1.0,
+            "pre_switch_tail_frac": 0.5,
+            "dphi_rad": 1.5707963267948966,
+            "P_D1_num": 0.5000000000000029,
+            "P_D2_num": 0.5000000000000029,
+            "P_D1_exact": 0.5,
+            "P_D2_exact": 0.49999999999999994,
+            "port_sum_err": 5.773159728050814e-15,
+            "max_err": 2.942091015256665e-15
+          },
+          {
+            "t_switch_over_L": 1.0,
+            "pre_switch_tail_frac": 0.5,
+            "dphi_rad": 3.141592653589793,
+            "P_D1_num": 0.25000000000000144,
+            "P_D2_num": 0.7500000000000042,
+            "P_D1_exact": 0.25,
+            "P_D2_exact": 0.75,
+            "port_sum_err": 5.773159728050814e-15,
+            "max_err": 4.218847493575595e-15
+          }
+        ]
+      },
+      "honest_two_photon_bell_reference": {
+        "three_angle_conditional_local_bound": 0.4999999999999999,
+        "three_angle_singlet_0_60": 0.7499999999999999,
+        "chsh_factorizable_bound": 2.0,
+        "chsh_singlet_value": 2.8284271247461903,
+        "reference_bounds_verified": true
+      }
+    },
+    "P15C": {
+      "module": "P15C",
+      "title": "Source-Free Momentum Conservation, Stress Sign Check & Phase-Gradient Energy Audit",
+      "passed": true,
+      "scope_note": "Verifies source-free vacuum momentum conservation div<T>=0, positive forward radiation-pressure sign (<T_zz> > 0 at beam center), and closed 6-face Gauss flux cancellation on the vacuum box [0.5,4.5]x[-1.5,1.5]x[8,16] (containing no slit screen, shutter, or localized particle core; physical screen recoil and core-field exchange require a coupled matter-field model and are not simulated here). The wave-supply audit verifies exponential attenuation for a draining core and proves for Psi = sqrt(u_0) exp(i(theta_0+dtheta)) that |Psi|^2 = u_0 is phase-invariant while gradient energy (1/2)u_0|grad(theta_0+dtheta)|^2 is unchanged iff |grad(theta_0+dtheta)|^2 = |grad theta_0|^2 (true for uniform shifts and reversing shifts dtheta = -2 k_0 x; increased for aligned +dk*x and reduced to zero for cancelling -k_0 x; Boyer omega^3 zero-drag belongs to Probe 13).",
+      "local_stress_conservation": {
+        "all_finite": true,
+        "max_analytic_divT_rel": 2.3668490527556023e-15,
+        "max_fd_divT_rel": 2.0267560352722576e-10,
+        "center_Tzz": 6.334812741305587,
+        "center_u": 6.334812741305587,
+        "center_Tzz_over_u": 1.0,
+        "radiation_pressure_sign_ok": true
+      },
+      "box_gauss_momentum_balance": {
+        "box_bounds": [
+          0.5,
+          4.5,
+          -1.5,
+          1.5,
+          8.0,
+          16.0
+        ],
+        "min_face_flux_scale_n24": 0.292188955091777,
+        "face_flux_scales_n24": [
+          1.8198966051802987,
+          0.292188955091777,
+          27.02530402148173
+        ],
+        "net_flux_n24": [
+          3.352873534367973e-14,
+          -1.8074493013115877e-15,
+          -3.552713678800501e-15
+        ],
+        "max_rel_net_flux_n16": 2.4683516855866036e-10,
+        "max_rel_net_flux_n24": 1.8423428698224318e-14,
+        "max_streamline_slope_change_dx_dz": 0.6310055989278144
+      },
+      "wave_supply_audit": {
+        "draining_core_ode_and_ic_exact": true,
+        "draining_E_ratio_at_1_over_gamma": 0.36787944117144233,
+        "modulus_invariant_under_all_phase_shifts": true,
+        "grad_energy_equals_half_u0_k2": true,
+        "uniform_shift_zero_grad_cost": true,
+        "aligned_positive_dk_increases_grad_energy": true,
+        "reversing_minus2kx_preserves_grad_energy": true,
+        "cancelling_minus_kx_zeroes_grad_energy": true
+      }
+    },
+    "P15D": {
+      "module": "P15D",
+      "title": "Combining Brane+Bulk Photon Equations -> Particles: Hopfion Proof, BI T_ii Flip & Spin Representations",
+      "passed": true,
+      "scope_note": "Proves globally and symbolically over all (x,y,z,t) that the 3+1D Ranada Hopfion solves BOTH vacuum Maxwell and full w=0 Born-Infeld (Delta=1) while dispersing ballistically with exact t=0 symbolic E=2pi^2, Jz=-pi^2, I(0)=2pi^2 and verified R_rms(t)=sqrt(1+t^2) at t=0..10. Confirms Deser (1976) constitutive integrands for smooth source-free static w=0 Born-Infeld on the regular branch, identifies exact pure-field BI T_ii<0 windows (sqrt(3)/2 < |E| < 1 for B=0; |B| > sqrt(3) for E=0; crossed null fields keep T_ii > 0) without claiming existence of a non-radiating breather, and verifies the local vacuum-subtracted BIon branch identity T_ii=0 (an exterior radial BIon still requires an inner boundary/source). The spin checks establish kinematic SO(3)/SU(2) rotation representations and massive dispersion gamma=E/m for assumed m>0; they do not derive exchange statistics or create a massive bound vector mode on P15A's slab.",
+      "ranada_hopfion_3d": {
+        "global_maxwell_3d_exact": true,
+        "global_null_born_infeld_delta1_exact": true,
+        "u_origin_16_over_1_plus_t2_pow4_exact": true,
+        "u_t0_radial_formula_exact": true,
+        "jz_density_t0_field_identity_exact": true,
+        "t0_E_Jz_I0_symbolic_exact": true,
+        "all_integrals_finite": true,
+        "E_exact_2pi2": 19.739208802178716,
+        "Jz_exact_minus_pi2": -9.869604401089358,
+        "E_num_t0": 19.73920880217869,
+        "Jz_num_t0": -9.869604401089349,
+        "R_rms_num_t10": 10.049875621120892,
+        "max_rel_err": 1.2598780427743684e-15,
+        "max_quad_drift": 1.0618972074812535e-14,
+        "u_origin_t0": 16.0,
+        "u_origin_t10": 1.537568551172506e-07,
+        "evolution_table": [
+          {
+            "t": 0.0,
+            "E_num": 19.73920880217869,
+            "Jz_num": -9.869604401089349,
+            "R_rms_num": 1.0,
+            "R_rms_exact": 1.0,
+            "u_origin": 16.0,
+            "max_rel_err": 1.2598780427743684e-15,
+            "quad_drift": 7.019320524028624e-15
+          },
+          {
+            "t": 1.0,
+            "E_num": 19.73920880217869,
+            "Jz_num": -9.869604401089349,
+            "R_rms_num": 1.4142135623730951,
+            "R_rms_exact": 1.4142135623730951,
+            "u_origin": 1.0,
+            "max_rel_err": 1.2598780427743684e-15,
+            "quad_drift": 7.019320524028624e-15
+          },
+          {
+            "t": 2.0,
+            "E_num": 19.73920880217869,
+            "Jz_num": -9.86960440108935,
+            "R_rms_num": 2.23606797749979,
+            "R_rms_exact": 2.23606797749979,
+            "u_origin": 0.0256,
+            "max_rel_err": 1.2598780427743684e-15,
+            "quad_drift": 7.019320524028624e-15
+          },
+          {
+            "t": 5.0,
+            "E_num": 19.739208802178705,
+            "Jz_num": -9.86960440108936,
+            "R_rms_num": 5.0990195135927845,
+            "R_rms_exact": 5.0990195135927845,
+            "u_origin": 3.501277966457757e-05,
+            "max_rel_err": 5.399477326175865e-16,
+            "quad_drift": 7.919233411724601e-15
+          },
+          {
+            "t": 10.0,
+            "E_num": 19.7392088021787,
+            "Jz_num": -9.86960440108936,
+            "R_rms_num": 10.049875621120892,
+            "R_rms_exact": 10.04987562112089,
+            "u_origin": 1.537568551172506e-07,
+            "max_rel_err": 7.19930310156782e-16,
+            "quad_drift": 1.0618972074812535e-14
+          }
+        ]
+      },
+      "stress_trace_and_deser_nogo": {
+        "maxwell_T00_and_Tii_positive_exact": true,
+        "deser_static_ED_positive_exact": true,
+        "deser_static_BH_positive_exact": true,
+        "bi_pure_E_Tii_zero_at_sqrt3_over_2": true,
+        "bi_pure_B_Tii_zero_at_sqrt3": true,
+        "bi_crossed_null_Tii_stays_positive": true,
+        "bi_pure_E_crit": 0.8660254037844386,
+        "bi_pure_B_crit": 1.7320508075688772,
+        "bi_pure_E_pos_below_and_neg_above": true,
+        "bi_pure_B_pos_below_and_neg_above": true,
+        "bion_local_T00_equals_e0_sq": true,
+        "bion_local_Tii_exact_zero": true
+      },
+      "spin_representation_and_kinematics": {
+        "spin1_su2_commutators_exact": true,
+        "spin1_casimir_equals_2": true,
+        "spin1_360deg_plus_identity": true,
+        "spin_half_casimir_equals_3_over_4": true,
+        "spin_half_360deg_minus_identity": true,
+        "spin_half_720deg_plus_identity": true,
+        "massive_dispersion_gamma_exact": true
+      }
+    }
+  },
+  "overall": {
+    "module_count": 4,
+    "passed_count": 4,
+    "all_modules_executed_ok": true,
+    "all_modules_passed": true,
+    "run_valid": true
+  }
+}

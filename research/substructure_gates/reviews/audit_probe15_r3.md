@@ -1,0 +1,26 @@
+## Blockers
+
+**`evaluate_run_valid` still accepts a record that fails P15B’s early dark-port gate.** Changing only the saved zero-phase `P_D2_num` to `1.001 × erfc(5)/4` produced a relative error of `0.000999999999999903`, above the `1e-8` limit. The validator returned `(True, True, True, 4, 4)`. Injecting the same value before error reduction made both `P15B.passed` and `run_valid` false. The aggregate validator checks the absolute error and trusts the saved verification flag. It also accepted a saved `max_port_prob_err` of `1.0`. [P15B gate](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:1017) · [Aggregate validator](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:1995)
+
+All six specifically requested injections returned `(True, True, False, 4, 4)` with zero unhandled exceptions. These were mid-pulse `P_D2_num = -0.25`, CHSH local bound `3.0`, P15C maximum slope change `0.2`, early `P_D2_num = 0.0`, an integer crossover row, and a `10**400` numeric leaf.
+
+## Major
+
+1. **P15B detects loss of all three early switches, but misses loss at phase \(\pi\) alone.** I substituted always-ON ports before error reduction, holding unrelated inputs at their saved values. The unmodified control reproduced the complete saved P15B record. Substituting all three early phases made both `P15B.passed` and `run_valid` false. Substituting only phase \(\pi\) reduced its dark-port `P_D1_num` to `3.749399456654644e-33` and both predicates passed. Only the zero-phase dark port has a relative-error gate. Its actual leak was `3.843649486070204e-13` against \(\operatorname{erfc}(5)/4 = 3.843649486070088\times10^{-13}\), with absolute error `1.1612032524853294e-26` and relative error `3.021095593377307e-14`. [Switch gates](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:1009)
+
+2. **P15C’s symbolic result and scope note are correct. Stdout still misstates the result.** For fixed \(u_0>0\), gradient energy is unchanged exactly when \(\lvert\nabla(\theta_0+\delta\theta)\rvert^2=\lvert\nabla\theta_0\rvert^2\). Uniform and reversing shifts give \(\Delta e=0\). The aligned shift gives \(\Delta e=u_0(2k_0\,dk+dk^2)/2>0\). Cancellation gives \(e_{\rm final}=0\) and \(\Delta e=-u_0k_0^2/2\). Stdout omits the exact condition and prints `e_grad(uniform/rev-2kx/aligned+dk/cancel-kx)=0/0/+/0`. The first two zeros denote changes, while the last denotes final energy. [Symbolic tests and scope note](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:1324) · [Saved stdout](/var/projects/toy_physics/research/substructure_gates/results/probe15_3d_brane_bulk_photon_pilot_wave_stdout.txt:17)
+
+## Minor
+
+- **P15A.** `_pt_coulomb_excess` integrates the positive continuum contribution directly. The crossover table stores that result before adding the unit background. [Quadrature](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:160) · [Table construction](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:385)
+- **P15C.** The code checks the draining ODE and \(E_{\rm drain}(0)=E_0\), then computes \(E_{\rm drain}(1/\gamma)/E_0=e^{-1}\) from the solution. [Drain checks](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:1295)
+- **P15D.** Forming \(\mathbf S=\mathbf F_{t=0}^{*}\times\mathbf F_{t=0}/(2i)\) gives \(xS_y-yS_x=-32(x^2+y^2)/(1+r^2)^5\). The symbolic integral gate includes this field identity. Stdout includes `0.8660<|E|<1` for \(B=0\). [Field identity](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_brane_bulk_photon_pilot_wave.py:1533) · [Saved bound](/var/projects/toy_physics/research/substructure_gates/results/probe15_3d_brane_bulk_photon_pilot_wave_stdout.txt:21)
+- **Malformed and nonfinite inputs.** Every one of the 294 numeric leaves independently rejected `NaN`, `+inf`, and `10**400`. All eight pre-reduction nonfinite port tests failed closed across both operand orders.
+
+## Predicate and provenance verification
+
+Independent replay from the unmodified JSON returned **True for all seven predicates**: `P15A.passed`, `P15B.passed`, `P15C.passed`, `P15D.passed`, `all_modules_passed`, `run_valid`, and `all_modules_executed_ok`. The count was **4/4**. Replay used saved symbolic and finiteness flags where the JSON lacks raw operands. [Saved JSON](/var/projects/toy_physics/research/substructure_gates/results/probe15_3d_brane_bulk_photon_pilot_wave_results.json)
+
+The script bytes, JSON hash field, and stdout hash line agreed on SHA-256 `4ce6da0c7b75348352dca09f06f32452e473f5aebc7c26f2cb7c467bc85c2ba9`. The AST contained **0 `Assert` nodes and 0 script-level RNG uses**. `format_stdout(json_data)` reproduced all **2,396 bytes**, including the final newline. I read only the four authorized repository files and made no edits.
+
+NEEDS REVISION

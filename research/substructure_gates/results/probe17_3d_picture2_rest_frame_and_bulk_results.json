@@ -1,0 +1,451 @@
+{
+  "probe": "Probe 17",
+  "script": "/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_picture2_rest_frame_and_bulk.py",
+  "script_sha256": "5671b09b30df13188f2def7876638f8d52e0eeef0e42afb34ae7f01570d4a7f6",
+  "elapsed_seconds": 31.439447312615812,
+  "modules": {
+    "P17A": {
+      "module": "P17A",
+      "executed_ok": true,
+      "passed": true,
+      "einstein_hopf_zpf_hum": {
+        "zpf_omega3_all_orders_boost_invariant": true,
+        "einstein_hopf_O1_formula_exact": true,
+        "rayleigh_jeans_drag_coeff_exact": true,
+        "planck_blackbody_drag_coeff_exact": true,
+        "zpf_omega3_O1_drag_coeff_zero": true,
+        "beta0_spectral_flux_zero": true,
+        "cutoff_test_beta": 0.6,
+        "cutoff_w_low_over_w_max": 0.5,
+        "cutoff_w_high_over_w_max": 2.0,
+        "outside_doppler_window_zero_incident_flux": true,
+        "inside_doppler_window_negative_incident_flux": true,
+        "max_cutoff_quad_err": 1.1102230246251565e-16,
+        "lhc_proton_planck_incident_flux_onset_GeV": 872064290163593.2,
+        "cutoff_scan": [
+          {
+            "w_prime_over_w_max": 0.25,
+            "mu_cut": 1.0,
+            "normalized_Px_num": 0.0,
+            "normalized_Px_exact": 0.0,
+            "abs_err": 0.0
+          },
+          {
+            "w_prime_over_w_max": 0.5,
+            "mu_cut": 1.0,
+            "normalized_Px_num": 0.0,
+            "normalized_Px_exact": 0.0,
+            "abs_err": 0.0
+          },
+          {
+            "w_prime_over_w_max": 0.5001,
+            "mu_cut": 0.9994667733120044,
+            "normalized_Px_num": -0.0005330845226452075,
+            "normalized_Px_exact": -0.0005330845226452219,
+            "abs_err": 1.441988889405721e-17
+          },
+          {
+            "w_prime_over_w_max": 0.75,
+            "mu_cut": 0.11111111111111109,
+            "normalized_Px_num": -0.4938271604938273,
+            "normalized_Px_exact": -0.4938271604938272,
+            "abs_err": 1.1102230246251565e-16
+          },
+          {
+            "w_prime_over_w_max": 1.0,
+            "mu_cut": -0.33333333333333326,
+            "normalized_Px_num": -0.44444444444444453,
+            "normalized_Px_exact": -0.4444444444444445,
+            "abs_err": 5.551115123125783e-17
+          },
+          {
+            "w_prime_over_w_max": 1.5,
+            "mu_cut": -0.7777777777777778,
+            "normalized_Px_num": -0.19753086419753085,
+            "normalized_Px_exact": -0.19753086419753085,
+            "abs_err": 0.0
+          },
+          {
+            "w_prime_over_w_max": 1.9999,
+            "mu_cut": -0.9999666649999166,
+            "normalized_Px_num": -3.3334444472285674e-05,
+            "normalized_Px_exact": -3.333444447228828e-05,
+            "abs_err": 2.608861477543245e-18
+          },
+          {
+            "w_prime_over_w_max": 2.0,
+            "mu_cut": -1.0,
+            "normalized_Px_num": -0.0,
+            "normalized_Px_exact": 0.0,
+            "abs_err": 0.0
+          },
+          {
+            "w_prime_over_w_max": 2.5,
+            "mu_cut": -1.0,
+            "normalized_Px_num": -0.0,
+            "normalized_Px_exact": 0.0,
+            "abs_err": 0.0
+          }
+        ]
+      },
+      "dispersion_gate": {
+        "subluminal_brillouin_edge_v_over_c": 0.6366197723675814,
+        "subluminal_edge_exact": true,
+        "classical_recoil_free_sr_electron_at_v_edge_MeV": 0.6626214104603864,
+        "recoil_inclusive_cherenkov_formula_exact": true,
+        "recoil_solver_scale_invariant": true,
+        "recoil_inclusive_asymp_formula": "3 * sqrt(m * E_grain)",
+        "planck_subluminal_electron_recoil_p_th_GeV": 236956991.2998876,
+        "planck_subluminal_proton_recoil_p_th_GeV": 10153690505.142925,
+        "planck_subluminal_electron_vs_asymp_rel_diff": 3.2553598422280286e-24,
+        "planck_subluminal_proton_vs_asymp_rel_diff": 5.977337677268222e-21,
+        "planck_subluminal_proton_below_1e11GeV_uhecr_proton_benchmark": true,
+        "superluminal_bogoliubov_zero_ordinary_cherenkov_below_c": true,
+        "bogoliubov_photon_decay_threshold_formula_exact": true,
+        "lhaaso_E_gamma_GeV": 1400000.0,
+        "lhaaso_E_grain_min_GeV": 1917812159887999.8,
+        "lhaaso_a_max_m": 1.02891714072521e-31,
+        "planck_grain_photon_decay_threshold_PeV": 111.70259693180817,
+        "planck_over_lhaaso_margin": 79.78756923700584,
+        "planck_grain_clears_lhaaso": true
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    },
+    "P17B": {
+      "module": "P17B",
+      "executed_ok": true,
+      "passed": true,
+      "moving_charge_em_self_action": {
+        "pointlike_4_3_anomaly_exact": true,
+        "pointlike_delta_LV": 0.3333333333333333,
+        "dipole_core_limits_exact": true,
+        "dipole_core_asymp_formula": "(4 / (3 * pi)) * (a / R_core)^3",
+        "max_dipole_quad_vs_exact_rel_err": 6.499999821618297e-07,
+        "em_only_delta_LV_at_Rcore_1e_20m_a_1e_35m": 4.2441318157838775e-46,
+        "dipole_scan": [
+          {
+            "lambda_Rcore_over_a": 10.0,
+            "delta_LV_num": 0.0004162253873806445,
+            "delta_LV_exact": 0.00041622511930670334,
+            "delta_LV_asymp_4_over_3pi_lam3": 0.0004244131815783876,
+            "num_vs_exact_rel_err": 6.440599778897108e-07,
+            "exact_vs_asymp_rel_err": 0.019672196347310576
+          },
+          {
+            "lambda_Rcore_over_a": 100.0,
+            "delta_LV_num": 4.243287675300759e-07,
+            "delta_LV_exact": 4.2432849174176647e-07,
+            "delta_LV_asymp_4_over_3pi_lam3": 4.244131815783876e-07,
+            "num_vs_exact_rel_err": 6.499405879705014e-07,
+            "exact_vs_asymp_rel_err": 0.00019958555286608617
+          },
+          {
+            "lambda_Rcore_over_a": 1000.0,
+            "delta_LV_num": 4.2441260880143244e-10,
+            "delta_LV_exact": 4.244123329334236e-10,
+            "delta_LV_asymp_4_over_3pi_lam3": 4.2441318157838757e-10,
+            "num_vs_exact_rel_err": 6.499999821618297e-07,
+            "exact_vs_asymp_rel_err": 1.9995765865258235e-06
+          }
+        ]
+      },
+      "cps_1loop_fermion_bogoliubov": {
+        "first_principles_yukawa_integrand_exact": true,
+        "a0_massive_k4_first_cylinder_surface_term_exact": true,
+        "k4_integral_exact": true,
+        "pointlike_bogoliubov_dc_f_over_g2_direct_massive_formula": "+1 / (24 * pi^2)",
+        "pointlike_bogoliubov_dc_f_over_g2_cyl_sub_formula": "+1 / (48 * pi^2)",
+        "pointlike_bogoliubov_exact_closed": true,
+        "pointlike_bogoliubov_dc_f_over_g2_direct_massive_exact": 0.004221715985097407,
+        "pointlike_bogoliubov_dc_f_over_g2_cyl_sub_exact": 0.0021108579925487037,
+        "pointlike_bogoliubov_dc_f_over_g2_cyl_sub_num": 0.002110857992548704,
+        "pointlike_num_abs_err": 4.336808689942018e-19,
+        "equal_dispersion_both_bogoliubov_direct_massive_formula": "+(7 - 6 * ln(2)) / (96 * pi^2)",
+        "equal_dispersion_both_bogoliubov_cyl_sub_formula": "+(5 - 6 * ln(2)) / (96 * pi^2)",
+        "equal_dispersion_both_bogoliubov_exact": true,
+        "equal_dispersion_both_bogoliubov_dc_f_over_g2_direct_massive": 0.002998597175627783,
+        "equal_dispersion_both_bogoliubov_dc_f_over_g2_cyl_sub": 0.0008877391830790796,
+        "massive_ma_1e_4_ir_verification": {
+          "dirac_bog_direct_massive": 0.00422171509361505,
+          "dirac_bog_cylinder_subtracted": 0.002110857101066346,
+          "both_bog_direct_massive": 0.002998596514697343,
+          "both_bog_cylinder_subtracted": 0.0008877385221486393
+        },
+        "massive_ir_prescription_verified": true,
+        "lever1_leading_coeff_formula": "+5 / (384 * pi^2)",
+        "lever1_leading_coeff_exact": true,
+        "lever1_covariant_core_drop_1e1_to_1e2": 96.18829891113673,
+        "lever1_covariant_core_drop_1e2_to_1e3": 99.91487522210761,
+        "lever1_covariant_core_suppressed": true,
+        "lever1_cps_scan": [
+          {
+            "a_over_Rcore": 0.1,
+            "Delta_c_f_over_g2": 1.2679016719451707e-05,
+            "leading_5_over_384pi2_a_over_R_sq": 1.3192862453429401e-05,
+            "abs_ratio_to_direct_massive": 0.003003285101178867
+          },
+          {
+            "a_over_Rcore": 0.01,
+            "Delta_c_f_over_g2": 1.3181454358773075e-07,
+            "leading_5_over_384pi2_a_over_R_sq": 1.3192862453429399e-07,
+            "abs_ratio_to_direct_massive": 3.122297758850526e-05
+          },
+          {
+            "a_over_Rcore": 0.001,
+            "Delta_c_f_over_g2": 1.3192684602238774e-09,
+            "leading_5_over_384pi2_a_over_R_sq": 1.3192862453429398e-09,
+            "abs_ratio_to_direct_massive": 3.124957872298551e-07
+          }
+        ]
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    },
+    "P17C": {
+      "module": "P17C",
+      "executed_ok": true,
+      "passed": true,
+      "minimal_coupling_derivation": {
+        "temporal_gauge_4d_minimal_coupling": true,
+        "pi0_total_derivative_identity_exact": true,
+        "z4_and_zz_symbolic_identities_exact": true,
+        "o4_shell_average_a0_exact_zero": true
+      },
+      "sharp_cylinder_regulator_artifact": {
+        "photon_mass_formula_a0": "Lambda^3 / (6 * pi^2 * sqrt(Lambda^2 + m^2))",
+        "breaks_gauge_invariance_photon_mass_exact": true,
+        "finite_lambda_speed_shift_formula": "(1 / (240 * pi^2)) * (Lambda / sqrt(Lambda^2 + m^2))^5 [midpoint routing]",
+        "finite_lambda_speed_shift_exact": true,
+        "lambda_to_inf_limit_d_cgam2_over_e2": 0.00042217159850974073,
+        "vanishes_under_gauge_invariant_pv_at_a0": true
+      },
+      "bogoliubov_lifshitz_ir_diagnostic": {
+        "Z4_uv_convergent_and_Zz_linear_div_exact": true,
+        "massless_first_r_le_1_over_a_formula": "(521 * sqrt(2) - 824) / (5760 * pi^2)",
+        "massless_first_closed_exact": true,
+        "massless_first_d_cgam2_over_e2": -0.0015337975098307847,
+        "massive_then_ma0_d_cgam2_over_e2_exact": -0.001111625911321044,
+        "massive_ma_1e_4_d_cgam2_over_e2_num": -0.001111625578806138,
+        "ir_cylinder_difference_1_over_240pi2_verified": true
+      },
+      "gauge_invariant_pauli_villars_completion": {
+        "pv_continuum_photon_mass_zero_a0_asymp_Lam_m2": true,
+        "pv_continuum_photon_mass_zero_apos_asymp_Lam_m5": true,
+        "pv_oa2_uv_cancellation_exact": true,
+        "pv_hard_sqrt_Ma_kernel_exact": true,
+        "pv_hard_sqrt_Ma_asymp_coeff_dc2_over_e2": 0.005799914509508669,
+        "pv_hard_sqrt_Ma_asymp_coeff_dc_over_c": 0.00026592966718697384,
+        "pv_a0_benchmark_d_cgam2_over_e2": 4.914577061498942e-35,
+        "pv_oa2_coeff_m1_M10": -0.27933748562900285,
+        "pointlike_sea_grows_as_sqrt_M_PV_a": true,
+        "pointlike_sea_scan": [
+          {
+            "M_PV_times_a": 10.0,
+            "Delta_c_gamma_sq_over_e2": 0.007511373777247466,
+            "ratio_to_sqrt_M_PV_a": 0.0023753049492964235,
+            "delta_c_gamma_over_c_one_scalar": 0.00034440113305559674
+          },
+          {
+            "M_PV_times_a": 100.0,
+            "Delta_c_gamma_sq_over_e2": 0.044981828095505896,
+            "ratio_to_sqrt_M_PV_a": 0.00449818280955059,
+            "delta_c_gamma_over_c_one_scalar": 0.002062444636949122
+          },
+          {
+            "M_PV_times_a": 1000.0,
+            "Delta_c_gamma_sq_over_e2": 0.16967165083064953,
+            "ratio_to_sqrt_M_PV_a": 0.005365488709856527,
+            "delta_c_gamma_over_c_one_scalar": 0.007779550123107141
+          }
+        ],
+        "covariant_pv_ratio_aM_1e_2_to_1e_3": 99.37534150391858,
+        "covariant_pv_suppression_verified": true,
+        "covariant_pv_scan": [
+          {
+            "a_over_Rcore_aM": 0.1,
+            "a_val": 0.01,
+            "Delta_c_gamma_sq_over_e2": -2.2346380176679216e-05,
+            "leading_Oa2_closed_form": -2.7933748562900286e-05,
+            "rel_diff_from_Oa2": 0.20002214789180978,
+            "delta_c_gamma_over_c_one_scalar": -1.0245953510996336e-06
+          },
+          {
+            "a_over_Rcore_aM": 0.01,
+            "a_val": 0.001,
+            "Delta_c_gamma_sq_over_e2": -2.7756194324103144e-07,
+            "leading_Oa2_closed_form": -2.7933748562900285e-07,
+            "rel_diff_from_Oa2": 0.0063562625115397555,
+            "delta_c_gamma_over_c_one_scalar": -1.2726386754295466e-08
+          },
+          {
+            "a_over_Rcore_aM": 0.001,
+            "a_val": 0.0001,
+            "Delta_c_gamma_sq_over_e2": -2.793066559978429e-09,
+            "leading_Oa2_closed_form": -2.7933748562900283e-09,
+            "rel_diff_from_Oa2": 0.00011036696736394401,
+            "delta_c_gamma_over_c_one_scalar": -1.2806382913203511e-10
+          },
+          {
+            "a_over_Rcore_aM": 1e-06,
+            "a_val": 1e-07,
+            "Delta_c_gamma_sq_over_e2": -2.7933748555887326e-15,
+            "leading_Oa2_closed_form": -2.793374856290028e-15,
+            "rel_diff_from_Oa2": 2.5105666395258874e-10,
+            "delta_c_gamma_over_c_one_scalar": -1.2807796467643132e-16
+          }
+        ],
+        "scope_note": "Finite-PV matching calculation with gauge-invariant 2-ghost Pauli-Villars (continuum Pi_xx^PV(0,0)=0 in temporal gauge / 4D minimal coupling): for M_PV*a >> 1 (m/M_PV -> 0), Delta(c_gamma^2)^PV/e^2 ~ +5.800e-3*sqrt(M_PV*a) (first-order-in-e^2 delta c_gamma/c ~ +2.659e-4*sqrt(M_PV*a)); for M_PV = 1/R_core << 1/a, shifts are suppressed as O((a*M_PV)^2). Gauge invariance fixes neither the physical regulator scale nor bare electric/magnetic photon kinetic coefficients (c_bare = 1 assumed), and comparing against GW170817 additionally requires gravity-sector matching."
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    },
+    "P17D": {
+      "module": "P17D",
+      "executed_ok": true,
+      "passed": true,
+      "brane_bulk_dynamic_loading": {
+        "wave_eq_bc_and_dispersion_exact": true,
+        "incompressible_M_added_2rhobulk_over_k_exact": true,
+        "static_compliance_W_eq_pk_over_sig_k2_exact": true,
+        "in_plane_shear_W0_zero_bulk_added_mass": true,
+        "all_finite_cb_modes_strictly_evanescent": true,
+        "cb100_matches_incompressible_within_1e_4": true,
+        "long_wave_k001_dynamic_slowing_verified": true,
+        "dispersion_table": [
+          {
+            "k": 0.01,
+            "M_added_incomp": 200.0,
+            "omega_incomp": 0.0007053456158585983,
+            "v_ph_incomp_over_c": 0.07053456158585983,
+            "omega_cb10": 0.0007053368866021088,
+            "kappa_w_cb10": 0.009999751246844293,
+            "rel_diff_from_incomp_cb10": 1.2375857017126508e-05,
+            "omega_cb100": 0.0007053455285655062,
+            "kappa_w_cb100": 0.009999997512438118,
+            "rel_diff_from_incomp_cb100": 1.2375931766133379e-07
+          },
+          {
+            "k": 0.1,
+            "M_added_incomp": 20.0,
+            "omega_incomp": 0.021821789023599242,
+            "v_ph_incomp_over_c": 0.21821789023599242,
+            "omega_cb10": 0.02181931499606543,
+            "kappa_w_cb10": 0.0999761930407986,
+            "rel_diff_from_incomp_cb10": 0.00011337418445093248,
+            "omega_cb100": 0.021821764282351663,
+            "kappa_w_cb100": 0.09999976190501837,
+            "rel_diff_from_incomp_cb100": 1.1337863981590157e-06
+          },
+          {
+            "k": 1.0,
+            "M_added_incomp": 2.0,
+            "omega_incomp": 0.5773502691896257,
+            "v_ph_incomp_over_c": 0.5773502691896257,
+            "omega_cb10": 0.5770293409945048,
+            "kappa_w_cb10": 0.9983337975829099,
+            "rel_diff_from_incomp_cb10": 0.0005558639395309036,
+            "omega_cb100": 0.577347061670311,
+            "kappa_w_cb100": 0.999983333379631,
+            "rel_diff_from_incomp_cb100": 5.555586419331757e-06
+          },
+          {
+            "k": 10.0,
+            "M_added_incomp": 0.2,
+            "omega_incomp": 9.128709291752768,
+            "v_ph_incomp_over_c": 0.9128709291752768,
+            "omega_cb10": 9.125523560141419,
+            "kappa_w_cb10": 9.95827536260838,
+            "rel_diff_from_incomp_cb10": 0.00034897941313867997,
+            "omega_cb100": 9.128677593249574,
+            "kappa_w_cb100": 9.999583327546196,
+            "rel_diff_from_incomp_cb100": 3.4723970477809186e-06
+          }
+        ],
+        "scope_note": "Establishes dynamic inertial loading (M_added = 2*rho_bulk/k -> omega ~ k^(3/2)) and propagating bulk acoustic Cherenkov threshold (v > c_bulk); static pressure remains compliant W_k(omega=0) = p_k/(sigma*k^2), and radiation into the slow brane flexural branch (omega/k -> 0) is a separate channel."
+      },
+      "sphere_flow_around_added_mass": {
+        "general_d_symbolic_proof_exact": true,
+        "d3": {
+          "dimension": 3,
+          "laplace_residual_zero": true,
+          "boundary_cond_exact": true,
+          "m_added_over_rhoV_exact_str": "1/2",
+          "m_added_over_rhoV": 0.5,
+          "matches_1_over_d_minus_1": true
+        },
+        "d4": {
+          "dimension": 4,
+          "laplace_residual_zero": true,
+          "boundary_cond_exact": true,
+          "m_added_over_rhoV_exact_str": "1/3",
+          "m_added_over_rhoV": 0.3333333333333333,
+          "matches_1_over_d_minus_1": true
+        }
+      },
+      "bulk_acoustic_landau_gate": {
+        "all_cases_verified": true,
+        "cases": [
+          {
+            "label": "Earth_CMB_vs_cb10",
+            "v_over_c": 0.0012341871522331626,
+            "c_bulk_over_c": 10.0,
+            "max_kw2_over_k2": -0.9999999847678206,
+            "acoustic_regime": "evanescent",
+            "bulk_acoustic_radiation_kinematically_allowed": false,
+            "cherenkov_cone_half_angle_deg": null
+          },
+          {
+            "label": "LHC_proton_vs_cb10",
+            "v_over_c": 0.9999999897959183,
+            "c_bulk_over_c": 10.0,
+            "max_kw2_over_k2": -0.9900000002040816,
+            "acoustic_regime": "evanescent",
+            "bulk_acoustic_radiation_kinematically_allowed": false,
+            "cherenkov_cone_half_angle_deg": null
+          },
+          {
+            "label": "LHC_proton_vs_cb100",
+            "v_over_c": 0.9999999897959183,
+            "c_bulk_over_c": 100.0,
+            "max_kw2_over_k2": -0.9999000000020408,
+            "acoustic_regime": "evanescent",
+            "bulk_acoustic_radiation_kinematically_allowed": false,
+            "cherenkov_cone_half_angle_deg": null
+          },
+          {
+            "label": "Grazing_threshold_v_eq_cb10",
+            "v_over_c": 10.0,
+            "c_bulk_over_c": 10.0,
+            "max_kw2_over_k2": 0.0,
+            "acoustic_regime": "grazing",
+            "bulk_acoustic_radiation_kinematically_allowed": false,
+            "cherenkov_cone_half_angle_deg": null
+          },
+          {
+            "label": "Subsonic_bulk_cb05_vs_LHC",
+            "v_over_c": 0.9999999897959183,
+            "c_bulk_over_c": 0.5,
+            "max_kw2_over_k2": 2.999999918367347,
+            "acoustic_regime": "radiating",
+            "bulk_acoustic_radiation_kinematically_allowed": true,
+            "cherenkov_cone_half_angle_deg": 59.9999996624517
+          }
+        ]
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    }
+  },
+  "overall": {
+    "module_count": 4,
+    "passed_count": 4,
+    "all_modules_executed_ok": true,
+    "all_modules_passed": true,
+    "run_valid": true
+  }
+}

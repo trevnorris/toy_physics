@@ -1,0 +1,16 @@
+=== Probe 18: Phase Buoyancy, DBI Quiver-Wind Benchmark & Geometry-3 Slab Cushion ===
+script_sha256: 7e6ccd4e54350f00b287ee3f0f207679b1c1da569f6828899a573ebb7dcc4988
+
+[P18A] Phase Buoyancy + Bogoliubov Bending Stiffness: PASS
+  Static pinning exact (W_0 = p_0/mu_pin^2; a=0 Yukawa): True; buoyancy alone (a=0, incomp) always dips < c (True, eta=100 -> v_min/c=0.998755)
+  Hidden synergy (buoyancy + a^2 k^4): incomp all-k super-c iff k_pin > 0.687365*(k_bulk^2/a)^(1/3); finite cb=10c shifts threshold by 1.003356x (1.001x_inc -> 0.999879 c, 1.001x_cb10 -> 1.000052 c)
+
+[P18B] Candidate 2 (Born-Infeld Ceiling vs. Quartic Quiver-Wind Benchmark): PASS
+  BI classical core: U_BI = 1.23605*alpha/r_0 (rel err=3.59e-16), r_0 / R_sat = (pi*alpha)^(1/4) = 0.389116 (same scale)
+  Quartic L_4 benchmark: <d2L_4> = +(E_sq/(3 b^2))*(e^2+b^2) (True), covariant correlator -> pure (e^2-b^2) / c_eff=1 (True); Earth CMB ray MM aniso (L_4 at xi=1/6): exact_ray=5.385e-07 (O(xi)=5.077e-07)
+
+[P18C] Candidate 3 (Pure-Tension Seam P=-rho) & Geometry-3 Slab Cushion: PASS
+  Seam P=-rho boost-inv zero wind (True), radiation wind exact (True), Bopp-Podolsky ghost residue=-1 (True)
+  Neumann slab [0,L] (unitary, 0 ghosts, 4D 1/r potential at KL<<1): cross-face x/sinh(x) -> CPS coeff = +1.110100e-02*(a/L)^2 (drop 1e-2->1e-3 = 99.88x, bench a=1e-35m/L=1e-20m -> 1.11e-32); same-face x*coth(x) enhances UV as 5D (True)
+
+OVERALL: 3/3 PASS | all_exec_ok=True | run_valid=True

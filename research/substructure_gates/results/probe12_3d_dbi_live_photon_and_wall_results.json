@@ -1,0 +1,330 @@
+{
+  "probe": "probe12_3d_dbi_live_photon_and_wall",
+  "script_path": "/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_dbi_live_photon_and_wall.py",
+  "script_sha256": "aceb8509369e506f9cd47bea941f40a28cbe274eb7a934183c2dc977c3d664db",
+  "elapsed_sec": 6.5760290627367795,
+  "modules_passed": 4,
+  "all_modules_passed": true,
+  "all_modules_executed_ok": true,
+  "run_valid": true,
+  "P12A": {
+    "module": "P12A",
+    "passed": true,
+    "scope_note": "Linearized 3+1D coupled Maxwell + w-brane fluctuations around the static Lorentz-completed BIon exterior (kappa = 7/4 + V_mu V^mu). Characteristic speeds are real, causal (0 < v <= c), and angle-independent, with two distinct pure-EM transverse speeds for k _|_ e0 at kappa = 7/4 (v_par = c/sqrt(1 + e0^2) and v_perp = c/sqrt(1 + kappa e0^2), so the kappa = 7/4 electric BIon IS birefringent; repeated characteristics preclude distinct-root strict hyperbolicity). Uncapped and capped radial wave calculations solve the decoupled l=1 TE multipole ODE with asymptotic finite-radius Riccati-Hankel / Riccati-Bessel matching (checked across z_match and z_R). Capped resonances are computed ONLY for the r_core = r_e = 2.818 fm Dirichlet cap; the 43.06 eV LEP r_core = 1e-4 fm figure is a WKB optical-length spacing estimate.",
+    "symbolic_L2_residual_zero": true,
+    "symbolic_te_disp_residual_zero": true,
+    "symbolic_coupled_det3_residual_zero": true,
+    "symbolic_perp_em_par_decoupled": true,
+    "symbolic_perp_em_par_disp_residual_zero": true,
+    "perp_em_biref_dn2_ratio_at_k74": 1.75,
+    "symbolic_mathieu_transform_residual_zero": true,
+    "all_ode_and_opt_solvers_ok": true,
+    "capped_ode_eval_count": 146,
+    "capped_ode_failed_count": 0,
+    "r_orbit_kappa1_fm": 32.98747903152402,
+    "r_orbit_kappa74_fm": 37.940988298921816,
+    "E_orbit_kappa74_MeV": 5.200891944230338,
+    "omega_barrier_top_l1": 1.0606601717798212,
+    "E_barrier_top_l1_MeV": 5.5163789429756385,
+    "uncapped_scattering_records": [
+      {
+        "omega_dimless": 0.3,
+        "ode_success": true,
+        "T_prob": 0.0003258624351566631,
+        "R_prob": 0.9996741375648478,
+        "unitarity_err": 4.440892098500626e-15,
+        "wronskian_basis_err": 0.0,
+        "E_gamma_MeV": 1.5602675832691013
+      },
+      {
+        "omega_dimless": 0.5,
+        "ode_success": true,
+        "T_prob": 0.007116065481327216,
+        "R_prob": 0.9928839345187037,
+        "unitarity_err": 3.086420008457935e-14,
+        "wronskian_basis_err": 0.0,
+        "E_gamma_MeV": 2.600445972115169
+      },
+      {
+        "omega_dimless": 0.8,
+        "ode_success": true,
+        "T_prob": 0.11693899302926143,
+        "R_prob": 0.8830610069716246,
+        "unitarity_err": 8.859579736508749e-13,
+        "wronskian_basis_err": 2.220446049250313e-16,
+        "E_gamma_MeV": 4.1607135553842705
+      },
+      {
+        "omega_dimless": 1.0606601717798212,
+        "ode_success": true,
+        "T_prob": 0.45503829964107234,
+        "R_prob": 0.5449617003632736,
+        "unitarity_err": 4.345857007592713e-12,
+        "wronskian_basis_err": 4.440892098500626e-16,
+        "E_gamma_MeV": 5.5163789429756385
+      },
+      {
+        "omega_dimless": 1.3,
+        "ode_success": true,
+        "T_prob": 0.7739151171746437,
+        "R_prob": 0.226084882837241,
+        "unitarity_err": 1.1884715434007376e-11,
+        "wronskian_basis_err": 0.0,
+        "E_gamma_MeV": 6.76115952749944
+      },
+      {
+        "omega_dimless": 1.8,
+        "ode_success": true,
+        "T_prob": 0.9764941062907672,
+        "R_prob": 0.023505893731532224,
+        "unitarity_err": 2.2299495583411044e-11,
+        "wronskian_basis_err": 4.440892098500626e-16,
+        "E_gamma_MeV": 9.361605499614608
+      }
+    ],
+    "uncapped_max_unitarity_err": 2.2299495583411044e-11,
+    "uncapped_zmatch_35_vs_40_T_drift": 5.5392776143747824e-08,
+    "z_core_re": -2.6000257761575605,
+    "capped_re_resonances": [
+      {
+        "n": 1,
+        "omega_res": 0.3335327390095297,
+        "E_res_MeV": 1.7346677354517426,
+        "tau_W_peak": 166737.11744950915,
+        "gamma_bw_dimless": 2.3989859373761023e-05,
+        "Gamma_MeV": 0.00012476866636021235,
+        "Q_factor": 13903.071869372108,
+        "phase_jump_across_fwhm_rad": 1.5708198752763458,
+        "omega_res_zR40": 0.33353273901146513,
+        "zR_rel_drift": 5.802884012455928e-12
+      },
+      {
+        "n": 2,
+        "omega_res": 0.5720974403348743,
+        "E_res_MeV": 2.975416968752444,
+        "tau_W_peak": 6608.921238607124,
+        "gamma_bw_dimless": 0.0006052424980696286,
+        "Gamma_MeV": 0.003147800832516177,
+        "Q_factor": 945.2367309954808,
+        "phase_jump_across_fwhm_rad": 1.5708471532281783,
+        "omega_res_zR40": 0.572097441683414,
+        "zR_rel_drift": 2.3571853835660376e-09
+      },
+      {
+        "n": 3,
+        "omega_res": 0.8037962475230725,
+        "E_res_MeV": 4.180457428545322,
+        "tau_W_peak": 858.1303518677697,
+        "gamma_bw_dimless": 0.004661296493351822,
+        "Gamma_MeV": 0.02424289938194261,
+        "Q_factor": 172.4404891792418,
+        "phase_jump_across_fwhm_rad": 1.5718495329893822,
+        "omega_res_zR40": 0.8037962491395493,
+        "zR_rel_drift": 2.0110528448343502e-09
+      }
+    ],
+    "L_opt_re_fm": 478.6940200942497,
+    "L_opt_lep_fm": 14395166.166132629,
+    "wkb_cavity_spacing_re_MeV": 1.295025561124915,
+    "measured_cavity_spacing_re_MeV": 1.2407492333007015,
+    "wkb_cavity_spacing_lep_MeV": 4.306452491240979e-05
+  },
+  "P12B": {
+    "module": "P12B",
+    "passed": true,
+    "scope_note": "Full-vector 3+1D static DBI Legendre Hamiltonian H_full(D_vec, b, p) quadrature for prescribed radial-vector D = (D_r,0,0) and electron dipole mu_B = e bar_lambda_C / 2 in Schwinger units (kappa = 7/4 + V_mu V^mu; prescribed-field energies, NOT a self-consistent curl-free E solution). Proves solo magnetic dipole softens 1/r^3 -> ln(r_m/r_0) (4.693 MeV at LEP), whereas combining prescribed point charge D_r and point dipole mu_B blows up as 1/r_0^2 for BOTH Plain BI (p=0: 1.092e10 MeV, leading density |D_r| |b_perp| = |D x B| off-axis) and BIon (p_r=D_r: 2.301e10 MeV, leading density |D_r| sqrt(b_perp^2 + kappa b_par^2), persisting even on-axis where D x B = 0). The Compton current loop (a = bar_lambda_C, tube r_e) uses exact elliptic azimuthal Biot-Savart on [0,4a]x[0,4a] (0.002665 MeV, drift < 1e-9); g = 1/f_circ assumes circulating energy carries J = E_circ a / c (kinematic identity, NOT dynamical spin quantization; a static 386 fm charge ring violates LEP bounds).",
+    "symbolic_Dr_residual_zero": true,
+    "symbolic_H_legendre_residual_zero": true,
+    "r_m_fm": 59.44904836657074,
+    "ang_avg_exact": 1.3801729981504731,
+    "asymp_log_slope_MeV": 0.35263347643662163,
+    "measured_log_slope_MeV": 0.35263347643662163,
+    "log_slope_rel_err": 0.0,
+    "solo_lep_grid_rel_drift": 2.0817651319599943e-15,
+    "solo_magnetic_dipole_records": [
+      {
+        "label": "bar_lambda_C",
+        "r0_fm": 386.1592678419398,
+        "U_maxwell_mag_MeV": 0.00031074495839031845,
+        "U_dbi_mag_MeV": 0.0003107441310020549,
+        "dbi_over_me": 0.0006081110949485414,
+        "maxwell_over_dbi_ratio": 1.000002662603026
+      },
+      {
+        "label": "r_m",
+        "r0_fm": 59.44904836657074,
+        "U_maxwell_mag_MeV": 0.08516649166666661,
+        "U_dbi_mag_MeV": 0.07475336348502729,
+        "dbi_over_me": 0.146288683147054,
+        "maxwell_over_dbi_ratio": 1.1392997946336558
+      },
+      {
+        "label": "r_NL",
+        "r0_fm": 32.98747903152402,
+        "U_maxwell_mag_MeV": 0.49848959411596505,
+        "U_dbi_mag_MeV": 0.22646779248137036,
+        "dbi_over_me": 0.4431864145344533,
+        "maxwell_over_dbi_ratio": 2.201150056059171
+      },
+      {
+        "label": "r_e",
+        "r0_fm": 2.8179403253391313,
+        "U_maxwell_mag_MeV": 799.6650266800972,
+        "U_dbi_mag_MeV": 1.0799189803022642,
+        "dbi_over_me": 2.1133487266505426,
+        "maxwell_over_dbi_ratio": 740.4861302245793
+      },
+      {
+        "label": "1e-3_fm",
+        "r0_fm": 0.001,
+        "U_maxwell_mag_MeV": 17893837062333.26,
+        "U_dbi_mag_MeV": 3.8811461493903026,
+        "dbi_over_me": 7.5952135506155205,
+        "maxwell_over_dbi_ratio": 4610451751512.692
+      },
+      {
+        "label": "LEP_1e-4_fm",
+        "r0_fm": 0.0001,
+        "U_maxwell_mag_MeV": 1.789383706233326e+16,
+        "U_dbi_mag_MeV": 4.693114735523935,
+        "dbi_over_me": 9.184196436262608,
+        "maxwell_over_dbi_ratio": 3812784913798961.0
+      }
+    ],
+    "combined_plain_bi_re_MeV": 14.047163353912737,
+    "combined_plain_bi_1e3_MeV": 109181272.91353872,
+    "combined_plain_bi_lep_MeV": 10918127261.698425,
+    "combined_plain_bi_lep_grid_rel_drift": 0.0,
+    "combined_plain_bi_lep_power_exponent": 1.9999999988203838,
+    "combined_bion_re_MeV": 29.133394696629434,
+    "combined_bion_1e3_MeV": 230103118.22832674,
+    "combined_bion_lep_MeV": 23010311805.389534,
+    "combined_bion_lep_grid_rel_drift": 2.9840773720053292e-15,
+    "combined_bion_lep_power_exponent": 1.9999999996707798,
+    "compton_current_ring": {
+      "ring_radius_fm": 386.1592678419398,
+      "tube_radius_fm": 2.8179403253391313,
+      "b_center_schwinger": 0.00729676971721796,
+      "b_max_grid_schwinger": 0.1662406884576423,
+      "U_maxwell_box_MeV": 0.00266718132327962,
+      "U_dbi_box_MeV": 0.0026646454463851725,
+      "grid_rel_drift": 1.1472474794235195e-10
+    },
+    "kinematic_g_pure_circ": 1.0,
+    "kinematic_g_equipartition": 2.0,
+    "kinematic_f_circ_1loop_anom": 0.4994199687874527,
+    "kinematic_g_1loop_anom": 2.0023228194657716
+  },
+  "P12C": {
+    "module": "P12C",
+    "passed": true,
+    "scope_note": "Tests four mechanisms for cancelling the 7.2-14.4 GeV bare electrostatic self-energy at r_0 = 1e-4 fm (LEP): (C1) distinguishes ADM isotropic-radius shell M = m_0 + (q^2 - G M^2)/(2 rho_0) (reporting both rho_0 = 1e-4 fm shift and areal conversion R/rho_0 - 1) from Israel flat-interior areal-radius shell M = m_0 + (q^2 - G m_0^2)/(2 R) (noting formal BPS G_throat has extremal RN horizon R_H = r_e = 2.818 fm, outside the 1e-4 fm shell); (C2) exact 2-term cavity/power-law binding no-go theorem (scoped to A/r + C r^3 and A/r - B/r^p); (C3) Compton-normalized classical dielectric screening vs PDG alpha(M_Z) at the M_Z scale; (C4) 1-loop Weisskopf leading-log QED formula as an external benchmark (not derived from classical DBI).",
+    "C1_adm_gravity": {
+      "E_coul_lep_shell_MeV": 7199.822737054771,
+      "M_adm_r0_to_0_MeV": 1.0429397046423363e+21,
+      "M_adm_r0_to_0_over_me": 2.0409820893806854e+21,
+      "x_gr_lep_dimless": 1.906273439180896e-34,
+      "gr_shift_at_lep_iso_analytic_MeV": 3.4312077126145525e-31,
+      "gr_shift_at_lep_iso_mp90_MeV": 3.4312077126145525e-31,
+      "gr_shift_mp90_vs_analytic_rel_err": 9.53136719590448e-35,
+      "R_areal_over_rho0_minus_1_at_lep": 4.76568359795224e-35,
+      "G_throat_over_GN_dirac_number": 4.165607889172749e+42,
+      "bps_extremal_horizon_fm": 2.8179403253391313,
+      "bps_symbolic_exact": true,
+      "bps_cancellation_max_rel_err": 4.141292476702763e-12
+    },
+    "C2_negative_binding_nogo": {
+      "bag_E_min_over_Ecoul_num": 4,
+      "bag_E_min_over_Ecoul_den": 3,
+      "bag_E_min_over_Ecoul_float": 1.3333333333333333,
+      "bag_d2E_coeff_exact": 4,
+      "bag_min_at_lep_MeV": 9599.76364940636,
+      "neg_pressure_strictly_decreasing_symbolic": true,
+      "power_law_symbolic_dE_zero": true,
+      "power_law_E_formula_exact": true,
+      "power_law_d2E_formula_exact": true,
+      "power_law_samples": [
+        {
+          "p": 0.5,
+          "E_at_r_eq_MeV": -7199.822737054773,
+          "d2E_dr2_at_r_eq_MeV_per_fm2": 359991136852.7385,
+          "is_stable_minimum": true,
+          "is_positive_energy": false
+        },
+        {
+          "p": 0.8,
+          "E_at_r_eq_MeV": -1799.955684263693,
+          "d2E_dr2_at_r_eq_MeV_per_fm2": 143996454741.09537,
+          "is_stable_minimum": true,
+          "is_positive_energy": false
+        },
+        {
+          "p": 1.5,
+          "E_at_r_eq_MeV": 2399.9409123515907,
+          "d2E_dr2_at_r_eq_MeV_per_fm2": -359991136852.7385,
+          "is_stable_minimum": false,
+          "is_positive_energy": true
+        },
+        {
+          "p": 2.0,
+          "E_at_r_eq_MeV": 3599.911368527385,
+          "d2E_dr2_at_r_eq_MeV_per_fm2": -719982273705.477,
+          "is_stable_minimum": false,
+          "is_positive_energy": true
+        }
+      ],
+      "any_two_term_positive_stable_minimum": false
+    },
+    "C3_dielectric_screening_vs_qed": {
+      "eps_eff_needed_at_lep": 3861592.678419398,
+      "qed_alpha_mz_over_alpha0": 1.0710037364616143,
+      "opposite_sign_to_experiment": true
+    },
+    "C4_weisskopf_qed_benchmark": [
+      {
+        "label": "r_e_2.82fm",
+        "r0_fm": 2.8179403253391313,
+        "Delta_m_QED_MeV": 0.008760186131850627,
+        "Delta_m_QED_frac_me": 0.01714325661892383,
+        "Delta_m_classical_shell_MeV": 0.255499475,
+        "classical_over_qed_ratio": 29.165987018363115
+      },
+      {
+        "label": "LEP_1e-4fm",
+        "r0_fm": 0.0001,
+        "Delta_m_QED_MeV": 0.027003165483871595,
+        "Delta_m_QED_frac_me": 0.05284387665350701,
+        "Delta_m_classical_shell_MeV": 7199.822737054771,
+        "classical_over_qed_ratio": 266628.84176875744
+      },
+      {
+        "label": "Planck_1.62e-20fm",
+        "r0_fm": 1.616255194161636e-20,
+        "Delta_m_QED_MeV": 0.0917420964806295,
+        "Delta_m_QED_frac_me": 0.1795348042899687,
+        "Delta_m_classical_shell_MeV": 4.45463238915645e+19,
+        "classical_over_qed_ratio": 4.8556034362011825e+20
+      }
+    ]
+  },
+  "P12D": {
+    "module": "P12D",
+    "passed": true,
+    "scope_note": "Verifies exact generally covariant DBI metric stress-energy T^{mu nu}_{DBI,sub} for free photons (matching Maxwell's flat-space traceless null source form; does not construct the curved Aichelburg-Sexl spacetime) and static/boosted BIon exteriors (both kappa = 1 and Lorentz-completed kappa = 7/4 + V_mu V^mu via symbolic variation and 27-point centered-FD checks). The TT checks verify helicity-2 rotations and -det(eta + h_TT) = 1 - h_+^2 - h_x^2; luminal spin-2 gravity wave propagation follows from adding an explicit Einstein-Hilbert kinetic term (1/(16 pi G)) sqrt(-g) R(g) with flat brane tension subtracted (NOT generated by DBI alone).",
+    "symbolic_photon_T_exact": true,
+    "symbolic_photon_trace_zero": true,
+    "symbolic_bion_T_exact": true,
+    "symbolic_bion_spatial_stress_zero": true,
+    "bion_tolman_komar_ratio": 1.0,
+    "maxwell_tolman_komar_ratio": 2.0,
+    "photon_fd_err_kappa1": 1.333892996058239e-10,
+    "photon_fd_err_kappa74": 1.333892996058239e-10,
+    "photon_kappa74_vs_kappa1_diff": 0.0,
+    "boosted_099c_dust_max_rel_err_kappa1": 1.1084260685710508e-09,
+    "boosted_099c_dust_max_rel_err_kappa74": 1.1084260685710508e-09,
+    "boosted_099c_kappa74_vs_kappa1_max_diff": 0.0,
+    "tt_spin2_90deg_sign_flip": true,
+    "tt_spin2_180deg_return": true,
+    "tt_det_identity_exact": true
+  }
+}

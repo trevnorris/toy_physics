@@ -1,0 +1,27 @@
+=== PROBE 12: LIVE 3+1D PHOTONS IN DBI THROAT, DIPOLE SOFTENING, LEP WALL & DBI GRAVITY ===
+script_sha256: aceb8509369e506f9cd47bea941f40a28cbe274eb7a934183c2dc977c3d664db
+
+[P12A] Exact 3+1D Coupled Photon-w Dispersion, TE Scattering & Capped Cavity Modes: PASS
+  Symbolic checks (L2 / TE / det M3 / perp-EM / Mathieu): True/True/True/True/True | r_orbit(k=7/4) = 37.9410 fm (barrier top = 5.516 MeV)
+  Uncapped BIon l=1 TE: R(1.56 MeV) = 0.999674, T(5.52 MeV) = 0.455038, T(9.36 MeV) = 0.976494 | max |T+R-1| = 2.23e-11, z_match drift = 5.54e-08
+  Capped BIon (r_core = r_e = 2.82 fm) resonances: n=1 E=1.7347 MeV (Q=13903.1, drift=5.80e-12), n=2 E=2.9754 MeV (Q=945.2), n=3 E=4.1805 MeV (Q=172.4)
+  Cavity spacing check: measured(r_e) = 1.2407 MeV vs WKB(r_e) = 1.2950 MeV | LEP cap (1e-4 fm) WKB est = 4.31e-05 MeV
+
+[P12B] Nonlinear DBI Magnetic Dipole Softening vs Full-Vector Charge+Dipole & g=2: PASS
+  Symbolic full-vector Legendre check (Dr / H): True/True | r_m = 59.449 fm | log slope = 0.35263 MeV (exact 0.35263, err = 0.00e+00)
+  Solo mu_B at LEP (1e-4 fm): Linear Maxwell = 1.789e+16 MeV vs Nonlinear DBI = 4.6931 MeV (9.184x m_e, softening = 3.81e+15x, grid drift = 2.08e-15)
+  HONEST KILL (Prescribed full-vector e + mu_B at LEP 1e-4 fm): Plain BI (p=0) = 1.092e+10 MeV (1/r0^2.000, drift=0.00e+00) | BIon (p_r=D_r) = 2.301e+10 MeV (1/r0^2.000, drift=2.98e-15)
+  Compton ring (a=bar_lambda_C, tube=r_e, elliptic): b_center = 0.00730, U_dbi = 0.002665 MeV (drift=1.15e-10) | kinematic g(f=1)=1.0, g(f=1/2)=2.0
+
+[P12C] Quantitative Kill-Test of 4 Mechanisms on the 7-14 GeV LEP Wall: PASS
+  C1 ADM/Israel gravity: ADM iso limit = 1.043e+21 MeV (2.04e+21x m_e, iso shift at 1e-4 fm = 3.43e-31 MeV); Israel BPS m_e needs G_throat/G_N = 4.1656e+42 (R_H = 2.8179 fm > LEP!, err = 4.14e-12)
+  C2 2-term binding no-go: bag min = 4/3 E_coul (9599.8 MeV, curv coeff=4); neg pressure monotonic = True; any positive stable 2-term power-law min = False
+  C3 Screening vs QED: classical log screen needs eps_eff(LEP) = 3.86e+06 (weaker force) vs observed QED alpha(M_Z)/alpha(0) = 1.0710 (STRONGER force!)
+  C4 Weisskopf Spin-1/2 QED benchmark: Delta m(LEP 1e-4 fm) = 0.02700 MeV (5.28% m_e), Delta m(Planck) = 0.09174 MeV (17.95% m_e)
+
+[P12D] Live 3+1D DBI Stress-Energy Tensor & Linearized Gravity Consistency: PASS
+  Symbolic T^{mu nu}: photon exact=True (trace=0: True), static BIon exact=True (T^{ij}==0: True, Tolman-Komar ratio=1.0000 vs Maxwell 2.0000)
+  Covariant kappa=7/4 FD metric checks: photon err(k1/k74)=1.33e-10/1.33e-10 (diff=0.00e+00); 27-pt v=0.99c dust rel err(k1/k74)=1.11e-09/1.11e-09 (diff=0.00e+00)
+  Linearized EH spin-2 TT waves: 90-deg flip=True, 180-deg return=True, -det(eta+h_TT) exact=True
+
+OVERALL: 4/4 PASS | all_modules_passed=True | run_valid=True | all_modules_executed_ok=True

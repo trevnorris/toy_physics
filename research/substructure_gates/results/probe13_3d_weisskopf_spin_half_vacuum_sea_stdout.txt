@@ -1,0 +1,21 @@
+=== PROBE 13: 3+1D SPIN-1/2 WEISSKOPF VACUUM-SEA CANCELLATION, BOYER omega^3 SEA, CHIRAL g=2 & UEHLING RUNNING ===
+script_sha256: 1bbed5029abb21f822e17605091918f3d12a4284b8e6b9d0e0077d95258bb78a
+
+[P13A] Boyer (1969) Unique Zero-Drag omega^3 Sea & Spin-0 Bosonic Kill: PASS
+  Symbolic checks (EH factor / Boyer slopes / n=3 zero): True/True/True | F_asym(beta=0.99): n=0 -7.018, n=3 6.9e-18, n=4 +2.339
+  HONEST KILL #1 (Spin-0 boson in omega^3 sea at LEP 1e-4 fm): Bose Coul = 4.425e+09 MeV + seagull = 8.850e+09 MeV -> total = 1.327e+10 MeV (2.60e+10x m_e, 3-mom coeff=3/4, 4-ball=3/8, err=1.04e-13)
+
+[P13B] Weisskopf (1939) Exact 3+1D 4x4 Dirac Decomposition (No-Sea Kill vs Sea Miracle): PASS
+  Symbolic 4x4 Dirac (Coul no-sea/sea, Trans no-sea/sea, closed-form): True/True, True/True, True (scheme const -1/6)
+  HONEST KILL #2 (Spin-1/2 Dirac WITHOUT sea at LEP 1e-4 fm): Coul = 4583.5 MeV (1/r0) | Trans omega^3 = 8.850e+09 MeV (1/r0^2!)
+  WITH Pauli-blocked Dirac sea: LEP = 0.02794 MeV (5.47% m_e; Coul 0.01882 + Trans 0.00912, err=1.05e-15) | Planck = 0.09268 MeV (18.14% m_e)
+
+[P13C] Exact 4D Covariant Chiral Protection & Minimal g=2 vs Non-Minimal Pauli: PASS
+  Symbolic checks (Clifford / chiral / Gordon / Ward / R_xi / m->0 break): True/True/True/True/True/True
+  Covariant LEP 1e-4 fm: g=2 (ka=0) = 0.02745 MeV (5.37% m_e, const +1/4, err=1.26e-16) | g=1 = +5.393e+09 MeV | g=0 = +8.297e+09 MeV | g=4 = -1.825e+10 MeV
+
+[P13D] Coordinate-Space Pauli Exchange Hole & Spacelike 1-Loop Uehling alpha(Q) Running: PASS
+  Exchange hole rho_eff ~ K_1(r/bar_lambda_C)/r: norm=1 (True, err=2.22e-15), r50/r90/r99 = 363.5/1093.0/2068.6 fm | U_Coul,sea(LEP) = 0.01814 MeV (tree-level point-vertex F_1=1 is separate)
+  Spacelike Uehling running (STRONGER up close): Pi_e(Q=M_Z) = 0.017435 (alpha_e/alpha_0 = 1.01774, asymp err=8.37e-12) | Pi_lep(e+mu+tau, Q=M_Z) = 0.031423 (alpha_lep/alpha_0 = 1.03244)
+
+OVERALL: 4/4 PASS | all_modules_passed=True | run_valid=True | all_modules_executed_ok=True

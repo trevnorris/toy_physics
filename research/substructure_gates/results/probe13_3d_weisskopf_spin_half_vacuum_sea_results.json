@@ -1,0 +1,322 @@
+{
+  "probe": "probe13_3d_weisskopf_spin_half_vacuum_sea",
+  "script_path": "/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_weisskopf_spin_half_vacuum_sea.py",
+  "script_sha256": "1bbed5029abb21f822e17605091918f3d12a4284b8e6b9d0e0077d95258bb78a",
+  "elapsed_sec": 8.925330150872469,
+  "modules_passed": 4,
+  "all_modules_passed": true,
+  "all_modules_executed_ok": true,
+  "run_valid": true,
+  "P13A": {
+    "module": "P13A",
+    "passed": true,
+    "scope_note": "Verifies Boyer's (1969) exact 3+1D Lorentz boost of an unbroken isotropic power-law spectrum rho(w) = A w^n at fixed rest-frame frequency w_0: the angular radiation-pressure moment F_asym(beta, n) vanishes at rest for all n, has sgn(F_asym) = sgn(n - 3) for 0 < beta < 1 (dynamical runaway for n > 3 requires a response law), and vanishes identically at all 0 <= beta < 1 iff n = 3 (matching Einstein-Hopf factor (3 - n)/3). For pointlike Spin-0 scalar QED with 1/2 hbar w quantum-vacuum normalization under a sharp 3-momentum cutoff |k| <= Lambda, Bose-enhanced Coulomb (+1/4) plus transverse seagull (+1/2) gives Delta m_tot ~ +(3 alpha / (4 pi)) Lambda^2 / m (+1.327e10 MeV at LEP). This matches covariant 1-loop scalar QED evaluated under the SAME sharp 3-momentum cutoff |k| <= Lambda (all Q_4), whereas a sharp 4D Euclidean four-ball cutoff Q_E <= Lambda yields half: +(3 alpha / (8 pi)) Lambda^2 / m.",
+    "symbolic_einstein_hopf_factor_exact": true,
+    "symbolic_boyer_slopes_exact": true,
+    "symbolic_boyer_n3_exact_zero": true,
+    "boyer_drag_records": [
+      {
+        "n": 0,
+        "linear_slope_num": -1,
+        "linear_slope_den": 1,
+        "regime": "negative_asymmetry",
+        "F_asym_at_beta": {
+          "beta_0.50": -0.5773502691896254,
+          "beta_0.90": -2.0647416048350546,
+          "beta_0.99": -7.017923929582478
+        },
+        "max_exact_err": 4.263256414560601e-14,
+        "max_grid_drift": 7.993605777301127e-15
+      },
+      {
+        "n": 1,
+        "linear_slope_num": -2,
+        "linear_slope_den": 3,
+        "regime": "negative_asymmetry",
+        "F_asym_at_beta": {
+          "beta_0.50": -0.35208156699783527,
+          "beta_0.90": -0.7657756752829481,
+          "beta_0.99": -0.9563632455810515
+        },
+        "max_exact_err": 3.1086244689504383e-15,
+        "max_grid_drift": 5.551115123125783e-16
+      },
+      {
+        "n": 2,
+        "linear_slope_num": -1,
+        "linear_slope_den": 3,
+        "regime": "negative_asymmetry",
+        "F_asym_at_beta": {
+          "beta_0.50": -0.1708014942238146,
+          "beta_0.90": -0.3079317195824298,
+          "beta_0.99": -0.23844463005071698
+        },
+        "max_exact_err": 2.220446049250313e-16,
+        "max_grid_drift": 5.551115123125783e-17
+      },
+      {
+        "n": 3,
+        "linear_slope_num": 0,
+        "linear_slope_den": 1,
+        "regime": "zero_asymmetry",
+        "F_asym_at_beta": {
+          "beta_0.50": 6.938893903907228e-18,
+          "beta_0.90": 6.938893903907228e-18,
+          "beta_0.99": 6.938893903907228e-18
+        },
+        "max_exact_err": 6.938893903907228e-18,
+        "max_grid_drift": 8.673617379884035e-19
+      },
+      {
+        "n": 4,
+        "linear_slope_num": 1,
+        "linear_slope_den": 3,
+        "regime": "positive_asymmetry",
+        "F_asym_at_beta": {
+          "beta_0.50": 0.19245008972987532,
+          "beta_0.90": 0.6882472016116853,
+          "beta_0.99": 2.339307976527507
+        },
+        "max_exact_err": 4.440892098500626e-16,
+        "max_grid_drift": 5.551115123125783e-17
+      },
+      {
+        "n": 5,
+        "linear_slope_num": 2,
+        "linear_slope_den": 3,
+        "regime": "positive_asymmetry",
+        "F_asym_at_beta": {
+          "beta_0.50": 0.44444444444444464,
+          "beta_0.90": 3.157894736842106,
+          "beta_0.99": 33.1658291457286
+        },
+        "max_exact_err": 1.2789769243681803e-13,
+        "max_grid_drift": 2.220446049250313e-16
+      }
+    ],
+    "symbolic_spin0_coul_closed_exact": true,
+    "symbolic_spin0_quad_coeff_num": 3,
+    "symbolic_spin0_quad_coeff_den": 4,
+    "symbolic_spin0_4ball_quad_coeff_num": 3,
+    "symbolic_spin0_4ball_quad_coeff_den": 8,
+    "symbolic_spin0_quad_coeff_exact": true,
+    "symbolic_scalar_qed_regulators_exact": true,
+    "spin0_max_quad_rel_err": 1.0409714540903758e-13,
+    "spin0_self_energy_records": [
+      {
+        "scale": "classical_r_e",
+        "r0_fm": 2.8179403196216706,
+        "Lambda_MeV": 70.0252517862027,
+        "Delta_m_coul_bose_MeV": 5.577578006852288,
+        "Delta_m_seagull_MeV": 11.144864963028732,
+        "Delta_m_total_spin0_MeV": 16.722442969881023,
+        "Delta_m_asymp_3a_4pi_MeV": 16.7172974445431,
+        "total_over_me": 32.72500451772116,
+        "quad_rel_err": 2.977804421199949e-14,
+        "grid_rel_drift": 2.977804421200037e-14
+      },
+      {
+        "scale": "LEP_1e-4_fm",
+        "r0_fm": 0.0001,
+        "Lambda_MeV": 1973269.8039999998,
+        "Delta_m_coul_bose_MeV": 4424950300.166713,
+        "Delta_m_seagull_MeV": 8849900600.304892,
+        "Delta_m_total_spin0_MeV": 13274850900.471603,
+        "Delta_m_asymp_3a_4pi_MeV": 13274850900.457338,
+        "total_over_me": 25978235146.17128,
+        "quad_rel_err": 1.0409714540903758e-13,
+        "grid_rel_drift": 1.004332707259142e-13
+      }
+    ]
+  },
+  "P13B": {
+    "module": "P13B",
+    "passed": true,
+    "scope_note": "Exact 3+1D 4x4 Dirac matrix time-ordered perturbation theory (TOPT) self-energy at rest (p = 0, sharp 3-momentum UV cutoff k <= Lambda = hbar c / r_0; Weisskopf 1939, Phys. Rev. 56, 72). Proves single-particle Spin-1/2 Dirac WITHOUT a Pauli-blocked negative-energy vacuum sea still suffers both linear Coulomb (+4.58 GeV at LEP) and quadratic transverse omega^3 (+8.850e9 MeV, exact integrand k/m) blowups, whereas adding the Pauli-blocked vacuum sea yields the exact closed-form integral (alpha m / pi)[(3/2) arsinh(Lambda/m) - (1 - e^{-2 arsinh(Lambda/m)})/4], whose large-cutoff asymptotic form is (3 alpha / (2 pi)) m [ln(2 Lambda / m) - 1/6] (+0.02794 MeV at LEP).",
+    "symbolic_coul_nosea_is_one": true,
+    "symbolic_coul_sea_is_m_over_Ek": true,
+    "symbolic_trans_nosea_is_k_over_m": true,
+    "symbolic_trans_sea_exact": true,
+    "symbolic_hyperbolic_integrands_exact": true,
+    "symbolic_closed_form_exact": true,
+    "weisskopf_scheme_const_num": -1,
+    "weisskopf_scheme_const_den": 6,
+    "max_quad_rel_err": 1.0481773648172388e-15,
+    "max_grid_rel_drift": 1.0481773648172378e-15,
+    "scale_records": [
+      {
+        "scale": "classical_r_e",
+        "r0_fm": 2.8179403196216706,
+        "Lambda_MeV": 70.0252517862027,
+        "nosea_coul_MeV": 0.16265601783417036,
+        "nosea_trans_MeV": 11.144864963028732,
+        "sea_coul_MeV": 0.006662876699316182,
+        "sea_trans_MeV": 0.003034702722787482,
+        "sea_total_weisskopf_MeV": 0.009697579422103664,
+        "sea_total_asymp_MeV": 0.009697551769559446,
+        "sea_total_over_me": 0.018977689502119442,
+        "coul_suppression_factor": 24.412280937281025,
+        "trans_suppression_factor": 3672.4733791360554,
+        "quad_rel_err": 7.155284429113752e-16,
+        "grid_rel_drift": 7.155284429113747e-16
+      },
+      {
+        "scale": "LEP_1e-4_fm",
+        "r0_fm": 0.0001,
+        "Lambda_MeV": 1973269.8039999998,
+        "nosea_coul_MeV": 4583.549508840101,
+        "nosea_trans_MeV": 8849900600.304892,
+        "sea_coul_MeV": 0.018824847138288206,
+        "sea_trans_MeV": 0.009115683991932579,
+        "sea_total_weisskopf_MeV": 0.027940531130220783,
+        "sea_total_asymp_MeV": 0.027940531130220752,
+        "sea_total_over_me": 0.054678255390725926,
+        "coul_suppression_factor": 243484.0227476554,
+        "trans_suppression_factor": 970843285938.5092,
+        "quad_rel_err": 9.933803865885778e-16,
+        "grid_rel_drift": 9.933803865885768e-16
+      },
+      {
+        "scale": "Planck_length",
+        "r0_fm": 1.616255e-20,
+        "Lambda_MeV": 1.220890146666213e+22,
+        "nosea_coul_MeV": 2.8359073963205693e+19,
+        "nosea_trans_MeV": 3.3878067580671593e+41,
+        "sea_coul_MeV": 0.06198413464103771,
+        "sea_trans_MeV": 0.030695327743307327,
+        "sea_total_weisskopf_MeV": 0.09267946238434505,
+        "sea_total_asymp_MeV": 0.09267946238434503,
+        "sea_total_over_me": 0.1813691833597707,
+        "coul_suppression_factor": 4.575214952574341e+20,
+        "trans_suppression_factor": 1.103688087776102e+43,
+        "quad_rel_err": 1.0481773648172388e-15,
+        "grid_rel_drift": 1.0481773648172378e-15
+      }
+    ]
+  },
+  "P13C": {
+    "module": "P13C",
+    "passed": true,
+    "scope_note": "Exact 4D covariant 1-loop projected on-shell mass shift for a momentum-independent bare Pauli vertex g = 2(1 + kappa_a) under 4D Euclidean cutoff Q <= Lambda = hbar c / r_0. Verified against exact Clifford algebra, rest-to-moving spin-up Gordon identity, transverse Ward identity q_mu Gamma_Pauli^mu = 0, and exact R_xi gauge-parameter independence of the projected on-shell mass shift for all Q > 0 (the off-shell self-energy has broader gauge dependence). At finite m > 0, the quadratic term vanishes at two roots: kappa_a = 0 (g = 2, large-cutoff asymptotic (3 alpha / (2 pi)) m [ln(Lambda/m) + 1/4] = +0.02745 MeV at LEP) and kappa_a = -8/3 (g = -10/3, leaving a (35/9)(m/Q) log integrand), whereas g = 1, 0, 4 give ~5.4e9 to 1.8e10 MeV quadratic divergences. Holding the local dimension-5 Pauli coupling c_P = kappa_a/(2m) fixed as m -> 0 (taking kappa_a -> 0) yields nonzero chiral-breaking shift -(3 alpha / (2 pi)) c_P Lambda^2, showing chiral symmetry protects only c_P = 0 (g = 2).",
+    "symbolic_clifford_ok": true,
+    "symbolic_minimal_preserves_chirality": true,
+    "symbolic_mass_and_pauli_flip_chirality": true,
+    "symbolic_gordon_all_mu_ok": true,
+    "symbolic_ward_pauli_transverse_ok": true,
+    "symbolic_rxi_gauge_invariant_all_Q": true,
+    "symbolic_rad_uv_exact": true,
+    "symbolic_second_root_log_num": 35,
+    "symbolic_second_root_log_den": 9,
+    "symbolic_second_root_log_exact": true,
+    "symbolic_m0_chiral_breaking_exact": true,
+    "symbolic_ka0_closed_form_exact": true,
+    "cov_scheme_const_num": 1,
+    "cov_scheme_const_den": 4,
+    "quadratic_poly_roots_kappa_a": [
+      -2.6666666666666665,
+      0.0
+    ],
+    "dm_ka0_closed_LEP_MeV": 0.027448274865421323,
+    "dm_ka0_asymp_LEP_MeV": 0.027448274865421243,
+    "ka0_closed_vs_2d_rel_err": 1.2639945384415907e-16,
+    "max_g_grid_rel_drift": 3.4962088933294397e-13,
+    "g_factor_records": [
+      {
+        "case": "minimal_dirac_g2",
+        "g_factor": 2.0,
+        "kappa_a": 0.0,
+        "Delta_m_LEP_MeV": 0.027448274865421327,
+        "Delta_m_LEP_over_me": 0.05371493391201297,
+        "leading_quad_pred_MeV": -0.0,
+        "grid_rel_drift": 3.4962088933294397e-13
+      },
+      {
+        "case": "orbital_g1",
+        "g_factor": 1.0,
+        "kappa_a": -0.5,
+        "Delta_m_LEP_MeV": 5392908178.327726,
+        "Delta_m_LEP_over_me": 10553658028.15388,
+        "leading_quad_pred_MeV": 5392908178.310794,
+        "grid_rel_drift": 7.073543882973899e-16
+      },
+      {
+        "case": "no_magnetic_g0",
+        "g_factor": 0.0,
+        "kappa_a": -1.0,
+        "Delta_m_LEP_MeV": 8296781812.797773,
+        "Delta_m_LEP_over_me": 16236396966.362963,
+        "leading_quad_pred_MeV": 8296781812.785837,
+        "grid_rel_drift": 6.896705285911283e-16
+      },
+      {
+        "case": "anomalous_g4",
+        "g_factor": 4.0,
+        "kappa_a": 1.0,
+        "Delta_m_LEP_MeV": -18252919988.063805,
+        "Delta_m_LEP_over_me": -35720073325.819855,
+        "leading_quad_pred_MeV": -18252919988.12884,
+        "grid_rel_drift": 8.359642770843368e-16
+      }
+    ]
+  },
+  "P13D": {
+    "module": "P13D",
+    "passed": true,
+    "scope_note": "Verifies two distinct observables of the filled Spin-1/2 Dirac sea with explicit regulator and kinematic scope: (1) equal-time Coulomb charge-correlation kernel rho_eff(r) = (m^2 / (2 pi^2 r)) K_1(m r) (Weisskopf 1939 Sec. III; normalized to 1); excising r < r_0 gives U_Coul,sea(1e-4 fm) = 0.01814 MeV, whose exact finite-x difference (alpha m / pi)[arsinh(1/x) - K_0(x)] from P13B's sharp 3-momentum cutoff (0.01882 MeV) approaches the small-r_0 limiting offset alpha m gamma_E / pi (0.0006851 MeV, rel diff 4.47e-13 at LEP), while tree-level elastic form factor F_1(q^2) = 1 follows independently from the assumed pointlike minimal vertex; and (2) spacelike, on-shell-subtracted 1-loop Uehling vacuum polarization Pi_R(Q^2) > 0 at Q = M_Z (e: 0.017435, e+mu+tau: 0.031423; ratios 1.01774 and 1.03244), making alpha(Q) > alpha(0) (comparing against timelike on-shell alpha(M_Z^2) additionally requires hadronic inputs, timelike kinematics, and higher-order scheme matching). Honest Level-2 wall: deriving a Pauli-excluding fermionic sea from a microscopic brane or bulk medium phase remains open.",
+    "symbolic_exchange_hole_norm_one": true,
+    "symbolic_k0_deriv_exact": true,
+    "exchange_hole_norm_num_err": 2.220446049250313e-15,
+    "exchange_hole_norm_grid_drift": 2.4424906541753444e-15,
+    "exchange_hole_enclosed_radii_fm": {
+      "r50_fm": 363.4769789244095,
+      "r90_fm": 1092.9562355092737,
+      "r99_fm": 2068.5686002753755
+    },
+    "u_coul_coord_LEP_MeV": 0.0181397162088375,
+    "u_coul_coord_asymp_LEP_MeV": 0.018139716208837173,
+    "k0_asymp_rel_err": 1.79786723082665e-14,
+    "u_coul_mom_vs_coord_diff_gamma_MeV": 0.0006851309294510128,
+    "u_coul_mom_vs_coord_diff_rel_err": 4.472072720318065e-13,
+    "uehling_max_grid_rel_drift": 6.642505374183304e-16,
+    "pi_e_MZ_asymp": 0.017434662639502194,
+    "pi_e_MZ_asymp_rel_err": 8.367628206979878e-12,
+    "uehling_records": [
+      {
+        "scale": "Q_1_MeV",
+        "Q_MeV": 1.0,
+        "Pi_e": 0.00043443391943254753,
+        "alpha_e_over_alpha0": 1.0004346227342904,
+        "Pi_leptons_e_mu_tau": 0.00043444783962066376,
+        "alpha_lep_over_alpha0": 1.0004346366665815,
+        "grid_rel_drift": 1.2478332422819062e-16
+      },
+      {
+        "scale": "Q_1_GeV",
+        "Q_MeV": 1000.0,
+        "Pi_e": 0.01044619990956404,
+        "alpha_e_over_alpha0": 1.0105564749573084,
+        "Pi_leptons_e_mu_tau": 0.01273263096284307,
+        "alpha_lep_over_alpha0": 1.0128968416886508,
+        "grid_rel_drift": 6.642505374183304e-16
+      },
+      {
+        "scale": "Q_MZ_91.19_GeV",
+        "Q_MeV": 91187.6,
+        "Pi_e": 0.01743466263964808,
+        "alpha_e_over_alpha0": 1.017744023706847,
+        "Pi_leptons_e_mu_tau": 0.03142269255787916,
+        "alpha_lep_over_alpha0": 1.0324421110389856,
+        "grid_rel_drift": 3.979941595272124e-16
+      },
+      {
+        "scale": "Q_200_GeV_LEP2",
+        "Q_MeV": 200000.0,
+        "Pi_e": 0.01865088850086504,
+        "alpha_e_over_alpha0": 1.0190053552627907,
+        "Pi_leptons_e_mu_tau": 0.03506997327916861,
+        "alpha_lep_over_alpha0": 1.036344576609714,
+        "grid_rel_drift": 5.580613950578332e-16
+      }
+    ]
+  }
+}

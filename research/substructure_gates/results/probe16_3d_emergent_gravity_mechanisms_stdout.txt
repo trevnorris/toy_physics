@@ -1,0 +1,25 @@
+=== Probe 16: Head-to-Head Emergent Metric Mechanisms (Brane Bending vs 4D Frame Tetrad) ===
+script_sha256: d06e8c5219b2257c5f323f0793f4dc322d4c0d51182f2825e59435255670da4b
+
+[P16A] Mechanism 1 (4+1D Brane Embedding: Flat vs Warped vs Anisotropic vs RS2): PASS
+  Flat-bulk static dimple: Gamma^r_00==0 (True), Flamm g_rr exact (True), Flamm/GR@1e-5 = 0.499996 (leading-order 1/2 GR, 0PN = 0)
+  Warped Lorentz bulk (prescribed 1/r W): 0PN test-particle coeff (True), gamma_PPN = -1.0 (Cassini 8.696e+04 sigma), warped/GR@1e-5,kb=10 = 7.363e-09, Spin-2 pols = 0
+  Anisotropic bulk (k_x=k_t): breaks boost inv (True), Spin-2 pols = 0; RS2 5D bulk-graviton zero mode exact (True)
+
+[P16B] Mechanism 2 (4D Orientation Frame / Tetrad Dislocation Elasticity): PASS
+  Unique TEGR ray (1/4, 1/2, -1): 16x16 == EH (True), 6 omega decouple (True), unique ray (True), rank/nullity = 6/10
+  Reduced constraint spectrum: L_scalar = 2 * A * ((A + 3*c3) / (A + c3)) * (w^2 - kz^2) * t^2  [A = 2*c1 + c2] (c3=-0.98 -> -194 GHOST [905 sig], c3=-1.02 -> +206 healthy scalar [837 sig])
+  Audit: GR ghost-free (True), 4 detuned/naive models have physical ghosts (True), c3=-1.02 healthy scalar fails Cassini (True)
+  Dirac covariance: bare frame breaks local SO(1,3) (True), transforming spin connection restores covariance (True)
+
+[P16C] Sakharov G_ind Full SM Background-Action Species Balance & UV Scale: PASS
+  Single-species weights (1/(192pi^2)): scalar_min=+1, weyl=+1, gauge=-4
+  SM generation flip (12 gauge = -48): 1-gen = -29 (10TeV G_ind/G_N=-1.94e+30), 2-gen+nuR = -12 (<0), 3-gen = +1, 3-gen+3nuR = +4 (>0!)
+  Conformal Higgs (xi=1/6): 3-gen = -3, 3-gen+3nuR = +0 (1/G_ind = 0, G_ind/G_N = None)
+  UV scale: SM+3nuR Lambda_UV = 3.0700 M_Pl; 10 TeV -> G_ind/G_N = 1.405e+31; Geom-3 kL(246GeV->M_Pl) = 38.442
+
+[P16D] vDVZ Discontinuity & Weinberg-Witten 10x10 Rotation Selection Rule: PASS
+  Propagator bending/GR: GR(c=-1/2)=1.00 (gamma=1.0), vDVZ(c=-1/3)=0.75 (gamma=0.5, 2.17e+04 sigma), naive(c=0)=0.50 (gamma=0.0)
+  Weinberg-Witten 10x10 Jz(T) spectrum = [-2, -1, -1, 0, 0, 0, 0, 1, 1, 2] (max |m_z|=2): Spin-1 |dJz|=2 allowed (True), Spin-2 |dJz|=4 forbidden (True)
+
+OVERALL: 4/4 PASS | all_exec_ok=True | run_valid=True

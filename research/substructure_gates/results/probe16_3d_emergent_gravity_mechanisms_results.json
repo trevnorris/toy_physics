@@ -1,0 +1,615 @@
+{
+  "probe": "Probe 16",
+  "script": "/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_emergent_gravity_mechanisms.py",
+  "script_sha256": "d06e8c5219b2257c5f323f0793f4dc322d4c0d51182f2825e59435255670da4b",
+  "elapsed_seconds": 2.750951805151999,
+  "modules": {
+    "P16A": {
+      "module": "P16A",
+      "executed_ok": true,
+      "passed": true,
+      "flat_bulk_static_dimple": {
+        "exact_zero_0pn_gamma_r00": true,
+        "flamm_paraboloid_grr_exact": true,
+        "weak_field_flamm_over_GR_eps1e5": 0.4999955820878888,
+        "verdict": "KILLED: 0PN = 0 identically for any static W(r), and Flamm paraboloid light bending is 1/2 of Schwarzschild GR at leading O(eps) order (0.4955 at eps=0.01)."
+      },
+      "lorentz_invariant_warped_bulk": {
+        "exact_0pn_g00_match": true,
+        "exact_0pn_accel_match": true,
+        "exact_gamma_ppn": -1.0,
+        "exact_gamma_ppn_minus_one": true,
+        "conformal_null_c_unity": true,
+        "cassini_tension_sigma": 86957.4347826087,
+        "weak_field_warped_over_GR_eps1e5_kb10": 7.3630660167633146e-09,
+        "independent_spin2_polarizations": 0,
+        "embedding_scalar_displacement_dofs": 1,
+        "scope_note": "Prescribed test profile W(r) = (r_s/(2k))/r tests induced test-particle 0PN acceleration and light bending; brane source dynamics and two-mouth free fall remain unmodeled.",
+        "verdict": "KILLED: prescribed 1/r dimple gives test-particle 0PN coefficient, but gamma_PPN = -1 kills O(r_s/b) 1PN light bending completely (8.7e4 sigma Cassini kill) + 0 independent Spin-2 polarizations."
+      },
+      "anisotropic_warped_bulk": {
+        "gamma_ppn_formula": "k_x / k_t",
+        "gamma_condition_exact": true,
+        "breaks_4plus1d_boost_invariance_at_gamma1": true,
+        "independent_spin2_polarizations": 0,
+        "verdict": "KILLED: forcing gamma_PPN = +1 via k_x = k_t makes coordinate light speed c(w) = exp(-2 k_t w) vary across w-slices, excluding a common boost symmetry while supplying 0 independent Spin-2 polarizations."
+      },
+      "rs2_bulk_graviton_contrast": {
+        "volcano_zero_mode_exact": true,
+        "requires_5d_bulk_spin2_metric": true,
+        "effective_4d_relation": "G_4 = k * G_5"
+      },
+      "deflection_table": [
+        {
+          "eps_rs_over_b": 1e-05,
+          "dphi_GR_rad": 2.000029452964471e-05,
+          "dphi_Flamm_rad": 1.0000058905278925e-05,
+          "dphi_warped_kb10_rad": 1.472634889764842e-13,
+          "flamm_over_GR": 0.4999955820878888,
+          "warped_over_GR": 7.3630660167633146e-09,
+          "gr_nlo_rel_err": 2.666677945187115e-10,
+          "flamm_nlo_rel_err": 4.166666048952884e-11,
+          "warped_lo_rel_err": 9.054107517570329e-06
+        },
+        {
+          "eps_rs_over_b": 0.0001,
+          "dphi_GR_rad": 0.00020002945776552406,
+          "dphi_Flamm_rad": 0.00010000589090292435,
+          "dphi_warped_kb10_rad": 1.47275489583295e-11,
+          "flamm_over_GR": 0.49995581660853156,
+          "warped_over_GR": 7.362690037181043e-08,
+          "gr_nlo_rel_err": 2.66680552647453e-08,
+          "flamm_nlo_rel_err": 4.166743154093311e-09,
+          "warped_lo_rel_err": 9.053744320382472e-05
+        },
+        {
+          "eps_rs_over_b": 0.001,
+          "dphi_GR_rad": 0.00200295058709901,
+          "dphi_Flamm_rad": 0.0010005894656116131,
+          "dphi_warped_kb10_rad": 1.4739555028139973e-09,
+          "flamm_over_GR": 0.49955773849659724,
+          "warped_over_GR": 7.35892094546782e-07,
+          "gr_nlo_rel_err": 2.6680569675463072e-06,
+          "flamm_nlo_rel_err": 4.167434091136635e-07,
+          "warped_lo_rel_err": 0.0009050113393756843
+        },
+        {
+          "eps_rs_over_b": 0.01,
+          "dphi_GR_rad": 0.02029996623954332,
+          "dphi_Flamm_rad": 0.010059324776754532,
+          "dphi_warped_kb10_rad": 1.4860163714658625e-07,
+          "flamm_over_GR": 0.49553406434536185,
+          "warped_over_GR": 7.320289866153457e-06,
+          "gr_nlo_rel_err": 0.00026807573003127485,
+          "flamm_nlo_rel_err": 4.174380577636756e-05,
+          "warped_lo_rel_err": 0.009013908159325259
+        }
+      ],
+      "diagnostics": {
+        "max_cubic_root_residual": 6.661338147750939e-16,
+        "max_gr_asymp_rel_err_eps_le_1e4": 2.66680552647453e-08,
+        "max_flamm_asymp_rel_err_eps_le_1e4": 4.166743154093311e-09,
+        "max_warped_asymp_rel_err_eps_le_1e4": 9.053744320382472e-05,
+        "all_finite": true
+      }
+    },
+    "P16B": {
+      "module": "P16B",
+      "executed_ok": true,
+      "passed": true,
+      "unique_teleparallel_gr_point": {
+        "c1_c2_c3_unique_ratio": [
+          0.25,
+          0.5,
+          -1.0
+        ],
+        "exact_16x16_match_linearized_EH": true,
+        "all_6_antisym_twists_decouple_exact": true,
+        "unique_local_lorentz_ray_proved": true,
+        "offshell_rank": 6,
+        "offshell_nullity": 10,
+        "diffeo_4_null_vectors_verified": true,
+        "helicity2_h12_decoupled_and_speed_c": true,
+        "helicity2_hplus_speed_c": true,
+        "w12_axial_block_decoupled": true,
+        "vec4_helicity1_block_decoupled": true,
+        "helicity1_vector_sector_zero_prop_modes": true
+      },
+      "static_ppn_c3_detuning": {
+        "static_scalar_block_decoupled": true,
+        "gamma_ppn_formula": "c3 / (2*c3 + 1)",
+        "gamma_ppn_formula_exact": true,
+        "gamma_ppn_at_gr_c3_m1": 1.0,
+        "gamma_ppn_at_c3_m098": 1.0208333333333333,
+        "gamma_ppn_at_c3_m102": 0.9807692307692307,
+        "cassini_sigma_at_c3_m098": 904.8840579710092,
+        "cassini_sigma_at_c3_m102": 837.0334448160575
+      },
+      "reduced_constraint_spectrum": {
+        "K_ww_exact_diagonal": true,
+        "boost_w0i_kin_formula": "-2*c1 - c2 - c3",
+        "rotation_wij_kin_formula": "4*c1 - 2*c2",
+        "w12_axial_speed_sq_unity": true,
+        "zero_omega_kin_plus_TT_norm_forces_unique_GR": true,
+        "f10_shift_nondynamical_exact": true,
+        "c3_line_reduced_vector_pure_constraint": true,
+        "general_reduced_scalar_formula": "2 * A * ((A + 3*c3) / (A + c3)) * (w^2 - kz^2) * t^2  [A = 2*c1 + c2]",
+        "general_reduced_scalar_formula_exact": true,
+        "scalar_reduced_coeff_at_c3_m098": -194.0,
+        "scalar_reduced_coeff_at_c3_m102": 206.0,
+        "gr_point_ghost_free": true,
+        "four_detuned_models_have_physical_ghost": true,
+        "c3_m102_healthy_quadratic_scalar_fails_cassini": true,
+        "model_scan": [
+          {
+            "label": "GR_teleparallel_unique",
+            "c1": 0.25,
+            "c2": 0.5,
+            "c3": -1.0,
+            "tt_spin2_kin_coeff": 0.5,
+            "w12_axial_kin_coeff": 0.0,
+            "K_ww_eigs_unconstrained": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "K_vec4_eigs_unconstrained": [
+              0.0,
+              0.0,
+              0.0,
+              0.5
+            ],
+            "M_vec4_offshell_rank": 1,
+            "K2_vec_reduced_eigs": [
+              0.0,
+              0.0
+            ],
+            "H2_vec_reduced_det_w2_p3": 0.0,
+            "scalar_reduced_kin_coeff": null,
+            "has_prop_vector_ghost": false,
+            "has_prop_axial_ghost": false,
+            "has_prop_scalar_ghost": false,
+            "has_physical_quadratic_ghost": false,
+            "physical_classification": "GHOST_FREE_AND_CASSINI_PASS"
+          },
+          {
+            "label": "naive_pure_Tsq_elastic",
+            "c1": 0.5,
+            "c2": 0.0,
+            "c3": 0.0,
+            "tt_spin2_kin_coeff": 0.5,
+            "w12_axial_kin_coeff": 2.0,
+            "K_ww_eigs_unconstrained": [
+              -1.0,
+              -1.0,
+              -1.0,
+              2.0,
+              2.0,
+              2.0
+            ],
+            "K_vec4_eigs_unconstrained": [
+              -1.25,
+              0.0,
+              0.5,
+              2.0
+            ],
+            "M_vec4_offshell_rank": 3,
+            "K2_vec_reduced_eigs": [
+              -1.0,
+              1.0
+            ],
+            "H2_vec_reduced_det_w2_p3": -25.0,
+            "scalar_reduced_kin_coeff": 2.0,
+            "has_prop_vector_ghost": true,
+            "has_prop_axial_ghost": false,
+            "has_prop_scalar_ghost": false,
+            "has_physical_quadratic_ghost": true,
+            "physical_classification": "PHYSICAL_VECTOR_GHOST"
+          },
+          {
+            "label": "detuned_1pct_torsion_c1",
+            "c1": 0.26,
+            "c2": 0.5,
+            "c3": -1.0,
+            "tt_spin2_kin_coeff": 0.51,
+            "w12_axial_kin_coeff": 0.04,
+            "K_ww_eigs_unconstrained": [
+              -0.02,
+              -0.02,
+              -0.02,
+              0.04,
+              0.04,
+              0.04
+            ],
+            "K_vec4_eigs_unconstrained": [
+              -0.025000000000000015,
+              -4.336808689942018e-18,
+              0.04,
+              0.51
+            ],
+            "M_vec4_offshell_rank": 3,
+            "K2_vec_reduced_eigs": [
+              -0.02,
+              0.03923076923076923
+            ],
+            "H2_vec_reduced_det_w2_p3": -0.019615384615384614,
+            "scalar_reduced_kin_coeff": -201.96,
+            "has_prop_vector_ghost": true,
+            "has_prop_axial_ghost": false,
+            "has_prop_scalar_ghost": true,
+            "has_physical_quadratic_ghost": true,
+            "physical_classification": "PHYSICAL_VECTOR_AND_SCALAR_GHOSTS"
+          },
+          {
+            "label": "detuned_1pct_torsion_c2",
+            "c1": 0.25,
+            "c2": 0.52,
+            "c3": -1.0,
+            "tt_spin2_kin_coeff": 0.51,
+            "w12_axial_kin_coeff": -0.04,
+            "K_ww_eigs_unconstrained": [
+              -0.04,
+              -0.04,
+              -0.04,
+              -0.02,
+              -0.02,
+              -0.02
+            ],
+            "K_vec4_eigs_unconstrained": [
+              -0.04,
+              -0.025000000000000015,
+              -4.336808689942018e-18,
+              0.51
+            ],
+            "M_vec4_offshell_rank": 3,
+            "K2_vec_reduced_eigs": [
+              -0.0408,
+              -0.02
+            ],
+            "H2_vec_reduced_det_w2_p3": 0.0204,
+            "scalar_reduced_kin_coeff": -201.96,
+            "has_prop_vector_ghost": true,
+            "has_prop_axial_ghost": true,
+            "has_prop_scalar_ghost": true,
+            "has_physical_quadratic_ghost": true,
+            "physical_classification": "PHYSICAL_VECTOR_AXIAL_AND_SCALAR_GHOSTS"
+          },
+          {
+            "label": "detuned_pos2pct_trace_c3",
+            "c1": 0.25,
+            "c2": 0.5,
+            "c3": -0.98,
+            "tt_spin2_kin_coeff": 0.5,
+            "w12_axial_kin_coeff": 0.0,
+            "K_ww_eigs_unconstrained": [
+              -0.02,
+              -0.02,
+              -0.02,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "K_vec4_eigs_unconstrained": [
+              -0.025000000000000015,
+              -4.336808689942018e-18,
+              0.0,
+              0.5
+            ],
+            "M_vec4_offshell_rank": 2,
+            "K2_vec_reduced_eigs": [
+              -0.02,
+              0.0
+            ],
+            "H2_vec_reduced_det_w2_p3": 0.0,
+            "scalar_reduced_kin_coeff": -194.0,
+            "has_prop_vector_ghost": false,
+            "has_prop_axial_ghost": false,
+            "has_prop_scalar_ghost": true,
+            "has_physical_quadratic_ghost": true,
+            "physical_classification": "PHYSICAL_SCALAR_GHOST_AND_CASSINI_FAIL"
+          },
+          {
+            "label": "detuned_neg2pct_trace_c3",
+            "c1": 0.25,
+            "c2": 0.5,
+            "c3": -1.02,
+            "tt_spin2_kin_coeff": 0.5,
+            "w12_axial_kin_coeff": 0.0,
+            "K_ww_eigs_unconstrained": [
+              0.0,
+              0.0,
+              0.0,
+              0.02,
+              0.02,
+              0.02
+            ],
+            "K_vec4_eigs_unconstrained": [
+              0.0,
+              3.469446951953614e-18,
+              0.025000000000000015,
+              0.5
+            ],
+            "M_vec4_offshell_rank": 2,
+            "K2_vec_reduced_eigs": [
+              0.0,
+              0.02
+            ],
+            "H2_vec_reduced_det_w2_p3": 0.0,
+            "scalar_reduced_kin_coeff": 206.0,
+            "has_prop_vector_ghost": false,
+            "has_prop_axial_ghost": false,
+            "has_prop_scalar_ghost": false,
+            "has_physical_quadratic_ghost": false,
+            "physical_classification": "HEALTHY_QUADRATIC_SCALAR_BUT_CASSINI_FAIL"
+          }
+        ]
+      },
+      "dirac_local_lorentz_covariance": {
+        "clifford_algebra_exact": true,
+        "spinor_vector_commutator_exact": true,
+        "bare_frame_dirac_breaks_local_lorentz": true,
+        "spin_connection_dirac_exact_local_lorentz": true,
+        "scope_note": "Proves local SO(1,3) covariance of the minimal Dirac operator requires a transforming spin connection delta(Omega_mu) = -d_mu(delta_S). An independent transforming spin connection makes all three covariantly formed torsion invariants separately local-Lorentz invariant, so covariance alone does not fix (1/4,1/2,-1). Minimal Levi-Civita Dirac coupling fixes the induced 1-loop Ricci contribution R(e) = -T_TEGR + total div, but does not forbid adding an independent bare covariant torsion-squared term unless bare torsion terms vanish or pure Weitzenbock (Omega=0) local-Lorentz invariance is imposed."
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    },
+    "P16C": {
+      "module": "P16C",
+      "executed_ok": true,
+      "passed": true,
+      "heat_kernel_weights_units_1_over_192pi2": {
+        "minimal_real_spin0": 1,
+        "conformal_real_spin0": 0,
+        "weyl_spin_half": 1,
+        "massless_spin1_gauge": -4,
+        "symbolic_weights_exact": true
+      },
+      "sm_generation_sign_flip": {
+        "gen1_wrong_sign_verified": true,
+        "gen2_wrong_sign_verified": true,
+        "gen3_minimum_positive_count_minH": true,
+        "gen3_conformal_higgs_cancellation_verified": true,
+        "qed_matches_p14d_sqrt_6pi": true,
+        "species_table": [
+          {
+            "label": "QED_3lep",
+            "n_gauge": 1,
+            "n_weyl": 6,
+            "n_real_higgs": 0,
+            "xi_higgs": 0.0,
+            "W_net_units_1_over_192pi2": 2.0,
+            "C_EH": 0.0010554289962743518,
+            "gravity_sign": "POSITIVE_ATTRACTIVE",
+            "Lambda_UV_over_M_Pl": 4.3416075273496055,
+            "Lambda_UV_GeV": 5.30062521406586e+19,
+            "G_ind_at_10TeV_over_G_N": 2.809662765999075e+31,
+            "G_N_over_G_ind_at_10TeV": 3.5591460017957524e-32
+          },
+          {
+            "label": "SM_1gen_no_nuR_minH",
+            "n_gauge": 12,
+            "n_weyl": 15,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.0,
+            "W_net_units_1_over_192pi2": -29.0,
+            "C_EH": -0.015303720445978101,
+            "gravity_sign": "NEGATIVE_REPULSIVE_WRONG_SIGN",
+            "Lambda_UV_over_M_Pl": null,
+            "Lambda_UV_GeV": null,
+            "G_ind_at_10TeV_over_G_N": -1.937698459309707e+30,
+            "G_N_over_G_ind_at_10TeV": -5.1607617026038405e-31
+          },
+          {
+            "label": "SM_2gen_no_nuR_minH",
+            "n_gauge": 12,
+            "n_weyl": 30,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.0,
+            "W_net_units_1_over_192pi2": -14.0,
+            "C_EH": -0.007388002973920463,
+            "gravity_sign": "NEGATIVE_REPULSIVE_WRONG_SIGN",
+            "Lambda_UV_over_M_Pl": null,
+            "Lambda_UV_GeV": null,
+            "G_ind_at_10TeV_over_G_N": -4.01380395142725e+30,
+            "G_N_over_G_ind_at_10TeV": -2.4914022012570265e-31
+          },
+          {
+            "label": "SM_2gen_with_nuR_minH",
+            "n_gauge": 12,
+            "n_weyl": 32,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.0,
+            "W_net_units_1_over_192pi2": -12.0,
+            "C_EH": -0.006332573977646111,
+            "gravity_sign": "NEGATIVE_REPULSIVE_WRONG_SIGN",
+            "Lambda_UV_over_M_Pl": null,
+            "Lambda_UV_GeV": null,
+            "G_ind_at_10TeV_over_G_N": -4.682771276665125e+30,
+            "G_N_over_G_ind_at_10TeV": -2.135487601077451e-31
+          },
+          {
+            "label": "SM_3gen_no_nuR_minH",
+            "n_gauge": 12,
+            "n_weyl": 45,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.0,
+            "W_net_units_1_over_192pi2": 1.0,
+            "C_EH": 0.0005277144981371759,
+            "gravity_sign": "POSITIVE_ATTRACTIVE",
+            "Lambda_UV_over_M_Pl": 6.139960247678931,
+            "Lambda_UV_GeV": 7.49621606678873e+19,
+            "G_ind_at_10TeV_over_G_N": 5.61932553199815e+31,
+            "G_N_over_G_ind_at_10TeV": 1.7795730008978762e-32
+          },
+          {
+            "label": "SM_3gen_with_3nuR_minH",
+            "n_gauge": 12,
+            "n_weyl": 48,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.0,
+            "W_net_units_1_over_192pi2": 4.0,
+            "C_EH": 0.0021108579925487037,
+            "gravity_sign": "POSITIVE_ATTRACTIVE",
+            "Lambda_UV_over_M_Pl": 3.0699801238394655,
+            "Lambda_UV_GeV": 3.748108033394365e+19,
+            "G_ind_at_10TeV_over_G_N": 1.4048313829995375e+31,
+            "G_N_over_G_ind_at_10TeV": 7.118292003591505e-32
+          },
+          {
+            "label": "SM_3gen_no_nuR_confH",
+            "n_gauge": 12,
+            "n_weyl": 45,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.16666666666666666,
+            "W_net_units_1_over_192pi2": -3.0,
+            "C_EH": -0.0015831434944115277,
+            "gravity_sign": "NEGATIVE_REPULSIVE_WRONG_SIGN",
+            "Lambda_UV_over_M_Pl": null,
+            "Lambda_UV_GeV": null,
+            "G_ind_at_10TeV_over_G_N": -1.87310851066605e+31,
+            "G_N_over_G_ind_at_10TeV": -5.338719002693628e-32
+          },
+          {
+            "label": "SM_3gen_with_3nuR_confH",
+            "n_gauge": 12,
+            "n_weyl": 48,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.16666666666666666,
+            "W_net_units_1_over_192pi2": 0.0,
+            "C_EH": 0.0,
+            "gravity_sign": "EXACT_ZERO_CANCELLATION",
+            "Lambda_UV_over_M_Pl": null,
+            "Lambda_UV_GeV": null,
+            "G_ind_at_10TeV_over_G_N": null,
+            "G_N_over_G_ind_at_10TeV": 0.0
+          },
+          {
+            "label": "SM_4gen_with_4nuR_minH",
+            "n_gauge": 12,
+            "n_weyl": 64,
+            "n_real_higgs": 4,
+            "xi_higgs": 0.0,
+            "W_net_units_1_over_192pi2": 20.0,
+            "C_EH": 0.010554289962743518,
+            "gravity_sign": "POSITIVE_ATTRACTIVE",
+            "Lambda_UV_over_M_Pl": 1.3729368492956535,
+            "Lambda_UV_GeV": 1.6762048699365704e+19,
+            "G_ind_at_10TeV_over_G_N": 2.809662765999075e+30,
+            "G_N_over_G_ind_at_10TeV": 3.5591460017957517e-31
+          }
+        ]
+      },
+      "uv_scale_and_geometry3_hierarchy": {
+        "sm_3gen_minH_Lambda_UV_over_M_Pl": 6.139960247678931,
+        "sm_3gen_3nuR_minH_Lambda_UV_over_M_Pl": 3.0699801238394655,
+        "G_ind_at_10TeV_over_G_N_sm3nuR": 1.4048313829995375e+31,
+        "n_dvali_extra_weyl_modes_for_10TeV_cutoff": 5.61932553199815e+31,
+        "geometry3_warped_kL_246GeV_to_MPl": 38.442472844141506,
+        "geometry3_warped_kL_10TeV_to_MPl": 34.738356495890805,
+        "scope_qualification": "Algebraic 1-loop background-action Seeley-DeWitt curvature coefficients under a common Schwinger proper-time UV cutoff with zero bare Einstein-Hilbert term (regulator-dependent quadratic UV term; does not supply condensate dynamics or an independent numerical S^4 spectral extrapolation)."
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    },
+    "P16D": {
+      "module": "P16D",
+      "executed_ok": true,
+      "passed": true,
+      "vdvz_propagator_gate": {
+        "photon_traceless_exact": true,
+        "gamma_ppn_formula": "-c_tr / (1 + c_tr)",
+        "amplitude_vs_metric_identity_exact": true,
+        "cases_exact": true,
+        "cases": [
+          {
+            "label": "massless_spin2_GR",
+            "c_trace": -0.5,
+            "gamma_PPN": 1.0,
+            "light_bending_over_GR": 1.0,
+            "cassini_tension_sigma": 0.9130434782629895
+          },
+          {
+            "label": "massive_FP_vDVZ_limit",
+            "c_trace": -0.3333333333333333,
+            "gamma_PPN": 0.5,
+            "light_bending_over_GR": 0.75,
+            "cassini_tension_sigma": 21740.04347826087
+          },
+          {
+            "label": "naive_no_trace_tensor",
+            "c_trace": 0.0,
+            "gamma_PPN": 0.0,
+            "light_bending_over_GR": 0.5,
+            "cassini_tension_sigma": 43479.17391304348
+          }
+        ]
+      },
+      "weinberg_witten_spin2_gate": {
+        "Jz_10x10_hermitian_exact": true,
+        "Jz_spectrum_10x10": [
+          -2,
+          -1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2
+        ],
+        "max_abs_mz_in_T_munu": 2,
+        "spectrum_exact": true,
+        "spin1_reflection_deltaJz2_allowed": true,
+        "spin2_reflection_deltaJz4_forbidden": true,
+        "scope_note": "Verifies the exact SO(3) head-on reflection rotation selection rule (<p',+2|T^{mu nu}(0)|p,+2> = 0); the full Weinberg-Witten no-go argument combines this with Lorentz-covariant continuity to the nonzero forward limit <p,+2|T^{00}(0)|p,+2> != 0."
+      },
+      "head_to_head_scorecard": {
+        "mechanism_1_flat_bulk_dimple": {
+          "0pn_free_fall": "FAIL (exact 0 for any static W(r))",
+          "1pn_cassini_gamma_1": "FAIL (leading-order 1/2 light bending for prescribed Flamm r_s; 0PN = 0)",
+          "ligo_2_spin2_waves": "FAIL (0 independent Spin-2 polarizations)",
+          "overall_status": "KILLED"
+        },
+        "mechanism_1_lorentz_warped_bulk_bending": {
+          "0pn_free_fall": "PRESCRIBED TEST PROFILE ONLY (imposed W=(r_s/2k)/r yields test-particle -GM/r^2; source law and two-mouth fall unmodeled)",
+          "1pn_cassini_gamma_1": "FAIL (gamma_PPN = -1, 0 O(r_s/b) light bending, 8.70e+04 sigma)",
+          "ligo_2_spin2_waves": "FAIL (0 independent Spin-2 polarizations; 1 embedding displacement DOF only)",
+          "overall_status": "KILLED (requires 5D bulk Spin-2 gravitons as in RS2 rather than pure brane bending)"
+        },
+        "mechanism_2_naive_detuned_tetrad": {
+          "0pn_free_fall": "NONZERO STATIC RESPONSE (linearized static solution retains a nonzero Newtonian response on the c3-detuning line)",
+          "1pn_cassini_gamma_1": "FAIL (gamma_PPN = c3/(2c3+1): c3=-0.98 gives 905 sigma; c3=-1.02 gives 837 sigma despite healthy quadratic scalar +206)",
+          "ghost_freedom": "MIXED / KILLED (naive has vector ghost -1; c1=0.26 has vector + scalar ghosts; c2=0.52 has vector + axial + scalar ghosts; c3=-0.98 has scalar ghost -194; c3=-1.02 has healthy quadratic scalar +206 but fails Cassini)",
+          "overall_status": "KILLED (either physical quadratic ghost or Cassini 1PN kill)"
+        },
+        "mechanism_2_local_lorentz_tetrad_plus_sakharov": {
+          "0pn_free_fall": "LINEARIZED STATIC MATCH AT TEGR (full nonlinear condensate source & two-mouth dynamics open)",
+          "1pn_cassini_gamma_1": "PASS (exact linearized gamma_PPN = +1, 4GM/c^2b at unique TEGR ray (1/4, 1/2, -1))",
+          "ligo_2_spin2_waves": "PASS (exact 2 positive-energy helicity +-2 modes at speed c; 0 propagating vectors/scalars)",
+          "ghost_freedom": "PASS at unique TEGR ratio (1/4, 1/2, -1); requires pure Weitzenbock (Omega=0) local-SO(1,3) symmetry or zero bare torsion alongside minimal Levi-Civita Dirac coupling (which fixes only the induced 1-loop Ricci contribution, not an arbitrary bare covariant torsion term)",
+          "G_ind_sign_from_3gen_SM": "BACKGROUND-ACTION SIGN PASS (1-loop common-cutoff weight flips negative -> positive at N_gen = 3 for minimal Higgs; requires Planck-stiff core ~3-6 M_Pl or ~5.6e31 Dvali modes)",
+          "weinberg_witten_context": "P16D proves the head-on rotation selection rule (<p',+2|T^{mu nu}|p,+2>=0); combined with forward-limit continuity, standard escape paths are diffeomorphism-gauge pseudotensor energy, bulk gravitons, or UV Lorentz breaking",
+          "overall_status": "CONDITIONAL SURVIVOR (linearized TEGR + background-action Sakharov sign viable; full microscopic dynamics, UV completion, and two-mouth 0PN derivation remain open)"
+        }
+      },
+      "diagnostics": {
+        "upstream_modules_passed": true,
+        "all_finite": true
+      }
+    }
+  },
+  "overall": {
+    "module_count": 4,
+    "passed_count": 4,
+    "all_modules_executed_ok": true,
+    "all_modules_passed": true,
+    "run_valid": true
+  }
+}

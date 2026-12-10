@@ -1,0 +1,22 @@
+=== PROBE 14: 3D WEYL SUPERFLUID, 4+1D DOMAIN-WALL BRANE, SCHWINGER 4:7 & SAKHAROV S^4 GRAVITY ===
+script_sha256: 75d3c04eb059a621edacab23bd85de545653ab68e172cae0b7e6b9c41023948e
+
+[P14A] 3D Chiral p-Wave Superfluid (3He-A) Weyl Nodes, Emergent Metric & Two Honest Kills: PASS
+  Berry monopoles N_3=+-1 (sym/aniso/max_err): True/True/2.22e-16 | Emergent PG metric/det exact: True/True
+  HONEST KILLS: raw 3He-A anisotropy = 1833:1 | Axial A_eff breaks mass gauge inv ([M,Q_ax]!=0): True vs Vector ([M,Q_vec]==0): True
+
+[P14B] 4+1D Finite-Thickness Domain-Wall Brane (Jackiw-Rebbi / Kaplan): PASS
+  Step-slab m/M0 = exp(-L sqrt(M0^2-m^2)): sym=True, JR0=True, max ODE rel/abs err=2.23e-12/7.88e-14 (143 evals, 0 failed)
+  Smooth tanh slab (M0*a=0.25): decay slope=1.0002, tail drift=8.99e-16 | Chiral face pol(M0*L=10) = -0.999955
+  Input m_e=0.511 MeV inversion: M0=10 TeV -> M0*L=16.79 | M0=M_Pl -> M0*L=51.53 (continuum opens at E^2-p^2=M0^2)
+
+[P14C] Sakharov-Schwinger Induced 4:7 Birefringence vs Spin-0 7:1 Kill & Scale E_c: PASS
+  Weak-field F^4 birefringence: Spin-1/2 Dirac kappa = 7/4 (4:7, exact=True) vs Spin-0 scalar kappa = 1/7 (7:1 KILL, inverted 12.25x!)
+  Schwinger magnetic L_eff(b): weak err(0.01)=5.71e-05, strong log err(1000)=4.38e-03 (drift=5.19e-13) | Im L/m^4 scale E_c=1.323e+18 V/m (E1/E0.1=1.92e+14x)
+  Honest F^2 leading-log (1e at M_Pl): Delta(alpha^-1) = 10.93 (7.98% of 137.04; needs sum Q_f^2 ~ 12.53 if zero bare term)
+
+[P14D] Sakharov (1967) Induced EH Coefficient Derived Directly from Exact S^4 Heat Kernels: PASS
+  S^4 Richardson Tr(a1)/R (finite=True, max err=1.37e-13): Scalar 1/6 (+1/192, G_ind>0) | Dirac -1/3 (+1/96, G_ind>0) | Maxwell -2/3 (-1/48, NEGATIVE G_ind<0!)
+  QED EH balance (1 photon + N_D Dirac): G_ind > 0 iff N_D > 2 | N_D=3 (e,mu,tau) hits G_N at Lambda = 4.3416 M_Pl | CC wall: N_B - N_F = -10
+
+OVERALL: 4/4 PASS | all_modules_passed=True | run_valid=True | all_modules_executed_ok=True

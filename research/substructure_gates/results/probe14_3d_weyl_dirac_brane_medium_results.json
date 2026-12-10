@@ -1,0 +1,330 @@
+{
+  "probe": "probe14_3d_weyl_dirac_brane_medium",
+  "script_path": "/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_weyl_dirac_brane_medium.py",
+  "script_sha256": "75d3c04eb059a621edacab23bd85de545653ab68e172cae0b7e6b9c41023948e",
+  "elapsed_sec": 2.4405064024031162,
+  "modules_passed": 4,
+  "all_modules_passed": true,
+  "all_modules_executed_ok": true,
+  "run_valid": true,
+  "P14A": {
+    "module": "P14A",
+    "passed": true,
+    "scope_note": "Analyzes one BdG spin block of the 3D non-relativistic chiral p-wave superfluid (3He-A class) near its two Fermi-surface nodes p = +-p_F l_hat. Proves topologically protected Berry monopoles N_3 = +1 and -1 (analytically for arbitrary anisotropy and via axial-symmetry 1D Gauss-Legendre surface flux on the full nonlinear BdG dispersion at 1:1 and 1,800:1 anisotropy), exact Painleve-Gullstrand inverse metric g^{mu nu} for the linearized Weyl cone in node-relative energy E_rel = E_lab - v_s . p_node and momentum q = p - p_node, and two honest kills: (1) assumed liquid 3He-A quasiparticle speeds (55 vs 0.03 m/s) have 1,833:1 anisotropy unless tuned to Delta_0 = 2 mu (applying a photon anisotropy bound requires a photon model sharing this cone); (2) for the axial charge assignment q_R = +1, q_L = -1 from A_eff = p_F l_hat, [M_dirac, Q_axial] != 0 excludes a bare gauge-invariant Dirac mass.",
+    "symbolic_berry_iso_density_exact": true,
+    "symbolic_berry_aniso_chern_one": true,
+    "all_bdg_flux_finite": true,
+    "max_bdg_flux_err": 2.220446049250313e-16,
+    "max_bdg_flux_grid_drift": 2.220446049250313e-16,
+    "bdg_flux_records": [
+      {
+        "case": "isotropic_unitary_1to1",
+        "node_sign": 1,
+        "anisotropy_cpar_over_cperp": 1.0,
+        "values_finite": true,
+        "N3_flux": 1.0,
+        "abs_err_from_int": 0.0,
+        "grid_drift": 2.220446049250313e-16
+      },
+      {
+        "case": "isotropic_unitary_1to1",
+        "node_sign": -1,
+        "anisotropy_cpar_over_cperp": 1.0,
+        "values_finite": true,
+        "N3_flux": -1.0000000000000002,
+        "abs_err_from_int": 2.220446049250313e-16,
+        "grid_drift": 2.220446049250313e-16
+      },
+      {
+        "case": "raw_3HeA_1800to1",
+        "node_sign": 1,
+        "anisotropy_cpar_over_cperp": 1800.0,
+        "values_finite": true,
+        "N3_flux": 0.9999999999999998,
+        "abs_err_from_int": 2.220446049250313e-16,
+        "grid_drift": 0.0
+      },
+      {
+        "case": "raw_3HeA_1800to1",
+        "node_sign": -1,
+        "anisotropy_cpar_over_cperp": 1800.0,
+        "values_finite": true,
+        "N3_flux": -0.9999999999999998,
+        "abs_err_from_int": 2.220446049250313e-16,
+        "grid_drift": 1.1102230246251565e-16
+      }
+    ],
+    "symbolic_emergent_metric_exact": true,
+    "symbolic_det_g_inv_exact": true,
+    "symbolic_axial_breaks_mass_gauge_inv": true,
+    "symbolic_vector_preserves_mass_gauge_inv": true,
+    "raw_3HeA_anisotropy_ratio": 1833.3333333333335
+  },
+  "P14B": {
+    "module": "P14B",
+    "passed": true,
+    "scope_note": "Solves the 4+1D -> 3+1D domain-wall fermion on a finite-thickness 3D brane slab of thickness L along the 4th spatial dimension w (step-slab M(w) = +-M_0 and smooth tanh kink-antikink walls of width M_0 a = 0.25), assuming isotropic tangential propagation at speed c and a shared vector charge -e. Proves exact step-slab tunneling equation m_eff / M_0 = exp(-L sqrt(M_0^2 - m_eff^2)) (0 < m_eff < M_0; m = M_0 nonnormalizable) matched to DOP853 shooting ODE integration (< 1e-11 relative, < 1e-12 absolute), chiral face separation (<gamma^5>_{w>0} -> -1, <gamma^5>_{w<0} -> +1), and step-slab inversion for the input electron mass m_e = 0.5110 MeV (M_0 L = 16.79 at M_0 = 10 TeV; 51.53 at M_0 = M_Planck). The bulk continuum opens at E^2 - p_par^2 = M_0^2 in natural units (an actual leakage rate or collider bound requires specifying a coupling to that continuum).",
+    "symbolic_step_slab_exact": true,
+    "symbolic_jackiw_rebbi_zero_mode_exact": true,
+    "all_ode_and_root_solvers_ok": true,
+    "ode_eval_count": 143,
+    "ode_failed_count": 0,
+    "max_step_slab_ode_abs_err": 7.879807917277049e-14,
+    "max_step_slab_ode_rel_err": 2.231390414205607e-12,
+    "max_smooth_slab_tail_drift": 8.988441327246083e-16,
+    "smooth_slab_exp_decay_slope": 1.0001859169402738,
+    "step_slab_records": [
+      {
+        "M0_L": 2.0,
+        "m_eff_exact_trans": 0.13794793269035052,
+        "m_eff_ode_shooting": 0.13794793269042932,
+        "abs_err": 7.879807917277049e-14,
+        "rel_err": 5.712160931736995e-13,
+        "exp_minus_M0L": 0.1353352832366127,
+        "ratio_to_exp": 1.0193050133805093,
+        "chiral_pol_w_gt_0": -0.9051553687205353
+      },
+      {
+        "M0_L": 4.0,
+        "m_eff_exact_trans": 0.018327949005874134,
+        "m_eff_ode_shooting": 0.01832794900589115,
+        "abs_err": 1.7014167852380524e-14,
+        "rel_err": 9.283181575269255e-13,
+        "exp_minus_M0L": 0.01831563888873418,
+        "ratio_to_exp": 1.0006721096225328,
+        "chiral_pol_w_gt_0": -0.9831582183455991
+      },
+      {
+        "M0_L": 6.0,
+        "m_eff_exact_trans": 0.0024787978687813754,
+        "m_eff_ode_shooting": 0.0024787978687869066,
+        "abs_err": 5.5311658031520494e-15,
+        "rel_err": 2.231390414205607e-12,
+        "exp_minus_M0L": 0.0024787521766663585,
+        "ratio_to_exp": 1.0000184335148334,
+        "chiral_pol_w_gt_0": -0.9975610435794827
+      },
+      {
+        "M0_L": 8.0,
+        "m_eff_exact_trans": 0.0003354627789080677,
+        "m_eff_ode_shooting": 0.00033546277890831634,
+        "abs_err": 2.4866176825955044e-16,
+        "rel_err": 7.412499504980708e-13,
+        "exp_minus_M0L": 0.00033546262790251185,
+        "ratio_to_exp": 1.0000004501412176,
+        "chiral_pol_w_gt_0": -0.9996654934509673
+      },
+      {
+        "M0_L": 10.0,
+        "m_eff_exact_trans": 4.539993023036641e-05,
+        "m_eff_ode_shooting": 4.539993023040502e-05,
+        "abs_err": 3.860437360406199e-17,
+        "rel_err": 8.503179059566239e-13,
+        "exp_minus_M0L": 4.5399929762484854e-05,
+        "ratio_to_exp": 1.0000000103057771,
+        "chiral_pol_w_gt_0": -0.999954621710901
+      }
+    ],
+    "smooth_slab_records": [
+      {
+        "M0_L": 4.0,
+        "wall_width_M0_a": 0.25,
+        "m_eff_smooth_w4": 0.01977188329902873,
+        "m_eff_smooth_w6": 0.019771883299028722,
+        "w_tail_rel_drift": 3.509475450043798e-16,
+        "chiral_pol_w_gt_0": -0.9818813152635222
+      },
+      {
+        "M0_L": 6.0,
+        "wall_width_M0_a": 0.25,
+        "m_eff_smooth_w4": 0.002673898374613669,
+        "m_eff_smooth_w6": 0.0026738983746136713,
+        "w_tail_rel_drift": 8.109524152294319e-16,
+        "chiral_pol_w_gt_0": -0.9973710754044424
+      },
+      {
+        "M0_L": 8.0,
+        "wall_width_M0_a": 0.25,
+        "m_eff_smooth_w4": 0.0003618654668854654,
+        "m_eff_smooth_w6": 0.0003618654668854651,
+        "w_tail_rel_drift": 8.988441327246083e-16,
+        "chiral_pol_w_gt_0": -0.9996392218949484
+      }
+    ],
+    "electron_hierarchy_records": [
+      {
+        "bulk_gap_scale": "TeV_scale_10_TeV",
+        "M0_MeV": 10000000.0,
+        "M0_L_required_for_me": 16.789483393183108,
+        "brane_thickness_fm": 0.00033130180604527685
+      },
+      {
+        "bulk_gap_scale": "Planck_scale",
+        "M0_MeV": 1.22089e+22,
+        "M0_L_required_for_me": 51.527839889073896,
+        "brane_thickness_fm": 8.3282138864644825e-19
+      }
+    ]
+  },
+  "P14C": {
+    "module": "P14C",
+    "passed": true,
+    "scope_note": "Derives electromagnetic vacuum nonlinearities from Schwinger's (1951) exact 1-loop proper-time effective action (constant background fields). Proves a Spin-1/2 Dirac sea yields weak-field 4:7 birefringence (kappa = 7/4 = 1.75), while a Spin-0 complex scalar sea yields 7:1 (kappa = 1/7, inverted by 49/4 = 12.25x). Exact magnetic quadrature verifies both weak-field F^4 and strong-field logarithmic growth (b^2/(24 pi^2))[ln(2 b) + 12 zeta'(-1) - 1] (contrasted with the positive Born-Infeld magnetic energy magnitude sqrt(1 + b^2) - 1 including its quadratic term). Electric imaginary part Im L_eff / m_e^4 is nonzero for all E > 0 (vacuum persistence uses 2 Im L_eff) and turns on sharply around characteristic field scale E_c = 1.323e18 V/m. Order-F^2 leading-log check shows 1 electron flavor cut off at M_Planck induces Delta(alpha^-1) = 10.93 (7.98% of 137.036); sum Q_f^2 ~ 12.53 assumes electron-equivalent log intervals and zero bare Maxwell kinetic term.",
+    "symbolic_dirac_s2_and_4to7_exact": true,
+    "symbolic_scalar_s2_and_7to1_exact": true,
+    "dirac_kappa_num": 7,
+    "dirac_kappa_den": 4,
+    "scalar_kappa_num": 1,
+    "scalar_kappa_den": 7,
+    "kappa_dirac_over_scalar_ratio": 12.25,
+    "all_mag_values_finite": true,
+    "mag_max_grid_rel_drift": 5.193809739248612e-13,
+    "mag_weak_001_rel_err": 5.713143250543426e-05,
+    "mag_strong_1000_rel_err": 0.004379034221357668,
+    "schwinger_magnetic_records": [
+      {
+        "b_over_Bc": 0.01,
+        "values_finite": true,
+        "L_eff_schwinger": 2.814316528277032e-12,
+        "weak_F4_pred": 2.8144773233982718e-12,
+        "strong_log_asymp": -2.9117499080781682e-06,
+        "dbi_sqrt_ref": 4.9998750062396624e-05,
+        "grid_rel_drift": 5.193809739248612e-13
+      },
+      {
+        "b_over_Bc": 1.0,
+        "values_finite": true,
+        "L_eff_schwinger": 0.00020846699133029694,
+        "weak_F4_pred": 0.00028144773233982717,
+        "strong_log_asymp": -0.009675778492501754,
+        "dbi_sqrt_ref": 0.41421356237309515,
+        "grid_rel_drift": 1.6863703562134778e-13
+      },
+      {
+        "b_over_Bc": 100.0,
+        "values_finite": true,
+        "L_eff_schwinger": 103.34804750871007,
+        "weak_F4_pred": 28144.773233982716,
+        "strong_log_asymp": 97.6594209577817,
+        "dbi_sqrt_ref": 99.00499987500625,
+        "grid_rel_drift": 3.575125331362574e-15
+      },
+      {
+        "b_over_Bc": 1000.0,
+        "values_finite": true,
+        "L_eff_schwinger": 19572.511085760583,
+        "weak_F4_pred": 281447732.3398272,
+        "strong_log_asymp": 19486.802389918135,
+        "dbi_sqrt_ref": 999.000499999875,
+        "grid_rel_drift": 1.858718480807718e-15
+      }
+    ],
+    "E_schwinger_V_m": 1.32328547e+18,
+    "schwinger_breakdown_records": [
+      {
+        "E_over_Ec": 0.01,
+        "Im_L_eff_dimless": 1.471719386503683e-143,
+        "log10_rate": -142.83217498925848
+      },
+      {
+        "E_over_Ec": 0.1,
+        "Im_L_eff_dimless": 9.155811788291398e-19,
+        "log10_rate": -18.038303143492755
+      },
+      {
+        "E_over_Ec": 0.5,
+        "Im_L_eff_dimless": 1.8830010925320686e-06,
+        "log10_rate": -5.725149428002182
+      },
+      {
+        "E_over_Ec": 1.0,
+        "Im_L_eff_dimless": 0.00017613357040595747,
+        "log10_rate": -3.7541578612242024
+      },
+      {
+        "E_over_Ec": 2.0,
+        "Im_L_eff_dimless": 0.0035447031290733416,
+        "log10_rate": -2.450420131370644
+      }
+    ],
+    "breakdown_E1_over_E01_ratio": 192373515837448.7,
+    "induced_delta_alpha_inv_1e_at_planck": 10.9345472335918,
+    "induced_frac_of_137_1e_at_planck": 0.07979324629485421,
+    "effective_sum_Qf2_needed_at_planck": 12.53238897318167
+  },
+  "P14D": {
+    "module": "P14D",
+    "passed": true,
+    "scope_note": "Derives Sakharov's (1967) induced Einstein-Hilbert coefficient 1/(16 pi G_ind) directly from exact 4-sphere (S^4, R = 12/a^2) heat-kernel spectra via 4-point Richardson extrapolation (supplying exact c0 when extrapolating a1; proper-time UV cutoff s >= 1/Lambda^2; a full massless scalar determinant on compact S^4 needs a zero-mode prescription, leaving local coefficients unaffected). Under a common proper-time cutoff and zero bare Einstein term, real minimal Spin-0 scalars (+1/(192 pi^2)) and 4-component Spin-1/2 Dirac fermions (+1/(96 pi^2)) induce a positive EH coefficient (G_ind > 0), whereas 2-polarization Spin-1 Maxwell photons (transverse 1-form minus 1 nonzero scalar ghost, Tr(a1)/R = -2/3) induce a negative EH coefficient (-1/(48 pi^2), G_ind < 0). For 1 photon + N_D Dirac fermions, the combined EH coefficient is positive iff N_D > 2 (N_D = 3 matches G_N at Lambda = sqrt(6 pi) M_Pl = 4.34 M_Pl). These background-action coefficients alone do not establish dynamical spin-2 wave stability or a stable repulsive force. Honest CC wall: N_B - N_F = -10 for QED (1 photon + 3 Dirac); vacuum energy scales as +(N_B - N_F) Lambda^4 / (16 pi^2) under a sharp 3-momentum cutoff vs -(N_B - N_F) Lambda^4 / (64 pi^2) in the Euclidean proper-time determinant before a vacuum counterterm (Gibbs-Duhem cancellation is untested here).",
+    "all_s4_values_finite": true,
+    "max_s4_c0_abs_err": 1.438849039914203e-13,
+    "max_s4_a1_abs_err": 1.3655743202889425e-13,
+    "max_s4_nmax_drift": 0.0,
+    "s4_heat_kernel_records": [
+      {
+        "species": "real_minimal_scalar_spin0",
+        "statistics": "boson",
+        "values_finite": true,
+        "c0_exact": 1,
+        "c0_richardson": 0.9999999999998819,
+        "c0_abs_err": 1.1812772982011666e-13,
+        "a1_exact_num": 1,
+        "a1_exact_den": 6,
+        "a1_richardson": 0.16666666666672625,
+        "a1_abs_err": 5.959122084675528e-14,
+        "nmax_1500_vs_2500_drift": 0.0,
+        "G_inv_16pi_coeff_num": 1,
+        "G_inv_16pi_coeff_den": 192,
+        "G_inv_16pi_coeff_float": 0.005208333333335195,
+        "G_inv_16pi_num_err": 1.8622256514611024e-15,
+        "induces_positive_EH_coeff": true,
+        "induces_negative_EH_coeff": false,
+        "symbolic_and_numeric_ginv_coeff_match": true
+      },
+      {
+        "species": "dirac_fermion_spin_half",
+        "statistics": "fermion",
+        "values_finite": true,
+        "c0_exact": 4,
+        "c0_richardson": 3.9999999999999925,
+        "c0_abs_err": 7.549516567451064e-15,
+        "a1_exact_num": -1,
+        "a1_exact_den": 3,
+        "a1_richardson": -0.333333333333256,
+        "a1_abs_err": 7.732703366514215e-14,
+        "nmax_1500_vs_2500_drift": 0.0,
+        "G_inv_16pi_coeff_num": 1,
+        "G_inv_16pi_coeff_den": 96,
+        "G_inv_16pi_coeff_float": 0.01041666666666425,
+        "G_inv_16pi_num_err": 2.4164698020356923e-15,
+        "induces_positive_EH_coeff": true,
+        "induces_negative_EH_coeff": false,
+        "symbolic_and_numeric_ginv_coeff_match": true
+      },
+      {
+        "species": "maxwell_photon_spin1",
+        "statistics": "boson",
+        "values_finite": true,
+        "c0_exact": 2,
+        "c0_richardson": 2.000000000000144,
+        "c0_abs_err": 1.438849039914203e-13,
+        "a1_exact_num": -2,
+        "a1_exact_den": 3,
+        "a1_richardson": -0.6666666666668032,
+        "a1_abs_err": 1.3655743202889425e-13,
+        "nmax_1500_vs_2500_drift": 0.0,
+        "G_inv_16pi_coeff_num": -1,
+        "G_inv_16pi_coeff_den": 48,
+        "G_inv_16pi_coeff_float": -0.0208333333333376,
+        "G_inv_16pi_num_err": 4.2674197509029455e-15,
+        "induces_positive_EH_coeff": false,
+        "induces_negative_EH_coeff": true,
+        "symbolic_and_numeric_ginv_coeff_match": true
+      }
+    ],
+    "qed_min_dirac_flavors_for_positive_EH_threshold": 2,
+    "qed_3lep_lambda_over_Mpl": 4.3416075273496055,
+    "net_dirac_equiv_at_exact_Mpl": 18.84955592153876,
+    "qed_3lep_nB_minus_nF": -10
+  }
+}

@@ -1,0 +1,19 @@
+=== PROBE 26 (STAGE 3, MYSTERY #1, v5): CONDITIONAL EFT TESTS FOR 4D-GRAIN ORIGIN OF TEGR, xi=1, & G (1A vs 1B vs 1C) ===
+version=probe26_v5 | sha256=a5f1a0816a7849f8 | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+Scope: conditional EFT identities & kill-walls (P26B assumes SO(3,1) link & parametric 8piG; P26C takes TEGR coeffs & analytic p^2+4v*^2 factor; link origin, absolute G & two-mouth free fall remain open).
+
+[P26A] PASS=True | S^4 heat-kernel G weights (s=0,conf,Dirac,Proca,Maxw) = (+1.000000, -0.000000, +2.000000, -3.000000, -4.000000) [tau_conv=4.19e-10]
+  Local-clock PV PASS: q0=sqrt(g)=True q2=TEGR=True ratios=(0.0,+8.0,-4.0,+1.0,+1.0) gamma=1.000000 log43=True vsS4_rel=5.82e-11 (quad2D=8.67e-18)
+  Fixed-grid MUST-FAIL (K=6 wrapped box, K6_PT2_vs_mat=1.39e-06): w_vac=+0.3329 q0(hx/hxy)=1.7057 wrapped_SS(q2/q1)=2.0251 dq1(hx/hxy)=-1.2473
+  Smooth 3D rest-frame MUST-FAIL (mean-p Gaussian, q2_conv=3.24e-06): q0(hx/hxy)=1.6704 PS/hxy=-36.151 (WRONG SIGN!) proj_PS_2SS=0.5010 hx/hxy=-0.8723
+  5D Geo-3 smooth-envelope KK (Lam=4, sum grid=8.33e-05 box=1.14e-04): M1_ph=1.0286 m1_f=2.8860 | c_ph=-9.1285 c_f1=+3.4962 -> QED(1+1)=-5.6323 (NEG!) Nf_crit=2.6110 | dlnMpl2/dlnH(Nf=4)=+0.3722 (grid=3.12e-04, box=4.74e-04)
+
+[P26B] PASS=True | Torsion->TEGR unique=True (TEGR gamma=1.0000, kBB=0.0 | Lor_c111 MUST-FAIL kBB=-2.0 gamma=+0.2000 | c3=+1 gamma=0.3333)
+  Cartan-Palatini SO(3,1): curved_R_eq=True curved_Dirac_compat=True 24eq=True vac_xi1_K0=True EC_4f=True (J5_0^2=+0.1875*8piG)
+  SO(3,1) YM Link-Inertia MUST-FAIL: 18x18 kinetic signature=(9+, 9-) [eigs -2.0 .. +2.0 -> UNBOUNDED GHOST!]
+  3D Bond-Shell Isotropy: SC MUST-FAIL A_Z=0.0000 split=1.0000 | FCC MUST-FAIL A_Z=2.0000 split=0.2929 | Ico12 PASS A_Z=1.00000000 aniso=1.07e-16 | Fib200_shell A_Z=1.000031
+
+[P26C] PASS=True | Diakonov HS: spinor_cov=True (noconn_fail=True) Lor+Diff=True sym_HS=True dense16=1.90e-16 grad16=1.89e-10
+  Fixed-g4 NJL Scan (g4=pi^2/2, N_cond=9): N5 MUST-FAIL cond=False (V''0=+0.0760) | N9 v*=0.16611 (tot=+16.0000) | N12 v*=0.36481 (tot=+16.0000, Z_true=0.14966, M_curv/2v*=1.2620, sub2v=2.033e-02->2.201e-04) | Volovik q0=0:0.3828 (res=0.0e+00)
+  1C Hybrid on P26A Geo-3: pure_1A=-5.6323 + fixed_g4(+16.0000) = +10.3677 (POS! N9vN12_diff=0.0e+00, g4_max=14.02) | Lam/Mpl=9.560 M_pole/Mpl=6.975 param_est_aw=3.47e-39
+  16-comp Spectrum: 6Lor_zero=True c_GW^2=(1.000000,1.000000) PsiL_gauge=True gamma=1.000000 | MUST-FAIL LorPin=(3 neg aux curv, -0.500) EuclPin=(PsiL=0, PsiT/Phi k1=1.142857 k2=1.032258)

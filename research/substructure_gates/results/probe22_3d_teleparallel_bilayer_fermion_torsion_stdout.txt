@@ -1,0 +1,21 @@
+=== Probe 22: Spin-1/2 Bilayer (+/-w) Domain-Wall Fermion on Flat (W = 0) Teleparallel Brane & 3-Sector Coexistence ===
+script_sha256: 6f1ac6e57ff6a3428740bb9c2a7af2da18796328f9d6cc3e2519de7c23bcc321
+
+[P22A] 4D Spin-1/2 Spin-Connection, Axial Torsion Kill Tests, & Type-3 NGR: PASS
+  Clifford/contorsion: exact=True, axial coeff=3/4; flat-space grain twist split: xi=1 -> 0.00e+00 vs xi=0 (MUST-FAIL) -> 0.2273 (p0_shift=0.0198)
+  Antisymmetric TEGR eq: Belinfante zero at xi=1 (True), all-6 curl(J5) ratio=1/2; Full normalized LT H = H_flat + Om_gyro*(L_z + (2-xi)*S_z): orb/gyro=1.000000, spin/gyro xi=1 -> 1.000000 vs xi=0 (MUST-FAIL) -> 2.000000
+  Type-3 axial NGR (B=0, A>0): Delta L = (9/4)*A*a^2, static spin-spin 1/r^3 pole C/(pi G / A) = 1.0000 (linearized static response ~ 1/A; Terrano-2015 indicative magnitude bound if xi=0: A >= 8.01e-28)
+
+[P22B] Live 5D Curved-Space Bilayer (+/-w) & 2-Flavor Chiral Yukawa Free Fall: PASS
+  Exact 5D spin-connection identity=True; sp1 m_eff=2.056701 (Nw75 err=1.07e-05), sp2 m_eff=5.985821, 2-flavor chiral Yukawa m_eff=3.819193 (v=0 bare=1.31e-07)
+  Rigid slab (alpha_w=0) LIVE 5D free fall: sp1 TEGR=0.98280 (pred=0.98279), clk=0.98835, rul=-0.00594, sp2=0.99697, Yukawa=0.99346 (Cheb unsplit L2=4.58e-07, order=4.00x, rev=5.62e-12)
+  MUST-FAIL 1 (alpha_w=1 isotropic slab): sp1=5.3193 (pred=5.3831), sp2=3.9669 (pred=3.9772), 2-flavor Yukawa=4.0559 (pred=4.0764) -> MASSIVE WEP CRASH!
+  MUST-FAIL 2 (delta_c=0.05 face speed): chiral speed split=0.09829; MUST-FAIL 3 (eps_w=0.25 face gravity): dp/dt helicity split=0.3435 (sym=1.12e-10)
+
+[P22C] Unified 3-Sector Coexistence (Shared Geo-3 Fermion + PMC EM + Flat Gravity): PASS
+  Unified 5D photon (n=0, 0% discarded norm): M0^2=7.95e-15, Q_L=1.000000000000, Q_R=1.000000000000 (diff=2.17e-13); MUST-FAIL hard-clip photon: tails L=0.0310, R=0.0027 -> chiral mismatch=0.0283
+  1st KK photon (cal M1=0.98174, err=4.02e-06): sym R_VA=+5.46e-14 (pure axial) -> Geo-3 R_VA=-0.4905 (parity-violating V+A!)
+  Shared Geo-3 5D B_z (uniform n=0) + TEGR gravity: sz_0=+0.500000, gap_sq_ratio=0.9999999999, g_grav(aw=0)=1.9999999978 (split=1.64e-14); mu_B zeroB drift/U: aw=0 -> +2.20e-10 vs aw=1 (MUST-FAIL) -> +4.8468
+  Scope note: prescribed gravity backgrounds (no dynamical source law for two draining mouths); P22C magnetic levels use uniform n=0 photon B_z.
+
+OVERALL: 3/3 PASS | all_exec_ok=True | run_valid=True

@@ -1,0 +1,21 @@
+## Executive Verdict
+
+**NEEDS REVISION** for physical clearance of the two unified KK1 photon masses. Every explicitly requested Round 3 check passed, including exact reproduction of all three module payloads and stdout. One Major finding remains: `validate_results` accepts masses above the discrete Rayleigh–Ritz upper bounds. Both saved masses satisfy those bounds.
+
+## Findings by Severity
+
+**Major — The KK1 validation windows admit physically impossible masses.** I independently evaluated the finite-volume Rayleigh quotient using a linear trial function with its weighted mean removed. The resulting mass upper bounds are `1.0726174088421574` for the symmetric profile and `1.1782309411108225` for Geo-3. Changing only `M1_uni_geo3` to `1.19` returned `(True, [])`. Setting the symmetric and Geo-3 masses to `1.08` and `1.09` also returned `(True, [])`. The saved values are `0.9797734663466976` and `1.028588046193927`, respectively. [Photon solver](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_bilayer_fermion_torsion.py:1697) · [Validator](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_bilayer_fermion_torsion.py:2302)
+
+## R2 Finding Closure & Verification Summary
+
+| Item | Round 3 result |
+|---|---|
+| **R2 Major 1** | Both independent `1000` mutations were rejected. The validator enforces the specified open intervals and rejects equal or reversed mass ordering. The physical upper-bound finding remains open. |
+| **R2 Major 2** | **Closed.** The validator rejected the negative right tail and each inconsistent hard-clip charge, even after I recomputed the reported mismatch. It also rejected flat `E_rest=1000`, tenfold rescaling of all three finite-field magnetons, each `grav_alpha_w1` mutation (`g_factor=99`, `n_exp_ground=6`, `E1b=1000`), `"+Bg/2"`, and the Terrano bound of `1.0`. |
+| **R2 Minor** | **Closed.** The resolved state uses nonnegative occupation weights. At the R2 rotation of `0.02` radians, the projected eigenvalue was `−4.336808689942018e-19` and the reported occupation was `0.0`. Both eight-component Yukawa runs enter all three requested maxima. The explicit `yukawa_2flavor_in_slab_1p2H0_frac` key uses \(\lvert w\rvert<1.2H_0\), and the overview gives `~3.1% vs ~0.3%` and `+4.85/U`. [Occupation](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_bilayer_fermion_torsion.py:1836) · [Aggregation](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_bilayer_fermion_torsion.py:1544) |
+| **Full in-memory reproduction & zero-RNG check** | **Passed.** SHA-256 matched `6f1ac6e57ff6a3428740bb9c2a7af2da18796328f9d6cc3e2519de7c23bcc321`. I found **0 AST asserts**, **0 direct NumPy RNG calls**, and **0 observed runtime NumPy RNG calls** across P22A, P22B, and P22C. Positive controls registered RNG calls. On the specified isolated Python stack, all three fresh module payloads matched exactly, `validate_results` returned `(True, [])`, and all **2,408 stdout bytes** matched. [Saved payloads](/var/projects/toy_physics/research/substructure_gates/results/probe22_3d_teleparallel_bilayer_fermion_torsion_results.json) · [Saved stdout](/var/projects/toy_physics/research/substructure_gates/results/probe22_3d_teleparallel_bilayer_fermion_torsion_stdout.txt) |
+| **Full Fock mutation replay** | **Passed.** Each independent mutation changed `P22C.passed` from `True` to `False`. Reversing the commutator gave flat ground spin `−0.5000000000000001`. Using `qB/4` in both ladder momenta while retaining the original reference field gave a flat squared-gap ratio of `0.24999999995224698`. [Fock solver](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_bilayer_fermion_torsion.py:1816) |
+
+## Overall Assessment & Recommended Fixes
+
+Enforce the two discrete trial-function upper bounds, with a numerical tolerance, in both the P22C pass predicate and `validate_results`. The saved results reproduce for the prescribed gravity backgrounds and uniform photon zero mode. Host guard metadata was user-supplied. The audit was read-only and created no commit.

@@ -1,0 +1,25 @@
+=== PROBE 23: RESTING-MEDIUM WEIGHT, CC BALANCE & RIGID-SLAB COLLISION ===
+version=probe23_v4 | sha256=81cfe4916841a71f | passed=3/3 | all_exec_ok=True | run_valid=True
+
+[P23A] PASS=True | TEGR FLRW T=6H^2=True R=-T+B=True
+  Sandwich kill: rho=U_eff=True w=-1=True tadpole=True bulk_amp=True Weinberg_slope=1.000000 relax_id=True
+  Rigid-slab collision: dV_EW=1.1860e+08 GeV^4 | cond_1e-6_dH_max_relax=5.00e-07 | 10TeV_dH/H0=1.186e-08 relax=5.930e-09
+  quad_O(1)_est_at_MPl -> m_rad=4.472e-15 GeV range=4.41 cm alpha_p22=26.10 | light_rad_KH_H0sq_min/MPl^2=6.153e+16
+  4-Form q-theory (dynamical H): H_decoupled=True Gibbs-Duhem=True UV+Pbulk_cancel=True fixed_mu_slope=1.000000 | witness q0=4.000000 bare=24.0000 cancelled=-1.07e-14
+
+[P23B] PASS=True | max_Friedmann_DOP853=2.80e-13 RK4=1.49e-10 DOP_vs_RK4=4.20e-10
+  Bare frozen (MUST-FAIL): turnaround=False H_end=2.851306 (dS=2.851306) q_dec=-1.000000
+  Closed 4-form (MUST-FAIL): turnaround=True t_turn=1.818146 dyn_slope=1.000000
+  Unimodular TEGR: static_fixed_H0_slope=7.11e-16 | dyn_turn=True t_turn=1.818146 dyn_slope=1.000000 (vs_4form dt=1.11e-14)
+  Open fixed-mu (MUST-FAIL): t_turn=1.818146 dyn_slope=1.000000 | pert(dq0=+0.30, rv0=0.09): q_resid=9.90e-11 t_turn=1.819359 secant=1.178475 end_def=1.000000
+  Open pressure-relax HOT (PASS): turnaround=False min_rho_r=0.004642 dyn_slope=3.66e-11 q_dec=1.000000
+  Open pressure-relax UN-RETUNED +5 UV (PASS): rv0=5.00 mu_err=4.28e-11 min_rho_r=0.004881 secant=9.645062 end_def=2.89e-10 diff/dUV=-2.62e-11 q_dec=1.000000
+  Open pressure-relax COLD (MUST-FAIL): turnaround=True min_rho_r=-0.080555
+  Global sequestering (2-epoch KP): trace_id=True rad_blind=True dust_1/4=True uv_drops=True
+
+[P23C] PASS=True | Unimodular 16-comp: 6_Lorentz=0=True GW_c2=(1.0,1.0) 0_vec=True 0_sc=True bianchi=True gamma=1_free_CC=True
+  Clump BVP (r_ext=18.0000):
+    Pure 4-form q (PASS, O(G rho)): halo=5.69e-31 pot/G=1.0000000000 force/G=1.0000000000 gamma=1.0000000000 dM2/M=-1.039e-04
+    Kinetic massless (MUST-FAIL): pot/G=1.12500000 force/G=1.12500000 gamma=0.77777778 (BD=0.77777778) light/GR=1.00000000 Cassini=9661.8sig
+    Kinetic Yukawa (m=0.4): halo=1.117282e-04 pot/G=1.00011173 force/G=1.00091617 gamma=0.99977657
+  Palatini EiBI + 4-form q: real_domain=True D_real=+15.0 D_fail=-3.0 full_4x4_lam1=True bounce_dust_rad=True

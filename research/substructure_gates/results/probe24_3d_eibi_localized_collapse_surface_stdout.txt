@@ -1,0 +1,20 @@
+=== PROBE 24 (STAGE 1): LOCALIZED MATTER, SURFACE KILL, JEANS & CHARGED CORES IN EiBI ===
+version=probe24_v3 | sha256=92ba72a14dccfea7 | passed=3/3 | all_exec_ok=True | run_valid=True
+
+[P24A] PASS=True | aniso_4x4=True D_tov=True Pani-Sotiriou_R=True
+  kap<0 core wall BEFORE x=1 bounce: x_rad=0.394449 x_stiff=0.500000 | Gam=4/3 K=0.15 wall x_*=0.365201 (near-wall steepening=92.03x)
+  EiBI-TOV Gam=5/3 surface test: GR(2GM=1.59946, R_slope=+1.505) | kap=+0.2(2GM=1.69739, R_slope=-0.487, R>0) | kap=-0.2(2GM=1.49533, R_slope=-0.496, R<0)
+  EiBI-TOV Gam=4/3 high-core (x_c=0.40): kap=+0.2 PASS(hit_surf=True, 2GM=1.06740, R_slope=+0.956) | kap=-0.2 INVERTED(D0=-0.1180, p''(0)=+10.26>0, p:0.378->1.094, aux_pinch@rq=0.6477, Ag/Ag0=0.68525)
+  Smooth C^inf Gaussian lump: fd_err=2.88e-10 | wing_spike_scaling(sig/2)=4.000000x | ell_nuc=1fm => |kap|<<1.0e-30 m^2
+
+[P24B] PASS=True | Poisson(+2piG*kap*lap)=True Jeans_disp=True cs_crit=0.3162
+  GR calib (cs=0.25): m1=1.59625 m8=0.48830 m12=0.40183 (max_err=5.23e-08) | NL(eps=0.05) m2=2.4201e-03
+  kap=+0.4 DUST (cs=0, PASS): c_eff^2=+0.10 | m1=1.58370 m8=0.00242 m12=0.87731 (UV stabilized!)
+  kap=-0.4 DUST (cs=0, MUST-FAIL UV): c_eff^2=-0.10 | m1=1.65110 m8=4.45228 m12=10.44809 | N=128 m20=64.57 (same-seed N64v128=1.28e-11)
+  kap=-0.4 HOT (cs=0.50 > cs_crit, COND PASS): c_eff^2=+0.15 | m8=0.47662 m12=0.98406 | water |kap|_max=5.37e+12 m^2
+
+[P24C] PASS=True | RN_calib=True neg_crit_finite=True pos_crit_finite=True I_neg=1.748038
+  Point charge (r->r_c+, alpha=0.5): kap<0 gen K_slope=-3.001 | crit(m0=0) A=0.25007 R=-1.33355 K=7.77303
+  Point charge (r->r_c+, alpha=0.5): kap>0 gen K_slope=-6.001 | crit(mh=1) R=-0.16605 K=5.60651
+  Smeared Gaussian charged lump (Q=15, sig=1.5): GR 2GM=3.96409 | kap=+0.2 2GM=3.95436 | kap=-0.2 2GM=3.97417 | kap=-4.0 NARROW-ROOT(pb0=-0.241079, min_taur=0.00751, fd_div=7.98e-12)
+  Strong-coupling charge test (|kap|=8.0): kap=+8.0 PASS(2GM=3.70560, pb0=-0.705651, min_taut=0.7079, fd_div=3.09e-13) | kap=-8.0 ANALYTIC-KILL(tau0(0)=-0.1288 < 0, regular=False)

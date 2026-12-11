@@ -1,0 +1,31 @@
+### Blockers
+
+None.
+
+### Majors
+
+1. **The stated domain of the static, pressureless PPN result includes a case that cannot support a mass source.** On the normalized \(A=0\) line, take \(c_3=-1/3\). The stated denominator \(1+2c_3=1/3\) is nonzero, so the formula gives \(\gamma=-1\). But the static gravitational Lagrangian reduces to \(-\tfrac23|\nabla(\Phi+\Psi)|^2\). Its \(\Phi\) and \(\Psi\) variations are identical, while a pressureless source couples only to \(\Phi\). Subtracting the equations forces \(\rho=0\). A sourced PPN interpretation also requires \(2c_1+c_2+3c_3\ne0\) under the stated tensor normalization. The TEGR, \(c_3=+1\), and \(c_3\ge0\) results survive this correction. [Docstring](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_inplane_frame_gravity.py:63) · [Static calculation](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_inplane_frame_gravity.py:584)
+
+### Minors
+
+1. **The gauge reductions need a nonzero spatial wave number and an on-shell qualification.** The Newtonian gauge-fixing determinant is \(-k_3^2/2\). Eliminating \((\Phi,b_3)\) uses determinant \(-4k_3^4B^2\), and eliminating \(p_{10}\) uses \(4c_1k_3^2\). At \(k_3\ne0\), gauge fixing preserves the independent equations. All 16 EL residuals vanish on the stated scalar wave. Off shell, the \(\Psi\) equation remains. [Vector reduction](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_inplane_frame_gravity.py:329) · [Scalar reduction](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_inplane_frame_gravity.py:499)
+2. **The vector witness comments overstate their coverage and dynamical diagnosis.** The three witnesses omit the \(A<0,B<0\) quadrant. The general energy proof covers it. At \((A,B)=(1,2)\), the reduced characteristic determinant is \(-\tfrac{16}{3}(k_0^2-k_3^2)^2\). The negative-energy directions are real, but the comment’s “gradient instability” suggests an imaginary wave speed that the dispersion relation does not exhibit. [Witness comments](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_inplane_frame_gravity.py:356)
+3. **The Cassini-distance field stores an infimum.** The value \(21739.130434782608\) is approached as \(c_3\to+\infty\). Every finite \(c_3\ge0\) gives a strictly larger distance. The rounded stdout lower bound is valid. [Calculation](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_inplane_frame_gravity.py:612)
+4. **The standalone scope note is too narrow.** “TEGR/FP sector only” also labels a report containing a non-TEGR NGR scalar and prescribed comparison metrics. TEGR/FP equivalence applies at the TEGR coefficients. The stated exclusions for nonlinear gravity, spinor coupling, and dynamical two-mouth sourcing are appropriate. [Standalone stdout](/var/projects/toy_physics/research/substructure_gates/results/probe19_3d_teleparallel_inplane_frame_gravity_stdout.txt:19)
+5. **Zero RNG calls holds at source level.** The probe contains zero AST `Assert` nodes and zero direct RNG calls. A profiled replay observed SymPy 1.14.0 using randomness internally, including 104 `randint` calls during P19A. That replay reproduced the same payloads.
+
+Independent checks gave the following results.
+
+| Module | Verified result |
+|---|---|
+| P19A | The common-\(k\) rotation polynomial uniquely gives \(c_2=2c_1,\ c_3=-4c_1\). The position-space witness has \((I_1,I_2,I_3)=(4,2,4)\), hence \(L=+2\). All five Hessian blocks decouple for arbitrary couplings. The pseudoscalar coefficient, vector gauge null direction, reduced \(K,G\), and all three witnesses agree. Their opposite-sign entries prove unbounded energy on the stated nondegenerate domain. An independent 64-derivative calculation gave 64 nonzero momentum-difference rows, 16 identically zero EL residuals, and generic plane-wave equivalence. |
+| P19B | Both scalar gauge null vectors, the stated reduced scalar coefficient, both vector field-strength constraints, and generic scalar ranks \(2,3,2\) for TEGR, Type-2 \(c_3=+1\), and Type-3 agree. The stated Type-2 wave solves all 16 equations. The diagonal obstruction is \(-2(1+c_3)k_0k_3(\Phi+\Psi)\), giving the quoted \(-4\) coefficient at \(c_3=+1\). The \(+4\) scalar and both imposed-\(W=0\), \(+2\) tensor polarizations are luminal. The two reported \((\gamma,c_{\rm eff})\) pairs, the strict half-bound, and the \(28985.5\) Cassini-unit comparison agree. |
+| P19C | The harmonic kinetic identity, \(K^2=I_{10}\), exchange ratios \(1,2,0,8,2\), all 24 torsion components, and diagonal-coframe axial vanishing agree. The prescribed metric gives the stated coordinate rest acceleration and Kepler frequency. Independent 55-digit quadrature of the optical geodesic integral gave deflection coefficients **4.0000125664041484**, **2.6666750442698815**, and **2.0000062832023574** at \(\epsilon=10^{-6}\). |
+
+The script SHA-256 is `efc8fb6296299ee07d3299a0765eddd10d75f9aeae0ddc9bf48cfa09fe939b76`. All three payloads reproduced field for field. Supplying only the saved `elapsed_seconds` reproduced all **6,835 JSON bytes**. `format_stdout` reproduced all **2,307 bytes**, including the final newline. The host unit, exit code, and wall time remain user-supplied provenance. [Saved JSON](/var/projects/toy_physics/research/substructure_gates/results/probe19_3d_teleparallel_inplane_frame_gravity_results.json) · [Saved stdout](/var/projects/toy_physics/research/substructure_gates/results/probe19_3d_teleparallel_inplane_frame_gravity_stdout.txt)
+
+Both unmodified validators accepted the baseline. They rejected **1,256 adverse record cases** and **1,154 applicable module cases**, with zero unexpected acceptances or exceptions. Coverage included key additions across all 25 dictionaries, all 152 single-key deletions, matched malformed provenance arguments, nulls, numeric strings, NaN, both infinities, booleans, altered benchmarks, and each zeroed relative error. Quadrature remained enabled throughout.
+
+**0 Blockers · 1 Major · 5 Minors.** Audited scope was Probe 19 R2 P19A–C mathematics, source and stdout claims, JSON and stdout reproduction, and both validators, using only the three authorized files.
+
+NEEDS REVISION

@@ -1,0 +1,21 @@
+=== Probe 19: In-Plane (W = 0 Imposed) Teleparallel Frame Gravity (Linearized 3+1D Equivalence) ===
+script_sha256: df1679f7983ef0a0e98eb2c5dab2ea3b559d7535f934c9c3ec3c8532ebfbadb4
+
+[P19A] Local-Lorentz Uniqueness, Full 16-Comp Hamiltonian Stability, & EL Equivalence: PASS
+  Common-k 4D plane-wave L_NGR(w)=0 uniquely locks TEGR [1/4, 1/2, -1] (True); position-space witness L_TEGR(w)=+2 (True) confirms nontrivial boundary divergence
+  Full 16x16 decoupling (True): pseudoscalar A>=0 (True) + constraint-solved vector H_vec (k3!=0) K=-G_swap theorem (True) force A=0 or B=0 for bounded-below H
+  Full 16-comp position-space EL(L_TEGR - L_FP)=0: 16/16 zero (64/64 nonzero canonical-momentum diff); 4D plane-wave match: True
+
+[P19B] Full 5-Mode Scalar/Branch Spectrum, Static P=0 gamma_PPN, & W=0 +/x Waves: PASS
+  TEGR (A=B=0): scalar H5 generic off-shell rank=2 (0 scalar dof), static P=0 gamma_PPN=1.0, c_eff(Phi)=-2.0 (True); Type-3 (B=0,A>0) adds 1 axial mode (generic off-shell rank=2)
+  Type-2 pos-elast (1/4,1/2,+1): vector pure constraint (True), full 5-mode scalar (k3!=0, generic off-shell rank=3, drops to 2 on-shell) propagates 1 luminal (+4, 1.0 c) Spin-0 wave solving 16/16 EL on-shell (True)
+  Static P=0 finite-gamma sourced PPN (finite gamma requires 2c1+c2+2c3!=0; rho!=0 requires (2c1+c2)(2c1+c2+3c3)!=0; c3=-1/3 forces rho=0: True): on A=0, all finite c3>=0 satisfy gamma<1/2 (True, > 21739.1 sigma_Cassini inf); c3=+1 stays attractive (c_eff=-1.3333) with gamma_PPN=0.333333 (28985.5 x sigma_Cassini=2.3e-5)
+  In-plane (W=0 imposed) +/x shear waves: matches FP with positive kinetic coeff 2.0 and speed 1.0 c (True)
+
+[P19C] Tree-Level Exchange, Irreducible Torsion, & Prescribed-Metric Geodesics: PASS
+  Harmonic gauge K^2=I_10 (True), equal-energy conserved-source exchange ratios vs static-static: mass-mass=1.0x, mass-light=2.0x, par-light=0.0x, antipar-light=8.0x, perp-light=2.0x
+  24-comp torsion T_TEGR = (2/3)*t^2 - (2/3)*v^2 + (3/2)*a^2 (True); axial a_mu=0 on prescribed static diagonal coframe (True)
+  Prescribed linearized metric (eps=GM/r_min=1e-06; rest d^2r/dt^2 & Kepler exact=True, leading O(GM/b) exact=True): TEGR Delta_theta/(GM/b)=4.0000126 (1.000003x leading GR 4GM/b), c3=+1 -> 2.6666750 (0.666669x), clock-only -> 2.0000063 (0.500002x)
+  Scope note: linearized 3+1D NGR/TEGR spectrum and prescribed comparison metrics only (TEGR/FP equivalence holds at TEGR coefficients; W=0 & geodesic worldline imposed); nonlinear GR/TEGR 2PN terms, spinor-torsion coupling, CC balance, and dynamical 2-knot sourcing remain open for Step 2.
+
+OVERALL: 3/3 PASS | all_exec_ok=True | run_valid=True

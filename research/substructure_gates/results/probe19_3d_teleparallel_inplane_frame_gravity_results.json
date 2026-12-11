@@ -1,0 +1,189 @@
+{
+  "probe": "Probe 19",
+  "script": "/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_teleparallel_inplane_frame_gravity.py",
+  "script_sha256": "df1679f7983ef0a0e98eb2c5dab2ea3b559d7535f934c9c3ec3c8532ebfbadb4",
+  "elapsed_seconds": 3.78875273745507,
+  "modules": {
+    "P19A": {
+      "module": "P19A",
+      "executed_ok": true,
+      "passed": true,
+      "local_lorentz_uniqueness": {
+        "plane_wave_pure_rotation_vanishes_uniquely_at_tegr": true,
+        "position_space_rotation_divergence_witness_L_eq_2": true,
+        "isolated_boost_space_slice_swap_exact": true,
+        "tegr_ratio_c1_c2_c3": "[1/4, 1/2, -1]"
+      },
+      "full_16comp_hamiltonian_stability": {
+        "exact_5block_helicity_decoupling": true,
+        "pseudoscalar_kinetic_A_exact": true,
+        "vector_diff_invariance_and_p10_constraint_exact": true,
+        "vector_K_G_opposite_sign_theorem_exact": true,
+        "AB_nonzero_instability_witnesses": [
+          {
+            "case": "A_pos_B_neg_G_neg_def",
+            "A": 1.0,
+            "B": -1.0,
+            "c1": 0.375,
+            "c2": 0.25,
+            "c3": -2.0,
+            "K_diag_00": 2.0,
+            "K_diag_11": 1.3333333333333333,
+            "G_diag_00": -1.3333333333333333,
+            "G_diag_11": -2.0,
+            "pseudoscalar_kinetic_A": 1.0,
+            "diagnosis": "K_pos_def_G_neg_def_unbounded_below"
+          },
+          {
+            "case": "A_pos_B_pos_indefinite_KG",
+            "A": 1.0,
+            "B": 2.0,
+            "c1": 0.375,
+            "c2": 0.25,
+            "c3": 1.0,
+            "K_diag_00": -4.0,
+            "K_diag_11": 1.3333333333333333,
+            "G_diag_00": -1.3333333333333333,
+            "G_diag_11": 4.0,
+            "pseudoscalar_kinetic_A": 1.0,
+            "diagnosis": "K_and_G_both_indefinite_negative_energy"
+          },
+          {
+            "case": "A_neg_B_pos_kinetic_ghosts",
+            "A": -1.0,
+            "B": 2.0,
+            "c1": 0.125,
+            "c2": 0.75,
+            "c3": 1.0,
+            "K_diag_00": -4.0,
+            "K_diag_11": -4.0,
+            "G_diag_00": 4.0,
+            "G_diag_11": 4.0,
+            "pseudoscalar_kinetic_A": -1.0,
+            "diagnosis": "K_neg_def_vector_and_pseudoscalar_ghosts"
+          }
+        ]
+      },
+      "full_16_component_equivalence": {
+        "position_space_el_zero_count": 16,
+        "canonical_momentum_diff_nonzero_entries": 64,
+        "plane_wave_4d_16comp_exact_match": true
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    },
+    "P19B": {
+      "module": "P19B",
+      "executed_ok": true,
+      "passed": true,
+      "full_scalar_and_branch_spectrum": {
+        "scalar_5mode_diff_invariance_exact": true,
+        "full_scalar_L_eff_formula": "2*(2*c1+c2)*(2*c1+c2+3*c3)/(2*c1+c2+c3)*(dot_Psi^2-(d_z Psi)^2)",
+        "full_scalar_L_eff_exact": true,
+        "type2_luminal_scalar_solves_all_16_EL": true,
+        "diagonal_b3_zero_antisymmetric_obstruction_exact": true,
+        "type2_A0_vector_pure_constraint_exact": true,
+        "type3_B0_vector_pure_constraint_exact": true,
+        "rank_scalar_H5_tegr": 2,
+        "rank_scalar_H5_type2_pos_c3": 3,
+        "rank_scalar_H5_type3_axial": 2,
+        "type2_pos_c3_scalar_kinetic_coeff": 4.0,
+        "type2_pos_c3_scalar_speed_over_c": 1.0
+      },
+      "static_pressureless_ppn_and_minus_one_sign": {
+        "gamma_ppn_formula": "c3 / (2*c1 + c2 + 2*c3)",
+        "gamma_ppn_formula_exact": true,
+        "c_eff_sourced_nondeg_formula": "-(2*c1+c2)*(2*c1+c2+3*c3)/(2*c1+c2+2*c3)",
+        "c_eff_sourced_nondeg_exact": true,
+        "degenerate_c3_minus_third_forces_rho_zero_exact": true,
+        "nonneg_c3_strictly_below_half_on_A0_exact": true,
+        "tegr_kills_scalar_and_locks_gamma1": true,
+        "tegr_gamma_ppn": 1.0,
+        "tegr_c_eff_phi2": -2.0,
+        "pos_elast_c3_plus1_gamma_ppn": 0.3333333333333333,
+        "pos_elast_c3_plus1_c_eff_phi2": -1.3333333333333333,
+        "pos_elast_c3_plus1_abs_gamma_minus_1_over_sigma_cassini": 28985.507246376816,
+        "nonneg_c3_inf_abs_gamma_minus_1_over_sigma_cassini": 21739.130434782608
+      },
+      "inplane_shear_waves": {
+        "gw_w_displacement_imposed_zero": true,
+        "tegr_gw_matches_fp_positive_kinetic_speed_c": true,
+        "gw_kinetic_coeff_tegr": 2.0,
+        "gw_speed_over_c": 1.0
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    },
+    "P19C": {
+      "module": "P19C",
+      "executed_ok": true,
+      "passed": true,
+      "harmonic_gauge_exchange": {
+        "harmonic_gauge_kinetic_identity_exact": true,
+        "harmonic_gauge_involution_K2_eq_I10": true,
+        "equal_energy_exchange_couplings_exact": true,
+        "ratios_to_static_static": {
+          "static_static": 1.0,
+          "static_light": 2.0,
+          "parallel_light": 0.0,
+          "antiparallel_light": 8.0,
+          "perpendicular_light": 2.0
+        }
+      },
+      "irreducible_torsion_and_diagonal_coframe": {
+        "decomp_24comp_exact": true,
+        "decomp_formula": "T_TEGR = (2/3)*t^2 - (2/3)*v^2 + (3/2)*a^2",
+        "prescribed_static_diagonal_coframe_axial_zero": true
+      },
+      "weak_field_geodesic_benchmark": {
+        "eps_test": 1e-06,
+        "worldline_mass_cancels_and_rest_accel_kepler_exact": true,
+        "light_bending_leading_exact": true,
+        "model_comparison": [
+          {
+            "case": "tegr_gamma_1",
+            "gamma_ppn": 1.0,
+            "kepler_omega_sq_r3_over_GM": 0.9999990000010001,
+            "deflection_rad": 4.000004566387015e-06,
+            "deflection_over_GM_over_b": 4.0000125664041475,
+            "leading_analytic_2_1_plus_gamma": 4.0,
+            "ratio_to_leading_gr_4GM_over_b": 1.0000031416010369,
+            "rel_diff_from_leading": 3.141601036871222e-06
+          },
+          {
+            "case": "pos_elast_c3_plus1_gamma_1_3",
+            "gamma_ppn": 0.3333333333333333,
+            "kepler_omega_sq_r3_over_GM": 0.9999996666667778,
+            "deflection_rad": 2.6666714887031552e-06,
+            "deflection_over_GM_over_b": 2.6666750442698812,
+            "leading_analytic_2_1_plus_gamma": 2.6666666666666665,
+            "ratio_to_leading_gr_4GM_over_b": 0.6666687610674703,
+            "rel_diff_from_leading": 3.1416012055140996e-06
+          },
+          {
+            "case": "clock_only_gamma_0",
+            "gamma_ppn": 0.0,
+            "kepler_omega_sq_r3_over_GM": 1.0,
+            "deflection_rad": 2.000004283195074e-06,
+            "deflection_over_GM_over_b": 2.0000062832023575,
+            "leading_analytic_2_1_plus_gamma": 2.0,
+            "ratio_to_leading_gr_4GM_over_b": 0.5000015708005894,
+            "rel_diff_from_leading": 3.1416011787577247e-06
+          }
+        ]
+      },
+      "diagnostics": {
+        "all_finite": true
+      }
+    }
+  },
+  "overall": {
+    "module_count": 3,
+    "passed_count": 3,
+    "all_modules_executed_ok": true,
+    "all_modules_passed": true,
+    "run_valid": true
+  }
+}

@@ -1,0 +1,20 @@
+=== Probe 20: Live 3+1D Dynamical 0PN Free Fall of Two Field Knots on a Flat (W = 0) Teleparallel Brane ===
+script_sha256: 984f82affa10e7bc1c16470a7d96f38ddf5c66c2d0a09c04562e94409776943a
+
+[P20A] Covariant Field Force, Laue Virial Balance, & TEGR Exterior Unification: PASS
+  Symbolic: L1=-(Phi T00 + Psi Tii) (True), force density exact (True), TEGR & c3=+1 Poisson sources exact (True, True), cavities (shell 2/3, bag 3/4) & pure-rad (2x, gam=1/2) exact (True)
+  Global C^inf even-Chebyshev 3D Q-balls on [0,35] (mass ratio 13.69x): w=0.85 (E=63.63, grad=20.2%, scalar_ode_res=4.23e-12, int(Tii)/E=6.90e-15, core (Phi-Psi)/G=-9.85, ext M_Phi/M_Psi=1.000000000000); w=0.62 (E=871.29, grad=13.7%, scalar_ode_res=3.85e-10, int(Tii)/E=4.70e-14, core=-32.99, ext=1.000000000000)
+
+[P20B] Live Wave-Field Free Fall & Deflection (Zero Imposed Geodesic Law): PASS
+  Live 3+1D Q-ball (max dH/H=4.20e-07 < 1e-6, rev=2.51e-15): TEGR a_z/g=-0.99787, clock-only=-0.99684, ruler-only=-0.00104 (Psi cancels live!)
+  Non-virial ruler-only control (Phi=0, Psi=gz): eq scale=1.00 -> (dP/dt)/(Mg)=-0.00001; compressed scale=1.25 -> +0.09507 (pred -int(Tii)/E=+0.10015)
+  Live massless packet (U=0, zero geodesic axiom, max dH/H=3.38e-08 < 1e-7): momentum rate (dP/dt)/(Eg) TEGR=-1.99861, c3=+1=-1.33241, clock=-0.99931, ruler=-0.99931; centroid a_z/g=-1.95786 vs Shapiro-corrected -1.95899 (rel err=5.78e-04)
+
+[P20C] Live Two-Body Mutual 0PN Free Fall (Shared Flat W=0 Coframe, Zero External Field): PASS
+  Grid Nr=44xNz=180 (dr=dz=0.30), DST-I+Thomas solver, predictor-synchronized O(G^0) source & centroids, max rim-omitted mass (all paired+control solves)=3.11e-06 (<1e-5, paired init=4.25e-07)
+  TEGR R0=14 (M1=63.68, M2=103.81, M2/M1=1.6301): a1/Newt=0.99770 (self/net=1.33e-04), a2/Newt=0.99736, approx action-reaction=1.00035
+  TEGR R0=18: a1/Newt=0.99758 (self/net=1.79e-03), a2/Newt=0.99723, approx action-reaction=1.00035; 1/R^2 scaling R14->R18: a1=1.00013, a2=1.00013
+  Pos-elast c3=+1 live 2-body control (R0=14): a1/Newt=1.49421, a2/Newt=1.49463 (predicted G_eff/G=1.50000)
+  Scope note: quasi-static 0PN linearized TEGR/NGR constraints on imposed W=0 flat brane with two distinct scalar species and O(G^0) flat-background sources (boundary-rim columns omitted); 1PN/2.5PN retardation, nonlinear TEGR/GR, spinor-torsion coupling, and CC balance remain open for Items 2-4.
+
+OVERALL: 3/3 PASS | all_exec_ok=True | run_valid=True

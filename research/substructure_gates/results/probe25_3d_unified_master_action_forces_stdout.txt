@@ -1,0 +1,19 @@
+=== PROBE 25 (STAGE 2, v3): UNIFIED 4-SECTOR MASTER ACTION & EMERGENT MULTI-FORCE VERIFICATION ===
+version=probe25_v3 | sha256=49593e23de5eabfa | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+
+[P25A] PASS=True | Coupled L_sph metric-var + TEGR+GM+EM=True 4-form_eom+bc=True onshell_Lorentz=True
+  Full 3-Tetrad chi(x,y,z) + ZAMO: xi=1 self_adj & op_eq, g_grav=(1.0, 1.0, 1.0), g_EM=2.0 | xi=0 MUST-FAIL non-self-adj g_grav=(0.0, 1.0, 2.0)
+  Derived Poisson boosts handed to P25B: c3=+1 -> 1.500x | kinetic-q (ac=0.25) -> 1.125x (gamma=0.7778)
+
+[P25B] PASS=True | 3D coupled Q-balls (M1=63.68, M2=103.81, Q_match_diff=0.00e+00, Pois_FD=3.94e-14)
+  Live 2-body (a1_mut/Newt, a2_mut/Newt): Grav=(+0.9898, +0.9899) | Coul(+Q,+Q)=(-0.9957, -0.9964) | Coul(+Q,-Q)=(+0.9958, +0.9964)
+  Tuned Balance & Sweep: hover=(-0.00477, -0.00456, dt/2=6.00e-04) | Opp_2x=(+1.9830, +1.9835) | 0.5q=(+0.7412) 1.5q=(-1.2483)
+  Inv-sq (R=12 vs 14): p_grav=(-2.000, -1.999) p_coul=(-2.000, -2.000) | MUST-FAIL: c3=+1=(+0.4924) kinetic_q=(+0.1194)
+  Live Landau v x B vs v x Bg (Bz=0.005): B(q->-q)=-1.00000 Bg(q->-q)=+1.00000 Bg(v->-v)=-1.00000 | filter(+Q)=+0.00603 (sig7/sig5=+0.476), filter(-Q)=-1.99339
+
+[P25C] PASS=True | 5D Geo-3 KK-photon (vertexBVP=7.32e-05, bench=3.44e-06, 3ch_N640=1.56e-05, ferm_N91=8.90e-04)
+  Long (10 H0): V_LL=1.00000000 V_RR=1.00000000 V_LR=1.00000000 | Broken-Meissner SL MUST-FAIL: M0=0.9726 g0L^2/g0R^2=0.68490
+  Short (0.5 H0): V=(2.3317, 1.1384, 0.6241) F=(3.8115, 1.3520, 0.2329) (Gram=0.7498) | Cond. EFT (10 TeV): H0=2.46e-19 m (m_toy=54.4 GeV)
+  5D Bilayer Millikan (FFT Dz): a_grav=-0.98313g a_em=+0.98391g | hover(aw=0) a=+0.00100g dp/dt=-0.00869mg (comm=-0.00869, Pneg0=-2.3e-15, PnegT=5.53e-07, T4_dt2=1.13e-04, Strang=4.000) | aw=1 MUST-FAIL=-4.3401g
+  5D Geo-3 ZAMO Spin Scan (orbital shift retained): g_EM=2.000000 g_grav_rest(xi=1)=1.000000 (ratio=2.000000) | qB1 scan err=1.04e-13 (NR-0.85%), qB2 rel err=4.90e-14 (NR-7.43%) | cancel(xi=1)=-1.14e-11 (expmT2000=1.57e-11) | MUST-FAIL(xi=0) qB1=+0.99163 qB2=+0.93507
+  Stage1 kap>=0 parametric scale estimates: Bohr(1e-32)=5.36e-12 Nuc(1e-32)=0.015 Nuc(Pl)=3.92e-40

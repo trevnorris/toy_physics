@@ -25,6 +25,8 @@ The [live-contact correction](../../software/stage1_solver/reports/force_live_ba
 
 **Standing rule from the user, 27 November:** substrate time `t` evolves all brane/bulk, drainage, conversion-front, contact and wave dynamics. Operational time `τ` measures a physical clock's ticks. Never impose particle time dilation or a GR metric factor on the substrate PDEs. State substrate-time phase/group propagation speeds and local oscillator frequency responses separately; an optical `B/A` does not determine clock `A`.
 
+**Standing rule from the user, 10 December:** Do not spend work solving problems that already have known textbook solutions; known solutions may be used only as brief calibration baselines. Focus every new investigation on open, non-trivial questions unique to our specific brane/bulk assembly.
+
 Light, gravity and electromagnetism are observable behaviors to explain through the organization and motion of one underlying material. Their equations tell us what a deeper material law must reproduce. When several microscopic arrangements fit the same observation, propose a physically motivated local rule, say what was assumed, and test a prediction that distinguishes it from the alternatives. Use the same rule across mouths, radii and sectors. A result earns explanatory weight when a second outcome follows without having been supplied as an input. This is the user's standing research direction. [Research instructions](../../AGENTS.md#standing-direction-for-the-common-medium-research)
 
 ## Material phases for the force calculations

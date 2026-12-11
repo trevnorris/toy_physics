@@ -1,0 +1,21 @@
+=== Probe 21: Strong-Field Flat-Brane (W = 0) Teleparallel Horizon Dichotomy & Born-Infeld Ceiling Kill Test ===
+script_sha256: e3374a4219f0610e75107e1091ead0c8a524544993b88f894c1a1b8356cc3ecb
+
+[P21A] Horizon Strain Dichotomy, Grain-Torque Lock, & Pure-TEGR Calibration: PASS
+  TEGR calibration: static/PG EL=0 (True, True), R=-T+B (True), K=48M^2/r^6 (True), 2PN=11.7809724509 vs 15pi/4=11.7809724510 (rel err=2.54e-12)
+  Horizon dichotomy: static T->+oo at r->2M (True); PG flat-slice T==0 identically (True) with finite t^2=v^2=-9M/(2r^3) (|strain(2M)|=0.5625, a^2=0)
+  Antisymmetric f(T) torque lock: naive diag=1 nonzero, static good=0, PG good=1 (E_[01]=-v/r -> forces T=const, stealth T=0)
+
+[P21B] Complete Born-Infeld f(T) Interiors (cap vs. soft) & PG Strain Control: PASS
+  Weak-field immunity: ZERO 1PN/2PN shift (True), O(u^5..u^7) exact (True), deflection coeff=-8.53333334 vs -128/15 (rel err=2.50e-10)
+  BI cap (f''>0, k=-1/lam): photon-sphere b_crit shift -0.0160%/-0.1610%/-1.7715% (lam=100/10/1); regular j=0 at r=1.9840/1.9238/1.7528 continues to r=1e-5 with NO horizon (B->1, A=2.19e-45/4.77e-06/0.0727 > 0, T/lam->0.5), ending in softened NAKED SINGULARITY K*r^2/lam=7.9986/7.9996/7.9999 -> 8
+  BI soft (f''<0, k=+1/lam): photon-sphere b_crit shift +0.0159%/+0.1581%/+1.4715%; smooth throat r_th=2.0241/2.1328/2.5225 (A=0.0494/0.1442/0.3342, K_th=12.29 at lam=1), approaching finite-radius NAKED SINGULARITY (sampled at h=-0.9999: Delta_l=0.1357/0.2427/0.2439, A=0.0048/0.0403/0.2033 > 0, K=4.57e+26 at lam=1)
+  PG positive strain L=T+c4(v^2)^2: T_PG drops out (True), incompatible with v=sqrt(2M/r) (True)
+
+[P21C] Full 17x17 Consistent-Order On-Shell Eikonal Kill Wall & Surviving Ceilings: PASS
+  All-terms local-Lorentz & on-shell 17x17 Douglis-Nirenberg symbol: GW sign (True), exact symplectic Tr2 (True), constrained Block1 det (True), on-shell BI 17x17 rank drop (12->10) & psi=1 total-source conservation for BOTH cap & soft (True), exact c_perp^2 = -1/(2*(h+j)) < 0 everywhere (True) -> ELLIPTIC INSTABILITY kills BOTH BI branches!
+  Weak-field kinetic coeff C_t^2~16M^2/r^4 (True); PG stealth zero d_t kinetic & T'=0 (True)
+  Survivors: R_eff=-T+B_div Lorentz-invariant (True); EiBI Palatini ceiling (0 extra DOFs, GR limit=True) has FINITE-proper-time bounce at x=-1 (kap<0) for rad & dust (True, True) vs. INFINITE-proper-time loitering at x=3 (kap>0, rad: True)
+  Scope note: spherical symmetry, high-k 16-component eikonal perturbations on static on-shell backgrounds, and homogeneous collapsing cores (vacuum EiBI retains Schwarzschild's central singularity); Kerr tetrads, 3+1D coupled matter+EiBI collapse, spin-1/2 axial torsion (Item 3), and CC balance (Item 4) remain open.
+
+OVERALL: 3/3 PASS | all_exec_ok=True | run_valid=True

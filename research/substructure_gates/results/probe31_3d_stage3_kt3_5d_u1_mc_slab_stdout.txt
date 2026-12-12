@@ -1,0 +1,12 @@
+=== PROBE 31 (STAGE 3, KILL-TEST KT-3, v3): NON-PERTURBATIVE 5D COMPACT U(1) MONTE CARLO OF EMBEDDED N=6..10 SLAB ===
+version=probe31_v3 | sha256=b59b108d34af91df | c_sha256=ee491e9b54a17d68 | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+Scope: pure compact U(1) 5D Wilson MC (distinct per-chain SplitMix64-seeded persistent xoshiro256**, exact small-kappa rejection + stable Best-Fisher + 3x OR + exact detailed-balance topological flux shifts, 10-block jackknife + joint-block correlated fixed-vol fit, matched-budget walls, L4=6->8->10 FSS, pure-bulk controls, full 5x5 excited Neumann susceptibility matrix). Lattice-scale M_d sensitivity (p_hat*a >= 0.618) and equal-time matrix positivity do NOT establish an IR photon mass bound or asymptotic S-matrix pole count. Open: KT-4 emergent weak/strong, KT-5 dynamical Volovik q, KT-6 microscopic SO(3,1)/moduli/G/0PN.
+
+[P31A] PASS=True | SymPy 4/4=True | vM 5-pt max|z|=1.32 | Flux-DB 18 moves max|dS|=7.0e-13 | 4D Calib (L4=6): Coulomb b=1.15 chi_o1=0.788+-0.002 (hot=0.789, dip=0.491, mon=0.0078) vs Confined MUST-FAIL b=0.85 chi_o1=+0.019 (mon=0.2212, c2=0.809)
+
+[P31B] PASS=True | Bulk ctrl L6 chi_o1=+0.0266 | Phase Scan (L4=6, Lw=16, b_bulk=0.40): Confined b=0.70 1/a=+0.63 (mon=0.272, c2=0.987) | Dim-Crossover b=0.85 1/a=40.70 | Path A QED b=1.02 N=(6,7) -> 1/a=(56.75, 66.20) [target 60.77] | EW b=1.10 N=(9,10) -> 1/a=(95.32, 106.17) [target 103.98]
+  Matched-Budget Walls (sum_bp=3.72, sum_bt=3.10, hot_cooled): Sharp 1/a=56.98 (mon_edge=0.0044) -> dw=(0.8, 1.5, 2.0) 1/a=(51.27, 46.19, 41.54), mon_edge=(0.0183, 0.0441, 0.0620)
+  Stretch & Interlayer Decoupling (N=6): secant dln(1/a)/dsig (0.05, 0.25)=(1.218, 1.143), beta_a_secant=(-0.529, -0.580) | sig=2.50 DECOUPLED MUST-FAIL (cold/hot): pt=(0.170, 0.171), mon_perp=(0.2589, 0.2577), KK1 o_in=(+0.68+-0.32, +0.11+-0.24)
+
+[P31C] PASS=True | Multi-Size FSS (L4=6->8->10, Lw=16, N=6): Sharp cold/hot 1/a=(56.76/56.91, 56.69/56.68, 56.89/56.84) -> amp_16=56.56+-0.45 (M_d^2=-0.0020+-0.0038, chi2/1=0.19, nom M_d<0.087 a^-1; slab_only=56.66; fixed-L10 corr-JK amp=56.16+-0.24, M_d^2=-0.0053+-0.0022); 5x5 KK eig_min(L10)=1.801+-0.073, m_diag=(0.511, 0.974, 1.386, 1.746, 1.997); mon_exp=294x; L8 c2/c3=0.051/0.011
+  Matched Smooth dw=1.5 FSS: 1/a=(45.83, 46.24, 45.88) -> amp=45.91+-0.67 (M_d^2=-0.0011+-0.0082, chi2/1=0.59) | Pure-bulk L8 chi_o1=-0.0346 | Confined L8 chi_o1=+0.009 (c2=1.024) | External 2L QED RG: N=6 -> 132.84, N=7 -> 142.47 (obs 137.04)

@@ -1,0 +1,389 @@
+{
+  "probe_version": "probe32_v4",
+  "script_sha256": "e8bcf54c8f9237be75b12f10a1ce665d4321e5476b949f6405e45c7f42dd1174",
+  "elapsed_seconds": 158.79019331466407,
+  "warnings_count": 0,
+  "all_modules_executed_ok": true,
+  "n_passed": 3,
+  "n_total": 3,
+  "run_valid": true,
+  "modules": {
+    "P32A": {
+      "passed": true,
+      "sympy_p32a": {
+        "slab_5d_maxwell_zero_mode_bc_consistent": true,
+        "slab_4d_to_3d_midpoint_coth_identity_exact": true,
+        "structured_bessel_maxwell_exact": true,
+        "bessel_rim_spiral_causal_exact": true
+      },
+      "slab_4d_to_3d_crossover": {
+        "h0_layers": 6.0,
+        "n_layers": 6,
+        "image_sum_vs_coth_max_rel_err": 2.6505816859012657e-11,
+        "kk_sum_vs_coth_max_rel_err": 1.9619260300821352e-16,
+        "continuum_3c_neumann_midpoint_pass": {
+          "slope_short_4d_regime": -1.9943305791332633,
+          "slope_crossover_regime": -1.1193784077650895,
+          "slope_long_3d_regime": -1.0000000000000657,
+          "ratio_to_3d_coulomb_at_5h0": 1.0000000000000455
+        },
+        "discrete_n6_slab_pass": {
+          "kk_masses_lattice": [
+            0.0,
+            0.5176380902050415,
+            0.9999999999999999,
+            1.414213562373095,
+            1.7320508075688772,
+            1.9318516525781366
+          ],
+          "g22_uv_completeness_slope_r1e4": -1.0001792323237992,
+          "g22_kk_decay_slope_r0p35_to_0p70": -1.4935882333419277,
+          "g22_slope_long_3d_regime": -1.0000000348320033,
+          "g22_ratio_to_3d_coulomb_at_5h0": 1.0000000241437097,
+          "g05_crossface_ratio_at_r1": 0.2657390108211203,
+          "g05_crossface_slope_long_3d": -0.9999995148557164,
+          "g05_crossface_ratio_to_3d_at_5h0": 0.999999663723604
+        },
+        "unconfined_4d_bulk_mustfail": {
+          "slope_short": -2.0,
+          "slope_long": -2.0,
+          "ratio_to_3d_coulomb_at_5h0": 0.06366197723675814
+        },
+        "broken_dirichlet_higgs_midpoint_mustfail": {
+          "slope_short": -2.002845894080412,
+          "slope_long": -23.661800709135996,
+          "ratio_to_3d_coulomb_at_5h0": 3.014034550780205e-07
+        }
+      },
+      "structured_photon_race": {
+        "exact_bessel_m1_sigma1_j1zero4": {
+          "k_perp_over_omega": 0.3,
+          "aperture_kperp_R": 13.323691936314223,
+          "vg_analytic_kz_over_omega": 0.9539392014169457,
+          "vz_beam_avg_num": 0.9539392014169458,
+          "max_poynting_speed_num": 1.0000000000000002,
+          "max_abs_interior_vphi_num": 0.7612383688082406,
+          "jz_over_u_at_j1zero4_num": 0.04606079858305332,
+          "jz_over_u_at_j1zero4_exact": 0.04606079858305434
+        },
+        "giovannini_2015_benchmark": {
+          "published_kp_over_k": 0.0045,
+          "published_L_m": 0.8,
+          "published_fixed_det_delay_um": 8.10012302085994,
+          "published_exp_delay_um": 7.7,
+          "published_exp_err_um": 0.8,
+          "cone_4mrad_1m_fixed_det_delay_um": 8.000053333567791,
+          "cone_4mrad_1m_fixed_det_delay_fs": 26.685305517485006,
+          "cone_4mrad_1m_equal_time_lag_um": 7.999989333318247
+        },
+        "live_3d_maxwell_race": {
+          "grid_shape": [
+            48,
+            48,
+            64
+          ],
+          "t_race": 3.2,
+          "k0": 3.141592653589793,
+          "w0_focus": 1.6,
+          "ref_v_live": 0.9999999993974243,
+          "ref_energy_rel_err": 5.656166638762049e-16,
+          "ref_div_rel_err": 0.0,
+          "focused_v_live": 0.9802851181745703,
+          "focused_spectral_vg_pred": 0.9802851182371538,
+          "focused_v_vs_pred_err": 6.2583493942725e-11,
+          "focused_lag_behind_ref": -0.06308761984702871,
+          "focused_max_poynting_speed_t0": 1.0000000000000002,
+          "focused_max_poynting_speed_tT": 1.0000000000000002,
+          "focused_max_abs_rim_vphi_tT": 0.9874793261444882,
+          "focused_jz_over_u_t0": 0.3200456592513098,
+          "focused_jz_over_u_tT": 0.32004565580257227,
+          "focused_inv_omega_mean": 0.32004566138570645,
+          "focused_classical_jz_over_u_inv_omega_ratio_tT": 0.999999982555195,
+          "focused_helicity_rel_err": 0.0,
+          "focused_energy_rel_err": 0.0,
+          "focused_div_rel_err": 4.579142471625424e-16,
+          "focused_w_rms_t0": 1.6473427329448367,
+          "focused_w_rms_tT": 1.7632836181651754,
+          "focused_diffraction_growth_ratio": 1.0703805485656768,
+          "rk4_same_headline_packet_t0p6_l2_rel_err": 6.548837554925648e-08
+        }
+      }
+    },
+    "P32B": {
+      "passed": true,
+      "sympy_p32b": {
+        "ranada_hopfion_maxwell_and_null_exact": true,
+        "ranada_hopfion_energy_momentum_and_rms_exact": true,
+        "townes_eh_and_born_infeld_kerr_exact": true
+      },
+      "hopfion_live_knot": {
+        "traces_certified": true,
+        "gauss_link_t0": -1.0000411247891776,
+        "gauss_link_t0p5_advected": -1.0000403913361262,
+        "gauss_link_unlinked_ctrl": 3.451122701240795e-20,
+        "max_loop_closure_err": 2.37597710802994e-11,
+        "min_loop_arc_length": 6.97791089353814,
+        "min_seed_advection_disp": 0.49999999999999994,
+        "energy_analytic_t0": 19.739208802178716,
+        "energy_80cube_t0": 19.73897458583092,
+        "energy_80cube_rel_err": 1.7998471315479166e-16,
+        "helicity_80cube_t0": -9.862748636011382,
+        "helicity_80cube_rel_err": 0.0,
+        "core_l2_err_48cube_l16": 0.004226103979982189,
+        "core_l2_err_64cube_l16_fixed_box": 0.0002684672312725661,
+        "core_l2_err_80cube_l20_fixed_dx": 0.00014491921723329637,
+        "max_poynting_speed_t0p5": 1.0000000000000002,
+        "r_rms_centroid_t0_80cube": 0.9992024219402229,
+        "r_rms_centroid_t0p5_80cube": 1.0889891899289845,
+        "r_rms_centroid_spread_ratio": 1.0898584371066837,
+        "r_rms_centroid_analytic_pred": 1.0897247358851685
+      },
+      "beam_splitter_lab_confrontation": {
+        "bs1_plus_bs2_recomb_pass": {
+          "u_det1": 0.999999999999999,
+          "u_det2": 0.0
+        },
+        "bs1_plus_bs2_armb_blocked_pass": {
+          "u_blocked": 0.49999999999999967,
+          "u_det1": 0.24999999999999975,
+          "u_det2": 0.24999999999999975
+        },
+        "bs1_only_10m_vs_48m_classical_mustfail": {
+          "t_arrive_10m_ns": 33.3564095198152,
+          "t_arrive_48m_ns": 160.11076569511297,
+          "gate_capture_frac_arm_a": 0.9999994259226438,
+          "gate_capture_frac_arm_b": 0.9999994259226438,
+          "unaligned_zero_delay_overlap": 0.0,
+          "u_arm_a": 0.49999999999999983,
+          "u_arm_b": 0.49999999999999983,
+          "helicity_frac_arm_a": 0.5,
+          "helicity_frac_arm_b": 0.5,
+          "g2_classical_min": 0.9999999999999997,
+          "g2_classical_10pct_ripple": 1.019813865993416,
+          "jacques_2007_48m_alpha_exp": 0.12,
+          "jacques_2007_48m_alpha_err": 0.01,
+          "classical_matches_antibunching": false,
+          "helicity_stays_integer": false
+        },
+        "compact_u1_plaquette_phase_2ev_photon": {
+          "lambda_m": 6.199209917861639e-07,
+          "e_field_v_per_m": 190237.36846228625,
+          "theta_plaquette_rad": 1.6641635629323422e-58,
+          "wilson_cos_nonlinearity_rel": 2.3078669701597234e-117
+        }
+      },
+      "light_bullet_kill_wall": {
+        "townes_bvp": {
+          "bvp_success": true,
+          "u0_center": 2.2062008646504925,
+          "i_townes_rmax14": 1.8622555207258022,
+          "i_townes_rmax18": 1.8622555204908113,
+          "r_end_rmax18": 17.936992922492482,
+          "u_end_rmax18": 2.7533895150266573e-08,
+          "box_conv_rel": 1.2618618284630008e-10,
+          "max_offknot_ode_resid": 8.03026534157425e-11
+        },
+        "single_photon_power_10cyc_w": 1.549618346922211e-05,
+        "n2_required_townes_m2_w": 3.6751692328370177e-09,
+        "n2_qed_eh_headon_ort_m2_w": 1.5547281239321494e-37,
+        "n2_qed_eh_headon_par_m2_w": 8.88416070818371e-38,
+        "n2_planck_bi_headon_m2_w": 5.765817878812265e-124,
+        "pvlas_kcm_meas_t2": 1.92e-23,
+        "pvlas_kcm_err_t2": 2.72e-23,
+        "pvlas_kcm_95cl_t2": 7.2512e-23,
+        "n2_pvlas_mag_biref_95cl_equiv_m2_w": 3.039478286289957e-37,
+        "log10_shortfall_vs_qed_headon": 28.37362288739895,
+        "log10_shortfall_vs_planck_bi_headon": 114.80441642162491,
+        "log10_shortfall_vs_pvlas_95cl_aniso_equiv": 28.08247829693486
+      }
+    },
+    "P32C": {
+      "passed": true,
+      "sympy_p32c": {
+        "cs5_vanishes_flat_zero_mode": true,
+        "cs5_aw_exposure_and_wall_vanishing_mode_exact": true,
+        "cs5_callan_harvey_inflow_exact": true,
+        "maxwell_background_admissible_exact": true,
+        "exposed_aw_signed_birefringence_3rd_order_exact": true,
+        "pi0_anomaly_and_bar_wiese_exact": true,
+        "consistent_bdy_coeff_factor": -8,
+        "covariant_inflow_coeff_factor": -24,
+        "bardeen_zumino_ratio": 3
+      },
+      "callan_harvey_live_5d_spectral_flow": {
+        "n_layers_slab": 6,
+        "maxwell_admissible_fields": {
+          "sympy_landau_ramped_maxwell_verified": true,
+          "flux_quanta_z_ramped": 1.0
+        },
+        "landau_degeneracy_check_nx12_nw6": {
+          "flux_quanta_tested": [
+            1,
+            2,
+            3
+          ],
+          "plaquette_flux_measured": [
+            1.0000000000000002,
+            2.0,
+            3.0
+          ],
+          "n_zero_total": [
+            2,
+            4,
+            6
+          ],
+          "n_left_face_chi_pos": [
+            1,
+            2,
+            3
+          ],
+          "n_right_face_chi_neg": [
+            1,
+            2,
+            3
+          ],
+          "min_abs_face_chirality": [
+            0.997491860071613,
+            0.9466740933332748,
+            0.7934515293528362
+          ],
+          "next_landau_level_gaps": [
+            0.6837466911632509,
+            0.48265065416877173,
+            0.23583008224433893
+          ]
+        },
+        "topological_geo3_1flux_B1_T25_pass": {
+          "n_x": 6,
+          "n_w_layers": 6,
+          "n_mag_flux_quanta": 1,
+          "plaquette_flux_measured": 1.0,
+          "delta_q_L": -1.0055080120804405,
+          "delta_q_R": 1.0055080120873754,
+          "bulk_jw_posw_integral": 1.0055080120844537,
+          "continuity_jw_vs_dqR_err": 2.921662911603562e-12,
+          "total_5d_charge_cons_err": 6.934897101018578e-12,
+          "face_chiral_separation": 0.9957538256250456
+        },
+        "topological_geo3_1flux_B1_adiabatic_T50": {
+          "n_x": 6,
+          "n_w_layers": 6,
+          "n_mag_flux_quanta": 1,
+          "plaquette_flux_measured": 1.0,
+          "delta_q_L": -1.0014558493752475,
+          "delta_q_R": 1.0014558493912773,
+          "bulk_jw_posw_integral": 1.0014558493840557,
+          "continuity_jw_vs_dqR_err": 7.221556685976793e-12,
+          "total_5d_charge_cons_err": 1.602984411874786e-11,
+          "face_chiral_separation": 0.9957538256250456
+        },
+        "topological_geo3_1flux_B2_pass": {
+          "n_x": 12,
+          "n_w_layers": 6,
+          "n_mag_flux_quanta": 2,
+          "plaquette_flux_measured": 2.0,
+          "delta_q_L": -1.997668339282427,
+          "delta_q_R": 1.9976683393028907,
+          "bulk_jw_posw_integral": 1.9976683392930208,
+          "continuity_jw_vs_dqR_err": 9.869882688917642e-12,
+          "total_5d_charge_cons_err": 2.0463630789890885e-11,
+          "face_chiral_separation": 0.9685498342638296
+        },
+        "null_ez0_control": {
+          "n_x": 6,
+          "n_w_layers": 6,
+          "n_mag_flux_quanta": 1,
+          "plaquette_flux_measured": 1.0,
+          "delta_q_L": 1.4779288903810084e-12,
+          "delta_q_R": 1.5916157281026244e-12,
+          "bulk_jw_posw_integral": -2.433554785000554e-13,
+          "continuity_jw_vs_dqR_err": 1.8349712066026797e-12,
+          "total_5d_charge_cons_err": 3.069544618483633e-12,
+          "face_chiral_separation": 0.9957538256250456
+        },
+        "trivial_bulk_no_chiral_faces_mustfail": {
+          "n_x": 6,
+          "n_w_layers": 6,
+          "n_mag_flux_quanta": 1,
+          "plaquette_flux_measured": 1.0,
+          "delta_q_L": -0.005405783207038439,
+          "delta_q_R": 0.005405783213973336,
+          "bulk_jw_posw_integral": 0.005405783210874044,
+          "continuity_jw_vs_dqR_err": 3.099292524011421e-12,
+          "total_5d_charge_cons_err": 6.934897101018578e-12,
+          "face_chiral_separation": 0.00723885246797603
+        }
+      },
+      "exposed_aw_live_birefringence": {
+        "zero_ramp_control": {
+          "dop853_success": true,
+          "k0": 4.39822971502571,
+          "delta_phi": 0.0,
+          "theta_sim_rad": 0.0,
+          "theta_pred_leading_rad": -0.0,
+          "theta_pred_wkb3_rad": -0.0,
+          "theta_abs_err_vs_leading": 0.0,
+          "theta_abs_err_vs_wkb3": 0.0,
+          "energy_rel_change": 1.6703367204500998e-15,
+          "work_balance_rel_err": 1.6703367204500998e-15,
+          "dop853_vs_rk4_rel_err": 3.7637931348954246e-07
+        },
+        "exposed_ramp_k1": {
+          "dop853_success": true,
+          "k0": 4.39822971502571,
+          "delta_phi": 0.6,
+          "theta_sim_rad": -0.3004276669199649,
+          "theta_pred_leading_rad": -0.3,
+          "theta_pred_wkb3_rad": -0.3003562582669682,
+          "theta_abs_err_vs_leading": 0.0004276669199649308,
+          "theta_abs_err_vs_wkb3": 7.140865299670729e-05,
+          "energy_rel_change": 1.6048552288778122e-05,
+          "work_balance_rel_err": 2.3805739054030815e-15,
+          "dop853_vs_rk4_rel_err": 3.777246891663527e-07
+        },
+        "exposed_ramp_k2": {
+          "dop853_success": true,
+          "k0": 6.911503837897545,
+          "delta_phi": 0.6,
+          "theta_sim_rad": -0.30015492277747763,
+          "theta_pred_leading_rad": -0.3,
+          "theta_pred_wkb3_rad": -0.3001442698767061,
+          "theta_abs_err_vs_leading": 0.0001549227774776396,
+          "theta_abs_err_vs_wkb3": 1.0652900771512819e-05,
+          "energy_rel_change": 1.1101208161926814e-09,
+          "work_balance_rel_err": 6.139654366683578e-14,
+          "dop853_vs_rk4_rel_err": 5.473868316594607e-07
+        },
+        "freq_independence_diff_rad": 0.0002727441424872912,
+        "planck_2020_biref_meas_deg": 0.35,
+        "planck_2020_biref_err_deg": 0.14,
+        "planck_2020_biref_meas_rad": 0.006108652381980153,
+        "planck_2020_2sig_ref_g_delta_phi": 0.02199114857512855
+      },
+      "kt4_pi0_anomaly_bridge": {
+        "exp_gamma_ev": 7.8,
+        "exp_err_ev": 0.12,
+        "nc_3_pass": {
+          "gamma_ev": 7.74931435559359,
+          "rel_err_vs_exp": 0.00649815953928329,
+          "z_score_vs_exp": -0.42238037005341383
+        },
+        "nc_1_fixed_charges_mustfail": {
+          "gamma_ev": 0.8610349283992876,
+          "factor_below_exp": 9.058865956228557,
+          "z_score_vs_exp": -57.82470893000594
+        },
+        "nc_2_fixed_charges_mustfail": {
+          "gamma_ev": 3.4441397135971505,
+          "factor_below_exp": 2.264716489057139,
+          "z_score_vs_exp": -36.298835720023746
+        },
+        "bar_wiese_anomaly_shifted_control": {
+          "gamma_nc1_shifted_ev": 7.74931435559359,
+          "gamma_nc5_shifted_ev": 7.749314355593587,
+          "max_diff_vs_nc3_ev": 3.552713678800501e-15
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+=== PROBE 27 (STAGE 3, MYSTERY #2, v5): SLAB BENDING (W=0) & THICKNESS RIGIDITY IN HYBRID 1C ===
+version=probe27_v5 | sha256=2292377f67da2088 | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+Scope: conditional EFT tests importing 1C c_grain=16.0 (Lam_grain=7.695 M_Pl) & Stage-2 Geo-3 profiles Z(w), M(w); P27A varies F(sigma) R (teleparallel requires F(sigma) B); P27C shear GW test verifies the bulk EOM & w=0 jump for a 5D metric-coupled continuous-h_ij elastic action (k=1, alpha_s=0.2; inviscid limit = vanishing traction / ideal fluid). Link origin, absolute G, asymmetric-Z(w) static W, Z(w)/alpha_EM, dynamical Volovik q, & two-mouth free fall remain open.
+
+[P27B] PASS=True | Geo-3 fermion: m0=0.018551 | sep beta_m=-5.2013 (grid=7.22e-08, box=6.07e-05) | joint beta_m=-1.0007 (grid=4.68e-07, box=6.32e-04)
+  Unsubtracted ph MUST-FAIL (Weyl=-1.8054, grid=-1.8565): (-9.12 .. -118.55) -> 10TeV=-1.69e+15
+  Bulk-Subtracted Krein PASS (0 mask, Lam=16 grid=6.09e-04 box=1.55e-05): Lam=16 dc=(+2.3064, +0.3842) | Lam=64 xL=(+59.26/+67.92, +6.13/+6.10)
+  1C Dilution (c_grain=+16, Lam_g/Mpl=7.695): xiH_joint(16)=-0.0660 [g=1.05e-03, b=1.14e-05], (32,64)=(-0.0725, -0.0520) | xiH_sep(16): L32=-3.67e-05 [g=5.25e-04], L48=-3.72e-05 [b=1.37e-02], inf_est=-3.74e-05
+  10TeV HK Extrapolations: joint xiH=-4.94e-15 (massless beta_src=0: slip_b=2.44e-13, alpha_w_b=49.38) | sep xiH=-1.35e-18
+
+[P27A] PASS=True | Bulk-Pressure Trap: clamp MUST-FAIL alpha_w=+1.00 (da/g=-5.20) | local-clock/self-bound alpha_w==0 exact=True
+  Illustrative Single-Kink Gap (phi^4 N=800): evW=-2.98e-05 (conv=4.00x) | evH=1.499934 (0.7500*m_b^2, err=4.42e-05) | cont=2.0000
+  3D BVP Matched-Sep (SymPy=True, bm=-5.20, xi=-3.67e-05; gapped gates |gam-1|<1e-7, |eta|<5e-5, |sig/Phi|<5e-7): mH=0 MUST-FAIL gamma=1.000382 eta_WEP=+1.9287 |sig/Phi|=10.40 (sep floor=5.41e+16) | mH=2.0 r=10 PASS gamma=1.00000000 eta_WEP=+1.67e-05 |sig/Phi|=1.53e-07 (eta_err=4.62e-03->1.15e-03)
+  3D BVP Matched-Joint (bm=-1.00, xi=-0.0660): mH=0 MUST-FAIL gamma=1.1354 eta_WEP=+1.0134 |sig/Phi|=2.05 | mH=2.0 r=10 PASS gamma=1.00000000 eta_WEP=+6.24e-07 |sig/Phi|=2.97e-08 (eta_err=4.58e-03->1.14e-03)
+  Matched Physical Scales & Source Geometry: 10TeV-joint (m_eff/mH=0.562, m_eff*1fm=2.85e+04, sig_nuc=1.60e-19, |sig/Phi|_surf: rEW=0.047, Earth=1.71e-24) | 10TeV-sep (m_eff*1fm=5.07e+04, sig_nuc=8.32e-19, |sig/Phi|_surf: rEW=0.242, Earth=8.88e-24) | Thin-LamH0=32-Mpl-joint (sig_nuc=4.40e-77, |sig/Phi|_surf: rEW=1.28e-59, Earth=4.70e-82)
+
+[P27C] PASS=True | 4+1D Bulk Acoustic: parity=True Madd=(W:True, H:True) | Stiff c_b=10 PASS (FD=1.30e-04 box=5.85e-06): k=0.2 L12(om=0.02823, Madd=49.19x) | inf(om=0.02800, Madd=50.00x, k^3/2=0.02828)
+  Breathing k=0 Damping: om=(9.9216 -1.2500i) | Soft-Bulk c_b=0.5: trapped=0.4957 + leaky Cherenkov=(0.9977 -0.1151i, res=5.6e-17)
+  Static Dimple & 5D Coupled TEGR GWs (junc=True): elastic_4muk=True (W_el/W_tens@0.1=0.0244) inviscid_static_0=True | Inviscid GW PASS c^2=1.000000 (traceful dV=-3.0) | Metric-Coupled Shear Bulk (k=1,a_s=0.2) MUST-FAIL: cT=5 v_ph^2=1.1952 v_g=1.0043 (>1!) | cT=0.5 om=(0.9746 -0.1729i)

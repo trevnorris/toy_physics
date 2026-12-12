@@ -1,0 +1,12 @@
+=== PROBE 30 (STAGE 3, MYSTERY #3 PART 3 — KT-1 Q3 & KT-2 Q4, v3): BIMETALLIC BENDING W(x) & ELECTRIC-CHARGE WEP ===
+version=probe30_v3 | sha256=6531f18203985bc9 | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+Scope: conditional worldvolume EFT, 1D-w 3C monopole BVP, 3D-r bending BVP, inhomogeneous 1D-w U(1) MF stretching, 2L QED RG, & Probe 27 Geo-3 bulk-subtracted trace at N=6..10 (BOTH K_H=M_Pl^2 canonical & K_H=m_H^2 thick-brane). Open: microscopic bending modulus D_eff, radion stiffness/gap, nonlinear stellar response, KT-3 5D MC embedded m_gamma=0 & helicity modulus, KT-4 SU(2)xU(1)/SU(3), KT-5 dynamical Volovik q, & KT-6 link origin/G/0PN free fall.
+
+[P30A] PASS=True | KT-1 Bimetallic Bending (SymPy 5/5=True: Volovik Sigma_mech==Lam_eff, shift-inv M & I2/Carter-Gregory, local K_* vs free S^3, k^4/k^4 contact): Sym 3C wall M_bimet=+0.0e+00 (defect=1.61e-10) vs P-bal m_phi=1.25x M_bimet=+0.3603 (shift_err=3.2e-15, param c_D=1 R_*=168.60*Hs) & 2.0x I2(0->5)=+4.39->-3.81 | Alg unbal dP=+0.3604
+  3D-r Static Bending BVP: Tensioned bimet PASS slope=-15.43 (W20=2.13e-10) | Tensionless bimet CONTACT slope=-1.00000 (|lapW(10)|=1.93e-22, Sun (W')^2=1.31e-103) | Normal-push MUST-FAIL slope=-0.99989 (1/r fifth force!)
+
+[P30B] PASS=True | KT-2 Electric-Charge WEP beta_alpha (SymPy=True): Path B 10TeV QED (J_10T=0.999842) flat=-0.86729 / sharp-3H=-0.28083 | Path A MF aniso slab: N=6 QED obs=-0.49359 / self-IR=-0.52371 (dln=1.314, fd=1.6e-07), N=9 EW=-0.80105 | Locked crystal RG-only=+0.01240
+  Delamination MUST-FAIL (N=6): sig_delam=2.896645 (0.95x u_t=0.2628, 0.9999x u_t=0.011894, 0.999995x u_t=0.002660 dF=-6.24e-11 -> 1.0001x/1.05x u_t=0.0/0.0) | DD Eq69 Ti-Pt dQ_e=2.00263e-03 (Coul=2.04116e-03) -> req |s'/P'| < (1.52e-12 N6, 9.35e-13 N9, 6.04e-11 RG)
+
+[P30C] PASS=True | KT-2 Probe 27 Geo-3 xi_H at N=(6,7,9,10) vs Calib N=32: xiH_joint=(+0.01606, +0.01679, +0.01884, +0.01805) vs N=32 (-0.06596, sep=-3.667e-05) [N6 joint conv g=1.4e-04, b=1.0e-03; Yukawa err surf=5.0e-05, grad=3.7e-04]
+  Screening (full Eotvos grad): Canonical K_H=M_Pl^2 -> Path A N=6 0-gap eta=4.89e-33 (0.1x=4.89e-32, N=9=1.19e-32; nuc/NS=8.53e-78/3.71e-77) & Path B 10TeV 0-gap eta=2.66e-18 (nuc/NS=1.45e-48/6.30e-48) | Thick K_H=m_H^2 Path B 0-gap eta=1.73e-03 (52um=0.0e+00) | Massless MUST-FAIL orbit eta=6.56e-04 & lin-NS |da/a|=0.46!

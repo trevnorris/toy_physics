@@ -1,0 +1,14 @@
+=== PROBE 29 (STAGE 3, MYSTERY #3 PART 2 — QUESTION 2, v3): ORIGIN OF alpha_EM ~ 1/137 (PATH A vs PATH B) ===
+version=probe29_v3 | sha256=d1299ef995e2faf4 | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+Scope: conditional EFT/RG/lattice-MF/4D-Villain/5D-NDA comparison of Path A (Planck-thin 5D compact U(1) layer phase; brackets use 4D RG targets without thin KK shifts) vs Path B (two-scale 10 TeV emergent 3C sector; sharp-3H window extrapolates Probe 28's m_in/M_b=1 fit). Open: non-perturbative 5D MC embedded-slab m_gamma=0 & helicity modulus, SU(2)_LxU(1)_Y localization, compact Z_6 charge quotient, Probe 27 radion at N=6..9, warped/BKT Path B loopholes, bimetallic W(x), beta_alpha WEP, Volovik q, link origin, G, & 0PN free fall.
+
+[P29A] PASS=True | SM 2-Loop RG (SymPy=True): Pure-QED 1/a(10TeV, Lam_g)=(120.57, 60.77) [2L=0.120, 1L-LP=10^34.85 GeV, dAlpha_had5=0.02786 vs 0.02761] | SM EW (yt(mt)=0.935) 1/a_EM(10TeV, Lam_g)=(125.05, 103.98)
+  Pure-Induced Probe 26 MUST-FAIL (N W(v_*^2)=8, constituent m=v_* Lam_g): monotone max at N=9 is TOTAL=2.9033 vs 60.77 (20.9x shortfall; fixed-mass needs N>=189..366)
+  5D Charged-KK Tower (10 TeV): k=1 pole=2.158e+06 GeV (215.8/H0) | k=2 chiral pole=1.126e+06 GeV (112.6/H0 < Ryutov 147.1!) | Thin N=(6,9,10) k=1 shifts=(1.10, 2.40, 2.86)
+
+[P29B] PASS=True | Path A 5D Compact U(1) MF (SymPy=True): b4c=1.2156, b5c=0.9117 (ratio=0.750000) | exact b_perp_max(1.4)=0.295350 (0.99x u_t=0.0, 1.001x u_t=0.0457, 1.01x u_t=0.143)
+  Inhom MF Slab (b_bulk=0.40, L32->48 conv=0.0e+00, MF ansatz u_edge=0.0): b_in=1.02 N=1,2 CONFINED -> N>=3 ORDERED | QED full-slab tadpole N=(6,7)=(52.83, 61.88) | b_in=1.10 EW tadpole N=(10,11)=(99.94, 110.07) | MUST-FAILs: bulk-deconf u_far=0.895, slab-conf/bulk-ord F=-12.66
+  Monopole & Finite-Slab Diagnostics (embedded m_gam=0 OPEN=True): 4-link plaq exact=0.500 vs spectral LB=0.250 < naive diag=0.6197 | G5_avg(1,6,9)=(0.1156,0.1462,0.1491) vs G4=0.1549 | S_plaq(N=1,2,6,9)=(0.0,0.0,41.5,70.5) | Guth-1980 4D bound (e^2<0.168): EW=True (e^2=0.1209), QED=False (e^2=0.2068, 4.8x inside 4D MC)
+
+[P29C] PASS=True | Path B (10 TeV Thick) Walls (NDA SymPy=True): grain-g5 MUST-FAIL 1/a=2.35e+16 (1.95e+14x overshoot) | NDA Lam_5D flat=7.14e+07 GeV (3.81e-12*Lam_g) / sharp-3H=2.38e+07 GeV | composite window vs Ryutov (1.47e+06 GeV): 48.5x (flat) / 16.2x (sharp-3H) | 5D KK: 1.47x (k=1) / 0.77x (k=2 CLOSED!)
+  Path A (Planck-Thin Layer Phase) Conditional Fit: Lam_5D/Lam_g=(599.7 N=6 QED, 684.2 N=9 EW) | Exact 2L downward IR benchmarks: BMK->84.49, 4D-MC->89.14, Guth-1980->151.05 (roundtrip err=4.8e-13)

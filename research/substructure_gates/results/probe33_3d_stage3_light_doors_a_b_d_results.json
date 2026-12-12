@@ -1,0 +1,722 @@
+{
+  "probe": "probe33_3d_stage3_light_doors_a_b_d",
+  "version": "probe33_v3",
+  "script_sha256": "8957ed961074cf80d6c64217438ad2d702c3d929e01fb821f1fbdde919c6a2d0",
+  "wall_time_s": 28.826995642855763,
+  "warnings_count": 0,
+  "all_exec_ok": true,
+  "passed_count": 3,
+  "total_modules": 3,
+  "run_valid": true,
+  "results": {
+    "p33a": {
+      "passed": true,
+      "sympy_p33a": {
+        "transverse_helicity_action_gauge_shift_and_linear_zero": true,
+        "gp_madelung_and_integer_winding": true,
+        "kelvin_saffman_both_core_laws_vs_relativistic_c": true,
+        "linear_pol_circular_basis_50_50_intensity_projection": true
+      },
+      "gp_superfluid_vortex_tests": {
+        "vertical_50_50_calibrated_barrier": {
+          "barrier_off_control": {
+            "V0": 0.0,
+            "sound_initial_backward_kx_frac": 0.022486305229038845,
+            "sound_initial_excess_E": 0.03337490767773697,
+            "sound_reflected_excess_E": 0.0008530891405835969,
+            "sound_transmitted_excess_E": 0.031655701324171226,
+            "sound_window_sum_over_init_E": 0.9740488506711314,
+            "sound_R_frac_of_windows": 0.026241798860787938,
+            "sound_T_frac_of_windows": 0.9737582011392121,
+            "vortex_dipole_full_domain_cores_t0": 4,
+            "vortex_dipole_full_domain_cores_tT": 4,
+            "vortex_dipole_surviving_count_in_box": 2,
+            "vortex_dipole_transmitted_pos_neg": [
+              1,
+              1
+            ],
+            "vortex_dipole_excess_E_reflected": 0.9775948481236607,
+            "vortex_dipole_excess_E_transmitted": 8.98112535159384
+          },
+          "barrier_on_50_50": {
+            "V0": 2.15,
+            "sound_initial_backward_kx_frac": 0.022486305229038845,
+            "sound_initial_excess_E": 0.03330906431357272,
+            "sound_reflected_excess_E": 0.016890747577124783,
+            "sound_transmitted_excess_E": 0.017090038404336858,
+            "sound_window_sum_over_init_E": 1.0201663325503625,
+            "sound_R_frac_of_windows": 0.49706759538580425,
+            "sound_T_frac_of_windows": 0.5029324046141957,
+            "vortex_dipole_full_domain_cores_t0": 4,
+            "vortex_dipole_full_domain_cores_tT": 0,
+            "vortex_dipole_surviving_count_in_box": 0,
+            "vortex_dipole_transmitted_pos_neg": [
+              0,
+              0
+            ],
+            "vortex_dipole_excess_E_reflected": 1.3667471780676317,
+            "vortex_dipole_excess_E_transmitted": 1.7698188686463783
+          },
+          "note": "Predominantly right-moving Bogoliubov acoustic packet (2.25% backward k_x<0 envelope tail) & d=4.0 dipole on the same V_bs(x); ON split is 49.7%/50.3% of the two selected windows, and zero vortices survive anywhere in the full 32x32 periodic domain at t=T for V0=2.15."
+        },
+        "horizontal_channel_splitter_4_combos": {
+          "runs": {
+            "q_pos_y_neg": {
+              "q_circulation": 1,
+              "y0_initial": -0.4,
+              "upper_winding_int": 0,
+              "lower_winding_int": 1,
+              "upper_excess_E_vs_evolved_blank": -1.1379511967175056,
+              "lower_excess_E_vs_evolved_blank": 7.916885321372779,
+              "core_x_final": 5.897393721965858,
+              "core_y_final": -0.9285650663966974,
+              "norm_rel_err": 2.850664780737107e-14,
+              "energy_rel_err": 3.258829003250924e-07
+            },
+            "q_pos_y_pos": {
+              "q_circulation": 1,
+              "y0_initial": 0.4,
+              "upper_winding_int": 0,
+              "lower_winding_int": 1,
+              "upper_excess_E_vs_evolved_blank": -0.6525643776434193,
+              "lower_excess_E_vs_evolved_blank": 8.15364835454784,
+              "core_x_final": 5.999721495878263,
+              "core_y_final": -0.9663341923524167,
+              "norm_rel_err": 3.1961763966578306e-14,
+              "energy_rel_err": 4.1106753603236274e-07
+            },
+            "q_neg_y_neg": {
+              "q_circulation": -1,
+              "y0_initial": -0.4,
+              "upper_winding_int": -1,
+              "lower_winding_int": 0,
+              "upper_excess_E_vs_evolved_blank": 8.153400958650392,
+              "lower_excess_E_vs_evolved_blank": -0.6524821880058125,
+              "core_x_final": 5.992341584881342,
+              "core_y_final": 0.9138240258787784,
+              "norm_rel_err": 2.702558572392386e-14,
+              "energy_rel_err": 4.103628587078219e-07
+            },
+            "q_neg_y_pos": {
+              "q_circulation": -1,
+              "y0_initial": 0.4,
+              "upper_winding_int": -1,
+              "lower_winding_int": 0,
+              "upper_excess_E_vs_evolved_blank": 7.916698971750398,
+              "lower_excess_E_vs_evolved_blank": -1.1378494577190408,
+              "core_x_final": 5.882744048983528,
+              "core_y_final": 0.8490016441779411,
+              "norm_rel_err": 3.0110919562769876e-14,
+              "energy_rel_err": 3.25160387754179e-07
+            }
+          },
+          "dt_half_l2_rel_err_q_pos_y_neg": 3.6214816167171373e-06,
+          "grid_refinement_128_vs_192": {
+            "n_coarse": 128,
+            "dx_coarse": 0.25,
+            "n_fine": 192,
+            "dx_fine": 0.16666666666666666,
+            "core_xy_128": [
+              5.897393721965858,
+              -0.9285650663966974
+            ],
+            "core_xy_192": [
+              5.905356727668014,
+              -0.9191909401542412
+            ],
+            "core_x_diff_128_vs_192": 0.007963005702156245,
+            "core_y_diff_128_vs_192": 0.00937412624245626,
+            "upper_winding_int_192": 0,
+            "lower_winding_int_192": 1
+          },
+          "empty_arm_has_nonzero_excess_E": true,
+          "note": "Winding exits strictly integer by Magnus sign q regardless of y0, while the empty arm carries a nonzero signed energy deficit relative to the evolved blank."
+        },
+        "single_splitter_acoustic_perturbation_sweep": {
+          "arm_separation": 1.7775667105746384,
+          "dx_grid": 0.25,
+          "sweep": [
+            {
+              "amplitude": 0.05,
+              "phase_rad": 0.0,
+              "core_x_final": 5.867207867615817,
+              "core_y_final": -0.913215082823698,
+              "abs_dy": 0.015349983572999437,
+              "abs_dy_over_dx": 0.06139993429199775,
+              "abs_dy_over_arm_sep": 0.008635390999214431
+            },
+            {
+              "amplitude": 0.05,
+              "phase_rad": 1.5707963267948966,
+              "core_x_final": 5.908467958310899,
+              "core_y_final": -0.9299719335587973,
+              "abs_dy": 0.0014068671620998119,
+              "abs_dy_over_dx": 0.0056274686483992475,
+              "abs_dy_over_arm_sep": 0.000791456744621984
+            },
+            {
+              "amplitude": 0.1,
+              "phase_rad": 0.0,
+              "core_x_final": 5.838112422677984,
+              "core_y_final": -0.895881143352684,
+              "abs_dy": 0.03268392304401346,
+              "abs_dy_over_dx": 0.13073569217605385,
+              "abs_dy_over_arm_sep": 0.018386889701285894
+            },
+            {
+              "amplitude": 0.1,
+              "phase_rad": 1.5707963267948966,
+              "core_x_final": 5.91790661923921,
+              "core_y_final": -0.9295373591755488,
+              "abs_dy": 0.000972292778851358,
+              "abs_dy_over_dx": 0.003889171115405432,
+              "abs_dy_over_arm_sep": 0.0005469796284253334
+            }
+          ],
+          "max_abs_dy": 0.03268392304401346,
+          "max_abs_dy_over_dx": 0.13073569217605385,
+          "max_abs_dy_over_arm_sep": 0.018386889701285894,
+          "scope_note": "Restricted to tested 5%-10% single-splitter perturbations; no full two-splitter recombiner constructed."
+        },
+        "supercritical_pair_nucleation": {
+          "n_pos_vortices": 2,
+          "n_neg_vortices": 2,
+          "net_winding_int": 0,
+          "norm_rel_err": 7.307074013579889e-14,
+          "note": "Plaquette phase wrapping is integer by construction; the physical content is the equal +k/-k nucleated pair count."
+        },
+        "kelvin_saffman_dispersion_kill_wall": {
+          "a_grain_m": 1.0530815576196737e-35,
+          "r_gamma_m": 1e-15,
+          "r_radio_m": 1.0,
+          "ratio_const_core_radius_minus_3_4": 578117306001229.8,
+          "log10_ratio_const_a": 14.762015970219851,
+          "ratio_const_volume_anchor_1m": 371017393243503.3,
+          "log10_ratio_const_vol_anchor_1m": 14.56939426975686,
+          "ratio_const_volume_anchor_1fm": 480033931064772.5,
+          "log10_ratio_const_vol_anchor_1fm": 14.68127193644512,
+          "assumed_identification": "Ring radius R identified with optical wavelength scale lambda; volume-conserving Ra^2=const ratios scale a(R)=a_ref*sqrt(R_ref/R) at both anchors and confirm >10^14.5 speed mismatch."
+        }
+      }
+    },
+    "p33b": {
+      "passed": true,
+      "sympy_p33b": {
+        "spdc_bogoliubov_hum_seeding_exact": true,
+        "classical_hom_50pct_gaussian_indep_and_fixed_sum": true,
+        "incompressible_bulk_flexural_limit_exact": true,
+        "mermin_3party_ghz_4_vs_local_2_exact": true
+      },
+      "door_b_hum_bulk_hom": {
+        "spdc_chi2_ode": {
+          "zero_hum_mustfail_no_split": {
+            "n_seeds": 64,
+            "hum_variance_stipulated": 0.0,
+            "dop853_success": true,
+            "excess_signal_mean": 0.0,
+            "excess_idler_mean": 0.0,
+            "undepleted_matched_seeds_mean": 0.0,
+            "undepleted_infinite_ensemble_pred": 0.0,
+            "finite_sample_shift": 0.0,
+            "pump_depletion_shift": 0.0,
+            "rel_err_vs_matched_undepleted": 0.0,
+            "manley_rowe_diff_err": 0.0,
+            "manley_rowe_energy_err": 0.0,
+            "dop853_vs_rk4_rel_err": 0.0
+          },
+          "resting_hum_pass_spontaneous_split": {
+            "n_seeds": 512,
+            "hum_variance_stipulated": 0.5,
+            "dop853_success": true,
+            "excess_signal_mean": 0.8035257638056739,
+            "excess_idler_mean": 0.803525763805669,
+            "undepleted_matched_seeds_mean": 0.810776250502474,
+            "undepleted_infinite_ensemble_pred": 0.7887322355974427,
+            "finite_sample_shift": 0.022044014905031384,
+            "pump_depletion_shift": -0.0072504866968001735,
+            "rel_err_vs_matched_undepleted": 0.008942648100886928,
+            "manley_rowe_diff_err": 1.3502532425491154e-11,
+            "manley_rowe_energy_err": 2.0889956431346945e-11,
+            "dop853_vs_rk4_rel_err": 1.581899678324047e-10
+          },
+          "scope_note": "Half-unit resting-hum variance is stipulated; mean excess intensity matches undepleted Bogoliubov minus small pump depletion, while discrete photon-pair click counts remain open."
+        },
+        "bs1_2x2_field_readout_and_malus_tests": {
+          "n_samples": 4096,
+          "calibrated_threshold": 0.75,
+          "gaussian_hum_raw_g2": 0.9952710524343913,
+          "gaussian_hum_threshold_scan": [
+            {
+              "threshold": 0.5,
+              "n_clicks_a": 2699,
+              "n_clicks_b": 2670,
+              "n_coincidences": 1750,
+              "n_dark_a": 1522,
+              "n_dark_b": 1503,
+              "p_click_a": 0.658935546875,
+              "p_click_b": 0.65185546875,
+              "p_coinc": 0.42724609375,
+              "p_dark_a": 0.37158203125,
+              "g2_click": 0.9946810651191383,
+              "efficiency_any_click": 0.883544921875
+            },
+            {
+              "threshold": 0.75,
+              "n_clicks_a": 2098,
+              "n_clicks_b": 2106,
+              "n_coincidences": 1078,
+              "n_dark_a": 911,
+              "n_dark_b": 910,
+              "p_click_a": 0.51220703125,
+              "p_click_b": 0.51416015625,
+              "p_coinc": 0.26318359375,
+              "p_dark_a": 0.222412109375,
+              "g2_click": 0.999343652028749,
+              "efficiency_any_click": 0.76318359375
+            },
+            {
+              "threshold": 1.0,
+              "n_clicks_a": 1597,
+              "n_clicks_b": 1595,
+              "n_coincidences": 615,
+              "n_dark_a": 553,
+              "n_dark_b": 567,
+              "p_click_a": 0.389892578125,
+              "p_click_b": 0.389404296875,
+              "p_coinc": 0.150146484375,
+              "p_dark_a": 0.135009765625,
+              "g2_click": 0.9889388999358123,
+              "efficiency_any_click": 0.629150390625
+            },
+            {
+              "threshold": 1.25,
+              "n_clicks_a": 1225,
+              "n_clicks_b": 1223,
+              "n_coincidences": 362,
+              "n_dark_a": 340,
+              "n_dark_b": 350,
+              "p_click_a": 0.299072265625,
+              "p_click_b": 0.298583984375,
+              "p_coinc": 0.08837890625,
+              "p_dark_a": 0.0830078125,
+              "g2_click": 0.9897054749945767,
+              "efficiency_any_click": 0.50927734375
+            },
+            {
+              "threshold": 1.4,
+              "n_clicks_a": 1033,
+              "n_clicks_b": 1023,
+              "n_coincidences": 253,
+              "n_dark_a": 245,
+              "n_dark_b": 258,
+              "p_click_a": 0.252197265625,
+              "p_click_b": 0.249755859375,
+              "p_coinc": 0.061767578125,
+              "p_dark_a": 0.059814453125,
+              "g2_click": 0.9806285065942187,
+              "efficiency_any_click": 0.440185546875
+            }
+          ],
+          "fixed_amplitude_hum_raw_g2": 0.5552424420213585,
+          "fixed_amplitude_dark_output_intensity": 0.25,
+          "fixed_amplitude_t075_silent_arm_mean_incident_I": 0.2994385776398935,
+          "fixed_amplitude_hum_threshold_scan": [
+            {
+              "threshold": 0.5,
+              "n_clicks_a": 2532,
+              "n_clicks_b": 2508,
+              "n_coincidences": 944,
+              "n_dark_a": 0,
+              "n_dark_b": 0,
+              "p_click_a": 0.6181640625,
+              "p_click_b": 0.6123046875,
+              "p_coinc": 0.23046875,
+              "p_dark_a": 0.0,
+              "g2_click": 0.6088926178724133,
+              "efficiency_any_click": 1.0
+            },
+            {
+              "threshold": 0.75,
+              "n_clicks_a": 2059,
+              "n_clicks_b": 2037,
+              "n_coincidences": 0,
+              "n_dark_a": 0,
+              "n_dark_b": 0,
+              "p_click_a": 0.502685546875,
+              "p_click_b": 0.497314453125,
+              "p_coinc": 0.0,
+              "p_dark_a": 0.0,
+              "g2_click": 0.0,
+              "efficiency_any_click": 1.0
+            },
+            {
+              "threshold": 1.0,
+              "n_clicks_a": 1588,
+              "n_clicks_b": 1564,
+              "n_coincidences": 0,
+              "n_dark_a": 0,
+              "n_dark_b": 0,
+              "p_click_a": 0.3876953125,
+              "p_click_b": 0.3818359375,
+              "p_coinc": 0.0,
+              "p_dark_a": 0.0,
+              "g2_click": 0.0,
+              "efficiency_any_click": 0.76953125
+            },
+            {
+              "threshold": 1.25,
+              "n_clicks_a": 1033,
+              "n_clicks_b": 1019,
+              "n_coincidences": 0,
+              "n_dark_a": 0,
+              "n_dark_b": 0,
+              "p_click_a": 0.252197265625,
+              "p_click_b": 0.248779296875,
+              "p_coinc": 0.0,
+              "p_dark_a": 0.0,
+              "g2_click": 0.0,
+              "efficiency_any_click": 0.5009765625
+            },
+            {
+              "threshold": 1.4,
+              "n_clicks_a": 531,
+              "n_clicks_b": 526,
+              "n_coincidences": 0,
+              "n_dark_a": 0,
+              "n_dark_b": 0,
+              "p_click_a": 0.129638671875,
+              "p_click_b": 0.12841796875,
+              "p_coinc": 0.0,
+              "p_dark_a": 0.0,
+              "g2_click": 0.0,
+              "efficiency_any_click": 0.258056640625
+            }
+          ],
+          "fixed_amplitude_t075_50_50_counterexample_passes_bs1": true,
+          "fixed_amplitude_t075_asymmetric_bs_malus_scan": [
+            {
+              "reflectance_R": 0.5,
+              "n_clicks_a": 2059,
+              "n_clicks_b": 2037,
+              "n_coincidences": 0,
+              "p_click_a": 0.502685546875,
+              "p_click_b": 0.497314453125,
+              "born_malus_error_abs": 0.002685546875,
+              "max_energy_sum_err_vs_1p5": 1.3322676295501878e-15
+            },
+            {
+              "reflectance_R": 0.25,
+              "n_clicks_a": 1801,
+              "n_clicks_b": 2295,
+              "n_coincidences": 0,
+              "p_click_a": 0.439697265625,
+              "p_click_b": 0.560302734375,
+              "born_malus_error_abs": 0.189697265625,
+              "max_energy_sum_err_vs_1p5": 8.881784197001252e-16
+            },
+            {
+              "reflectance_R": 0.01,
+              "n_clicks_a": 0,
+              "n_clicks_b": 4096,
+              "n_coincidences": 0,
+              "p_click_a": 0.0,
+              "p_click_b": 1.0,
+              "born_malus_error_abs": 0.01,
+              "max_energy_sum_err_vs_1p5": 1.1102230246251565e-15
+            }
+          ],
+          "fixed_amplitude_t075_fails_malus_and_deadzone": true,
+          "note": "Gaussian hum has population g^(2)_click == 1 at every threshold. Fixed-amplitude T=0.75 achieves 0 coincidences and 0 dark clicks at 50/50 (dark output I=0.25; silent-arm mean incident I=0.2994, no deposited-energy law), but fails Born/Malus at 25/75 (43.4% pop vs 25%) and hits a 0% dead zone at 1/99."
+        },
+        "hong_ou_mandel_kill_wall": {
+          "classical_raw_intensity_g2_hom": 0.49987792968749994,
+          "classical_raw_intensity_visibility": 0.5001220703125,
+          "ideal_quantum_visibility": 1.0,
+          "calibrated_t075_n_clicks_a": 2377,
+          "calibrated_t075_n_clicks_b": 2378,
+          "calibrated_t075_n_coincidences": 659,
+          "calibrated_t075_indistinguishable_p11": 0.160888671875,
+          "calibrated_t075_indistinguishable_p11_exact": 0.1608612465103324,
+          "calibrated_t075_distinguishable_p11": 1.0,
+          "door_b_tested_detectors_fail_hom": true,
+          "note": "Tested equal-intensity random-phase classical intensity (V=50%) and calibrated T=0.75 threshold clicks (P11=16.1% indist vs 0%, 100% dist vs 50%) both fail ideal HOM; alternative filtered/post-selected SED detectors would need separate tests."
+        },
+        "fast_4d_bulk_kinematic_bounds": {
+          "unequal_10m_48m_90deg_sep_m": 49.03060268852505,
+          "unequal_10m_48m_crit_cbulk_over_c": 1.2902790181190802,
+          "equal_18km_fixed_1ns_crit_cbulk_over_c": 60041.53713566737,
+          "salart_2008_preferred_frame_vmin_over_c": 10000.0,
+          "salart_2008_earth_speed_condition_over_c": 0.001,
+          "p27c_imported_inviscid_cgw2": 1.0,
+          "p27c_imported_elastic_vph2": 1.1952,
+          "unequal_c1p0_kinematic": {
+            "c_bulk_over_c": 1.0,
+            "t_bulk_ns": 163.5484862281794,
+            "dt_window_ns": 126.75435617529777,
+            "arrival_ratio_t_bulk_over_window": 1.2902790181190802,
+            "arrives_within_fixed_window": false
+          },
+          "unequal_c2p0_kinematic": {
+            "c_bulk_over_c": 2.0,
+            "t_bulk_ns": 81.7742431140897,
+            "dt_window_ns": 126.75435617529777,
+            "arrival_ratio_t_bulk_over_window": 0.6451395090595401,
+            "arrives_within_fixed_window": true
+          },
+          "equal_18km_c100_kinematic": {
+            "c_bulk_over_c": 100.0,
+            "t_bulk_ns": 600.4153713566736,
+            "dt_window_ns": 1.0,
+            "arrival_ratio_t_bulk_over_window": 600.4153713566736,
+            "arrives_within_fixed_window": false
+          },
+          "equal_18km_c1e5_kinematic": {
+            "c_bulk_over_c": 100000.0,
+            "t_bulk_ns": 0.6004153713566737,
+            "dt_window_ns": 1.0,
+            "arrival_ratio_t_bulk_over_window": 0.6004153713566736,
+            "arrives_within_fixed_window": true
+          },
+          "scope_note": "Pure geometric arrival-time inequalities for a fixed window only; if Delta t -> 0 no finite speed covers all trials. Salart (2008) measured two-photon fringe visibility (not CHSH=2*sqrt(2)); its >10^4 c numerical bound assumes Earth's speed in the hypothetical preferred frame is < 10^-3 c. Bancal (2012) finite-speed hidden-influence multipartite no-signalling and setting-conditioned Bell P(a,b|x,y) remain OPEN."
+        }
+      }
+    },
+    "p33c": {
+      "passed": true,
+      "sympy_p33c": {
+        "cogwheel_n6_cyclic_eigenphases_only": true,
+        "imported_fock_d3_commutator_and_optics_benchmarks": true,
+        "ontic_s4_permutation_vs_superposition_obstruction": true,
+        "hall_kl_exact_bound_and_cat_a4_inverse": true
+      },
+      "door_d_and_hybrid_tests": {
+        "cogwheel_n64_eigenphase_automaton": {
+          "n_states": 64,
+          "recurrence_max_err": 0.0,
+          "eigenphase_spacing_max_err": 2.1094237467877974e-15,
+          "scope_note": "Produces equally spaced eigenphases 2*pi*m/N only; physical energies require external clock period, log branch, and hbar scale, and this does NOT construct multi-mode bosonic Fock operators."
+        },
+        "imported_fock_optics_benchmark": {
+          "imported_status": "IMPORTED_BENCHMARK",
+          "bs1_2mode_p_a": 0.4999999999999999,
+          "bs1_2mode_p_b": 0.4999999999999999,
+          "bs1_2mode_p_coinc": 0.0,
+          "bs2_2mode_p_a": 1.232595164407831e-32,
+          "bs2_2mode_p_b": 0.9999999999999996,
+          "n_modes_hom_unitary": 4,
+          "hilbert_dim_n2_4mode": 10,
+          "p11_delay_0": 0.0,
+          "p20_delay_0": 0.5000000000000002,
+          "p02_delay_0": 0.5000000000000001,
+          "p11_delay_4sigma": 0.4999999437324127,
+          "hom_visibility_live": 1.0,
+          "hom_4mode_expm_delay_curve": [
+            {
+              "delay_over_sigma": 0.0,
+              "p20": 0.5000000000000002,
+              "p11": 0.0,
+              "p02": 0.5000000000000001,
+              "prob_sum_err": 4.440892098500626e-16
+            },
+            {
+              "delay_over_sigma": 1.0,
+              "p20": 0.3419698602928607,
+              "p11": 0.31606027941427883,
+              "p02": 0.3419698602928606,
+              "prob_sum_err": 0.0
+            },
+            {
+              "delay_over_sigma": 2.0,
+              "p20": 0.25457890972218356,
+              "p11": 0.49084218055563295,
+              "p02": 0.25457890972218356,
+              "prob_sum_err": 0.0
+            },
+            {
+              "delay_over_sigma": 4.0,
+              "p20": 0.2500000281337937,
+              "p11": 0.4999999437324127,
+              "p02": 0.2500000281337937,
+              "prob_sum_err": 0.0
+            }
+          ],
+          "spdc_2state_dop853_success": true,
+          "spdc_2state_p_pair_at_pi_over_2": 0.9999999999999802,
+          "spdc_2state_prob_cons_err": 1.9761969838327786e-14,
+          "scope_note": "Live 2-mode BS1/BS2 unitaries, 10-state 4-mode N=2 bosonic Fock HOM expm, and 2-state pair Hamiltonian are imported quantum-optics target benchmarks, NOT derived from the permutation cogwheel."
+        },
+        "restricted_scrambling_and_hall_bound": {
+          "local_chsh_max_all_16_strats": 2.0,
+          "chsh_tsirelson_target": 2.8284271247461903,
+          "blahut_arimoto_chsh": 2.82842712474619,
+          "hall_global_min_mi_bits": 0.04627384685340688,
+          "hall_kl_exact_min_mi_bits": 0.04627384685340685,
+          "mi_opt_vs_kl_exact_err": 2.7755575615628914e-17,
+          "arnold_cat_m128_bijection_exact": true,
+          "arnold_cat_m128_finite_period": 96,
+          "continuous_arnold_cat_lyapunov_exact": 0.9624236501192069,
+          "arnold_cat_full_state_inv_errors_t4": 0,
+          "arnold_cat_full_state_mi_t4_bits": 2.0,
+          "arnold_cat_4bin_mi_steps_0_to_6": [
+            2.0,
+            0.8671972312204285,
+            0.05559282554022456,
+            0.004900471242131944,
+            0.00022544458737576607,
+            0.0015621569511916063,
+            0.000902060478594955
+          ],
+          "integrable_shift_4bin_mi_steps_0_to_6": [
+            2.0,
+            1.7993776756872852,
+            1.662709933382986,
+            1.5511355112769705,
+            1.4564355568004037,
+            1.374737594776577,
+            1.3037877398748543
+          ],
+          "arnold_cat_4bin_tick4_exact_chsh_max": 2.025,
+          "integrable_shift_4bin_tick4_exact_chsh_max": 4.0,
+          "scope_note": "Excludes CHSH=2*sqrt(2) strictly for coarse 4-bin u-readout at tick 4 (CHSH_max=2.025, MI=0.000225 bits < Hall 0.046274 bits). Full bijective microscopic state retains MI=2.0 bits at every tick and recurs at tick 96; thermal timescale is uncalibrated."
+        },
+        "honest_4x6_evidence_matrix": {
+          "door_a_superfluid_vortex": {
+            "scale_invariant_E_hf": {
+              "status": "FAIL_KILLED",
+              "basis": "Kelvin-Saffman ring dispersion mismatches c by >10^14.5 under constant-a and volume-conserving Ra^2=const (both anchors), and linear polarization has h_M == 0."
+            },
+            "bs1_single_click_g2_and_malus": {
+              "status": "OPEN_UNTESTED",
+              "basis": "GP winding exits integer on V_split, but empty arm keeps a nonzero signed energy deficit vs evolved blank, zero full-domain cores survive vertical V_bs(V0=2.15), and no click/Malus detector law is derived."
+            },
+            "bs1_bs2_interference_and_absorption": {
+              "status": "OPEN_UNTESTED",
+              "basis": "Tested 5%-10% single-splitter perturbations shift core < 5% of arm separation; no two-splitter recombiner or point-absorption law is constructed."
+            },
+            "spontaneous_spdc_2f_to_ff": {
+              "status": "OPEN_UNTESTED",
+              "basis": "Supercritical flow nucleates integer +-1 pairs, but no 2f -> f+f optical frequency-halving dynamics is modeled."
+            },
+            "hom_zero_coincidence_bunching": {
+              "status": "OPEN_UNTESTED",
+              "basis": "No identical-boson two-vortex Hong-Ou-Mandel exchange dynamics is constructed."
+            },
+            "distant_bell_and_no_signalling": {
+              "status": "OPEN_UNTESTED",
+              "basis": "No two-party Bell P(a,b|x,y) or nonlocal correlation dynamics is constructed for Door A."
+            }
+          },
+          "door_b_hum_plus_fast_4d_bulk": {
+            "scale_invariant_E_hf": {
+              "status": "FAIL_KILLED",
+              "basis": "Continuous classical fields have no action-quantum lock E = hf; var=0.5 resting hum is stipulated as an input."
+            },
+            "bs1_single_click_g2_and_malus": {
+              "status": "FAIL_KILLED",
+              "basis": "Gaussian hum has population g^(2)_click == 1 at all thresholds; fixed-amplitude T=0.75 clears 50/50 (0 coinc, 0 dark, dark I=0.25, silent-arm incident I=0.2994) but fails 25/75 Malus/Fresnel and hits 0% dead zone at 1/99."
+            },
+            "bs1_bs2_interference_and_absorption": {
+              "status": "OPEN_UNTESTED",
+              "basis": "Continuum BS1+BS2 100/0 recombination is imported from Probe 32; no point-absorption detector compatible with closed BS1+BS2 is derived."
+            },
+            "spontaneous_spdc_2f_to_ff": {
+              "status": "OPEN_UNTESTED",
+              "basis": "Live depleted chi^(2) ODE reproduces classical mean excess intensity (0.0 without hum vs 0.8035 with stipulated var=0.5 hum; matched-seed undep 0.8108), but discrete single-photon daughter-pair clicks remain open."
+            },
+            "hom_zero_coincidence_bunching": {
+              "status": "FAIL_KILLED",
+              "basis": "Classical random-phase intensity gives V=50% ceiling; calibrated T=0.75 threshold detector gives P11=16.1% indist (vs 0%) and 100% dist (vs 50%)."
+            },
+            "distant_bell_and_no_signalling": {
+              "status": "OPEN_UNTESTED",
+              "basis": "Only kinematic arrival-time inequalities (1.29 c; 60,042 c for fixed 1 ns; Salart >10^4 c assumes v_Earth < 10^-3 c) and 3-party Mermin algebra are checked; Bell P(a,b|x,y) and Bancal multipartite no-signalling remain open."
+            }
+          },
+          "door_d_grain_automaton": {
+            "scale_invariant_E_hf": {
+              "status": "OPEN_UNTESTED",
+              "basis": "N=6,64 cyclic cogwheel gives equally spaced eigenphases 2*pi*m/N only (requires external clock, log branch, hbar scale, and relativistic dispersion c)."
+            },
+            "bs1_single_click_g2_and_malus": {
+              "status": "IMPORTED_BENCHMARK",
+              "basis": "Reproduced by imported 2-mode Fock BS1 unitary (P_a=0.5, P_b=0.5, P_coinc=0), NOT derived from the cyclic permutation cogwheel."
+            },
+            "bs1_bs2_interference_and_absorption": {
+              "status": "IMPORTED_BENCHMARK",
+              "basis": "Reproduced by imported 2-mode Fock BS1+BS2 unitary (P_a=0, P_b=1); S_4 ontic permutation obstruction shows explicit map from discrete beables to superpositions & Born rule remains open."
+            },
+            "spontaneous_spdc_2f_to_ff": {
+              "status": "IMPORTED_BENCHMARK",
+              "basis": "Reproduced by imported 2-state pair Hamiltonian sin^2(gt), NOT derived from the cyclic permutation cogwheel."
+            },
+            "hom_zero_coincidence_bunching": {
+              "status": "IMPORTED_BENCHMARK",
+              "basis": "Reproduced live by imported 4-mode N=2 bosonic Fock expm (P11=0.0% -> 50.0%), NOT derived from the cyclic permutation cogwheel."
+            },
+            "distant_bell_and_no_signalling": {
+              "status": "FAIL_KILLED",
+              "basis": "Excluded for coarse 4-bin u-readout on M=128 Arnold cat at tick 4 (MI=0.000225 bits < Hall 0.046274 bits, exact CHSH_max=2.025 < 2.828); fine-grained microscopic inverse retains 2.0 bits (open)."
+            }
+          },
+          "hybrid_d_plus_b_coupled": {
+            "scale_invariant_E_hf": {
+              "status": "OPEN_UNTESTED",
+              "basis": "No coupled automaton+bulk dynamics derives E=hf across all polarizations at constant c."
+            },
+            "bs1_single_click_g2_and_malus": {
+              "status": "OPEN_UNTESTED",
+              "basis": "No coupled automaton+bulk detector law derives BS1 antibunching + Fresnel/Malus ratios from microscopic dynamics."
+            },
+            "bs1_bs2_interference_and_absorption": {
+              "status": "OPEN_UNTESTED",
+              "basis": "No coupled point-absorption detector preserving closed BS1+BS2 interference is constructed."
+            },
+            "spontaneous_spdc_2f_to_ff": {
+              "status": "OPEN_UNTESTED",
+              "basis": "Door B hum-seeding ODE (mean intensity) and imported Fock pair transfer are separate; coupled discrete-pair emission is not yet constructed."
+            },
+            "hom_zero_coincidence_bunching": {
+              "status": "OPEN_UNTESTED",
+              "basis": "Depends on deriving multi-mode identical-boson Fock exchange from discrete grain dynamics (currently imported benchmark only)."
+            },
+            "distant_bell_and_no_signalling": {
+              "status": "OPEN_UNTESTED",
+              "basis": "No coupled bulk-mediated Bell P(a,b|x,y) model exists; Bancal finite-speed hidden-influence multipartite no-signalling remains open."
+            }
+          }
+        },
+        "matrix_status_tallies": {
+          "door_a_superfluid_vortex": {
+            "FAIL_KILLED": 1,
+            "IMPORTED_BENCHMARK": 0,
+            "OPEN_UNTESTED": 5,
+            "PASS_LIVE": 0
+          },
+          "door_b_hum_plus_fast_4d_bulk": {
+            "FAIL_KILLED": 3,
+            "IMPORTED_BENCHMARK": 0,
+            "OPEN_UNTESTED": 3,
+            "PASS_LIVE": 0
+          },
+          "door_d_grain_automaton": {
+            "FAIL_KILLED": 1,
+            "IMPORTED_BENCHMARK": 4,
+            "OPEN_UNTESTED": 1,
+            "PASS_LIVE": 0
+          },
+          "hybrid_d_plus_b_coupled": {
+            "FAIL_KILLED": 0,
+            "IMPORTED_BENCHMARK": 0,
+            "OPEN_UNTESTED": 6,
+            "PASS_LIVE": 0
+          }
+        },
+        "hybrid_d_plus_b_open_walls": [
+          "Explicit map from discrete grain automaton to multi-mode bosonic Fock algebra, identical-particle exchange, and Born-rule probabilities.",
+          "Coupled dynamical 4D-bulk Bell model computing P(a,b|x,y) without violating Bancal (2012) finite-speed hidden-influence multipartite no-signalling.",
+          "Point-absorption detector law compatible with closed BS1+BS2 interference and Born/Malus asymmetric beam-splitter ratios."
+        ]
+      }
+    }
+  }
+}

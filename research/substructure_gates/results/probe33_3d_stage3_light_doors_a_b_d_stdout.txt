@@ -1,0 +1,13 @@
+=== PROBE 33 (STAGE 3 — OPEN PILLAR Q SHOWDOWN: DOORS A, B, D, & HYBRID D+B, v3) ===
+version=probe33_v3 | sha256=8957ed961074cf80 | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+Scope: head-to-head first-principles kill-tests & cell-by-cell status matrix [E=hf / BS1+Malus / BS1+BS2 / SPDC / HOM / Bell+NS] for Door A (GP vortex + Kelvin-Saffman), Door B (resting hum 2x2+Malus/HOM + SPDC classical gain + bulk kinematics), Door D (cogwheel eigenphases + imported 2/4-mode Fock + Arnold cat 4-bin CHSH ceiling), & Hybrid D+B (coupled dynamics OPEN).
+
+[P33A] PASS=True | Door A GP Vortex (SymPy 4/4=True): Calibrated Vertical 50/50 Barrier Sound(bk=2.25%) OFF(R=0.026/T=0.974) -> ON(R=0.497/T=0.503, win/E0=102.0%); Dipole full-domain cores OFF=4->4 vs ON=4->0 dE=(R:1.37, T:1.77) | 4-Combo V_split: +1->(0,+1), -1->(-1,0) for BOTH y0=+-0.4 (dt/2=3.62e-06, N192_dxy=(0.0080,0.0094), empty_deficit=-1.14)
+  Door A Kills/Bounds: Perturb(5-10%) max|dy|=0.0327 (0.13dx, 1.84% sep) | Nucleation=+2/-2 | Kelvin-Saffman v(1fm)/v(1m)=10^14.76 (const-a), 10^14.57 (Ra^2@1m), 10^14.68 (Ra^2@1fm) != c | Linear h_M=0
+
+[P33B] PASS=True | Door B Hum & Bulk (SymPy 4/4=True): SPDC mean gain zero=0.0e+00 vs hum=0.8035 (matched-seed undep=0.8108, inf=0.7887, samp=+0.0220, depl=-0.0073, MR=1.4e-11; pair clicks OPEN) | BS1 2x2: Gauss raw_g2=0.9953; Fixed raw=0.5552, dark_I=0.25, T=0.75 50/50 gives 0 coinc & 0 dark (2059/2037, silent_I=0.2994)
+  Door B Kills/Kinematics: Same T=0.75 FAILS Malus at 25/75 (P_A=0.440 vs 0.250) & 1/99 (P_A=0.000 dead-zone) | HOM KILL: raw_V=50.0% (vs 100% ideal), T=0.75 P11=16.1% indist (vs 0%) / 100% dist (vs 50%) | Bulk kinematics: 10m/48m(90deg)>1.290c, 18km/1ns>60042c (Salart>10^4c assumes v_Earth<1e-3c; Bell/Bancal OPEN)
+
+[P33C] PASS=True | Door D Automaton & Matrix (SymPy 4/4=True): Cogwheel N=64 eigenphases ONLY (rec=0.0e+00, gap=2.1e-15) | IMPORTED Fock: 2m BS1(0.50/0.50,c=0e+00) BS2(1e-32/1.00); 4m HOM P11(0)=0.0e+00->P11(4sig)=0.5000 (V=100.00%); SPDC P(pi/2)=1.000000
+  Hall & Restricted Cat Scrambling: Hall KL_exact=BA=0.046274 bits (err=2.8e-17) | M=128 Cat (bijection=True, period=96, full_inv_MI=2.000 bits): 4-bin tick-4 MI=0.000225 bits -> exact CHSH_max=2.025 (<2.828) vs Shift MI=1.456, CHSH_max=4.000
+  4x6 CELL MATRIX [E=hf/BS1+Malus/BS1+BS2/SPDC/HOM/Bell+NS]: DoorA=[KILL/OPEN/OPEN/OPEN/OPEN/OPEN] | DoorB=[KILL/KILL/OPEN/OPEN/KILL/OPEN] | DoorD=[OPEN/IMP/IMP/IMP/IMP/KILL] | Hybrid(D+B)=[OPEN/OPEN/OPEN/OPEN/OPEN/OPEN]

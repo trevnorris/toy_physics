@@ -1,0 +1,373 @@
+{
+  "modules": {
+    "P42A": {
+      "mass_ratio_M2_over_M1": 1.6306918760698181,
+      "qball_defect_1": {
+        "E": 127.25635266773766,
+        "Q": 129.58057022131143,
+        "f0": 1.2322822540906688,
+        "f_grad": 0.20171645621834178,
+        "ode_resid": 6.297184995673888e-13,
+        "omega": 0.85,
+        "r_rms": 2.931688637475269,
+        "virial_over_E": 6.2632939737685035e-06,
+        "yukawa_ff_charge_close": 1.0784471155275734,
+        "yukawa_ff_trace_close": 1.0100103645922573
+      },
+      "qball_defect_2": {
+        "E": 207.51590047355552,
+        "Q": 228.71159571095998,
+        "f0": 1.2974972973535968,
+        "f_grad": 0.21049893841456546,
+        "ode_resid": 6.268319197033634e-13,
+        "omega": 0.78,
+        "r_rms": 3.1438778353794183,
+        "virial_over_E": 5.715468696003143e-06,
+        "yukawa_ff_charge_close": 1.0855942061583355,
+        "yukawa_ff_trace_close": 1.0119434600490202
+      },
+      "sympy_proofs": {
+        "proof1_5d_weyl_gravity_and_3c_maxwell_reduction": true,
+        "proof2_coupled_matter_L1_and_metric_weights": true,
+        "proof3_linearized_eh_scalar_and_gravitomagnetic_poissons": true,
+        "proof4_boosted_force_4_to_neg1_and_pp_ap_cancellation": true,
+        "proof5_qball_laue_virial_and_signed_derrick_scaling": true,
+        "proof6_breathing_el_radial_yukawa_and_shell_form_factor": true,
+        "proof7_5d_bilayer_odd_kk1_parity_theorem_and_splitting": true,
+        "proof8_type2_c3_poisson_and_4d_laplace_r_cubed": true
+      },
+      "warped_subm5_slab_arch2": {
+        "G4_5d_formula_in_lam_units": 8.031001540484356e-08,
+        "alpha_ind": 0.0006431211618381379,
+        "arch_match_max_res": 7.842402283131378e-10,
+        "eps": 0.000445257713259001,
+        "f_bulk_measured": 0.999999,
+        "f_loc_target": 1e-06,
+        "ham_reduction_201_to_401": 15.8179950371979,
+        "ham_rel_k2_n201": 0.010083138689328048,
+        "ham_rel_k2_n401": 0.0006374473291726509,
+        "i_bulk": 4125.58986310815,
+        "i_slab_J": 0.9993444994344686,
+        "i_tot": 4125.593988702139,
+        "k_ads": 0.00024274234487165053,
+        "kap5": 0.002841050968017033,
+        "lam_over_m5": 0.20268985787791058,
+        "n_half": 401,
+        "ode_resid": 9.56776324834152e-13,
+        "outer_spectral_delta": 1.5364687300234436e-10,
+        "warped_3c_photon": {
+          "I_gamma_box": 7.8401384562873995,
+          "I_gamma_g5_eq_1": 7.840138537726812,
+          "I_gamma_tail": 8.143941231102083e-08,
+          "c_ph_warped": -7.936035713900001,
+          "g4_over_g5": 0.35713970171531517,
+          "m_gamma0_sq": 0.0,
+          "m_gamma1": 0.3721969955123982
+        },
+        "warped_geo3_dirac": {
+          "c1_L": -0.49654030956887846,
+          "c1_R": 0.4965433170281964,
+          "c1_parity_rel_diff": 6.0568281365264765e-06,
+          "c_f1_warped": 2.11674701630349,
+          "kappa1_L": -1.3903251505896226,
+          "kappa1_R": 1.3903335715501135,
+          "kappa1_sq_L": 1.9330040243620565,
+          "kappa1_sq_R": 1.9330274401792948,
+          "m_D0_tunneling": 5.088947031522493e-06,
+          "m_D1_finite_box": 1.5145062678781442,
+          "mean_w_L": -3.792210916145851,
+          "mean_w_R": 3.792247235098498,
+          "n_full": 641,
+          "q_L_over_g4": 1.0000000050219027,
+          "q_R_over_g4": 1.0000000050219346
+        },
+        "warped_scalar_breathing_box": {
+          "m_R_box": 0.10605368582032426,
+          "m_R_box_over_m_gamma1": 0.28493966125202513,
+          "min_ev_neumann_box": 0.011247384276076048
+        }
+      }
+    },
+    "P42B": {
+      "controls_must_fail": {
+        "kill_massless_breathing": {
+          "alpha_breath": 0.5,
+          "chi_R_rel_drift_vs_init": 0.0001905688584696874,
+          "expected_shift": -0.5,
+          "hover_F2_over_FN": -0.4999559565045165,
+          "incremental_shift_F2_over_FN": -0.4996858304809995,
+          "m_breath": 0.0,
+          "rel_err_vs_expected": 0.000628339038000969
+        },
+        "kill_type2_c3_plus1": {
+          "F1_over_FN": 1.5029104213385887,
+          "expected_ratio": 1.5,
+          "negF2_over_FN": 1.502294597184347,
+          "rel_err_vs_1p5": 0.0019402808923924357
+        },
+        "kill_unconfined_4d_photon": {
+          "F2_14": 0.0014180119094710036,
+          "F2_18": 0.000650500454974973,
+          "abs_err_vs_3": 0.10077345655086001,
+          "eff_power": 3.10077345655086,
+          "expected_cubed": 2.125364431486881,
+          "ratio_14_to_18": 2.1798784284102606
+        },
+        "kill_unrelaxed_virial": {
+          "comp_rel_err_vs_derrick": 0.0106381106314084,
+          "comp_ruler_only_F1_over_FN": -0.10081897224728498,
+          "comp_vir1_over_M1": -0.10105636856402753,
+          "compress_scale": 1.25,
+          "derrick_pred_F1_over_FN": -0.10190302793210218,
+          "eq_ruler_only_F1_over_FN": -0.0002848870379357156,
+          "n_steps_virial": 2
+        },
+        "kill_wrong_spin_gravitomag": {
+          "rel_err_vs_expected": 0.007499037565907044,
+          "wgm_iso_F2_over_FN_gam2_v2": -0.9924995903042713,
+          "wgm_over_mag_expected": 1.0416666666666667,
+          "wgm_over_mag_ratio": 1.0338551692021802,
+          "wrong_gm_mult": -0.25
+        }
+      },
+      "coulomb_and_millikan_hover": {
+        "Q1_3d": 129.5817505005283,
+        "Q2_3d": 228.71233303542047,
+        "coulomb_like_F2_over_FN": 0.9986057489334728,
+        "coulomb_like_negF1_over_FN": 0.9984846444892315,
+        "coulomb_opp_F1_over_FN": 0.9990343228443199,
+        "coulomb_opp_negF2_over_FN": 0.998965832720236,
+        "hover_F1_over_FN": 0.0013424742224470525,
+        "hover_F2_over_FN": -0.00014910938615768273,
+        "hover_a1_over_a1N": -0.015790937000076374,
+        "hover_a2_over_a2N": -0.012382463806941349,
+        "hover_t08_F2_over_FN": -0.00027012602351696543
+      },
+      "grid_params": {
+        "G4_lattice": 5e-06,
+        "R0": 14.0,
+        "R0_alt": 18.0,
+        "coarse_h": 0.6,
+        "coarse_nx": 40,
+        "coarse_ny": 40,
+        "coarse_nz": 80,
+        "dt": 0.05,
+        "g4_sq_hover_lattice": 5.595448169546549e-05,
+        "h": 0.5,
+        "inherited_5d_kappa1_L": -1.3903251505896226,
+        "inherited_5d_kappa1_R": 1.3903335715501135,
+        "inherited_5d_mR_over_mgam1": 0.28493966125202513,
+        "n_steps": 16,
+        "n_steps_centroid": 32,
+        "nx": 48,
+        "ny": 48,
+        "nz": 96,
+        "scope_note": "Effective 3+1D weak-field scalar-body PDE using inherited dimensionless 5D slab ratios (kappa1_L, kappa1_R, m_R/m_gamma1) in rescaled lattice units; full 4+1D w-resolved Geo-3 Dirac defects, draining mouths, retarded 1PN GR, and k_AdS R<<1 RS2 tensor continuum are outside scope.",
+        "v_boost": 0.2,
+        "v_boost_low": 0.1
+      },
+      "live_5d_bilayer_kk_and_breathing": {
+        "alpha_breath": 0.5,
+        "close_LL_F2_over_FN": -0.06775423253917902,
+        "close_LR_F2_over_FN": -0.6830062476372972,
+        "close_M1_rel_drift_LL": 2.87603720535552e-06,
+        "close_M1_rel_drift_LR": 2.8868402000173796e-06,
+        "close_breathing_shift_live": -0.3751101140647211,
+        "close_breathing_shift_pred": -0.3765049768607075,
+        "close_breathing_shift_rel_err": 0.0037047658907904176,
+        "close_chi_R_rel_drift_LL": 0.00035227011118419983,
+        "close_chi_R_rel_drift_LR": 0.0003523246814143803,
+        "close_chiral_split_live": 0.3076260075490591,
+        "close_chiral_split_pred": 0.3075263053013168,
+        "close_chiral_split_rel_err": 0.00032420721747564613,
+        "close_max_abs_chi_R_LL": 0.0002623537829095421,
+        "close_max_abs_chi_R_LR": 0.00026235324474936444,
+        "close_max_abs_pi_chi_LL": 1.313434810425388e-06,
+        "close_max_abs_pi_chi_LR": 1.3152042670076727e-06,
+        "close_mix5050_F2_over_FN": -0.37657643992175066,
+        "close_mix5050_vs_avg_diff": -0.0011961998335125327,
+        "kappa1_L_from_p42a": -1.3903251505896226,
+        "kappa1_R_from_p42a": 1.3903335715501135,
+        "mR_over_mgam1_from_p42a": 0.28493966125202513,
+        "macro_LL_F1_over_FN": 0.001969834190200527,
+        "macro_LL_F2_over_FN": -0.0009621111701558106,
+        "macro_LR_F1_over_FN": 0.0019817161948362987,
+        "macro_LR_F2_over_FN": -0.0009739941107390046,
+        "macro_chiral_split_over_2FC": 5.941470291596981e-06,
+        "mkk_close": 0.25,
+        "mkk_macro": 3.0,
+        "mr_close": 0.07123491531300628,
+        "mr_macro": 0.8548189837560753
+      },
+      "live_gravitomag_vs_magnetism": {
+        "both_ap_reciprocity_rel_diff": 0.0011034080644728543,
+        "both_expected_4gam2_minus_1": 3.166666666666667,
+        "both_iso_F1_over_FN_v2": 3.131696040232093,
+        "both_iso_F2_over_FN_v2": 3.1305602194270636,
+        "both_pp_reciprocity_rel_diff": 0.0010125424000704856,
+        "gamma_sq": 1.0416666666666667,
+        "gamma_sq_low": 1.0101010101010102,
+        "gm_iso_F1_over_FN_gam2_v2": 3.967595592714313,
+        "gm_iso_F2_over_FN_gam2_v2": 3.9673035746555505,
+        "gm_low_iso_F1_over_FN_gam2_v2": 3.9635012261055462,
+        "gm_low_iso_F2_over_FN_gam2_v2": 3.9631838464187252,
+        "gm_over_mag_expected": -4.166666666666667,
+        "gm_over_mag_expected_low": -4.040404040404041,
+        "gm_over_mag_ratio": -4.132613603593018,
+        "gm_over_mag_ratio_low": -4.0081636271881536,
+        "mag_iso_F1_over_FN_v2": -1.0001541247858419,
+        "mag_iso_F2_over_FN_v2": -0.9999986175027796,
+        "mag_low_iso_F1_over_FN_v2": -0.998921040117034,
+        "mag_low_iso_F2_over_FN_v2": -0.9987656140904447,
+        "null_iso_F1_over_FN_v2": -0.00037336128767688156,
+        "null_iso_F2_over_FN_v2": -0.00037094773093770625,
+        "null_low_iso_F1_over_FN_v2": -7.792177871077828e-05,
+        "null_low_iso_F2_over_FN_v2": -7.568445953038265e-05,
+        "superposition_rel_err": 0.0006545324774906685,
+        "superposition_rel_err_F1": 0.0003390848640798006,
+        "two_speed_gamma2_ratio_expected": 1.03125,
+        "two_speed_gamma2_ratio_live": 1.0310491257294727,
+        "v_boost": 0.2,
+        "v_boost_low": 0.1
+      },
+      "pure_0pn_gravity": {
+        "F1_over_FN_14": 1.004275337166083,
+        "F1_over_FN_14_t08": 1.005238835207301,
+        "F1_over_FN_18": 1.0070671702237723,
+        "F_N_14": 0.000673290316554101,
+        "M1_3d": 127.22070868528893,
+        "M1_rel_drift": 1.329109429533964e-06,
+        "M2_3d": 207.45820929366266,
+        "M2_rel_drift": 4.804629974704706e-06,
+        "a1_over_a1N_14": 0.9847538992167376,
+        "a2_over_a2N_14": 0.9889959781031674,
+        "action_reaction_rel_diff": 0.0012298091156612261,
+        "coarse_samebox_h0p60_F1_over_FN": 0.9819638429354088,
+        "dt_refinement_F1_over_FN": 1.00523904023848,
+        "dt_refinement_rel_diff": 2.0396261101502065e-07,
+        "negF2_over_FN_14": 1.0030455280504218,
+        "negF2_over_FN_18": 1.0048621114090222,
+        "r_scaling_eff_power": 1.992769559425346,
+        "r_scaling_expected_sq": 1.6530612244897962,
+        "r_scaling_ratio_14_to_18": 1.6500601512030277,
+        "spatial_samebox_refinement_rel_diff": 0.023153693885187326
+      },
+      "self_force_and_reversibility": {
+        "only1_F_over_FN": 3.353107670354552e-05,
+        "only1_M_rel_drift": 2.1446889729966933e-06,
+        "only1_time_reversibility_rel_err": 9.052119045916373e-09,
+        "only2_F_over_FN": -9.597237321451629e-06,
+        "two_body_reversibility_rel_err": 4.4503935728979185e-09
+      }
+    },
+    "P42C": {
+      "step3_dynamics_matrix": {
+        "killed_mechanisms": [
+          "Kill_Type2_Elasticity_c3_Plus1",
+          "Kill_Unrelaxed_Initial_Stress_Response",
+          "Kill_WrongSpin_Gravitomag_Control",
+          "Kill_Flat4D_Kernel_Unconfined_Control",
+          "Kill_Massless_Breathing_FifthForce"
+        ],
+        "n_killed": 5,
+        "n_unresolved": 0,
+        "n_viable": 2,
+        "rows": [
+          {
+            "gates": {
+              "G1_SymPy_5D_Slab_Reduction": "PASS",
+              "G2_Live_0PN_Gravity_Laue_Conv": "PASS",
+              "G3_Live_3C_Coulomb_Millikan": "PASS",
+              "G4_Live_GM_vs_Mag_Spin2_4to1": "PASS",
+              "G5_Live_5D_Bilayer_DynBreath": "PASS"
+            },
+            "mechanism": "Effective_3p1D_5D_Bilayer_LL",
+            "overall_status": "VIABLE_EFFECTIVE_3P1D_REDUCTION",
+            "scope_note": "G1:8/8 SymPy, Lam/M5=0.2027, ham/k2=6.37e-04, kap1^2=1.933, mR/mg1=0.285 | G2:F1/FN=1.0043, p=1.9928, a1/aN=0.985, rev2=4.5e-09 | G3:Coul_like=0.9986, hover_F2/FN=-0.0001 | G4:Mag=-1.000, GM=+3.967, GM/Mag=-4.133 (v0.1:-4.008) | G5:macro_split=5.9e-06, close_split=0.3076(err=3.24e-04), breath_err=3.70e-03, chi_drift=3.52e-04"
+          },
+          {
+            "gates": {
+              "G1_SymPy_5D_Slab_Reduction": "PASS",
+              "G2_Live_0PN_Gravity_Laue_Conv": "PASS",
+              "G3_Live_3C_Coulomb_Millikan": "PASS",
+              "G4_Live_GM_vs_Mag_Spin2_4to1": "PASS",
+              "G5_Live_5D_Bilayer_DynBreath": "PASS"
+            },
+            "mechanism": "Effective_3p1D_5D_Bilayer_LR",
+            "overall_status": "VIABLE_EFFECTIVE_3P1D_REDUCTION",
+            "scope_note": "G1:8/8 SymPy, Lam/M5=0.2027, ham/k2=6.37e-04, kap1^2=1.933, mR/mg1=0.285 | G2:F1/FN=1.0043, p=1.9928, a1/aN=0.985, rev2=4.5e-09 | G3:Coul_like=0.9986, hover_F2/FN=-0.0001 | G4:Mag=-1.000, GM=+3.967, GM/Mag=-4.133 (v0.1:-4.008) | G5:macro_split=5.9e-06, close_split=0.3076(err=3.24e-04), breath_err=3.70e-03, chi_drift=3.52e-04"
+          },
+          {
+            "gates": {
+              "G1_SymPy_5D_Slab_Reduction": "PASS",
+              "G2_Live_0PN_Gravity_Laue_Conv": "FAIL",
+              "G3_Live_3C_Coulomb_Millikan": "INAPPLICABLE",
+              "G4_Live_GM_vs_Mag_Spin2_4to1": "INAPPLICABLE",
+              "G5_Live_5D_Bilayer_DynBreath": "INAPPLICABLE"
+            },
+            "mechanism": "Kill_Type2_Elasticity_c3_Plus1",
+            "overall_status": "KILLED_SCOPED",
+            "scope_note": "G1:8/8 SymPy, Lam/M5=0.2027, ham/k2=6.37e-04, kap1^2=1.933, mR/mg1=0.285 | G2:Type-2 c3=+1 anomalous 0PN gravity F/FN=1.5029 (~1.5x vs 0PN=1.0043) | G3:killed at G2 (Type-2 c3=+1) | G4:killed at G2 (Type-2 c3=+1) | G5:killed at G2 (Type-2 c3=+1)"
+          },
+          {
+            "gates": {
+              "G1_SymPy_5D_Slab_Reduction": "PASS",
+              "G2_Live_0PN_Gravity_Laue_Conv": "FAIL",
+              "G3_Live_3C_Coulomb_Millikan": "INAPPLICABLE",
+              "G4_Live_GM_vs_Mag_Spin2_4to1": "INAPPLICABLE",
+              "G5_Live_5D_Bilayer_DynBreath": "INAPPLICABLE"
+            },
+            "mechanism": "Kill_Unrelaxed_Initial_Stress_Response",
+            "overall_status": "KILLED_SCOPED",
+            "scope_note": "G1:8/8 SymPy, Lam/M5=0.2027, ham/k2=6.37e-04, kap1^2=1.933, mR/mg1=0.285 | G2:unrelaxed initial stress ruler-only force=-0.1008 vs eq=-0.0003 (Derrick=-0.1019) | G3:killed at G2 (unrelaxed initial stress) | G4:killed at G2 (unrelaxed initial stress) | G5:killed at G2 (unrelaxed initial stress)"
+          },
+          {
+            "gates": {
+              "G1_SymPy_5D_Slab_Reduction": "PASS",
+              "G2_Live_0PN_Gravity_Laue_Conv": "INAPPLICABLE",
+              "G3_Live_3C_Coulomb_Millikan": "INAPPLICABLE",
+              "G4_Live_GM_vs_Mag_Spin2_4to1": "FAIL",
+              "G5_Live_5D_Bilayer_DynBreath": "INAPPLICABLE"
+            },
+            "mechanism": "Kill_WrongSpin_Gravitomag_Control",
+            "overall_status": "KILLED_SCOPED",
+            "scope_note": "G1:8/8 SymPy, Lam/M5=0.2027, ham/k2=6.37e-04, kap1^2=1.933, mR/mg1=0.285 | G2:gravitomagnetic control | G3:gravitomagnetic control | G4:wrong-sign spin-1 GM gives GM/Mag=+1.034 (wrong sign vs -4 gamma^2) | G5:killed at G4 (wrong-spin GM)"
+          },
+          {
+            "gates": {
+              "G1_SymPy_5D_Slab_Reduction": "PASS",
+              "G2_Live_0PN_Gravity_Laue_Conv": "INAPPLICABLE",
+              "G3_Live_3C_Coulomb_Millikan": "FAIL",
+              "G4_Live_GM_vs_Mag_Spin2_4to1": "INAPPLICABLE",
+              "G5_Live_5D_Bilayer_DynBreath": "INAPPLICABLE"
+            },
+            "mechanism": "Kill_Flat4D_Kernel_Unconfined_Control",
+            "overall_status": "KILLED_SCOPED",
+            "scope_note": "G1:8/8 SymPy, Lam/M5=0.2027, ham/k2=6.37e-04, kap1^2=1.933, mR/mg1=0.285 | G2:flat-4D unconfined kernel control | G3:flat 4D kernel yields 1/R^3.101 across R=14,18 (fails 3D 1/R^2) | G4:killed at G3 (flat-4D unconfined kernel) | G5:killed at G3 (flat-4D unconfined kernel)"
+          },
+          {
+            "gates": {
+              "G1_SymPy_5D_Slab_Reduction": "PASS",
+              "G2_Live_0PN_Gravity_Laue_Conv": "INAPPLICABLE",
+              "G3_Live_3C_Coulomb_Millikan": "INAPPLICABLE",
+              "G4_Live_GM_vs_Mag_Spin2_4to1": "INAPPLICABLE",
+              "G5_Live_5D_Bilayer_DynBreath": "FAIL"
+            },
+            "mechanism": "Kill_Massless_Breathing_FifthForce",
+            "overall_status": "KILLED_SCOPED",
+            "scope_note": "G1:8/8 SymPy, Lam/M5=0.2027, ham/k2=6.37e-04, kap1^2=1.933, mR/mg1=0.285 | G2:massless breathing control | G3:massless breathing control | G4:massless breathing control | G5:massless dynamical breathing scalar breaks hover by -0.4997 F_N (expected -0.500)"
+          }
+        ],
+        "unresolved_mechanisms": [],
+        "viable_mechanisms": [
+          "Effective_3p1D_5D_Bilayer_LL",
+          "Effective_3p1D_5D_Bilayer_LR"
+        ]
+      }
+    }
+  },
+  "payload_sha256": "5015869c59f77f062824799421c4a5ad9f13ed007810cf327924b52d337b69e3",
+  "runtime_s": 876.5060197347775,
+  "schema_version": "probe42_v3",
+  "script_sha256": "655f76e23ca9e4ff92e39b7627cb3607b777950f30fcdcbacadc8c0ed9437a62"
+}

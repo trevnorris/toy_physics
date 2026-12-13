@@ -1,0 +1,23 @@
+========================================================================
+PROBE 42 (STEP 3 — EFFECTIVE 3+1D REDUCTION, v3): LIVE SELF-SOURCED
+   COUPLED TWO-BODY PDE FROM THE UNIFIED 5D WARPED CW SLAB ACTION
+========================================================================
+[P42A] SymPy=8/8 | Arch2 Slab Lam/M5=0.2027, ham/k^2=6.37e-04 (x15.8) | I_gamma=7.8401, mR/mg1=0.2849, kap1_L=-1.3903, kap1_R=+1.3903
+[P42B] Live Self-Sourced 3+1D Coupled Scalar-Body PDE (48x48x96, Open-Space FFT + Dynamical KG chi_R):
+  0PN Gravity: F1/FN=1.0043, -F2/FN=1.0030, a1/aN=0.9848, p_R=1.9928 | dt_diff=2.04e-07, samebox_h_diff=2.32e-02, rev6=4.45e-09
+  3C Coulomb & Millikan Hover: like=0.9986, opp=0.9990 | Hover F1/FN=+0.0013, F2/FN=-0.0001, a1/aN=-0.0158
+  Live GM vs 3C Mag (pp-ap): v=0.20 Mag=-1.0000, GM=+3.9673, GM/Mag=-4.1326 (-4.1667) | v=0.10 GM/Mag=-4.0082 | null=-3.71e-04, recip_pp=1.01e-03
+  5D Bilayer & Dyn KG Breathing: macro_split=5.94e-06 | close_split=0.3076 vs 0.3075 (err=3.24e-04), mix5050_diff=-1.20e-03 | breath=-0.3751 vs -0.3765 (chi_drift=3.52e-04)
+  Controls (MUST-FAIL): Type2=1.5029x | Stress_comp=-0.1008 (eq=-0.0003) | WrongGM/Mag=+1.034 | Flat4D p=3.101 | MasslessBreath=-0.4997
+[P42C] Matrix: viable=2, killed=5, unresolved=0
+  - Effective_3p1D_5D_Bilayer_LL: VIABLE_EFFECTIVE_3P1D_REDUCTION
+  - Effective_3p1D_5D_Bilayer_LR: VIABLE_EFFECTIVE_3P1D_REDUCTION
+  - Kill_Type2_Elasticity_c3_Plus1: KILLED_SCOPED
+  - Kill_Unrelaxed_Initial_Stress_Response: KILLED_SCOPED
+  - Kill_WrongSpin_Gravitomag_Control: KILLED_SCOPED
+  - Kill_Flat4D_Kernel_Unconfined_Control: KILLED_SCOPED
+  - Kill_Massless_Breathing_FifthForce: KILLED_SCOPED
+SCRIPT_SHA256: 655f76e23ca9e4ff92e39b7627cb3607b777950f30fcdcbacadc8c0ed9437a62
+PAYLOAD_SHA256: 5015869c59f77f062824799421c4a5ad9f13ed007810cf327924b52d337b69e3
+MODULES_PASSED: 3/3
+RUN_VALID: True

@@ -1,0 +1,39 @@
+**Overall Verdict — FAIL**
+
+**Scope —** Read-only Round 3 audit of `probe34_v3` using the five artifacts listed below. All mutations ran in memory. Producer tests used injected solver returns. No production job was replayed, no file was modified, and no commit was created.
+
+**Severity Count Summary — Critical 0 · High 3 · Medium 4 · Low 1** outstanding.
+
+The genuine record passes `(True, True)`. Both genuine LP certificates have minimum reduced cost `0` and duality gap `0` under independent rational evaluation. The decisive failure is that **both LP validators also accept infeasible certificates containing exact JSON integers**, and both altered records reproduce the genuine stdout byte for byte.
+
+### Round 2 closure table
+
+| # | Closure | Verified result |
+|---|---|---|
+| 1 | **PARTIALLY CLOSED · High** | Both producer paths and `_verify_lp_certificate` use `Fraction` and reject the Round 2 binary64 cancellations. Svetlichny gives reduced cost `−1/8` in column 68. Fork gives `−1/8` in column 0 and gap `1/64`. Round 2 omitted the full Fork vector, so I reconstructed one matching those exact defects and both spurious floating-point zeros. Integer-to-float conversion still permits false acceptance in both LPs. [Certificate checker](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:2074) |
+| 2 | **PARTIALLY CLOSED · High** | All three original records were rejected after rebuilding derived fields and tallies, including `7700/4170`, `8192` versus `8207`, and `8193/4099`. Independent enumeration gives linear counts `8192/4100`, yet `8192/4099` validates with identical stdout. At `R=0.01`, changing DB-1’s A count from `83` to `164` also validates and flips its Malus verdict from `FAIL_KILLED` to `OPEN_CONDITIONAL`. [Count checks](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:1697) |
+| 3 | **PARTIALLY CLOSED · High** | The saved diagnosis and 6D basis explicitly distinguish conditional A/C factorization from a quantum common cause. The sampler note requires arrival before the second site fires and identifies speed-indexed separation. The 6D **status** still reads `FAIL_KILLED` solely from the Fork threshold and symbolic proof. Its predicate has no premise establishing that this variant factorizes. [Saved basis](/var/projects/toy_physics/research/substructure_gates/results/probe34_3d_stage3_hybrid_db_build_and_kill_results.json:924) · [Verdict predicate](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:1180) |
+| 4 | **PARTIALLY CLOSED · Medium** | **Two of three tests pass.** Setting DB-3b distinguishable `p_11` to `.98` preserves 6D HOM. Setting no-update efficiency to `1` preserves both DB-3 unequal-arm cells. Zeroing only the DB-2 bright count changes its status to `OPEN_CONDITIONAL`, while the basis still says `Conditional live pass` and `MZI 0.0%/100.0%`. The percentage changes only when the redundant rate is edited too. [Matrix basis](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:1224) |
+| 5 | **COMPLETELY CLOSED** | The header identifies mechanical DB-1/DB-2, stipulated DB-3, and the supplied law `T_i = E_i / I_i`. The identical-clock control establishes insufficiency of the exponential marginals and explicitly allows dependent clocks with the required ratio distribution. [Source header](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:16) |
+| 6 | **PARTIALLY CLOSED · Medium** | The original nearly empty record returns `(False, False)`. A complete failed scientific measurement returns `(False, True)`. Injecting `success=False, fun=None` into Fork, Svetlichny, or both produced **zero `TypeError`s**. However, deleting the entire DB-2 HOM observation, or replacing all 113 Svetlichny dual entries with `null`, still returns `(False, True)`. [Execution check](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:1596) |
+| 7 | **COMPLETELY CLOSED** | Changing only `wall_time_s` to `1e6` preserves `(True, True)` and `evaluate_record_valid=True`. [Elapsed-time check](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:2335) |
+
+**Reproducer for #1.** Let `K=2**53`. In the genuine Fork dual, set zero-based entries `y[6]=K+1`, `y[14]=K`, and `y[7]=y[15]=-K` as JSON integers. After a JSON round trip, the record validates despite exact column-0 reduced cost `−1` and gap `1/8`. For Svetlichny, start with the Round 2 vector and set `y[17]=0`, `y[0]=K+1`. That record also validates, with exact column-0 reduced cost `−1` and gap `1`. In both cases the checker rounds `K+1` to `K` before constructing the fractions. [Exact-metrics implementation](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:313)
+
+### Additional findings
+
+- **Medium — Finite certificate inputs can abort validation.** Filling either dual with `1e308` raises an uncaught `OverflowError` in `_verify_lp_certificate`, `validate_results`, and `evaluate_record_valid` when the exact metric is converted back to float. [Metric conversion](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:331)
+- **Medium — A failed certificate is still described as certified.** With the Round 2 Fork dual injected, the producer reports minimum reduced cost `−0.125` and `p34c.passed=False`. Its final diagnosis still calls the Fork result “exact rational primal+dual certified.” [Diagnosis construction](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:1440)
+- **Low — The sampler note misstates the threshold endpoint.** It says classical common causes “still fail at v_max=1/sqrt(2).” Independent enumeration of the classical boundary witness matched **all 64 target probabilities** at equality. Exclusion starts at `v > 1/√2`. [Saved note](/var/projects/toy_physics/research/substructure_gates/results/probe34_3d_stage3_hybrid_db_build_and_kill_results.json:786) · [Boundary witness](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py:1016)
+
+### Artifact integrity
+
+The source AST contains **0 `assert` statements and 0 direct RNG calls**. The full source SHA-256 matches the JSON, and its 16-character prefix matches stdout. Rendering the genuine JSON reproduces both **2,231-byte** stdout files exactly, including the final newline.
+
+| Artifact | Bytes | SHA-256 |
+|---|---:|---|
+| [Round 2 audit](/var/projects/toy_physics/research/substructure_gates/reviews/audit_probe34_r2.md) | 11,163 | `9519cc3811a9c995b8ff33f4eda7d2e4ed0dad8160f6da312fd38806cf990504` |
+| [Probe source](/var/projects/toy_physics/research/substructure_gates/utils/probe_3d_stage3_hybrid_db_build_and_kill.py) | 125,650 | `8a0e52ace21c8ca15a4686dc921d32160116e5b72a2fcbfaa919e0c3e43b644b` |
+| [Result JSON](/var/projects/toy_physics/research/substructure_gates/results/probe34_3d_stage3_hybrid_db_build_and_kill_results.json) | 33,950 | `624b926c3f849a4dbd946366de191939ab2452cc7e2b9a3ddf5bef64ba25781a` |
+| [Saved stdout](/var/projects/toy_physics/research/substructure_gates/results/probe34_3d_stage3_hybrid_db_build_and_kill_stdout.txt) | 2,231 | `5ce5229495417ff6f79209166ddc7b5c944a4ecd72b1da0d4e7412e5f5e6dc25` |
+| [Guarded run-2 stdout](/var/projects/toy_physics/_scratch/s11c/probe34_v3_run2/stdout) | 2,231 | `5ce5229495417ff6f79209166ddc7b5c944a4ecd72b1da0d4e7412e5f5e6dc25` |

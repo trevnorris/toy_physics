@@ -1,0 +1,11 @@
+=== PROBE 34 (STAGE 3 — OPEN PILLAR Q: BUILD & KILL COUPLED HYBRID D + B, v3) ===
+version=probe34_v3 | sha256=8a0e52ace21c8ca1 | warnings=0 | passed=3/3 | all_exec_ok=True | run_valid=True
+Scope: builds mechanical coupled D+B models DB-1 & DB-2 (ZERO imported Fock space or Born rule) plus stipulated linear Born control DB-3, then tests assumption controls, disjoint-gate unequal arms, signed X-Z Bell steering contrasts, 3D HOM bounds, and two separate exact-rational primal+dual certified multipartite HiGHS LPs.
+
+[P34A] PASS=True | DB-1 & DB-2 Build + Assumption/Unequal-Arm/Bell Steering Kills (SymPy 5/5=True, N=16384): Equal-arm Malus DB-1 FAILS (R=0.25->16.62%, R=0.01->0.51%) | DB-2 CONDITIONAL PASS (supplied U_BS, T_i=E_i/I_i, iid Exp(1), tau_drain=0): R=0.50->50.09%, 0.25->25.04%, 0.01->1.03%, MZI 0.0%/100.0% & 50.09% | Assump ctrls: propagated tau=0.2 veto coinc=9.46% (exact 9.52%), identical-clock R=0.25->0.0%
+  DB-1/DB-2 KILL-WALLS: DB-2 disjoint-gate unequal arms near/far=4.47x @eta=95% (exact 4.47x), 9.98x @eta=99% (ideal QM target=1.00x); seq linear w/o update eff=75.0% | SIGNED (X-Z) BELL STEERING @eta=95%: DB-2 near=+30.11% (exact +30.14%); DB-1 far=-22.55% (exact -22.56%) | DB-3 matched ctrl max|X-Z|=0.04%
+
+[P34B] PASS=True | 3D-Field HOM Kill-Wall vs Bosonic Benchmark (SymPy 4/4=True, N=16384): Uniform-phase cond-indep DB-3a P11=24.93% & live DB-2 P11=24.70% (exact 25.00%, V=50.1% vs 100% ideal) | Unequal A=2,B=1 P11=33.96% (exact 34.00%) | Local DB-3b P11=43.20% (exact 3/4-1/pi=43.17%, own-dist P11=100.0%, own V=56.80%, shortfall=0.0682) | DB-1 P11=19.81% | Global dist P11=49.98%
+
+[P34C] PASS=True | Separate Primal+Dual Certified Multipartite HiGHS LPs (SymPy 5/5=True): Thm C1 Fork LP (finite c_bulk, B->A,C arbitrary, A perp_u C): GHZ CHSH=2.8284/2.8284 vs <=2.0, v_max=0.707107 (err=2.2e-16, res=6.2e-17, gap=0.0e+00) | Thm C2 Svetlichny 3-Cut LP (separate; Fork !<= S_2): GHZ S3=5.6569 vs <=4.0, v_max=0.707107 (gap=0.0e+00) | 2-Party (x,a)-msg ctrl: CHSH=2.8284, sig=0.0e+00
+  4x5 MATRIX [EqMalus/Uneq10m48m/NoFTL/HOM/FiniteBulkLP]: DB-1=[KILL/KILL/KILL/KILL/KILL] | DB-2=[PASS/KILL/KILL/KILL/KILL] | DB-3(3D)=[UPGR/UPGR/PASS/KILL/KILL] | DB-3(6D+fin_c_b)=[UPGR/UPGR/COND/UPGR/KILL]

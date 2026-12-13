@@ -1,0 +1,45 @@
+==============================================================================
+PROBE 38 (probe38_v3) — CENTRAL-HUB SEAMS 2 & 3: SM MATTER, QED/U1Y & BV POLES
+SCRIPT_SHA256 : d13b6ab8fff3bada41b73a5d8cf9ac7fd14fdfd6a19bd330dc22deb04d6a0fc7
+ELAPSED_SEC   : 22.621
+WARNINGS      : 0
+MODULES_PASS  : 3/3
+RUN_VALID     : True
+==============================================================================
+
+[P38A] Seam 3: Sampled Cut-Unit-Disk Keyhole BV Diagnostics (|z|<=1) & SM Sensitivity
+  Geo-3 Mirror (320ph+121f): c_ph=-9.128471, c_f1=3.496174 (err=9.72e-11); quad_conv=1.06e-10 (slit=1.06e-10)
+  P37 Sampled Keyhole H(z)=Gamma/z (r_in=4.0e-05 < 4*m0^2=8.51e-05, eps_y=1.0e-05, incl. outer corner):
+    Baseline r0=0 MUST-FAIL : N9=1.0000, N12=1.0000; Stelle H=1.0000 / Gamma=2.0000
+    P37 Joint 3B (r0=0.40)  : N9=-1.06e-16 (core_dev=1.12e-04), N12=1.77e-17; m1/m2 diff=2.8e-16
+  QED-Only Multi-Flavor (r0=0): Nf_min=2.8403 (N9) / 2.2888 (N12); 22.5f C_eff=85.54, Lam/Mpl=3.328, Nz=(-1.8e-16, -1.1e-16)
+  Composite Photon Softening (Nf=1, r0=0): kappa_max=0.8913 (N9) / 0.9259 (N12); kap=0.70 C_eff=16.02, Nz=1.1e-16
+  FULL 5D SM KILL-WALL (baseline 1-tower, 4D H, grain-only axial, g4=pi^2/2): C_eff=-14.88(conf)/-10.88(min)<0; -24*BV(1)=0.6195/0.6133 >> Pi_AL(N9=0.0384, N12=0.1715); 4D-SM+gr9 BV(1)=-7.7832e-03
+    Sensitivities: 5D-H proxy C_eff=-3.99<0 (thr>3.72/comp); Chiral-2xKK C_eff=+24.31 (grain-only 3B empty: 3.09>0.86); 1-tower+f-KK axial window 0.1022<M0^2/Lam^2<0.3338; m0->0 shift=+1.31e-04/+8.61e-06
+  HYBRID SM (1x5Dph+11x4Dg+22.5x5Df+4minH): C_eff=45.54, Lam/Mpl_ind=4.562; N9 KILLED (0.3468>0.1209); N12 exact-thr corridor 0.3253<r0<0.4596/(1+gI^-2) (|gI|>1.5560; test r0=0.37,|gI|=3.0: KL1=+0.0530, KT_thr=+0.0140, Nz=3.5e-17, Lam/Mpl_tot=3.897)
+
+[P38B] Seam 2: Induced-QED / U(1)_Y Gap, Exact-Threshold Bjorken, Gap Floor & Large-N_chi
+  P29 RG Replay (1.874e19 GeV): QED=60.7673, SM=(a1=32.770, a2=49.364, a3=53.380, aEM=103.9802)
+  Small-N_chi + ALL 3 SM Gen 5D KK: gr9=2.9033 + 3genKK=1.0365 = 3.9398 (15.42x short QED, 26.39x short EW; Q_rms=4.536/5.955)
+  Exact-Threshold Nonlocal Bjorken g_V=1 MUST-FAIL: D_V^-1(-4v*^2)=0.952316>0 (0 poles < 2m_chi=6.23e+18 GeV; local est=3.90e+19 GeV > 2m_chi; Ryutov needs 1/g_V<=6.58e-94)
+  Near-Critical Light-Grain MUST-FAIL: fixed-g4 floor v*>=0.166113 (cont N_chi-8=8.81e-29, impossible); consistent N9 tuned-g4 QED match needs dg4/g4=2.44e-26 (m_chi=367131.2 GeV)
+  Self-Consistent Large-N_chi Pure-Induced Fixed Points (r0=0, Z_bare=0, MSbar-equiv mu_MS=0.7493 Lam_g):
+    QED-Only (Q=1, int=194, resid=+0.083)    : N_chi=193.74, Lam/Mpl(5D/4D-loc)=1.513/1.503, 1/a=63.54 (act@muMS=+1.05>0, LP=0.818Lam), Nz=(1.8e-17/-2.5e-16)
+    U(1)_Y (1,1,Y=1, int=172, resid=-0.047): N_chi=172.15, Lam/Mpl(5D/4D-loc)=1.842/1.666, 1/aY=56.18 (act@muMS=+0.82>0, LP=0.802Lam), Nz=(3.5e-17/7.1e-17)
+    Tested All-3-Gauge Crunch: VL-SU(5) int N_gen=61 (N_chi=915) -> Lam/Mpl=0.770<1 & 21.8% split; Split-Rep (176,296,310) N_chi=1698 -> Lam/Mpl=0.563<1 (resids=[-0.033, 0.075, -0.063])
+  Induced-Photon Ghost & Local-Proxy Check: min Pi_VT sp=2.8686e-03, subthr=2.5671e-02, Pi(1)/Pi(0)=0.3805, clean=True
+
+[P38C] Joint Seam 2 + Seam 3 Central-Hub Matrix (8 Architectures x 5 Gates)
+  Architecture                              | G1_Mpl | G2_BV | G3_Ax | G4_aEM | G5_Hier | Status
+  ------------------------------------------+--------+-------+-------+--------+---------+-----------------------
+  Arch1A_SmallNchi_QED_CompactU1_22p5f      |  PASS  | COND  |  N/A  |  COND  |  PASS   | VIABLE_HUB_CONDITIONAL
+  Arch1B_SmallNchi_HybridSM_N12_3B_CompactU1 |  PASS  | COND  | COND  |  COND  |  PASS   | VIABLE_HUB_CONDITIONAL
+  Arch2_LargeNchi_PureInduced_Full5DSM      |  PASS  | COND  |  N/A  |  COND  |  COND   | VIABLE_HUB_CONDITIONAL
+  Arch2_SU5_VL_Universal_Full5DSM           |  PASS  | COND  |  N/A  |  FAIL  |  FAIL   | TENSION_SCOPED
+  Kill_SmallNchi_Full5DSM_12g_FixedG4       |  FAIL  | FAIL  | FAIL  | PREEMPT | PREEMPT | KILLED_SCOPED
+  Kill_SmallNchi_PureInducedQED_3GenKK      |  PASS  | COND  |  N/A  |  FAIL  |  PASS   | KILLED_SCOPED
+  Kill_Bjorken_Finite_gV_Proca              |  N/A   |  N/A  |  N/A  |  FAIL  |   N/A   | KILLED_SCOPED
+  Kill_NearCritical_LightGrain_v0           |  N/A   |  N/A  |  N/A  |  FAIL  |   N/A   | KILLED_SCOPED
+
+  VIABLE: 3 | TENSION: 1 | KILLED: 4 | UNRESOLVED: 0 | AUDIT_PASSED: True
+==============================================================================

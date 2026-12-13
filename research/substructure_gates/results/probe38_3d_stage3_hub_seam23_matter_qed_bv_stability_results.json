@@ -1,0 +1,512 @@
+{
+  "probe_version": "probe38_v3",
+  "script_sha256": "d13b6ab8fff3bada41b73a5d8cf9ac7fd14fdfd6a19bd330dc22deb04d6a0fc7",
+  "elapsed_seconds": 22.621238311752677,
+  "warnings_count": 0,
+  "all_modules_executed_ok": true,
+  "n_passed": 3,
+  "n_total": 3,
+  "run_valid": true,
+  "modules": {
+    "P38A": {
+      "sympy": {
+        "real_scalar_bv_einstein_and_weyl_exact": true,
+        "real_scalar_bv_matches_han_willenbrock_exact": true,
+        "corridor_24_criterion_exact": true,
+        "composite_cutoff_rescaling_exact": true,
+        "sm_4d_zero_mode_induced_gravity_exact": true
+      },
+      "geo3_mirror_and_quad_conv": {
+        "c_ph_slab": -9.128470755175547,
+        "c_f1_slab": 3.4961737791252867,
+        "p26_mirror_max_rel_err": 9.722618766299976e-11,
+        "v_star_n9": 0.16611346655590833,
+        "v_star_n12": 0.3648098805598399,
+        "pi_AL_1_n9": 0.03844011764281403,
+        "pi_AL_1_n12": 0.17154803558716347,
+        "pi_AT_thr_n9": 0.03487600807628066,
+        "pi_AT_thr_n12": 0.13253771760091335,
+        "pi_AT_neg399v2_n9_diag": 0.035090127480224886,
+        "pi_AT_neg399v2_n12_diag": 0.13344983699227642,
+        "pi_axial_quad_err_max": 9.481080029973935e-14,
+        "bv_active_ph_kk_modes": 54,
+        "bv_active_f_modes": 53,
+        "bv_tail_exp_bound": 1.3846899577413405e-22,
+        "bv_quad_conv": {
+          "m0_48_vs_96_abs_diff": 1.7851800766799375e-13,
+          "proca_kk_32_vs_64_abs_diff": 8.673617379884035e-19,
+          "dirac_kk_64_vs_128_abs_diff": 3.5090157396531346e-11,
+          "grain_n9_32_vs_64_abs_diff": 8.65274648806369e-16,
+          "grain_n12_32_vs_64_abs_diff": 3.2526065174565133e-19,
+          "near_cut_slit_32_vs_64_max_abs_diff": 1.0572539363117633e-10,
+          "max_quad_conv_abs_diff": 1.0572539363117633e-10
+        },
+        "contour_refine_check": {
+          "n_pts_mult1": 960,
+          "n_pts_mult2": 1920,
+          "p37_j3b_n9_winding_diff_m1_m2": 2.8271597168564594e-16,
+          "hyb_n12_r0p37_winding_diff_m1_m2": 1.0601848938211722e-16,
+          "hyb_n12_r0p37_mult2_max_dphi": 0.09925941797323179,
+          "hyb_n12_r0p37_mult2_seg_rouche": 0.09958988646224273
+        }
+      },
+      "p37_sampled_keyhole_diagnostics": {
+        "disk_radius": 1.0,
+        "keyhole_core_r_in": 4e-05,
+        "slit_half_width_eps_y": 1e-05,
+        "lightest_dirac_4m0_sq": 8.508909465782697e-05,
+        "baseline_n9_r0_mustfail": {
+          "winding_number": 1.0000000000000002,
+          "min_abs_H_on_contour": 0.0008634192870732864,
+          "max_step_dphi_rad": 0.051169511002232805,
+          "max_seg_rouche_ratio": 0.0810383038105748,
+          "core_max_rel_dev": 0.000156729415070266,
+          "upper_slit_max_imag": -1.4319703369364793e-07
+        },
+        "baseline_n12_r0_mustfail": {
+          "winding_number": 1.0,
+          "min_abs_H_on_contour": 0.0006046868646437669,
+          "max_step_dphi_rad": 0.06030223944954572,
+          "max_seg_rouche_ratio": 0.08524743697796688,
+          "core_max_rel_dev": 0.00013702862434054856,
+          "upper_slit_max_imag": -1.2966813017979298e-07
+        },
+        "joint_3b_n9_r0p40_pass": {
+          "winding_number": -1.0601848938211722e-16,
+          "min_abs_H_on_contour": 0.00023081815255049745,
+          "max_step_dphi_rad": 0.10808679052229486,
+          "max_seg_rouche_ratio": 0.10851517237095665,
+          "core_max_rel_dev": 0.00011194958219304714,
+          "upper_slit_max_imag": -1.4319703369364793e-07
+        },
+        "joint_3b_n12_r0p40_pass": {
+          "winding_number": 1.766974823035287e-17,
+          "min_abs_H_on_contour": 0.000489550574980017,
+          "max_step_dphi_rad": 0.05754048967789305,
+          "max_seg_rouche_ratio": 0.07822379657539809,
+          "core_max_rel_dev": 9.787758881467754e-05,
+          "upper_slit_max_imag": -1.2966813017979298e-07
+        },
+        "bare_stelle_H_uncut_mustfail": {
+          "winding_number": 0.9999999999999999,
+          "min_abs_H_on_contour": 9.48994372735692e-05,
+          "max_step_dphi_rad": 0.2549071764676992,
+          "max_seg_rouche_ratio": 0.2602821871375208
+        },
+        "bare_stelle_Gamma_uncut_mustfail": {
+          "winding_number": 2.0,
+          "min_abs_H_on_contour": 9.015446540989059e-05,
+          "max_step_dphi_rad": 0.2636338227276704,
+          "max_seg_rouche_ratio": 0.26900848420315054
+        }
+      },
+      "qed_only_multiflavor_r0": {
+        "nf_min_bv1_n9": 2.8402697408610016,
+        "nf_min_bv1_n12": 2.2888140103776515,
+        "sm_22p5f_C_eff": 85.5354392751434,
+        "sm_22p5f_Lam_over_Mpl_red": 3.3282232043623137,
+        "sm_22p5f_bv1_n9": 0.009223967316137121,
+        "sm_22p5f_bv1_n12": 0.009482699738567505,
+        "sm_22p5f_n9_wind": {
+          "winding_number": -1.7669748230352872e-16,
+          "min_abs_H_on_contour": 0.009223964635971742,
+          "max_step_dphi_rad": 0.02349216318801418,
+          "max_seg_rouche_ratio": 0.03486956472147138,
+          "core_max_rel_dev": 8.71457017503052e-05,
+          "upper_slit_max_imag": -5.393389755733979e-07
+        },
+        "sm_22p5f_n12_wind": {
+          "winding_number": -1.0601848938211722e-16,
+          "min_abs_H_on_contour": 0.009482697058401261,
+          "max_step_dphi_rad": 0.024982199840678766,
+          "max_seg_rouche_ratio": 0.036920165979679884,
+          "core_max_rel_dev": 8.474895121628832e-05,
+          "upper_slit_max_imag": -5.258100720595428e-07
+        }
+      },
+      "composite_photon_uv_softening": {
+        "kappa_max_n9_nf1": 0.8912842288642984,
+        "kappa_max_n12_nf1": 0.9258676488581135,
+        "test_kappa": 0.7,
+        "test_kappa_C_eff_shifted": 16.017929366759386,
+        "test_kappa_n9_bv1": 0.0011782475086861283,
+        "test_kappa_n9_wind": {
+          "winding_number": 1.0601848938211722e-16,
+          "min_abs_H_on_contour": 0.0011782473895684945,
+          "max_step_dphi_rad": 0.05516795883504319,
+          "max_seg_rouche_ratio": 0.0773956027247447,
+          "core_max_rel_dev": 9.397428775473972e-05,
+          "upper_slit_max_imag": -1.3527454272216582e-07
+        }
+      },
+      "full_5d_sm_fixed_g4_killwall": {
+        "C_eff_confH": -14.877739031787613,
+        "C_eff_minH": -10.877739031787613,
+        "bv1_n9_confH": -0.02686873924681428,
+        "bv1_n9_minH": -0.025813310250569536,
+        "bv1_n12_minH": -0.025554577828139153,
+        "req_pi_AL_for_3b_n9_minH": 0.6195194460136688,
+        "req_pi_AL_for_3b_n12_minH": 0.6133098678753397,
+        "both_n9_n12_3b_corridors_empty": true,
+        "pure_4d_sm_only_bv1_minH": -0.009707158982830207,
+        "pure_4d_sm_plus_gr9_bv1_minH": -0.007783156449268053,
+        "nchi_min_for_C_eff_pos_v9": 15.118728205380531,
+        "nchi_min_for_bv1_pos_v9": 129.74817376929454,
+        "sensitivity_branches": {
+          "higgs_5d_proxy_per_comp": 2.7222582463956337,
+          "higgs_5d_proxy_C_eff": -3.9887060462050776,
+          "higgs_5d_flip_threshold_per_comp": 3.719434757946903,
+          "chiral_doubled_kk_C_eff_minH": 24.306521953054087,
+          "chiral_doubled_kk_bv1_n9": -0.020062295166240234,
+          "chiral_doubled_kk_bv1_n12": -0.01980356274380985,
+          "chiral_doubled_kk_n12_r0_min_bv": 3.0878164663033836,
+          "chiral_doubled_kk_n12_r0_max_grain_only": 0.8610659104388744,
+          "excited_22p5f_kk_pi_AL_1": 2.0535085411869707,
+          "excited_22p5f_kk_pi_AT_thr_n12": 2.823463288914727,
+          "one_tower_ferm_axial_M0sq_over_Lam2_min_n12": 0.10221831131255661,
+          "one_tower_ferm_axial_M0sq_over_Lam2_max_n12_gI3": 0.3337584865161201,
+          "light_zero_mode_c_f1_rel_shift": 0.00013149355578300314,
+          "light_zero_mode_g_f1_rel_shift": 8.608484321769941e-06
+        }
+      },
+      "hybrid_sm_fixed_g4": {
+        "C_eff_confH": 41.535439275143396,
+        "C_eff_minH": 45.535439275143396,
+        "Lam_over_Mpl_ind_minH": 4.561531979895914,
+        "bv1_n9_minH": -0.0041669378244197485,
+        "bv1_n12_minH": -0.003908205401989365,
+        "n9_r0_min_bv": 0.34681546860027457,
+        "n9_r0_max_long": 0.1333075987600746,
+        "n9_r0_max_trans_thr": 0.12094751983296988,
+        "n9_r0_max_joint": 0.12094751983296988,
+        "n9_corridor_empty": true,
+        "n12_r0_min_bv": 0.32528109249285736,
+        "n12_r0_max_long": 0.5949164076090606,
+        "n12_r0_max_trans_thr": 0.4596313945418306,
+        "n12_r0_max_joint": 0.4596313945418306,
+        "n12_gamma_I_min_long_only": 1.098350680919257,
+        "n12_gamma_I_min_joint": 1.5560017689406467,
+        "n12_gamma_I_min_at_r0p45_trans_thr": 6.835364365964933,
+        "n12_r0_max_at_gI3_joint": 0.41366825508764754,
+        "n12_r0_mustfail_wind": {
+          "winding_number": 1.0000000000000002,
+          "min_abs_H_on_contour": 0.003908208082314946,
+          "max_step_dphi_rad": 0.02888119887370494,
+          "max_seg_rouche_ratio": 0.05125218030865961,
+          "core_max_rel_dev": 0.00028923313042999283,
+          "upper_slit_max_imag": -1.3313412831569889e-06
+        },
+        "n12_test_r0": 0.37,
+        "n12_test_gamma_I": 3.0,
+        "n12_test_Lam_over_Mpl_total": 3.8971797779439723,
+        "n12_test_bv1": 0.0005372912226501922,
+        "n12_test_KL1": 0.053001458930108616,
+        "n12_test_KT_thr": 0.01399114094385849,
+        "n12_test_KT_neg399v2_diag": 0.01490326033522156,
+        "n12_test_wind": {
+          "winding_number": 3.533949646070574e-17,
+          "min_abs_H_on_contour": 0.0005372885423246109,
+          "max_step_dphi_rad": 0.19658477681407896,
+          "max_seg_rouche_ratio": 0.1991824940824921,
+          "core_max_rel_dev": 0.0002111190733063688,
+          "upper_slit_max_imag": -1.3313412831569889e-06
+        }
+      }
+    },
+    "P38B": {
+      "sympy": {
+        "schwinger_qed_inv_alpha_exact": true,
+        "bjorken_proca_mass_exact": true,
+        "su5_vectorlike_dynkin_exact": true,
+        "dvali_species_scaling_exact": true,
+        "wilsonian_active_grain_matching_exact": true
+      },
+      "p29_rg_replay": {
+        "yt_at_mz": 0.9674772186360306,
+        "qed_2loop_at_lam_ref": 60.767341781606866,
+        "sm_1_over_a1_gut_at_lam_ref": 32.76977512164745,
+        "sm_1_over_a2_at_lam_ref": 49.36387762314605,
+        "sm_1_over_a3_at_lam_ref": 53.380183371332315,
+        "sm_1_over_aEM_at_lam_ref": 103.98016949255847
+      },
+      "small_nchi_3gen_kk_shortfall": {
+        "kk_per_Q2_n_ge_1": 0.1295601162571253,
+        "kk_3gen_sm_sumQ2_8": 1.0364809300570024,
+        "kk_3gen_sm_sumY2_5": 0.6478005812856265,
+        "kk_3gen_sm_T123_3": 0.3886803487713759,
+        "grain_n9_Q1": 2.903327271043652,
+        "grain_n12_Q1": 1.9968575166834326,
+        "total_n9_plus_3gen_kk": 3.9398082011006545,
+        "shortfall_factor_qed": 15.423934029232804,
+        "shortfall_factor_sm_ew": 26.392190732409205,
+        "q_rms_required_qed_n9": 4.535773822583971,
+        "q_rms_required_ew_n9": 5.9545900301628345
+      },
+      "bjorken_finite_gv_mustfail": {
+        "pi_VT_0_n9": 0.2310394433000501,
+        "local_deriv_m_over_lam_gv1": 2.080448335520622,
+        "local_deriv_m_gev_gv1": 3.898355121357842e+19,
+        "pair_threshold_2vstar_over_lam": 0.33222693311181667,
+        "pair_threshold_gev": 6.225285886877636e+18,
+        "local_exceeds_pair_threshold": true,
+        "nonlocal_DV_inv_at_threshold": 0.9523161876371212,
+        "nonlocal_Pi_VT_at_threshold": 0.43201745694979543,
+        "zero_subthreshold_pole_at_gv1": true,
+        "nonlocal_inv_gv_ryutov_ceiling": 6.580171344267271e-94
+      },
+      "near_critical_light_grain_mustfail": {
+        "target_E1_over_W_qed": 70.36876261643371,
+        "fixed_g4_min_integer_vstar_n9": 0.16611346655590833,
+        "fixed_g4_cont_v_star": 3.9289505210817835e-16,
+        "fixed_g4_cont_nchi_minus_8": 8.813558129983274e-29,
+        "fixed_g4_integer_nchi_impossible": true,
+        "n9_tuned_g4_v_star": 1.9592815739818874e-14,
+        "n9_tuned_g4_m_chi_gev": 367131.2201176569,
+        "n9_tuned_g4_fine_tuning_frac": 2.4395478443497108e-26
+      },
+      "large_nchi_self_consistent_fixed_points": {
+        "msbar_equiv_mu_over_lam": 0.749306001288449,
+        "qed_only_Q1": {
+          "n_chi_cont_5d_ph": 193.7392955860304,
+          "n_chi_int": 194,
+          "n_chi_cont_4d_local_proxy": 193.77213529490703,
+          "g4_implied": 0.22924218688087628,
+          "C_eff_5d_ph": 413.9608536503086,
+          "C_eff_4d_local_proxy": 419.1477061101537,
+          "Lam_over_Mpl_red_5d_ph": 1.512884774761597,
+          "Lam_over_Mpl_red_4d_local_proxy": 1.5034948414425269,
+          "Lam_over_Mpl_red_int": 1.5120385651633832,
+          "Lam_gev_5d_ph": 3.6838744265444884e+18,
+          "inv_alpha_qed_target_lam": 63.53521207980246,
+          "inv_alpha_qed_at_mchi": 66.58947628205247,
+          "inv_alpha_active_at_mu_ms": 1.0544136951627088,
+          "mu_msbar_landau_pole_over_lam": 0.8182268609534449,
+          "pt_pos_power_remainder": 0.5633370914178442,
+          "inv_alpha_qed_induced_cont": 63.535212079802456,
+          "wilsonian_closure_resid": 5.995204332975845e-15,
+          "inv_alpha_resid_at_int_cutoff": 0.08314913372919364,
+          "bv1_r0_5d_ph": 0.04871717540013823,
+          "bv1_r0_4d_local_proxy": 0.050692047848110246,
+          "bv_wind_r0_5d_ph": {
+            "winding_number": 1.766974823035287e-17,
+            "min_abs_H_on_contour": 0.048717172719990626,
+            "max_step_dphi_rad": 0.021347591906763372,
+            "max_seg_rouche_ratio": 0.02951881492105341,
+            "core_max_rel_dev": 5.056906245164873e-05,
+            "upper_slit_max_imag": -1.4286486642938121e-06
+          },
+          "bv_wind_r0_4d_local_proxy": {
+            "winding_number": -2.473764752249402e-16,
+            "min_abs_H_on_contour": 0.05069204516796265,
+            "max_step_dphi_rad": 0.019537297953639378,
+            "max_seg_rouche_ratio": 0.027092302402398526,
+            "core_max_rel_dev": 4.9515679720846424e-05,
+            "upper_slit_max_imag": -1.418249721119447e-06
+          }
+        },
+        "u1y_singlet_Y1_full_5d_sm": {
+          "n_chi_cont_5d_gauge": 172.14600192125147,
+          "n_chi_int": 172,
+          "n_chi_cont_4d_local_proxy": 172.4869268958265,
+          "g4_implied": 0.25799739354515494,
+          "C_eff_5d_gauge": 279.1595977171039,
+          "C_eff_4d_local_proxy": 341.3073356228995,
+          "Lam_over_Mpl_red_5d_gauge": 1.8422951437255644,
+          "Lam_over_Mpl_red_4d_local_proxy": 1.6661445541069677,
+          "Lam_over_Mpl_red_int": 1.8431522124984216,
+          "Lam_gev_5d_gauge": 4.4859886749717494e+18,
+          "sm_1_over_a1_gut": 33.708425814044894,
+          "sm_1_over_a2_separate": 48.64979164086062,
+          "sm_1_over_a3_separate": 51.78031852813344,
+          "inv_alpha_Y_target_lam": 56.18070969007483,
+          "inv_alpha_Y_at_mchi": 58.145165676583105,
+          "inv_alpha_Y_active_at_mu_ms": 0.8163820918769207,
+          "mu_msbar_landau_pole_over_lam": 0.8016125968280279,
+          "pt_pos_power_remainder": 0.5005501218954618,
+          "inv_alpha_Y_induced_cont": 56.180709690074764,
+          "wilsonian_closure_resid": 6.705747068735946e-14,
+          "inv_alpha_Y_resid_at_int_cutoff": -0.04659005869783073,
+          "bv1_r0_5d_gauge": 0.009063725420210883,
+          "bv1_r0_4d_local_proxy": 0.03275083216452789,
+          "bv_wind_r0_5d_gauge": {
+            "winding_number": 3.533949646070574e-17,
+            "min_abs_H_on_contour": 0.009063722739901655,
+            "max_step_dphi_rad": 0.05202180910866181,
+            "max_seg_rouche_ratio": 0.06064962088277023,
+            "core_max_rel_dev": 9.748958837039716e-05,
+            "upper_slit_max_imag": -2.246360034003645e-06
+          },
+          "bv_wind_r0_4d_local_proxy": {
+            "winding_number": 7.067899292141149e-17,
+            "min_abs_H_on_contour": 0.03275082948421892,
+            "max_step_dphi_rad": 0.021257718357854605,
+            "max_seg_rouche_ratio": 0.03011398588076433,
+            "core_max_rel_dev": 7.34493094778461e-05,
+            "upper_slit_max_imag": -2.1213168517098824e-06
+          }
+        },
+        "su5_vl_universal_int_full_5d_sm": {
+          "n_gen_cont": 60.62893226608378,
+          "n_gen_int": 61,
+          "n_chi_int": 915,
+          "C_eff_int": 1599.788927634879,
+          "Lam_over_Mpl_red_int": 0.7695806613995856,
+          "Lam_gev_int": 1.8739289105079908e+18,
+          "inv_alpha_gut_induced_int": 39.744894467363096,
+          "sm_1_over_a1_gut_int": 34.281588623330826,
+          "sm_1_over_a2_int": 48.213831488338506,
+          "sm_1_over_a3_int": 50.803288310126376,
+          "rel_err_a1_a2_a3_int": [
+            0.1593655972032212,
+            -0.17565368193199485,
+            -0.217670828219973
+          ],
+          "max_abs_gut_rel_err_int": 0.217670828219973,
+          "bv1_r0_int": 0.1678696114613539,
+          "bv_wind_r0_int": {
+            "winding_number": 3.533949646070574e-17,
+            "min_abs_H_on_contour": 0.16786960878111612,
+            "max_step_dphi_rad": 0.026014042784380825,
+            "max_seg_rouche_ratio": 0.03565993570108367,
+            "core_max_rel_dev": 5.0874317328055144e-05,
+            "upper_slit_max_imag": -5.822357526580868e-06
+          }
+        },
+        "split_rep_all3_sm_exact_integer": {
+          "n_Y_singlets": 176,
+          "n_2_doublets": 296,
+          "n_3_triplets": 310,
+          "n_chi_total_int": 1698,
+          "Lam_over_Mpl_red_5d_gauge": 0.5627558443376335,
+          "Lam_over_Mpl_red_4d_local_proxy": 0.5570556401456259,
+          "int_resids_a1_a2_a3": [
+            -0.03272177814678656,
+            0.07476070655983591,
+            -0.06250364188026225
+          ],
+          "sub_planckian_crunch": true
+        }
+      },
+      "induced_photon_ghost_check": {
+        "min_Pi_VT_spacelike_0_to_4": 0.0028685616590401076,
+        "min_Pi_VT_subthreshold_timelike": 0.025671049255561126,
+        "Pi_VT_1_over_Pi_VT_0": 0.3804676351585475,
+        "photon_ghost_free_below_threshold": true
+      }
+    },
+    "P38C": {
+      "matrix_rows": [
+        {
+          "architecture": "Arch1A_SmallNchi_QED_CompactU1_22p5f",
+          "G1_PosMpl2": "PASS",
+          "G2_BV_SampledKeyhole": "CONDITIONAL_PASS",
+          "G3_Axial_EFT": "INAPPLICABLE",
+          "G4_AlphaEM_Match": "CONDITIONAL_PASS",
+          "G5_Hierarchy_Lam_gt_Mpl": "PASS",
+          "zero_gate_fails": true,
+          "status": "VIABLE_HUB_CONDITIONAL",
+          "scope_note": "[VIABLE_HUB_CONDITIONAL] Pure-induced r0=0 clears sampled |z|<=1 keyhole BV (N9/N12 Nz=-1.8e-16/-1.1e-16, C_eff=85.54, Lam/Mpl=3.328); formal uniform Rouche & Probe 31 compact U(1) lattice open; QED-only row."
+        },
+        {
+          "architecture": "Arch1B_SmallNchi_HybridSM_N12_3B_CompactU1",
+          "G1_PosMpl2": "PASS",
+          "G2_BV_SampledKeyhole": "CONDITIONAL_PASS",
+          "G3_Axial_EFT": "CONDITIONAL_PASS",
+          "G4_AlphaEM_Match": "CONDITIONAL_PASS",
+          "G5_Hierarchy_Lam_gt_Mpl": "PASS",
+          "zero_gate_fails": true,
+          "status": "VIABLE_HUB_CONDITIONAL",
+          "scope_note": "[VIABLE_HUB_CONDITIONAL] 1x5D ph + 11x4D gauge + 22.5x5D f + 4 min H: N9 empty (0.3468>0.1209); N12 exact-threshold joint corridor 0.3253<r0<0.4596/(1+gI^-2) (|gI|>1.5560); test r0=0.37,|gI|=3.0: KL1=+0.0530, KT_thr=+0.0140, Nz=3.5e-17, Lam/Mpl_tot=3.897; compact U(1) lattice & formal Rouche open."
+        },
+        {
+          "architecture": "Arch2_LargeNchi_PureInduced_Full5DSM",
+          "G1_PosMpl2": "PASS",
+          "G2_BV_SampledKeyhole": "CONDITIONAL_PASS",
+          "G3_Axial_EFT": "INAPPLICABLE",
+          "G4_AlphaEM_Match": "CONDITIONAL_PASS",
+          "G5_Hierarchy_Lam_gt_Mpl": "CONDITIONAL_PASS",
+          "zero_gate_fails": true,
+          "status": "VIABLE_HUB_CONDITIONAL",
+          "scope_note": "[VIABLE_HUB_CONDITIONAL] (1,1,Y=1) grains (N_chi=172.15, int=172, resid=-0.047) match 1/aY=56.18 (active@muMS=+0.82>0, 5D/4D-local Nz=3.5e-17/7.1e-17, Lam/Mpl=1.842/1.666); bare SU(2)xSU(3), 2-loop strong coupling near muMS, nonlocal photon operator & formal Rouche open."
+        },
+        {
+          "architecture": "Arch2_SU5_VL_Universal_Full5DSM",
+          "G1_PosMpl2": "PASS",
+          "G2_BV_SampledKeyhole": "CONDITIONAL_PASS",
+          "G3_Axial_EFT": "INAPPLICABLE",
+          "G4_AlphaEM_Match": "FAIL",
+          "G5_Hierarchy_Lam_gt_Mpl": "FAIL",
+          "zero_gate_fails": false,
+          "status": "TENSION_SCOPED",
+          "scope_note": "[TENSION_SCOPED] Integer 61 VL-SU(5) gens (N_chi=915) give Lam/Mpl=0.770<1 & 21.8% non-SUSY 3-coupling split; tested integer split-rep (176,296,310, N_chi=1698) also hits Lam/Mpl=0.563<1 (failed: G4_AlphaEM_Match, G5_Hierarchy_Lam_gt_Mpl)."
+        },
+        {
+          "architecture": "Kill_SmallNchi_Full5DSM_12g_FixedG4",
+          "G1_PosMpl2": "FAIL",
+          "G2_BV_SampledKeyhole": "FAIL",
+          "G3_Axial_EFT": "FAIL",
+          "G4_AlphaEM_Match": "UNTESTED_PREEMPTED",
+          "G5_Hierarchy_Lam_gt_Mpl": "UNTESTED_PREEMPTED",
+          "zero_gate_fails": false,
+          "status": "KILLED_SCOPED",
+          "scope_note": "[KILLED_SCOPED] Baseline (1 Dirac KK tower, 4D H, grain-only axial) at g4=pi^2/2 gives C_eff=-10.88(minH)/-14.88(confH) & empty grain-only 3B corridors (-24*BV(1)=0.6195/0.6133); if excited f couple to axial torsion, 1-tower endpoint window 0.1022<M0^2/Lam^2<0.3338 opens (failed: G1_PosMpl2, G2_BV_SampledKeyhole, G3_Axial_EFT)."
+        },
+        {
+          "architecture": "Kill_SmallNchi_PureInducedQED_3GenKK",
+          "G1_PosMpl2": "PASS",
+          "G2_BV_SampledKeyhole": "CONDITIONAL_PASS",
+          "G3_Axial_EFT": "INAPPLICABLE",
+          "G4_AlphaEM_Match": "FAIL",
+          "G5_Hierarchy_Lam_gt_Mpl": "PASS",
+          "zero_gate_fails": false,
+          "status": "KILLED_SCOPED",
+          "scope_note": "[KILLED_SCOPED] Fixed-g4 Q=1 grains (2.9033) + all 3 SM gen 5D KK (1.0365) = 3.9398 (ratio=15.42x QED, 26.39x EW; failed: G4_AlphaEM_Match)."
+        },
+        {
+          "architecture": "Kill_Bjorken_Finite_gV_Proca",
+          "G1_PosMpl2": "INAPPLICABLE",
+          "G2_BV_SampledKeyhole": "INAPPLICABLE",
+          "G3_Axial_EFT": "INAPPLICABLE",
+          "G4_AlphaEM_Match": "FAIL",
+          "G5_Hierarchy_Lam_gt_Mpl": "INAPPLICABLE",
+          "zero_gate_fails": false,
+          "status": "KILLED_SCOPED",
+          "scope_note": "[KILLED_SCOPED] Exact-threshold nonlocal D_V^-1(-4v*^2) = 0.9523 at g_V=1 (no subthreshold pole below 2m_chi=6.23e+18 GeV; Ryutov bound requires 1/g_V <= 6.58e-94; failed: G4_AlphaEM_Match)."
+        },
+        {
+          "architecture": "Kill_NearCritical_LightGrain_v0",
+          "G1_PosMpl2": "INAPPLICABLE",
+          "G2_BV_SampledKeyhole": "INAPPLICABLE",
+          "G3_Axial_EFT": "INAPPLICABLE",
+          "G4_AlphaEM_Match": "FAIL",
+          "G5_Hierarchy_Lam_gt_Mpl": "INAPPLICABLE",
+          "zero_gate_fails": false,
+          "status": "KILLED_SCOPED",
+          "scope_note": "[KILLED_SCOPED] At fixed g4=pi^2/2, integer N_chi has floor v*>=0.166113 (cont N_chi-8=8.81e-29, impossible); consistent N9 tuned-g4 QED match requires delta_g4/g4=2.44e-26 (m_chi=367131.2 GeV; failed: G4_AlphaEM_Match)."
+        }
+      ],
+      "n_architectures_tested": 8,
+      "n_viable": 3,
+      "n_tension": 1,
+      "n_killed": 4,
+      "n_unresolved": 0,
+      "viable_names": [
+        "Arch1A_SmallNchi_QED_CompactU1_22p5f",
+        "Arch1B_SmallNchi_HybridSM_N12_3B_CompactU1",
+        "Arch2_LargeNchi_PureInduced_Full5DSM"
+      ],
+      "tension_names": [
+        "Arch2_SU5_VL_Universal_Full5DSM"
+      ],
+      "killed_names": [
+        "Kill_SmallNchi_Full5DSM_12g_FixedG4",
+        "Kill_SmallNchi_PureInducedQED_3GenKK",
+        "Kill_Bjorken_Finite_gV_Proca",
+        "Kill_NearCritical_LightGrain_v0"
+      ],
+      "unresolved_names": [],
+      "hub_seam23_audit_passed": true,
+      "dynamic_handoff_summary": "Dynamically derived Seam 2+3 central-hub verdict: VIABLE (3): Arch1A_SmallNchi_QED_CompactU1_22p5f, Arch1B_SmallNchi_HybridSM_N12_3B_CompactU1, Arch2_LargeNchi_PureInduced_Full5DSM; TENSION (1): Arch2_SU5_VL_Universal_Full5DSM; KILLED (4): Kill_SmallNchi_Full5DSM_12g_FixedG4, Kill_SmallNchi_PureInducedQED_3GenKK, Kill_Bjorken_Finite_gV_Proca, Kill_NearCritical_LightGrain_v0; UNRESOLVED (0): NONE. Identity match=True. Diagonal KK mode-sum & sampled keyhole BV used; Seam 1 & Seam 4 in Probe 39."
+    }
+  }
+}

@@ -1,0 +1,29 @@
+Probe 35 (probe35_v3) — Stage 3 KT-5: Dynamical Resting-Medium Weight (5A / 5B / 5C)
+  status: 3/3 PASS | run_valid=True | warnings=0 | sha256=6f5216b40fd6464e
+
+[P35A] Candidate 5A — Finite-Speed 1+1D Bulk Acoustic Venting (PASS):
+  SymPy 5/5 exact (Riemann, acoustic energy, first-law mass-flux, DC wind, closed-form outgoing q(t))
+  5A-1 unpert Sommerfeld (Lw=1.5): regular_turnaround t=1.81817 weinberg=1.000000 min_r=0.47021
+  5A-1 pert (fine Nz=240, Lw=1.5): expanding_branch_lost t=1.79762 E_in=0.07254 E_out=0.06720 (92.6%) q_err=9.77e-15 pde_rel=1.06e-04
+  5A-1 reflecting MUST-FAIL (same Lw=1.5): expanding_branch_lost t=2.28702 maxRm=1.256 E_in=0.02064 E_out=0.0e+00
+  5A-2 DC closure (v*=0.1728, J*=0.08958, const-wind extrap t_evap=15.68): hot min_r=-0.00173 (t_neg=2.618, def@neg=0.0075, S=0@2.6362), cold min_r=-0.08105 (t_neg=0.618, def@neg=0.4442, S=0@0.9747)
+  Refinement (Nz 120->240): 5A1 dt_rel=4.68e-07 dE_rel=2.59e-08 | 5A2 dt_rel=9.80e-11 dE_rel=1.78e-10
+
+[P35B] Candidate 5B — 5D Product-Metric Continuity & Probe 26 NJL Gap (PASS):
+  SymPy 4/4 exact | Probe 26 calibration: F0=C/96pi^2=0.010942, Lam=2.328e+19 GeV
+  N_chi=9  (v*=0.166113): add dv=0 | heavy b4 abs=3.06e-66 | light om_BD=8.102, gam=0.90101 (4305 sig), dGcav/G@H0=2.53e-11 (332 sig)
+  N_chi=12 (v*=0.364810): add dv=0 | heavy b4 abs=1.91e-67 | light om_BD=1.949, gam=0.74679 (11010 sig), dGcav/G@H0=7.83e-11 (1029 sig)
+
+[P35C] Candidate 5C — Teleparallel/Horndeski Self-Tuning & 8x5 Matrix (PASS):
+  SymPy 16/16 exact (5C-1 coupled F(T,q), 5C-2 John TT/q_dec, 5C-3a luminal TT + 5x5 tachyon + 3D star, 5C-3b 2-fluid ADM & gen-n cs2->-1/3, vac x_max=16.4853)
+  5C-2 Fab-Four John hot/cold: 3H^2/|dV|=3.34e-03/3.53e-04, min_r=0.0451/0.0473, q_dec=2.178/4.516, y_J=91.37, K_GW_rel=-90.37, c_GW^2=-1.0221
+  5C-3b Cubic Galileon hot/cold: 3H^2/|dV|=1.62e-05/3.15e-07, min_r=0.4164/0.0474, q_dec=40.65/260.07, x=12132.5 (rad_max=898.3), cs2_2f=-0.3309
+  Honest 8x5 Matrix [G1_dV / G2_Pos / G3_Cosm / G4_Wave / G5_PPN] (survivors=0/8):
+    5A1_acoustic_exchange   : [KILL/PASS/KILL/OPEN/OPEN]
+    5A2_steady_wind_dc      : [KILL/KILL/KILL/OPEN/OPEN]
+    5B1_5d_boundary_norad   : [KILL/OPEN/OPEN/OPEN/OPEN]
+    5B2_njl_gap_shift       : [KILL/OPEN/KILL/OPEN/KILL]
+    5C1_alg_fTq_regular     : [KILL/OPEN/OPEN/OPEN/OPEN]
+    5C2_fab_four_john       : [PASS/PASS/KILL/KILL/OPEN]
+    5C3a_tegr_tvec_lorentz  : [PASS/PASS/KILL/KILL/KILL]
+    5C3b_cubic_galileon_kgb : [PASS/PASS/KILL/KILL/OPEN]

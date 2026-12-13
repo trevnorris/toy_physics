@@ -1,5 +1,8 @@
 # Single Deterministic 3D Plaquette Medium — Progress Checkpoint & Roadmap
 
+> [!NOTE]
+> **Historical Snapshot (8 December 2026, Probes 1–9 only):** This file preserves the early Probes 1–9 checkpoint before the pivot to the relativistic 4D-grain `TEGR` + `3C` dual-Meissner bulk + `Path A` `N=6` slab assembly. For the current live state (through Probe 34, `0941698bc`, and the 4-Step Gravity + EM Core Finish Plan), see [STATUS.md](../../STATUS.md), [MASTER_LEDGER.md](MASTER_LEDGER.md), and [SYMPTOM_BRAINSTORM_LOG.md](SYMPTOM_BRAINSTORM_LOG.md).
+
 **Last updated:** 8 December 2026 (checkpointing verified Probes 1–9; static 3D `QC 5/3` scalar-stiffness model killed on 3 walls in Probe 9; pivoting back to symptom-first root-cause modeling)  
 **Purpose:** Plain-English-first master reference so neither the user nor any future session can lose track of where we are, why we made each turn, what has been proven or ruled out, and exactly what to test next.
 

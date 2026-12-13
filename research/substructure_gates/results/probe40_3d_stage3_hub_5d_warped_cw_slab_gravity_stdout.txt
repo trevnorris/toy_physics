@@ -1,0 +1,28 @@
+=== PROBE 40 (STAGE 3 HUB SEAM 4: UNIFIED 5D-COVARIANT WARPED CW SLAB + 5-FORM, v3) ===
+SCHEMA: probe40_v3 | SCRIPT_SHA256: b652c4062f7fd51c34927c2863128f1e31738612d3dbcb52e7d6aad9c5085d65
+PAYLOAD_SHA256: cd8dc6c0731b12d77fc30a8983c8535e8e2a4a866926cb620fcf2440be6b1294
+[P40A] SymPy=8/8 Exact | Central-Metastable Ceiling kap5_melt=23.4942 (grid=8.95e-05)
+[P40A] Covariant Jordan F(s)R_5 (k5=0.5, a=1, n251): ode=6.77e-14, ham=3.78e-07, f_bulk=0.85381, min_K=0.5000
+[P40A] Gravito-Scalar Breit-Wigner H_S: m_R^2(0/0.16/1.0)=0.01157/0.01300/0.02143, log10(Gamma_R@1.0)=-20.53, BW_res=0.999999, k5=5.0=continuum_embedded
+[P40A] Covariant Tensor Green (k5=0.5, a=1, n401): matter=0.37656, grad=0.37652 vs pred=0.37680 (rel=6.37e-04)
+[P40B] 36-Row Fixed-Lam Full 5D EFT: PASS=0/36, MAT_CURV_KILL=4, WALL_MH_KILL=5, EXT_KILL=10, MELTED=17, FLIPS_THIN=12
+[P40B] Arch2_N12_subM5_pass: f_loc=1.0e-07, Lam/Mpl=5.831e-04, Lam/M5=0.268, Mb/M5=0.537, K1/4/M5=1.59e-03, dF/F@52um=4.61e-44, eta0=2.41e-23, log10_cont=-2537946, clear=True
+[P40B] Arch2_N9_subM5_pass: f_loc=1.0e-07, Lam/Mpl=5.816e-04, Lam/M5=0.420, Mb/M5=0.840, K1/4/M5=1.16e-03, dF/F@52um=6.87e-43, eta0=3.30e-22, log10_cont=-9541438, clear=True
+[P40B] Arch1B_N12_subM5_pass: f_loc=1.0e-07, Lam/Mpl=1.233e-03, Lam/M5=0.345, Mb/M5=0.689, K1/4/M5=2.96e-03, dF/F@52um=2.31e-45, eta0=2.53e-24, log10_cont=-1237835, clear=True
+[P40B] Arch2_N12_O1_fbulk0p90_kill: f_loc=1.0e-01, Lam/Mpl=7.630e-01, Lam/M5=2.693, Mb/M5=5.386, K1/4/M5=4.58e-01, dF/F@52um=5.31e-57, eta0=1.09e-31, log10_cont=-2277, clear=False
+[P40B] Arch1B_N9_nonnative_kill: f_loc=1.0e-07, Lam/Mpl=1.233e-03, Lam/M5=0.554, Mb/M5=1.109, K1/4/M5=2.31e-03, dF/F@52um=4.01e-44, eta0=4.54e-23, log10_cont=-5015911, clear=False
+[P40B] Canonical 3C Photon (Arch2_N12_subM5): 1/g4^2=7.843243, g4/g5=0.357069, box=3.12e-11, unconf_Z4=1_L24/L20=1.200x
+[P40B] Open SVD Geo-3 Dirac (n641): m0=5.1000e-06 (conv=3.72e-02), qL/g4=1.00000000, qR/g4=1.00000000, odd_Mb0.10_core=0.0139/edge=0.4741
+[P40C] Riccati dS4 KT-5: pure(f=1)=1.000175+/-2.1e-04, subM5=1.000112+/-1.8e-04, O1(f=0.90)=0.999976+/-5.3e-05
+[P40C] Self-Tuning Bulk Scalar RK4 Kill: R5(0.5/0.9/0.99)=3.00/75.00/7500.00 (rel=2.78e-10)
+[P40C] Matrix (8x5): VIABLE=3 / KILLED=5 / UNRESOLVED=0
+  - Covariant_CW_5Form_SubM5_Arch2_N12: VIABLE_HUB_CONDITIONAL [PASS | PASS | CONDITIONAL_PASS | CONDITIONAL_PASS | CONDITIONAL_PASS]
+  - Covariant_CW_5Form_SubM5_Arch2_N9: VIABLE_HUB_CONDITIONAL [PASS | PASS | CONDITIONAL_PASS | CONDITIONAL_PASS | CONDITIONAL_PASS]
+  - Covariant_CW_5Form_SubM5_Arch1B_N12: VIABLE_HUB_CONDITIONAL [PASS | PASS | CONDITIONAL_PASS | CONDITIONAL_PASS | CONDITIONAL_PASS]
+  - Kill_FixedLam_And_O1Hybrid_SuperM5_EFT: KILLED_SCOPED [PASS | FAIL | INAPPLICABLE | INAPPLICABLE | INAPPLICABLE]
+  - Kill_Negative_BraneInduced_Spin2_Ghost: KILLED_SCOPED [INAPPLICABLE | INAPPLICABLE | FAIL | INAPPLICABLE | INAPPLICABLE]
+  - Kill_Unconfined_RS2_Photon_Z4_Const: KILLED_SCOPED [INAPPLICABLE | INAPPLICABLE | INAPPLICABLE | FAIL | INAPPLICABLE]
+  - Kill_Light_Dirac_Unbinding_2Mb_lt_kAdS: KILLED_SCOPED [INAPPLICABLE | INAPPLICABLE | INAPPLICABLE | FAIL | INAPPLICABLE]
+  - Kill_SelfTuning_5D_BulkScalar_Singularity: KILLED_SCOPED [INAPPLICABLE | INAPPLICABLE | INAPPLICABLE | INAPPLICABLE | FAIL]
+MODULES_PASS: 3/3
+RUN_VALID: True

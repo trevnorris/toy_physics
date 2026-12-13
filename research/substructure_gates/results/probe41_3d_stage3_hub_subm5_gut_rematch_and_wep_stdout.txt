@@ -1,0 +1,34 @@
+========================================================================
+PROBE 41: SUB-M_5 GUT-SCALE REMATCH, 5D+1L KEYHOLE BV, ALL-CHANNEL WEP,
+          & ROW-SPECIFIC POSITIVE-H^2 RICCATI dS_4 KT-5 (v3)
+========================================================================
+[P41A] SymPy=8/8 | 4th-order BVP ham/k^2(n401)=6.05e-04 (x15.8 vs n201) | Debye(200,100) dlnY_err=1.03e-07, dispWt_err=1.67e-06
+  Hankel1+Cauchy kap5_2p0: m_pole=0.161606, rel_Gamma=1.33e-06, CauchyRes/uR0^2=1.00000001
+  Hankel1+Cauchy kap5_2p5: m_pole=0.174429, rel_Gamma=7.97e-05, CauchyRes/uR0^2=1.00000006
+  Small-|z| BV upper-slit check: all_neg=True, grain_im=-4.966e-17 (rel_err=1.06e-12)
+[P41B] Unified Sub-M_5 Architectures & Paired Controls (r_0=0, 4th-order BVP n=401, native warped KK):
+  SplitRep_All3SM_v16_f1e6: Lam=1.095e+15 GeV, Lam/M5=0.0766, R_J(0)/M5^2=1.57e-07, ham/k^2=3.43e-04, 2L_min1/a=8.10(g10=False), N_z=0.0e+00, log10_cont_sph=-150683.7, I_gamma(g_5=1)=g_5^2/g_4^2=7.8409
+  Arch2_U1Y_v12_f1e6: Lam=3.459e+15 GeV, Lam/M5=0.2027, R_J(0)/M5^2=1.85e-07, ham/k^2=6.37e-04, 2L_min1/a=2.94(g10=False), N_z=1.4e-16, log10_cont_sph=-282477.9, I_gamma(g_5=1)=g_5^2/g_4^2=7.8401
+  Arch1B_HybSM_N12_f1e7_r0_0: Lam=5.985e+15 GeV, Lam/M5=0.4336, R_J(0)/M5^2=2.01e-07, ham/k^2=2.09e-03, 2L_min1/a=38.22(g10=False), N_z=1.4e-16, log10_cont_sph=-917359.3, I_gamma(g_5=1)=g_5^2/g_4^2=7.8409
+  VL_SU5_Universal_v16_f1e6: Lam=1.379e+15 GeV, Lam/M5=0.0892, R_J(0)/M5^2=2.13e-07, ham/k^2=3.42e-04, 2L_min1/a=7.27(g10=False), N_z=-1.4e-16, log10_cont_sph=-150735.8, I_gamma(g_5=1)=g_5^2/g_4^2=7.8409
+  Kill_SplitRep_v9_2Loop_SU3_StrongCoupling: Lam=1.441e+15 GeV, Lam/M5=0.1845, R_J(0)/M5^2=-1.98e-06, ham/k^2=2.59e-03, 2L_min1/a=0.13(g10=True), N_z=0.0e+00, log10_cont_sph=-1192403.3, I_gamma(g_5=1)=g_5^2/g_4^2=7.8484
+  Kill_O1Hybrid_f0p10_SuperM5_JordanCurv: Lam=1.348e+18 GeV, Lam/M5=1.6786, R_J(0)/M5^2=1.52e-02, ham/k^2=5.64e-07, 2L_min1/a=2.64(g10=False), N_z=1.4e-16, log10_cont_sph=-859.4, I_gamma(g_5=1)=g_5^2/g_4^2=7.3158
+  Controls: Flat4D_M5=0_Arch1B(r0=0) N_z=1.0000 | MasslessScalar_AllChannel_WEP eta_nl=-8.087e-03 (nc=1.253e-02)
+[P41C] Row-Specific Positive-H^2 Riccati dS_4 KT-5 (Full n251 vs n401 Reshoot):
+  SplitRep_All3SM_v16_f1e6: slope_q401=0.999999 +/- 2.28e-05 (n251=1.000000, all_pos_dS4=True)
+  Arch2_U1Y_v12_f1e6: slope_q401=0.999999 +/- 2.29e-05 (n251=1.000000, all_pos_dS4=True)
+  Arch1B_HybSM_N12_f1e7_r0_0: slope_q401=0.999998 +/- 2.31e-05 (n251=0.999999, all_pos_dS4=True)
+  VL_SU5_Universal_v16_f1e6: slope_q401=0.999999 +/- 2.28e-05 (n251=1.000000, all_pos_dS4=True)
+[MATRIX] viable=3, tension=1, killed=4, unresolved=0
+  - SplitRep_All3SM_v16_f1e6: VIABLE_HUB_CONDITIONAL
+  - Arch2_U1Y_v12_f1e6: VIABLE_HUB_CONDITIONAL
+  - Arch1B_HybSM_N12_f1e7_r0_0: VIABLE_HUB_CONDITIONAL
+  - VL_SU5_Universal_v16_f1e6: TENSION_SCOPED
+  - Kill_SplitRep_v9_2Loop_SU3_StrongCoupling: KILLED_SCOPED
+  - Kill_O1Hybrid_f0p10_SuperM5_JordanCurv: KILLED_SCOPED
+  - Kill_Flat4D_NoBulk_Arch1B_r0_0_BVGhost: KILLED_SCOPED
+  - Kill_MasslessScalar_AllChannel_WEP: KILLED_SCOPED
+SCRIPT_SHA256: 49c4bc4757254fd3b7ddfd0b39fbe6700540d298bee6a6ab8ef099884206e3bc
+PAYLOAD_SHA256: 3e902f1b9da4c929bcb8719bb5302d096ec61355e032f8031803c2b7cf2c7778
+MODULES_PASSED: 3/3
+RUN_VALID: True

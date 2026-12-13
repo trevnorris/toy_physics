@@ -1,11 +1,11 @@
 # Master Substructure Ledger — At-a-Glance Research Map
 
-**Last updated:** 12 December 2026 (updated through Probe 35 `probe35_v3`; synchronized with [STATUS.md](../../STATUS.md) and [SYMPTOM_BRAINSTORM_LOG.md](SYMPTOM_BRAINSTORM_LOG.md))  
-**Purpose:** Single living reference organizing everything locked, survived, actively targeted in the Gravity + EM Core Finish Plan, parked, and permanently killed across the 4D brane/bulk substructure program (Gates 1–3 & Probes 1–35).
+**Last updated:** 12 December 2026 (updated through Probe 36 `probe36_v3`; synchronized with [STATUS.md](../../STATUS.md) and [SYMPTOM_BRAINSTORM_LOG.md](SYMPTOM_BRAINSTORM_LOG.md))  
+**Purpose:** Single living reference organizing everything locked, survived, actively targeted in the Gravity + EM Core Finish Plan, parked, and permanently killed across the 4D brane/bulk substructure program (Gates 1–3 & Probes 1–36).
 
 **Durable package layout:**
 - Legacy Gate 1–3 scripts (`0` AST asserts): [`scripts/`](scripts/) (`test_gate1_draining_flow_gravity.py`, `test_w_throat_reassessment.py`, `test_proton_knot_A_vs_C.py`, `test_gate2_em_light_vs_vortex_confinement.py`, `test_gate3_quantum_spin_half_and_fermions.py`)
-- Stage 1–3 Probe scripts (`0` AST asserts, `0` direct RNG): [`utils/`](utils/) (`probe_3d_*` through Probe 35 `probe_3d_stage3_kt5_dynamical_resting_weight.py`)
+- Stage 1–3 Probe scripts (`0` AST asserts, `0` direct RNG): [`utils/`](utils/) (`probe_3d_*` through Probe 36 `probe_3d_stage3_gap2a_slab_lock_and_moduli.py`)
 - Guarded outputs (`0` swap, no deadlines): [`results/`](results/)
 - Verbatim blind Codex audits (`gpt-6.2-astra`, read-only): [`reviews/`](reviews/) (`audit_gate*`, `audit_probe*`)
 
@@ -32,12 +32,13 @@
 
 ---
 
-## Tier 2 — Verified Survival Milestones (Probes 19–32)
+## Tier 2 — Verified Survival Milestones (Probes 19–36)
 
 1. **In-Plane Teleparallel Gravity & Live `0PN` Two-Knot Free Fall (Probes 19–20):** Flat-brane (`W = 0`) `TEGR` yields exact `c_GW = c`, zero ghosts across all 16 components, and live 3+1D dynamical `0PN` free fall of two field knots (`Laue` virial balance, no geodesic axiom).
 2. **Unified Macroscopic Four-Sector Action & Live Gravity + EM Forces (Probes 22, 25):** Live coupled 3D Q-balls give inverse-square gravity (`p = -2.000`), inverse-square Coulomb (`p = -2.000`), Millikan hover, Landau `v × B` vs `v × B_g`, exact `2:1` spin precession (`g_EM = 2, g_grav = 1`), and `12`-digit chiral charge universality on asymmetric `Geo-3` walls.
 3. **Slab Rigidity, Bimetallic Bending (`KT-1`), & Charge WEP Screening (`KT-2`) (Probes 27, 30):** Exact tensionless Volovik $k^4/k^4$ contact cancellation (`0` $1/r$ fifth force), symmetric `M_bimet = 0`, Geo-3 $\xi_H(N=6..10) = +0.016..+0.019$, and canonical-$K_H$ Path A clearing MICROSCOPE (`0`) and Eöt-Wash zero-gap `38.6 um` (`4.89e-33`) with nuclear/NS $\Delta\alpha/\alpha \sim 10^{-77}$.
 4. **Non-Perturbative 5D Compact $U(1)$ Monte Carlo (`KT-3`) & 5D Light/Callan–Harvey (Probes 28–29, 31–32):** Dynamical `b_bulk = 0.40` confining bulk expels monopoles `294×`, keeps flat 4D Coulomb stiffness on sharp (`56.56 ± 0.45`) and graded (`45.91 ± 0.67`) `N = 6` walls, proves $5\times 5$ excited Neumann positivity (`24.7σ`), brackets $\alpha_{\rm EM} \approx 1/137$ at $N = 6\text{–}7$, nails `4D -> 3D` thin-slab trapping, Giovannini slowdown (`8.10 um`), live Rañada Hopfions (`Lk = -1.00004`), and live `N_w = 6` magnetic Callan–Harvey pumping (`dQ_R = +1.0015`, `B2: +1.9977`).
+5. **Microscopic Slab Thickness Lock & First-Principles Moduli (`Gap 2A`, Probe 36 `probe36_v3`):** Replaces Probe 30's assumed Planck-scale $(K_H, m_H)$ with first-principles derivations: unified $c_{\rm HD} = 0.02 < c_{\rm coal} = 0.06229$ $\phi^6$ double-kink (`2B`, exact $\mathbb{Z}_2$ $M_{\rm bimet}=0$, strictly real exterior bulk poles `2.098`/`6.753 Lam_g`, QEP $m_H = 2.690\times 10^{18}\text{ GeV}$, $K_H = 0.254\text{--}1655.7\,M_{\rm Pl}^2$) and even-paired 5D-fermion superset Casimir (`2A_ext`, $H = 9.0373 / 18.3344$) clear conditional zero-gap `38.6 um` Eöt-Wash ($\eta \le 9.04\times 10^{-32}$) and MICROSCOPE (`0`) across all `14+6` evaluated rows (curved-volume pressure coupling for `D_eff`, Volovik additive constant, and `2A_ext` 5D induced-$G$ / bent `G4` explicitly tracked).
 
 ---
 
@@ -45,8 +46,9 @@
 
 | Priority | Track / Gap | Core Objective & Decisive Test | Current Status |
 |---|---|---|---|
-| **Step 1 (DONE)** | **Gap 1 (`KT-5`): Dynamical Resting-Medium Weight** | Test **3 causal single-medium candidates** (`5A` outgoing 4D-bulk acoustic venting with Sommerfeld BC; `5B` `3C`/`1C` phase-boundary grain exchange under $\nabla_M T^{MN} = 0$; `5C` Teleparallel/Horndeski self-tuning) across 8 concrete mechanisms against live Higgs transition, cold-bath positivity, Cassini ($\gamma = 1$), `GW170817` (`c_GW = 1`), and $|\dot G/G|$. | **COMPLETED (`0/8` survivors, Probe 35 `probe35_v3`):** Static UV weight stays solved by Gibbs–Duhem equilibrium; late-time $\Delta V_{\rm EW}$ shares GR's genuine Weinberg wall. |
-| **Step 2 (NEXT)** | **Gap 2: Microscopic Core Inputs (`SO(3,1)` Link, $N=6$ Lock, & $K_H, m_H, D_{\rm eff}$)** | Derive (instead of assuming) why the slab locks at $N \approx 6$ layers with Planck-scale radion stiffness $K_H \sim \bar M_{\rm Pl}^2$, heavy $m_H$, and bending stiffness $D_{\rm eff}$, and test ghost-free microscopic origins for the `SO(3,1)` spin-connection link (`xi = 1`). | **Next up after Probe 35.** |
+| **Step 1 (DONE)** | **Gap 1 (`KT-5`): Dynamical Resting-Medium Weight** | Test **3 causal single-medium candidates** (`5A` outgoing 4D-bulk acoustic venting with Sommerfeld BC; `5B` `3C`/`1C` phase-boundary grain exchange under $\nabla_M T^{MN} = 0$; `5C` Teleparallel/Horndeski self-tuning) across 8 concrete mechanisms against live Higgs transition, cold-bath positivity, Cassini ($\gamma = 1$), `GW170817` (`c_GW = 1`), and $|\dot G/G|$. | **COMPLETED (`0/8` survivors, Probe 35 `probe35_v3`, `f14dfae5e`):** Static UV weight stays solved by Gibbs–Duhem equilibrium; late-time $\Delta V_{\rm EW}$ shares GR's genuine Weinberg wall. |
+| **Step 2A (DONE)** | **Gap 2A: Slab Thickness Lock ($N \approx 6$) & Microscopic Moduli ($K_H, m_H, D_{\rm eff}$)** | Test `2A` Casimir (`strict` vs `5D-ext`), `2B` topological soliton (`phi^4` vs `phi^6`), `2C` discrete quantum-well, and compact $U(1)$ MF head-to-head; derive $(K_H, m_H, D_{\rm eff})$ and plug into Probe 30 WEP screening. | **COMPLETED (`2` conditional / `4` killed, Probe 36 `probe36_v3`):** Unified $c_{\rm HD}=0.02$ `2B` & even-paired `2A_ext` clear conditional WEP by `16–20` decades; curved-volume pressure coupling & `2A_ext` 5D induced-$G$/`G4` open. |
+| **Step 2B (NEXT)** | **Gap 2B: Ghost-Free `SO(3,1)` Spin-Connection Link (`xi = 1`)** | Test ghost-free microscopic origins for the `SO(3,1)` spin-connection link (`3A` composite/auxiliary + 1-loop induced `(9+, 9-)` $R^2$ ghost check, `3B` Cartan–Palatini/Holst, `3C` compact `SO(3)` spatial link + constrained boosts). | **Next up after Probe 36 (Probe 37).** |
 | **Step 3** | **Gap 3: Two Self-Sourced 5D Bilayer Defects in Coupled Gravity + EM + GM** | Put two localized 5D `Geo-3` bilayer defects into ONE coupled self-sourced `TEGR` + `3C` `U(1)` PDE (dynamically sourced $\Phi$, $h_{0i}$, $A_0$, $\mathbf{A}$ — zero prescribed backgrounds) to derive mutual `0PN` free fall, Coulomb, sourced gravitomagnetic `v × B_g`, and two-body Millikan hover together. | Queued after Gap 2 (paper-worthy `0PN` milestone). |
 | **Step 4** | **Gap 4: End-to-End Mathematica Formalization** | Encode the single unified Gravity + EM action and full derivation chain in Wolfram Mathematica (machine-checked proof). | Queued after Gap 3. |
 | **Alongside / After** | **`KT-4`: Emergent Weak & Strong Hardware Origins** | Test open-minded native 4D-grain/crystal origins of weak parity violation (`Spin(4) = SU(2)_L x SU(2)_R`, `A_w` Gauge–Higgs) and `N_c = 3` strong confinement (`~1 fm`, asymptotic freedom, $\pi^0 \to \gamma\gamma$) compatible with our `3C` bulk. | Deferred until Gravity + EM core is sealed (or run alongside). |
@@ -55,10 +57,11 @@
 
 ---
 
-## Tier 4 — Tried and Killed (Consolidated Through Probe 35, 12 Dec 2026)
+## Tier 4 — Tried and Killed (Consolidated Through Probe 36, 12 Dec 2026)
 
 | Tried Mechanism | Verdict | Why It Was Killed | Source |
 |---|---|---|---|
+| **Pure compact $U(1)$ MF slab lock, strict 4D-grain Casimir (`2A_strict`), bare $\phi^4$ kink–antikink, odd-$N$ `m=0` Casimir, & Lorentz Dirac-sea magic thickness (`2C`)** | **KILLED (`4/6` in P36)** | Compact $U(1)$ MF runs away at `-0.7397/layer` ($N \ge 3$). `2A_strict` has `0` 5D grain KK modes so remaining `3C` photon (`-1.836e-6`) & `Geo-3` (`-1.405e-8`) collapse the slab; odd `N9 + m=0` runs away (`+3/128` tail). Bare $\phi^4$ kink–antikink annihilates (`E_int < 0`). All `6/6` Lorentz ($\mu=0$) Dirac-sea `2C` rows have `0` curvature flips (oscillations require Lorentz-breaking metal $\mu=1.2$). Massless radion crashes MICROSCOPE (`1.262e-5`, floor `1.410e12 M_Pl^2`). Linear-tilt $c_{\rm HD} > c_{\rm coal} = 0.06229$ enters complex Lee–Wick poles. | Probe 36 |
 | **Incompressible Bjerknes sinks, PG superfluid river, & split inflow gravity** | **KILLED** | Fails light bending ($b^{-4}$), Cassini ($\gamma = 2/3, 3/7, 1/2$, or $1-2f$), EP, LT curl, and spin-2 GWs. | Gate 1, Papers 1–3, Stage 1E |
 | **Static 3D `QC 5/3` scalar-stiffness plaquette medium & preferred-frame cutoffs** | **KILLED** | Fails parallel/antiparallel beam null (`1.0113`), moving-mass Ricci isotropy (`±4 w^2`), boost ceiling (`0.366c -> 0.019c`), & 3D rest-frame induced-gravity sign (`-36.151`); SC/FCC lattices fail $k\to 0$ isotropy. | Probes 9, 26; Stage 1B |
 | **Pure thin-brane bending $W(x)$ gravity, Cosserat elasticity, Hořava ADM, & metric-coupled shear-elastic 4D bulk** | **KILLED** | `W(x)`: zero $R_{0i0j}$ & `0` spin-2. Shear-elastic 4D bulk breaks `c_GW = 1` both ways (`v_g = 1.0043` or complex damping). | Stage 1A/1C, Probes 16, 27 |

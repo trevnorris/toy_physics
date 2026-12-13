@@ -1,0 +1,34 @@
+Probe 36 (probe36_v3) — Stage 3 Gap 2A: Slab Thickness Lock (N~6) & Unified Microscopic Moduli (K_H, m_H, D_eff)
+  status: 3/3 PASS | run_valid=True | runtime_warnings=0 | sha256=2d963ac26fec6075
+
+[P36A] Slab Thickness Lock (2A strict vs 2A-ext superset / 2B unified / 2C) (PASS):
+  SymPy 8/8 exact (Extensive-Fluid, non-ext, 5D Casimir, Dirac UV, 3C Robin UV, Derrick, non-taut phi^6 zero mode, Geo-3 UV & odd-m0 runaway)
+  Compact U(1) MF MUST-FAIL (N=1..8): N=1,2 confined, N>=3 runaway slope=-0.7397/layer
+  2A-Strict P26 4D-Grains MUST-FAIL (0 5D grain KK): 3C-ph=-1.836e-06, Geo-3=-1.405e-08, bag=-7.125e-06 (all < 0)
+  2A-Ext TRUE SUPERSET (3C ph + 1 Geo-3 + even +-m pairs): 1 unique min on [0.2,200] at H=9.0373 (N12=6 pairs, quad_err=8.6e-16) / 18.3344 (N8=4 pairs); odd N9+m0 runs away (E200=+1.60e-12)
+  2A-Ext Host+Casimir Volovik witnesses: N12-cond q*=1.0054 (res=1.1e-16), N12-0.1 q*=1.1832
+  2B Bare phi^4 K-Kbar MUST-FAIL: E_int(H=2..10)=-0.479 -> -8.16e-06 (collapses)
+  2B UNIFIED phi^6 Double-Kink (c_HD=0.02 < c_coal=0.0623, Q=+2, Z2 M_bimet=0): eps*=0.001674, H_c=5.999948, QEP ev1=0.013354 (res=1.1e-11, box=1.4e-10), K_H_HD=4.65762, Volovik q*=1.42419 (res=0.0e+00)
+  2C Quantum-Well: metal(mu=1.2) 9 flips / excess mins [3, 6, 11, 14] (breaks Lorentz) vs ALL 6/6 Lorentz Dirac sea (M=0, N9, N12 x Neum/Dir): 0 flips (KILLED)
+
+[P36B] Unified Moduli (K_H, m_H, D_eff), Massive-Bulk Poles & Curling (PASS):
+  SymPy 5/5 exact (K_H shift/scale, Gauss-Codazzi div & -I2, non-triv matched Volovik, var neg, HD virial+massive poles+HD IBP)
+  Unified c_HD=0.02 poles & bending (STRICTLY REAL): disc=+0.6789 -> m_-=2.098, m_+=6.753 Lam_g; matched forcing (u_inf=0): D_net=+0.01004 (fred=-1.4e-16, box=5.6e-12)
+  Linear-tilt diagnostic: localized=-0.032264, bulk vac-shift=+0.107921; c_crit_lin=0.07491 > c_coal=0.06229 (complex Lee-Wick disc=-0.2027)
+  Norm-indep unified 2B: K_H/(sig*H_c^2)=0.25164, m_H=2.690e+18 GeV; bracket [N9|N12|0.1|1.0]: K_H=0.254|4.515|165.6|1655.7 M_Pl^2
+  2A-Ext rigid-wall [cond|0.1]: 3C-N12 K_H=10.18|373.2 M_Pl^2 (m_H=1.98e+17|3.26e+16 GeV); 3C-N8 K_H=2.35|1536.0 M_Pl^2
+  Asym-Wall Curling (H0=5.086e-35 m): 1.25x c_D=0.00054 -> R_curl/H0=0.091 < 1 (thin-wall breakdown!); Hubble bound H0|M|/(3D) < 1.16e-61 (R_H/H0=8.65e+60)
+
+[P36C] 100% Screening Plug-In (17/17 rows) & Unified 6x5 Matrix (PASS):
+  Probe 30 canonical replay (N=6): 0-gap eta=4.892147e-33 (exact match)
+  Unified 2B (4/4) [N9|N12|0.1|1.0]: 0-gap eta=2.37e-32|1.33e-33|3.64e-35|3.64e-36, MICROSCOPE=0
+  2A-Ext 3C-N12 (4/4) [N9|N12|0.1|1.0]: 0-gap eta=5.21e-32|1.24e-32|2.04e-33|6.45e-34, MICROSCOPE=0
+  2A-Ext 3C-N8 (4/4, N9 proxy) [N9|N12|0.1|1.0]: 0-gap eta=9.04e-32|2.14e-32|3.54e-33|1.12e-33, MICROSCOPE=0
+  MUST-FAIL controls: massless@g0p1 MICROSCOPE=1.262e-05 (own Ti/Pt floor=1.410e+12 M_Pl^2, gap=8.51e+09x; P26 a_w floor=1.385e+15); soft-10TeV=1.732e-03
+  Honest Single-Prep 6x5 Matrix [G1_Lock / G2_LorZ2 / G3_WEP / G4_Deff / G5_Volovik] (uncond=0, cond=2, killed=4):
+    U1_pure_mf_slab           : [KILL/PASS/OPEN/OPEN/KILL]
+    2A_strict_p26_4d_grains   : [KILL/PASS/KILL/OPEN/OPEN]
+    2A_ext_5d_conj_casimir    : [COND/COND/COND/COND/COND]
+    2B_bare_kink_antikink     : [KILL/PASS/KILL/KILL/KILL]
+    2B_phi6_double_kink       : [COND/PASS/COND/COND/COND]
+    2C_quantum_well_magic     : [KILL/KILL/OPEN/OPEN/OPEN]

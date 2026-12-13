@@ -1,0 +1,51 @@
+========================================================================
+PROBE 37 (probe37_v3) — GAP 2B: SO(3,1) SPIN-CONNECTION LINK & 1-LOOP GHOSTS
+SCRIPT_SHA256 : 4315bfff5a79f60d962b2b3e86769a1ac3bdbc0fae620aa7b24bb59dd522d2e0
+ELAPSED_SEC   : 11.442
+WARNINGS      : 0
+MODULES_PASS  : 3/3
+RUN_VALID     : True
+========================================================================
+
+[P37A] Symbolic Local SO(3,1), Symmetrized Dirac Action, Local Spin-Rotation & Tree Controls
+  3A-1 omega_LC[e] exact inhomogeneous SO(3,1) (all 4 mu) : True
+  Unsym. trace torsion i g^mu Om_mu(V)=+(i/2) V_mu g^mu   : True (why symmetrized Dirac is used for G2 & G4)
+  Unsym. static adjoint diagnostic (N'=0.3, a'=-0.1): LC=0.00e+00, 3C-1=0.6000, 3A-2=0.2000
+  Symmetrized Two-Gauge Flat-Curvature Local Spin-Rotation (4x4 g^(1) equal=True, R^(1)==0=True):
+    FULL omega_LC (xi=1) : 1.0000x / 1.0000x
+    3C-1 SO(3) ONLY      : 3.0000x / 1.0000x
+    3A-2 Weitzenbock     : 2.0000x / 0.0000x
+  3B Signed Orientation (eps_0123=+1): rank=24, R_Holst=+4 V.A, g_A=-1.50, max||M(q16)||=2.22e-16
+  3B CP+Holst axial tachyonic sign +3 M0^2(1+1/gamma_I^2) A^2 exact : True
+  Tree Unconstrained YM Hessians: SO(3,1) = (9+, 9-), SO(3) = (9+, 0-)
+  3C-2 Fixed SO(3) Projector: boost ratio (eta_b=1.2)=3.278474 (cosh^2=True), contact shift Phi-Psi=c_R rho/F^2 (F=M_Pl^2) exact=True
+
+[P37B] 1-Loop Quantum Audit (Direct Duhamel Axial + Single-Regulator Full-Tower BV vs KL TT)
+  D_E^dag D_E char poly=True, Lam_g^2 A^2 cancels=True, Duhamel VL==0=True
+  BV vs Han-Willenbrock exact: Dirac=True, Proca=True (polsum_err=4.33e-16)
+  Probe 26 Geo-3 Tower Mirror (320 ph + 121 f): c_ph=-9.128471, c_f1=3.496174 (max_rel_err=9.72e-11); sub-cutoff diag modes=5ph+1f
+  Brane f[0] Universal Axial Check (m=0.00461): dPi_AL(1)=3.70e-06, Im Pi_AT(q=0.20)=-2.3048e-03, intact=True
+  Massless 3B MUST-FAIL: K_L=-B<0 saddle (-0.065654), K_T(z)=0 at z=0.07906 (gI=inf), K_T(1)=-0.9380 (LQG)
+  N9 Axial: Pi_L(1)=0.03844, r0_max(EFT)=0.5855, LQG r0<0.03126, joint(0.40,3) K_L(1)=+0.00926 (+f0:+0.00926)
+  N9 TT   : BV_r0=0 M_zero=0.7909 Lam_g (needs r0>0.3156; corridor |gI|>1.0815, LQG_empty=True), BV_r0=0.40 M_zero=1.0620 Lam_g, KL_all6=1.677x
+  N12 Axial: Pi_L(1)=0.17155, r0_max(EFT)=2.6129, LQG r0<0.13951, joint(0.40,3) K_L(1)=+0.14237 (+f0:+0.14237)
+  N12 TT   : BV_r0=0 M_zero=0.8509 Lam_g (needs r0>0.2210; corridor |gI|>0.3040, LQG_empty=True), BV_r0=0.40 M_zero=1.1328 Lam_g, KL_all6=2.982x
+  Numerical Spectral a_2 (2-grid diff=3.43e-09, fit_res=3.55e-15, max_quad_err=9.72e-13): Dirac=(-0.050000,+0.000000,+0.030556), ConfSc=(+0.008333,+0.000000,-0.002778)
+  Bare Stelle Euclidean +alpha_W C^2 MUST-FAIL: M_Stelle=0.9582 Lam_g, Gamma'=-2.735594e-03, Res(1/Gamma)=-365.5514 (exact -365.5514), ghost=True
+
+[P37C] Honest 9-Model x 5-Gate Hardware Verdict Matrix (EFT < Lam_g)
+  Model                          | G1_Lor | G2_Xi1 | G3_TrGh | G4_1LAx | G5_1LGr | Status
+  -------------------------------+--------+--------+---------+---------+---------+------------------------
+  3B_CP_Holst_NJL_DoubleReg      |  PASS  |  PASS  |   N/A   |  COND   |  COND   | VIABLE_CONDITIONAL_EFT
+  3A1_Composite_LC_EFT           |  PASS  |  PASS  |   N/A   |   N/A   |  COND   | VIABLE_CONDITIONAL_EFT
+  3A1_Aux_PureInduced_NJL        |  PASS  |  PASS  |   N/A   |  COND   |  COND   | VIABLE_CONDITIONAL_EFT
+  SO31_YM_Bare_MUSTFAIL          |  PASS  |  PASS  |  FAIL   | PREEMPT | PREEMPT | KILLED_SCOPED
+  3A2_Weitzenbock_Flat_Dirac     |  FAIL  |  FAIL  |   N/A   |   N/A   | PREEMPT | KILLED_SCOPED
+  3C1_SO3_NoBoost                |  FAIL  |  FAIL  |  PASS   | PREEMPT | PREEMPT | KILLED_SCOPED
+  3C2_SO3_FixedProj_YM           |  FAIL  |  PASS  |  PASS   | PREEMPT | PREEMPT | KILLED_SCOPED
+  3B_CP_Holst_Massless_MUSTFAIL  |  PASS  |  PASS  |   N/A   |  FAIL   | PREEMPT | KILLED_SCOPED
+  Bare_Stelle_Eucl_C2_MUSTFAIL   |  PASS  |  PASS  |   N/A   |   N/A   |  FAIL   | KILLED_SCOPED
+
+  VIABLE EFT PREPARATIONS: 3/9 (['3B_CP_Holst_NJL_DoubleReg', '3A1_Composite_LC_EFT', '3A1_Aux_PureInduced_NJL']); KILLED SCOPED: 6
+  GAP 2B EFT AUDIT PASSED (IDENTITY-VERIFIED): True
+========================================================================

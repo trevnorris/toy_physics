@@ -1,0 +1,42 @@
+====================================================================================
+PROBE 39 (probe39_v3) — CENTRAL-HUB SEAMS 1 & 4: 5D CW SLAB & SEAM 4 AUDIT
+SCRIPT_SHA256 : 8fea3a3adbc543d95702cc5cf49cdbfed96870d7cc6ffd942f37a02d4d070bf1
+ELAPSED_SEC   : 2.425
+WARNINGS      : 0
+MODULES_PASS  : 3/3
+RUN_VALID     : True
+====================================================================================
+
+[P39A] Seam 1 Part 1: 5D NJL No-Go, c_HD<0, 5D CW Slab (Zero phi^6) & Geo-3 Trapping
+  SymPy 5/5 Exact: convex_I72=True, njl_nogo=True, c_HD<0(d=3,4,5)=True, CW_flip=True, fin_mu_LV=True
+  Pure-Fermion 5D NJL MUST-FAIL: min d2V/dx2 = 1.0675e-03 > 0 (0 triple wells)
+  5D CW Potential (ZERO phi^6): unlifted V(0)=V(sb)=0 (a2=+0.20975, a4=+0.11619, V_bar=0.02106); fitted tilt eps*=4.02907e-04
+  Lifted 6-Layer Slab (n601, L=20, Neum Hessian, it=8): H_c=5.999532, sig=0.170952, ev0=1.68e-12 (ratio=18.92x, Dir_diff=4.0e-13), ev1=0.011428 (Dir_diff=4.2e-13), K_H_cent=1.544680 (FD_rel=2.01e-10; proj=1.563306)
+  Geo-3 Dirac on CW Slab (SVD): even_Z2 bilayer (n161) m0=5.1436e-06, m1=1.5158, <w>_L/R=(-3.792, +3.792); odd open-BC staggered (n161) mL0=4.2e-14, mR0=0.6593, cL(|w|<4)=0.99795, eL(|w|>8)=2.93e-10
+
+[P39B] Seam 1 Part 2: 6-Layer Calibrated Krein G & Canonical Breathing-Mode WEP Screening
+  Krein 6-Layer (lam=1, Lam*Hc=6.000): dc_f=+2.108090 (c_tot=18.108090, grid=1.70e-07, box=3.15e-05), xi_H(breath)=+0.000414 (step=8.90e-04)
+  Krein P27 UV Comp (lam=4, Lam*Hc=23.998): dc_f=+3.141746, xi_H(breath)=+0.004141, xi_H(unif dil)=+0.143429
+  WEP 4-Decade Bracket (K_H_cent=1.5447, m_H=2.003e+18 GeV; inputs beta_m=-1 & P30 beta_alpha=-0.5237):
+    CW 6-Layer xi_H: eta(38.6um,0gap)=4.90e-32..7.50e-36, MICROSCOPE=0.0e+00, massless=1.924e-05
+    P30 Proxy xi_H : eta(38.6um,0gap)=4.93e-32..7.56e-36, MICROSCOPE=0.0e+00, massless=1.939e-05
+    Zero-source decoupling check (beta_m=0.05, xi_H=0.10): eta_0gap=0.0; all_clear=True
+
+[P39C] Seam 4: Lorentzian/Ensemble/Single-Field Tests, Static 4F Diagnostic & 7-Row Hub Matrix
+  SymPy 9/9 Exact: lor_4F_ens=True, top_5F_D0=True, 1f_Ost=True, cart_Fb=True
+  Lorentzian & Coupled-Eq Kills: S4(-) kin=-0.50<0 (GHOST); S4(+) rho_tang=+0.02663>0 (fixed-f D=+28.823, fixed-mu D=-28.823); weighted Veff(0)-Veff(sb)=-0.026230<0; unweighted aux H_c=5.4568 / coupled T00 sig=+0.01391
+  Static-Only 4-Form Diagnostic (Lorentzian KILLED): sharp rel_err=5.28e-06; smooth static D_vol(1e-3)=+28.8183, D_vol+D_relax=+28.8051 (arith sens -I2=+27.1287, NOT R3 closure; static H0|M|/(3D)=2.06e-18)
+  Conditional Survivor (1/7 Tested Rows) — Positive-Tension 5D CW Slab (G4=PASS): sigma=0.170952, D_relax=-0.01316, forced-static k_cross=3.6035 Lam_g > Lam_g; continuum Z2 M_bimet=0 (num resid=2.89e-17; continuum tol H0/R_H=1.44e-61); 5D bulk-gravity CC matching OPEN
+
+  Mechanism                                | G1_No6 | G2_G3 | G3_WEP | G4_Lor | G5_CC  | Status
+  -----------------------------------------+--------+-------+--------+--------+--------+-----------------------
+  PositiveTension_5D_CW_Slab_NeedsBulkCC   |  PASS  | PASS  |  COND  |  PASS  |  COND  | VIABLE_HUB_CONDITIONAL
+  Kill_PureFermion_5D_NJL_ConvexNoGo       |  FAIL  | PASS  | PREEMPT |  FAIL  |  N/A   | KILLED_SCOPED
+  Kill_FiniteMu_LorentzBreaking_Drop       |  PASS  | FAIL  | PREEMPT | PREEMPT |  N/A   | KILLED_SCOPED
+  Kill_5D_Volovik4F_Ghost_And_CoupledEq    |  PASS  | PASS  |  COND  |  FAIL  |  FAIL  | KILLED_SCOPED
+  Kill_5D_SignFlipped_4F_NoTensionCancel   |  PASS  | PASS  |  COND  |  COND  |  FAIL  | KILLED_SCOPED
+  Kill_5D_Top5Form_ZeroDeff_AtZeroTens     |  PASS  | PASS  |  COND  |  FAIL  |  COND  | KILLED_SCOPED
+  Kill_4DLor_TensionlessBrane_Ostrogradsky |  PASS  | PASS  |  COND  |  FAIL  |  FAIL  | KILLED_SCOPED
+
+  VIABLE: 1 | KILLED: 6 | UNRESOLVED: 0 | AUDIT_PASSED: True
+====================================================================================

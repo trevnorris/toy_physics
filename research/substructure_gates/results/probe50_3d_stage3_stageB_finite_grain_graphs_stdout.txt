@@ -1,0 +1,28 @@
+==============================================================================
+PROBE 50 (STAGE B v2): SINGLE-OPERATOR FINITE REAL-SPACE GRAIN GRAPHS
+==============================================================================
+Schema Version : probe50_v2
+SymPy Proofs   : 6/6 PASS (TT Ricci=-Derivative(h_fn(x0), x0)**2/2)
+Geod BVP+Spin  : conv=True, d2_c2_err=6.25e-06, th1_c2_err=1.16e-05, u0_c2_err=1.99e-06, intertwine(xi=1/0)=4.2e-08/5.7e-03
+2D EM a->0     : Z_cont=0.006595; N=144..625 rel_err=12.3% -> 9.0% -> 5.0% -> 2.9% (neg_para=0, ward<=1.6e-16)
+2D Curved S^2  : norm M_ind=+0.01497 (min_z=+17.9); unnorm M_ind=+0.3898 vs pred=+0.3936 (min_z=+6.8)
+3D Spin(3) TT  : RGG M3(q1)=+0.0426+-0.0035, M3(q2)=+0.0367+-0.0010 (q2/q1=3.45) | Cont TW M3(q1/q2)=+0.0296/+0.0240 (q2/q1=3.24)
+5D Shear N=512 : ProperDist=-4.22e-04+-5.8e-05 vs Casimir=-4.07e-04 (0.2 sigma) | Crystal(N=1024)=-5.206e-02 (897x) & FixedEdge=-7.197e-03 (118x)
+
+--- UNIFIED 5D SINGLE-OPERATOR MULTIPLET (N=192, 4N=768 DIRAC, 6 SEEDS ALL 4 GATES) ---
+  Flat Op Match: max|H_EM(0) - H_Grav(0)|=0.0e+00 (Crystal Bloch vs real=5.5e-14)
+  U(1) & Para  : gauge_mat_err=(1.8e-15, 4.5e-16) [midpoint=(5.29e-02, 3.32e-02)], ward_L=8.9e-12 [midpoint=3.20e-05], Z_EM=2.5070e-03+-5.2e-05 (2CSc=2.067e-03, 1Di=4.405e-04), neg_para=0/3760128
+  5D Gravity   : Pi_shear(0)=-1.62e-04+-2.0e-03 [Crystal=+7.162e-02, Glass=-6.081e-02] | M5^3(q1)=+0.02128+-0.00222 (2CSc=+0.0026, 1Di=+0.0187), M5^3(q2)=+0.01706+-0.00059 (q2/q1=3.21) | intertwine(xi=1/0)=6.0e-08/8.0e-03
+  5D Graph CW  : c4=+5.9579e-02+-6.0e-04, Vpp(0)=+2.4424e-02, Vpp(sb)=+5.3757e-02, cert=6/6 (min_margin=6.65e-07; r_W=0 c4=-6.476e-02)
+
+--- P50C DERIVED 7-ROW VERDICT MATRIX (UNIFORM 4-GATE SINGLE-OPERATOR SCHEMA) ---
+  [VIABLE_FINITE_GRAPH] Viable_5D_ProperDist_Spin5_RGG      | G1=1 G2=1 G3=1 G4=1
+  [KILLED_SCOPED      ] Kill_5D_NaiveMidpoint_BrokenU1      | G1=0 G2=1 G3=1 G4=1
+  [KILLED_SCOPED      ] Kill_5D_Hypercubic_Crystal_NN       | G1=0 G2=0 G3=0 G4=1
+  [KILLED_SCOPED      ] Kill_5D_FixedEdge_Quenched_Glass    | G1=1 G2=0 G3=0 G4=1
+  [KILLED_SCOPED      ] Kill_5D_NoSpinConnection_xi0        | G1=1 G2=1 G3=0 G4=1
+  [KILLED_SCOPED      ] Kill_5D_ZeroWilson_rW0              | G1=0 G2=1 G3=1 G4=0
+  [KILLED_SCOPED      ] Kill_5D_WrongYukawa_yB_lt_yF        | G1=1 G2=1 G3=1 G4=0
+
+Overall RUN_VALID: True
+Payload SHA-256  : 73fc1dfc8cf16f158c7dc4bb3b70726badba7617a6d0a3bddb4d2558907946be

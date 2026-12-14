@@ -1,11 +1,11 @@
 (* ============================================================================
-   Suites C & D (v3) — Live 1+1D Wave PDEs & 8 Paired MUST-FAIL Kill-Controls
-   Private context (zero Global leaks), exact nonlinear BI Hamiltonian centroid
-   weighting (C03), true well-crossing 700-step reversal check (C01, T=7.0 > 6.525
-   with verified xEmTurn > 0), BOTH fixed-c1 and A05 species-matched O(F^4) checks
-   (C06), exact A11-matched magnetic cosine Lagrangian (D06), and explicit two-radius
-   slope framing (D07/D08).
-   Strictly camelCase identifiers (zero underscores in symbol names!).
+   Suites C & D (v4, Stage C) -- Live 1+1D Wave PDEs & 8 Paired Kill-Controls
+   Private context (zero Global leaks), exact [pdeX0, endCentroid] WKB
+   integration bounds in C01 and C03 (closing the full-box mismatch), exact
+   nonlinear BI Hamiltonian centroid weighting (C03), 700-step well-crossing
+   reversal check (C01), both fixed-c1 and A05 species-matched O(F^4) checks
+   (C06), A11-matched magnetic cosine Lagrangian (D06), and explicit two-radius
+   slope framing (D07/D08). Strict camelCase identifiers.
    ============================================================================ *)
 
 BeginPackage["umSuiteC`"];
@@ -23,9 +23,9 @@ Global`runSuitesCAndD[resB_Association] := Module[
     ehB0 = 0.8, ehAlpha = 0.002,
     d1Per4th, runTwoTierPde, runOf4BirefPde, runSupercritBiVsCos, evalGertHessMinEig, evalTwoFormHessLive,
     flatRes, wellRes, blueRes, biRes, gertRes, revRes, viscRes, nordRes,
-    wkbWellPred, shapiroEm, shapiroGw, shapiroRatio, c01Ok,
+    wkbWellPred, shapiroEm, shapiroGw, shapiroRatio, shapiroWkbRelErr, c01Ok,
     kRatioMeas, kRatioPred, freqObsPred, c02Ok,
-    wkbBiPred, biDelayEm, biDelayGw, biSupRes, c03Ok,
+    wkbBiPred, biDelayEm, biDelayGw, biWkbRelErr, biSupRes, c03Ok,
     gertMinEig, gertConvMeas, gertConvWkb, gertEnergyDrift, c04Ok,
     revEnergyRatio, viscEnergyRatio, viscEnergyPred, c05Ok,
     ehDirac, ehEqDofFixedC1, ehEqDofMatchedSpecies, c06Ok,
@@ -122,7 +122,6 @@ Global`runSuitesCAndD[resB_Association] := Module[
     centEnergy[stIn_, transOnly_] := Module[
       {dy = stIn[[1]], dbz = stIn[[2]], hp = stIn[[3]], pip = stIn[[4]],
        uEmFree, hzInt, uEmInt, hx, uGw, eEm, eGw, eTot, xEm, xGw, bz, rBi, rBg},
-      (* For BI barrier, use EXACT nonlinear BI perturbation Hamiltonian energy density! *)
       If[useBi,
         bz = b0X + dbz;
         rBi = Sqrt[1.0 + dy^2 + bz^2 + (dy bz)^2];
@@ -172,7 +171,7 @@ Global`runSuitesCAndD[resB_Association] := Module[
     ];
     {xEmF, xGwF, eEmF, eGwF, eTotF} = centEnergy[st, True];
 
-    (* True well-crossing reversal check: 700 steps forward (T=7.0 > 6.525 crosses x=0 well center!) + 700 backward! *)
+    (* 700-step forward/backward reversal check (T = 7.0 crosses well center x = 0 before reversing) *)
     If[MemberQ[{"flat", "masterWell", "gertsenshtein", "reversibleGw"}, mode],
       stRev = st0;
       Do[stRev = stepRk4[stRev, pdeDt], {revSteps}];
@@ -195,28 +194,31 @@ Global`runSuitesCAndD[resB_Association] := Module[
     |>
   ];
 
-  (* C01: Shared Master-Floor Gravity Well (Transmitted Centroid Displacement + True Well-Crossing Reversal) *)
+  (* C01: Shared Master-Floor Gravity Well with exact [pdeX0, xEmEnd] WKB bounds (Claude Fix #2) *)
   flatRes = runTwoTierPde["flat"];
   wellRes = runTwoTierPde["masterWell"];
-  wkbWellPred = NIntegrate[Sqrt[(1.0 + 2.0 wellPhi0 Sech[xv/wellWidth]^2) / (1.0 - 2.0 wellPhi0 Sech[xv/wellWidth]^2)] - 1.0,
-    {xv, -0.5 pdeNx pdeDx, 0.5 pdeNx pdeDx}];
+  wkbWellPred = NIntegrate[
+    Sqrt[(1.0 + 2.0 wellPhi0 Sech[xv/wellWidth]^2) / (1.0 - 2.0 wellPhi0 Sech[xv/wellWidth]^2)] - 1.0,
+    {xv, pdeX0, wellRes["xEmEnd"]}
+  ];
   shapiroEm = flatRes["xEmEnd"] - wellRes["xEmEnd"];
   shapiroGw = flatRes["xGwEnd"] - wellRes["xGwEnd"];
   shapiroRatio = shapiroGw / shapiroEm;
+  shapiroWkbRelErr = Abs[shapiroEm - wkbWellPred] / wkbWellPred;
   c01Ok = (
-    Abs[shapiroEm - wkbWellPred] / wkbWellPred < 0.015
+    shapiroWkbRelErr < 0.005
     && Abs[shapiroRatio - 1.0] < 0.005
     && wellRes["xEmTurn700"] > 0.0
     && wellRes["revErr700"] < 10.0^-7
   );
   Global`umRecordNumeric[
     "C01", "SuiteC",
-    "1+1D Master-Floor well: transmitted centroid displacement (EM vs GW ~ WKB) + 700-step well-crossing reversal",
+    "1+1D Master-Floor well: transmitted centroid lag (EM vs GW ~ WKB on [x0, xEnd]) + 700-step reversal",
     c01Ok,
-    "dx_EM=" <> Global`umFmtReal[shapiroEm, 5] <> ", dx_GW=" <> Global`umFmtReal[shapiroGw, 5] <>
-    ", ratio=" <> Global`umFmtReal[shapiroRatio, 5] <> ", xTurn=" <> Global`umFmtReal[wellRes["xEmTurn700"], 3] <>
+    "dx_EM=" <> Global`umFmtReal[shapiroEm, 5] <> " (WKB=" <> Global`umFmtReal[wkbWellPred, 5] <>
+    ", relErr=" <> Global`umFmtReal[shapiroWkbRelErr, 2] <> "), ratio=" <> Global`umFmtReal[shapiroRatio, 5] <>
     ", rev700=" <> Global`umFmtReal[wellRes["revErr700"], 2],
-    "4th-order RK4 512-pt two-channel wave PDE (T=7.0 > 6.525 genuinely crosses x=0 before reversing)"
+    "4th-order RK4 512-pt two-channel wave PDE; WKB integrated over exact traversed interval [pdeX0, xEmEnd]"
   ];
 
   (* C02: Photon Coordinate-Wavenumber Compression a/N *)
@@ -234,12 +236,15 @@ Global`runSuitesCAndD[resB_Association] := Module[
     "k0=8.0 windowed FFT at well bottom (GW initialized to zero)"
   ];
 
-  (* C03: Uncoupled BI Magnetic Barrier (Exact Nonlinear BI Hamiltonian Energy Weighting!) & Supercritical Stability *)
+  (* C03: Uncoupled BI Magnetic Barrier (exact [pdeX0, xEmEnd] WKB bounds) & Supercritical Stability *)
   biRes = runTwoTierPde["biBarrier"];
-  wkbBiPred = NIntegrate[Sqrt[1.0 + (biBMax Sech[xv/biWidth]^2)^2] - 1.0,
-    {xv, -0.5 pdeNx pdeDx, 0.5 pdeNx pdeDx}];
+  wkbBiPred = NIntegrate[
+    Sqrt[1.0 + (biBMax Sech[xv/biWidth]^2)^2] - 1.0,
+    {xv, pdeX0, biRes["xEmEnd"]}
+  ];
   biDelayEm = flatRes["xEmEnd"] - biRes["xEmEnd"];
   biDelayGw = flatRes["xGwEnd"] - biRes["xGwEnd"];
+  biWkbRelErr = Abs[biDelayEm - wkbBiPred] / wkbBiPred;
 
   runSupercritBiVsCos[kind_String, b0Val_] := Module[
     {nx = 512, dx = 0.05, dt = 0.01, x, posIdx, xPos, st, constitFn, rhsFn, stepRk4, n1 = 300, n2 = 500,
@@ -250,8 +255,6 @@ Global`runSuitesCAndD[resB_Association] := Module[
     st = {10.0^-3 Exp[-0.5 (x/0.45)^2], ConstantArray[0.0, nx]};
     initMax = Max[Abs[st[[1]]]];
 
-    (* kind==="cos" matches A11's EXACT magnetic cosine plaquette Lagrangian L=(1/2)E^2 + b^2(Cos[By/b]+Cos[Bz/b]-2):
-       D = E -> Ey = Dy identically, Hz = Sin[Bz] - Sin[B0]! *)
     constitFn[stIn_] := Module[{dy = stIn[[1]], dbz = stIn[[2]], bz = b0Val + stIn[[2]], rBi, rBg},
       If[kind === "bi",
         rBi = Sqrt[1.0 + dy^2 + bz^2 + (dy bz)^2];
@@ -295,18 +298,18 @@ Global`runSuitesCAndD[resB_Association] := Module[
 
   biSupRes = runSupercritBiVsCos["bi", 1.7];
   c03Ok = (
-    Abs[biDelayEm - wkbBiPred] / wkbBiPred < 0.01
+    biWkbRelErr < 0.01
     && Abs[biDelayGw] < 10.0^-12
     && !biSupRes["blewUp"]
     && Abs[biSupRes["vMeas"] - 1.0/Sqrt[1.0 + 1.7^2]] < 0.005
   );
   Global`umRecordNumeric[
     "C03", "SuiteC",
-    "Uncoupled BI barrier (exact BI Hamiltonian centroid: dx_EM~WKB, dx_GW==0) & supercritical B0/b=1.70 stability",
+    "Uncoupled BI barrier (exact BI Hamiltonian centroid on [x0, xEnd]: dx_EM~WKB, dx_GW=0) & B0/b=1.70 stability",
     c03Ok,
     "dx_EM=" <> Global`umFmtReal[biDelayEm, 5] <> " (WKB=" <> Global`umFmtReal[wkbBiPred, 5] <>
-    "), dx_GW=0, v_BI(1.7)=" <> Global`umFmtReal[biSupRes["vMeas"], 4],
-    "Nonlinear BI PDE weighted with exact nonlinear BI perturbation Hamiltonian energy"
+    ", relErr=" <> Global`umFmtReal[biWkbRelErr, 2] <> "), dx_GW=0, v_BI(1.7)=" <> Global`umFmtReal[biSupRes["vMeas"], 4],
+    "Nonlinear BI PDE weighted with nonlinear BI perturbation Hamiltonian energy over traversed interval [pdeX0, xEmEnd]"
   ];
 
   (* C04: Positive-Semidefinite Completed-Square Gertsenshtein Conversion & 128-pt Hessian Eigenvalues *)
@@ -344,7 +347,7 @@ Global`runSuitesCAndD[resB_Association] := Module[
     c04Ok,
     "minEig(N=128)=" <> Global`umFmtReal[gertMinEig, 2] <> ", P_conv=" <> Global`umFmtReal[gertConvMeas, 5] <>
     " (WKB=" <> Global`umFmtReal[gertConvWkb, 5] <> "), dE/E=" <> Global`umFmtReal[gertEnergyDrift, 2],
-    "Chosen positive-semidefinite completed-square Hamiltonian H_Gert >= 0 + 700-step reversal"
+    "Positive-semidefinite completed-square Hamiltonian H_Gert >= 0 + 700-step reversal"
   ];
 
   (* C05: Matched-Spectrum k0=4 Reversible vs Imposed-Gamma Viscous GW PDE *)
@@ -367,7 +370,7 @@ Global`runSuitesCAndD[resB_Association] := Module[
     "Identical k0=4.0 initial spectrum, gamma=0 vs gamma=0.30"
   ];
 
-  (* C06: Live O(F^4) 4-Component Nonlinear EM PDE — BOTH Fixed-c1 AND A05 Species-Matched Normalizations! *)
+  (* C06: Live O(F^4) 4-Component Nonlinear EM PDE (Fixed-c1 & A05 Species-Matched Normalizations) *)
   runOf4BirefPde[c1Val_, c2Val_] := Module[
     {x, posIdx, xPos, h0z, n1, n2, constitFn, measPol, vPerp, vPar, vPerpPred, vParPred},
     x = (Range[0, ehNx - 1] - 0.5 ehNx) ehDx;
@@ -419,12 +422,8 @@ Global`runSuitesCAndD[resB_Association] := Module[
     <|"vPerp" -> vPerp, "vPar" -> vPar, "vPerpPred" -> vPerpPred, "vParPred" -> vParPred, "biref" -> Abs[vPar - vPerp]|>
   ];
 
-  (* Dirac baseline: c1 = ehAlpha, c2 = (7/4) ehAlpha *)
   ehDirac = runOf4BirefPde[ehAlpha, (7.0/4.0) ehAlpha];
-  (* 1. Fixed-c1 ratio isolation: c1 = ehAlpha, c2 = ehAlpha *)
   ehEqDofFixedC1 = runOf4BirefPde[ehAlpha, ehAlpha];
-  (* 2. Exact A05 species-matched normalization (1 Dirac + 2 complex scalars -> 7.5/4 = 1.875x c1!):
-        leading O(F^4) cancels identically; residual ~1.86e-4 is uncontrolled O((c1 B0^2)^2) truncation term! *)
   ehEqDofMatchedSpecies = runOf4BirefPde[(15.0/8.0) ehAlpha, (15.0/8.0) ehAlpha];
   c06Ok = (
     ehDirac["biref"] > 0.003
@@ -437,7 +436,7 @@ Global`runSuitesCAndD[resB_Association] := Module[
   );
   Global`umRecordNumeric[
     "C06", "SuiteC",
-    "Live O(F^4) EM PDE: Dirac (7/4) vs equal-d.o.f. multiplet (both fixed-c1 & A05 species-matched normalizations)",
+    "Live O(F^4) EM PDE: Dirac (7/4) vs equal-d.o.f. multiplet (both fixed-c1 and A05 species-matched normalizations)",
     c06Ok,
     "Dirac=" <> Global`umFmtReal[ehDirac["biref"], 5] <>
     ", fixedC1=" <> Global`umFmtReal[ehEqDofFixedC1["biref"], 2] <>
@@ -448,26 +447,26 @@ Global`runSuitesCAndD[resB_Association] := Module[
   ];
 
   (* ==========================================================================
-     SUITE D: 8 PAIRED MUST-FAIL KILL-CONTROLS
+     SUITE D: 8 Paired Kill-Controls (Falsification Verification)
      ========================================================================== *)
-  Global`umSubBanner["SUITE D: 8 Paired MUST-FAIL Kill-Controls (Positive Falsification Verification)"];
+  Global`umSubBanner["SUITE D: 8 Paired Kill-Controls (Falsification Verification)"];
 
   (* D01: Scalar Nordstrom Conformal Gravity *)
   nordRes = runTwoTierPde["nordstromKill"];
   d01Killed = (nordRes["maxCmfDev"] < 10.0^-14 && Abs[flatRes["xEmEnd"] - nordRes["xEmEnd"]] < 10.0^-12);
   Global`umRecordKillControl[
     "D01", "SuiteD",
-    "Kill_Scalar_Nordstrom: exact 4D Maxwell Weyl invariance produces ZERO Shapiro light delay",
+    "Kill_Scalar_Nordstrom: 4D Maxwell Weyl invariance produces zero Shapiro light delay",
     d01Killed,
     "max|c_mf-1|=" <> Global`umFmtReal[nordRes["maxCmfDev"], 2] <> ", dx_EM=" <> Global`umFmtReal[Abs[flatRes["xEmEnd"] - nordRes["xEmEnd"]], 2],
-    "Exact same 1+1D PDE with N=a=Exp[Phi]"
+    "Same 1+1D PDE with N = a = Exp[Phi]"
   ];
 
   (* D02: Wrong-Sign kap < 0 Palatini EiBI *)
   d02Killed = (resB["eibi"]["kneg4dRad"] > 2.5 && resB["eibi"]["kneg5dRad"] > 2.5 && resB["eibi"]["kneg5dBlow"] > 100.0);
   Global`umRecordKillControl[
     "D02", "SuiteD",
-    "Kill_EiBI_KappaNeg: superluminal c_GW^2 > 1 and finite-density blowup in 4D & 5D radiation (from B04)",
+    "Kill_EiBI_KappaNeg: superluminal c_GW^2 > 1 and finite-density blowup in 4D and 5D radiation (from B04)",
     d02Killed,
     "4D/5D c_GW^2(0.6)=" <> Global`umFmtReal[resB["eibi"]["kneg4dRad"], 3] <> "/" <> Global`umFmtReal[resB["eibi"]["kneg5dRad"], 3] <>
     ", blowup(0.99)=" <> Global`umFmtReal[resB["eibi"]["kneg5dBlow"], 2],
@@ -478,10 +477,10 @@ Global`runSuitesCAndD[resB_Association] := Module[
   d03Killed = (viscEnergyRatio < 0.05 && Abs[viscEnergyRatio - viscEnergyPred] / viscEnergyPred < 0.01);
   Global`umRecordKillControl[
     "D03", "SuiteD",
-    "Kill_Viscous_Bulk: imposed gamma=0.30 wipes out >97% of matched-spectrum k0=4 GW energy (from C05)",
+    "Kill_Viscous_Bulk: imposed gamma=0.30 attenuates >97% of matched-spectrum k0=4 GW energy (from C05)",
     d03Killed,
     "E_visc/E0=" <> Global`umFmtReal[viscEnergyRatio, 5] <> " vs Exp[-gamma T]=" <> Global`umFmtReal[viscEnergyPred, 5],
-    "Exact same k0=4.0 GW PDE with imposed damping gamma=0.30 (run in C05)"
+    "Same k0=4.0 GW PDE with imposed damping gamma=0.30 (run in C05)"
   ];
 
   (* D04: Gauge-Broken 2-Form Connection Ghost *)
@@ -534,14 +533,14 @@ Global`runSuitesCAndD[resB_Association] := Module[
   d05Killed = (resB["palatini"]["d5bBiref"] > 0.045 && resB["palatini"]["d5eBiref"] > 0.090 && resB["palatini"]["d4bBiref"] < 10.0^-9);
   Global`umRecordKillControl[
     "D05", "SuiteD",
-    "Kill_5D_SingleDet_Palatini: 5D conformal trace breaks BI zero-birefringence on both B0 & E0 (from B05)",
+    "Kill_5D_SingleDet_Palatini: 5D conformal trace breaks BI zero-birefringence on both B0 and E0 (from B05)",
     d05Killed,
     "5D d(v^2): B0=" <> Global`umFmtReal[resB["palatini"]["d5bBiref"], 5] <>
     ", E0=" <> Global`umFmtReal[resB["palatini"]["d5eBiref"], 5] <> " (vs 4D < 1e-9)",
     "Live nonlinear Newton solve of constrained Hermitian Palatini in d=5 vs d=4 (run in B05)"
   ];
 
-  (* D06: Supercritical Magnetic Cosine Plaquette Hadamard Blowup (Exact A11 Lagrangian!) *)
+  (* D06: Supercritical Magnetic Cosine Plaquette Hadamard Blowup *)
   cosSupRes = runSupercritBiVsCos["cos", 1.7];
   d06Killed = (cosSupRes["blewUp"] && cosSupRes["maxGrowth"] > 1000.0 && !biSupRes["blewUp"]);
   Global`umRecordKillControl[
@@ -549,11 +548,11 @@ Global`runSuitesCAndD[resB_Association] := Module[
     "Kill_Supercritical_MagCosine_Hadamard: A11-matched L=(1/2)E^2+b^2(Cos[B/b]-1) blows up at B0/b=1.70",
     d06Killed,
     "blewUp=" <> ToString[cosSupRes["blewUp"]] <> ", growth=" <> Global`umFmtReal[cosSupRes["maxGrowth"], 2] <>
-    "x at step " <> ToString[cosSupRes["steps"]] <> " (BI stable!)",
-    "Exact same 1+1D EM PDE evolving A11's magnetic cosine vs Born-Infeld at B0/b=1.70"
+    "x at step " <> ToString[cosSupRes["steps"]] <> " (BI remains stable)",
+    "Same 1+1D EM PDE evolving A11 magnetic cosine vs Born-Infeld at B0/b=1.70"
   ];
 
-  (* D07: Unconfined 4D Bulk Photon Z4 = 1 (Finite-Range R=10..20 Two-Radius Slope ~ 3.0!) *)
+  (* D07: Unconfined 4D Bulk Photon Z4 = 1 *)
   Module[{lBulk = 100.0, nModes = 400, fBulkFn, ms},
     ms = (N[Pi] / lBulk) Range[1, nModes];
     fBulkFn[rVal_] := (1.0 / (4.0 N[Pi] rVal^2)) (1.0/(2.0 lBulk) + (1.0/lBulk) Total[(1.0 + ms rVal) Exp[-ms rVal]]);
@@ -570,14 +569,14 @@ Global`runSuitesCAndD[resB_Association] := Module[
     "400-mode Neumann bulk KK sum on L=100 at R=10..20 << L"
   ];
 
-  (* D08: Neutral 6-Layer Face-to-Face Bilayer Staple (R=30..50 Two-Radius Slope > 12 from B02!) *)
+  (* D08: Neutral 6-Layer Face-to-Face Bilayer Staple *)
   d08Killed = (resB["effPowStaple"] > 12.0 && Abs[resB["effPowSingleFace"] - 2.0] < 0.01);
   Global`umRecordKillControl[
     "D08", "SuiteD",
     "Kill_Neutral_Bilayer_Staple: +q/-q faces cancel zero mode -> steep R=30..50 Yukawa slope (from B02)",
     d08Killed,
     "staple R=30..50 slope=" <> Global`umFmtReal[resB["effPowStaple"], 2] <> " vs single-face=" <> Global`umFmtReal[resB["effPowSingleFace"], 4],
-    "40-mode warped Arch2 H=8 KK force sum (two-radius slope R=30..50 from B02)"
+    "40-mode unified-Z4 warped Arch2 H=8 KK force sum (two-radius slope R=30..50 from B02)"
   ];
 
   <|
@@ -585,6 +584,7 @@ Global`runSuitesCAndD[resB_Association] := Module[
     "shapiroGw" -> shapiroGw,
     "shapiroRatio" -> shapiroRatio,
     "wkbWellPred" -> wkbWellPred,
+    "shapiroWkbRelErr" -> shapiroWkbRelErr,
     "wellXEmTurn700" -> wellRes["xEmTurn700"],
     "wellRevErr700" -> wellRes["revErr700"],
     "kRatioMeas" -> kRatioMeas,
@@ -592,6 +592,7 @@ Global`runSuitesCAndD[resB_Association] := Module[
     "biDelayEm" -> biDelayEm,
     "biDelayGw" -> biDelayGw,
     "wkbBiPred" -> wkbBiPred,
+    "biWkbRelErr" -> biWkbRelErr,
     "biSupercritSpeed" -> biSupRes["vMeas"],
     "gertMinEigN128" -> gertMinEig,
     "gertConvMeas" -> gertConvMeas,

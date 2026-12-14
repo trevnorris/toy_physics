@@ -1,92 +1,97 @@
 
 ==============================================================================
-STEP 4 (v3): UNIFIED 5D BRANE/BULK ACTION -- WOLFRAM MATHEMATICA FORMALIZATION
+STEP 4 (v4, STAGE C): UNIFIED 5D GRAIN-TO-PDE FORMALIZATION (WOLFRAM)
 ==============================================================================
 Wolfram Engine : 15.0.1 for Linux x86 (64-bit) (July 2, 2026)
-Schema Version : step4_mathematica_v3
-Single Action  : S_5D = int d^4x dw Sqrt[-gJ] [ (F(sig)/(6 kap5)) R(gJ) - (1/2)(d sig)^2 - V(sig)
+Schema Version : step4_mathematica_v4
+Grain Floor    : A13 derives 5D EH (+1:-3, M5^3>0), non-biref Maxwell (Z_EM>0), & equal-DOF CW V_CW^{StageA}
+                 from ONE operator rho(s)=exp(-a^2/s) on n_s=2 n_f (c_s=c_f, zero bare R_5/F^2; B01 solves its slab)
+Low-Energy PDE : S_5D = int d^4x dw Sqrt[-gJ] [ (F(sig)/(6 kap5)) R(gJ) - (1/2)(d sig)^2 - V_CW(sig)
                  - F5^2/(2*5!) + Z4(sig) b^2 (1 - Sqrt[Det[I + gJ^-1 F/b]]) + psibar((i/2)Gamma^M <->D_M - Yf(sig))psi ]
-EFT Origin     : Induced 5D gravity from disordered bulk hopping grains (r0=0, A02/B03) + 5D CW slab (A12/B01)
-Suites         : A0 (Single 4-Sector Action), A (11 Zero-Shortcut Proofs), B (8 Warped/2-Warp Numerics),
-                 C (6 Wave PDEs), D (8 Paired Kill Controls), E (6 Explicit Open Seams)
+Material Laws  : Unified smooth F(sig) = 1 + alpha (1 - sig^2/sb^2)^2, Z4(sig) = (1 - sig^2/sb^2)^2 (bulk dual-Meissner
+                 confinement + BI UV completion + Arch2 H=8 hard-cutoff benchmark explicit alongside Stage-A slab)
+Suites         : A0 (3-Warp 4-Sector Action, 5/5 Einstein eqs), A (12 Proofs incl. A13 Duhamel Bridge),
+                 B (9 Numerics + Stage-A Slab + Literature), C (6 Wave PDEs), D (8 Kill Controls), E (6 Open Seams)
 
 ------------------------------------------------------------------------------
-SUITE A0: Single Executable 5D Master Action -> ALL 4 Coupled PDEs
+SUITE A0: Single 3-Warp 5D Master Action and All 5 Diagonal Einstein PDEs
 ------------------------------------------------------------------------------
-  [PASS_PROVED] A00: Simultaneous 4-sector 5D Weyl transform (gravity+scalar, 5-index F5, full BI(A0',B0), & coupled 5D Dirac) | K=1/F+4/(9k5)(F'/F)^2, F5->q5^2 F^-5/3/2, W_gam=Z4 F^-1/3, BI(A0',B0) exact, continuum Dirac->e^(A/2)(d_w+M)e^(A/2)
-  [PASS_PROVED] A01: Simultaneous 4-sector variation of ONE lMaster4Sector + 4-sector Bianchi + raw 5D TT, gauge-inv scalar, & 2-warp BI | BI Gauss d_w(D_w)=J0, 4-sec Bianchi==0, fixed-Lam5 SL -d_w(e^-2A/phi'^2 v')+2k5 e^-2A v=m^2 W v, 2-warp exact
+  [PASS_PROVED] A00: Simultaneous 4-sector 3-warp 5D Weyl transform (gravity+scalar, F5, 3-warp BI, filled LLL doublet 2*rho_L=qB0/pi, jz=0, jw_real=0) | 3-warp K(sig), int dk_y/(2pi)=qB0/pi, D_perp psi=0, jz=0, jw_real=0, 3-warp spin-conn=+c*G4/2 & herm=0, Z4(sb)=0
+  [PASS_PROVED] A01: Simultaneous 4-sector 3-warp 12-field variation of ONE lMaster4Sector (5 Einstein eqs + BI Gauss + Aw constraint + Dirac + Bianchi) | All 5 Einstein eqs (incl. T33-T00 & 2-warp B07), filled-LLL Gauss, Aw/d_w J^w=0, 3-warp Bianchi=0, Giovannini SL
 
 ------------------------------------------------------------------------------
-SUITE A: 11 Zero-Shortcut First-Principles Symbolic Proofs (A02-A12)
+SUITE A: 12 First-Principles Symbolic Proofs (A02-A13)
 ------------------------------------------------------------------------------
-  [PASS_PROVED] A02: 5D induced gravity (r0=0): raw BV form factors, positive M5^3, & closed-form analytic Rouche bound < 1 on |z|<=1 | Analytic Rouche<1 (zero NIntegrate): Dirac<=0.79318, Scal<=0.53387, Mult<=0.62030
-  [PASS_PROVED] A03: 4D vs 5D single-determinant Palatini theorem: exact 4D BI rescue vs 5D matrix-derived vPerp^2=3/(4u^3-1)!=1/u^3 | 4D:(1/8,1/2)->c2/c1=4; 5D:(1/6,1/2)->c2/c1=3, direct 5x5 matrix speeds derived
-  [PASS_PROVED] A04: Tier 2 Born-Infeld EM: exact 4x4 determinant, direct positive-branch Legendre inverse E(D,B), & zero-biref cones | dL/dE(dH/dD)==D, E.D-L==H (direct positive branch), v_B^2=b^2/(b^2+B0^2), v_E^2=1-E0^2/b^2
-  [PASS_PROVED] A05: 1-loop O(F^4) birefringence derived from raw Schwinger proper-time determinants -> exact ns = 2 nf cancellation | Derived Dirac(1/45,7/180 -> 7/4), Scal(7/720,1/720 -> 1/7) -> ns=2nf => c1==c2
-  [PASS_PROVED] A06: 1PN gravity from raw linearized Einstein G^(1)_mn: gamma_PPN=1, null geodesic 4GM/b, same-order GM/Mag=-4gamma^2 | G^(1)_mn==0 => gamma=1, raw geodesic dTheta=4GM/b, same-order (F_par-F_anti) ratio=-4gamma^2
-  [PASS_PROVED] A07: Dirac spin-1/2: squared (i g^m D_m)^2 -> g_EM=2 vs curved spin-connection g_grav=1, Symm(V_torsion)=0, & parity | Squared Pauli: -+qBz => g_EM=2; H_grav=-i Omega_0=-(1/2)B_g S_z => g_grav=1; Symm(V)=0
-  [PASS_PROVED] A08: General non-diagonal 5D EiBI Jacobi variation + 5D Jacobson Rindler Clausius & contracted Bianchi integration | NonDiag dSqrt[-Q]==(1/2)Sqrt[-Q]Tr(Q^-1 dQ); dQ=T_U eta dA + Bianchi => G_MN+Lam g_MN=T_MN/M5^3
-  [PASS_PROVED] A09: Raw 5D Hodge dual *_5 F (3-form), 4D Gauss 2/r^3, leading compact-U(1) sigma(0.4)=1.6291, 2D BPS vortex, & photon norm | [star5 F]_{234}=E_r, 4D E_r=2/r^3, leading sigma_U1(0.4)=1.629111, int Sech^2=2 vs 2L
-  [PASS_PROVED] A10: Symmetry-reduced Gear-1 classical no-go derivations: radial Q-ball, Cartesian hedgehog/Derrick, on-axis Skyrme & 't Hooft/PS | Q-ball J0=2om f^2, |grad n|^2=2/r^2, on-axis Skyrme Bog=6pi^2, full 't Hooft Bz=-1/(g r^2)
+  [PASS_PROVED] A02: 5D induced gravity (r0=0): raw BV form factors, positive M5^3, and derived integral-remainder Rouche bound < 1 on |z|<=1 | Derived Rouche<1 (zero NIntegrate): Dirac<=0.70159, Scal<=0.26693, Mult<=0.41182
+  [PASS_PROVED] A03: 4D vs 5D constrained Palatini theorem: O(F^4) 4D BI match (c2/c1=4) vs 5D breakdown (c2/c1=3, nonlinear vPerp^2!=vPar^2) | 4D O(F^4):(1/8,1/2)->c2/c1=4; 5D:(1/6,1/2)->c2/c1=3, direct 5x5 nonlinear vPerp^2=3/(4u^3-1) vs 1/u^3
+  [PASS_PROVED] A04: Tier 2 Born-Infeld EM: 4x4 determinant, direct positive-branch Legendre inverse E(D,B), and zero-birefringence cones | dL/dE(dH/dD)=D, E.D-L=H (direct positive branch), v_B^2=b^2/(b^2+B0^2), v_E^2=1-E0^2/b^2
+  [PASS_PROVED] A05: 1-loop O(F^4) birefringence derived from Schwinger proper-time determinants yielding exact ns = 2 nf cancellation | Dirac(1/45,7/180 -> 7/4), Scal(7/720,1/720 -> 1/7) -> ns=2nf => c1=c2
+  [PASS_PROVED] A06: 1PN gravity from linearized Einstein G^(1)_mn: gamma_PPN=1, null geodesic 4GM/b, same-order GM/Mag=-4gamma^2 | G^(1)_mn=0 => gamma=1, geodesic dTheta=4GM/b, same-order (F_par-F_anti) ratio=-4gamma^2
+  [PASS_PROVED] A07: Dirac spin-1/2: squared (i g^m D_m)^2 -> g_EM=2 vs stationary gravitomagnetic spin-connection g_grav=1, Symm(V)=0, parity | Squared Pauli: -+qBz => g_EM=2; H_grav=-i Omega_0=-(1/2)B_g S_z => g_grav=1; Symm(V)=0
+  [PASS_PROVED] A08: Non-diagonal 3x3 Jacobi & diagonal 5D EiBI + 5D Rindler Clausius & 2-warp Bianchi (conditional on null lemma & div T=0) | NonDiag dSqrt[-Q]=(1/2)Sqrt[-Q]Tr(Q^-1 dQ); dQ=T_U eta dA + 2-warp Bianchi => G_MN+Lam g_MN=T_MN/M5^3
+  [PASS_PROVED] A09: 5D Hodge dual *_5 F (3-form), 4D Gauss 2/r^3, leading compact-U(1) sigma(0.4)=1.6291, 2D BPS vortex, and photon norm | [star5 F]_{234}=E_r, 4D E_r=2/r^3, leading sigma_U1(0.4)=1.629111, int Sech^2=2 vs 2L
+  [PASS_PROVED] A10: Symmetry-reduced Gear-1 classical no-go derivations: radial Q-ball, Cartesian hedgehog/Derrick, on-axis Skyrme & 't Hooft/PS | Q-ball J0=2om f^2, |grad n|^2=2/r^2, on-axis Skyrme Bog=6pi^2, 't Hooft Bz=-1/(g r^2)
   [PASS_PROVED] A11: Paired symbolic kill theorems: Nordstrom, mag-cosine Hadamard (=D06), 2-form ghosts, Ostrogradsky, C4(0 dof) vs A3 ghost | Nordstrom c=1, MagCos vPerp^2=Cos(B0/b), 2Form={-1:3,+1:3}, C4 dof=0 vs F4(A123) ghost=-1/2
-  [PASS_PROVED] A12: 5D Coleman-Weinberg triple well (zero phi^6): convexity d2I72=+I32>0, exact V(0)=V(sB)=V'(sB)=0, a4>0, & [0,3sB] scan | V(0)=V(sB)=V'(sB)=0, V''(0)=1.48617, V''(sB)=1.04015, a4>0, 301pt scan>=0
+  [PASS_PROVED] A12: 5D Coleman-Weinberg triple well (zero phi^6): d2I72=+I32>0, V(0)=V(sB)=V'(sB)=0, a4>0, and [0,3sB] scan | V(0)=V(sB)=V'(sB)=0, V''(0)=1.48617, V''(sB)=1.04015, a4>0, 301pt>=0
+  [PASS_PROVED] A13: Stage A grain-axiom Duhamel derivation: 5D EH (+1:-3, 8/3 K0), Maxwell, strictly convex G(u) CW non-negativity, & cut | x0_crit=0.366004, M5^3(0.25)=0.652049, Z_EM=1.304099, CW c4=2.72285, Q_unit=15.68197
 
 ------------------------------------------------------------------------------
-SUITE B: Warped Arch2 H=8 Slab, BV, Palatini, Stability, & BI Backreaction
+SUITE B: Unified-Z4 Arch2 H=8, BV, Palatini, Stability, BI, & Literature Benchmarks
 ------------------------------------------------------------------------------
-  [PASS_VERIFIED_NUMERIC] B01: Independent Wolfram 4th-order warped Arch2 H=8 CW slab BVP + 3-eq match (with absolute Hamiltonian bound) | Lam/M5=0.204306, odeRes=3.357e-13, ham401=6.156e-4 (15.82x)
-  [PASS_VERIFIED_NUMERIC] B02: Warped H=8 unclipped photon zero mode, staggered Dirac SVD (w-width diagnostic), & R=30..50 slopes | mGam0SqRaw=3.14e-14, mD0=1.0025e-7 (~3.47e8 GeV), wDiag/bench=0.2529
-  [PASS_VERIFIED_NUMERIC] B03: 5D induced gravity (r0=0) TT disk N_z=0, real Dirac zero z0=4.861, off-axis UV zero |z|=29.0, & species counts | Nz<=1e-16, z0=4.860744, |z_off|=29.017, N_B(20x)=92.84D/30.95M
-  [PASS_VERIFIED_NUMERIC] B04: 5D Palatini EiBI local Arch2 H=8 slab cones and 4D/5D dense radiation ceilings (kap>0 vs kap<0) | c_w^2 in [0.999627,1.000000], 4D/5D rad=0.5000/0.53125
+  [PASS_VERIFIED_NUMERIC] B01: Warped Arch2 H=8 phenomenological slab (Z4=u^2) + physical Stage-A J_{7/2} minimal-EH warped slab & SL stability | Arch2 Lam/M5=0.203059 (|s|/sb<=1.000000); StageA_phys H=93.5510, ham401=3.43e-4 (15.9x), m_phys^2=9.776e-5
+  [PASS_VERIFIED_NUMERIC] B02: Warped H=8 unified-Z4 photon zero mode, staggered Dirac SVD, 12-digit charge universality, and R=30..50 slopes | mGam0Sq=-1.25e-14, mGam1=0.3669, |qL-qR|=4.45e-14, mD0=1.0026e-7, stdWL=0.6531
+  [PASS_VERIFIED_NUMERIC] B03: 5D induced gravity (r0=0) TT disk N_z=0, Lipschitz-certified first real Dirac zero z0=4.861, sampled complex zero |z|=29.0 | Nz<=1e-16, z0=4.860744 (cert=True), |z_off|=29.017, N_B(20x)=94.57D/31.52M
+  [PASS_VERIFIED_NUMERIC] B04: 5D Palatini EiBI local Arch2 H=8 slab cones and 4D/5D dense radiation ceilings (kap>0 vs kap<0) | c_w^2 in [0.999633,1.000000], 4D/5D rad=0.5000/0.53125
   [PASS_VERIFIED_NUMERIC] B05: Nonlinear 4D vs 5D constrained Hermitian Palatini Newton solver (all background & perturbed residuals < 1e-13) | 4D B0:0.8000/0.8000; 5D B0:0.7629/0.8109, maxPertRes=3.33e-16
-  [PASS_VERIFIED_NUMERIC] B06: Linearized fixed-Lam5 warped Arch2 H=8 stability: spin-2 TT zero mode + exact A01 gauge-invariant scalar SL spectrum | grav m0^2=-2.94e-14 (boxFrac=0.0099), fixed-Lam5 even-v=0.00109 (core=1.000), odd-v=1.03850 > 0
-  [PASS_VERIFIED_NUMERIC] B07: Exact 2-warp anisotropic Einstein-scalar-BI BVP on Arch2 H=8 (all 5 Einstein eqs + Bianchi + 201->401 grid refinement) | H(0/0.2/0.5)=8.0000/7.9072/7.5563, einPeak=4.53e-6 (15.9x), shearRel=4.97e-7
-  [PASS_VERIFIED_NUMERIC] B08: Independent Wolfram-vs-Python cross-check across 19 Arch2 H=8, BV, EiBI, & Palatini observables | 19/19 matched, maxRelErr=1.613e-7
+  [PASS_VERIFIED_NUMERIC] B06: Linearized fixed-Lam5 unified-Z4 Arch2 H=8 stability: spin-2 TT zero mode and Giovannini gauge-invariant scalar SL | grav m0^2=5.80e-14 (boxFrac=0.0097), even-v=0.00109 (core=1.000), odd-v=1.03853 > 0
+  [PASS_VERIFIED_NUMERIC] B07: 2-warp anisotropic Einstein-scalar-BI finite-slab BVP on unified-Z4 Arch2 H=8 (5 Einstein eqs + Bianchi + shear flux) | H(0/0.2/0.5)=8.0000/7.9072/7.5563, shearRel=4.97e-7 (15.9x), J_shear=-1.74e-6
+  [PASS_VERIFIED_NUMERIC] B08: Wolfram-vs-Python cross-checks: 8 Stage-A (Probe 49) + 19 legacy linear-Z4 (Probes 43/44) observables | StageA 8/8 maxRelErr=6.05e-15, Legacy 19/19 maxRelErr=1.889e-7
+  [PASS_VERIFIED_NUMERIC] B09: Independent published thick-brane literature benchmarks: DFGK (2000), Gremm (2000), Giovannini (2001), & RDS (2000) | DFGK err=2.88e-8 (13.9x), Gremm normErr=2.55e-8, Giovannini m^2=3.9822e-9, RDS sigMin=9.3507e-13
 
 ------------------------------------------------------------------------------
 SUITE C: Live 1+1D Wave PDEs (Shapiro, Blueshift, BI, Gertsenshtein, O(F^4))
 ------------------------------------------------------------------------------
-  [PASS_VERIFIED_NUMERIC] C01: 1+1D Master-Floor well: transmitted centroid displacement (EM vs GW ~ WKB) + 700-step well-crossing reversal | dx_EM=1.04514, dx_GW=1.04335, ratio=0.99829, xTurn=0.376, rev700=3.78e-9
+  [PASS_VERIFIED_NUMERIC] C01: 1+1D Master-Floor well: transmitted centroid lag (EM vs GW ~ WKB on [x0, xEnd]) + 700-step reversal | dx_EM=1.04514 (WKB=1.04531, relErr=1.64e-4), ratio=0.99829, rev700=3.78e-9
   [PASS_VERIFIED_NUMERIC] C02: Live photon coordinate-wavenumber compression k_in/k_out = a/N inside gravity well (static 1/N reported separately) | k_in/k0=1.29267 vs a/N=1.27733 (static 1/N=1.14708)
-  [PASS_VERIFIED_NUMERIC] C03: Uncoupled BI barrier (exact BI Hamiltonian centroid: dx_EM~WKB, dx_GW==0) & supercritical B0/b=1.70 stability | dx_EM=1.15447 (WKB=1.16603), dx_GW=0, v_BI(1.7)=0.5070
+  [PASS_VERIFIED_NUMERIC] C03: Uncoupled BI barrier (exact BI Hamiltonian centroid on [x0, xEnd]: dx_EM~WKB, dx_GW=0) & B0/b=1.70 stability | dx_EM=1.15447 (WKB=1.16577, relErr=0.01), dx_GW=0, v_BI(1.7)=0.5070
   [PASS_VERIFIED_NUMERIC] C04: Completed-square Gertsenshtein GW->EM conversion (N=128 minHessEig>=0, P_conv~sin^2(Th/2), |dE/E|<1e-6) | minEig(N=128)=-5.78e-16, P_conv=0.08689 (WKB=0.08733), dE/E=4.49e-8
   [PASS_VERIFIED_NUMERIC] C05: Matched-spectrum k0=4 GW propagation: reversible conservation vs imposed-gamma viscous damping | E_rev/E0=0.9999998, E_visc/E0=0.02736 (pred=0.02732)
-  [PASS_VERIFIED_NUMERIC] C06: Live O(F^4) EM PDE: Dirac (7/4) vs equal-d.o.f. multiplet (both fixed-c1 & A05 species-matched normalizations) | Dirac=0.00379, fixedC1=5.28e-5 (71.9x), matchedSpec=1.87e-4 (20.3x)
+  [PASS_VERIFIED_NUMERIC] C06: Live O(F^4) EM PDE: Dirac (7/4) vs equal-d.o.f. multiplet (both fixed-c1 and A05 species-matched normalizations) | Dirac=0.00379, fixedC1=5.28e-5 (71.9x), matchedSpec=1.87e-4 (20.3x)
 
 ------------------------------------------------------------------------------
-SUITE D: 8 Paired MUST-FAIL Kill-Controls (Positive Falsification Verification)
+SUITE D: 8 Paired Kill-Controls (Falsification Verification)
 ------------------------------------------------------------------------------
-  [PASS_KILL_CONTROL] D01: Kill_Scalar_Nordstrom: exact 4D Maxwell Weyl invariance produces ZERO Shapiro light delay | max|c_mf-1|=1.11e-16, dx_EM=2.66e-15
-  [PASS_KILL_CONTROL] D02: Kill_EiBI_KappaNeg: superluminal c_GW^2 > 1 and finite-density blowup in 4D & 5D radiation (from B04) | 4D/5D c_GW^2(0.6)=3.000/2.875, blowup(0.99)=124.75
-  [PASS_KILL_CONTROL] D03: Kill_Viscous_Bulk: imposed gamma=0.30 wipes out >97% of matched-spectrum k0=4 GW energy (from C05) | E_visc/E0=0.02736 vs Exp[-gamma T]=0.02732
+  [PASS_KILL_CONTROL] D01: Kill_Scalar_Nordstrom: 4D Maxwell Weyl invariance produces zero Shapiro light delay | max|c_mf-1|=1.11e-16, dx_EM=2.66e-15
+  [PASS_KILL_CONTROL] D02: Kill_EiBI_KappaNeg: superluminal c_GW^2 > 1 and finite-density blowup in 4D and 5D radiation (from B04) | 4D/5D c_GW^2(0.6)=3.000/2.875, blowup(0.99)=124.75
+  [PASS_KILL_CONTROL] D03: Kill_Viscous_Bulk: imposed gamma=0.30 attenuates >97% of matched-spectrum k0=4 GW energy (from C05) | E_visc/E0=0.02736 vs Exp[-gamma T]=0.02732
   [PASS_KILL_CONTROL] D04: Kill_2Form_Connection_Ghost: breaking Kalb-Ramond gauge symmetry creates 3 temporal ghosts (eig=-1) | KR negEigs=0 vs Nonsym negEigs=3 (minEig=-1.00)
-  [PASS_KILL_CONTROL] D05: Kill_5D_SingleDet_Palatini: 5D conformal trace breaks BI zero-birefringence on both B0 & E0 (from B05) | 5D d(v^2): B0=0.04808, E0=0.09292 (vs 4D < 1e-9)
-  [PASS_KILL_CONTROL] D06: Kill_Supercritical_MagCosine_Hadamard: A11-matched L=(1/2)E^2+b^2(Cos[B/b]-1) blows up at B0/b=1.70 | blewUp=True, growth=10319.40x at step 370 (BI stable!)
+  [PASS_KILL_CONTROL] D05: Kill_5D_SingleDet_Palatini: 5D conformal trace breaks BI zero-birefringence on both B0 and E0 (from B05) | 5D d(v^2): B0=0.04808, E0=0.09292 (vs 4D < 1e-9)
+  [PASS_KILL_CONTROL] D06: Kill_Supercritical_MagCosine_Hadamard: A11-matched L=(1/2)E^2+b^2(Cos[B/b]-1) blows up at B0/b=1.70 | blewUp=True, growth=10319.40x at step 370 (BI remains stable)
   [PASS_KILL_CONTROL] D07: Kill_Unconfined_4D_Bulk_Photon: Z4=1 yields 1/R^3 two-radius slope (R=10..20 << L=100) instead of 1/R^2 | two-radius slope(R=10..20)=2.99971 (4D 1/R^3 before finite-box R>>L crossover)
-  [PASS_KILL_CONTROL] D08: Kill_Neutral_Bilayer_Staple: +q/-q faces cancel zero mode -> steep R=30..50 Yukawa slope (from B02) | staple R=30..50 slope=13.15 vs single-face=2.0040
+  [PASS_KILL_CONTROL] D08: Kill_Neutral_Bilayer_Staple: +q/-q faces cancel zero mode -> steep R=30..50 Yukawa slope (from B02) | staple R=30..50 slope=15.43 vs single-face=2.0009
 
 ------------------------------------------------------------------------------
-SUITE E: Explicit Open Seams & Known Fails Red-Box Scorecard (Honest Scope Boundary)
+SUITE E: Explicit Open Seams and Scope Boundaries
 ------------------------------------------------------------------------------
-  [OPEN_SEAM:OPEN_UNSOLVED] E01 -- Weinberg Late-Time Cosmological Constant Fine-Tuning Wall: Top 5-form F5=dC4 yields a conserved Jordan momentum q5 shifting U_E by +(1/2)q5^2 F^{-5/3} (A00/A01), and 5D Jacobson Clausius + contracted Bianchi integration yields an integration constant Lam5 (A08), while B01/B07 fix Lam5 by RS flat-slice matching; none of these solve Weinberg's late-time 1e-122 M_Pl^4 CC fine-tuning.
-  [OPEN_SEAM:OPEN_UNSOLVED] E02 -- Open Pillar Q: Quantum Fock Quantization, Single-Click Detection & Bell Nonlocality: The classical/EFT 5D PDE reproduces continuous waves, interference, and spin-1/2 Dirac fields, but does NOT derive fermionic Pauli occupation N_F in {0,1}, bosonic photon Fock occupation N_gamma in {0,1,2,...}, single-click measurement collapse, or Bell-inequality violation (Probes 33-34, 43).
-  [OPEN_SEAM:OPEN_UNSOLVED] E03 -- Physical Electron Mass (0.511 MeV) Identification & Radiative Protection: B02 reports mD0 * stdWL / bench = 0.2529 strictly as an extra-dimensional w-width diagnostic (stdWL is not a 3D EM form factor); at Lam_slab ~ 3.46e15 GeV, bare mD0 ~ 3.47e8 GeV, so identifying and radiatively protecting the physical 0.511 MeV electron mass remains completely open.
-  [OPEN_SEAM:OPEN_EFT_BOUNDARY] E04 -- UV Completion Above Lambda_B, Full Coupled 5D EiBI Slab, & Gertsenshtein O(h^2) Origin: Flat-background 5D TT induced gravity (r0=0) is certified ghost-free on the closed EFT disk |z|<=1 (A02/B03), with nearest real Euclidean Dirac zero at z0=4.861 (qE=2.205 Lam_B) and extrapolated off-axis complex zeros at |z|~18-29 outside the EFT disk. Full coupled 5D EiBI slab solve q=g+kap R(Gamma[q]), smooth ceiling continuation, and physical background-support derivation of Gertsenshtein O(h^2) remain open.
-  [OPEN_SEAM:OUT_OF_SCOPE] E05 -- Strong & Weak Nuclear Forces (KT-4) and 3-Generation Flavor Structure: This formalization varies all 4 sectors simultaneously from one Lagrangian lMaster4Sector (A00/A01: gravity+scalar, C4, radial+magnetic BI EM, and 5D bilayer Dirac) and solves the exact 2-warp anisotropic Einstein-scalar-BI BVP (B07, using RS-matched Lam5(B0) and smooth Z4_dyn=(1-s^2/sb^2)^2 distinct from B02's linear profile), while 2A/2B/2C/C-wave tests remain modular EFT/1+1D sectors; non-Abelian SU(3)_c x SU(2)_L origin, confinement, and 3 generations remain outside scope.
-  [OPEN_SEAM:OPEN_NEXT_PHASE] E06 -- Full Coupled 4+1D Nonlinear Two-Body / Draining-Mouth 0PN Free-Fall PDE: Linearized 1PN gravity (A06), shared Master-Floor wave propagation (C01-C06), fixed-Lam5 gauge-invariant linearized slab stability (B06; finite-box graviton m1^2 is a box level on 0.989% of tail-extended iTot), and exact 2-warp anisotropic BI magnetic backreaction (B07) are verified, while a single coupled 4+1D nonlinear two-body free-fall PDE (including draining-mouth 0PN derivation) and frame-dragging PDE remain open.
+  [OPEN_SEAM:OPEN_UNSOLVED] E01 -- Weinberg Late-Time Cosmological Constant Fine-Tuning Wall and Uniform-B0 Exterior Matching: Top 5-form F5=dC4 yields conserved momentum q5 shifting U_E by +(1/2)q5^2 F^{-5/3} (A00/A01), and 5D Rindler Clausius + Bianchi yields an integration constant Lam5 (A08), while B01 fixes Lam5 by flat-slice RS matching; none of these solve Weinberg's late-time 1e-122 M_Pl^4 CC fine-tuning. In B07, a uniform infinite-extent brane magnetic field B0 produces nonzero conserved exterior shear flux J_shear(L) < 0 whose vacuum continuation grows on a decreasing RS warp unless B0 is localized in 3D or compensated by bulk/junction stress.
+  [OPEN_SEAM:OPEN_UNSOLVED] E02 -- Open Pillar Q: Quantum Fock Quantization, Single-Click Detection, and Bell Nonlocality: The classical/EFT 5D PDE reproduces continuous waves, interference, and spin-1/2 Dirac fields, but does not derive fermionic Pauli occupation N_F in {0,1}, bosonic photon Fock occupation N_gamma in {0,1,2,...}, single-click measurement collapse, or Bell-inequality violation (Probes 32-34, 43).
+  [OPEN_SEAM:OPEN_UNSOLVED] E03 -- Physical Electron Mass (0.511 MeV) Identification and Radiative Protection: B02 reports stdWL strictly as an ungated extra-dimensional w-localization diagnostic (not a 3D EM radius); at Lam_slab ~ 3.46e15 GeV, bare tunneling mass mD0 ~ 3.5e8 GeV, so identifying and radiatively protecting the physical 0.511 MeV electron mass remains open.
+  [OPEN_SEAM:OPEN_EFT_BOUNDARY] E04 -- UV Completion Above Cutoff, Material-Law Matching, 5D Finite-Graph Refinement, and Lorentzian Positivity: Flat-background 5D TT induced gravity (r0=0) is certified ghost-free on |z|<=1 (A02/B03), with certified first real Euclidean Dirac zero at z0=4.861 (qE=2.205 Lam_B) and a sampled off-axis complex zero at |z|~29.0 outside the EFT disk. In Stage A (A13, Probe 49), the continuum proper-time proxy Maxwell cut flips sign above Q_unit=15.682 Lam^2. While B01 solves both the direct Stage-A equal-DOF J_{7/2} warped slab and the historical Arch2 H=8 hard-cutoff benchmark, deriving bulk-confining Z4(sb)=0 (motivated by Probe 28 dual-Meissner confinement rather than flat 1-loop finite-mass A13), slab F(sig)-1, and BI above B_crit=1.81 Lam^2 from one non-perturbative grain ensemble remains open, as do Stage B 5D a/ell->0 refinement, q*ell<<1 dispersion, dynamical discrete metric evolution, full coupled 5D EiBI slab solve, and Lorentzian photon reflection positivity.
+  [OPEN_SEAM:OUT_OF_SCOPE] E05 -- Strong and Weak Nuclear Forces (KT-4) and 3-Generation Flavor Structure: A00/A01 vary all 4 sectors and all 12 fields (including 3 independent diagonal warps, A0, and Aw) simultaneously from one unified-Z4 Lagrangian lMaster4Sector (recovering all 5 diagonal Einstein equations, exact Landau-gauge [Dx,Dy]=-iqB0 filled guiding-center parity-doubled LLL reduction with 2 rho_Landau = q B0/pi, j^z===0, d_w J^w===0, and j^w===0 on real/normalizable bound states), and B01/B02/B06/B07 share unclipped smooth Z4=(1-s^2/sb^2)^2 (with Max|s|/sb<=1 verified), while non-Abelian SU(3)_c x SU(2)_L origin, confinement, and 3 generations remain outside this Gravity+EM core scope.
+  [OPEN_SEAM:OPEN_NEXT_PHASE] E06 -- Full Coupled 4+1D Nonlinear Two-Body / Draining-Mouth 0PN Free-Fall PDE: Linearized 1PN gravity (A06), shared Master-Floor wave propagation (C01-C06), fixed-Lam5 gauge-invariant linearized slab stability (B06; finite-box graviton m1^2 is a box level on ~0.97% of tail-extended iTot), finite-slab 2-warp anisotropic BI backreaction (B07), and published thick-brane literature benchmarks (B09) are verified, while a single coupled 4+1D nonlinear two-body free-fall PDE (including draining-mouth 0PN derivation) and frame-dragging PDE remain open.
 
 ==============================================================================
-STEP 4 (v3) MASTER SUMMARY
+STEP 4 (v4, STAGE C) MASTER SUMMARY
 ==============================================================================
-  Single-Action + Symbolic (A0+A)  : 13 / 13 PASS_PROVED
-  Independent Numerics (Suites B+C): 14 / 14 PASS_VERIFIED_NUMERIC
+  Single-Action + Symbolic (A0+A)  : 14 / 14 PASS_PROVED
+  Independent Numerics (Suites B+C): 15 / 15 PASS_VERIFIED_NUMERIC
   Paired Kill-Controls (Suite D)   : 8 / 8 PASS_KILL_CONTROL
   Explicit Open Seams (Suite E)    : 6 / 6 DOCUMENTED
   Exact Expected ID-Set Verified   : True
   Namespace Clean (0 Global Leaks) : True
   Failed Checks                    : 0
   Overall RUN_VALID                : True
-  Wall-Clock Runtime (s)           : 64.863
+  Wall-Clock Runtime (s)           : 315.158
   Persisted JSON                   : /var/projects/toy_physics/research/substructure_gates/results/step4_unified_5d_mathematica_formalization_results.json
   Persisted Stdout                 : /var/projects/toy_physics/research/substructure_gates/results/step4_unified_5d_mathematica_formalization_stdout.txt
-  Payload SHA-256                  : 61205e6142275e4961bcfdc04ecc0c70d03c2dbe0a7770dd6b88a5e463091ea2
+  Payload SHA-256                  : 48b9ff6542bfbbc63ca4fe4fdb8bae6c98e3d4761b899e802fd3678655c6f952

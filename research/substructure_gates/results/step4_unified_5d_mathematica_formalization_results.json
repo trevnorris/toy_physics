@@ -1,130 +1,132 @@
 {
-	"schema_version":"step4_mathematica_v3",
+	"schema_version":"step4_mathematica_v4",
 	"wolfram_version":"15.0.1 for Linux x86 (64-bit) (July 2, 2026)",
 	"run_valid":true,
 	"id_set_exact_ok":true,
 	"namespace_clean_ok":true,
 	"leaked_global_symbols":[],
 	"counts":{
-		"symbolic_passed":13,
-		"numeric_passed":14,
+		"symbolic_passed":14,
+		"numeric_passed":15,
 		"kill_controls_passed":8,
-		"total_checks":35,
+		"total_checks":37,
 		"failed":0,
 		"open_seams_documented":6
 	},
 	"script_sha256":{
-		"unified_model_common.wl":"9a7e23316bf9e64df4a6323fc25b2ab163d40a89660f479c3e68f9b7999ed211",
-		"suiteA0_master_action_and_coupled_pdes.wl":"e07aa484fa43f1899db78bba3ee1dc194735ed97d40304d8ad89edc4d9acf7d0",
-		"suiteA_symbolic_action_and_theorems.wl":"f8ff26b52bc66f423531116d4df0124e13fe8b55fd4cc0b9034e605b7ef9f982",
-		"suiteB_warped_arch2_h8_numerical.wl":"a0cd7d3a9645653fdaff08a2d43d2690d2bb4d548f1af30823fb04a6f5cbc52a",
-		"suiteC_waves_and_controls.wl":"d4291e67f2c1df5b2a4de7f2bd692112f1d4321ce885ebbcce28ab73a7073d97",
-		"run_unified_mathematica_formalization.wl":"de9c07ef88e42b506b4c69418fcbe8fc2bb07ba22735bb722c6a3e40f6ccd198"
+		"unified_model_common.wl":"a1e24adbe53dcca8757fb48bc08f9cb4f4730c998b2ebbe8194e4e0786265d5d",
+		"suiteA0_master_action_and_coupled_pdes.wl":"a99190d0ba3d97d0c5556e61e98d97386e5e417b04b6c5b141b9d71a5ad822e8",
+		"suiteA_symbolic_action_and_theorems.wl":"df368e72160391ef0b1dea0174026063d73ba17b60c16bbe0a69ca3c8f4001a2",
+		"suiteB_warped_arch2_h8_numerical.wl":"f3c661975449e29b3dfbd7bbf0e25d089625dba48df953c65e1b39d56cf32493",
+		"suiteC_waves_and_controls.wl":"da4b043c385fccc56f6c9e2f7d7dd138cbc7fe5a589e6a17d71eee9893f4fc12",
+		"run_unified_mathematica_formalization.wl":"5520468d4615a3aad12a3833836993c8ca23e324e7758cbceec8f51d7849bf77"
 	},
 	"reference_json_sha256":{
 		"probe43_results_json":"ae1976ddeb9cb8d75c15b3d703a7d66c0234914f78d3df32bb1cee807a3606db",
-		"probe44_results_json":"25b55c63a141780aef7a15478d92574380436ac4795f336f719a6cb4bc4588f2"
+		"probe44_results_json":"25b55c63a141780aef7a15478d92574380436ac4795f336f719a6cb4bc4588f2",
+		"probe49_results_json":"c426b1e4795838db5f7938983c080a2f16144ef7c0f5c99ea06c726a5daed873",
+		"probe50_results_json":"0ba76769bea353fd7588dfe2e0a467542fb9953603f252370d9b07f8d7af4b46"
 	},
 	"records":[
 		{
 			"id":"A00",
 			"suite":"SuiteA0",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"Simultaneous 4-sector 5D Weyl transform (gravity+scalar, 5-index F5, full BI(A0',B0), & coupled 5D Dirac)",
+			"claim":"Simultaneous 4-sector 3-warp 5D Weyl transform (gravity+scalar, F5, 3-warp BI, filled LLL doublet 2*rho_L=qB0\/pi, jz=0, jw_real=0)",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"K=1\/F+4\/(9k5)(F'\/F)^2, F5->q5^2 F^-5\/3\/2, W_gam=Z4 F^-1\/3, BI(A0',B0) exact, continuum Dirac->e^(A\/2)(d_w+M)e^(A\/2)",
-			"scope":"Single Jordan-frame action transformed simultaneously across all 4 sectors"
+			"metric":"3-warp K(sig), int dk_y\/(2pi)=qB0\/pi, D_perp psi=0, jz=0, jw_real=0, 3-warp spin-conn=+c*G4\/2 & herm=0, Z4(sb)=0",
+			"scope":"Single 3-warp Jordan-frame action transformed simultaneously across all 4 sectors with filled LLL ensemble"
 		},
 		{
 			"id":"A01",
 			"suite":"SuiteA0",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"Simultaneous 4-sector variation of ONE lMaster4Sector + 4-sector Bianchi + raw 5D TT, gauge-inv scalar, & 2-warp BI",
+			"claim":"Simultaneous 4-sector 3-warp 12-field variation of ONE lMaster4Sector (5 Einstein eqs + BI Gauss + Aw constraint + Dirac + Bianchi)",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"BI Gauss d_w(D_w)=J0, 4-sec Bianchi==0, fixed-Lam5 SL -d_w(e^-2A\/phi'^2 v')+2k5 e^-2A v=m^2 W v, 2-warp exact",
-			"scope":"All 4 sectors varied simultaneously from one executable Lagrangian + raw 5D Christoffels"
+			"metric":"All 5 Einstein eqs (incl. T33-T00 & 2-warp B07), filled-LLL Gauss, Aw\/d_w J^w=0, 3-warp Bianchi=0, Giovannini SL",
+			"scope":"All 4 sectors and all 12 fields varied simultaneously from one executable Lagrangian"
 		},
 		{
 			"id":"A02",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"5D induced gravity (r0=0): raw BV form factors, positive M5^3, & closed-form analytic Rouche bound < 1 on |z|<=1",
+			"claim":"5D induced gravity (r0=0): raw BV form factors, positive M5^3, and derived integral-remainder Rouche bound < 1 on |z|<=1",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"Analytic Rouche<1 (zero NIntegrate): Dirac<=0.79318, Scal<=0.53387, Mult<=0.62030",
+			"metric":"Derived Rouche<1 (zero NIntegrate): Dirac<=0.70159, Scal<=0.26693, Mult<=0.41182",
 			"scope":"Flat-background 5D TT graviton propagator on closed EFT disk |z|<=1 (x0=1\/2)"
 		},
 		{
 			"id":"A03",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"4D vs 5D single-determinant Palatini theorem: exact 4D BI rescue vs 5D matrix-derived vPerp^2=3\/(4u^3-1)!=1\/u^3",
+			"claim":"4D vs 5D constrained Palatini theorem: O(F^4) 4D BI match (c2\/c1=4) vs 5D breakdown (c2\/c1=3, nonlinear vPerp^2!=vPar^2)",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"4D:(1\/8,1\/2)->c2\/c1=4; 5D:(1\/6,1\/2)->c2\/c1=3, direct 5x5 matrix speeds derived",
-			"scope":"Exact O(F^4) + direct nonlinear 5x5 constrained Hermitian Palatini perturbation"
+			"metric":"4D O(F^4):(1\/8,1\/2)->c2\/c1=4; 5D:(1\/6,1\/2)->c2\/c1=3, direct 5x5 nonlinear vPerp^2=3\/(4u^3-1) vs 1\/u^3",
+			"scope":"O(F^4) 4D\/5D constrained Palatini proof plus direct nonlinear 5x5 magnetic speed derivation (finite 4D cones in B05)"
 		},
 		{
 			"id":"A04",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"Tier 2 Born-Infeld EM: exact 4x4 determinant, direct positive-branch Legendre inverse E(D,B), & zero-biref cones",
+			"claim":"Tier 2 Born-Infeld EM: 4x4 determinant, direct positive-branch Legendre inverse E(D,B), and zero-birefringence cones",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"dL\/dE(dH\/dD)==D, E.D-L==H (direct positive branch), v_B^2=b^2\/(b^2+B0^2), v_E^2=1-E0^2\/b^2",
-			"scope":"Exact classical 4D Born-Infeld action (no squaring)"
+			"metric":"dL\/dE(dH\/dD)=D, E.D-L=H (direct positive branch), v_B^2=b^2\/(b^2+B0^2), v_E^2=1-E0^2\/b^2",
+			"scope":"Exact classical 4D Born-Infeld action"
 		},
 		{
 			"id":"A05",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"1-loop O(F^4) birefringence derived from raw Schwinger proper-time determinants -> exact ns = 2 nf cancellation",
+			"claim":"1-loop O(F^4) birefringence derived from Schwinger proper-time determinants yielding exact ns = 2 nf cancellation",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"Derived Dirac(1\/45,7\/180 -> 7\/4), Scal(7\/720,1\/720 -> 1\/7) -> ns=2nf => c1==c2",
+			"metric":"Dirac(1\/45,7\/180 -> 7\/4), Scal(7\/720,1\/720 -> 1\/7) -> ns=2nf => c1=c2",
 			"scope":"Exact O(s^4) Schwinger proper-time series (matched mass\/charge weights)"
 		},
 		{
 			"id":"A06",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"1PN gravity from raw linearized Einstein G^(1)_mn: gamma_PPN=1, null geodesic 4GM\/b, same-order GM\/Mag=-4gamma^2",
+			"claim":"1PN gravity from linearized Einstein G^(1)_mn: gamma_PPN=1, null geodesic 4GM\/b, same-order GM\/Mag=-4gamma^2",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"G^(1)_mn==0 => gamma=1, raw geodesic dTheta=4GM\/b, same-order (F_par-F_anti) ratio=-4gamma^2",
-			"scope":"Raw 4D linearized Christoffels\/Einstein tensor + explicitly signed repulsive EM vs attractive GR"
+			"metric":"G^(1)_mn=0 => gamma=1, geodesic dTheta=4GM\/b, same-order (F_par-F_anti) ratio=-4gamma^2",
+			"scope":"Linearized 4D Christoffels\/Einstein tensor on prescribed 1\/r potential + signed EM vs GR force comparison"
 		},
 		{
 			"id":"A07",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"Dirac spin-1\/2: squared (i g^m D_m)^2 -> g_EM=2 vs curved spin-connection g_grav=1, Symm(V_torsion)=0, & parity",
+			"claim":"Dirac spin-1\/2: squared (i g^m D_m)^2 -> g_EM=2 vs stationary gravitomagnetic spin-connection g_grav=1, Symm(V)=0, parity",
 			"status":"PASS_PROVED",
 			"passed":true,
 			"metric":"Squared Pauli: -+qBz => g_EM=2; H_grav=-i Omega_0=-(1\/2)B_g S_z => g_grav=1; Symm(V)=0",
-			"scope":"Raw 4x4 covariant Dirac operator & minimal gravitomagnetic spin connection"
+			"scope":"4x4 covariant Dirac operator and stationary-frame minimal gravitomagnetic spin connection"
 		},
 		{
 			"id":"A08",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"General non-diagonal 5D EiBI Jacobi variation + 5D Jacobson Rindler Clausius & contracted Bianchi integration",
+			"claim":"Non-diagonal 3x3 Jacobi & diagonal 5D EiBI + 5D Rindler Clausius & 2-warp Bianchi (conditional on null lemma & div T=0)",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"NonDiag dSqrt[-Q]==(1\/2)Sqrt[-Q]Tr(Q^-1 dQ); dQ=T_U eta dA + Bianchi => G_MN+Lam g_MN=T_MN\/M5^3",
-			"scope":"General symmetric matrix variation + local Rindler horizon Clausius & 5D Bianchi identity"
+			"metric":"NonDiag dSqrt[-Q]=(1\/2)Sqrt[-Q]Tr(Q^-1 dQ); dQ=T_U eta dA + 2-warp Bianchi => G_MN+Lam g_MN=T_MN\/M5^3",
+			"scope":"General 3x3 symmetric Jacobi + diagonal 5D weak-field EiBI + Rindler Clausius (tensor lift conditional on div T=0 & null lemma)"
 		},
 		{
 			"id":"A09",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"Raw 5D Hodge dual *_5 F (3-form), 4D Gauss 2\/r^3, leading compact-U(1) sigma(0.4)=1.6291, 2D BPS vortex, & photon norm",
+			"claim":"5D Hodge dual *_5 F (3-form), 4D Gauss 2\/r^3, leading compact-U(1) sigma(0.4)=1.6291, 2D BPS vortex, and photon norm",
 			"status":"PASS_PROVED",
 			"passed":true,
 			"metric":"[star5 F]_{234}=E_r, 4D E_r=2\/r^3, leading sigma_U1(0.4)=1.629111, int Sech^2=2 vs 2L",
-			"scope":"5D Levi-Civita Hodge dual, 4D Laplace DSolve, leading strong-coupling tension (cube corrections separate), & 2D codim-2 BPS vortex"
+			"scope":"5D Levi-Civita Hodge dual, 4D Laplace DSolve, leading strong-coupling tension, and 2D codim-2 BPS vortex"
 		},
 		{
 			"id":"A10",
@@ -133,8 +135,8 @@
 			"claim":"Symmetry-reduced Gear-1 classical no-go derivations: radial Q-ball, Cartesian hedgehog\/Derrick, on-axis Skyrme & 't Hooft\/PS",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"Q-ball J0=2om f^2, |grad n|^2=2\/r^2, on-axis Skyrme Bog=6pi^2, full 't Hooft Bz=-1\/(g r^2)",
-			"scope":"Symmetry-reduced radial & on-axis Cartesian matrix\/gauge derivations (not general 3D classification)"
+			"metric":"Q-ball J0=2om f^2, |grad n|^2=2\/r^2, on-axis Skyrme Bog=6pi^2, 't Hooft Bz=-1\/(g r^2)",
+			"scope":"Symmetry-reduced radial and on-axis Cartesian matrix\/gauge derivations"
 		},
 		{
 			"id":"A11",
@@ -144,47 +146,57 @@
 			"status":"PASS_PROVED",
 			"passed":true,
 			"metric":"Nordstrom c=1, MagCos vPerp^2=Cos(B0\/b), 2Form={-1:3,+1:3}, C4 dof=0 vs F4(A123) ghost=-1\/2",
-			"scope":"Exact symbolic kills with matched nonlinear Lagrangians and raw 4-index tensor contraction"
+			"scope":"Symbolic kills with matched nonlinear Lagrangians and raw 4-index tensor contraction"
 		},
 		{
 			"id":"A12",
 			"suite":"SuiteA",
 			"kind":"SYMBOLIC_THEOREM",
-			"claim":"5D Coleman-Weinberg triple well (zero phi^6): convexity d2I72=+I32>0, exact V(0)=V(sB)=V'(sB)=0, a4>0, & [0,3sB] scan",
+			"claim":"5D Coleman-Weinberg triple well (zero phi^6): d2I72=+I32>0, V(0)=V(sB)=V'(sB)=0, a4>0, and [0,3sB] scan",
 			"status":"PASS_PROVED",
 			"passed":true,
-			"metric":"V(0)=V(sB)=V'(sB)=0, V''(0)=1.48617, V''(sB)=1.04015, a4>0, 301pt scan>=0",
-			"scope":"Exact 5D 1-loop proper-time degeneracy + asymptotic a4>0 + 301-pt scan on [0,3sB]"
+			"metric":"V(0)=V(sB)=V'(sB)=0, V''(0)=1.48617, V''(sB)=1.04015, a4>0, 301pt>=0",
+			"scope":"5D 1-loop proper-time degeneracy plus global equal-DOF non-negativity proof (strictly convex G) in A13"
+		},
+		{
+			"id":"A13",
+			"suite":"SuiteA",
+			"kind":"SYMBOLIC_THEOREM",
+			"claim":"Stage A grain-axiom Duhamel derivation: 5D EH (+1:-3, 8\/3 K0), Maxwell, strictly convex G(u) CW non-negativity, & cut",
+			"status":"PASS_PROVED",
+			"passed":true,
+			"metric":"x0_crit=0.366004, M5^3(0.25)=0.652049, Z_EM=1.304099, CW c4=2.72285, Q_unit=15.68197",
+			"scope":"Raw curved Delta_B & -not(nabla)^2 Duhamel derivation on n_s=2 n_f multiplet (sub-cutoff EFT bounded by derived J1 cut)"
 		},
 		{
 			"id":"B01",
 			"suite":"SuiteB",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"Independent Wolfram 4th-order warped Arch2 H=8 CW slab BVP + 3-eq match (with absolute Hamiltonian bound)",
+			"claim":"Warped Arch2 H=8 phenomenological slab (Z4=u^2) + physical Stage-A J_{7\/2} minimal-EH warped slab & SL stability",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"Lam\/M5=0.204306, odeRes=3.357e-13, ham401=6.156e-4 (15.82x)",
-			"scope":"Exact analytical Jacobian 4th-order BVP on nHalf=401 & 201"
+			"metric":"Arch2 Lam\/M5=0.203059 (|s|\/sb<=1.000000); StageA_phys H=93.5510, ham401=3.43e-4 (15.9x), m_phys^2=9.776e-5",
+			"scope":"Arch2 uses phenomenological hard-cutoff CW + F(s) + unclipped Z4=u^2; StageA_phys uses (4pi)^{-5\/2} consistently (N_slab=1, N_bulk=35 at 20x)"
 		},
 		{
 			"id":"B02",
 			"suite":"SuiteB",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"Warped H=8 unclipped photon zero mode, staggered Dirac SVD (w-width diagnostic), & R=30..50 slopes",
+			"claim":"Warped H=8 unified-Z4 photon zero mode, staggered Dirac SVD, 12-digit charge universality, and R=30..50 slopes",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"mGam0SqRaw=3.14e-14, mD0=1.0025e-7 (~3.47e8 GeV), wDiag\/bench=0.2529",
-			"scope":"Unclipped photon eig + 640x640 Dirac SVD; stdWL is extra-dim w-width diagnostic (not 3D EM radius)"
+			"metric":"mGam0Sq=-1.25e-14, mGam1=0.3669, |qL-qR|=4.45e-14, mD0=1.0026e-7, stdWL=0.6531",
+			"scope":"Unified Z4=(1-s^2\/sb^2)^2 photon eig + 640x640 Dirac SVD; stdWL is w-width diagnostic only (see E03)"
 		},
 		{
 			"id":"B03",
 			"suite":"SuiteB",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"5D induced gravity (r0=0) TT disk N_z=0, real Dirac zero z0=4.861, off-axis UV zero |z|=29.0, & species counts",
+			"claim":"5D induced gravity (r0=0) TT disk N_z=0, Lipschitz-certified first real Dirac zero z0=4.861, sampled complex zero |z|=29.0",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"Nz<=1e-16, z0=4.860744, |z_off|=29.017, N_B(20x)=92.84D\/30.95M",
-			"scope":"Flat-background 5D TT propagator: disk |z|<=1 certified + UV zeros above cutoff explicitly tracked"
+			"metric":"Nz<=1e-16, z0=4.860744 (cert=True), |z_off|=29.017, N_B(20x)=94.57D\/31.52M",
+			"scope":"Flat-background 5D TT propagator: disk |z|<=1 certified + L1\/L2 Lipschitz-certified first positive real zero + sampled off-axis zero"
 		},
 		{
 			"id":"B04",
@@ -193,8 +205,8 @@
 			"claim":"5D Palatini EiBI local Arch2 H=8 slab cones and 4D\/5D dense radiation ceilings (kap>0 vs kap<0)",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"c_w^2 in [0.999627,1.000000], 4D\/5D rad=0.5000\/0.53125",
-			"scope":"Local algebraic EiBI cone evaluated on solved Einstein-scalar Arch2 H=8 slab"
+			"metric":"c_w^2 in [0.999633,1.000000], 4D\/5D rad=0.5000\/0.53125",
+			"scope":"Local algebraic EiBI cone evaluated on solved unified-Z4 Einstein-scalar Arch2 H=8 slab"
 		},
 		{
 			"id":"B05",
@@ -210,41 +222,51 @@
 			"id":"B06",
 			"suite":"SuiteB",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"Linearized fixed-Lam5 warped Arch2 H=8 stability: spin-2 TT zero mode + exact A01 gauge-invariant scalar SL spectrum",
+			"claim":"Linearized fixed-Lam5 unified-Z4 Arch2 H=8 stability: spin-2 TT zero mode and Giovannini gauge-invariant scalar SL",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"grav m0^2=-2.94e-14 (boxFrac=0.0099), fixed-Lam5 even-v=0.00109 (core=1.000), odd-v=1.03850 > 0",
-			"scope":"Exact A01 fixed-Lam5 SL operator (zero dLam5Ds) on nHalf=401 & 201; finite-box gravM1Sq is a box level (not bulk mass gap)"
+			"metric":"grav m0^2=5.80e-14 (boxFrac=0.0097), even-v=0.00109 (core=1.000), odd-v=1.03853 > 0",
+			"scope":"Fixed-Lam5 SL operator (zero dLam5Ds) on nHalf=401 & 201; finite-box gravM1Sq is a box level"
 		},
 		{
 			"id":"B07",
 			"suite":"SuiteB",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"Exact 2-warp anisotropic Einstein-scalar-BI BVP on Arch2 H=8 (all 5 Einstein eqs + Bianchi + 201->401 grid refinement)",
+			"claim":"2-warp anisotropic Einstein-scalar-BI finite-slab BVP on unified-Z4 Arch2 H=8 (5 Einstein eqs + Bianchi + shear flux)",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"H(0\/0.2\/0.5)=8.0000\/7.9072\/7.5563, einPeak=4.53e-6 (15.9x), shearRel=4.97e-7",
-			"scope":"Full 2-warp (aBar,delW,s) BVP from A01 with RS-matched Lam5(B0) & smooth Z4_dyn=u^2 (distinct from B02 linear Z4)"
+			"metric":"H(0\/0.2\/0.5)=8.0000\/7.9072\/7.5563, shearRel=4.97e-7 (15.9x), J_shear=-1.74e-6",
+			"scope":"Finite-slab [0,20] 2-warp BVP with unified Z4=(1-s^2\/sb^2)^2; nonzero J_shear precludes isotropic vacuum RS exterior"
 		},
 		{
 			"id":"B08",
 			"suite":"SuiteB",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"Independent Wolfram-vs-Python cross-check across 19 Arch2 H=8, BV, EiBI, & Palatini observables",
+			"claim":"Wolfram-vs-Python cross-checks: 8 Stage-A (Probe 49) + 19 legacy linear-Z4 (Probes 43\/44) observables",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"19\/19 matched, maxRelErr=1.613e-7",
-			"scope":"Cross-check against committed probe43 & probe44 JSONs (hashed in provenance, read only here)"
+			"metric":"StageA 8\/8 maxRelErr=6.05e-15, Legacy 19\/19 maxRelErr=1.889e-7",
+			"scope":"Cross-check against committed probe49, probe43, and probe44 JSONs (hashed in provenance; see B09 for literature)"
+		},
+		{
+			"id":"B09",
+			"suite":"SuiteB",
+			"kind":"INDEPENDENT_NUMERIC",
+			"claim":"Independent published thick-brane literature benchmarks: DFGK (2000), Gremm (2000), Giovannini (2001), & RDS (2000)",
+			"status":"PASS_VERIFIED_NUMERIC",
+			"passed":true,
+			"metric":"DFGK err=2.88e-8 (13.9x), Gremm normErr=2.55e-8, Giovannini m^2=3.9822e-9, RDS sigMin=9.3507e-13",
+			"scope":"DFGK\/Gremm analytical BVP (n=251->501) + Giovannini\/RDS operator tests; RDS finite-box sigma_min via exact bidiagonal inverse"
 		},
 		{
 			"id":"C01",
 			"suite":"SuiteC",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"1+1D Master-Floor well: transmitted centroid displacement (EM vs GW ~ WKB) + 700-step well-crossing reversal",
+			"claim":"1+1D Master-Floor well: transmitted centroid lag (EM vs GW ~ WKB on [x0, xEnd]) + 700-step reversal",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"dx_EM=1.04514, dx_GW=1.04335, ratio=0.99829, xTurn=0.376, rev700=3.78e-9",
-			"scope":"4th-order RK4 512-pt two-channel wave PDE (T=7.0 > 6.525 genuinely crosses x=0 before reversing)"
+			"metric":"dx_EM=1.04514 (WKB=1.04531, relErr=1.64e-4), ratio=0.99829, rev700=3.78e-9",
+			"scope":"4th-order RK4 512-pt two-channel wave PDE; WKB integrated over exact traversed interval [pdeX0, xEmEnd]"
 		},
 		{
 			"id":"C02",
@@ -260,11 +282,11 @@
 			"id":"C03",
 			"suite":"SuiteC",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"Uncoupled BI barrier (exact BI Hamiltonian centroid: dx_EM~WKB, dx_GW==0) & supercritical B0\/b=1.70 stability",
+			"claim":"Uncoupled BI barrier (exact BI Hamiltonian centroid on [x0, xEnd]: dx_EM~WKB, dx_GW=0) & B0\/b=1.70 stability",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
-			"metric":"dx_EM=1.15447 (WKB=1.16603), dx_GW=0, v_BI(1.7)=0.5070",
-			"scope":"Nonlinear BI PDE weighted with exact nonlinear BI perturbation Hamiltonian energy"
+			"metric":"dx_EM=1.15447 (WKB=1.16577, relErr=0.01), dx_GW=0, v_BI(1.7)=0.5070",
+			"scope":"Nonlinear BI PDE weighted with nonlinear BI perturbation Hamiltonian energy over traversed interval [pdeX0, xEmEnd]"
 		},
 		{
 			"id":"C04",
@@ -274,7 +296,7 @@
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
 			"metric":"minEig(N=128)=-5.78e-16, P_conv=0.08689 (WKB=0.08733), dE\/E=4.49e-8",
-			"scope":"Chosen positive-semidefinite completed-square Hamiltonian H_Gert >= 0 + 700-step reversal"
+			"scope":"Positive-semidefinite completed-square Hamiltonian H_Gert >= 0 + 700-step reversal"
 		},
 		{
 			"id":"C05",
@@ -290,7 +312,7 @@
 			"id":"C06",
 			"suite":"SuiteC",
 			"kind":"INDEPENDENT_NUMERIC",
-			"claim":"Live O(F^4) EM PDE: Dirac (7\/4) vs equal-d.o.f. multiplet (both fixed-c1 & A05 species-matched normalizations)",
+			"claim":"Live O(F^4) EM PDE: Dirac (7\/4) vs equal-d.o.f. multiplet (both fixed-c1 and A05 species-matched normalizations)",
 			"status":"PASS_VERIFIED_NUMERIC",
 			"passed":true,
 			"metric":"Dirac=0.00379, fixedC1=5.28e-5 (71.9x), matchedSpec=1.87e-4 (20.3x)",
@@ -300,17 +322,17 @@
 			"id":"D01",
 			"suite":"SuiteD",
 			"kind":"MUST_FAIL_CONTROL",
-			"claim":"Kill_Scalar_Nordstrom: exact 4D Maxwell Weyl invariance produces ZERO Shapiro light delay",
+			"claim":"Kill_Scalar_Nordstrom: 4D Maxwell Weyl invariance produces zero Shapiro light delay",
 			"status":"PASS_KILL_CONTROL",
 			"passed":true,
 			"metric":"max|c_mf-1|=1.11e-16, dx_EM=2.66e-15",
-			"scope":"Exact same 1+1D PDE with N=a=Exp[Phi]"
+			"scope":"Same 1+1D PDE with N = a = Exp[Phi]"
 		},
 		{
 			"id":"D02",
 			"suite":"SuiteD",
 			"kind":"MUST_FAIL_CONTROL",
-			"claim":"Kill_EiBI_KappaNeg: superluminal c_GW^2 > 1 and finite-density blowup in 4D & 5D radiation (from B04)",
+			"claim":"Kill_EiBI_KappaNeg: superluminal c_GW^2 > 1 and finite-density blowup in 4D and 5D radiation (from B04)",
 			"status":"PASS_KILL_CONTROL",
 			"passed":true,
 			"metric":"4D\/5D c_GW^2(0.6)=3.000\/2.875, blowup(0.99)=124.75",
@@ -320,11 +342,11 @@
 			"id":"D03",
 			"suite":"SuiteD",
 			"kind":"MUST_FAIL_CONTROL",
-			"claim":"Kill_Viscous_Bulk: imposed gamma=0.30 wipes out >97% of matched-spectrum k0=4 GW energy (from C05)",
+			"claim":"Kill_Viscous_Bulk: imposed gamma=0.30 attenuates >97% of matched-spectrum k0=4 GW energy (from C05)",
 			"status":"PASS_KILL_CONTROL",
 			"passed":true,
 			"metric":"E_visc\/E0=0.02736 vs Exp[-gamma T]=0.02732",
-			"scope":"Exact same k0=4.0 GW PDE with imposed damping gamma=0.30 (run in C05)"
+			"scope":"Same k0=4.0 GW PDE with imposed damping gamma=0.30 (run in C05)"
 		},
 		{
 			"id":"D04",
@@ -340,7 +362,7 @@
 			"id":"D05",
 			"suite":"SuiteD",
 			"kind":"MUST_FAIL_CONTROL",
-			"claim":"Kill_5D_SingleDet_Palatini: 5D conformal trace breaks BI zero-birefringence on both B0 & E0 (from B05)",
+			"claim":"Kill_5D_SingleDet_Palatini: 5D conformal trace breaks BI zero-birefringence on both B0 and E0 (from B05)",
 			"status":"PASS_KILL_CONTROL",
 			"passed":true,
 			"metric":"5D d(v^2): B0=0.04808, E0=0.09292 (vs 4D < 1e-9)",
@@ -353,8 +375,8 @@
 			"claim":"Kill_Supercritical_MagCosine_Hadamard: A11-matched L=(1\/2)E^2+b^2(Cos[B\/b]-1) blows up at B0\/b=1.70",
 			"status":"PASS_KILL_CONTROL",
 			"passed":true,
-			"metric":"blewUp=True, growth=10319.40x at step 370 (BI stable!)",
-			"scope":"Exact same 1+1D EM PDE evolving A11's magnetic cosine vs Born-Infeld at B0\/b=1.70"
+			"metric":"blewUp=True, growth=10319.40x at step 370 (BI remains stable)",
+			"scope":"Same 1+1D EM PDE evolving A11 magnetic cosine vs Born-Infeld at B0\/b=1.70"
 		},
 		{
 			"id":"D07",
@@ -373,46 +395,46 @@
 			"claim":"Kill_Neutral_Bilayer_Staple: +q\/-q faces cancel zero mode -> steep R=30..50 Yukawa slope (from B02)",
 			"status":"PASS_KILL_CONTROL",
 			"passed":true,
-			"metric":"staple R=30..50 slope=13.15 vs single-face=2.0040",
-			"scope":"40-mode warped Arch2 H=8 KK force sum (two-radius slope R=30..50 from B02)"
+			"metric":"staple R=30..50 slope=15.43 vs single-face=2.0009",
+			"scope":"40-mode unified-Z4 warped Arch2 H=8 KK force sum (two-radius slope R=30..50 from B02)"
 		}
 	],
 	"open_seams":[
 		{
 			"id":"E01",
-			"title":"Weinberg Late-Time Cosmological Constant Fine-Tuning Wall",
+			"title":"Weinberg Late-Time Cosmological Constant Fine-Tuning Wall and Uniform-B0 Exterior Matching",
 			"status":"OPEN_UNSOLVED",
-			"detail":"Top 5-form F5=dC4 yields a conserved Jordan momentum q5 shifting U_E by +(1\/2)q5^2 F^{-5\/3} (A00\/A01), and 5D Jacobson Clausius + contracted Bianchi integration yields an integration constant Lam5 (A08), while B01\/B07 fix Lam5 by RS flat-slice matching; none of these solve Weinberg's late-time 1e-122 M_Pl^4 CC fine-tuning."
+			"detail":"Top 5-form F5=dC4 yields conserved momentum q5 shifting U_E by +(1\/2)q5^2 F^{-5\/3} (A00\/A01), and 5D Rindler Clausius + Bianchi yields an integration constant Lam5 (A08), while B01 fixes Lam5 by flat-slice RS matching; none of these solve Weinberg's late-time 1e-122 M_Pl^4 CC fine-tuning. In B07, a uniform infinite-extent brane magnetic field B0 produces nonzero conserved exterior shear flux J_shear(L) < 0 whose vacuum continuation grows on a decreasing RS warp unless B0 is localized in 3D or compensated by bulk\/junction stress."
 		},
 		{
 			"id":"E02",
-			"title":"Open Pillar Q: Quantum Fock Quantization, Single-Click Detection & Bell Nonlocality",
+			"title":"Open Pillar Q: Quantum Fock Quantization, Single-Click Detection, and Bell Nonlocality",
 			"status":"OPEN_UNSOLVED",
-			"detail":"The classical\/EFT 5D PDE reproduces continuous waves, interference, and spin-1\/2 Dirac fields, but does NOT derive fermionic Pauli occupation N_F in {0,1}, bosonic photon Fock occupation N_gamma in {0,1,2,...}, single-click measurement collapse, or Bell-inequality violation (Probes 33-34, 43)."
+			"detail":"The classical\/EFT 5D PDE reproduces continuous waves, interference, and spin-1\/2 Dirac fields, but does not derive fermionic Pauli occupation N_F in {0,1}, bosonic photon Fock occupation N_gamma in {0,1,2,...}, single-click measurement collapse, or Bell-inequality violation (Probes 32-34, 43)."
 		},
 		{
 			"id":"E03",
-			"title":"Physical Electron Mass (0.511 MeV) Identification & Radiative Protection",
+			"title":"Physical Electron Mass (0.511 MeV) Identification and Radiative Protection",
 			"status":"OPEN_UNSOLVED",
-			"detail":"B02 reports mD0 * stdWL \/ bench = 0.2529 strictly as an extra-dimensional w-width diagnostic (stdWL is not a 3D EM form factor); at Lam_slab ~ 3.46e15 GeV, bare mD0 ~ 3.47e8 GeV, so identifying and radiatively protecting the physical 0.511 MeV electron mass remains completely open."
+			"detail":"B02 reports stdWL strictly as an ungated extra-dimensional w-localization diagnostic (not a 3D EM radius); at Lam_slab ~ 3.46e15 GeV, bare tunneling mass mD0 ~ 3.5e8 GeV, so identifying and radiatively protecting the physical 0.511 MeV electron mass remains open."
 		},
 		{
 			"id":"E04",
-			"title":"UV Completion Above Lambda_B, Full Coupled 5D EiBI Slab, & Gertsenshtein O(h^2) Origin",
+			"title":"UV Completion Above Cutoff, Material-Law Matching, 5D Finite-Graph Refinement, and Lorentzian Positivity",
 			"status":"OPEN_EFT_BOUNDARY",
-			"detail":"Flat-background 5D TT induced gravity (r0=0) is certified ghost-free on the closed EFT disk |z|<=1 (A02\/B03), with nearest real Euclidean Dirac zero at z0=4.861 (qE=2.205 Lam_B) and extrapolated off-axis complex zeros at |z|~18-29 outside the EFT disk. Full coupled 5D EiBI slab solve q=g+kap R(Gamma[q]), smooth ceiling continuation, and physical background-support derivation of Gertsenshtein O(h^2) remain open."
+			"detail":"Flat-background 5D TT induced gravity (r0=0) is certified ghost-free on |z|<=1 (A02\/B03), with certified first real Euclidean Dirac zero at z0=4.861 (qE=2.205 Lam_B) and a sampled off-axis complex zero at |z|~29.0 outside the EFT disk. In Stage A (A13, Probe 49), the continuum proper-time proxy Maxwell cut flips sign above Q_unit=15.682 Lam^2. While B01 solves both the direct Stage-A equal-DOF J_{7\/2} warped slab and the historical Arch2 H=8 hard-cutoff benchmark, deriving bulk-confining Z4(sb)=0 (motivated by Probe 28 dual-Meissner confinement rather than flat 1-loop finite-mass A13), slab F(sig)-1, and BI above B_crit=1.81 Lam^2 from one non-perturbative grain ensemble remains open, as do Stage B 5D a\/ell->0 refinement, q*ell<<1 dispersion, dynamical discrete metric evolution, full coupled 5D EiBI slab solve, and Lorentzian photon reflection positivity."
 		},
 		{
 			"id":"E05",
-			"title":"Strong & Weak Nuclear Forces (KT-4) and 3-Generation Flavor Structure",
+			"title":"Strong and Weak Nuclear Forces (KT-4) and 3-Generation Flavor Structure",
 			"status":"OUT_OF_SCOPE",
-			"detail":"This formalization varies all 4 sectors simultaneously from one Lagrangian lMaster4Sector (A00\/A01: gravity+scalar, C4, radial+magnetic BI EM, and 5D bilayer Dirac) and solves the exact 2-warp anisotropic Einstein-scalar-BI BVP (B07, using RS-matched Lam5(B0) and smooth Z4_dyn=(1-s^2\/sb^2)^2 distinct from B02's linear profile), while 2A\/2B\/2C\/C-wave tests remain modular EFT\/1+1D sectors; non-Abelian SU(3)_c x SU(2)_L origin, confinement, and 3 generations remain outside scope."
+			"detail":"A00\/A01 vary all 4 sectors and all 12 fields (including 3 independent diagonal warps, A0, and Aw) simultaneously from one unified-Z4 Lagrangian lMaster4Sector (recovering all 5 diagonal Einstein equations, exact Landau-gauge [Dx,Dy]=-iqB0 filled guiding-center parity-doubled LLL reduction with 2 rho_Landau = q B0\/pi, j^z===0, d_w J^w===0, and j^w===0 on real\/normalizable bound states), and B01\/B02\/B06\/B07 share unclipped smooth Z4=(1-s^2\/sb^2)^2 (with Max|s|\/sb<=1 verified), while non-Abelian SU(3)_c x SU(2)_L origin, confinement, and 3 generations remain outside this Gravity+EM core scope."
 		},
 		{
 			"id":"E06",
 			"title":"Full Coupled 4+1D Nonlinear Two-Body \/ Draining-Mouth 0PN Free-Fall PDE",
 			"status":"OPEN_NEXT_PHASE",
-			"detail":"Linearized 1PN gravity (A06), shared Master-Floor wave propagation (C01-C06), fixed-Lam5 gauge-invariant linearized slab stability (B06; finite-box graviton m1^2 is a box level on 0.989% of tail-extended iTot), and exact 2-warp anisotropic BI magnetic backreaction (B07) are verified, while a single coupled 4+1D nonlinear two-body free-fall PDE (including draining-mouth 0PN derivation) and frame-dragging PDE remain open."
+			"detail":"Linearized 1PN gravity (A06), shared Master-Floor wave propagation (C01-C06), fixed-Lam5 gauge-invariant linearized slab stability (B06; finite-box graviton m1^2 is a box level on ~0.97% of tail-extended iTot), finite-slab 2-warp anisotropic BI backreaction (B07), and published thick-brane literature benchmarks (B09) are verified, while a single coupled 4+1D nonlinear two-body free-fall PDE (including draining-mouth 0PN derivation) and frame-dragging PDE remain open."
 		}
 	],
 	"suite_a0_metrics":{
@@ -423,74 +445,132 @@
 		"weylEmWaveOk":true,
 		"weylBiFullOk":true,
 		"weylDiracOk":true,
+		"commDxDyOk":true,
+		"lllTransverseOk":true,
+		"guidingCenterHomogOk":true,
+		"jzCancelOk":true,
+		"jwRealZeroOk":true,
+		"spinConnHermCancelOk":true,
+		"z4UnifiedOk":true,
 		"c4FluxOk":true,
 		"gaussBiOk":true,
+		"radialCurrentAwOk":true,
 		"diracEom4Ok":true,
+		"einstein3Warp5CompOk":true,
+		"electricT33T00Ok":true,
+		"mag2WarpTruncOk":true,
 		"bianchi4Ok":true,
 		"ttEqOk":true,
 		"gaugeScalarOk":true,
-		"aniso2WarpOk":true
+		"giovanniniEquivOk":true
 	},
 	"suite_a_metrics":{
 		"m5Dirac1":1.578727662881362e-4,
 		"m5Scal1":7.89363831440681e-5,
 		"m5Mult1":4.736182988644086e-4,
-		"roucheDiracAnalyticUpper":0.7931826309389709,
-		"roucheScalarAnalyticUpper":0.533865710298491,
-		"roucheMultipletAnalyticUpper":0.6203046838453177,
+		"roucheDiracAnalyticUpper":0.701593807397803,
+		"roucheScalarAnalyticUpper":0.2669328551492455,
+		"roucheMultipletAnalyticUpper":0.411819839232098,
 		"sigmaU1Beta0p4":1.6291111057954362,
 		"cwA2":0.20974982417583607,
-		"cwA4":0.11618504935396856
+		"cwA4":0.11618504935396856,
+		"stageAX0Crit":0.3660039342145103,
+		"stageAM5x025":0.6520493321732922,
+		"stageAZemx025":1.3040986643465844,
+		"stageAM5Physx025":1.1648118880366344e-3,
+		"stageAZemPhysx025":2.329623776073269e-3,
+		"stageAC4x025":2.7228519366724373,
+		"stageAM5x050":0.5201582363681271,
+		"stageAZemx050":0.8618263843349933,
+		"stageAM5Physx050":9.292034628152037e-4,
+		"stageAZemPhysx050":1.539554706008405e-3,
+		"stageAC4x050":2.1922875974929803,
+		"stageAQUnitx025":1.5681970642123893e1
 	},
 	"suite_b_metrics":{
 		"slab":{
+			"z4Power":2,
 			"hTarget":8.0,
 			"nHalf":401,
 			"cPhiFlat":1.0391768840347302,
-			"kap5":2.95402204737236e-3,
-			"alphaInd":4.8112347630898576e-4,
-			"eps":7.947630687721999e-5,
-			"kAds":2.4860147005961047e-4,
-			"lam5":-4.1843080332304e-5,
-			"iTotBox":3.9872658082906824e1,
-			"iTot":4.030501965120652e3,
-			"iBulk":4.030497934618687e3,
-			"iSlabJ":0.9994914582117892,
-			"fBulk":0.999999,
-			"m5OverLamSlab":4.894610792561403,
-			"lamSlabOverM5":0.20430633657731326,
-			"cPhWarped":-9.777480929774619,
-			"cF1Warped":2.134436084689328,
-			"odeResid":3.3566205370760827e-13,
-			"archMatchMaxRes":7.441869342983409e-11,
-			"outerSpectralDelta":2.8110846983508964e-13,
-			"hamRelK2N401":6.155631938264075e-4,
-			"hamRelK2N201":9.739309396840552e-3,
-			"hamReduction201To401":1.5821786446164772e1
+			"kap5":2.90025582359392e-3,
+			"alphaInd":4.900287003149208e-4,
+			"eps":7.87156396252932e-5,
+			"kAds":2.44076655638766e-4,
+			"lam5":-4.108148897981211e-5,
+			"iTotBox":3.9874969832377175e1,
+			"iTot":4.105073121431476e3,
+			"iBulk":4.105069016358354e3,
+			"iSlabJ":0.9994840755060808,
+			"fBulk":0.9999990000000001,
+			"m5OverLamSlab":4.9246719409727495,
+			"lamSlabOverM5":0.20305921125021664,
+			"cPhWarped":-8.381461925744714,
+			"cF1Warped":2.1344321757413347,
+			"odeResid":3.850392227278121e-13,
+			"archMatchMaxRes":8.22666379463044e-11,
+			"outerSpectralDelta":1.7763568394002505e-14,
+			"maxAbsSOverSb":0.9999999395779107,
+			"hamRelK2N401":6.269564843064808e-4,
+			"hamRelK2N201":9.91958202004565e-3,
+			"hamReduction201To401":1.5821803057062843e1
+		},
+		"stageASlab":{
+			"x0":0.25,
+			"yB":2.0,
+			"yF":1.0,
+			"xb":0.4,
+			"loopPref5D":1.786386137616759e-3,
+			"lDomPhys":2.365986869118245e2,
+			"nSlab":1.0,
+			"nBulk":3.5e1,
+			"finerBulkRatio":2.0e1,
+			"epsLiftRed":2.5e-3,
+			"epsLiftPhys":4.465965344041897e-6,
+			"m5PhysCubed":3.2614732865025763e2,
+			"kap5Phys":1.0220330018118331e-3,
+			"c4Red":2.7228519366724364,
+			"c4MatchErrVsA13":8.881784197001252e-16,
+			"hGradEPhys":9.355104008666024e1,
+			"hGradERed":3.953996588388709,
+			"kAdsPhys":5.414287966707842e-6,
+			"lam5Phys":-5.7365102955519727e-8,
+			"iTotPhys":1.847900416189989e5,
+			"odeResid":1.6054695304784715e-15,
+			"maxAbsSOverSb":0.999999859255344,
+			"hamRelK2N401":3.4257174551057104e-4,
+			"hamRelK2N201":5.455289069567591e-3,
+			"hamReduction201To401":1.592451549510306e1,
+			"scalarMinM2PhysN401":9.776020661415929e-5,
+			"scalarMinM2PhysN201":9.781958999521834e-5,
+			"scalarMinPhiPrime":7.445787986171126e-9,
+			"scalarZeroModeResRatio201To401":4.1427859820455275
 		},
 		"photonDirac":{
-			"iGamBox":9.810420119898335,
-			"iGamTail":2.3691691363405925e-7,
-			"iGamTot":9.810420356815248,
-			"g4OverG5":0.31926858817823894,
-			"mGam0SqRaw":3.140291269834576e-14,
-			"mGam1":0.3082170379856603,
-			"cPhWarped":-9.777480929774619,
-			"cF1Warped":2.134436084689328,
-			"mD0":1.002533745150875e-7,
-			"mD1":1.5122093205716107,
-			"meanWL":-4.778165105912597,
-			"meanWR":4.778201189136327,
-			"stdWL":0.6531411455548556,
-			"qLOverG4":1.0000000117664727,
-			"qROverG4":1.0000000117663226,
-			"qLBoxOverG4":0.9999999996917139
+			"z4Power":2,
+			"iGamBox":8.380116340371918,
+			"iGamTail":1.4314682059918202e-14,
+			"iGamTot":8.380116340371933,
+			"g4OverG5":0.34544187003316806,
+			"mGam0SqRaw":-1.246876625321403e-14,
+			"mGam1":0.36692116691591575,
+			"cPhWarped":-8.381461925744714,
+			"cF1Warped":2.1344321757413347,
+			"mD0":1.00259302996956e-7,
+			"mD1":1.5122160495747823,
+			"meanWL":-4.778162289360995,
+			"meanWR":4.7781983698445325,
+			"stdWL":0.6531418959204457,
+			"qLOverG4":0.9999999999929967,
+			"qROverG4":0.9999999999929522,
+			"qLBoxOverG4":0.9999999999929959
 		},
-		"mrDiagH8":6.547960387652422e-8,
-		"mrRatioBench":0.2528555589153883,
-		"mD0GevEst":3.467764224476876e8,
-		"effPowSingleFace":2.003970529557973,
-		"effPowStaple":1.3145368972527766e1,
+		"mrDiagH8":6.548355124309427e-8,
+		"mrRatioBench":0.2528708020372343,
+		"mD0GevEst":3.467969290664708e8,
+		"chargeUnivDiff":4.451994328746878e-14,
+		"effPowSingleFace":2.000927313553001,
+		"effPowStaple":1.5432132664219925e1,
 		"bv":{
 			"nzD256":-5.3561424323257144e-17,
 			"nzD512":8.972919023226067e-18,
@@ -501,8 +581,19 @@
 			"nzM256":-2.8989430690422677e-17,
 			"nzM512":-7.15762848237341e-17,
 			"minM256":9.234185259681128e-5,
-			"zZeroDirac":4.860744133005991,
-			"qZeroDirac":2.204709534838091,
+			"realScanMinBeforeZ0":1.738042565343849e-7,
+			"lipBoundF1":4.352489332958471e-5,
+			"lipBoundF2":1.5223445320641704e-5,
+			"fAt480":1.738042565343849e-7,
+			"fAt490":-1.1028683124295655e-7,
+			"fpMaxWin480To490":-2.7893380353620436e-6,
+			"fHighPrec480":1.738042565345349e-7,
+			"fHighPrec490":-1.1028683124280755e-7,
+			"quadDiff48vs96":1.4230153513872246e-19,
+			"analyticUniquenessProved":true,
+			"firstRealZeroCertified":true,
+			"zZeroDirac":4.86074413300599,
+			"qZeroDirac":2.2047095348380905,
 			"zOffAxisDiracRe":2.43482522491727,
 			"zOffAxisDiracIm":2.891451182868337e1,
 			"zOffAxisDiracAbs":2.9016846282236877e1,
@@ -511,19 +602,19 @@
 			"m53D1":1.5787276628813617e-4,
 			"m53S1":7.893638314406809e-5,
 			"m53M1":4.736182988644085e-4,
-			"nBDSame":7.427578861698408e5,
-			"nBDFiner20x":9.28447357712301e1,
-			"nBMFiner20x":3.0948245257076696e1
+			"nBDSame":7.56527460010924e5,
+			"nBDFiner20x":9.456593250136551e1,
+			"nBMFiner20x":3.1521977500455165e1
 		},
 		"eibi":{
-			"k8Pos":8.86206614211708e-3,
-			"slabMinF0":0.9999996291838545,
-			"slabMaxF0":1.0003733535290318,
-			"slabMinFw":0.9999996291838545,
-			"slabMaxFw":1.0000000000002143,
+			"k8Pos":8.70076747078176e-3,
+			"slabMinF0":0.999999642559517,
+			"slabMaxF0":1.000366558325003,
+			"slabMinFw":0.999999642559517,
+			"slabMaxFw":1.000000000000212,
 			"slabMaxBraneDev":1.1102230246251565e-16,
-			"slabMinCwSq":0.9996267052955731,
-			"slabMaxCwSq":1.0,
+			"slabMinCwSq":0.9996334983819748,
+			"slabMaxCwSq":0.9999999999999999,
 			"kpos4dRad":0.5,
 			"kpos4dCeil":2.518891687657433e-3,
 			"kneg4dRad":3.0,
@@ -556,45 +647,45 @@
 			"w5d":0.8967902127644274
 		},
 		"stability":{
-			"gravM0SqRaw":-2.940269555606889e-14,
-			"gravM1SqBoxLevel":6.166964124134421e-3,
-			"gravM2SqBoxLevel":2.4546714778324128e-2,
-			"gravBoxNormFrac":9.892727612579949e-3,
+			"gravM0SqRaw":5.804531117911682e-14,
+			"gravM1SqBoxLevel":6.166712032724406e-3,
+			"gravM2SqBoxLevel":2.45479076621316e-2,
+			"gravBoxNormFrac":9.713583327956025e-3,
 			"scalarFixedLam5N401":{
 				"nHalf":401,
-				"minPhi0Prime":3.898559697290693e-8,
-				"minM2All":1.0902944238819288e-3,
-				"evenVMinM2":1.0902944238819288e-3,
-				"oddVMinM2":1.0384996077286395,
-				"evenVCoreFrac":0.9999999053007157,
-				"oddVCoreFrac":0.5334415979382134,
+				"minPhi0Prime":3.898480827047024e-8,
+				"minM2All":1.0902651549399938e-3,
+				"evenVMinM2":1.0902651549399938e-3,
+				"oddVMinM2":1.0385335992078473,
+				"evenVCoreFrac":0.9999999052996742,
+				"oddVCoreFrac":0.5337509896755678,
 				"lowest4M2":[
-					1.0902944238819288e-3,
-					1.0384996077286395,
-					1.0419165993712167,
-					1.1176174253415536
+					1.0902651549399938e-3,
+					1.0385335992078473,
+					1.0419539437796443,
+					1.1176900598168313
 				],
-				"zeroModeOpRes":9.265951305091739e-5
+				"zeroModeOpRes":9.266156946168648e-5
 			},
 			"scalarFixedLam5N201":{
 				"nHalf":201,
-				"minPhi0Prime":3.898477807240397e-8,
-				"minM2All":1.091692278412943e-3,
-				"evenVMinM2":1.091692278412943e-3,
-				"oddVMinM2":1.0391609434503728,
-				"evenVCoreFrac":0.9999999101143963,
-				"oddVCoreFrac":0.5363841122168045,
+				"minPhi0Prime":3.8983992922680955e-8,
+				"minM2All":1.0916628876030357e-3,
+				"evenVMinM2":1.0916628876030357e-3,
+				"oddVMinM2":1.0391949430434615,
+				"evenVCoreFrac":0.999999910113417,
+				"oddVCoreFrac":0.536694168392808,
 				"lowest4M2":[
-					1.091692278412943e-3,
-					1.0391609434503728,
-					1.0425873472052767,
-					1.1182752278860153
+					1.0916628876030357e-3,
+					1.0391949430434615,
+					1.0426247104298583,
+					1.1183479004727985
 				],
-				"zeroModeOpRes":3.875135489133218e-4
+				"zeroModeOpRes":3.87521380659406e-4
 			},
-			"scalarEvenVGridRelDiff":1.282089039800201e-3,
-			"scalarOddVGridRelDiff":6.368184607982367e-4,
-			"scalarZeroModeResRatio201To401":4.182123736182155
+			"scalarEvenVGridRelDiff":1.2820116801026383e-3,
+			"scalarOddVGridRelDiff":6.368054303863375e-4,
+			"scalarZeroModeResRatio201To401":4.182115443443224
 		},
 		"biBackreaction":{
 			"bScaleBi":1.5e-2,
@@ -602,121 +693,326 @@
 				"b0OverB":0.0,
 				"nHalf":401,
 				"converged":true,
-				"odeResid":3.3566205370760827e-13,
-				"hGradE":7.999999999925581,
-				"kAds":2.4860147005961036e-4,
-				"lam5":-4.184308033230396e-5,
+				"odeResid":3.850392227278121e-13,
+				"maxAbsSOverSb":0.9999999395779107,
+				"hGradE":7.999999999976538,
+				"kAds":2.4407665563876601e-4,
+				"lam5":-4.108148897981212e-5,
 				"delWEnd":0.0,
 				"delWpEnd":0.0,
+				"shearFluxEnd":0.0,
+				"shearGrowthDeltaW":0.0,
 				"rhoBiCenter":0.0,
 				"pShiftCenter":0.0,
-				"ein00RelK2":2.7361632871933713e-2,
-				"ein11RelK2":2.7361632871933713e-2,
-				"einwwRelK2":3.693964999051594e-3,
-				"einMaxRelK2":2.7361632871933713e-2,
-				"ein00RelPeak":4.52927964474146e-6,
-				"ein11RelPeak":4.52927964474146e-6,
-				"einwwRel6K2":6.156608331752656e-4,
+				"ein00RelK2":2.786814080902188e-2,
+				"ein11RelK2":2.786814080902188e-2,
+				"einwwRelK2":3.7623247121845544e-3,
+				"einMaxRelK2":2.786814080902188e-2,
+				"ein00RelPeak":4.529157222151147e-6,
+				"ein11RelPeak":4.529157222151147e-6,
+				"einwwRel6K2":6.270541186974257e-4,
 				"shearSrcMax":0.0,
 				"shearAbsMax":0.0,
 				"shearRelMax":0.0,
-				"bianchiMaxErr":7.875127757754034e-8
+				"bianchiMaxErr":7.875027733549281e-8
 			},
 			"b0_0p2":{
 				"b0OverB":0.2,
 				"nHalf":401,
 				"converged":true,
-				"odeResid":2.1438406605511773e-13,
-				"hGradE":7.907165286144355,
-				"kAds":2.486022949137987e-4,
-				"lam5":-4.184335188306293e-5,
-				"delWEnd":-5.819943851550235e-6,
-				"delWpEnd":-3.2931098080396385e-7,
-				"rhoBiCenter":4.455135979724302e-6,
-				"pShiftCenter":8.823702332212577e-6,
-				"ein00RelK2":2.7355931615611267e-2,
-				"ein11RelK2":2.7355514532736155e-2,
-				"einwwRelK2":3.6992383350764844e-3,
-				"einMaxRelK2":2.7355931615611267e-2,
-				"ein00RelPeak":4.527973013107827e-6,
-				"ein11RelPeak":4.528495294955689e-6,
-				"einwwRel6K2":6.165397225127474e-4,
-				"shearSrcMax":7.819623368642059e-8,
-				"shearAbsMax":3.897894593319328e-14,
-				"shearRelMax":4.984760019197995e-7,
-				"bianchiMaxErr":7.88369606882375e-8
+				"odeResid":1.8160190473058477e-13,
+				"maxAbsSOverSb":0.9999999423947806,
+				"hGradE":7.907166266356104,
+				"kAds":2.4407746552409677e-4,
+				"lam5":-4.1081755606506294e-5,
+				"delWEnd":-5.713244816993922e-6,
+				"delWpEnd":-3.2322222601763404e-7,
+				"shearFluxEnd":-3.1819811625053453e-7,
+				"shearGrowthDeltaW":1.5307564047293781e4,
+				"rhoBiCenter":4.455122247801185e-6,
+				"pShiftCenter":8.823674137549291e-6,
+				"ein00RelK2":2.7862341334765433e-2,
+				"ein11RelK2":2.7861916529220352e-2,
+				"einwwRelK2":3.767701093927681e-3,
+				"einMaxRelK2":2.7862341334765433e-2,
+				"ein00RelPeak":4.5278519992019855e-6,
+				"ein11RelPeak":4.528374260780934e-6,
+				"einwwRel6K2":6.279501823212802e-4,
+				"shearSrcMax":7.677273690876717e-8,
+				"shearAbsMax":3.826926060256357e-14,
+				"shearRelMax":4.984746166864002e-7,
+				"bianchiMaxErr":7.883606260145198e-8
 			},
 			"b0_0p5":{
 				"b0OverB":0.5,
 				"nHalf":401,
 				"converged":true,
-				"odeResid":2.996769499219454e-13,
-				"hGradE":7.556296458909366,
-				"kAds":2.4862570814231436e-4,
-				"lam5":-4.1851057373685904e-5,
-				"delWEnd":-3.19371460958472e-5,
-				"delWpEnd":-1.798851001307846e-6,
-				"rhoBiCenter":2.6552490491575953e-5,
-				"pShiftCenter":5.030023648964977e-5,
-				"ein00RelK2":2.7355507408010397e-2,
-				"ein11RelK2":2.7353355993963782e-2,
-				"einwwRelK2":3.7125922701926866e-3,
-				"einMaxRelK2":2.7355507408010397e-2,
-				"ein00RelPeak":4.52671221800474e-6,
-				"ein11RelPeak":4.529665356067838e-6,
-				"einwwRel6K2":6.187653783654478e-4,
-				"shearSrcMax":4.4576402273540737e-7,
-				"shearAbsMax":2.2168985519180391e-13,
-				"shearRelMax":4.97325589067094e-7,
-				"bianchiMaxErr":7.874968440749512e-8
+				"odeResid":2.7288761528243555e-13,
+				"maxAbsSOverSb":0.999999951934695,
+				"hGradE":7.5562989316742355,
+				"kAds":2.441004538563857e-4,
+				"lam5":-4.108932137227343e-5,
+				"delWEnd":-3.135154365620507e-5,
+				"delWpEnd":-1.7655848812966413e-6,
+				"shearFluxEnd":-1.737843412150749e-6,
+				"shearGrowthDeltaW":1.3567189589046198e4,
+				"rhoBiCenter":2.655239506812189e-5,
+				"pShiftCenter":5.030002752434555e-5,
+				"ein00RelK2":2.7861878276737383e-2,
+				"ein11RelK2":2.785968701587509e-2,
+				"einwwRelK2":3.781313994683721e-3,
+				"einMaxRelK2":2.7861878276737383e-2,
+				"ein00RelPeak":4.526585133056292e-6,
+				"ein11RelPeak":4.529538150624668e-6,
+				"einwwRel6K2":6.302189991139535e-4,
+				"shearSrcMax":4.37648843263253e-7,
+				"shearAbsMax":2.1765258382179062e-13,
+				"shearRelMax":4.973224245239671e-7,
+				"bianchiMaxErr":7.874938985737245e-8
 			},
 			"b0_0p5_n201":{
 				"b0OverB":0.5,
 				"nHalf":201,
 				"converged":true,
-				"odeResid":2.637196017118981e-13,
-				"hGradE":7.556291673711758,
-				"kAds":2.486252764743145e-4,
-				"lam5":-4.1850912048489914e-5,
-				"delWEnd":-3.193712442521379e-5,
-				"delWpEnd":-1.7988495955482769e-6,
-				"rhoBiCenter":2.6552490491575953e-5,
-				"pShiftCenter":5.030023648964977e-5,
-				"ein00RelK2":0.4342340033091899,
-				"ein11RelK2":0.4341997402743833,
-				"einwwRelK2":5.8013680317944745e-2,
-				"einMaxRelK2":0.4342340033091899,
-				"ein00RelPeak":7.18561459574765e-5,
-				"ein11RelPeak":7.190300522548776e-5,
-				"einwwRel6K2":9.668946719657456e-3,
-				"shearSrcMax":4.4576402273540737e-7,
-				"shearAbsMax":3.5297335254401766e-12,
-				"shearRelMax":7.918390326298999e-6,
-				"bianchiMaxErr":1.238486131183849e-6
+				"odeResid":2.5834889783027393e-13,
+				"maxAbsSOverSb":0.9999999519356962,
+				"hGradE":7.556294198291474,
+				"kAds":2.441000299980028e-4,
+				"lam5":-4.108917867626469e-5,
+				"delWEnd":-3.1351522569281106e-5,
+				"delWpEnd":-1.7655835136756184e-6,
+				"shearFluxEnd":-1.7378421097282007e-6,
+				"shearGrowthDeltaW":1.3567213940608011e4,
+				"rhoBiCenter":2.655239506812189e-5,
+				"pShiftCenter":5.030002752434555e-5,
+				"ein00RelK2":0.44227209191100925,
+				"ein11RelK2":0.4422371942471689,
+				"einwwRelK2":5.908722468029605e-2,
+				"einMaxRelK2":0.44227209191100925,
+				"ein00RelPeak":7.185414362827187e-5,
+				"ein11RelPeak":7.190100099002124e-5,
+				"einwwRel6K2":9.847870780049341e-3,
+				"shearSrcMax":4.37648843263253e-7,
+				"shearAbsMax":3.465460838144302e-12,
+				"shearRelMax":7.918359414147406e-6,
+				"bianchiMaxErr":1.238480779409538e-6
 			},
-			"deltaH_0p2":-9.283471378122599e-2,
-			"deltaH_0p5":-0.4437035410162151,
-			"deltaKAds_0p5":2.4238082703994905e-8,
-			"deltaLam5_0p5":-7.977041381944741e-9,
-			"einRefinement201To401":1.587373236520683e1,
-			"shearRefinement201To401":1.5921944296396807e1,
-			"hRefinementDiff201To401":4.785197607937164e-6,
-			"delWRefinementRel201To401":6.785400720774602e-7
+			"deltaH_0p2":-9.283373362043346e-2,
+			"deltaH_0p5":-0.4437010683023024,
+			"deltaKAds_0p5":2.3798217619697224e-8,
+			"deltaLam5_0p5":-7.832392461309316e-9,
+			"einRefinement201To401":1.5873735701453906e1,
+			"shearRefinement201To401":1.5921983453142687e1,
+			"hRefinementDiff201To401":4.733382761301641e-6,
+			"delWRefinementRel201To401":6.725960352392785e-7
 		},
-		"maxCrossRelErrVsPython":1.6127864962274264e-7
+		"maxStageARelErrVsPython":6.05463967056959e-15,
+		"maxLegacyRelErrVsPython":1.8892432329127725e-7,
+		"stageAComparisons":[
+			{
+				"name":"stageAX0Crit",
+				"wl":0.3660039342145103,
+				"py":0.3660039342145102,
+				"relErr":1.5166818179261279e-16
+			},
+			{
+				"name":"stageAM5x025",
+				"wl":0.6520493321732922,
+				"py":0.6520493321732961,
+				"relErr":5.959335274888861e-15
+			},
+			{
+				"name":"stageAZemx025",
+				"wl":1.3040986643465844,
+				"py":1.3040986643465922,
+				"relErr":5.959335274888861e-15
+			},
+			{
+				"name":"stageAC4x025",
+				"wl":2.7228519366724373,
+				"py":2.722851936672436,
+				"relErr":4.892912506944229e-16
+			},
+			{
+				"name":"stageAM5x050",
+				"wl":0.5201582363681271,
+				"py":0.5201582363681302,
+				"relErr":5.9763053847913695e-15
+			},
+			{
+				"name":"stageAZemx050",
+				"wl":0.8618263843349933,
+				"py":0.8618263843349985,
+				"relErr":6.05463967056959e-15
+			},
+			{
+				"name":"stageAC4x050",
+				"wl":2.1922875974929803,
+				"py":2.1922875974929834,
+				"relErr":1.4179820533151503e-15
+			},
+			{
+				"name":"stageAQUnitx025",
+				"wl":1.5681970642123893e1,
+				"py":1.5681970642123892e1,
+				"relErr":1.13273827629081e-16
+			}
+		],
+		"legacyComparisons":[
+			{
+				"name":"kap5",
+				"wl":2.9540220473729924e-3,
+				"py":2.954022047380512e-3,
+				"relErr":2.5455438269861546e-12
+			},
+			{
+				"name":"alphaInd",
+				"wl":4.8112347641384584e-4,
+				"py":4.8112347633456236e-4,
+				"relErr":1.6478821006493623e-10
+			},
+			{
+				"name":"eps",
+				"wl":7.947630682048975e-5,
+				"py":7.947630697729025e-5,
+				"relErr":1.972921352190407e-9
+			},
+			{
+				"name":"kAds",
+				"wl":2.4860147005963514e-4,
+				"py":2.486014700602746e-4,
+				"relErr":2.5722391793456e-12
+			},
+			{
+				"name":"lamSlabOverM5",
+				"wl":0.2043063365773278,
+				"py":0.20430633657748537,
+				"relErr":7.712360047636889e-13
+			},
+			{
+				"name":"cPhWarped",
+				"wl":-9.77748092978645,
+				"py":-9.777480929790189,
+				"relErr":3.824329777565484e-13
+			},
+			{
+				"name":"cF1Warped",
+				"wl":2.1344360846892614,
+				"py":2.1344360846891846,
+				"relErr":3.5994253402649157e-14
+			},
+			{
+				"name":"iGamTot",
+				"wl":9.810420356868061,
+				"py":9.810420356883379,
+				"relErr":1.5613525688938475e-12
+			},
+			{
+				"name":"mD0",
+				"wl":1.0025337174351497e-7,
+				"py":1.0025339068381897e-7,
+				"relErr":1.8892432329127725e-7
+			},
+			{
+				"name":"stdWL",
+				"wl":0.6531411455548648,
+				"py":0.6531411455548368,
+				"relErr":4.2835488792835485e-14
+			},
+			{
+				"name":"qLOverG4",
+				"wl":1.0000000117663854,
+				"py":1.0000000117664034,
+				"relErr":1.798561278730156e-14
+			},
+			{
+				"name":"zZeroDirac",
+				"wl":4.86074413300599,
+				"py":4.860744133006175,
+				"relErr":3.818947976644924e-14
+			},
+			{
+				"name":"nBDFiner20x",
+				"wl":9.284473577121024e1,
+				"py":9.28447357709954e1,
+				"relErr":2.313967505000317e-12
+			},
+			{
+				"name":"nBMFiner20x",
+				"wl":3.0948245257070077e1,
+				"py":3.094824525699847e1,
+				"relErr":2.3138144445753265e-12
+			},
+			{
+				"name":"slabMinCwSq",
+				"wl":0.9996267052955732,
+				"py":0.9996267052955723,
+				"relErr":8.885100958137231e-16
+			},
+			{
+				"name":"d5bPerp",
+				"wl":0.7628674327834538,
+				"py":0.7628674327834541,
+				"relErr":4.3659867111156465e-16
+			},
+			{
+				"name":"d5bPar",
+				"wl":0.810942661590062,
+				"py":0.8109426615900619,
+				"relErr":1.3690524339270528e-16
+			},
+			{
+				"name":"d5ePerp",
+				"wl":0.7212280013287407,
+				"py":0.7212280013287408,
+				"relErr":1.53935097164802e-16
+			},
+			{
+				"name":"d5ePar",
+				"wl":0.6283040017861627,
+				"py":0.6283040018037866,
+				"relErr":2.8049960348666434e-11
+			}
+		],
+		"literatureBenchmarks":{
+			"nCoarse":251,
+			"nFine":501,
+			"lDomLit":1.2e1,
+			"dfgkPhiErrFine":2.8772117355302385e-8,
+			"dfgkAErrFine":3.018132993526379e-8,
+			"dfgkRefRatioCoarseToFine":1.393314331896694e1,
+			"dfgkKAdsErr":3.4408455529266746e-9,
+			"gremmPhiErrFine":2.5478596565875478e-8,
+			"gremmAErrFine":5.9010742958776063e-8,
+			"gremmRefRatioCoarseToFine":1.4153752989727744e1,
+			"gremmNormExact":1.9999999999999998,
+			"gremmNormErr":2.5524947377952862e-8,
+			"gremmVolcanoOk":true,
+			"giovanniniMinM2Fine":3.982175476461645e-9,
+			"giovanniniZeroModeResFine":1.10065732898121e-4,
+			"giovanniniZeroRefRatioCoarseToFine":4.017310478357189,
+			"rdsSigmaMinExact":9.35073278277378e-13,
+			"rdsFrobLower":9.350732782773777e-13,
+			"rdsInvRelResid":1.1995777136774601e-17,
+			"rdsSvdRaw":0.0,
+			"rdsRhoMaxErr":1.1863778322074303e-4,
+			"rdsCenterRelErr":1.8635579410223238e-4
+		}
 	},
 	"suite_cd_metrics":{
 		"shapiroEm":1.045137181098088,
 		"shapiroGw":1.0433477054867684,
 		"shapiroRatio":0.9982878079129865,
-		"wkbWellPred":1.0544186953108958,
+		"wkbWellPred":1.0453084159522805,
+		"shapiroWkbRelErr":1.6381275763140528e-4,
 		"wellXEmTurn700":0.3756709131563792,
 		"wellRevErr700":3.7814010869743395e-9,
 		"kRatioMeas":1.2926739705345793,
 		"kRatioPred":1.2773327473170102,
 		"biDelayEm":1.1544680142789172,
 		"biDelayGw":0.0,
-		"wkbBiPred":1.1660334268353327,
+		"wkbBiPred":1.1657665205302472,
+		"biWkbRelErr":9.69191176136272e-3,
 		"biSupercritSpeed":0.5070099340287093,
 		"gertMinEigN128":-5.779172838310038e-16,
 		"gertConvMeas":8.689040395544113e-2,
@@ -731,6 +1027,6 @@
 		"cosSupercritGrowth":1.0319421090689213e4,
 		"unconfForcePower":2.9997129519269143
 	},
-	"runtime_s":6.4862527e1,
-	"payload_sha256":"61205e6142275e4961bcfdc04ecc0c70d03c2dbe0a7770dd6b88a5e463091ea2"
+	"runtime_s":3.15157516e2,
+	"payload_sha256":"48b9ff6542bfbbc63ca4fe4fdb8bae6c98e3d4761b899e802fd3678655c6f952"
 }

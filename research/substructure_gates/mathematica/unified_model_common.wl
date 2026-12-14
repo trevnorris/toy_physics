@@ -1,7 +1,7 @@
 (* ============================================================================
-   Step 4 (v3) — Unified 5D Brane/Bulk Model Formalization (Wolfram Language)
-   Hardened Verification Kernel, Strict Exact-Zero Predicate, & UTF-8 Ledger
-   BeginPackage $ContextPath isolation, strict camelCase (zero underscores!).
+   Step 4 (v4, Stage C) -- Unified 5D Grain-to-PDE Model Formalization
+   Verification Kernel, Exact-Zero Predicate, Strict JSON Serializer, & Logger
+   BeginPackage $ContextPath isolation, strict camelCase identifiers.
    ============================================================================ *)
 
 BeginPackage["umCommon`"];
@@ -130,10 +130,11 @@ Global`umExactZeroQ[expr_, assum_: True] := Module[{s},
   ]
 ];
 
+(* Strict JSON sanitizer: rejects complex, non-finite, or unexpected symbolic heads (incl. $Failed). *)
 Global`umSanitizeJsonStrict[expr_] := Which[
   AssociationQ[expr], Map[Global`umSanitizeJsonStrict, expr],
   ListQ[expr], Map[Global`umSanitizeJsonStrict, expr],
-  BooleanQ[expr] || StringQ[expr] || IntegerQ[expr], expr,
+  BooleanQ[expr] || StringQ[expr] || IntegerQ[expr] || expr === Null, expr,
   NumericQ[expr],
   Module[{nv = N[expr]},
     If[!FreeQ[nv, Complex | Indeterminate | DirectedInfinity] || Head[nv] =!= Real,
@@ -142,7 +143,11 @@ Global`umSanitizeJsonStrict[expr_] := Which[
     ];
     nv
   ],
-  True, ToString[expr, InputForm]
+  True,
+  (
+    Global`umWriteLine["ERROR: Unexpected non-JSON symbolic head in payload: " <> ToString[Head[expr], InputForm]];
+    Throw[$Failed, "umJsonError"]
+  )
 ];
 
 End[];

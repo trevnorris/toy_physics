@@ -1,0 +1,341 @@
+{
+  "modules": {
+    "P44A": {
+      "sympy_proofs": {
+        "proof1_5d_bv_heat_kernel_dirac_and_scalar_tt": true,
+        "proof2_single_det_eibi_em_sign_nogo": true,
+        "proof3_5d_palatini_eibi_field_eq_and_gw_speeds": true,
+        "proof4_5d_jacobson_raychaudhuri_and_viscous_damping": true,
+        "proof5_two_tier_shapiro_blueshift_and_gertsenshtein": true,
+        "proof6_same_grain_eh_vs_bi_zero_birefringence": true,
+        "proof7_scalar_nordstrom_zero_light_bending_kill": true,
+        "proof8_nonsym_ddm_connection_ghost_kill": true
+      },
+      "warped_subm5_slab_arch2_H8": {
+        "I_gamma_g5_eq_1": 9.810420356883379,
+        "alpha_ind": 0.00048112347633456236,
+        "arch_match_max_res": 2.8755664516211255e-11,
+        "c_f1_warped": 2.1344360846891846,
+        "c_ph_warped": -9.777480929790189,
+        "c_phi_flat": 1.0391768840349718,
+        "eps": 7.947630697729025e-05,
+        "f_bulk_measured": 0.999999,
+        "h_target": 8.0,
+        "ham_reduction_201_to_401": 15.82174620546565,
+        "ham_rel_k2_n201": 0.009739309361742991,
+        "ham_rel_k2_n401": 0.0006155647572186773,
+        "i_bulk": 4030.497934608011,
+        "i_slab_J": 0.999491458215077,
+        "i_tot": 4030.501965109976,
+        "k_ads": 0.0002486014700602746,
+        "kap5": 0.002954022047380512,
+        "lam5": -4.1843080332412095e-05,
+        "lam_slab_over_m5": 0.20430633657748537,
+        "m5_over_lam_slab": 4.8946107925572795,
+        "m_D0_tunneling": 1.0025339068381897e-07,
+        "n_half": 401,
+        "ode_resid": 1.9971524434225785e-13,
+        "outer_spectral_delta": 1.1652900866465643e-12
+      }
+    },
+    "P44B": {
+      "cand_2a_5d_bulk_induced_gravity": {
+        "dirac_Nz_disk_256": 5.0800526162264503e-17,
+        "dirac_Nz_disk_512": 1.766974823035287e-17,
+        "dirac_first_euclid_zero_qE_over_LamB": 2.2047095348381327,
+        "dirac_first_euclid_zero_z": 4.860744133006175,
+        "dirac_ghost_over_Lam_slab_finer_20x": 44.09419069676265,
+        "dirac_local_ghost_over_LamB": 1.4545985445894964,
+        "dirac_min_abs_K_over_z": 2.435436679841291e-05,
+        "dirac_slope_rel_err": 4.7380189859255034e-07,
+        "finer_bulk_ratio": 20.0,
+        "m5_3_per_dirac_LamB3": 0.00015787276628813623,
+        "m5_3_per_eqdof_multiplet_LamB3": 0.0004736182988644087,
+        "m5_3_per_scalar_LamB3": 7.893638314406811e-05,
+        "multiplet_K_over_z_at_z10": 2.0952130025573972e-05,
+        "multiplet_Nz_disk_256": 1.905019731084919e-17,
+        "multiplet_Nz_disk_512": 8.834874115176436e-18,
+        "multiplet_min_abs_K_over_z": 9.234185259681135e-05,
+        "nB_dirac_needed_finer_20x": 92.8447357709954,
+        "nB_dirac_needed_same_scale": 742757.8861679633,
+        "nB_eqdof_multiplet_needed_finer_20x": 30.94824525699847,
+        "scalar_K_over_z_at_z100": 8.334059067395499e-07,
+        "scalar_Nz_disk_256": -7.178335218580853e-18,
+        "scalar_Nz_disk_512": -1.766974823035287e-17,
+        "scalar_min_abs_K_over_z": 1.699687144959961e-05,
+        "scalar_slope_rel_err": 1.5695043314633648e-07,
+        "x0_mB2_over_LamB2": 0.5
+      },
+      "cand_2b_5d_palatini_eibi": {
+        "dense_rad_u_test": 0.6,
+        "k8_arch2_h8_grain_scale": 0.008862066142141536,
+        "kneg_dense_rad_4d_c_gw_sq": 2.9999999999999996,
+        "kneg_dense_rad_5d_c_gw_sq": 2.8749999999999996,
+        "kneg_near_blowup_99pct_4d_c_gw_sq": 132.9999999999999,
+        "kneg_near_blowup_99pct_5d_c_gw_sq": 124.7499999999999,
+        "kpos_dense_rad_4d_c_gw_sq": 0.5,
+        "kpos_dense_rad_5d_c_gw_sq": 0.53125,
+        "kpos_near_ceiling_99pct_4d_c_gw_sq": 0.002518891687657405,
+        "kpos_near_ceiling_99pct_5d_c_gw_sq": 0.002016129032258066,
+        "slab_max_1_minus_k8_pw": 1.0000000000002152,
+        "slab_max_1_plus_k8_rho": 1.0003733535290331,
+        "slab_max_c_gw_brane_dev_from_1": 0.0,
+        "slab_max_c_w_sq": 1.0,
+        "slab_min_1_minus_k8_pw": 0.9999996291838545,
+        "slab_min_1_plus_k8_rho": 0.9999996291838545,
+        "slab_min_c_w_sq": 0.9996267052955723
+      },
+      "cand_2c_jacobson_reversible_vs_viscous": {
+        "eta5d_horizon_capacity_over_Lam_slab3": 736.7741139146325,
+        "rev_gw_energy_ratio": 0.999999765127582,
+        "rev_gw_reversibility_err": 1.3304049522966436e-07,
+        "visc_energy_rel_err": 0.001330462420730579,
+        "visc_gamma": 0.3,
+        "visc_gw_energy_pred": 0.02732372244729257,
+        "visc_gw_energy_ratio": 0.027360075633203165,
+        "visc_steps_taken": 1200,
+        "visc_t_end": 12.0
+      },
+      "cand_2d1_single_det_palatini": {
+        "b0_over_b": 0.5,
+        "d4_B0_biref_sq_abs": 3.753508615034207e-11,
+        "d4_B0_constraint_resid": 2.220446049250313e-16,
+        "d4_B0_v_par_sq": 0.7999999999992802,
+        "d4_B0_v_perp_sq": 0.7999999999617451,
+        "d4_E0_biref_sq_abs": 9.459988348226034e-12,
+        "d4_E0_constraint_resid": 2.220446049250313e-16,
+        "d4_E0_v_par_sq": 0.749999999989665,
+        "d4_E0_v_perp_sq": 0.749999999999125,
+        "d5_B0_biref_sq_abs": 0.04807522880660775,
+        "d5_B0_constraint_resid": 4.440892098500626e-16,
+        "d5_B0_v_par_sq": 0.8109426615900619,
+        "d5_B0_v_perp_sq": 0.7628674327834541,
+        "d5_B0_v_wpol_sq": 0.8109426615900618,
+        "d5_E0_biref_sq_abs": 0.09292399952495412,
+        "d5_E0_constraint_resid": 2.220446049250313e-16,
+        "d5_E0_v_par_sq": 0.6283040018037866,
+        "d5_E0_v_perp_sq": 0.7212280013287408,
+        "d5_u_root_B0": 1.0723501510383053,
+        "d5_w_root_E0": 0.8967902127644272,
+        "e0_over_b": 0.5
+      },
+      "cand_2d_two_tier_wave_and_eh_bridge": {
+        "arch2_h8_mpl4_over_lam_slab": 687.4748482701984,
+        "bi_barrier_delay_em": 1.1693450420032727,
+        "bi_barrier_delay_gw": 0.0,
+        "bi_barrier_rel_err_vs_wkb": 0.0028400688106899816,
+        "bi_barrier_wkb_pred": 1.1660334268354953,
+        "bi_barrier_x_em_end": 4.830035486780629,
+        "bi_barrier_x_gw_end": 5.99691415988594,
+        "coord_k_in_well": 10.341399015201661,
+        "coord_k_ratio_meas": 1.2926748769002077,
+        "coord_k_ratio_pred_a_over_N": 1.2773327473170104,
+        "coord_k_rel_err": 0.012011067292702562,
+        "eh_dirac_biref": 0.0037946840143939786,
+        "eh_dirac_c2_over_c1": 1.75,
+        "eh_dirac_v_par": 0.9910256292585043,
+        "eh_dirac_v_par_pred": 0.9910325605145373,
+        "eh_dirac_v_perp": 0.9948203132728983,
+        "eh_dirac_v_perp_pred": 0.9948272999872892,
+        "eh_eqdof_biref": 5.280922412898015e-05,
+        "eh_eqdof_c2_over_c1": 1.0,
+        "eh_eqdof_v_par": 0.9948731224970273,
+        "eh_eqdof_v_par_pred": 0.99488,
+        "eh_eqdof_v_perp": 0.9948203132728983,
+        "eh_eqdof_v_perp_pred": 0.9948272999872892,
+        "flat_x_em_end": 5.9993805287839015,
+        "flat_x_gw_end": 5.99691415988594,
+        "gertsenshtein_conv_frac_meas": 0.08689040395544129,
+        "gertsenshtein_conv_frac_wkb": 0.08733219254257651,
+        "gertsenshtein_conv_rel_err_vs_wkb": 0.005058714023695734,
+        "gertsenshtein_eps_G_pde": 0.15,
+        "gertsenshtein_phys_kappa_g4_lam_slab": 0.0020571131670220266,
+        "gertsenshtein_potential_min_eig_n64": -3.952796802578979e-17,
+        "gertsenshtein_reversibility_err": 2.060803427248198e-08,
+        "gertsenshtein_theta_G": 0.5999999999908461,
+        "gertsenshtein_total_energy_drift": 4.49286301495988e-08,
+        "static_obs_freq_ratio_1_over_N": 1.147078669352809,
+        "well_reversibility_err": 5.401997218528429e-10,
+        "well_shapiro_delay_em": 1.0451371810980863,
+        "well_shapiro_delay_gw": 1.0433477054867675,
+        "well_shapiro_gw_over_em": 0.9982878079129874,
+        "well_shapiro_rel_err_vs_wkb": 0.008802490268972486,
+        "well_shapiro_wkb_pred": 1.0544186913682783,
+        "well_x_em_end": 4.954243347685815,
+        "well_x_gw_end": 4.953566454399173
+      },
+      "controls_must_fail": {
+        "kill_eibi_kappaneg": {
+          "kneg_4d_c_gw_sq_at_0p60": 2.9999999999999996,
+          "kneg_4d_c_gw_sq_at_0p99": 132.9999999999999,
+          "kneg_5d_c_gw_sq_at_0p60": 2.8749999999999996,
+          "kneg_5d_c_gw_sq_at_0p99": 124.7499999999999,
+          "u_test": 0.6
+        },
+        "kill_nonsym_ddm_ghost": {
+          "kr_max_eig": 1.0,
+          "kr_min_eig": 0.0,
+          "kr_n_negative_eigs": 0,
+          "kr_n_positive_eigs": 3,
+          "kr_n_zero_eigs": 3,
+          "nonsym_max_eig": 1.0,
+          "nonsym_min_eig": -1.0,
+          "nonsym_n_negative_eigs": 3,
+          "nonsym_n_positive_eigs": 3,
+          "nonsym_n_zero_eigs": 0
+        },
+        "kill_scalar_nordstrom": {
+          "master_well_wkb_ref": 1.0544186913682783,
+          "nord_max_c_mf_dev_from_1": 0.0,
+          "nord_shapiro_delay_em": 0.0,
+          "nord_x_em_end": 5.9993805287839015
+        },
+        "kill_viscous_bulk": {
+          "visc_gamma": 0.3,
+          "visc_gw_energy_pred": 0.02732372244729257,
+          "visc_gw_energy_ratio": 0.027360075633203165,
+          "visc_t_end": 12.0
+        }
+      },
+      "run_params": {
+        "bi_bmax": 1.0,
+        "bv_n_contour": 256,
+        "bv_x0": 0.5,
+        "finer_bulk_ratio": 20.0,
+        "gert_eps": 0.15,
+        "gert_k0": 2.5,
+        "palatini_b0": 0.5,
+        "palatini_e0": 0.5,
+        "pde_dt": 0.01,
+        "pde_dx": 0.1,
+        "pde_nsteps": 1200,
+        "pde_nx": 512,
+        "scope_note": "Modular first-principles Gear-2 comparison of 2A (5D bulk hopping-grain induced gravity, r_0=0, sub-cutoff |z|<=1 Cauchy N_z; off-axis UV zeros exist outside |z|<=1), 2B (local algebraic 5D Palatini EiBI kap>0 cone on solved Einstein-scalar Arch2 H=8 CW slab & 4D/5D radiation; full coupled EiBI slab solve q=g+kap R(Gamma[q]) and smooth ceiling continuation remain open), 2C (5D Jacobson Raychaudhuri horizon EOS & matched-spectrum reversible vs imposed-gamma viscous GW PDE), and 2D (4D-vs-5D constrained Palatini single-determinant birefringence vs nested two-tier boson+fermion multiplet + live Shapiro/k-compression/uncoupled BI-barrier/chosen completed-square Gertsenshtein/O(F^4) PDEs; background-support derivation of O(h^2) Gertsenshtein completion, frame-dragging PDE, and DDM connection reduction remain open); UV completion above Lambda_B, non-perturbative black-hole interiors, discrete occupation (Open Pillar Q), and 0.511 MeV mass protection remain open.",
+        "viscous_gamma": 0.3,
+        "well_phi0": 0.12
+      }
+    },
+    "P44C": {
+      "gear2_emergent_gravity_matrix": {
+        "killed_mechanisms": [
+          "Cand_2D1_SingleDet_Unified_EiBI_BI",
+          "Kill_Scalar_Optical_CapacityTank",
+          "Kill_Palatini_EiBI_KappaNeg",
+          "Kill_Viscous_Thermodynamic_Bulk",
+          "Kill_Nonsym_DDM_Connection_Ghost"
+        ],
+        "n_killed": 5,
+        "n_tension": 1,
+        "n_unresolved": 0,
+        "n_viable_conditional": 4,
+        "n_viable_unconditional": 0,
+        "rows": [
+          {
+            "G1": "CONDITIONAL",
+            "G2": "TENSION",
+            "G3": "CONDITIONAL",
+            "G4": "NA",
+            "G5": "NA",
+            "mechanism": "Cand_2A_5DBulk_Induced_SameScale",
+            "overall_status": "TENSION_SCOPED"
+          },
+          {
+            "G1": "CONDITIONAL",
+            "G2": "PASS",
+            "G3": "CONDITIONAL",
+            "G4": "NA",
+            "G5": "NA",
+            "mechanism": "Cand_2A_5DBulk_Induced_FinerBulk",
+            "overall_status": "VIABLE_MODULAR_CONDITIONAL"
+          },
+          {
+            "G1": "CONDITIONAL",
+            "G2": "CONDITIONAL",
+            "G3": "PASS",
+            "G4": "NA",
+            "G5": "NA",
+            "mechanism": "Cand_2B_Palatini_EiBI_KappaPos",
+            "overall_status": "VIABLE_MODULAR_CONDITIONAL"
+          },
+          {
+            "G1": "CONDITIONAL",
+            "G2": "CONDITIONAL",
+            "G3": "NA",
+            "G4": "PASS",
+            "G5": "PASS",
+            "mechanism": "Cand_2C_Thermodynamic_5D_Jacobson_Rev",
+            "overall_status": "VIABLE_MODULAR_CONDITIONAL"
+          },
+          {
+            "G1": "NA",
+            "G2": "CONDITIONAL",
+            "G3": "PASS",
+            "G4": "NA",
+            "G5": "FAIL",
+            "mechanism": "Cand_2D1_SingleDet_Unified_EiBI_BI",
+            "overall_status": "KILLED_SCOPED"
+          },
+          {
+            "G1": "PASS",
+            "G2": "PASS",
+            "G3": "CONDITIONAL",
+            "G4": "PASS",
+            "G5": "PASS",
+            "mechanism": "Cand_2D2_TwoTier_GrainMultiplet_2A_BI",
+            "overall_status": "VIABLE_MODULAR_CONDITIONAL"
+          },
+          {
+            "G1": "FAIL",
+            "G2": "NA",
+            "G3": "NA",
+            "G4": "NA",
+            "G5": "NA",
+            "mechanism": "Kill_Scalar_Optical_CapacityTank",
+            "overall_status": "KILLED_SCOPED"
+          },
+          {
+            "G1": "NA",
+            "G2": "NA",
+            "G3": "FAIL",
+            "G4": "NA",
+            "G5": "NA",
+            "mechanism": "Kill_Palatini_EiBI_KappaNeg",
+            "overall_status": "KILLED_SCOPED"
+          },
+          {
+            "G1": "NA",
+            "G2": "NA",
+            "G3": "NA",
+            "G4": "FAIL",
+            "G5": "NA",
+            "mechanism": "Kill_Viscous_Thermodynamic_Bulk",
+            "overall_status": "KILLED_SCOPED"
+          },
+          {
+            "G1": "NA",
+            "G2": "FAIL",
+            "G3": "NA",
+            "G4": "NA",
+            "G5": "NA",
+            "mechanism": "Kill_Nonsym_DDM_Connection_Ghost",
+            "overall_status": "KILLED_SCOPED"
+          }
+        ],
+        "tension_mechanisms": [
+          "Cand_2A_5DBulk_Induced_SameScale"
+        ],
+        "viable_conditional_mechanisms": [
+          "Cand_2A_5DBulk_Induced_FinerBulk",
+          "Cand_2B_Palatini_EiBI_KappaPos",
+          "Cand_2C_Thermodynamic_5D_Jacobson_Rev",
+          "Cand_2D2_TwoTier_GrainMultiplet_2A_BI"
+        ],
+        "viable_unconditional_mechanisms": []
+      }
+    }
+  },
+  "payload_sha256": "d2503bcfd49d41107121e943115362ee9658134d0b3c0c62189c484b8174f9d3",
+  "runtime_s": 64.14745194558054,
+  "schema_version": "probe44_v3",
+  "script_sha256": "844291cbb2acec77e7f2c64ccf99f8b032e26fdb45b5ac422cf4dd62ec48b0de"
+}

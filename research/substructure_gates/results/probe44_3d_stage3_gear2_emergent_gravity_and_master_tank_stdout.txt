@@ -1,0 +1,27 @@
+========================================================================
+PROBE 44 (GEAR 2 — EMERGENT 5D GRAVITY & TWO-TIER MASTER BASE TANK, v3):
+   MODULAR 2A vs 2B vs 2C vs 2D (LIVE WARPED ARCH2 H=8 & TWO-TIER PDE)
+========================================================================
+[P44A] SymPy=8/8 | Arch2 H8 M5/Lam=4.8946 (Lam/M5=0.2043), ham/k^2=6.16e-04 (x15.8), I_gam=9.8104, mD0=1.00e-07
+[P44B] Head-to-Head Modular First-Principles Solvers:
+  2A 5D Bulk Induced Gravity (r0=0): Dirac N_z=5.1e-17 (qE_zero=2.20 LamB), Scalar N_z=-7.2e-18, Mult N_z=1.9e-17 | SameScale N_B=742758 (TENSION_SCOPED) vs 20x FinerBulk N_B=92.8 (VIABLE_MODULAR_CONDITIONAL) / EqDoF Mult=30.9 (VIABLE_MODULAR_CONDITIONAL)
+  2B 5D Palatini EiBI (kap>0, local cone): Arch2 H8 slab c_GW_brane dev=0.0e+00, c_w^2=[0.99963,1.00000] | Dense rad c_GW^2(0.60) 4D=0.5000/5D=0.5312 -> 99% ceil 4D=0.0025/5D=0.0020 (VIABLE_MODULAR_CONDITIONAL)
+  2C 5D Jacobson EOS: eta_5D=736.8 Lam^3 | Reversible GW E_end/E_0=1.000000 (rev=1.3e-07, VIABLE_MODULAR_CONDITIONAL)
+  2D-1 Single-Det Constrained Palatini (B0/b=0.50): 4D v^2=0.8000/0.8000 (BI rescue) vs 5D v^2=0.7629/0.8109 (biref=0.0481, E0 biref=0.0929, KILLED_SCOPED)
+  2D-2 Two-Tier Master+EM PDE: Shapiro dt_GW/dt_EM=0.99829 (dt=1.0451 vs WKB 1.0544), k_comp(a/N)=1.2927 vs 1.2773 (1/N=1.1471) | BI Magnet dt_EM=1.1693 vs dt_GW=0.0e+00 | Gertsenshtein P_conv=0.08689 vs WKB 0.08733 (|dE/E|=4.5e-08, min_eig=-4.0e-17) | EH Biref Dirac=0.0038 vs EqDoF(ns=2nf)=5.3e-05
+  Controls (MUST-FAIL): Nordstrom dt_EM=0.0e+00 | EiBI(kap<0) 4D/5D c_GW^2=3.00/2.87 (99%: 133.0/124.7) | Viscous(imposed) E_end/E_0=0.0274 (pred 0.0273) | 2FormHess neg_eigs=3 (min=-1.0)
+[P44C] Matrix (10 x 5): viable_unconditional=0, viable_conditional=4, tension=1, killed=5, unresolved=0
+  - Cand_2A_5DBulk_Induced_SameScale: TENSION_SCOPED [G1=CONDITIONAL, G2=TENSION, G3=CONDITIONAL, G4=NA, G5=NA]
+  - Cand_2A_5DBulk_Induced_FinerBulk: VIABLE_MODULAR_CONDITIONAL [G1=CONDITIONAL, G2=PASS, G3=CONDITIONAL, G4=NA, G5=NA]
+  - Cand_2B_Palatini_EiBI_KappaPos: VIABLE_MODULAR_CONDITIONAL [G1=CONDITIONAL, G2=CONDITIONAL, G3=PASS, G4=NA, G5=NA]
+  - Cand_2C_Thermodynamic_5D_Jacobson_Rev: VIABLE_MODULAR_CONDITIONAL [G1=CONDITIONAL, G2=CONDITIONAL, G3=NA, G4=PASS, G5=PASS]
+  - Cand_2D1_SingleDet_Unified_EiBI_BI: KILLED_SCOPED [G1=NA, G2=CONDITIONAL, G3=PASS, G4=NA, G5=FAIL]
+  - Cand_2D2_TwoTier_GrainMultiplet_2A_BI: VIABLE_MODULAR_CONDITIONAL [G1=PASS, G2=PASS, G3=CONDITIONAL, G4=PASS, G5=PASS]
+  - Kill_Scalar_Optical_CapacityTank: KILLED_SCOPED [G1=FAIL, G2=NA, G3=NA, G4=NA, G5=NA]
+  - Kill_Palatini_EiBI_KappaNeg: KILLED_SCOPED [G1=NA, G2=NA, G3=FAIL, G4=NA, G5=NA]
+  - Kill_Viscous_Thermodynamic_Bulk: KILLED_SCOPED [G1=NA, G2=NA, G3=NA, G4=FAIL, G5=NA]
+  - Kill_Nonsym_DDM_Connection_Ghost: KILLED_SCOPED [G1=NA, G2=FAIL, G3=NA, G4=NA, G5=NA]
+SCRIPT_SHA256: 844291cbb2acec77e7f2c64ccf99f8b032e26fdb45b5ac422cf4dd62ec48b0de
+PAYLOAD_SHA256: d2503bcfd49d41107121e943115362ee9658134d0b3c0c62189c484b8174f9d3
+MODULES_PASSED: 3/3
+RUN_VALID: True

@@ -3256,6 +3256,18 @@ Starting from a flat brane slab (`W = 0`) whose local 4D grain coframe varies as
 
 ---
 
+### 117. Deferred Technical Review & Polish Backlog (Claude Review of Step 4 & Codebase Style, Logged 14 December 2026)
+
+Five specific issues identified by Claude for a dedicated future cleanup pass (logged without disrupting current work):
+
+1. **Step 4 `B02` vs. `E03` `stdWL` / `mrRatioBench` consistency:** `B02` currently requires `mrRatioBench < 0.30` to pass, while `E03` states that `stdWL` is a 5th-dimension `w`-width diagnostic rather than a 3D radius. Reconcile these consistently (either drop `mrRatioBench < 0.30` as a pass gate in `B02` and report `stdWL` strictly as a `w`-localization diagnostic, or define a genuine 3D radial observable).
+2. **Step 4 `C01` WKB integration bounds:** `C01` integrates the WKB Shapiro delay over the entire simulation box, whereas the pulse only traverses approximately `[-6, 5]`, building in an `~0.8%` systematic mismatch inside a `1.5%` tolerance. Change the WKB integral bounds to run from `pdeX0` to the final pulse centroid.
+3. **Step 4 `B02` vs. `B07` unified photon kinetic profile $Z_4(\sigma)$:** `B02` uses a linear $Z_4$ profile while `B07` uses a quadratic $Z_4 = (1 - \sigma^2/\sigma_b^2)^2$ profile. Using two different photon kinetic functions across suites means `B02` and `B07` do not test one single master action; standardize on one shared $Z_4(\sigma)$ across `A01`, `B02`, and `B07`.
+4. **Independent literature benchmark beyond `B08` (Wolfram vs. Python):** `B08` verifies implementation agreement between Wolfram and Python, catching coding bugs but not specification errors shared by both implementations. Add an independent check against published thick-brane equations from the literature (e.g., exact analytic thick-brane / DFGK / linearized perturbation benchmarks).
+5. **Professional code comments and documentation tone:** Eliminate informal or theatrical phrasing (`"HOLD ON!… THANK GOODNESS"`, all-caps `"EXACT/TRUE!!"`, multiple exclamation marks) from scripts, comments, and reports. Keep all code comments, stdout labels, and technical notes restrained and academic for physicist readers. (Standing style rule adopted immediately for all new work; clean up existing Step 4 / Probe 45–48 comments in the polish pass.)
+
+---
+
 ## Integrated 4-Seam Central-Hub & Step 3 Effective-PDE Synthesis (Probes 38–42, 13 December 2026)
 
 Mapping all **4 structural seams** plus the **5D Warped Bulk Gravity Extension & Sub-$M_5$ GUT-Scale Rematch (Probes 40–41)** connecting our 6 surviving puzzle assemblies (`#1 Grains/Coframe`, `#2 TEGR/3B Gravity`, `#3 Volovik CC`, `#4 Locked Slab`, `#5 Confined 3C EM`, `#6 Geo-3 Chiral Matter`) yields a sharp architectural verdict:

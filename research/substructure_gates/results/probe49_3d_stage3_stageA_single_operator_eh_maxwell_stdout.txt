@@ -1,0 +1,27 @@
+==============================================================================
+PROBE 49 (STAGE A v2): SINGLE-OPERATOR 5D EH + MAXWELL + CW (SUB-CUTOFF EFT)
+==============================================================================
+Schema Version   : probe49_v2
+SymPy Proofs     : 6/6 PASS (BR=[9, 4, 1, 1], P0sw=0, BV cRic0=1/6, cR0=0)
+Indep Quad Check : max_J=4.53e-16, 2D(K2=6.19e-15, K0=6.42e-15, EM=6.21e-15), K0(1000)=7.3737e-03 (err=1.26e-14)
+Scalaron Thresh  : x0_crit=0.3660039342 (m0*a_crit=0.6049825900; edge@0.25=+0.237218, @0.50=-0.247664, adapt_diff=3.05e-16)
+Proxy UV Bounds  : Maxwell cut Im Pi_EM > 0 on (4x0, 15.682) (sqrt Q_unit=3.960*Lam), flips < 0 above; far-UV K0 complex poles at sqrt|z|=(10.07, 10.16)*Lam
+
+--- VIABLE SUB-CUTOFF EFT REGIMES (rho(s) = exp(-a^2/s), n_s = 2 n_f) ---
+  [x0=0.25] M5^3=0.652049, Z_EM=1.304099, disk |z|<=0.95 N_z=(0,0,0) cert_max=1.85e-02, real_zeros_K0=0
+            Shifted |z-4|<=4.95: N_z=(0,0,0), cert_max=6.20e-02; CW c4=+2.7229, G_rep_err=7.11e-15
+  [x0=0.50] M5^3=0.520158, Z_EM=0.861826, disk |z|<=1.00 N_z=(0,0,0) cert_max=3.69e-03, z_sc=-1.77981 (M_sc=1.3341*Lam, invSlope=+0.9891, Res=+1.0110)
+            Shifted |z-4|<=5.90: N_z=(0,1,0), cert_max=1.52e-01; CW c4=+2.1923, G_rep_err=7.11e-14
+
+--- P49C DERIVED 8-ROW VERDICT MATRIX (UNIFORM 5-GATE SUB-CUTOFF EFT SCHEMA) ---
+  [VIABLE_SUBCUTOFF_EFT] Viable_PureEH_SubThreshold_x0_0p25    (viable     ) | G1=1 G2=1 G3=1 G4=1 G5=1
+  [VIABLE_SUBCUTOFF_EFT] Viable_HealthyScalaron_x0_0p50        (viable     ) | G1=1 G2=1 G3=1 G4=1 G5=1
+  [KILLED_SCOPED       ] Kill_PureDirac_NoScalars              (phys-ctrl  ) | G1=0 G2=0 G3=1 G4=0 G5=0
+  [KILLED_SCOPED       ] Control_Injected_Stelle_C2_Spin2Ghost (inj-ctrl   ) | G1=1 G2=0 G3=1 G4=1 G5=1
+  [KILLED_SCOPED       ] Kill_Conformal5D_Scalar_Xi3over16     (phys-ctrl  ) | G1=1 G2=0 G3=1 G4=1 G5=1
+  [KILLED_SCOPED       ] Control_Local_Oq4_Extrapolation       (extrap-ctrl) | G1=1 G2=0 G3=0 G4=1 G5=1
+  [KILLED_SCOPED       ] Kill_UnequalSpeeds_cs_ne_cf           (phys-ctrl  ) | G1=0 G2=1 G3=1 G4=0 G5=0
+  [KILLED_SCOPED       ] Kill_WrongSign_Yukawa_yB_lt_yF        (phys-ctrl  ) | G1=1 G2=1 G3=1 G4=1 G5=0
+
+Overall RUN_VALID: True
+Payload SHA-256  : 5e332a4eeaed8d09f9ac1aa599284d981c3c012e7374946ed590c6a4cb75205d

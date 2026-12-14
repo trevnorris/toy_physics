@@ -1,0 +1,27 @@
+========================================================================
+PROBE 43 (GEAR 1 — EM CHARGE ORIGIN & CAPACITY-TANK SATURATION, v3):
+   MODULAR 1A vs 1B vs 1C-1 vs 1C-2 (LIVE WARPED ARCH2 H=6 & H=8)
+========================================================================
+[P43A] SymPy=8/8 | Arch2 H6 Lam/M5=0.2027, ham/k^2=6.37e-04 (x15.8), I_gam=7.8401, mD0=5.09e-06 | H8 mD0=1.00e-07
+[P43B] Head-to-Head Modular First-Principles Solvers:
+  1A Compact Dial & 4-Comp Tank PDE: Q(om) drift=4.83x (fine dQ/Qmin=9.34e-04, dEdQ err=4.0e-08) | BI v(1.0)=0.7069 vs 0.7071 (biref=3.8e-06, rev=4.7e-11) | Plaq biref=0.1655, RadCos crossBz=1.1e-07 | dc/c@b=Lam^2 mag=1.3e-72
+  1B Classical 3D Knots (Bench mr<2.59e-07): Skyrmion E/Bog=1.2314 (mr@e=1136.7, 4.4e+09x) | BPS Mono M/MBPS=1.00000 (mag 1.8e+09x, SO3-dual 9.4e+04x, 2pi/g=e[flux2e] 3.8e+05x)
+  1C-1 5D String & 6-Layer Staple: Leading 5D U(1) sig*a^2=1.62911 (6t^4=0.0089, 6cube=1.62028, E_L100~162.9 Lam; 2D sheet T=1.00000) | SingleFace p=2.0007 vs Staple R50/FC=6.27e-07 (p=15.64, cancel=3.1e-14)
+  1C-2 Calibrated Warped Arch2 Even Bilayer: H6 mr=3.32e-06 (12.81x ceil, G2=FAIL, TENSION_SCOPED) | H8 mr=6.55e-08 (0.25x ceil, G2=PASS, VIABLE_MODULAR_CONDITIONAL, p=2.0040) | Flat H4->H8 drop=2123x
+  Controls (MUST-FAIL): BareHedgehog(Cart) slope=12.5664 | LinearDial v=1.0000 | SuperPlaq growth=1.0e+04 (steps=389) | Unconf4D(SL) p=3.0007
+[P43C] Matrix (11 x 5): viable_unconditional=0, viable_conditional=1, tension=1, killed=9, unresolved=0
+  - Cand_1A_CompactDial_SmoothClassical: KILLED_SCOPED [G1=PASS, G2=NA, G3=FAIL, G4=PASS, G5=PASS]
+  - Cand_1B_Skyrmion_3D_Knot: KILLED_SCOPED [G1=NA, G2=FAIL, G3=PASS, G4=NA, G5=NA]
+  - Cand_1B_GaugedHedgehog_Monopole: KILLED_SCOPED [G1=FAIL, G2=FAIL, G3=PASS, G4=NA, G5=NA]
+  - Cand_1C1a_BulkFluxPuncture_5DString: KILLED_SCOPED [G1=PASS, G2=NA, G3=CONDITIONAL, G4=NA, G5=FAIL]
+  - Cand_1C1b_SixLayer_BilayerStaple: KILLED_SCOPED [G1=FAIL, G2=NA, G3=CONDITIONAL, G4=NA, G5=PASS]
+  - Cand_1C2a_4DWall_Arch2_H6_CompactBI: TENSION_SCOPED [G1=PASS, G2=FAIL, G3=CONDITIONAL, G4=PASS, G5=PASS]
+  - Cand_1C2b_4DWall_Arch2_H8_CompactBI: VIABLE_MODULAR_CONDITIONAL [G1=PASS, G2=PASS, G3=CONDITIONAL, G4=PASS, G5=PASS]
+  - Kill_Bare_3D_Hedgehog_Divergence: KILLED_SCOPED [G1=FAIL, G2=NA, G3=NA, G4=NA, G5=NA]
+  - Kill_Linear_Unsaturated_Dial: KILLED_SCOPED [G1=PASS, G2=NA, G3=NA, G4=FAIL, G5=PASS]
+  - Kill_Supercritical_Cosine_Hadamard: KILLED_SCOPED [G1=NA, G2=NA, G3=NA, G4=FAIL, G5=NA]
+  - Kill_Unconfined_4D_Bulk_Photon: KILLED_SCOPED [G1=FAIL, G2=NA, G3=NA, G4=NA, G5=FAIL]
+SCRIPT_SHA256: 05c56ba6acf44176e08f8a32d7054236acd305dda158bbcd0e0623d90a835ef0
+PAYLOAD_SHA256: bc7313c24d9b905afd0cab6aba5f51c40546438d60968929d57fca11059d5e34
+MODULES_PASSED: 3/3
+RUN_VALID: True

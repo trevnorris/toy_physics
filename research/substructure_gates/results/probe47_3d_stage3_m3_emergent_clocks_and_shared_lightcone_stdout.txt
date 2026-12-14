@@ -1,0 +1,31 @@
+==============================================================================
+PROBE 47 (PASS M3 v2): MECHANICAL ORIGIN OF LOCAL CLOCKS & UNIVERSAL SPEED c
+==============================================================================
+Schema Version : probe47_v2
+SymPy Proofs   : 6/6 PASS (n_s=2 n_f 2:1 EM vs 1:2 grav -> -(1/3)delta, QED beta=+2(a/pi)d)
+
+--- LIVE 1+1D LOCAL COMOVING ZERO-WALKOFF CLOCK vs GALILEAN CLOCK ---
+  v=0.0 | HopTick: v=0.0001, Om/dm=0.99662 vs SR=1.00000 (err=3.38e-03, walk=0.02, vis=1.0000) | Gal: Om/dE=1.00000 (err=6.37e-09)
+  v=0.3 | HopTick: v=0.2978, Om/dm=0.95149 vs SR=0.95464 (err=3.29e-03, walk=0.13, vis=1.0000) | Gal: Om/dE=1.00000 (err=4.80e-02)
+  v=0.6 | HopTick: v=0.5977, Om/dm=0.79897 vs SR=0.80170 (err=3.41e-03, walk=0.13, vis=1.0000) | Gal: Om/dE=1.00000 (err=2.49e-01)
+  v=0.8 | HopTick: v=0.7985, Om/dm=0.59861 vs SR=0.60202 (err=5.66e-03, walk=0.06, vis=1.0000) | Gal: Om/dE=1.00000 (err=6.63e-01)
+
+--- 1-LOOP 4D QED VELOCITY-SPLITTING RG (d = c_f - c_g > 0, 19 DECADES) ---
+  ODE vs Exact (a_IR/a_UV)^3: relErr=6.84e-16, d_UV=0.0500 -> d_IR=0.04059 (1.23x)
+  Exact Cherenkov E_th (IR) : 2.001 MeV (10 TeV 1-sided bound d<1.306e-15; needs alpha>1.133!)
+
+--- SEPARATE n_s=2 n_f SPEEDS (c_f=1.05, c_s=1.00) & 3+1D UNITARY WEYL WALK ---
+  Two-species induced speeds: c_g=1.03306, c_GW=1.01534 -> (c_GW-c_g)/c_g=-0.01715, E_Ch=2.95 MeV
+  3+1D Unitary Weyl (ka=0.5): c_ax=1.00000, c_(+,+,+)=1.07941 (+7.94%!), c_(-,-,-)=0.88351
+  Galilean Earth-orbit MM   : 5.00e-09 (vs cavity 1e-18); Two-cone MM=3.2006e-02, (c_GW-c_g)/c_g=+1.5302e-02
+
+--- P47C DERIVED 6-ROW VERDICT MATRIX (ZERO LITERAL/REUSED GATES) ---
+  [VIABLE_MODULAR_CONDITIONAL] M3_SingleParentCone_DisorderedHopTick   | G1=1 G2=1 G3=1 G4=1
+  [KILLED_SCOPED             ] Kill_QED_BareSpeedSplit_1LoopRG         | G1=1 G2=0 G3=1 G4=0
+  [KILLED_SCOPED             ] Kill_TwoSpecies_ns2nf_BareSpeedSplit    | G1=1 G2=0 G3=1 G4=0
+  [KILLED_SCOPED             ] Kill_Galilean_AbsoluteClock_Schrodinger | G1=0 G2=0 G3=0 G4=0
+  [KILLED_SCOPED             ] Kill_Weyl3D_UnitaryWalk_AnisotropicUV   | G1=1 G2=0 G3=0 G4=0
+  [KILLED_SCOPED             ] Kill_TwoCone_AnisotropicPreferredFrame  | G1=1 G2=0 G3=0 G4=0
+
+Overall RUN_VALID : True
+Payload SHA-256   : 08e6a8249b09de9c336bceb97ed4e943246415e096f554a3fdc4ffee21dfa75b

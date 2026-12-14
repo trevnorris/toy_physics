@@ -1,0 +1,207 @@
+{
+  "schema_version": "probe47_v2",
+  "run_valid": true,
+  "script_sha256": "59c9c509dcb257cf1b436d38eca76105245e93a2e64d301e32a933c75100cdc2",
+  "modules": {
+    "P47A": {
+      "proofs": {
+        "P1_exact_1loop_ZB_ZE_and_Mx_M0_2to1_vs_1to2": true,
+        "P2_exact_1loop_QED_velocity_RG_and_gauge_inv": true,
+        "P3_1D_finite_budget_and_3D_unitary_Weyl_walk": true,
+        "P4_exact_signed_vacuum_cherenkov_and_finite_k": true,
+        "P5_conditional_kinematic_MM_vs_galilean": true,
+        "P6_conditional_kinematic_hop_lapse_equivalence": true
+      },
+      "all_passed": true,
+      "ns2nf_em_vs_gw_coeff_of_delta_c2": -0.3333333333333333,
+      "qed_rg_beta_coeff_over_alpha_over_pi": 2.0,
+      "qed_rg_running_exponent": 3
+    },
+    "P47B": {
+      "live_local_comoving_hoptick_clocks": [
+        {
+          "v_target": 0.0,
+          "v_meas": 0.00011910209305786641,
+          "walkoff_sites": 0.015270790904082787,
+          "spatial_visibility_end": 0.9999975767904015,
+          "omega_local": 0.00996616404032649,
+          "omega_local_over_dm": 0.9966164040326488,
+          "omega_discrete_exact_over_dm": 1.0000000000000597,
+          "sr_sqrt_1_minus_v2": 0.9999999929073456,
+          "rel_err_vs_SR": 0.0033835888986954344,
+          "rel_err_vs_exact_discrete": 0.0033835959674106673,
+          "norm_drift": 3.197442310920451e-14
+        },
+        {
+          "v_target": 0.3,
+          "v_meas": 0.29777485044715984,
+          "walkoff_sites": 0.12825145917770442,
+          "spatial_visibility_end": 0.9999983746294838,
+          "omega_local": 0.009514922564684856,
+          "omega_local_over_dm": 0.9514922564684855,
+          "omega_discrete_exact_over_dm": 0.953768556662435,
+          "sr_sqrt_1_minus_v2": 0.9546361288161954,
+          "rel_err_vs_SR": 0.003293267720349689,
+          "rel_err_vs_exact_discrete": 0.0023866379092168147,
+          "norm_drift": 3.197442310920451e-14
+        },
+        {
+          "v_target": 0.6,
+          "v_meas": 0.597722483684362,
+          "walkoff_sites": 0.1296552064899288,
+          "spatial_visibility_end": 0.9999996100315736,
+          "omega_local": 0.007989726909202929,
+          "omega_local_over_dm": 0.7989726909202928,
+          "omega_discrete_exact_over_dm": 0.7991857316304473,
+          "sr_sqrt_1_minus_v2": 0.8017030825051116,
+          "rel_err_vs_SR": 0.003405739162542629,
+          "rel_err_vs_exact_discrete": 0.000266572214346014,
+          "norm_drift": 3.175237850427948e-14
+        },
+        {
+          "v_target": 0.8,
+          "v_meas": 0.7984811745605441,
+          "walkoff_sites": 0.055107805630200346,
+          "spatial_visibility_end": 0.9999999582115247,
+          "omega_local": 0.005986146615662026,
+          "omega_local_over_dm": 0.5986146615662025,
+          "omega_discrete_exact_over_dm": 0.5980677334657692,
+          "sr_sqrt_1_minus_v2": 0.6020197786388864,
+          "rel_err_vs_SR": 0.005656154820000519,
+          "rel_err_vs_exact_discrete": 0.0009144919042259203,
+          "norm_drift": 3.219646771412954e-14
+        }
+      ],
+      "peak_hoptick_err_v_target": 0.8,
+      "peak_hoptick_err_vs_SR": 0.005656154820000519,
+      "max_hoptick_walkoff_sites": 0.1296552064899288,
+      "min_hoptick_visibility": 0.9999975767904015,
+      "live_local_comoving_galilean_clocks": [
+        {
+          "v_target": 0.0,
+          "v_meas": 0.00011282904842535875,
+          "omega_local_over_dE": 0.9999999999999994,
+          "sr_sqrt_1_minus_v2": 0.9999999936348029,
+          "rel_err_vs_SR": 6.365196632544342e-09,
+          "norm_drift": 7.216449660063518e-15
+        },
+        {
+          "v_target": 0.3,
+          "v_meas": 0.2990902693797045,
+          "omega_local_over_dE": 0.9999999999999994,
+          "sr_sqrt_1_minus_v2": 0.954224821916919,
+          "rel_err_vs_SR": 0.04797106198843556,
+          "norm_drift": 9.992007221626409e-15
+        },
+        {
+          "v_target": 0.6,
+          "v_meas": 0.5990136147391673,
+          "omega_local_over_dE": 0.9999999999999994,
+          "sr_sqrt_1_minus_v2": 0.800738839670661,
+          "rel_err_vs_SR": 0.24884662821063283,
+          "norm_drift": 1.4765966227514582e-14
+        },
+        {
+          "v_target": 0.8,
+          "v_meas": 0.7990100270673148,
+          "omega_local_over_dE": 0.9999999999999991,
+          "sr_sqrt_1_minus_v2": 0.6013177002599281,
+          "rel_err_vs_SR": 0.6630144091346968,
+          "norm_drift": 3.885780586188048e-15
+        }
+      ],
+      "qed_velocity_rg": {
+        "ln_Lam_over_me": 43.358898947422915,
+        "alpha_IR": 0.0072973525692838015,
+        "alpha_UV": 0.007822586555677153,
+        "alpha_IR_ode_err": 8.673617379884035e-19,
+        "d_UV_cf_minus_cg": 0.05,
+        "d_IR_ode": 0.04058960839329944,
+        "d_IR_exact": 0.04058960839329941,
+        "suppression_ratio_IR_over_UV": 0.8117921678659887,
+        "ode_vs_exact_rel_err": 6.838098891392813e-16,
+        "exact_cherenkov_Eth_IR_GeV": 0.002000659568619785,
+        "exact_cherenkov_10TeV_onesided_bound": 1.3055996345055203e-15,
+        "alpha_eff_required_for_10TeV": 1.1330736406198845
+      },
+      "two_species_and_3d_walk": {
+        "two_species_cf": 1.05,
+        "two_species_cs": 1.0,
+        "two_species_c_gamma": 1.033060073158429,
+        "two_species_c_GW": 1.015341188309663,
+        "two_species_signed_cGW_minus_cg_over_cg": -0.017151843643122375,
+        "two_species_signed_cf_minus_cg_over_cg": 0.016397813913937992,
+        "two_species_cherenkov_Eth_GeV": 0.0029507341898995475,
+        "weyl3d_c_axis_ka0p5": 0.9999999999999998,
+        "weyl3d_c_diag_pos_ka0p5": 1.0794134770046768,
+        "weyl3d_c_diag_neg_ka0p5": 0.8835084605409284,
+        "weyl3d_pos_rel_split_ka0p5": 0.07941347700467706,
+        "weyl3d_neg_rel_split_ka0p5": 0.11649153945907145,
+        "galilean_earth_MM_split": 5e-09,
+        "two_cone_MM_aniso_split": 0.03200624512099919,
+        "two_cone_signed_cGW_minus_cg_over_cg": 0.015301950530071667
+      }
+    },
+    "P47C": {
+      "rows": [
+        {
+          "candidate": "M3_SingleParentCone_DisorderedHopTick",
+          "G1_local_comoving_clock": true,
+          "G2_GW170817_and_Cherenkov": true,
+          "G3_isotropy_and_null_MM": true,
+          "G4_no_extra_uv_speed_tuning": true,
+          "verdict": "VIABLE_MODULAR_CONDITIONAL",
+          "note": "Local 5-site comoving unitary clock matches SR sqrt(1-v^2) to max 0.57% (peak at v=0.8, walkoff<0.13 sites, vis>1.0000); IF spin-1/2 & spin-0 share ONE parent cone (c_s=c_f), exact Z_B/Z_E & M_x/M_0 force c_GW=c_g=c_f identically (UV mechanism locking c_s=c_f across species remains an explicit open seam)"
+        },
+        {
+          "candidate": "Kill_QED_BareSpeedSplit_1LoopRG",
+          "G1_local_comoving_clock": true,
+          "G2_GW170817_and_Cherenkov": false,
+          "G3_isotropy_and_null_MM": true,
+          "G4_no_extra_uv_speed_tuning": false,
+          "verdict": "KILLED_SCOPED",
+          "note": "Exact 1-loop QED RG over 19 decades shrinks d=c_f-c_g by only 1.23x (d_IR=0.04059>0 -> exact Cherenkov E_th=2.001 MeV << 10 TeV; needs non-perturbative alpha>1.13!)"
+        },
+        {
+          "candidate": "Kill_TwoSpecies_ns2nf_BareSpeedSplit",
+          "G1_local_comoving_clock": true,
+          "G2_GW170817_and_Cherenkov": false,
+          "G3_isotropy_and_null_MM": true,
+          "G4_no_extra_uv_speed_tuning": false,
+          "verdict": "KILLED_SCOPED",
+          "note": "With c_f=1.05, c_s=1.00 (2:1 EM vs 1:2 min-grav): c_GW-c_g/c_g=-0.01715 (violates GW170817 [-3e-15,+7e-16]) AND c_f>c_g opens Cherenkov at E_th=2.95 MeV"
+        },
+        {
+          "candidate": "Kill_Galilean_AbsoluteClock_Schrodinger",
+          "G1_local_comoving_clock": false,
+          "G2_GW170817_and_Cherenkov": false,
+          "G3_isotropy_and_null_MM": false,
+          "G4_no_extra_uv_speed_tuning": false,
+          "verdict": "KILLED_SCOPED",
+          "note": "Live local comoving Schrodinger clock gives Om/dE=1.00000 vs SR 0.60132 (66.3% fail!) & Earth-orbit MM split 5.00e-09 >> 1e-18"
+        },
+        {
+          "candidate": "Kill_Weyl3D_UnitaryWalk_AnisotropicUV",
+          "G1_local_comoving_clock": true,
+          "G2_GW170817_and_Cherenkov": false,
+          "G3_isotropy_and_null_MM": false,
+          "G4_no_extra_uv_speed_tuning": false,
+          "verdict": "KILLED_SCOPED",
+          "note": "Exact 3+1D unitary Weyl walk U_3D splits axis (1.0000) vs (+,+,+) diag (1.0794, superluminal +7.94%!) & (-,-,-) (0.8835) at ka=0.5"
+        },
+        {
+          "candidate": "Kill_TwoCone_AnisotropicPreferredFrame",
+          "G1_local_comoving_clock": true,
+          "G2_GW170817_and_Cherenkov": false,
+          "G3_isotropy_and_null_MM": false,
+          "G4_no_extra_uv_speed_tuning": false,
+          "verdict": "KILLED_SCOPED",
+          "note": "Mismatched fermion/scalar triads cannot be rescaled away: MM split=3.2006e-02 & signed (c_GW-c_g)/c_g=+1.5302e-02"
+        }
+      ],
+      "controls_all_killed": true
+    }
+  },
+  "runtime_s": 2.9573,
+  "payload_sha256": "08e6a8249b09de9c336bceb97ed4e943246415e096f554a3fdc4ffee21dfa75b"
+}

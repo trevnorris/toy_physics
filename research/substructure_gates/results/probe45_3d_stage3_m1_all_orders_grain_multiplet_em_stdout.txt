@@ -1,0 +1,41 @@
+==============================================================================
+PROBE 45 (PASS M1 v2): ALL-ORDERS STRONG-FIELD EM FROM n_s = 2 n_f MULTIPLET
+==============================================================================
+Schema Version : probe45_v2
+SymPy Proofs   : 6/6 PASS (u*_peak = 2.399357)
+Quad MaxRelErr : 2.221e-16 (5D B0=0.01, 1.0, 5.0 tight vs std)
+
+--- NONPERTURBATIVE 5D & 4D THRESHOLDS (x0 = 0.5, Z_bare = 0) ---
+  B_crit (5D n_s=2 n_f Hadamard): 1.811598 * Lam^2
+  B_crit (4D n_s=2 n_f Hadamard): 1.746883 * Lam^2
+  B_crit (5D pure scalar kill)  : 1.071731 * Lam^2
+  Pure Dirac min v_perp^2 [<=20]: 7.217147e-16 (> 0 globally)
+  Min UV bare floor z_min (5D)  : 4.5131% of Z_ind (at B0=2.6555)
+  5% UV-floored true min v_p^2  : 0.015247 (at B0=2.6281; v_p^2(50)=0.7975 -> 1)
+
+--- EXACT 5D MOMENT BIREFRINGENCE & MAGNETAR (1e15 G, Lam=3.459e15 GeV, |q|=1) ---
+  n_s=2 n_f mult : slope = 3.99026 (O(B0^4)), c_B4=-3.40113, magnetar = 10^-142.62
+  Pure Dirac     : slope = 1.99941 (O(B0^2)), c_B2=-0.96171, magnetar = 10^-71.59
+  Pure Scalar    : slope = 1.99790 (O(B0^2)), biref(0.01) = 1.922e-04
+  Wrong (1:1)    : slope = 2.00183 (O(B0^2)), biref(0.01) = 3.848e-05
+  Electric Decay (separate D+2S odd-n diff=0.00e+00): 4D ratio=1.983e+05, 5D ratio=3.966e+05
+
+--- LIVE 1+1D CANONICAL HAMILTONIAN EM PDEs (WITH EXACT O(E_y^2) FEEDBACK) ---
+  GrainMult Pure  B0=1.0 : blewUp=False, v=0.64105 vs 0.64115 (err=1.62e-04, dE/E=1.13e-10, rev=2.96e-10)
+  GrainMult Pure  B0=2.5 : blewUp=True, growth=105.21x at step 219 (UV Hadamard kill)
+  GrainMult 5%UV  B0=2.5 : blewUp=False, v=0.13027 vs 0.13067 (err=3.05e-03, dE/E=1.11e-09)
+  Born-Infeld Ref B0=1.0 : blewUp=False, v=0.70709 vs 0.70711 (dE/E=7.78e-10)
+  Born-Infeld Ref B0=2.5 : blewUp=False, v=0.37084 vs 0.37139 (dE/E=2.38e-09)
+  MagCosine Kill  B0=1.7 : blewUp=True, growth=100.71x at step 308
+
+--- P45C DERIVED 7-ROW VERDICT MATRIX ---
+  [VIABLE_EFT_CONDITIONAL    ] M1_PureInduced_GrainMult_ns2nf    | G1=1 G2=1 G3=0 G4=1 G5=0
+  [VIABLE_MODULAR_CONDITIONAL] M1_UVFloored_GrainMult_Zbare5pct  | G1=1 G2=1 G3=1 G4=0 G5=0
+  [VIABLE_ALL_ORDERS         ] Ref_Exact_BornInfeld              | G1=1 G2=1 G3=1 G4=1 G5=1
+  [KILLED_SCOPED             ] Kill_PureDirac_ns0                | G1=0 G2=1 G3=1 G4=1 G5=0
+  [KILLED_SCOPED             ] Kill_PureScalar_nf0               | G1=0 G2=1 G3=0 G4=0 G5=0
+  [KILLED_SCOPED             ] Kill_WrongRatio_ns1_nf1           | G1=0 G2=1 G3=0 G4=0 G5=0
+  [KILLED_SCOPED             ] Kill_Supercrit_MagCosine_B1p7     | G1=0 G2=0 G3=0 G4=0 G5=0
+
+Overall RUN_VALID : True
+Payload SHA-256   : 8ecdfefb7e1b10a93cf0b5898abc35a03f012aeb450b38dbffee94372ce1eb7c

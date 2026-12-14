@@ -1,0 +1,43 @@
+==============================================================================
+PROBE 46 (PASS M2 v2): DISCRETE 4+1D LATTICE & SO(5)-DISORDERED NETWORK
+==============================================================================
+Schema Version : probe46_v2
+SymPy Proofs   : 6/6 PASS (naive=32 modes, Wilson=1 mode)
+16^5 Conv Err  : 9.635e-14 (exact unrounded vs convolved); Bessel-24^5=5.220e-11
+
+--- 5D CW COEXISTENCE-FIT POTENTIALS (CERTIFIED GLOBAL BOUNDEDNESS) ---
+  S^4 Disordered (rW=1): a4=+0.077828>0, V''(0)=0.02370, V''(sb)=0.06165, cert=True
+  S^4 Disordered (rW=0): a4=-0.230995<0, node u=5.7635 (RADIAL-NODE RUNAWAY KILL!)
+  Cubic 24^5 Wil (rW=1): a4=+0.067881>0, V''(0)=0.02119, V''(sb)=0.05385, cert=True (16->24=8.48e-05)
+  Cubic 24^5 Nai (rW=0): a4=-0.023765<0, cert=False (RUNAWAY VACUUM KILL!)
+
+--- FULL 5D HARPER-HOFSTADTER PEIERLS EM (REDUCED MBZ + 3D SPECTATOR) ---
+  MBZ Conv Errs  : q=1 (24 vs 36)=3.01e-10, q=2 (10 vs 20)=1.33e-10
+  p/q= 1/24 (Phi=0.2618): dE_sc=+0.0000565, dE_wd=+0.0002698, Z_eff=+0.0047598
+  p/q= 1/12 (Phi=0.5236): dE_sc=+0.0002079, dE_wd=+0.0009750, Z_eff=+0.0043147
+  p/q= 1/ 8 (Phi=0.7854): dE_sc=+0.0004269, dE_wd=+0.0019446, Z_eff=+0.0038445
+  p/q= 1/ 4 (Phi=1.5708): dE_sc=+0.0012491, dE_wd=+0.0051787, Z_eff=+0.0026051
+  p/q= 5/12 (Phi=2.6180): dE_sc=+0.0020716, dE_wd=+0.0078240, Z_eff=+0.0014438
+  p/q= 7/16 (Phi=2.7489): dE_sc=+0.0021211, dE_wd=+0.0079524, Z_eff=+0.0013331
+  p/q=11/24 (Phi=2.8798): dE_sc=+0.0021565, dE_wd=+0.0080392, Z_eff=+0.0012294
+  p/q= 1/ 2 (Phi=3.1416): dE_sc=+0.0021850, dE_wd=+0.0081046, Z_eff=+0.0010426
+  Local E''(pi)  : pi/6=-0.002874, pi/8=-0.002803, pi/12=-0.002738 -> Rich=-0.002686 (< 0!)
+  Exp area-avg   : at 2pi=0.975295 (kills revival; honest neg curv for b>0.5774)
+
+--- EXACT METRIC-COUPLED 5D TT GRAVITY & 5D U(1) EM WARD IDENTITIES ---
+  Disord Gauss TT: |Pi(0)|=3.89e-18 (EXACT WARD!), IBP M5^3=4.712661e-04 (relErr=7.00e-06)
+    Euclidean Pi/q^2 (q=0.01,1,3): (4.7126e-04, 4.4074e-04, 2.8820e-04) > 0
+    Timelike  Pi/q^2 (om=0.1,0.5,0.8): (4.7160e-04, 4.7969e-04, 4.9367e-04) > 0 (Im=0)
+  Disord Gauss EM: |Pi_EM(0)|=2.67e-16 (EXACT WARD!), Z_EM(q=0.01)=1.319024e-03 > 0
+  Hypercubic Ward: Gravity Pi_cub(0)=+0.187853 (BROKEN SHEAR!), U(1) EM Pi_EM(0)=+7.60e-13 (EXACT, Z_sc=0.000865)
+  Anisotropy ka=0.5: Naive=6.12%, Wilson(with W^2)=5.94%, S^4 Disordered=0.00%
+
+--- P46C DERIVED 5-ROW VERDICT MATRIX (ZERO LITERAL/REUSED GATES) ---
+  [VIABLE_MODULAR_CONDITIONAL] M2_DisorderedBulk_SO5WilsonNetwork   | G1=1 G2=1 G3=1 G4=1 G5=1
+  [KILLED_SCOPED             ] Kill_RegularCrystal_TwistedWilson5D  | G1=1 G2=0 G3=1 G4=0 G5=1
+  [KILLED_SCOPED             ] Kill_Naive5D_CubicHopping_rW0        | G1=0 G2=0 G3=0 G4=0 G5=1
+  [KILLED_SCOPED             ] Kill_DisorderedBulk_NoWilson_rW0     | G1=0 G2=1 G3=0 G4=1 G5=1
+  [KILLED_SCOPED             ] Kill_RegularCrystal_SupercritPhiPi   | G1=1 G2=0 G3=1 G4=0 G5=0
+
+Overall RUN_VALID : True
+Payload SHA-256   : 9849c59890113d901d18e37505795d9dc6901cfa8d76454cb43b2e0bee6e51e3

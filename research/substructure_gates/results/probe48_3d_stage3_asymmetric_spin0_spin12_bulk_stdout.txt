@@ -1,0 +1,33 @@
+==============================================================================
+PROBE 48 (ASYMMETRIC BULK v2): SPIN-0 ON -w, SPIN-1/2 ON +w, MIXED CORE
+==============================================================================
+Schema Version : probe48_v2
+SymPy Proofs   : 6/6 PASS (decoupled M5^3=2:1, warp=2^(5/6)=1.7818)
+
+--- 1-LOOP 5D BULK INTEGRALS (x0=0.50, eta=0.80 => xL=0.020, xH=1.620) ---
+  V_vac(-w, 0, +w)   : (-1.2264e-03, +0.0e+00, +1.2264e-03) -> Delta_V = +2.4528e-03
+  C4 Flux Balance    : Jordan d(q5^2)=+4.9056e-03; Einstein(@0.5dV)=+9.5097e-04 (zero-jump Lam=1.5213e-03)
+  M5^3(-w) / (+w)    : 7.8633e-04 / 4.4197e-04 = 1.779153 -> k_+/k_- = 1.616259 (c_as=0.15703 < 0.66667)
+  Spin-0 grav frac   : -w=95.86% vs +w=14.72% (exact finite-xH matched-M5^3 xB=0.3399)
+
+--- EINSTEIN-FRAME DFGK BVP, COUPLED COVARIANT DIRAC SVD, & 5D TT GREEN ---
+  Asym JordanBal (c=0.1570, n201): conv=True, ham=1.33e-13, k-=0.1699, k+=0.2746, Mpl4(12/8)=1.03711
+    Dirichlet SL[-4.48]: m0^2=1.221226 > 0 (gridDiff=1.21e-03), gaugeRes=1.11e-03 (4.01x refine)
+    Coupled Dirac SVD  : mD0=8.7485e-03 (mD1=0.293), <wL>=-2.0733 (g5=-1), <wR>=+2.1175 (g5=+1)
+    4D Universality    : QL/QR=1.000000000000, GL/GR=1.000000000000, G_TT(p=1e-3)=0.999988
+    Box-Indep Asym     : G_TT(p=1.0)=0.59484 (L12/8 shift=0.12%), eAL/eAR=1.24617 (shift=0.03%)
+    Centroid & MassWts : centroid=-0.02869, inv-m^2@(L,R)=(97.3%, 2.6%), core@0=0.0e+00, Z-rms=1.154
+  Asym EinsteinBal (c=0): G_TT(p=1)=1.00107, eAL/eAR=1.00029, centroid=+4.51e-17, inv-m^2=(97.4%, 2.6%)
+  Ref Symmetric Z2 (0) : G_TT(p=1)=1.00107, eAL/eAR=1.00029, centroid=+4.51e-17, inv-m^2=(50.0%, 50.0%)
+  Kill OverCrit (c=1.1): k-=-0.1444 < 0, Mpl4(L=12/L=8)=3.361x (4D GRAVITY DELOCALIZES!)
+  Kill NoC4Jump (V+>0) : (A')^2(+inf)=-2.0440e-04 < 0 (bulk dS scale=1.4297e-02; no flat-4D asymptote)
+
+--- P48C DERIVED 5-ROW VERDICT MATRIX (UNIFORM 4-GATE, ZERO PLACEHOLDERS) ---
+  [VIABLE_MODULAR_CONDITIONAL] Asym_Spin0L_Spin12R_C4JordanBal      | G1=1 G2=1 G3=1 G4=1
+  [VIABLE_MODULAR_CONDITIONAL] Asym_Spin0L_Spin12R_C4EinsteinBal    | G1=1 G2=1 G3=1 G4=1
+  [VIABLE_SYMMETRIC_BASELINE ] Ref_Symmetric_Z2_Bulk                | G1=1 G2=1 G3=1 G4=0
+  [KILLED_SCOPED             ] Kill_NoC4Jump_PositiveSpin12Bulk_dS  | G1=0 G2=- G3=- G4=-
+  [KILLED_SCOPED             ] Kill_OverCritAsym_AntiWarp_DelocGrav | G1=0 G2=1 G3=- G4=-
+
+Overall RUN_VALID : True
+Payload SHA-256   : 2b536fb8f688fe8756b9d104bc5641686b506416967dfa9019858442fd757dd4

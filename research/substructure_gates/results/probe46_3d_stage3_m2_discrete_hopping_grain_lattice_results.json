@@ -1,0 +1,334 @@
+{
+  "schema_version": "probe46_v2",
+  "run_valid": true,
+  "script_sha256": "bbf055ee7198929df3f6decacf2a1d2659e279dfe92e3b6efae705fc02945b24",
+  "modules": {
+    "P46A": {
+      "proofs": {
+        "P1_naive_32_vs_wilson_1_and_both_aniso": true,
+        "P2_S4_disordered_scalar_and_fermion_symbols": true,
+        "P3_twisted_wilson_8x8_Z2_and_bessel": true,
+        "P4_discrete_peierls_zeeman_gEM_eq_2": true,
+        "P5_metric_TT_and_EM_ward_identities_and_M53_IBP": true,
+        "P6_hofstadter_periodicity_stationarity": true
+      },
+      "all_passed": true,
+      "naive_5d_doubler_count": 32,
+      "wilson_5d_mode_count": 1,
+      "cubic_naive_aniso_ratio": 4.0
+    },
+    "P46B": {
+      "bessel_vs_bz24_diff": 5.2195359145912334e-11,
+      "conv_rounding_err_16_vs_unrounded": 9.635348074965577e-14,
+      "cw_wilson_16": {
+        "label": "cubic_24_wilson16",
+        "a2": -0.14653951537582,
+        "a4": 0.0678752661811885,
+        "v_pp_0": 0.021308083922942145,
+        "v_pp_sb": 0.05382994926445628,
+        "x_tail_cert": 3.637706666848348,
+        "global_min_cert": 0.0,
+        "certified_bounded_triple_well": true,
+        "max_d2V_dx2_on_compact": 0.29939958080261087
+      },
+      "cw_wilson_24": {
+        "label": "cubic_24_wilson",
+        "a2": -0.1465441522043801,
+        "a4": 0.0678810248186775,
+        "v_pp_0": 0.02119310103705274,
+        "v_pp_sb": 0.053847934875731786,
+        "x_tail_cert": 3.637544716246732,
+        "global_min_cert": -6.938893903907228e-18,
+        "certified_bounded_triple_well": true,
+        "max_d2V_dx2_on_compact": 0.17681827677792145
+      },
+      "cw_naive_24": {
+        "label": "cubic_24_naive",
+        "a2": 0.2548740997945045,
+        "a4": -0.023765441561257938,
+        "v_pp_0": 0.005740751295995494,
+        "v_pp_sb": 0.010009121673801047,
+        "x_tail_cert": 3.6,
+        "global_min_cert": -0.030821775917403316,
+        "certified_bounded_triple_well": false,
+        "max_d2V_dx2_on_compact": 0.0
+      },
+      "cw_grid_rel_diff_16_vs_24": 8.483427444389638e-05,
+      "cw_s4_disordered_rW1": {
+        "label": "S4_disordered_Debye_rW1",
+        "a2": -0.15788054529897635,
+        "a4": 0.07782778988906393,
+        "v_pp_0": 0.023699109903840998,
+        "v_pp_sb": 0.061653126397723114,
+        "x_tail_cert": 3.401237016479009,
+        "global_min_cert": -9.71445146547012e-17,
+        "certified_bounded_triple_well": true,
+        "max_d2V_dx2_on_compact": 0.1745299479748277,
+        "k_Debye_5D": 4.507338489516854,
+        "first_radial_node_u": 5.76345919689455,
+        "min_fermion_symbol_for_k_ge_0p5": 0.25656032278395324,
+        "min_fermion_symbol_in_Debye": 4.801243243137498e-07
+      },
+      "cw_s4_disordered_rW0_kill": {
+        "label": "S4_disordered_Debye_rW0",
+        "a2": 0.6897060239023443,
+        "a4": -0.23099520834724113,
+        "v_pp_0": -0.053461648598267075,
+        "v_pp_sb": -0.16195962723241078,
+        "x_tail_cert": 3.6,
+        "global_min_cert": -1.610471915500941,
+        "certified_bounded_triple_well": false,
+        "max_d2V_dx2_on_compact": 0.0,
+        "k_Debye_5D": 4.507338489516854,
+        "first_radial_node_u": 5.76345919689455,
+        "min_fermion_symbol_for_k_ge_0p5": 1.1588077660405318e-06,
+        "min_fermion_symbol_in_Debye": 4.80124264365403e-07
+      },
+      "hofstadter_5d_table": [
+        {
+          "p": 1,
+          "q": 24,
+          "Phi": 0.2617993877991494,
+          "dE_scal": 5.645680150045962e-05,
+          "dE_WDirac": 0.00026977650267845377,
+          "dE_tot": 0.0003262333041789134,
+          "Z_eff_tot": 0.004759825611305999,
+          "Z_eff_sc": 0.0008237188731869396
+        },
+        {
+          "p": 1,
+          "q": 12,
+          "Phi": 0.5235987755982988,
+          "dE_scal": 0.00020790904223666473,
+          "dE_WDirac": 0.0009749972541142071,
+          "dE_tot": 0.0011829062963508719,
+          "Z_eff_tot": 0.004314724779032796,
+          "Z_eff_sc": 0.0007583612489770922
+        },
+        {
+          "p": 1,
+          "q": 8,
+          "Phi": 0.7853981633974483,
+          "dE_scal": 0.0004268607659385637,
+          "dE_WDirac": 0.0019446110929335347,
+          "dE_tot": 0.0023714718588720984,
+          "Z_eff_tot": 0.0038444853714466563,
+          "Z_eff_sc": 0.0006920006088859228
+        },
+        {
+          "p": 1,
+          "q": 4,
+          "Phi": 1.5707963267948966,
+          "dE_scal": 0.0012491134067156295,
+          "dE_WDirac": 0.005178705932838312,
+          "dE_tot": 0.006427819339553942,
+          "Z_eff_tot": 0.002605097054890861,
+          "Z_eff_sc": 0.0005062465954877619
+        },
+        {
+          "p": 5,
+          "q": 12,
+          "Phi": 2.6179938779914944,
+          "dE_scal": 0.002071623475845996,
+          "dE_WDirac": 0.007824016611096773,
+          "dE_tot": 0.00989564008694277,
+          "Z_eff_tot": 0.0014437986717709549,
+          "Z_eff_sc": 0.0003022550533929172
+        },
+        {
+          "p": 7,
+          "q": 16,
+          "Phi": 2.748893571891069,
+          "dE_scal": 0.00212105583653166,
+          "dE_WDirac": 0.00795242430657872,
+          "dE_tot": 0.01007348014311038,
+          "Z_eff_tot": 0.0013331029309355492,
+          "Z_eff_sc": 0.0002806960168866961
+        },
+        {
+          "p": 11,
+          "q": 24,
+          "Phi": 2.8797932657906435,
+          "dE_scal": 0.0021565416881426103,
+          "dE_WDirac": 0.008039233078684482,
+          "dE_tot": 0.010195774766827093,
+          "Z_eff_tot": 0.0012294124572205507,
+          "Z_eff_sc": 0.00026003705226444843
+        },
+        {
+          "p": 1,
+          "q": 2,
+          "Phi": 3.141592653589793,
+          "dE_scal": 0.002185020943890059,
+          "dE_WDirac": 0.008104587072879532,
+          "dE_tot": 0.010289608016769591,
+          "Z_eff_tot": 0.0010425552634747827,
+          "Z_eff_sc": 0.00022138890831823892
+        }
+      ],
+      "hofstadter_q1_conv_err": 3.0099478465217544e-10,
+      "hofstadter_q2_conv_err": 1.332907118012372e-10,
+      "hofstadter_naive_rW0_Z_q24": 0.07163959497060822,
+      "hofstadter_d2E_at_pi_seq": {
+        "dPhi_pi_over_6": -0.002874045381636605,
+        "dPhi_pi_over_8": -0.00280298649308837,
+        "dPhi_pi_over_12": -0.0027381012333642105
+      },
+      "hofstadter_d2E_at_pi_richardson": -0.0026861930255848827,
+      "disorder_area_avg": {
+        "crystal_1_minus_cos_2pi": 0.0,
+        "disordered_exp_at_2pi": 0.9752954769681423,
+        "disordered_exp_quad_err": 1.176836406102666e-14,
+        "disordered_exp_negative_curvature_above_b": 0.5773502691896258
+      },
+      "dispersion": {
+        "naive_split_ka0p5": 0.061208719054813725,
+        "wilson_split_ka0p5": 0.05940501929647127,
+        "S4_disordered_om2_over_k2_ka0p5": 0.991112647344039,
+        "S4_disordered_scalar_min_ge_0p5": 0.24777816183600976
+      },
+      "disordered_metric_and_em": {
+        "grav_ward_abs_Pi_at_q0": 3.892171948222399e-18,
+        "grav_exact_IBP_Pi_over_q2_at_0": 0.00047126612871580453,
+        "grav_IBP_vs_numeric_q0p01_rel_err": 6.998338632331129e-06,
+        "grav_euclidean": {
+          "q_0.01": {
+            "Pi": 4.7126283063584985e-08,
+            "Pi_over_q2": 0.00047126283063584983
+          },
+          "q_0.50": {
+            "Pi": 0.00011579768206661017,
+            "Pi_over_q2": 0.0004631907282664407
+          },
+          "q_1.00": {
+            "Pi": 0.00044073572744876256,
+            "Pi_over_q2": 0.00044073572744876256
+          },
+          "q_2.00": {
+            "Pi": 0.0014770282531675397,
+            "Pi_over_q2": 0.0003692570632918849
+          },
+          "q_3.00": {
+            "Pi": 0.002593790070833135,
+            "Pi_over_q2": 0.0002881988967592372
+          }
+        },
+        "grav_timelike_subthreshold": {
+          "om_0.10": {
+            "Pi_real": -4.715961693749405e-06,
+            "Pi_imag": 0.0,
+            "Pi_over_q2": 0.0004715961693749404
+          },
+          "om_0.50": {
+            "Pi_real": -0.00011992325109046972,
+            "Pi_imag": 0.0,
+            "Pi_over_q2": 0.00047969300436187886
+          },
+          "om_0.80": {
+            "Pi_real": -0.0003159481335008457,
+            "Pi_imag": 0.0,
+            "Pi_over_q2": 0.0004936689585950713
+          }
+        },
+        "em_ward_abs_Pi_at_q0": 2.668671223579196e-16,
+        "em_euclidean": {
+          "q_0.01": {
+            "Pi_EM": 2.6380474679491435e-07,
+            "Z_eff_0p5_Pi_over_q2": 0.0013190237339745718
+          },
+          "q_0.50": {
+            "Pi_EM": 0.0006408350032131764,
+            "Z_eff_0p5_Pi_over_q2": 0.0012816700064263529
+          },
+          "q_1.00": {
+            "Pi_EM": 0.002373368705585653,
+            "Z_eff_0p5_Pi_over_q2": 0.0011866843527928266
+          },
+          "q_2.00": {
+            "Pi_EM": 0.007477661421948051,
+            "Z_eff_0p5_Pi_over_q2": 0.0009347076777435064
+          }
+        },
+        "em_timelike_subthreshold": {
+          "om_0.10": {
+            "Pi_EM_real": -2.6412252413413027e-05,
+            "Pi_EM_imag": 0.0,
+            "Z_eff": 0.001320612620670651
+          },
+          "om_0.50": {
+            "Pi_EM_real": -0.000680268215505305,
+            "Pi_EM_imag": 0.0,
+            "Z_eff": 0.00136053643101061
+          },
+          "om_0.80": {
+            "Pi_EM_real": -0.0018399971593558236,
+            "Pi_EM_imag": 0.0,
+            "Z_eff": 0.0014374977807467368
+          }
+        }
+      },
+      "hypercubic_ward_checks": {
+        "cubic_grav_shear_ward_Pi_at_q0": 0.18785341788545282,
+        "cubic_em_peierls_ward_Pi_at_q0": 7.601103388685557e-13,
+        "cubic_em_zero_field_Z_sc_at_q0p05": 0.0008654533072707802
+      }
+    },
+    "P46C": {
+      "rows": [
+        {
+          "candidate": "M2_DisorderedBulk_SO5WilsonNetwork",
+          "G1_zero_doublers": true,
+          "G2_exact_O_k2a2_isotropy": true,
+          "G3_own_5D_CW_certified": true,
+          "G4_metric_TT_ward_ghostfree": true,
+          "G5_5D_EM_ward_positive": true,
+          "verdict": "VIABLE_MODULAR_CONDITIONAL",
+          "note": "OWN 5D Debye CW certified (a4=+0.07783>0); EXACT metric TT graviton Ward |Pi(0)|=3.9e-18 & U(1) Ward |Pi_EM(0)|=2.7e-16, ghost-free spacelike+timelike; scoped to orientation-averaged disordered kernel (quenched random-graph fermion det & all-orders nonlinear EM remain open)"
+        },
+        {
+          "candidate": "Kill_RegularCrystal_TwistedWilson5D",
+          "G1_zero_doublers": true,
+          "G2_exact_O_k2a2_isotropy": false,
+          "G3_own_5D_CW_certified": true,
+          "G4_metric_TT_ward_ghostfree": false,
+          "G5_5D_EM_ward_positive": true,
+          "verdict": "KILLED_SCOPED",
+          "note": "Passes OWN 24^5 CW (a4=+0.06788>0) & 5D U(1) Peierls EM Ward (7.6e-13), but FAILS metric shear Ward Pi_cub(0)=+0.1879!=0 (crystal shear modulus -> massive graviton!) & has 5.94% Wilson anisotropy at ka=0.5"
+        },
+        {
+          "candidate": "Kill_Naive5D_CubicHopping_rW0",
+          "G1_zero_doublers": false,
+          "G2_exact_O_k2a2_isotropy": false,
+          "G3_own_5D_CW_certified": false,
+          "G4_metric_TT_ward_ghostfree": false,
+          "G5_5D_EM_ward_positive": true,
+          "verdict": "KILLED_SCOPED",
+          "note": "32 naive zeros (naive split 6.12%), OWN 24^5 CW runaway (a4=-0.02377<0), & cubic shear Ward violation Pi_cub(0)=+0.1879"
+        },
+        {
+          "candidate": "Kill_DisorderedBulk_NoWilson_rW0",
+          "G1_zero_doublers": false,
+          "G2_exact_O_k2a2_isotropy": true,
+          "G3_own_5D_CW_certified": false,
+          "G4_metric_TT_ward_ghostfree": true,
+          "G5_5D_EM_ward_positive": true,
+          "verdict": "KILLED_SCOPED",
+          "note": "Even with exact SO(5) isotropy & metric Ward identity, r_W=0 creates radial fermion node at u=5.7635 that flips OWN 5D Debye CW runaway (a4=-0.23100<0)!"
+        },
+        {
+          "candidate": "Kill_RegularCrystal_SupercritPhiPi",
+          "G1_zero_doublers": true,
+          "G2_exact_O_k2a2_isotropy": false,
+          "G3_own_5D_CW_certified": true,
+          "G4_metric_TT_ward_ghostfree": false,
+          "G5_5D_EM_ward_positive": false,
+          "verdict": "KILLED_SCOPED",
+          "note": "Converged 5D Harper-Hofstadter local curvature E''(pi)=-0.002686<0 (dPhi=pi/6,pi/8,pi/12) proves periodic crystal magnetic Hadamard turning point before Phi=pi"
+        }
+      ],
+      "controls_all_killed": true
+    }
+  },
+  "runtime_s": 6.9668,
+  "payload_sha256": "9849c59890113d901d18e37505795d9dc6901cfa8d76454cb43b2e0bee6e51e3"
+}

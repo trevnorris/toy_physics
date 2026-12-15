@@ -1,0 +1,61 @@
+==============================================================================
+PROBE 51 (probe51_v4) -- E06-1 LIVE 5D WARPED SLAB COMPACT BODY & THROAT SUITE
+==============================================================================
+Workers used   : 8 CPU(s) | Total runtime: 1308.81s
+P51A SymPy     : 7/7 symbolic/jet modules passed (26.84s)
+  T4 RawTensor : sym_principal_exact=True, NP_vs_Sym(8eq,kap5=0.45,alp=0.3,reg=1e-4)=1.39e-16, divT_r_err=1.84e-40
+  T5/T6 BI&Thr : BI_det=0, BI_NEC_sq=0, Throat_Cond_Id=0
+
+--- P51B.1 LIVE PHYSICAL SLABS & MULTI-DECADE GARRIGA-TANAKA (CLOSURES A & B) ---
+  Stage C Match: StageA(kAds=1.01e-13, iTot=1.02e-13) | Arch2(kAds=4.75e-12, iTot=5.31e-12, iGam=2.74e-10)
+  Bessel Bench : 5-order Riccati-Debye vs 50-dps mpmath (18 pts covering all prod endpoints) max_rel_err=6.40e-11
+  Stage-A Phys : l_AdS=184696.5, ode_res=1.50e-15, gam(0.005 lA)=0.5058 -> gam(30 lA)=0.999637 (cPhi/cPsi=0.6543/0.3271, Filon_1120_dGam=2.72e-07)
+  Arch2 H=8    : l_AdS=4097.1, cPhi_act=1.039177, ode_res=2.65e-13, frozen_ODE_err=1.48e-06, frozen_Eww_viol(B/A)=1994.4/1994.5, 5dec_Filon_max_dF=1.95e-03
+    Arch2 [30_50        ]: F_pow(A/B)=2.98432/2.98428 (dF1120=1.9e-03), gam(A/B)=0.508241/0.508035, -rPhi/G4M=45.51080
+    Arch2 [300_500      ]: F_pow(A/B)=2.92612/2.92612 (dF1120=2.0e-03), gam(A/B)=0.596225/0.596225, -rPhi/G4M=5.19617
+    Arch2 [3000_5000    ]: F_pow(A/B)=2.50105/2.50105 (dF1120=1.0e-04), gam(A/B)=0.890365/0.890365, -rPhi/G4M=1.28086
+    Arch2 [30000_50000  ]: F_pow(A/B)=2.03486/2.03486 (dF1120=4.4e-05), gam(A/B)=0.996655/0.996655, -rPhi/G4M=1.00673
+    Arch2 [300000_500000]: F_pow(A/B)=2.00049/2.00049 (dF1120=3.5e-05), gam(A/B)=0.999962/0.999962, -rPhi/G4M=1.00008
+  Ctrl Flat 5D : raw coupled 2Nx2N solver (max|Gww|=4.12e-07): gam(30 lA)=0.500000
+
+--- P51B.2 LIVE 2D CONFINED EM ON BOTH STAGE-A AND ARCH2 H=8 (MATCHED OUTER BC) ---
+  Stage-A Z4   : r/lA=0.0095: Coul_sl=1.0020 (4D=0.9979), Dip_sl=0.9997 (4D=0.9978), S2_aniso(avg/int)=-5.998/-3.998
+  Arch2 Z4     : r/lA=0.0366: Coul_sl=1.0020 (4D=0.9979), Dip_sl=0.9997 (4D=0.9978), S2_aniso(avg/int)=-5.998/-3.998
+  Beta Tail    : large-y (y/yL=444.5, zero-floor) I_beta in [0.236, 0.99994] max_rel=1.43e-03 | small-kw (w=15.4) 2D_vs_Schur max_rel=2.03e-03
+  EM Ref/Ctrls : SA_320/dom/flr_dDip=1.3e-03/2.8e-04/2.6e-13, A2_320/dom/flr_dDip=1.3e-03/2.8e-04/1.5e-13 | Ctrl Z4=1 Coul/Dip=1.9828/1.9914 | 2D-PDE UnifB0 (res=3.3e-09) BI-B07(loc/sph)=-0.000/+2.000
+
+--- P51B.3 4TH-ORDER CONFORMAL INFINITE-AdS5 2D NONLINEAR CONVERGENCE & STRONG FIELD ---
+  3-Grid c=.005: 24/32/48 all converged (48x48 res=6.9e-12, it=3): |xi|=1.89e-05->7.57e-06->1.90e-06 (10.0x) | |raw|=6.53e-05->2.59e-05->5.28e-06 (12.4x) | gam(80)=0.9349->0.9675->0.9808 (gam110_48=0.9870)
+  Strong c=0.20: 32->48: |xi|=1.70e-03->4.14e-04 (4.11x), |raw|=4.77e-03->1.11e-03 (4.29x), gam(80)=0.9681->0.9809
+  Strong c=0.28: 32->48: |xi|=6.49e-03->1.63e-03 (3.98x), |raw|=3.39e-02->9.89e-03 (3.43x), gam(80)=0.9694->0.9811
+  Neut48 c=0.005: res=6.9e-12 (it=3), min(a)=-0.0113, |dsig|/sb=0.0040, |xi|=1.90e-06, |raw|=5.28e-06, gam(80/110)=0.9808/0.9870, dEsig(r<=20)=+0.0014
+  Neut48 c=0.080: res=3.7e-13 (it=5), min(a)=-0.1703, |dsig|/sb=0.0673, |xi|=3.59e-05, |raw|=1.39e-04, gam(80/110)=0.9808/0.9869, dEsig(r<=20)=+0.1732
+  Neut48 c=0.200: res=4.5e-12 (it=5), min(a)=-0.4099, |dsig|/sb=0.1454, |xi|=4.14e-04, |raw|=1.11e-03, gam(80/110)=0.9809/0.9870, dEsig(r<=20)=+0.4369
+  Neut48 c=0.280: res=9.0e-14 (it=5), min(a)=-0.5917, |dsig|/sb=0.1730, |xi|=1.63e-03, |raw|=9.89e-03, gam(80/110)=0.9811/0.9873, dEsig(r<=20)=+0.5209
+
+--- P51B.4 WEYL-FRAME (alp=0.30, K(sig), U_E(sig)) 8-FIELD CHARGED BI SUITE ---
+  BI 3-Grid c.12: 24/32/48 all converged (48x48 res=1.8e-13): |xi|=9.41e-04->3.31e-04->8.35e-05 (11.3x) | |raw|=3.58e-03->1.04e-03->2.71e-04 (13.2x) | gam(80)=0.9671->0.9791->0.9837
+  WeylBI32 c=0.02: res=4.6e-14 (it=4), min(a)=-0.0498, maxE/b(glob/core)=0.0414/0.0276, Coul4D(80)=1.00007, gam(80/110)=0.97763/0.99167, aniso(loc/sph)=-4.00/-2.00
+  WeylBI32 c=0.12: res=3.9e-14 (it=5), min(a)=-0.3703, maxE/b(glob/core)=0.2747/0.2037, Coul4D(80)=1.00052, gam(80/110)=0.97907/0.99260, aniso(loc/sph)=-4.01/-2.01
+  VarReg Check : eps_em_reg 1e-8 vs 1e-9 (AdS5 log-running coeff=6.02e-08): c=0.12 dCoul=6.83e-06, dGam=2.89e-08, dMaxEb(core/glob)=3.20e-07/1.72e-02
+  Ctrl G6 BI32 : same-grid 32x32 b_bi=0.068 (all steps converged, xi=3.59e-04, raw=1.42e-03): eps1e-8 glob=0.9672 >= 0.95 & core=0.8298 >= 0.80 | eps1e-9 glob=0.9569 >= 0.95 & core=0.8298 >= 0.80
+
+--- P51B.5 RAW-FD CONSTANT-RADIUS 5D METRIC THROAT vs. COMPACT BODY NEC ---
+  Throat FD    : Stage-A req_NEC=-1.205e+08 (id_err=3.36e-10, K_ang_err=0.0e+00), Arch2 req_NEC=-9.436e+05 (id_err=2.12e-10, K_ang_err=0.0e+00)
+  Compact Body : Neutral NEC_int(32/48)=+3.075e+01/+3.078e+01 (min=8.6e-42), Charged BI NEC_int(32/48)=+4.890e+01/+4.884e+01 (min=5.6e-20)
+
+--- P51C DERIVED 10-ROW VERDICT MATRIX (PREPARATION-SEPARATED; '-' = UNEVALUATED) ---
+  [PASS              ] Viable_Phys_StageA_LinearAndEM         | G1=1 G2=1 G3=1 G4=1 G5=- G6=-
+  [PASS              ] Viable_Phys_Arch2_H8_LinearAndEM       | G1=1 G2=1 G3=1 G4=1 G5=- G6=-
+  [PASS              ] Viable_NL_StageA_MinimalEH_QBall       | G1=1 G2=1 G3=- G4=- G5=1 G6=1
+  [PASS              ] Viable_NL_StageA_Weyl_ChargedBI_QBall  | G1=1 G2=1 G3=1 G4=1 G5=1 G6=1
+  [KILLED_AS_EXPECTED] Kill_G1_Unwarped_Flat5D                | G1=0 G2=- G3=- G4=- G5=- G6=-
+  [KILLED_AS_EXPECTED] Kill_G2_FrozenSlab_NoBending           | G1=- G2=0 G3=- G4=- G5=- G6=-
+  [KILLED_AS_EXPECTED] Kill_G3_Unconfined_EM_Z4_1             | G1=- G2=- G3=0 G4=- G5=- G6=-
+  [KILLED_AS_EXPECTED] Kill_G4_UniformB0_StressObstruction    | G1=- G2=- G3=- G4=0 G5=- G6=-
+  [KILLED_AS_EXPECTED] Kill_G5_5D_Throat_NEC_Violation        | G1=- G2=- G3=- G4=- G5=0 G6=-
+  [KILLED_AS_EXPECTED] Kill_G6_NearCritical_BI_Ceiling        | G1=- G2=- G3=- G4=- G5=- G6=0
+
+Evidence Valid   : True
+Overall RUN_VALID: True
+Payload SHA-256  : fc3b913e2b7b5733a4736c780708acc6a2e09223f6aada581e49df2933ff9b04

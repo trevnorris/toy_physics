@@ -55,11 +55,12 @@ Global`runSuiteA0[] := Module[
     commDxDyOk, lllTransverseOk, guidingCenterHomogOk, jzCancelOk, jwRealZeroOk, spinConnHermCancelOk,
     chiL, chiR, chiLb, chiRb, tChiL, tChiR, nLllDeg,
     lDiracJ, lDiracChi, diracEqL, diracEqR, stagL, stagR, weylDiracOk,
-    z4UnifiedOk, a00Ok,
+    z4UnifiedOk, vacEnergyBookOk, a00Ok,
     (* A01 *)
     lMaster4Sector, elNw4, elA04, elAPerp4, elA34, elSig4, elC4, elA0Phi, elAw,
     elChiLb, elChiRb, elChiL, elChiR,
-    c4FluxOk, gaussBiOk, radialCurrentAwOk, diracEom4Ok, einstein3Warp5CompOk, electricT33T00Ok,
+    c4FluxOk, gaussBiOk, uniformChargeObstructionOk, radialCurrentAwOk, diracEom4Ok,
+    cov5x5MatterDiagOk, cov5x5OffDiagZeroOk, einstein3Warp5CompOk, electricT33T00Ok,
     mag2WarpTruncOk, bianchi4Ok,
     gTT, epsH, hTT, ricciTT, g12Lin, ttEqOk,
     gaugeScalarOk, giovanniniEquivOk, a01Ok,
@@ -436,13 +437,32 @@ Global`runSuiteA0[] := Module[
     );
   ];
 
-  a00Ok = weylGravScalOk && weylF5Ok && weylEmWaveOk && weylBiFullOk && weylDiracOk && z4UnifiedOk;
+  (* Explicit vacuum-energy action bookkeeping directly in lGravScalE + f5Routhian (distinct from Weinberg CC, see E01):
+     Substituting V_J(sig) = V_CW(sig) + epsLift (1 - sig^2/sb^2)^2 + lamJ directly into the Weyl-transformed
+     scalar + fixed-flux 5-form potential yields U_E^{tot}(sig) = (V_J + q5^2/2) F^{-5/3}
+     with exterior vacuum constant U_E^{tot}(sb) = lamJ + q5^2/2 = Lam5 (negative AdS5 bulk requires Lam5 < 0). *)
+  Module[{vCwAbs, epsLift, lamJ, lam5Book, sbU, lPotBook, uEtotBook, uEtotExt},
+    lPotBook = Simplify[
+      ((lGravScalE + f5Routhian) /. {a0W'[wC] -> 0, aPerpW'[wC] -> 0, a3W'[wC] -> 0, sig'[wC] -> 0, nW[wC] -> 1,
+        vPot -> Function[s, vCwAbs[s] + epsLift (1 - s^2 / sbU^2)^2 + lamJ]}) / (-Exp[aSum]),
+      Assumptions -> {fF[sig[wC]] > 0, sbU > 0}
+    ];
+    uEtotBook = ((vCwAbs[sig[wC]] + epsLift (1 - sig[wC]^2 / sbU^2)^2 + lamJ) + (1/2) q5Const^2) fF[sig[wC]]^(-5/3);
+    uEtotExt = (lPotBook /. sig[wC] -> sbU) /. {vCwAbs[sbU] -> 0, fF[sbU] -> 1};
+    vacEnergyBookOk = (
+      Global`umExactZeroQ[lPotBook - uEtotBook, {fF[sig[wC]] > 0, sbU > 0}]
+      && Global`umExactZeroQ[uEtotExt - (lamJ + (1/2) q5Const^2), {sbU > 0}]
+      && Global`umExactZeroQ[(uEtotExt /. lamJ -> lam5Book - (1/2) q5Const^2) - lam5Book, {sbU > 0}]
+    );
+  ];
+
+  a00Ok = weylGravScalOk && weylF5Ok && weylEmWaveOk && weylBiFullOk && weylDiracOk && z4UnifiedOk && vacEnergyBookOk;
   Global`umRecordTheorem[
     "A00", "SuiteA0",
-    "Simultaneous 4-sector 3-warp 5D Weyl transform (gravity+scalar, F5, 3-warp BI, filled LLL doublet 2*rho_L=qB0/pi, jz=0, jw_real=0)",
+    "Simultaneous 4-sector 3-warp 5D Weyl transform (gravity+scalar, F5, 3-warp BI, filled LLL doublet, V_J+q5^2/2=Lam5 bookkeeping)",
     a00Ok,
-    "3-warp K(sig), int dk_y/(2pi)=qB0/pi, D_perp psi=0, jz=0, jw_real=0, 3-warp spin-conn=+c*G4/2 & herm=0, Z4(sb)=0",
-    "Single 3-warp Jordan-frame action transformed simultaneously across all 4 sectors with filled LLL ensemble"
+    "3-warp K(sig), int dk_y/(2pi)=qB0/pi, D_perp psi=0, jz=0, jw_real=0, spin-conn=+c*G4/2 & herm=0, Z4(sb)=0, U_E(sb)=LamJ+q5^2/2",
+    "Single 3-warp Jordan-frame action transformed simultaneously across all 4 sectors with explicit V_J = V_CW + eps Z4 + LamJ bookkeeping"
   ];
 
   (* ==========================================================================
@@ -495,6 +515,28 @@ Global`runSuiteA0[] := Module[
     elA0Target = qEm nLllDeg Exp[-a0W[wC]] (chiLb[wC] chiL[wC] + chiRb[wC] chiR[wC]) - D[dPiA0, wC];
     gaussBiOk = Global`umExactZeroQ[Together[elA0Phi - elA0Target], ass4];
 
+    (* 2a. Exact uniform occupied LLL sheet charge-flux obstruction:
+           Integrating elA0Target = 0 yields Pi(+inf) - Pi(-inf) = (q^2 B0 / pi) int e^{-a0} (|chiL|^2 + |chiR|^2) dw > 0
+           for any nonempty uniform B0 > 0 state (despite j^z === 0 and j^w = 0).
+           Exact BI energy-displacement identity from lBiFullTargetE:
+             X (rho_BI + Z4 b^2 F^{-5/3}) = b F^{-2/3} Pi / V3,
+           with V3 = e^{2 aPerp + a3} and X = F^{2/3} e^{-a0} A0' / b.
+           On the real BI branch |X| <= 1, nonzero limiting Pi forces rho_BI -> Infinity as V3 -> 0, F -> 1, Z4 -> 0,
+           so charged solutions require charge neutrality, boundary physics, or 3D localization (lateral flux). *)
+    Module[{v3Vol, xBi, baseBi, lBiN1, rhoBiLocal, gaussJumpSignOk, biEnergyFluxId},
+      v3Vol = Exp[2 aPerpW[wC] + a3W[wC]];
+      xBi = fF[sig[wC]]^(2/3) Exp[-a0W[wC]] a0Phi'[wC] / bScale;
+      baseBi = z4F[sig[wC]] bScale^2 fF[sig[wC]]^(-5/3);
+      lBiN1 = lBiFullTargetE /. {nW[wC] -> 1};
+      rhoBiLocal = Simplify[-(D[lBiN1, a0W[wC]]) / Exp[aSum], Assumptions -> ass4];
+      biEnergyFluxId = Together[xBi (rhoBiLocal + baseBi) - bScale fF[sig[wC]]^(-2/3) dPiA0 / v3Vol];
+      gaussJumpSignOk = Global`umExactZeroQ[
+        (elA0Target + D[dPiA0, wC]) - (qEm^2 b0Const / Pi) Exp[-a0W[wC]] (chiLb[wC] chiL[wC] + chiRb[wC] chiR[wC]),
+        ass4
+      ];
+      uniformChargeObstructionOk = gaussJumpSignOk && Global`umExactZeroQ[biEnergyFluxId, ass4];
+    ];
+
     (* 2b. Exact radial Aw(w) Maxwell constraint + off-shell U(1) radial current conservation d_w J^w = 0:
            Since A_w(w) drops identically out of F_{MN}, dL/dA_w = -I q nLllDeg (chiLb chiR - chiRb chiL) = 0.
            Off-shell U(1) Noether identity proves d_w(elAw) = 0 on shell, so any normalizable bound state
@@ -543,6 +585,192 @@ Global`runSuiteA0[] := Module[
     e11Diff = Together[(-(3 kap5 / 2) elAPerp4) - (g11An - 3 kap5 t11Mat)];
     e33Diff = Together[(-3 kap5 elA34) - (g33An - 3 kap5 t33Mat)];
 
+    (* 4b. Independent unreduced 5x5 covariant metric / vierbein variation of all 4 matter sectors
+           across ALL 15 symmetric components (5 diagonal + 10 off-diagonal):
+           Avoids reusing reduced derivatives of l4Matter by varying g_E^{MN} + eps S^{(PQ)}
+           directly in the unreduced 5x5 scalar, F5, Born-Infeld determinant, and curved 4x4 Dirac
+           vierbein Lagrangians (holding raw spinors psi1, psi2 fixed; torsion-free spin-connection
+           variation drops identically by antisymmetry of Gamma^[a b c]). *)
+    Module[{epsM, symBasis, eDiag0, eInvDiag0, etaDiag = {-1, 1, 1, 1, 1},
+            dSig5 = {0, 0, 0, 0, sig'[wC]},
+            gEinOffZeroOk, tBosCov, tDirCov,
+            uL5, uR5, gLll5, gLll5c, pScale5, psi1C, psi1Bc, psi2C, psi2Bc,
+            gam5dM, dPsi1C, dPsi1Bc, dPsi2C, dPsi2Bc,
+            diracEomRules, diagChecksCov, offDiagChecksCov, pI, qI},
+      symBasis[p_, q_] := Table[
+        If[m == p && n == q, 1/2, 0] + If[m == q && n == p, 1/2, 0],
+        {m, 1, 5}, {n, 1, 5}
+      ];
+      eDiag0 = {Exp[a0W[wC]], Exp[aPerpW[wC]], Exp[aPerpW[wC]], Exp[a3W[wC]], 1};
+      eInvDiag0 = 1 / eDiag0;
+
+      (* Check all 10 off-diagonal components of the 5x5 Einstein tensor G^M_N vanish identically *)
+      gEinOffZeroOk = And @@ Flatten[Table[
+        Global`umExactZeroQ[gAn3Inv[[pI, pI]] rAn3[[pI, qI]]],
+        {pI, 1, 5}, {qI, pI + 1, 5}
+      ]];
+
+      (* Bosonic sectors (scalar + F5 + 5x5 Born-Infeld) varied directly wrt unreduced 5x5 g_E^{MN} (pI <= qI) *)
+      tBosCov = Table[
+        If[qI < pI, 0,
+          Module[{sPQ = symBasis[pI, qI], gInvEps, negDetInv, sqGEps, lScalEps, lF5Eps, lBiEps, dLBos},
+            gInvEps = gAn3Inv + epsM sPQ;
+            negDetInv = Expand[-Det[gInvEps]];
+            sqGEps = 1 / Sqrt[negDetInv];
+            lScalEps = sqGEps (-(1/2) kKinExp (dSig5 . gInvEps . dSig5) - uEffPot);
+            lF5Eps = (1/2) Sqrt[negDetInv] fF[sig[wC]]^(5/3) c4'[wC]^2;
+            lBiEps = sqGEps z4F[sig[wC]] bScale^2 fF[sig[wC]]^(-5/3) (
+              1 - Sqrt[Expand[Det[IdentityMatrix[5] + fF[sig[wC]]^(2/3) (gInvEps . fMatBiFull) / bScale]]]
+            );
+            dLBos = PowerExpand[SeriesCoefficient[lScalEps + lF5Eps + lBiEps, {epsM, 0, 1}]];
+            Simplify[(-2 / Exp[aSum]) gAn3Inv[[pI, pI]] dLBos, Assumptions -> ass4]
+          ]
+        ],
+        {pI, 1, 5}, {qI, 1, 5}
+      ];
+
+      (* Raw 4x4 curved 5D Dirac sector varied directly wrt symmetric inverse vierbein e_a^M(eps)
+         holding physical spinors psi1, psi2 fixed AND explicitly retaining the full anisotropic 3-warp
+         background spin connection Omega_M (verifying directly that the background spin-connection
+         contribution to delta e_a^M vanishes across all 15 components, while torsion-free delta Omega
+         drops identically by total antisymmetry of Gamma^[a b c]). *)
+      uL5 = {1, 0, -1, 0} / Sqrt[2];
+      uR5 = {1, 0, 1, 0} / Sqrt[2];
+      gLll5 = (qEm b0Const / Pi)^(1/4) Exp[I kY yC] Exp[-(qEm b0Const / 2) (xC - kY / (qEm b0Const))^2];
+      gLll5c = Refine[Conjugate[gLll5], Assumptions -> {qEm > 0, b0Const > 0, kY \[Element] Reals, xC \[Element] Reals, yC \[Element] Reals}];
+      pScale5 = fF[sig[wC]]^(2/3) Exp[-aSum / 2];
+      psi1C = gLll5 pScale5 (chiL[wC] uL5 + chiR[wC] uR5);
+      psi1Bc = gLll5c pScale5 (chiLb[wC] uL5 + chiRb[wC] uR5) . gam0;
+      psi2C = gLll5 pScale5 (chiR[wC] uL5 + chiL[wC] uR5);
+      psi2Bc = gLll5c pScale5 (chiRb[wC] uL5 + chiLb[wC] uR5) . gam0;
+      gam5dM = {gam0, gam1, gam2, gam3, -gam5d[[5]]};
+
+      (* Exact 3-warp Jordan-frame coordinate spin connection Omega_m = -(1/4) (E_m'/E_w) eta_mm [Gamma^m, Gamma^4] *)
+      Module[{eJVec5, eJPrimeOverEw, om1Coord, om2Coord, om1BarCoord, om2BarCoord, z4x4 = ConstantArray[0, {4, 4}],
+              omAdjFn},
+        eJVec5 = fF[sig[wC]]^(-1/3) eDiag0;
+        eJPrimeOverEw = Table[
+          Simplify[D[eJVec5[[mI]], wC] / eJVec5[[5]], Assumptions -> {fF[sig[wC]] > 0}],
+          {mI, 1, 4}
+        ];
+        om1Coord = Append[
+          Table[-(1/4) eJPrimeOverEw[[mI]] etaDiag[[mI]] (gam5d[[mI]] . gam5d[[5]] - gam5d[[5]] . gam5d[[mI]]), {mI, 1, 4}],
+          z4x4
+        ];
+        om2Coord = Append[
+          Table[-(1/4) eJPrimeOverEw[[mI]] etaDiag[[mI]] (gam5dM[[mI]] . gam5dM[[5]] - gam5dM[[5]] . gam5dM[[mI]]), {mI, 1, 4}],
+          z4x4
+        ];
+        (* Dirac adjoint of (Omega psi) is psib . (gam0 . Omega^dag . gam0); since E_m'/E_w is real, only matrix part conjugates *)
+        omAdjFn[gSet_, mIdx_] := If[mIdx == 5, z4x4,
+          -(1/4) eJPrimeOverEw[[mIdx]] etaDiag[[mIdx]] (gam0 . ConjugateTranspose[gSet[[mIdx]] . gSet[[5]] - gSet[[5]] . gSet[[mIdx]]] . gam0)
+        ];
+        om1BarCoord = Table[omAdjFn[gam5d, mI], {mI, 1, 5}];
+        om2BarCoord = Table[omAdjFn[gam5dM, mI], {mI, 1, 5}];
+
+        dPsi1C = {
+          -I (mDirac + qEm a0Phi[wC]) psi1C + om1Coord[[1]] . psi1C,
+          D[psi1C, xC] + om1Coord[[2]] . psi1C,
+          D[psi1C, yC] - I qEm b0Const xC psi1C + om1Coord[[3]] . psi1C,
+          om1Coord[[4]] . psi1C,
+          D[psi1C, wC] - I qEm aWPhi[wC] psi1C
+        };
+        dPsi1Bc = {
+          +I (mDirac + qEm a0Phi[wC]) psi1Bc + psi1Bc . om1BarCoord[[1]],
+          D[psi1Bc, xC] + psi1Bc . om1BarCoord[[2]],
+          D[psi1Bc, yC] + I qEm b0Const xC psi1Bc + psi1Bc . om1BarCoord[[3]],
+          psi1Bc . om1BarCoord[[4]],
+          D[psi1Bc, wC] + I qEm aWPhi[wC] psi1Bc
+        };
+        dPsi2C = {
+          -I (mDirac + qEm a0Phi[wC]) psi2C + om2Coord[[1]] . psi2C,
+          D[psi2C, xC] + om2Coord[[2]] . psi2C,
+          D[psi2C, yC] - I qEm b0Const xC psi2C + om2Coord[[3]] . psi2C,
+          om2Coord[[4]] . psi2C,
+          D[psi2C, wC] - I qEm aWPhi[wC] psi2C
+        };
+        dPsi2Bc = {
+          +I (mDirac + qEm a0Phi[wC]) psi2Bc + psi2Bc . om2BarCoord[[1]],
+          D[psi2Bc, xC] + psi2Bc . om2BarCoord[[2]],
+          D[psi2Bc, yC] + I qEm b0Const xC psi2Bc + psi2Bc . om2BarCoord[[3]],
+          psi2Bc . om2BarCoord[[4]],
+          D[psi2Bc, wC] + I qEm aWPhi[wC] psi2Bc
+        };
+      ];
+
+      (* Precompute raw Hermitian kinetic bilinear B^{a}{}_M = (i/2) sum_{s=1,2} [psib_s G^a_s D_M psi_s - D_M psib_s G^a_s psi_s] *)
+      Module[{kinBil, massBil, lDir0Dens, dLDir, dLDirInt, gSqLll, intG0, intG1, shiftU, degOk = True},
+        gSqLll = Simplify[gLll5 gLll5c, Assumptions -> {qEm > 0, b0Const > 0, kY \[Element] Reals, xC \[Element] Reals, yC \[Element] Reals}];
+        intG0 = Integrate[(1 / (2 Pi)) gSqLll, {kY, -Infinity, Infinity}, Assumptions -> {qEm > 0, b0Const > 0, xC \[Element] Reals}];
+        intG1 = Integrate[(1 / (2 Pi)) (kY - qEm b0Const xC) gSqLll, {kY, -Infinity, Infinity}, Assumptions -> {qEm > 0, b0Const > 0, xC \[Element] Reals}];
+        kinBil = Table[
+          Simplify[
+            (I/2) (
+              (psi1Bc . gam5d[[aI]] . dPsi1C[[mI]] - dPsi1Bc[[mI]] . gam5d[[aI]] . psi1C)
+              + (psi2Bc . gam5dM[[aI]] . dPsi2C[[mI]] - dPsi2Bc[[mI]] . gam5dM[[aI]] . psi2C)
+            ),
+            Assumptions -> {qEm > 0, b0Const > 0, fF[sig[wC]] > 0, kY \[Element] Reals, xC \[Element] Reals, yC \[Element] Reals}
+          ],
+          {aI, 1, 5}, {mI, 1, 5}
+        ];
+        massBil = Simplify[-yF[sig[wC]] (psi1Bc . psi1C + psi2Bc . psi2C),
+          Assumptions -> {qEm > 0, b0Const > 0, fF[sig[wC]] > 0, kY \[Element] Reals, xC \[Element] Reals, yC \[Element] Reals}];
+        lDir0Dens = Simplify[
+          fF[sig[wC]]^(-5/3) Exp[aSum] (fF[sig[wC]]^(1/3) Sum[eInvDiag0[[aI]] kinBil[[aI, aI]], {aI, 1, 5}] + massBil),
+          Assumptions -> Join[ass4, {kY \[Element] Reals, xC \[Element] Reals, yC \[Element] Reals}]
+        ];
+        tDirCov = Table[
+          If[qI < pI, 0,
+            Module[{sPQ = symBasis[pI, qI], dInvE, dDetTerm, dKinTerm, polyK},
+              (* delta e_a^M = (1/2) eta_aa e^a_R S^{RM} *)
+              dInvE = Table[(1/2) etaDiag[[aI]] eDiag0[[aI]] sPQ[[aI, mI]], {aI, 1, 5}, {mI, 1, 5}];
+              (* delta(1/Det[eInv]) / (1/Det[eInv]) = -Tr(e . delta eInv) = -(1/2) g_{MN} S^{MN} *)
+              dDetTerm = -(1/2) Sum[etaDiag[[aI]] eDiag0[[aI]]^2 sPQ[[aI, aI]], {aI, 1, 5}] lDir0Dens;
+              dKinTerm = fF[sig[wC]]^(-4/3) Exp[aSum] Sum[dInvE[[aI, mI]] kinBil[[aI, mI]], {aI, 1, 5}, {mI, 1, 5}];
+              dLDir = dDetTerm + dKinTerm;
+              polyK = Expand[Simplify[dLDir / gSqLll, Assumptions -> Join[ass4, {kY \[Element] Reals, xC \[Element] Reals, yC \[Element] Reals}]] /. kY -> qEm b0Const xC + shiftU];
+              If[Exponent[polyK, shiftU] > 1, degOk = False];
+              dLDirInt = Coefficient[polyK, shiftU, 0] intG0 + Coefficient[polyK, shiftU, 1] intG1;
+              Simplify[(-2 / Exp[aSum]) gAn3Inv[[pI, pI]] dLDirInt, Assumptions -> ass4]
+            ]
+          ],
+          {pI, 1, 5}, {qI, 1, 5}
+        ];
+        If[!degOk, tDirCov = ConstantArray[Indeterminate, {5, 5}]];
+      ];
+
+      (* On-shell Dirac EOM substitutions (since holding unrescaled psi fixed vs rescaled chi fixed
+         differs off-shell by a term proportional to the Dirac equations of motion elChiLb = elChiRb = 0) *)
+      diracEomRules = {
+        chiR'[wC] -> -Exp[-a0W[wC]] (mDirac + qEm a0Phi[wC]) chiL[wC] + I qEm aWPhi[wC] chiR[wC] + fF[sig[wC]]^(-1/3) yF[sig[wC]] chiR[wC],
+        chiL'[wC] -> Exp[-a0W[wC]] (mDirac + qEm a0Phi[wC]) chiR[wC] + I qEm aWPhi[wC] chiL[wC] - fF[sig[wC]]^(-1/3) yF[sig[wC]] chiL[wC],
+        chiRb'[wC] -> -Exp[-a0W[wC]] (mDirac + qEm a0Phi[wC]) chiLb[wC] - I qEm aWPhi[wC] chiRb[wC] + fF[sig[wC]]^(-1/3) yF[sig[wC]] chiRb[wC],
+        chiLb'[wC] -> Exp[-a0W[wC]] (mDirac + qEm a0Phi[wC]) chiRb[wC] - I qEm aWPhi[wC] chiLb[wC] - fF[sig[wC]]^(-1/3) yF[sig[wC]] chiLb[wC]
+      };
+
+      diagChecksCov = {
+        Global`umExactZeroQ[Together[((tBosCov[[1, 1]] + tDirCov[[1, 1]]) - t00Mat) /. diracEomRules], ass4],
+        Global`umExactZeroQ[Together[((tBosCov[[2, 2]] + tDirCov[[2, 2]]) - t11Mat) /. diracEomRules], ass4],
+        Global`umExactZeroQ[Together[((tBosCov[[3, 3]] + tDirCov[[3, 3]]) - t11Mat) /. diracEomRules], ass4],
+        Global`umExactZeroQ[Together[((tBosCov[[4, 4]] + tDirCov[[4, 4]]) - t33Mat) /. diracEomRules], ass4],
+        Global`umExactZeroQ[Together[((tBosCov[[5, 5]] + tDirCov[[5, 5]]) - twwMat) /. diracEomRules], ass4]
+      };
+      (* Check ALL 10 off-diagonal covariant matter stress components vanish identically
+         (bosonic sectors identically off-shell; Dirac after kY-integration on real stationary Aw=0 gauge) *)
+      offDiagChecksCov = Flatten[Table[
+        {
+          Global`umExactZeroQ[tBosCov[[pI, qI]], ass4],
+          Global`umExactZeroQ[
+            tDirCov[[pI, qI]] /. {chiLb -> chiL, chiRb -> chiR, aWPhi[wC] -> 0},
+            ass4
+          ]
+        },
+        {pI, 1, 5}, {qI, pI + 1, 5}
+      ]];
+      cov5x5MatterDiagOk = And @@ diagChecksCov;
+      cov5x5OffDiagZeroOk = gEinOffZeroOk && (And @@ offDiagChecksCov);
+    ];
+
     (* Explicitly verify the live electric longitudinal-vs-temporal stress split T^3_3 - T^0_0 = E^2 / Sqrt[1 - E^2/b^2]
        and that G^3_3 - G^0_0 = 3 kap5 (T^3_3 - T^0_0) is genuinely recovered by elA34 - elA04 *)
     t33MinusT00FlatE = Simplify[
@@ -588,6 +816,8 @@ Global`runSuiteA0[] := Module[
       && Global`umExactZeroQ[e00Diff, ass4]
       && Global`umExactZeroQ[e11Diff, ass4]
       && Global`umExactZeroQ[e33Diff, ass4]
+      && cov5x5MatterDiagOk
+      && cov5x5OffDiagZeroOk
       && electricT33T00Ok
       && mag2WarpTruncOk
     );
@@ -679,13 +909,13 @@ Global`runSuiteA0[] := Module[
     );
   ];
 
-  a01Ok = c4FluxOk && gaussBiOk && radialCurrentAwOk && diracEom4Ok && einstein3Warp5CompOk && bianchi4Ok && ttEqOk && gaugeScalarOk;
+  a01Ok = c4FluxOk && gaussBiOk && uniformChargeObstructionOk && radialCurrentAwOk && diracEom4Ok && einstein3Warp5CompOk && bianchi4Ok && ttEqOk && gaugeScalarOk;
   Global`umRecordTheorem[
     "A01", "SuiteA0",
-    "Simultaneous 4-sector 3-warp 12-field variation of ONE lMaster4Sector (5 Einstein eqs + BI Gauss + Aw constraint + Dirac + Bianchi)",
+    "Simultaneous 4-sector 3-warp 12-field variation + unreduced 5x5 covariant Hilbert/vierbein stress & uniform-LLL obstruction",
     a01Ok,
-    "All 5 Einstein eqs (incl. T33-T00 & 2-warp B07), filled-LLL Gauss, Aw/d_w J^w=0, 3-warp Bianchi=0, Giovannini SL",
-    "All 4 sectors and all 12 fields varied simultaneously from one executable Lagrangian"
+    "All 5 diag + 10 off-diag Einstein/matter eqs verified via unreduced 5x5 variation (incl. background spin-conn), uniform-LLL X(rho+base)-b F^-2/3 Pi/V3=0, Bianchi=0, Giovannini SL",
+    "All 4 sectors varied both from lMaster4Sector and independently via unreduced 5x5 g^{MN}/vierbein perturbations with full background spin connection (Dirac on-shell; off-diag at real Aw=0)"
   ];
 
   <|
@@ -695,8 +925,10 @@ Global`runSuiteA0[] := Module[
     "weylDiracOk" -> weylDiracOk, "commDxDyOk" -> commDxDyOk,
     "lllTransverseOk" -> lllTransverseOk, "guidingCenterHomogOk" -> guidingCenterHomogOk,
     "jzCancelOk" -> jzCancelOk, "jwRealZeroOk" -> jwRealZeroOk, "spinConnHermCancelOk" -> spinConnHermCancelOk,
-    "z4UnifiedOk" -> z4UnifiedOk,
-    "c4FluxOk" -> c4FluxOk, "gaussBiOk" -> gaussBiOk, "radialCurrentAwOk" -> radialCurrentAwOk, "diracEom4Ok" -> diracEom4Ok,
+    "z4UnifiedOk" -> z4UnifiedOk, "vacEnergyBookOk" -> vacEnergyBookOk,
+    "c4FluxOk" -> c4FluxOk, "gaussBiOk" -> gaussBiOk, "uniformChargeObstructionOk" -> uniformChargeObstructionOk,
+    "radialCurrentAwOk" -> radialCurrentAwOk, "diracEom4Ok" -> diracEom4Ok,
+    "cov5x5MatterDiagOk" -> cov5x5MatterDiagOk, "cov5x5OffDiagZeroOk" -> cov5x5OffDiagZeroOk,
     "einstein3Warp5CompOk" -> einstein3Warp5CompOk, "electricT33T00Ok" -> electricT33T00Ok,
     "mag2WarpTruncOk" -> mag2WarpTruncOk, "bianchi4Ok" -> bianchi4Ok,
     "ttEqOk" -> ttEqOk, "gaugeScalarOk" -> gaugeScalarOk, "giovanniniEquivOk" -> giovanniniEquivOk

@@ -47,7 +47,8 @@ Module[
     scriptDir, repoRoot, resultsDir, jsonOutPath, stdoutOutPath, tStart, tElapsed,
     resA0, resA, resB, resCD,
     expectedIds, expectedSeamIds, actualIds, actualSeamIds, idSetExactOk,
-    nSymPassed, nNumPassed, nKillPassed, nTotalChecks, allValid,
+    nSymPassed, nNumPassed, nKillPassed, nSharedEvidenceControls, nTotalChecks,
+    roleCounts, expectedRoleCounts, sharedEvidenceMap, expectedSharedMap, provenanceMetaOk, allValid,
     scriptFiles, scriptHashes, payloadCore, canonicalStr, payloadSha256, fullPayload,
     tmpJson, tmpStdout
   },
@@ -74,8 +75,9 @@ Module[
   Global`umWriteLine["Schema Version : step4_mathematica_v4"];
   Global`umWriteLine["Grain Floor    : A13 derives 5D EH (+1:-3, M5^3>0), non-biref Maxwell (Z_EM>0), & equal-DOF CW V_CW^{StageA}"];
   Global`umWriteLine["                 from ONE operator rho(s)=exp(-a^2/s) on n_s=2 n_f (c_s=c_f, zero bare R_5/F^2; B01 solves its slab)"];
-  Global`umWriteLine["Low-Energy PDE : S_5D = int d^4x dw Sqrt[-gJ] [ (F(sig)/(6 kap5)) R(gJ) - (1/2)(d sig)^2 - V_CW(sig)"];
+  Global`umWriteLine["Low-Energy PDE : S_5D = int d^4x dw Sqrt[-gJ] [ (F(sig)/(6 kap5)) R(gJ) - (1/2)(d sig)^2 - (V_CW(sig) + eps Z4(sig) + LamJ)"];
   Global`umWriteLine["                 - F5^2/(2*5!) + Z4(sig) b^2 (1 - Sqrt[Det[I + gJ^-1 F/b]]) + psibar((i/2)Gamma^M <->D_M - Yf(sig))psi ]"];
+  Global`umWriteLine["                 (U_E(sb) = LamJ + q5^2/2 = Lam5; Arch2 action normalization uses M5^3/Lam^3 = cPhi/(3 kap5) vs canonical 1/(3 kap5))"];
   Global`umWriteLine["Material Laws  : Unified smooth F(sig) = 1 + alpha (1 - sig^2/sb^2)^2, Z4(sig) = (1 - sig^2/sb^2)^2 (bulk dual-Meissner"];
   Global`umWriteLine["                 confinement + BI UV completion + Arch2 H=8 hard-cutoff benchmark explicit alongside Stage-A slab)"];
   Global`umWriteLine["Suites         : A0 (3-Warp 4-Sector Action, 5/5 Einstein eqs), A (12 Proofs incl. A13 Duhamel Bridge),"];
@@ -93,9 +95,9 @@ Module[
 
   Global`umRecordOpenSeam[
     "E01",
-    "Weinberg Late-Time Cosmological Constant Fine-Tuning Wall and Uniform-B0 Exterior Matching",
+    "Weinberg Late-Time CC Fine-Tuning, Vacuum Energy Bookkeeping, Uniform-B0 Shear, and Uniform-LLL Charge Obstruction",
     "OPEN_UNSOLVED",
-    "Top 5-form F5=dC4 yields conserved momentum q5 shifting U_E by +(1/2)q5^2 F^{-5/3} (A00/A01), and 5D Rindler Clausius + Bianchi yields an integration constant Lam5 (A08), while B01 fixes Lam5 by flat-slice RS matching; none of these solve Weinberg's late-time 1e-122 M_Pl^4 CC fine-tuning. In B07, a uniform infinite-extent brane magnetic field B0 produces nonzero conserved exterior shear flux J_shear(L) < 0 whose vacuum continuation grows on a decreasing RS warp unless B0 is localized in 3D or compensated by bulk/junction stress."
+    "A00 writes explicit Jordan-frame vacuum bookkeeping V_J = V_CW + eps Z4 + LamJ with U_E(sb) = LamJ + q5^2/2 = Lam5 (distinct from solving Weinberg's 1e-122 M_Pl^4 late-time CC fine-tuning). In B07, uniform infinite-extent B0 yields nonzero conserved exterior shear flux J_shear(L) < 0; fixing Lam5 at zero-field value preserves magnetic thinning within ~1e-7 while leaving a ~1.91e-4 endpoint constraint mismatch. In A01, any nonempty uniform B0 > 0 filled LLL sheet carries Pi(+inf) - Pi(-inf) > 0, forcing rho_BI -> Infinity on a regular decreasing vacuum warp via X(rho_BI + Z4 b^2 F^{-5/3}) = b F^{-2/3} Pi / V3; charged states therefore require charge neutrality, explicit boundary physics, or 3D spatial localization (lateral flux, tested in E06-1)."
   ];
   Global`umRecordOpenSeam[
     "E02",
@@ -111,9 +113,9 @@ Module[
   ];
   Global`umRecordOpenSeam[
     "E04",
-    "UV Completion Above Cutoff, Material-Law Matching, 5D Finite-Graph Refinement, and Lorentzian Positivity",
+    "UV Completion Above Cutoff, 1-Loop vs Born-Infeld Obstruction, Photon Continuum, and Material-Law Origin",
     "OPEN_EFT_BOUNDARY",
-    "Flat-background 5D TT induced gravity (r0=0) is certified ghost-free on |z|<=1 (A02/B03), with certified first real Euclidean Dirac zero at z0=4.861 (qE=2.205 Lam_B) and a sampled off-axis complex zero at |z|~29.0 outside the EFT disk. In Stage A (A13, Probe 49), the continuum proper-time proxy Maxwell cut flips sign above Q_unit=15.682 Lam^2. While B01 solves both the direct Stage-A equal-DOF J_{7/2} warped slab and the historical Arch2 H=8 hard-cutoff benchmark, deriving bulk-confining Z4(sb)=0 (motivated by Probe 28 dual-Meissner confinement rather than flat 1-loop finite-mass A13), slab F(sig)-1, and BI above B_crit=1.81 Lam^2 from one non-perturbative grain ensemble remains open, as do Stage B 5D a/ell->0 refinement, q*ell<<1 dispersion, dynamical discrete metric evolution, full coupled 5D EiBI slab solve, and Lorentzian photon reflection positivity."
+    "Hard-cutoff (x0=0.5) 5D TT induced gravity is certified ghost-free on |z|<=1 (A02/B03) with Dirac-only first real zero z0=4.861 (Peano-remainder continuum enclosure); for the smooth Stage-A kernels at x0=0.25, A13 proves zero-freedom on |z|<=1 (|K2-K2(0)|/K2(0)<=0.2183, |K0-K0(0)|/K0(0)<=0.6362) with branch threshold at z=-1 and Lorentzian Maxwell cut flip above Q_unit=15.682 Lam^2. For nonlinear EM, A05 proves Stage-A wall masses (yB=2, yF=1) yield 1 < c2/c1 < 7/4 for all u>0 (e.g. 1.409..1.623 at u=0.1..0.4), and A13 proves even at center u=0 the 1-loop sextic coefficient is 111/20 = 5.55x Born-Infeld (8th-order weights 51:58:51 vs 5:6:5), keeping BI an explicit effective assumption rather than a minimal 1-loop output. On the infinite warped Arch2 tail, the photon spectrum extends continuously to m^2 -> 0^+ (so B02 mGam1=0.3669 is a finite-box excitation level, not a strict gap), while B02's x^nu K_nu(x) DtN test (nu~4181) numerically verifies cutoff-independent 4D Coulomb response on the asymptotic exponential continuation. Deriving bulk-confining Z4(sb)=0, F(sig)-1, nonlinear BI completion, Stage B 5D refinement (probe50 hashed as sibling provenance), dynamical discrete metric evolution, and Lorentzian positivity from one non-perturbative grain ensemble remains open."
   ];
   Global`umRecordOpenSeam[
     "E05",
@@ -155,23 +157,31 @@ Module[
   nSymPassed = Count[Global`umRecords, r_ /; r["kind"] === "SYMBOLIC_THEOREM" && r["passed"]];
   nNumPassed = Count[Global`umRecords, r_ /; r["kind"] === "INDEPENDENT_NUMERIC" && r["passed"]];
   nKillPassed = Count[Global`umRecords, r_ /; r["kind"] === "MUST_FAIL_CONTROL" && r["passed"]];
+  nSharedEvidenceControls = Count[Global`umRecords, r_ /; r["shared_evidence_from"] =!= Null];
+  roleCounts = KeySort[Counts[Map[#["evidence_role"] &, Global`umRecords]]];
+  expectedRoleCounts = KeySort[<|"EXACT_IDENTITY" -> 14, "NUMERICAL_VERIFICATION" -> 13, "BENCHMARK_REPRODUCTION" -> 2, "KILL_CONTROL" -> 8|>];
+  sharedEvidenceMap = Association[Map[#["id"] -> #["shared_evidence_from"] &, Select[Global`umRecords, #["shared_evidence_from"] =!= Null &]]];
+  expectedSharedMap = <|"D02" -> "B04", "D03" -> "C05", "D05" -> "B05", "D08" -> "B02"|>;
+  provenanceMetaOk = (roleCounts === expectedRoleCounts && sharedEvidenceMap === expectedSharedMap);
   nTotalChecks = Length[Global`umRecords];
   allValid = (
     Global`umFailedCount == 0
     && idSetExactOk
     && namespaceCleanOk
+    && provenanceMetaOk
     && nSymPassed == 14
     && nNumPassed == 15
     && nKillPassed == 8
     && Length[Global`umOpenSeams] == 6
   );
 
-  Global`umBanner["STEP 4 (v4, STAGE C) MASTER SUMMARY"];
-  Global`umWriteLine["  Single-Action + Symbolic (A0+A)  : " <> ToString[nSymPassed] <> " / 14 PASS_PROVED"];
-  Global`umWriteLine["  Independent Numerics (Suites B+C): " <> ToString[nNumPassed] <> " / 15 PASS_VERIFIED_NUMERIC"];
-  Global`umWriteLine["  Paired Kill-Controls (Suite D)   : " <> ToString[nKillPassed] <> " / 8 PASS_KILL_CONTROL"];
+  Global`umBanner["STEP 4 (v4d, STAGE C) MASTER SUMMARY"];
+  Global`umWriteLine["  Single-Action + Symbolic (A0+A)  : " <> ToString[nSymPassed] <> " / 14 PASS_PROVED (EXACT_IDENTITY)"];
+  Global`umWriteLine["  Independent Numerics (Suites B+C): " <> ToString[nNumPassed] <> " / 15 PASS_VERIFIED_NUMERIC (incl. 2 BENCHMARK_REPRODUCTION)"];
+  Global`umWriteLine["  Paired Kill-Controls (Suite D)   : " <> ToString[nKillPassed] <> " / 8 PASS_KILL_CONTROL (" <> ToString[nSharedEvidenceControls] <> " shared-evidence, " <> ToString[nKillPassed - nSharedEvidenceControls] <> " independent)"];
   Global`umWriteLine["  Explicit Open Seams (Suite E)    : " <> ToString[Length[Global`umOpenSeams]] <> " / 6 DOCUMENTED"];
   Global`umWriteLine["  Exact Expected ID-Set Verified   : " <> ToString[idSetExactOk]];
+  Global`umWriteLine["  Provenance Meta & Roles Verified : " <> ToString[provenanceMetaOk]];
   Global`umWriteLine["  Namespace Clean (0 Global Leaks) : " <> ToString[namespaceCleanOk]];
   Global`umWriteLine["  Failed Checks                    : " <> ToString[Global`umFailedCount]];
   Global`umWriteLine["  Overall RUN_VALID                : " <> ToString[allValid]];
@@ -190,15 +200,20 @@ Module[
   payloadCore = Catch[
     Global`umSanitizeJsonStrict[<|
       "schema_version" -> "step4_mathematica_v4",
+      "schema_revision" -> "v4d",
       "wolfram_version" -> $Version,
       "run_valid" -> allValid,
       "id_set_exact_ok" -> idSetExactOk,
+      "provenance_meta_ok" -> provenanceMetaOk,
+      "shared_evidence_map" -> sharedEvidenceMap,
       "namespace_clean_ok" -> namespaceCleanOk,
       "leaked_global_symbols" -> leakedGlobals,
       "counts" -> <|
         "symbolic_passed" -> nSymPassed,
         "numeric_passed" -> nNumPassed,
         "kill_controls_passed" -> nKillPassed,
+        "shared_evidence_controls" -> nSharedEvidenceControls,
+        "evidence_role_counts" -> roleCounts,
         "total_checks" -> nTotalChecks,
         "failed" -> Global`umFailedCount,
         "open_seams_documented" -> Length[Global`umOpenSeams]
@@ -209,7 +224,7 @@ Module[
       "open_seams" -> Global`umOpenSeams,
       "suite_a0_metrics" -> resA0,
       "suite_a_metrics" -> resA,
-      "suite_b_metrics" -> KeyDrop[resB, {"refJsonSha256"}],
+      "suite_b_metrics" -> KeyDrop[resB, {"refJsonSha256", "matchedD07Input"}],
       "suite_cd_metrics" -> resCD
     |>],
     "umJsonError"

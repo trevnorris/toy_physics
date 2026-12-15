@@ -30,15 +30,17 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     glNodesWeights, evalBvInducedGravity, evalEibiSlabAndRad, evalPalatini4dVs5d,
     solveGaugeScalarSL, evalSlabStability, solveCoupledBiBackreaction, evalLiteratureBenchmarks,
     (* Outputs *)
-    archRes, slabOut, slabArr, slabArr201, ops401Saved, ops201Saved, phOut, stageASlabOut, b01Ok,
+    archRes, slabOut, slabArr, slabArr201, ops401Saved, ops201Saved, phOut, phOut201, stageASlabOut, b01Ok,
     mrDiagH8, mrRatioBench, mD0GevEst, cLKeep, cRKeep, evalsKeep,
-    effPowSingle, effPowStaple, stapleZeroCancel, chargeUnivDiff, b02Ok,
-    bvOut, b03Ok, eibiOut, b04Ok, palOut, b05Ok,
+    effPowSingle, effPowStaple, stapleZeroCancel, chargeUnivDiff,
+    dtnOut, diracConvOut, quarticConvOut, b02Ok,
+    bvOut, maxNzAbs, b03Ok, eibiOut, b04Ok, palOut, b05Ok,
     stabOut, b06Ok, biBackOut, b07Ok,
     legArchRes, legSlabOut, legPhOut,
     p43Path, p44Path, p49Path, p50Path, p43Sha, p44Sha, p49Sha, p50Sha,
     p43Json, p44Json, p49Json, p43Slab, p44Slab, p44Bv, p44Eibi, p44Pal, p49B, p49Cands, p49C025, p49C050,
-    legacyChecks, stageAChecks, stageACompList, legacyCompList, maxLegacyRelErr, maxStageARelErr, b08Ok,
+    legacyChecks, stageAChecks, quadZ4ConvChecks, stageACompList, legacyCompList, quadZ4CompList,
+    maxLegacyRelErr, maxStageARelErr, maxQuadZ4RelDiff, b08Ok,
     litOut, b09Ok
   },
 
@@ -621,7 +623,8 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
       "cPhWarped" -> cPhW, "cF1Warped" -> cF1W,
       "mD0" -> sv[[-1]], "mD1" -> sv[[-2]], "meanWL" -> meanWL, "meanWR" -> meanWR, "stdWL" -> stdWL,
       "qLOverG4" -> qLOverG4, "qROverG4" -> qROverG4, "qLBoxOverG4" -> qLBoxOverG4,
-      "cL" -> cL, "cR" -> cR, "evalsKeep" -> Take[evals, nKeep]
+      "cL" -> cL, "cR" -> cR, "evalsKeep" -> Take[evals, nKeep],
+      "diracWL" -> wL, "diracWR" -> wR, "diracRhoL" -> rhoL, "diracRhoR" -> rhoR, "diracDw" -> dwF
     |>
   ];
 
@@ -713,6 +716,9 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
       "slab" -> <|
         "z4Power" -> z4Power,
         "hTarget" -> arch2HTarget, "nHalf" -> 401, "cPhiFlat" -> cPhi,
+        "arch2ActionNormFactorCPhi" -> cPhi,
+        "m5CubedOverLam3Arch2" -> cPhi / (3.0 solW["kap5"]),
+        "m5CubedOverLam3Canon" -> 1.0 / (3.0 solW["kap5"]),
         "kap5" -> solW["kap5"], "alphaInd" -> solW["alphaInd"], "eps" -> solW["eps"],
         "kAds" -> solW["kAds"], "lam5" -> solW["lam5"], "iTotBox" -> solW["iTotBox"], "iTot" -> solW["iTot"],
         "iBulk" -> solW["iBulk"], "iSlabJ" -> solW["iFJRaw"]/iFFlat, "fBulk" -> solW["fBulk"],
@@ -790,6 +796,7 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
       "m5PhysCubed" -> m5PhysTot, "kap5Phys" -> kap5PhysA,
       "c4Red" -> c4A, "c4MatchErrVsA13" -> Abs[c4A - resA["stageAC4x025"]],
       "hGradEPhys" -> solA401["hGradE"], "hGradERed" -> solA401["hGradE"] / scaleWPhys,
+      "hGradEPhysN201" -> solA201["hGradE"], "kAdsPhysN201" -> solA201["kAds"],
       "kAdsPhys" -> solA401["kAds"], "lam5Phys" -> solA401["lam5"],
       "iTotPhys" -> solA401["iTot"], "odeResid" -> solA401["odeResid"],
       "maxAbsSOverSb" -> solA401["maxAbsSOverPhiInf"],
@@ -837,16 +844,17 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     "Warped Arch2 H=8 phenomenological slab (Z4=u^2) + physical Stage-A J_{7/2} minimal-EH warped slab & SL stability",
     b01Ok,
     "Arch2 Lam/M5=" <> Global`umFmtReal[slabOut["lamSlabOverM5"], 6] <>
-    " (|s|/sb<=" <> Global`umFmtReal[slabOut["maxAbsSOverSb"], 6] <> ")" <>
+    " (cPhi=" <> Global`umFmtReal[slabOut["cPhiFlat"], 4] <> ", |s|/sb<=" <> Global`umFmtReal[slabOut["maxAbsSOverSb"], 6] <> ")" <>
     "; StageA_phys H=" <> Global`umFmtReal[stageASlabOut["hGradEPhys"], 4] <>
     ", ham401=" <> Global`umFmtReal[stageASlabOut["hamRelK2N401"], 2] <>
     " (" <> Global`umFmtReal[stageASlabOut["hamReduction201To401"], 1] <> "x), m_phys^2=" <>
     Global`umFmtReal[stageASlabOut["scalarMinM2PhysN401"], 3],
-    "Arch2 uses phenomenological hard-cutoff CW + F(s) + unclipped Z4=u^2; StageA_phys uses (4pi)^{-5/2} consistently (N_slab=1, N_bulk=35 at 20x)"
+    "Arch2 uses phenomenological hard-cutoff CW + F(s) + Z4=u^2 with overall action normalization M5^3/Lam^3=cPhi/(3 kap5); StageA_phys uses canonical 1/(3 kap5) with (4pi)^{-5/2} consistently (N_slab=1, N_bulk=35 at 20x)"
   ];
 
   (* --------------------------------------------------------------------------
-     B02: Warped Photon (Unified Z4=u^2) & Dirac SVD (stdWL diagnostic only, consistent with E03)
+     B02: Warped Photon (Unified Z4=u^2), Quartic Convergence, Infinite-Exterior
+          x^nu K_nu(x) Bessel DtN Test, & Dirac Grid Refinement (stdWL diagnostic only)
      -------------------------------------------------------------------------- *)
   mrDiagH8 = phOut["mD0"] phOut["stdWL"];
   mrRatioBench = mrDiagH8 / electronMrBench;
@@ -866,7 +874,194 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     stapleZeroCancel = Abs[cLKeep[[1]] - cRKeep[[1]]];
   ];
 
-  (* Consistent with E03: stdWL is reported strictly as an ungated w-localization diagnostic *)
+  (* Quartic photon zero-mode integral I4 = int Z4 F e^{-4A} dw on infinite zero-field Arch2 tail *)
+  Module[{sH = slabArr["s"], aH = slabArr["aVec"], fH = slabArr["fVec"], iw = slabArr["intW"],
+          z4H, i4Box, tailExp, i4Tail},
+    z4H = (1.0 - (sH/cwSb)^2)^2;
+    i4Box = 2.0 (iw . (z4H fH Exp[-4.0 aH]));
+    tailExp = 2.0 slabArr["betaExt"] - 4.0 slabArr["kAds"];
+    i4Tail = 2.0 z4H[[-1]] fH[[-1]] Exp[-4.0 aH[[-1]]] / Max[tailExp, 10.0^-12];
+    quarticConvOut = <|
+      "i2Box" -> phOut["iGamBox"], "i2Tot" -> phOut["iGamTot"],
+      "i4Box" -> i4Box, "i4TailEst" -> i4Tail, "i4Tot" -> i4Box + i4Tail,
+      "tailExponent2BetaMinus4k" -> tailExp
+    |>;
+  ];
+
+  (* Live infinite-exterior x^nu K_nu(x) Bessel DtN photon response (varying L = 14, 16, 20):
+     Even though the infinite warped tail has continuous spectrum down to m^2 = 0^+ (so mGam1 = 0.3669 is
+     a finite-box level / resonance, not a strict positive mass gap), nu = 1 + beta/k ~ 4180.7 suppresses
+     continuum leakage onto brane sources as O(q^{2 nu}), preserving cutoff-independent 4D 1/q^2 Coulomb force. *)
+  Module[{kAdsD = slabArr["kAds"], betaD = slabArr["betaExt"], alphaD = slabArr["alphaInd"],
+          nuD, knuRatioDebye, maxDebyeErr, interpSD, interpAD,
+          wLD = phOut["diracWL"], wRD = phOut["diracWR"],
+          rLD = phOut["diracRhoL"] phOut["diracDw"], rRD = phOut["diracRhoR"] phOut["diracDw"],
+          solveDtnAt, qList = {10.0^-4, 10.0^-2, 0.05, 0.1, 0.3, 1.0},
+          dtn14, dtn16, dtn20, neum20, dir20, i2Inf = phOut["iGamTot"],
+          relDiff16vs20, relDiff14vs20, relDiffDtnVsNeum20, relDiffDtnVsDir20, kIrDtn20},
+    nuD = 1.0 + betaD / kAdsD;
+    (* Zero-cancellation 5-order Riccati-Debye expansion for K_{nu-1}(x) / K_nu(x) *)
+    knuRatioDebye[nuV_, xV_] := Module[{sq, t, t2, c1, c2, c3, c4, c5},
+      sq = Sqrt[1.0 + (xV / nuV)^2];
+      t = 1.0 / sq;
+      t2 = t^2;
+      c1 = 0.5;
+      c2 = t (5.0 t2 - 1.0) / (8.0 nuV);
+      c3 = t2 (15.0 t2^2 - 12.0 t2 + 1.0) / (8.0 nuV^2);
+      c4 = (t t2) (1105.0 t2^3 - 1547.0 t2^2 + 531.0 t2 - 25.0) / (128.0 nuV^3);
+      c5 = (t2^2) (1695.0 t2^4 - 3390.0 t2^3 + 2124.0 t2^2 - 426.0 t2 + 13.0) / (32.0 nuV^4);
+      xV / (nuV (sq + 1.0)) + (xV t2 / nuV^2) (c1 + c2 + c3 + c4 + c5)
+    ];
+    (* Verify Debye formula directly against 50-digit Wolfram BesselK across the full production x range (up to x ~ 4113.1 at L=20, q=1) *)
+    Module[{xMaxProd = 1.0 Exp[-slabArr["aVec"][[-1]]] / kAdsD},
+      maxDebyeErr = Max[Table[
+        Module[{nuExact = SetPrecision[nuD, 50], xExact = SetPrecision[xT, 50], refR, gotR},
+          refR = N[BesselK[nuExact - 1, xExact] / BesselK[nuExact, xExact], 20];
+          gotR = knuRatioDebye[nuD, xT];
+          Abs[gotR - refR] / Max[Abs[refR], 10.0^-30]
+        ],
+        {xT, {10.0^-6, 10.0^-2, 1.0, 100.0, xMaxProd, 5000.0}}
+      ]];
+    ];
+
+    interpSD = Interpolation[Transpose[{slabArr["w"], slabArr["s"]}], InterpolationOrder -> 3];
+    interpAD = Interpolation[Transpose[{slabArr["w"], slabArr["aVec"]}], InterpolationOrder -> 3];
+
+    solveDtnAt[lBox_, qVal_, bcMode_String] := Module[
+      {nH = Round[20 lBox], xG, dxG, nG, sG, aG, zG, wG, pG,
+       xH, sH2, aH2, zH2, wH2, pMid, wts, diag, off, xL, gamR, spMat,
+       depositFn, rhoLVec, rhoRVec, rhoNeuVec, solL, solNeu},
+      xG = N[Subdivide[-lBox, lBox, 2 nH]];
+      dxG = (2.0 lBox) / (2 nH);
+      nG = Length[xG];
+      sG = interpSD /@ Abs[xG];
+      aG = interpAD /@ Abs[xG];
+      zG = (1.0 - (sG/cwSb)^2)^2;
+      wG = zG (1.0 + alphaD zG)^(-1.0/3.0);
+      pG = wG Exp[2.0 aG];
+      xH = 0.5 (Most[xG] + Rest[xG]);
+      sH2 = interpSD /@ Abs[xH];
+      aH2 = interpAD /@ Abs[xH];
+      zH2 = (1.0 - (sH2/cwSb)^2)^2;
+      wH2 = zH2 (1.0 + alphaD zH2)^(-1.0/3.0);
+      pMid = wH2 Exp[2.0 aH2];
+
+      wts = ConstantArray[dxG, nG];
+      wts[[1]] = 0.5 dxG; wts[[-1]] = 0.5 dxG;
+      diag = ConstantArray[0.0, nG];
+      diag[[1 ;; nG - 1]] += pMid / dxG;
+      diag[[2 ;; nG]] += pMid / dxG;
+      diag += (qVal^2) wG wts;
+      off = -pMid / dxG;
+      Which[
+        bcMode === "dtn",
+        xL = qVal Exp[-aG[[-1]]] / kAdsD;
+        gamR = kAdsD xL knuRatioDebye[nuD, xL];
+        diag[[1]] += pG[[1]] gamR;
+        diag[[-1]] += pG[[-1]] gamR,
+        bcMode === "dirichlet",
+        diag[[1]] += 10.0^30;
+        diag[[-1]] += 10.0^30
+      ];
+      spMat = SparseArray[{Band[{1, 1}] -> diag, Band[{1, 2}] -> off, Band[{2, 1}] -> off}, {nG, nG}];
+      depositFn[wf_, rf_] := Module[{rhs = ConstantArray[0.0, nG], iK, idx, frac},
+        Do[
+          If[Abs[wf[[iK]]] <= lBox,
+            idx = Clip[Floor[(wf[[iK]] - xG[[1]]) / dxG] + 1, {1, nG - 1}];
+            frac = (wf[[iK]] - xG[[idx]]) / dxG;
+            rhs[[idx]] += rf[[iK]] (1.0 - frac);
+            rhs[[idx + 1]] += rf[[iK]] frac;
+          ],
+          {iK, 1, Length[wf]}
+        ];
+        rhs
+      ];
+      rhoLVec = depositFn[wLD, rLD];
+      rhoRVec = depositFn[wRD, rRD];
+      rhoNeuVec = rhoLVec - rhoRVec;
+      solL = LinearSolve[spMat, rhoLVec];
+      solNeu = LinearSolve[spMat, rhoNeuVec];
+      {rhoLVec . solL, rhoNeuVec . solNeu}
+    ];
+
+    dtn14 = Map[solveDtnAt[14.0, #, "dtn"] &, qList];
+    dtn16 = Map[solveDtnAt[16.0, #, "dtn"] &, qList];
+    dtn20 = Map[solveDtnAt[20.0, #, "dtn"] &, qList];
+    neum20 = Map[solveDtnAt[20.0, #, "neumann"] &, qList];
+    dir20 = Map[solveDtnAt[20.0, #, "dirichlet"] &, qList];
+
+    Module[{relMaxElem, band14, band16, band20, bandN20, bandD20},
+      relMaxElem[aL_, bL_] := Max[MapThread[Abs[#1 - #2] / Max[Abs[#2], 10.0^-30] &, {Flatten[aL], Flatten[bL]}]];
+      (* Physical well-conditioned band q in {0.01, 0.05, 0.1, 0.3, 1.0}; q = 1e-4 tests IR 1/(I2 q^2) pole *)
+      band14 = Rest[dtn14]; band16 = Rest[dtn16]; band20 = Rest[dtn20]; bandN20 = Rest[neum20]; bandD20 = Rest[dir20];
+      relDiff16vs20 = relMaxElem[band16, band20];
+      relDiff14vs20 = relMaxElem[band14, band20];
+      relDiffDtnVsNeum20 = relMaxElem[band20, bandN20];
+      relDiffDtnVsDir20 = relMaxElem[band20, bandD20];
+      kIrDtn20 = (qList[[1]]^2) dtn20[[1, 1]] i2Inf;
+      dtnOut = <|
+        "nuExterior" -> nuD,
+        "xMaxProdL20Q1" -> 1.0 Exp[-slabArr["aVec"][[-1]]] / kAdsD,
+        "maxDebyeRelErrVsBesselK50" -> maxDebyeErr,
+        "qGrid" -> qList,
+        "kIrAtQ1eMinus4" -> kIrDtn20,
+        "relDiffL16VsL20AtQ1eMinus4" -> relMaxElem[dtn16[[1]], dtn20[[1]]],
+        "gLLAtQ0p1L20Dtn" -> dtn20[[4, 1]],
+        "gNeuAtQ0p1L20Dtn" -> dtn20[[4, 2]],
+        "maxRelDiffL14VsL20Dtn" -> relDiff14vs20,
+        "maxRelDiffL16VsL20Dtn" -> relDiff16vs20,
+        "maxRelDiffDtnVsNeumL20" -> relDiffDtnVsNeum20,
+        "maxRelDiffDtnVsDirL20" -> relDiffDtnVsDir20
+      |>;
+    ];
+  ];
+
+  (* Dirac staggered-grid convergence check (n = 640, 1280, 2560) via exact bidiagonal inverse iteration *)
+  Module[{evalDiracMassN, m640, m1280, m2560},
+    evalDiracMassN[nInt_Integer] := Module[
+      {wH = slabArr["w"], sH = slabArr["s"], aH = slabArr["aVec"],
+       wF, dwF, wMid, iS, iA, sMid, aF, aMid, fMid, emF, emMid, mEff,
+       dVec, bVec, bSp, btSp, lfU, lfL, uV, vV, sigM, resU, resV},
+      wF = N[Subdivide[-cwLBase, cwLBase, nInt]];
+      dwF = (2.0 cwLBase) / nInt;
+      wMid = 0.5 (Most[wF] + Rest[wF]);
+      iS = Interpolation[Transpose[{wH, sH}], InterpolationOrder -> 1];
+      iA = Interpolation[Transpose[{wH, aH}], InterpolationOrder -> 1];
+      sMid = Sign[wMid] (iS /@ Abs[wMid]);
+      aF = iA /@ Abs[wF];
+      aMid = iA /@ Abs[wMid];
+      fMid = fCovVec[sMid, slabArr["alphaInd"]];
+      emF = Exp[0.5 aF]; emMid = Exp[0.5 aMid];
+      mEff = cwDiracMb (1.0 - 2.0 (sMid/cwSb)^2) fMid^(-1.0/3.0);
+      dVec = emMid (-1.0/dwF + 0.5 mEff) Most[emF];
+      bVec = Most[emMid] (1.0/dwF + 0.5 Most[mEff]) emF[[2 ;; -2]];
+      bSp = SparseArray[{Band[{1, 1}] -> dVec, Band[{1, 2}] -> bVec}, {nInt, nInt}];
+      btSp = Transpose[bSp];
+      lfU = LinearSolve[bSp]; lfL = LinearSolve[btSp];
+      uV = ConstantArray[1.0 / Sqrt[N[nInt]], nInt];
+      Do[
+        vV = lfU[uV]; vV = vV / Norm[vV];
+        uV = lfL[vV]; uV = uV / Norm[uV],
+        {8}
+      ];
+      sigM = 1.0 / Norm[lfU[uV]];
+      resU = Norm[bSp . vV - sigM uV];
+      resV = Norm[btSp . uV - sigM vV];
+      <|"nIntervals" -> nInt, "mD0" -> sigM, "maxSvdResid" -> Max[resU, resV]|>
+    ];
+    m640 = evalDiracMassN[640];
+    m1280 = evalDiracMassN[1280];
+    m2560 = evalDiracMassN[2560];
+    diracConvOut = <|
+      "n640" -> m640, "n1280" -> m1280, "n2560" -> m2560,
+      "relShift640To1280" -> Abs[m1280["mD0"] - m640["mD0"]] / m1280["mD0"],
+      "relShift1280To2560" -> Abs[m2560["mD0"] - m1280["mD0"]] / m2560["mD0"],
+      "convRatioStepHalf" -> Abs[m1280["mD0"] - m640["mD0"]] / Max[Abs[m2560["mD0"] - m1280["mD0"]], 10.0^-30]
+    |>;
+  ];
+
+  (* Consistent with E03: stdWL is reported strictly as an ungated w-localization diagnostic.
+     mGam1 = 0.3669 is reported as a finite-box level / brane resonance (no strict positive gap on infinite tail). *)
   b02Ok = (
     Abs[phOut["mGam0SqRaw"]] < 10.0^-11
     && phOut["mGam1"] > 0.25
@@ -874,21 +1069,35 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     && Abs[phOut["qROverG4"] - 1.0] < 10.0^-6
     && chargeUnivDiff < 10.0^-11
     && Abs[phOut["qLBoxOverG4"] - 1.0] < 10.0^-6
+    && quarticConvOut["tailExponent2BetaMinus4k"] > 2.0
+    && quarticConvOut["i4TailEst"] < 10.0^-12
+    && dtnOut["maxDebyeRelErrVsBesselK50"] < 10.0^-14
+    && Abs[dtnOut["kIrAtQ1eMinus4"] - 1.0] < 10.0^-5
+    && dtnOut["maxRelDiffL14VsL20Dtn"] < 10.0^-9
+    && dtnOut["maxRelDiffL16VsL20Dtn"] < 10.0^-10
+    && dtnOut["maxRelDiffDtnVsNeumL20"] < 10.0^-14
+    && dtnOut["maxRelDiffDtnVsDirL20"] < 10.0^-9
     && 0.0 < phOut["mD0"] < 10.0^-5
+    && diracConvOut["n640"]["maxSvdResid"] < 10.0^-12
+    && diracConvOut["n1280"]["maxSvdResid"] < 10.0^-12
+    && diracConvOut["n2560"]["maxSvdResid"] < 10.0^-12
+    && Abs[diracConvOut["n640"]["mD0"] - phOut["mD0"]] / phOut["mD0"] < 10.0^-6
+    && diracConvOut["relShift1280To2560"] < 0.01
+    && diracConvOut["convRatioStepHalf"] > 3.0
     && Abs[effPowSingle - 2.0] < 0.01
     && effPowStaple > 12.0
     && stapleZeroCancel < 10.0^-11
   );
   Global`umRecordNumeric[
     "B02", "SuiteB",
-    "Warped H=8 unified-Z4 photon zero mode, staggered Dirac SVD, 12-digit charge universality, and R=30..50 slopes",
+    "Warped H=8 unified-Z4 photon zero mode (I4 conv + infinite-exterior Bessel DtN), Dirac grid conv, & R=30..50 slopes",
     b02Ok,
-    "mGam0Sq=" <> Global`umFmtReal[phOut["mGam0SqRaw"], 2] <>
-    ", mGam1=" <> Global`umFmtReal[phOut["mGam1"], 4] <>
-    ", |qL-qR|=" <> Global`umFmtReal[chargeUnivDiff, 2] <>
-    ", mD0=" <> Global`umFmtReal[phOut["mD0"], 4] <>
-    ", stdWL=" <> Global`umFmtReal[phOut["stdWL"], 4],
-    "Unified Z4=(1-s^2/sb^2)^2 photon eig + 640x640 Dirac SVD; stdWL is w-width diagnostic only (see E03)"
+    "mGam1_box=" <> Global`umFmtReal[phOut["mGam1"], 4] <>
+    ", I4=" <> Global`umFmtReal[quarticConvOut["i4Box"], 5] <>
+    ", DtN_L16v20=" <> Global`umFmtReal[dtnOut["maxRelDiffL16VsL20Dtn"], 2] <>
+    ", DtNvNeum=" <> Global`umFmtReal[dtnOut["maxRelDiffDtnVsNeumL20"], 2] <>
+    ", mD0(640->2560)=" <> Global`umFmtReal[diracConvOut["n640"]["mD0"], 4] <> "->" <> Global`umFmtReal[diracConvOut["n2560"]["mD0"], 4],
+    "Infinite warped tail has no strict mass gap (mGam1 is a finite-box excitation level); on the asymptotic exponential continuation, exact x^nu K_nu(x) DtN (nu~4181, Debye checked to x=5000) numerically verifies cutoff-independent 4D Coulomb response across L=14..20 and Neumann/Dirichlet BCs; stdWL diagnostic only (E03)"
   ];
 
   (* --------------------------------------------------------------------------
@@ -910,7 +1119,8 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
       nzD256, minD256, nzD512, nzS256, minS256, nzS512, nzM256, minM256, nzM512,
       zZeroD, qZeroD, zOffAxisD, zOffAxisAbs, kScalZ100, kMultZ10,
       realScanMinBeforeZ0, lipBoundF1, lipBoundF2, fAt480, fAt490, fpMaxWin,
-      fHighPrec480, fHighPrec490, quadDiff48vs96, analyticUniqOk, firstRealZeroCertified,
+      fHighPrec480, fHighPrec490, peanoErr480, peanoErr490, peanoLower480, peanoUpper490,
+      quadDiff48vs96, analyticUniqOk, firstRealZeroCertified,
       i120, i320, i520, m53D1, m53S1, m53M1, m5CubedTgt, nBDSame, nBDFiner, nBMFiner, zSym
     },
     {glX, glW} = glNodesWeights[48];
@@ -949,13 +1159,17 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     m53S1 = (1.0/6.0) i520 / (4.0 N[Pi])^2.5;
     m53M1 = m53D1 + 4.0 m53S1;
 
-    (* Continuum-certified uniqueness + 30-digit NIntegrate sign enclosure + L1/L2 Lipschitz scan:
+    (* Continuum-certified uniqueness + rigorous Peano-remainder midpoint sign enclosure + L1/L2 Lipschitz scan:
        1. Symbolic IBP on u = xi(1-xi) converts K_Dirac(z)/z into int_0^1 (4u - 1/2) I_{5/2}(x0 + z u) dxi / pref.
        2. Exact symbolic identity d/da [a I_{3/2}(a)/I_{5/2}(a)] = e^{-a} (I_{3/2}(a) - I_{5/2}(a)) / I_{5/2}(a)^2 > 0
           implies psi(u) = u I_{3/2}(x0 + z u)/I_{5/2}(x0 + z u) is strictly increasing in u for all z >= 0,
           so d/dz [f(z) / I_{5/2}(x0 + z/8)] < 0 strictly on [0, Infinity) => AT MOST ONE positive real root globally.
-       3. 30-digit adaptive NIntegrate certifies f(4.80) > 0 > f(4.90), and gl48 vs gl96 agrees to < 1e-15. *)
-    Module[{xiA, zA, x0A, aA, i32S, i52S, i72S, ibpIdentOk, monoRatOk, i52HP, fExactHP, glX96, glW96, glU96, kDirac96},
+       3. Exact symbolic 2nd derivative g''(xi) gives analytical sup bound M2(z) = 8 I_{5/2}(1/2) + 9 z I_{3/2}(1/2) + (1/2) z^2 I_{1/2}(1/2);
+          composite midpoint rule on M = 2000 subintervals at 30-digit precision satisfies the exact Peano remainder
+          |int_0^1 g(xi) dxi - S_M(g)| <= M2(z) / (24 M^2 pref), rigorously enclosing f(4.80) > 0 > f(4.90). *)
+    Module[{xiA, zA, x0A, aA, i12S, i32S, i52S, i72S, ibpIdentOk, monoRatOk, g2DerivOk,
+            i52HP, midRuleHP, m2BoundFn, mSub = 2000, glX96, glW96, glU96, kDirac96},
+      i12S[a_] := Sqrt[Pi / a] Erfc[Sqrt[a]];
       i32S[a_] := 2 (Exp[-a] - Sqrt[Pi a] Erfc[Sqrt[a]]);
       i52S[a_] := (2/3) (Exp[-a] - a i32S[a]);
       i72S[a_] := (2/5) (Exp[-a] - a i52S[a]);
@@ -971,16 +1185,29 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
         Together[D[aA i32S[aA] / i52S[aA], aA] - Exp[-aA] (i32S[aA] - i52S[aA]) / i52S[aA]^2],
         aA > 0
       ];
-      analyticUniqOk = ibpIdentOk && monoRatOk;
+      g2DerivOk = Global`umExactZeroQ[
+        D[(4 xiA (1 - xiA) - 1/2) i52S[1/2 + zA xiA (1 - xiA)], {xiA, 2}] -
+        (
+          -8 i52S[1/2 + zA xiA (1 - xiA)]
+          - zA (9 - 40 xiA + 40 xiA^2) i32S[1/2 + zA xiA (1 - xiA)]
+          + (4 xiA (1 - xiA) - 1/2) zA^2 (1 - 2 xiA)^2 i12S[1/2 + zA xiA (1 - xiA)]
+        ),
+        {zA > 0, 0 < xiA < 1}
+      ];
+      analyticUniqOk = ibpIdentOk && monoRatOk && g2DerivOk;
 
       i52HP[a_] := (2/3) (Exp[-a] - 2 a (Exp[-a] - Sqrt[Pi a] Erfc[Sqrt[a]]));
-      fExactHP[zr_] := NIntegrate[
-        (4 xiA (1 - xiA) - 1/2) i52HP[1/2 + zr xiA (1 - xiA)],
-        {xiA, 0, 1},
-        WorkingPrecision -> 30, AccuracyGoal -> 24, PrecisionGoal -> 20
-      ] / (2 (4 Pi)^(5/2));
-      fHighPrec480 = N[fExactHP[48/10], 16];
-      fHighPrec490 = N[fExactHP[49/10], 16];
+      midRuleHP[zr_] := Module[{pts = N[(Range[mSub] - 1/2) / mSub, 30], uPts},
+        uPts = pts (1 - pts);
+        N[Total[(4 uPts - 1/2) i52HP[1/2 + zr uPts]] / (mSub 2 (4 Pi)^(5/2)), 20]
+      ];
+      m2BoundFn[zr_] := N[(8 i52S[1/2] + 9 zr i32S[1/2] + (1/2) zr^2 i12S[1/2]) / (24 mSub^2 2 (4 Pi)^(5/2)), 20];
+      fHighPrec480 = N[midRuleHP[48/10], 16];
+      fHighPrec490 = N[midRuleHP[49/10], 16];
+      peanoErr480 = N[m2BoundFn[48/10], 16];
+      peanoErr490 = N[m2BoundFn[49/10], 16];
+      peanoLower480 = fHighPrec480 - peanoErr480;
+      peanoUpper490 = fHighPrec490 + peanoErr490;
 
       {glX96, glW96} = glNodesWeights[96];
       glU96 = glX96 (1.0 - glX96);
@@ -1015,7 +1242,7 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
       monoWinOk = (fpMaxWin < -0.5 lipBoundF2 dzWin) && (fAt480 > 0.0) && (fAt490 < 0.0);
       firstRealZeroCertified = (
         analyticUniqOk && quadDiff48vs96 < 10.0^-15
-        && fHighPrec480 > 0.0 && fHighPrec490 < 0.0
+        && peanoLower480 > 0.0 && peanoUpper490 < 0.0
         && pos1Ok && pos2Ok && monoWinOk
       );
 
@@ -1041,6 +1268,8 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
       "lipBoundF1" -> lipBoundF1, "lipBoundF2" -> lipBoundF2,
       "fAt480" -> fAt480, "fAt490" -> fAt490, "fpMaxWin480To490" -> fpMaxWin,
       "fHighPrec480" -> fHighPrec480, "fHighPrec490" -> fHighPrec490,
+      "peanoErrBound480" -> peanoErr480, "peanoErrBound490" -> peanoErr490,
+      "peanoLowerBound480" -> peanoLower480, "peanoUpperBound490" -> peanoUpper490,
       "quadDiff48vs96" -> quadDiff48vs96, "analyticUniquenessProved" -> analyticUniqOk,
       "firstRealZeroCertified" -> firstRealZeroCertified,
       "zZeroDirac" -> zZeroD, "qZeroDirac" -> qZeroD,
@@ -1052,10 +1281,10 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
   ];
 
   bvOut = evalBvInducedGravity[slabOut["m5OverLamSlab"]];
+  maxNzAbs = Max[Abs[{bvOut["nzD256"], bvOut["nzD512"], bvOut["nzS256"], bvOut["nzS512"], bvOut["nzM256"], bvOut["nzM512"]}]];
+  bvOut = Append[bvOut, "maxNzAbs" -> maxNzAbs];
   b03Ok = (
-    Abs[bvOut["nzD256"]] < 10.0^-12 && Abs[bvOut["nzD512"]] < 10.0^-12
-    && Abs[bvOut["nzS256"]] < 10.0^-12 && Abs[bvOut["nzS512"]] < 10.0^-12
-    && Abs[bvOut["nzM256"]] < 10.0^-12 && Abs[bvOut["nzM512"]] < 10.0^-12
+    maxNzAbs < 10.0^-12
     && bvOut["firstRealZeroCertified"] === True
     && bvOut["realScanMinBeforeZ0"] > 0.0
     && 4.80 < bvOut["zZeroDirac"] < 4.90 && bvOut["zOffAxisDiracAbs"] > 25.0
@@ -1065,13 +1294,13 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
   );
   Global`umRecordNumeric[
     "B03", "SuiteB",
-    "5D induced gravity (r0=0) TT disk N_z=0, Lipschitz-certified first real Dirac zero z0=4.861, sampled complex zero |z|=29.0",
+    "5D induced gravity (r0=0, hard-cutoff x0=0.5) TT disk max|Nz|<1e-12, certified first real Dirac-only zero z0=4.861",
     b03Ok,
-    "Nz<=1e-16, z0=" <> Global`umFmtReal[bvOut["zZeroDirac"], 6] <>
+    "max|Nz|=" <> Global`umFmtReal[maxNzAbs, 2] <> " (tol 1e-12), z0=" <> Global`umFmtReal[bvOut["zZeroDirac"], 6] <>
     " (cert=" <> ToString[bvOut["firstRealZeroCertified"]] <>
     "), |z_off|=" <> Global`umFmtReal[bvOut["zOffAxisDiracAbs"], 3] <>
     ", N_B(20x)=" <> Global`umFmtReal[bvOut["nBDFiner20x"], 2] <> "D/" <> Global`umFmtReal[bvOut["nBMFiner20x"], 2] <> "M",
-    "Flat-background 5D TT propagator: disk |z|<=1 certified + L1/L2 Lipschitz-certified first positive real zero + sampled off-axis zero"
+    "Hard-cutoff x0=0.5 flat-background 5D TT propagator (distinct from A13 smooth x0=0.25); z0=4.861 is Dirac-only"
   ];
 
   (* --------------------------------------------------------------------------
@@ -1306,16 +1535,17 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     {
       kap5 = slabOut["kap5"], alpha = slabOut["alphaInd"], eps = slabOut["eps"],
       bScaleBi = 0.015,
-      solve2WarpAtB0, res0, res02, res05, res05n201, einRefRatio, hRefDiff, delWRefRel
+      solve2WarpAtB0, res0, res02, res05, res05n201, res05FixedLam5, res05FixedLam5n201,
+      einRefRatio, hRefDiff, delWRefRel, fixedLam5DeltaH, fixedLam5GridDiff, fixedLam5DeltaH201
     },
 
-    solve2WarpAtB0[b0Rat_, opsLoc_Association, sSeed_] := Module[
+    solve2WarpAtB0[b0Rat_, opsLoc_Association, sSeed_, fixedLam5_: None] := Module[
       {
         w = opsLoc["w"], n = opsLoc["nHalf"],
         d1Mat = opsLoc["d1Mat"], d2Mat = opsLoc["d2Mat"],
         d1EvenMat = opsLoc["d1EvenMat"], d2EvenMat = opsLoc["d2EvenMat"],
         cumIntMat = opsLoc["cumIntMat"], intW = opsLoc["intW"],
-        unit1, unitN, s, aBarCur, delWCur,
+        unit1, unitN, s, aBarCur, delWCur, isFixedLam = NumericQ[fixedLam5],
         evalBiResJac, resV, jacV, ds, step, cand, maxr, converged = False,
         aBarp, delWp, sp1, kV, fV, kAds, lam5, rhoBi, pShift, hVal,
         d2vSb, outerIt, it
@@ -1363,7 +1593,7 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
         delWpL = -3.0 kap5 (cumIntMat . (e4ABar pShiftL)) / e4ABar;
         aBarpL = cumIntMat . (-kap5 kL sp1L^2 - (1.0/3.0) delWpL^2 + 0.5 kap5 pShiftL);
         kAdsL = -aBarpL[[n]];
-        lam5L = -(2.0 / kap5) aBarpL[[n]]^2 + (1.0 / (6.0 kap5)) delWpL[[n]]^2;
+        lam5L = If[isFixedLam, fixedLam5, -(2.0 / kap5) aBarpL[[n]]^2 + (1.0 / (6.0 kap5)) delWpL[[n]]^2];
 
         vRawL = vCwVec[sv, eps] + lam5L;
         dvRawL = dvCwVec[sv, eps];
@@ -1397,7 +1627,10 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
           (2.0/3.0) (delWpL dDelWpDs)
         );
         dKadsDs = -dABarpDs[[n]];
-        dLam5Ds = -(4.0 / kap5) aBarpL[[n]] dABarpDs[[n]] + (1.0 / (3.0 kap5)) delWpL[[n]] dDelWpDs[[n]];
+        dLam5Ds = If[isFixedLam,
+          ConstantArray[0.0, n],
+          -(4.0 / kap5) aBarpL[[n]] dABarpDs[[n]] + (1.0 / (3.0 kap5)) delWpL[[n]] dDelWpDs[[n]]
+        ];
         dBetaDs = (-2.0 + 4.0 kAdsL/sqB) dKadsDs + (-(20.0/3.0) (alpha/cwXb) / sqB) dLam5Ds;
 
         jacL = kL d2Mat + DiagonalMatrix[dkL s2L + 0.5 d2kL sp1L^2 + 4.0 aBarpL dkL sp1L - d2UEdsL - d2RhoDs2L] +
@@ -1478,19 +1711,23 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
         bianchiVec = d1EvenMat . tww + 4.0 aBarP tww - (2.0 aParP t00 + 2.0 aPerpP t11);
         bianchiMaxErr = Max[Abs[bianchiVec]];
 
-        <|
-          "b0OverB" -> b0Rat, "nHalf" -> n, "converged" -> converged, "odeResid" -> maxr,
-          "maxAbsSOverSb" -> Max[Abs[s]] / cwSb,
-          "hGradE" -> hVal, "kAds" -> kAds, "lam5" -> lam5,
-          "delWEnd" -> delWCur[[n]], "delWpEnd" -> delWP[[n]],
-          "shearFluxEnd" -> shearFluxEnd, "shearGrowthDeltaW" -> shearGrowthDeltaW,
-          "rhoBiCenter" -> rhoBi[[1]], "pShiftCenter" -> pShift[[1]],
-          "ein00RelK2" -> ein00RelK2, "ein11RelK2" -> ein11RelK2, "einwwRelK2" -> einwwRelK2,
-          "einMaxRelK2" -> einMaxRelK2,
-          "ein00RelPeak" -> ein00RelPeak, "ein11RelPeak" -> ein11RelPeak, "einwwRel6K2" -> einwwRel6K2,
-          "shearSrcMax" -> shearSrcMax, "shearAbsMax" -> shearAbsMax, "shearRelMax" -> shearRelMax,
-          "bianchiMaxErr" -> bianchiMaxErr
-        |>
+        Module[{endDenom = 2.0 aBarp[[n]]^2 - delWp[[n]]^2 / 6.0, endConstraintMismatch},
+          endConstraintMismatch = Abs[1.0 + kap5 lam5 / endDenom];
+          <|
+            "b0OverB" -> b0Rat, "nHalf" -> n, "fixedLam5Mode" -> isFixedLam, "converged" -> converged, "odeResid" -> maxr,
+            "maxAbsSOverSb" -> Max[Abs[s]] / cwSb,
+            "hGradE" -> hVal, "kAds" -> kAds, "lam5" -> lam5,
+            "endpointConstraintRelMismatch" -> endConstraintMismatch,
+            "delWEnd" -> delWCur[[n]], "delWpEnd" -> delWP[[n]],
+            "shearFluxEnd" -> shearFluxEnd, "shearGrowthDeltaW" -> shearGrowthDeltaW,
+            "rhoBiCenter" -> rhoBi[[1]], "pShiftCenter" -> pShift[[1]],
+            "ein00RelK2" -> ein00RelK2, "ein11RelK2" -> ein11RelK2, "einwwRelK2" -> einwwRelK2,
+            "einMaxRelK2" -> einMaxRelK2,
+            "ein00RelPeak" -> ein00RelPeak, "ein11RelPeak" -> ein11RelPeak, "einwwRel6K2" -> einwwRel6K2,
+            "shearSrcMax" -> shearSrcMax, "shearAbsMax" -> shearAbsMax, "shearRelMax" -> shearRelMax,
+            "bianchiMaxErr" -> bianchiMaxErr
+          |>
+        ]
       ]
     ];
 
@@ -1498,9 +1735,14 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     res02 = solve2WarpAtB0[0.2, ops401Saved, slabArr["s"]];
     res05 = solve2WarpAtB0[0.5, ops401Saved, slabArr["s"]];
     res05n201 = solve2WarpAtB0[0.5, ops201Saved, slabArr201["s"]];
+    res05FixedLam5 = solve2WarpAtB0[0.5, ops401Saved, slabArr["s"], res0["lam5"]];
+    res05FixedLam5n201 = solve2WarpAtB0[0.5, ops201Saved, slabArr201["s"], slabArr201["lam5"]];
     einRefRatio = res05n201["einMaxRelK2"] / Max[res05["einMaxRelK2"], 10.0^-30];
     hRefDiff = Abs[res05["hGradE"] - res05n201["hGradE"]];
     delWRefRel = Abs[res05["delWEnd"] - res05n201["delWEnd"]] / Max[Abs[res05["delWEnd"]], 10.0^-30];
+    fixedLam5DeltaH = Abs[res05FixedLam5["hGradE"] - res05["hGradE"]];
+    fixedLam5DeltaH201 = Abs[res05FixedLam5n201["hGradE"] - res05n201["hGradE"]];
+    fixedLam5GridDiff = Abs[res05FixedLam5["hGradE"] - res05FixedLam5n201["hGradE"]];
 
     <|
       "bScaleBi" -> bScaleBi,
@@ -1508,10 +1750,16 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
       "b0_0p2" -> res02,
       "b0_0p5" -> res05,
       "b0_0p5_n201" -> res05n201,
+      "b0_0p5_fixedLam5Diag" -> res05FixedLam5,
+      "b0_0p5_fixedLam5Diag_n201" -> res05FixedLam5n201,
       "deltaH_0p2" -> res02["hGradE"] - res0["hGradE"],
       "deltaH_0p5" -> res05["hGradE"] - res0["hGradE"],
       "deltaKAds_0p5" -> res05["kAds"] - res0["kAds"],
       "deltaLam5_0p5" -> res05["lam5"] - res0["lam5"],
+      "deltaLam5Rel_0p5" -> Abs[res05["lam5"] - res0["lam5"]] / Max[Abs[res0["lam5"]], 10.0^-30],
+      "fixedLam5DeltaH_0p5" -> fixedLam5DeltaH,
+      "fixedLam5DeltaH_0p5_n201" -> fixedLam5DeltaH201,
+      "fixedLam5GridDiff201To401" -> fixedLam5GridDiff,
       "einRefinement201To401" -> einRefRatio,
       "shearRefinement201To401" -> res05n201["shearRelMax"] / Max[res05["shearRelMax"], 10.0^-30],
       "hRefinementDiff201To401" -> hRefDiff,
@@ -1525,9 +1773,12 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     && biBackOut["b0_0p2"]["converged"] === True
     && biBackOut["b0_0p5"]["converged"] === True
     && biBackOut["b0_0p5_n201"]["converged"] === True
+    && biBackOut["b0_0p5_fixedLam5Diag"]["converged"] === True
+    && biBackOut["b0_0p5_fixedLam5Diag_n201"]["converged"] === True
     && biBackOut["b0_0p0"]["odeResid"] < 10.0^-11
     && biBackOut["b0_0p2"]["odeResid"] < 10.0^-11
     && biBackOut["b0_0p5"]["odeResid"] < 10.0^-11
+    && biBackOut["b0_0p5_fixedLam5Diag"]["odeResid"] < 10.0^-11
     && biBackOut["b0_0p0"]["maxAbsSOverSb"] <= 1.0 + 10.0^-12
     && biBackOut["b0_0p2"]["maxAbsSOverSb"] <= 1.0 + 10.0^-12
     && biBackOut["b0_0p5"]["maxAbsSOverSb"] <= 1.0 + 10.0^-12
@@ -1548,6 +1799,8 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     && biBackOut["einRefinement201To401"] > 12.0
     && biBackOut["shearRefinement201To401"] > 12.0
     && biBackOut["hRefinementDiff201To401"] < 10.0^-4
+    && biBackOut["fixedLam5DeltaH_0p5"] < 10.0^-5
+    && 10.0^-5 < biBackOut["b0_0p5_fixedLam5Diag"]["endpointConstraintRelMismatch"] < 10.0^-2
     && biBackOut["deltaH_0p5"] < biBackOut["deltaH_0p2"] < -10.0^-3
     && biBackOut["b0_0p5"]["delWEnd"] < -10.0^-6
     && biBackOut["b0_0p5"]["shearFluxEnd"] < 0.0
@@ -1555,15 +1808,15 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
   );
   Global`umRecordNumeric[
     "B07", "SuiteB",
-    "2-warp anisotropic Einstein-scalar-BI finite-slab BVP on unified-Z4 Arch2 H=8 (5 Einstein eqs + Bianchi + shear flux)",
+    "2-warp anisotropic Einstein-scalar-BI finite-slab BVP on unified-Z4 Arch2 H=8 + fixed-Lam5 diagnostic",
     b07Ok,
     "H(0/0.2/0.5)=" <> Global`umFmtReal[biBackOut["b0_0p0"]["hGradE"], 4] <> "/" <>
     Global`umFmtReal[biBackOut["b0_0p2"]["hGradE"], 4] <> "/" <>
     Global`umFmtReal[biBackOut["b0_0p5"]["hGradE"], 4] <>
-    ", shearRel=" <> Global`umFmtReal[biBackOut["b0_0p5"]["shearRelMax"], 2] <>
-    " (" <> Global`umFmtReal[biBackOut["shearRefinement201To401"], 1] <> "x), J_shear=" <>
-    Global`umFmtReal[biBackOut["b0_0p5"]["shearFluxEnd"], 2],
-    "Finite-slab [0,20] 2-warp BVP with unified Z4=(1-s^2/sb^2)^2; nonzero J_shear precludes isotropic vacuum RS exterior"
+    ", fixedLam5 |dH|=" <> Global`umFmtReal[biBackOut["fixedLam5DeltaH_0p5"], 2] <>
+    " (endMismatch=" <> Global`umFmtReal[biBackOut["b0_0p5_fixedLam5Diag"]["endpointConstraintRelMismatch"], 3] <>
+    "), J_shear=" <> Global`umFmtReal[biBackOut["b0_0p5"]["shearFluxEnd"], 2],
+    "Endpoint-matched finite-slab [0,20] BVP plus fixed-Lam5 diagnostic confirming thinning robustness and ~1.9e-4 uniform-B0 exterior constraint mismatch"
   ];
 
   (* --------------------------------------------------------------------------
@@ -1651,14 +1904,48 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     legacyChecks
   ];
   maxLegacyRelErr = Max[Map[#["relErr"] &, legacyCompList]];
-  b08Ok = (Length[stageAChecks] == 8 && maxStageARelErr < 10.0^-10 && Length[legacyChecks] == 19 && maxLegacyRelErr < 10.0^-6);
+
+  (* Unified quadratic-Z4 (z4Power = 2) & physical Stage-A internal convergence check (nHalf = 201 vs 401):
+     directly verifies the primary quadratic-Z4 spectrum, R=30..50 slopes, and physical Stage-A width
+     independent of the legacy linear-Z4 Probe 43/44 cross-checks. *)
+  phOut201 = solvePhotonDiracBg[slabArr201, 641, 40, arch2HTarget, 2];
+  Module[{mVals201 = Sqrt[phOut201["evalsKeep"]], cL201 = phOut201["cL"], cR201 = phOut201["cR"],
+          fFn201, effSingle201, effStaple201},
+    fFn201[rVal_, q1_, q2_] := Total[q1 q2 (1.0 + mVals201 rVal) Exp[-mVals201 rVal]] / (4.0 N[Pi] rVal^2);
+    effSingle201 = Log[fFn201[30.0, cL201, cL201] / fFn201[50.0, cL201, cL201]] / Log[50.0 / 30.0];
+    effStaple201 = Log[Abs[fFn201[30.0, cL201 - cR201, cL201 - cR201] / fFn201[50.0, cL201 - cR201, cL201 - cR201]]] / Log[50.0 / 30.0];
+    quadZ4ConvChecks = {
+      {"arch2QuadZ4HGradE", slabArr["hGradE"], slabArr201["hGradE"]},
+      {"arch2QuadZ4KAds", slabArr["kAds"], slabArr201["kAds"]},
+      {"arch2QuadZ4IGamTot", phOut["iGamTot"], phOut201["iGamTot"]},
+      {"arch2QuadZ4MGam1Box", phOut["mGam1"], phOut201["mGam1"]},
+      {"arch2QuadZ4EffPowSingle", effPowSingle, effSingle201},
+      {"arch2QuadZ4EffPowStaple", effPowStaple, effStaple201},
+      {"stageAPhysHGradE", stageASlabOut["hGradEPhys"], stageASlabOut["hGradEPhysN201"]},
+      {"stageAPhysKAds", stageASlabOut["kAdsPhys"], stageASlabOut["kAdsPhysN201"]}
+    };
+  ];
+  quadZ4CompList = Map[
+    <|"name" -> #[[1]], "n401" -> #[[2]], "n201" -> #[[3]],
+      "relDiff" -> Abs[#[[2]] - #[[3]]] / Max[Abs[#[[2]]], 10.0^-30]|> &,
+    quadZ4ConvChecks
+  ];
+  maxQuadZ4RelDiff = Max[Map[#["relDiff"] &, quadZ4CompList]];
+
+  b08Ok = (
+    Length[stageAChecks] == 8 && maxStageARelErr < 10.0^-10
+    && Length[legacyChecks] == 19 && maxLegacyRelErr < 10.0^-6
+    && Length[quadZ4ConvChecks] == 8 && maxQuadZ4RelDiff < 5.0*10^-3
+  );
   Global`umRecordNumeric[
     "B08", "SuiteB",
-    "Wolfram-vs-Python cross-checks: 8 Stage-A (Probe 49) + 19 legacy linear-Z4 (Probes 43/44) observables",
+    "Cross-checks: 8 Stage-A (Probe 49), 19 legacy linear-Z4 (Probes 43/44), & 8 unified quad-Z4/Stage-A grid checks",
     b08Ok,
     "StageA 8/8 maxRelErr=" <> Global`umFmtReal[maxStageARelErr, 2] <>
-    ", Legacy 19/19 maxRelErr=" <> Global`umFmtReal[maxLegacyRelErr, 3],
-    "Cross-check against committed probe49, probe43, and probe44 JSONs (hashed in provenance; see B09 for literature)"
+    ", LegacyLinZ4 19/19 maxRelErr=" <> Global`umFmtReal[maxLegacyRelErr, 3] <>
+    ", QuadZ4+StageAPhys 8/8 maxDiff(201v401)=" <> Global`umFmtReal[maxQuadZ4RelDiff, 2],
+    "Stage-A coefficients vs probe49; legacy linear-Z4 vs probe43/44; unified quadratic-Z4 spectrum/slopes & physical Stage-A width verified via N=201 vs N=401 grid refinement",
+    <|"evidence_role" -> "BENCHMARK_REPRODUCTION"|>
   ];
 
   (* --------------------------------------------------------------------------
@@ -1763,7 +2050,7 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     {uR, sR, vR} = SingularValueDecomposition[bMatR];
     svR = Diagonal[sR];
     rdsSvdRaw = svR[[-1]];
-    (* Exact upper-bidiagonal inverse recurrence avoids double-precision SVD underflow on sigma_min *)
+    (* Exact upper-bidiagonal inverse recurrence avoids double-precision SVD loss of precision on small sigma_min *)
     invBR = ConstantArray[0.0, {mR, mR}];
     invBR[[mR, mR]] = 1.0 / diagR[[mR]];
     Do[
@@ -1816,19 +2103,23 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
   );
   Global`umRecordNumeric[
     "B09", "SuiteB",
-    "Independent published thick-brane literature benchmarks: DFGK (2000), Gremm (2000), Giovannini (2001), & RDS (2000)",
+    "Published thick-brane analytical solutions (DFGK 2000, Gremm 2000) & published-operator local tests (Giovannini 2001, RDS 2000)",
     b09Ok,
     "DFGK err=" <> Global`umFmtReal[litOut["dfgkPhiErrFine"], 2] <> " (" <> Global`umFmtReal[litOut["dfgkRefRatioCoarseToFine"], 1] <>
     "x), Gremm normErr=" <> Global`umFmtReal[litOut["gremmNormErr"], 2] <>
     ", Giovannini m^2=" <> Global`umFmtReal[litOut["giovanniniMinM2Fine"], 4] <>
     ", RDS sigMin=" <> Global`umFmtReal[litOut["rdsSigmaMinExact"], 4],
-    "DFGK/Gremm analytical BVP (n=251->501) + Giovannini/RDS operator tests; RDS finite-box sigma_min via exact bidiagonal inverse"
+    "DFGK/Gremm analytical BVP benchmarks (n=251->501); Giovannini/RDS apply published operator structures to local finite-box preparations (exact bidiagonal inverse for RDS sigma_min)",
+    <|"evidence_role" -> "BENCHMARK_REPRODUCTION"|>
   ];
 
   <|
     "slab" -> slabOut,
     "stageASlab" -> stageASlabOut,
-    "photonDirac" -> KeyDrop[phOut, {"cL", "cR", "evalsKeep"}],
+    "photonDirac" -> KeyDrop[phOut, {"cL", "cR", "evalsKeep", "diracWL", "diracWR", "diracRhoL", "diracRhoR", "diracDw"}],
+    "photonQuarticConv" -> quarticConvOut,
+    "photonInfiniteDtn" -> dtnOut,
+    "diracGridConv" -> diracConvOut,
     "mrDiagH8" -> mrDiagH8,
     "mrRatioBench" -> mrRatioBench,
     "mD0GevEst" -> mD0GevEst,
@@ -1842,9 +2133,19 @@ Global`runSuiteB[repoRoot_String, resA_Association] := Module[
     "biBackreaction" -> biBackOut,
     "maxStageARelErrVsPython" -> maxStageARelErr,
     "maxLegacyRelErrVsPython" -> maxLegacyRelErr,
+    "maxQuadZ4RelDiff201Vs401" -> maxQuadZ4RelDiff,
     "stageAComparisons" -> stageACompList,
     "legacyComparisons" -> legacyCompList,
+    "quadZ4ConvComparisons" -> quadZ4CompList,
     "literatureBenchmarks" -> litOut,
+    "matchedD07Input" -> <|
+      "w" -> slabArr["w"], "s" -> slabArr["s"], "aVec" -> slabArr["aVec"],
+      "apEnd" -> slabArr["ap"][[-1]], "alphaInd" -> slabArr["alphaInd"],
+      "cwSb" -> cwSb, "lBase" -> cwLBase,
+      "diracWL" -> phOut["diracWL"], "diracWR" -> phOut["diracWR"],
+      "diracRhoL" -> phOut["diracRhoL"], "diracRhoR" -> phOut["diracRhoR"],
+      "diracDw" -> phOut["diracDw"]
+    |>,
     "refJsonSha256" -> <|
       "probe43_results_json" -> p43Sha,
       "probe44_results_json" -> p44Sha,

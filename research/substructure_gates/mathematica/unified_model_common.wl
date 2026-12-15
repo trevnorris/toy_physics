@@ -50,61 +50,76 @@ Global`umFmtReal[val_, digits_Integer: 6] := Module[{nv, mag, expI, mant},
   ]
 ];
 
-Global`umRecordTheorem[id_String, suite_String, claim_String, passed_, metric_String, scope_String] := Module[
+Global`umRecordTheorem[id_String, suite_String, claim_String, passed_, metric_String, scope_String, meta_Association: <||>] := Module[
   {ok, status, entry},
   ok = TrueQ[passed];
   status = If[ok, "PASS_PROVED", "FAIL"];
   If[ok, Global`umPassedCount++, Global`umFailedCount++];
-  entry = <|
-    "id" -> id,
-    "suite" -> suite,
-    "kind" -> "SYMBOLIC_THEOREM",
-    "claim" -> claim,
-    "status" -> status,
-    "passed" -> ok,
-    "metric" -> metric,
-    "scope" -> scope
-  |>;
+  entry = Join[
+    <|
+      "id" -> id,
+      "suite" -> suite,
+      "kind" -> "SYMBOLIC_THEOREM",
+      "evidence_role" -> "EXACT_IDENTITY",
+      "shared_evidence_from" -> Null,
+      "claim" -> claim,
+      "status" -> status,
+      "passed" -> ok,
+      "metric" -> metric,
+      "scope" -> scope
+    |>,
+    meta
+  ];
   AppendTo[Global`umRecords, entry];
   Global`umWriteLine["  [" <> status <> "] " <> id <> ": " <> claim <> " | " <> metric];
   ok
 ];
 
-Global`umRecordNumeric[id_String, suite_String, claim_String, passed_, metric_String, scope_String] := Module[
+Global`umRecordNumeric[id_String, suite_String, claim_String, passed_, metric_String, scope_String, meta_Association: <||>] := Module[
   {ok, status, entry},
   ok = TrueQ[passed];
   status = If[ok, "PASS_VERIFIED_NUMERIC", "FAIL"];
   If[ok, Global`umPassedCount++, Global`umFailedCount++];
-  entry = <|
-    "id" -> id,
-    "suite" -> suite,
-    "kind" -> "INDEPENDENT_NUMERIC",
-    "claim" -> claim,
-    "status" -> status,
-    "passed" -> ok,
-    "metric" -> metric,
-    "scope" -> scope
-  |>;
+  entry = Join[
+    <|
+      "id" -> id,
+      "suite" -> suite,
+      "kind" -> "INDEPENDENT_NUMERIC",
+      "evidence_role" -> "NUMERICAL_VERIFICATION",
+      "shared_evidence_from" -> Null,
+      "claim" -> claim,
+      "status" -> status,
+      "passed" -> ok,
+      "metric" -> metric,
+      "scope" -> scope
+    |>,
+    meta
+  ];
   AppendTo[Global`umRecords, entry];
   Global`umWriteLine["  [" <> status <> "] " <> id <> ": " <> claim <> " | " <> metric];
   ok
 ];
 
-Global`umRecordKillControl[id_String, suite_String, claim_String, killedAsRequired_, metric_String, scope_String] := Module[
+Global`umRecordKillControl[id_String, suite_String, claim_String, killedAsRequired_, metric_String, scope_String, meta_Association: <||>] := Module[
   {ok, status, entry},
   ok = TrueQ[killedAsRequired];
   status = If[ok, "PASS_KILL_CONTROL", "FAIL_CONTROL_SURVIVED"];
   If[ok, Global`umKillPassedCount++, Global`umFailedCount++];
-  entry = <|
-    "id" -> id,
-    "suite" -> suite,
-    "kind" -> "MUST_FAIL_CONTROL",
-    "claim" -> claim,
-    "status" -> status,
-    "passed" -> ok,
-    "metric" -> metric,
-    "scope" -> scope
-  |>;
+  entry = Join[
+    <|
+      "id" -> id,
+      "suite" -> suite,
+      "kind" -> "MUST_FAIL_CONTROL",
+      "evidence_role" -> "KILL_CONTROL",
+      "shared_evidence_from" -> Null,
+      "claim" -> claim,
+      "status" -> status,
+      "passed" -> ok,
+      "metric" -> metric,
+      "scope" -> scope
+    |>,
+    meta
+  ];
   AppendTo[Global`umRecords, entry];
   Global`umWriteLine["  [" <> status <> "] " <> id <> ": " <> claim <> " | " <> metric];
   ok

@@ -31,7 +31,7 @@ Global`runSuiteA[] := Module[
     (* A05 *)
     aSchw, bSchw, sSchw, schwDiracSer, schwScalSer, invI1, invI2,
     c1Dir, c2Dir, c1Sc, c2Sc, lEh, lEh2, vEhPerp2, vEhPar2, vEhPerpLin, vEhParLin,
-    c1S, c2S, nfS, nsS, nsSol, dofBal, a05Ok,
+    c1S, c2S, nfS, nsS, nsSol, dofBal, a05WallSplitOk, a05WallC2OverC1, a05Ok,
     (* A06 *)
     tG, xG, yG, zG, rG, phiG, gmS, gamPpn, epsG, gPpn, gPpnInv, christ4Lin, g4Lin,
     gXXLin, gamSol, bImp, zRay, geodAcc, deflectAngle,
@@ -64,10 +64,12 @@ Global`runSuiteA[] := Module[
     xP, tI, i72Def, i52Def, i32Def, d1I72, d2I72, cwA2, cwA4, vCw,
     vCwAt0, vCwAtXb, dvCwAtXb, d2vAt0, d2vAtXb, vCwGlobalMin, a12Ok,
     (* A13: Stage A single-operator microscopic grain bridge *)
-    stageAJOk, stageAGravOk, stageAEmOk, stageACwOk, stageAUvOk,
+    stageAJOk, stageAGravOk, stageAEmOk, stageABiMismatchOk, stageADiskZeroFreeOk,
+    stageACwOk, stageAUvOk,
     stageAX0Crit, stageAM5x025, stageAZemx025, stageAC4x025,
     stageAM5Physx025, stageAZemPhysx025, stageAM5Physx050, stageAZemPhysx050,
-    stageAM5x050, stageAZemx050, stageAC4x050, stageAQUnitx025, a13Ok
+    stageAM5x050, stageAZemx050, stageAC4x050, stageAQUnitx025,
+    stageAD6LoopOverBi, stageAK2DiskBound, stageAK0DiskBound, a13Ok
   },
 
   Global`umSubBanner["SUITE A: 12 First-Principles Symbolic Proofs (A02-A13)"];
@@ -155,11 +157,13 @@ Global`runSuiteA[] := Module[
   );
   Global`umRecordTheorem[
     "A02", "SuiteA",
-    "5D induced gravity (r0=0): raw BV form factors, positive M5^3, and derived integral-remainder Rouche bound < 1 on |z|<=1",
+    "5D induced gravity (r0=0, hard-cutoff x0=1/2): raw BV form factors, positive M5^3, and derived Rouche bound < 1 on |z|<=1",
     a02Ok,
-    "Derived Rouche<1 (zero NIntegrate): Dirac<=" <> Global`umFmtReal[roucheDiracUpper, 5] <>
-    ", Scal<=" <> Global`umFmtReal[roucheScalUpper, 5] <> ", Mult<=" <> Global`umFmtReal[roucheMultUpper, 5],
-    "Flat-background 5D TT graviton propagator on closed EFT disk |z|<=1 (x0=1/2)"
+    "Hard-cutoff x0=1/2 Rouche<1 (zero NIntegrate, upper-rounded): Dirac<=" <>
+    Global`umFmtReal[Ceiling[roucheDiracUpper 10^5] / 10.0^5, 5] <>
+    ", Scal<=" <> Global`umFmtReal[Ceiling[roucheScalUpper 10^5] / 10.0^5, 5] <>
+    ", Mult<=" <> Global`umFmtReal[Ceiling[roucheMultUpper 10^5] / 10.0^5, 5],
+    "Flat-background 5D TT graviton propagator on |z|<=1 with hard cutoff x0=1/2 (distinct from A13 smooth regulator x0=1/4)"
   ];
 
   (* --------------------------------------------------------------------------
@@ -392,6 +396,45 @@ Global`runSuiteA[] := Module[
   nsSol = nsS /. First[Solve[nfS c1Dir + nsS c1Sc == nfS c2Dir + nsS c2Sc, nsS]];
   dofBal = Simplify[4 nfS - 2 nsSol];
 
+  (* Stage-A wall-mass splitting check: when 1 Dirac (xF = 1/4 + u) and 2 complex scalars (xB = 1/4 + 4 u)
+     carry unequal wall masses yB = 2, yF = 1 (required to form the CW wall; equal Yukawas cancel v1EqualDof),
+     the local quartic proper-time weight J(x) = int_0^inf s^{1/2} exp(-1/s - x s) ds yields
+       c2(u)/c1(u) = (28 J(xF) + 2 J(xB)) / (16 J(xF) + 14 J(xB)) > 1 for all u > 0
+     because Num - Den = 12 (J(xF) - J(xB)) > 0 and J'(x) < 0 strictly. *)
+  Module[{sW, xW, uW, jWallFn, dJWall, c1Wall, c2Wall, numMinusDen, r0, r1, r2, r4,
+          jDerivNegOk, ratFormOk, eqYukCancelOk},
+    jWallFn[x_] := Sqrt[Pi] Exp[-2 Sqrt[x]] (1/x + 1/(2 x^(3/2)));
+    dJWall = FullSimplify[D[jWallFn[xW], xW], Assumptions -> xW > 0];
+    jDerivNegOk = Global`umExactZeroQ[
+      dJWall - (-Sqrt[Pi] Exp[-2 Sqrt[xW]] (3 + 6 Sqrt[xW] + 4 xW) / (4 xW^(5/2))),
+      xW > 0
+    ];
+    c1Wall[u_] := c1Dir jWallFn[1/4 + u] + 2 c1Sc jWallFn[1/4 + 4 u];
+    c2Wall[u_] := c2Dir jWallFn[1/4 + u] + 2 c2Sc jWallFn[1/4 + 4 u];
+    ratFormOk = Global`umExactZeroQ[
+      Together[(c2Wall[uW] / c1Wall[uW]) - (28 jWallFn[1/4 + uW] + 2 jWallFn[1/4 + 4 uW]) / (16 jWallFn[1/4 + uW] + 14 jWallFn[1/4 + 4 uW])],
+      uW >= 0
+    ];
+    numMinusDen = Simplify[(28 jWallFn[1/4 + uW] + 2 jWallFn[1/4 + 4 uW]) - (16 jWallFn[1/4 + uW] + 14 jWallFn[1/4 + 4 uW])];
+    eqYukCancelOk = Global`umExactZeroQ[
+      (-2 (jWallFn[1/4 + uW] - jWallFn[1/4]) + 2 (jWallFn[1/4 + uW] - jWallFn[1/4])),
+      uW >= 0
+    ];
+    r0 = N[c2Wall[0] / c1Wall[0], 16];
+    r1 = N[c2Wall[1/10] / c1Wall[1/10], 16];
+    r2 = N[c2Wall[2/10] / c1Wall[2/10], 16];
+    r4 = N[c2Wall[4/10] / c1Wall[4/10], 16];
+    a05WallC2OverC1 = <|"u_0p0" -> r0, "u_0p1" -> r1, "u_0p2" -> r2, "u_0p4" -> r4|>;
+    a05WallSplitOk = (
+      jDerivNegOk && ratFormOk && eqYukCancelOk
+      && Global`umExactZeroQ[numMinusDen - 12 (jWallFn[1/4 + uW] - jWallFn[1/4 + 4 uW])]
+      && Abs[r0 - 1.0] < 10^-14
+      && Abs[r1 - 1.408997] < 10^-5
+      && Abs[r2 - 1.531281] < 10^-5
+      && Abs[r4 - 1.623129] < 10^-5
+    );
+  ];
+
   a05Ok = (
     Global`umExactZeroQ[c1Dir - 1/45] && Global`umExactZeroQ[c2Dir - 7/180]
     && Global`umExactZeroQ[c1Sc - 7/720] && Global`umExactZeroQ[c2Sc - 1/720]
@@ -400,13 +443,16 @@ Global`runSuiteA[] := Module[
     && Global`umExactZeroQ[vEhParLin - (1 - 8 c2S b0S^2)]
     && Global`umExactZeroQ[nsSol - 2 nfS]
     && Global`umExactZeroQ[dofBal]
+    && a05WallSplitOk
   );
   Global`umRecordTheorem[
     "A05", "SuiteA",
-    "1-loop O(F^4) birefringence derived from Schwinger proper-time determinants yielding exact ns = 2 nf cancellation",
+    "1-loop O(F^4) birefringence: exact ns=2nf cancellation at matched mass vs Stage-A wall-mass splitting c2/c1 > 1",
     a05Ok,
-    "Dirac(1/45,7/180 -> 7/4), Scal(7/720,1/720 -> 1/7) -> ns=2nf => c1=c2",
-    "Exact O(s^4) Schwinger proper-time series (matched mass/charge weights)"
+    "Matched-mass ns=2nf => c2/c1=1; Stage-A wall (yB=2,yF=1) c2/c1(u=0,0.1,0.2,0.4)=1.000," <>
+    Global`umFmtReal[a05WallC2OverC1["u_0p1"], 4] <> "," <> Global`umFmtReal[a05WallC2OverC1["u_0p2"], 4] <> "," <>
+    Global`umFmtReal[a05WallC2OverC1["u_0p4"], 4],
+    "Local O(s^4) Schwinger proper-time coefficients; equal Yukawas cancel v1EqualDof while wall masses break c2=c1 (see E04)"
   ];
 
   (* --------------------------------------------------------------------------
@@ -471,10 +517,10 @@ Global`runSuiteA[] := Module[
   );
   Global`umRecordTheorem[
     "A06", "SuiteA",
-    "1PN gravity from linearized Einstein G^(1)_mn: gamma_PPN=1, null geodesic 4GM/b, same-order GM/Mag=-4gamma^2",
+    "4D linearized vacuum Einstein G^(1)_mn on prescribed GM/r ansatz: gamma_PPN=1, null 4GM/b, GM/Mag=-4gamma^2",
     a06Ok,
-    "G^(1)_mn=0 => gamma=1, geodesic dTheta=4GM/b, same-order (F_par-F_anti) ratio=-4gamma^2",
-    "Linearized 4D Christoffels/Einstein tensor on prescribed 1/r potential + signed EM vs GR force comparison"
+    "4D vacuum G^(1)_mn=0 on GM/r ansatz => gamma=1, geodesic dTheta=4GM/b, same-order ratio=-4gamma^2",
+    "4D vacuum GR ansatz check only (deriving Phi and Psi from a localized 3D source on the warped 5D slab belongs to E06-1)"
   ];
 
   (* --------------------------------------------------------------------------
@@ -809,10 +855,10 @@ Global`runSuiteA[] := Module[
   );
   Global`umRecordTheorem[
     "A11", "SuiteA",
-    "Paired symbolic kill theorems: Nordstrom, mag-cosine Hadamard (=D06), 2-form ghosts, Ostrogradsky, C4(0 dof) vs A3 ghost",
+    "Paired symbolic kill theorems: Nordstrom, mag-cosine Hadamard (=D06), 2-form ghosts, Ostrogradsky, C4(0 dof) vs +F4^2 A3 ghost",
     a11Ok,
-    "Nordstrom c=1, MagCos vPerp^2=Cos(B0/b), 2Form={-1:3,+1:3}, C4 dof=0 vs F4(A123) ghost=-1/2",
-    "Symbolic kills with matched nonlinear Lagrangians and raw 4-index tensor contraction"
+    "Nordstrom c=1, MagCos vPerp^2=Cos(B0/b), 2Form={-1:3,+1:3}, C4 dof=0 vs +F4^2 A123 ghost=-1/2",
+    "Symbolic kills with matched nonlinear Lagrangians; A123 ghost sign scoped to tested +(1/(2*4!)) F4^2 sign in (-,+,+,+,+) signature"
   ];
 
   (* --------------------------------------------------------------------------
@@ -1147,6 +1193,69 @@ Global`runSuiteA[] := Module[
       && stageAZemx025 > 0 && stageAZemx050 > 0
     );
 
+    (* 5b. Exact 6th- and 8th-order 1-loop vs Born-Infeld mismatch at center u=0, x0=1/4:
+           Single Euclidean magnetic plane (t = s B): 2 t (Coth[t] - Csch[t]) = 2 t Tanh[t/2] = t^2 - t^4/12 + t^6/120 + O(t^8).
+           Moments at x0 = 1/4: J_{-1/2}/J_{3/2} = 8 and J_{-5/2}/J_{3/2} = 592,
+           giving d6^{loop} / d6^{BI} = d2 d6 / (2 d4^2) = 111/20 = 5.55 (invariant under field/action rescalings).
+           Two Euclidean planes (a, b) at 8th order: factoring (a^2 - b^2)^2 leaves 51:58:51 (loop) vs 5:6:5 (BI).
+           Consequence: BI remains an explicit effective strong-field assumption in E04, not an automatic 1-loop output. *)
+    Module[{t1P, a2P, b2P, zS, k1PSer, m2R, m4R, d2C, d4C, d6C, d6RatExact,
+            sp8Ser, sc8Ser, rt8Ser, pair8, poly8Loop, poly8Bi, q8Loop, q8Bi},
+      k1PSer = Expand[Normal[Series[2 t1P (Coth[t1P] - Csch[t1P]), {t1P, 0, 7}]]];
+      m2R = FullSimplify[(D[j32M[xM], {xM, 2}] / j32M[xM]) /. xM -> 1/4];
+      m4R = FullSimplify[(D[j32M[xM], {xM, 4}] / j32M[xM]) /. xM -> 1/4];
+      d2C = Coefficient[k1PSer, t1P, 2];
+      d4C = Coefficient[k1PSer, t1P, 4] m2R;
+      d6C = Coefficient[k1PSer, t1P, 6] m4R;
+      d6RatExact = FullSimplify[d2C d6C / (2 d4C^2)];
+      stageAD6LoopOverBi = N[d6RatExact, 16];
+
+      sp8Ser = Expand[Normal[Series[zS Coth[zS], {zS, 0, 8}]]];
+      sc8Ser = Expand[Normal[Series[zS Csch[zS], {zS, 0, 8}]]];
+      rt8Ser = Expand[Normal[Series[Sqrt[1 + zS^2], {zS, 0, 8}]]];
+      pair8[ser_] := Coefficient[Expand[(ser /. zS -> t1P a2P) (ser /. zS -> t1P b2P)], t1P, 8];
+      poly8Loop = Factor[2 (pair8[sp8Ser] - pair8[sc8Ser])];
+      poly8Bi = Factor[pair8[rt8Ser]];
+      q8Loop = Expand[Cancel[poly8Loop / (a2P^2 - b2P^2)^2]];
+      q8Bi = Expand[Cancel[poly8Bi / (a2P^2 - b2P^2)^2]];
+      stageABiMismatchOk = (
+        Global`umExactZeroQ[k1PSer - (t1P^2 - t1P^4/12 + t1P^6/120)]
+        && Global`umExactZeroQ[m2R - 8]
+        && Global`umExactZeroQ[m4R - 592]
+        && Global`umExactZeroQ[d6RatExact - 111/20]
+        && Global`umExactZeroQ[q8Loop - (-1/60480) (51 a2P^4 + 58 a2P^2 b2P^2 + 51 b2P^4)]
+        && Global`umExactZeroQ[q8Bi - (-1/128) (5 a2P^4 + 6 a2P^2 b2P^2 + 5 b2P^4)]
+      );
+    ];
+
+    (* 5c. Exact analytic zero-exclusion bounds on |z| <= 1 for smooth Stage-A form factors K2(z), K0(z) at x0 = 1/4:
+           K2(z) = int_0^1 J_{5/2}(1/4 + xi(1-xi) z) dxi = sum_{n>=0} a_n (-z)^n with a_n >= 0 (positive measure).
+           K0(z) = K2(z) - (8/3) z K2'(z) = sum_{n>=0} (1 - 8 n / 3) a_n (-z)^n has ALL n >= 1 coefficients strictly negative.
+           Therefore on the entire closed disk |z| <= 1:
+             |K2(z) - K2(0)| / K2(0) <= K2(-1)/K2(0) - 1 = E - 5/2 ~ 0.21828 < 1,
+             |K0(z) - K0(0)| / K0(0) <= 1 - K0(-1)/K0(0) = (31 - 10 E)/6 ~ 0.63620 < 1,
+           rigorously proving zero-freedom of both smooth Stage-A kernels on |z| <= 1 (branch cut starts at z = -1). *)
+    Module[{k00Exact, k2EdgeExact, k0EdgeExact, b2Exact, b0Exact, nIdx, k0CoeffSignOk},
+      k00Exact = FullSimplify[j52M[1/4]];
+      k2EdgeExact = FullSimplify[Integrate[j52M[1/4 - (1 - w^2)/4], {w, 0, 1}]];
+      k0EdgeExact = FullSimplify[k0EdgeClosed /. bSym -> 1];
+      b2Exact = FullSimplify[k2EdgeExact / k00Exact - 1];
+      b0Exact = FullSimplify[1 - k0EdgeExact / k00Exact];
+      k0CoeffSignOk = TrueQ[Reduce[ForAll[nIdx, Element[nIdx, Integers] && nIdx >= 1, 1 - (8/3) nIdx < 0]]];
+      stageAK2DiskBound = N[b2Exact, 16];
+      stageAK0DiskBound = N[b0Exact, 16];
+      stageADiskZeroFreeOk = (
+        Global`umExactZeroQ[k00Exact - Sqrt[Pi]/E]
+        && Global`umExactZeroQ[k2EdgeExact - Sqrt[Pi] (1 - 3/(2 E))]
+        && Global`umExactZeroQ[k0EdgeExact - Sqrt[Pi] (10 - 25/E)/6]
+        && Global`umExactZeroQ[b2Exact - (E - 5/2)]
+        && Global`umExactZeroQ[b0Exact - (31 - 10 E)/6]
+        && k0CoeffSignOk
+        && 0 < stageAK2DiskBound < 0.22
+        && 0 < stageAK0DiskBound < 0.64
+      );
+    ];
+
     (* 6. Equal-DOF (w_b = w_f = 2) 5D CW global non-negativity certificate on [0, Infinity):
           The reduced profile G(u) = V1(u)/u = int_{yF^2}^{yB^2} 2 J_{5/2}(x0 + t u) dt is strictly
           convex on [0, Infinity) (G''(u) = int 2 t^2 J_{1/2}(x0 + t u) dt > 0 for yB > yF),
@@ -1204,15 +1313,17 @@ Global`runSuiteA[] := Module[
     ];
   ];
 
-  a13Ok = stageAJOk && stageAGravOk && stageAEmOk && stageACwOk && stageAUvOk;
+  a13Ok = stageAJOk && stageAGravOk && stageAEmOk && stageABiMismatchOk && stageADiskZeroFreeOk && stageACwOk && stageAUvOk;
   Global`umRecordTheorem[
     "A13", "SuiteA",
-    "Stage A grain-axiom Duhamel derivation: 5D EH (+1:-3, 8/3 K0), Maxwell, strictly convex G(u) CW non-negativity, & cut",
+    "Stage A grain-axiom Duhamel derivation: 5D EH (+1:-3, 8/3 K0), |z|<=1 K2/K0 bounds, Maxwell, 1-loop vs BI (111/20), CW, & cut",
     a13Ok,
-    "x0_crit=" <> Global`umFmtReal[stageAX0Crit, 6] <> ", M5^3(0.25)=" <> Global`umFmtReal[stageAM5x025, 6] <>
-    ", Z_EM=" <> Global`umFmtReal[stageAZemx025, 6] <> ", CW c4=" <> Global`umFmtReal[stageAC4x025, 5] <>
-    ", Q_unit=" <> Global`umFmtReal[stageAQUnitx025, 5],
-    "Raw curved Delta_B & -not(nabla)^2 Duhamel derivation on n_s=2 n_f multiplet (sub-cutoff EFT bounded by derived J1 cut)"
+    "x0_crit=" <> Global`umFmtReal[stageAX0Crit, 6] <> ", M5_red^3=" <> Global`umFmtReal[stageAM5x025, 5] <>
+    " (phys=" <> Global`umFmtReal[stageAM5Physx025, 4] <> "), |dK/K0|<=(" <>
+    Global`umFmtReal[Ceiling[stageAK2DiskBound 10^4] / 10.0^4, 4] <> "," <>
+    Global`umFmtReal[Ceiling[stageAK0DiskBound 10^4] / 10.0^4, 4] <>
+    "), d6/BI=" <> Global`umFmtReal[stageAD6LoopOverBi, 2] <> ", Q_unit=" <> Global`umFmtReal[stageAQUnitx025, 5],
+    "Raw curved Delta_B & -not(nabla)^2 Duhamel derivation on n_s=2 n_f multiplet; 1-loop matches F^2 & center F^4 but differs from BI at O(F^6) (111/20) and O(F^8) (51:58:51 vs 5:6:5)"
   ];
 
   <|
@@ -1222,6 +1333,7 @@ Global`runSuiteA[] := Module[
     "roucheDiracAnalyticUpper" -> N[roucheDiracUpper],
     "roucheScalarAnalyticUpper" -> N[roucheScalUpper],
     "roucheMultipletAnalyticUpper" -> N[roucheMultUpper],
+    "a05WallC2OverC1" -> a05WallC2OverC1,
     "sigmaU1Beta0p4" -> N[sigmaU1Num],
     "cwA2" -> N[cwA2],
     "cwA4" -> N[cwA4],
@@ -1236,7 +1348,10 @@ Global`runSuiteA[] := Module[
     "stageAM5Physx050" -> N[stageAM5Physx050],
     "stageAZemPhysx050" -> N[stageAZemPhysx050],
     "stageAC4x050" -> N[stageAC4x050],
-    "stageAQUnitx025" -> N[stageAQUnitx025]
+    "stageAQUnitx025" -> N[stageAQUnitx025],
+    "stageAD6LoopOverBi" -> N[stageAD6LoopOverBi],
+    "stageAK2DiskBound" -> N[stageAK2DiskBound],
+    "stageAK0DiskBound" -> N[stageAK0DiskBound]
   |>
 ];
 

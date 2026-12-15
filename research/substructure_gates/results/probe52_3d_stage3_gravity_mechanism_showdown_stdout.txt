@@ -1,0 +1,50 @@
+==============================================================================
+PROBE 52 (probe52_v3) -- MICROSCOPIC GRAVITY-MECHANISM SECTOR SHOWDOWN
+==============================================================================
+Workers used   : 8 CPU(s) | Total runtime: 64.75s
+Upstream Pin   : Stage-C v4d & Probe 51 files + extracts SHA-256 verified=True
+P52A SymPy     : 6/6 symbolic derivations passed (2.70s)
+
+--- P52B.1 LIVE COMPLEX 4D-BOX NOETHER SR PDE & PRESCRIBED-METRIC WAVE SHOWDOWN ---
+  4D-Box SR    : 5 velocities (v=0..0.802c): clk_err=2.76e-03, (E/Q)_err=2.94e-03, (P/Q)_err=6.36e-03, inv_err=3.96e-03, Q_drift=1.2e-16, Nw32->48 dE=2.64e-07
+  ShrinkBoth_1to1     : apple=+0.9972, bend=+2.0190, shap=+2.0817, gam=+1.0247, dClk=-8.132e-04
+  Micro_1A_WaitOnly   : apple=+1.0150, bend=+1.0114, shap=+1.0413, gam=-0.0036, dClk=-8.132e-04
+  Micro_1B_DetourOnly : apple=-0.0154, bend=+1.0148, shap=+1.0371, gam=undef(0g), dClk=+2.194e-09
+  Cand2_3DCrowding    : apple=+3.0074, bend=+4.0055, shap=+4.1802, gam=+0.3319, dClk=-2.438e-03
+  Cand135_Flat5D      : apple=+1.0061, bend=+1.5161, shap=+1.5611, gam=+0.5069, dClk=-8.132e-04
+  Refinement   : ShrinkBoth apple(1024->2048) d=4.92e-04, bend(320->400) d=3.37e-03, shap(320->400) d=3.73e-03, gam400=1.0223
+  Static Null  : v_flat=0.9817c, parallel/star=-0.00e+00 (0 exact), antiparallel_inst/star=3.953 (pred 4.000 = 8x Newton inst)
+
+--- P52B.2 FINITE 3D n_s=2n_f GRAIN GRAPHS (FIXED DENSITY, NORMALIZED M=(2Pi1-Pi0)/q^2) ---
+  Spin(3) RK4  : rk4=9.99e-16, xi=+1=7.33e-07 vs xi=-1=3.92e-02, xi=0=1.96e-02
+  RGG N=192(8s): rho=0.5598, Pi0(+/x)=-4.14e-04/-6.58e-04, M(+/x)=+1.289e-02+/-5.6e-04 / +1.178e-02+/-5.2e-04 (iso=0.09)
+  RGG N=288(4s): rho=0.5598, Pi0(+/x)=-8.70e-04/+1.28e-03, M(+/x)=+1.396e-02/+1.375e-02, M_GM=+5.014e-04 (pure_gauge=0.00e+00)
+  q1->2q1(288) : M+(q1/2q1)=+1.611e-02/+1.239e-02 (resp_ratio=3.08, M_ratio=0.77), Mx(q1/2q1)=+1.573e-02/+1.295e-02 (resp_ratio=3.29, M_ratio=0.82)
+  GM Boson(192): M_GM=+5.197e-04+/-1.9e-05, pure_gauge_max=0.00e+00
+  Cand2 Crowd  : Pi_C2(+/x)=-5.55e-13/0.00e+00 (exact 0), static_comp_curv=+2.872e-02
+  Crystal 6^3  : Pi0(+/x)=+2.027e-02/-7.203e-03 (opposite_sign=True)
+
+--- P52B.3 EXACT ARCH2 PHYSICAL SLAB, T6 (+2A) BREATHING MASS, & CONDITIONAL WEP/CLOCK ---
+  Arch2 BVP    : kap5=0.002900, H=8.000000, l_AdS/H=512.134 (P51 diff=0.00e+00), I_gam/I_tot diff=0.00e+00/0.00e+00, resid=2.6e-13
+  5D Breathing : m_breath=0.03301 (m*H=0.2641, eig_resid=1.2e-11, 401->501 d=1.0e-07, L20->26 d=1.0e-11); even2=1.042, odd1=1.038
+  RS2 Bench    : Flat5D gam(400k)=0.500000 -> RS2(Arch2 k_AdS) gam(150/400k)=0.5407/0.999965 (P51 EM_4D@150=0.9979, Frozen Eww=1994.4x)
+  Clock & WEP  : eps-slope p=0.9476 -> at cH=1: |dln(a)/dPhi|=0.948 (2.63e+07x Lange 2sig), eta_TiPt=1.94e-03 (2.78e+11x MICRO 2sig); Cand4 pt F_atten(1000H)=5.33e-113 (eta_pt_cH1=1.04e-115)
+
+--- P52B.4 PRESCRIBED FINITE-BUDGET CEILINGS & OPEN MICROSCOPIC SEAMS ---
+  3 Ceilings   : x=0.98: SR_clk=0.1990, BI_v=0.1990, Grav_J=0.0101; max|c_loc-1|=2.2e-16, weak_c/J=1.99975
+  Open Seams   : 4 explicit seams logged (M-G1, M-G2, M-G3, E06-2)
+
+--- P52C DERIVED 9-ROW HEAD-TO-HEAD SECTOR SHOWDOWN MATRIX ('-' = UNEVALUATED) ---
+  [CONDITIONAL_SECTOR_PASS] Cand_135_Plus_4_Unified            | G1=1 G2=1 G3=1 G4=1 G5=1 G6=1
+  [NEEDS_PARTNER_4        ] Cand_135_BulkEngine_Only           | G1=1 G2=0 G3=1 G4=1 G5=- G6=1
+  [PARTNER_ONLY_INCOMPLETE] Cand_4_SlabCushion_Only            | G1=- G2=- G3=- G4=- G5=1 G6=-
+  [ELIMINATED_IN_SECTOR   ] Elim_G2_Micro1A_WaitOnly           | G1=- G2=0 G3=- G4=- G5=- G6=-
+  [ELIMINATED_IN_SECTOR   ] Elim_G2_Micro1B_DetourOnly         | G1=- G2=0 G3=- G4=- G5=- G6=-
+  [ELIMINATED_IN_SECTOR   ] Elim_G2_G3_G5_Cand2_Crowding       | G1=- G2=0 G3=0 G4=- G5=0 G6=-
+  [ELIMINATED_IN_SECTOR   ] Elim_G2_FrozenSlab_NoCand4         | G1=- G2=0 G3=- G4=- G5=- G6=-
+  [ELIMINATED_IN_SECTOR   ] Elim_G4_RigidCubicCrystal          | G1=- G2=- G3=- G4=0 G5=- G6=-
+  [ELIMINATED_IN_SECTOR   ] Elim_G3_ParallelLightNoStaticWell  | G1=- G2=- G3=0 G4=- G5=- G6=-
+
+Evidence Valid   : True
+Overall RUN_VALID: True
+Payload SHA-256  : 9001559b9d224a10dc493f2a96432a21bbca5e4f038cfb5eab0a5081355851fa

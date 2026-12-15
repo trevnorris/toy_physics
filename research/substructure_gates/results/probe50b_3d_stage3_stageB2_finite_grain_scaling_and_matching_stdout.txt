@@ -1,0 +1,55 @@
+==============================================================================
+PROBE 50B (probe50b_v4) -- STAGE B2 FINITE-GRAIN SCALING & MATCHING SUITE
+==============================================================================
+Workers used   : 8 CPU(s) | Total runtime: 1029.60s
+P50BA SymPy    : 6/6 symbolic identities verified (4.07s)
+  S1-S6 Anchor : yB*=1.80718188, rW*=0.60638272, u3/rho=0.087997, Igeo/Ispec(q2)=1.16569, ZEM_cont(0.4|m0=.5/.7)=0.4210/0.4847
+
+--- B1: PATH 1 PHYSICAL GRAINS (FIXED rho=3/16, FROZEN UNIVERSAL c2,c4) ---
+  Train Fits   : N192=(-0.131257, 0.059579) [d_c4 vs P50=2.7e-11] | VolExtrap_inf=(-0.127797, 0.055808)
+  HeldOut N192 : frozen192 dV=-0.291+-0.142e-3 | volExtrap dV=+0.490+-0.142e-3 (2well=6/6)
+  HeldOut N512 : frozen192 dV=-0.560+-0.092e-3 | volExtrap dV=+0.221+-0.092e-3 (rms=0.302e-3, 2well=6/6)
+  HeldOut N640 : frozen192 dV=-0.555+-0.065e-3 | volExtrap dV=+0.225+-0.065e-3 (+3.47 SE, 2well=6/6)
+  V->inf & Tilt: HO_Vinf(N>=192)=+0.028+-0.111e-3 (N>=96/384=-0.124/+0.437e-3) | N640 rms/effBar=0.752 (vs StageA_pk=0.0596, Arch2_pk=0.0037) | scatter~N^-0.57
+
+--- B2: PATH 2 FIXED-VOLUME REFINEMENT (L=4, N=96..640, a/ell>=1.83) ---
+  Analytic Ref : unmatched d([u^3]V)/d(rho) = 0.087997
+  Control_Unmatched_Original : slope192=+0.07843, slope288=+0.08562, u3(192->640)=0.44288->0.47665, dV02=49.8%, lad_cert=True
+  Cand_UVMatched_yB          : slope192=+0.00231, slope288=+0.00569, u3(192->640)=0.23434->0.23507, dV02=13.4%, lad_cert=True
+  Cand_UVMatched_rW          : slope192=+0.01570, slope288=+0.02012, u3(192->640)=0.43732->0.44375, dV02=19.7%, lad_cert=True
+  Cand_DiagSubtracted        : slope192=-0.00957, slope288=-0.00237, u3(192->640)=0.42638->0.42165, dV02=9.4%, lad_cert=True
+  Extra Checks : Cand_rW* 6-seed Z_EM(u=0)=2.5042e-03 (1Di=4.376e-04, all_pos=True); Cand_yB* N512 frozen192 mean_dV=-0.529e-3
+
+--- B3: FINITE-GRAPH Z_EM(q, u), U(1) GAUGE INVARIANCE & HOSOTANI CONTROL ---
+  Gauge & Step : pureGauge_A0 max|Pi|=(8.9e-12, 8.9e-12) | halfstep_diff=2.2e-08 | Hosotani supp L1(4->6/8)=5.1x/16.6x
+  L8 shortL1=4 : Pi0(.4)=-1.226e-03 (T5_full=-1.298e-03) -> raw(q1)=-0.0794, sub(q->0)=+0.5882
+  L66 wideL1=6 : Pi0(.4)=-2.421e-04 (T5_full=-2.400e-04) | raw(q1,.4)=0.4140, sub(q->0)=1.0000/0.8044/0.6814/0.5937/0.5268
+  L48 wideL1=8 : Pi0(.4)=-7.380e-05 (T5_full=-6.524e-05) | raw(q1,.4)=0.4690, sub(q->0)=1.0000/0.7552/0.6271/0.5439/0.4831
+
+--- B4: R2 CLOSURES, MATCHED GEODESIC 3D REF, 12-SEED & LOW-(q ell) 5D TT ---
+  R2 H1 & M1   : link(3,7) err(1e-2)=4.97e-07 (cubic=7.985; legacy_4ptGL=1.87e-05) | all36672 cubic=8.000, w5_max=1.26e-07 | 5axis_diag=0.0e+00
+  R2 H2 Cryst  : real3d_err=2.7e-10, comm_err=0.0e+00, q1_1Di(corr/old)=0.15386/0.22646, shear=+0.0716, q1_2CSc=-0.0829
+  3D MatchRef  : 7^3 real-vs-FFT=(1.7e-12, 1.1e-10) | GeoM24 M3(q1/q2)=0.0534/0.0477 vs SpecM20=0.0301/0.0241
+  3D RGG Conv  : N256->N512 M3(q2)=0.0367->0.0420 (err vs GeoM24=23.0%->12.0%, vs Spec=74.1%)
+  5D 12-Seed   : Pi(0)=-0.00065+-0.00154, M5^3(q1)=0.02005+-0.00135, Pi(q2)/Pi(q1)[sc]=3.288+-0.063 (raw=3.347), all12_pos=True
+  5D Low-q L8  : q1l=0.471, Pi(0)=+0.00177+-0.00197, M5^3_IR=0.02191+-0.00401, Pi(q2)/Pi(q1)[sc]=3.627+-0.478 (raw=3.068)
+
+--- B5: LOW-MODE DIRAC KINETIC REFINEMENT (N = 192 -> 3072, 6 SEEDS) ---
+  Dirac Conv   : dense_err(192)=6.7e-16 | A_cont=1.007478, A(192->3072)=1.00422->1.00724 | resid(192->3072)=0.8753->0.2299 (~N^-0.484)
+
+--- P50BC DERIVED 11-ROW VERDICT MATRIX (EXPLICIT N/A FOR INAPPLICABLE GATES) ---
+  [PASS_SCOPED       ] Path1_PhysicalGrains_VolExtrap_FrozenCW  | G1=1 G2=1 G3=- G4=1 G5=1 G6=1
+  [PASS_SCOPED       ] Path2_Discretization_UVMatched_yB        | G1=1 G2=- G3=1 G4=- G5=1 G6=-
+  [PASS_SCOPED       ] Path2_Discretization_UVMatched_rW        | G1=1 G2=- G3=1 G4=- G5=1 G6=-
+  [PASS_SCOPED       ] Path2_Discretization_DiagSubtracted      | G1=1 G2=- G3=1 G4=1 G5=1 G6=1
+  [KILLED_AS_EXPECTED] Ctrl_Legacy_4ptGL_Geodesic_H1            | G1=0 G2=- G3=- G4=- G5=- G6=-
+  [KILLED_AS_EXPECTED] Ctrl_Naive_FrozenN192_Bias_Sec1          | G1=- G2=0 G3=- G4=- G5=- G6=-
+  [KILLED_AS_EXPECTED] Ctrl_FixedVol_Unmatched_Original_Sec2    | G1=- G2=- G3=0 G4=- G5=- G6=-
+  [KILLED_AS_EXPECTED] Ctrl_Unmatched_3D_SpectralRef_Sec4       | G1=- G2=- G3=- G4=0 G5=- G6=-
+  [KILLED_AS_EXPECTED] Ctrl_5D_Crystal_CorrectedH2              | G1=- G2=- G3=- G4=0 G5=- G6=-
+  [KILLED_AS_EXPECTED] Ctrl_Coarse_N192_Dirac_Resid_Sec5        | G1=- G2=- G3=- G4=- G5=0 G6=-
+  [KILLED_AS_EXPECTED] Ctrl_Perturbative_Z4_Zero_Bulk_Sec3      | G1=- G2=- G3=- G4=- G5=- G6=0
+
+Evidence Valid   : True
+Overall RUN_VALID: True
+Payload SHA-256  : b6728fc3e68881ca60e56a387e998046cf97810179281e3e8b40c13aa34d0771

@@ -1,0 +1,70 @@
+
+==============================================================================
+STEP 5 (STAGE C2, v3): MINIMAL-AXIOM COLLIDING-BULK 5D PDE FORMALIZATION (WOLFRAM)
+==============================================================================
+Wolfram Engine : 15.0.1 for Linux x86 (64-bit) (July 2, 2026)
+Schema Version : step5_v2b_mathematica_v3
+Consolidation  : Integrates Probe 53 (M-G1 differential gear) & Probe 54 (M-G2 V2B_ZeroEps_AsymLocked)
+                 with bareLam5 = 0, c4Flux = 0, epsCore = 0 while preserving all 6 Stage C v4d files untouched.
+Master Action  : S_5D = int d^4x dw Sqrt[-gJ] [ (1/2) M50^3 F(sig) R(gJ) - (1/2)(d sig)^2 - (V_CW(sig) + V_split(sig))
+                 + Z4(sig) b^2 (1 - Sqrt[Det[I + gJ^-1 F/b]]) + psibar((i/2)Gamma^M <->D_M - Yf(sig))psi ]
+Suites         : A (V01-V07 Symbolic), B (W01-W07 Independent Numerics & Cross-Checks),
+                 C (K01-K05 Independent Kill Controls), S (S01-S06 Explicit Open Seams)
+
+------------------------------------------------------------------------------
+SUITE A (V01-V07): Minimal-Axiom Colliding-Bulk Master Action & Exact Theorems
+------------------------------------------------------------------------------
+  [PASS_PROVED] V01: Single 4-sector 3-warp colliding-bulk V2B master action (bareLam5=0, c4=0, epsCore=0): Weyl transform, 11-field variation, unreduced 5x5 covariant stress, Bianchi, 4D BI isotropy, & perturbed 5D TT/scalar SL derivation | 5 diag (on Dirac EOMs) + 10 off-diag (real Aw=0) cov stress = 0; Bianchi = 0; 4D BI cG/cF = 1; constrained 5D dE_xy/xw/ww/zz -> W02 SL operator exact
+  [PASS_PROVED] V02: Asymmetric localization sum/diff rules, concavity Planck bounds, global Virial identity, first-order superpotential shooter, sensitivity integral, & analytic wall benchmark | kM+kP=sigWall/(3 m50); I_tot>=1/kEff; (e^{4A} A')'=-2 e^{4A} U_E/(3 m50); d_p D integrating factor & M=4/3 analytic wall exact
+  [PASS_PROVED] V03: Zero-core-lift asymmetry-locking theorem: Z2 symmetric ODE obstruction vs asymmetry-enabled crossing s'(0)^2=(12 m50/K0) A'(0)^2 & leading crossing-time slope -2/m0 | Z2 (A'0=0) => s'0=0; Asym => s'0=Sqrt[12 m50/K0]|A'0|; core ODE exact; leading asymptotic dH_core/d(ln|A'0|)=-2/m0
+  [PASS_PROVED] V04: Proper-time Bessel kernel J_p(x) identities, V2B negative AdS5 vacuum sign on both sides vs V2A sign wall, 2:1 M5^3 ratio, & Schwinger O(F^4) bounds | J_p'= -J_{p-1}<0 exact; V2B xF(+-1)>x0 => V_split<0 both sides; M5^3 ratio=2; 1/7 <= cG/cF <= 7/4 (V2B <= 1)
+  [PASS_PROVED] V05: Asymmetric thin-wall RS2 Bessel kernel harmonic-mean pole kEff = 2 kM kP/(kM+kP), PPN brane-bending lift (1/2 -> 1), & fixed-tension detuning d(H4^2)/d(eps) = -kM kP | G5(p) ~ 2 kEff/p^2 exact; gamma(UV/IR)=1/2 -> 1; d(H4^2)/d(eps)|0 = -kM kP exact
+  [PASS_PROVED] V06: Probe 53 grain-graph cross-linked EH differential gear (D=3,4,5 Hessian & h_zz decoupling; D=4,5 j=0 gamma=+H_ps/H_ss, shear H_tt=-2 H_ps/(d-1), & gauge-breaking counterterm; Rule 2B diagonal obstruction) | D=3,4,5 exact H(q) & h_zz=0 (D=3 j=0 singular: H_ss=0, phi=0); D=4,5 gamma=1/(d-2-j/rho) [denom!=0], H_tt=M_D q^2=-2 H_ps/(d-1), ct invisible on (phi,psi) subspace & detectable via shear/h_zz; diag H -> psi=0, gamma=0
+  [PASS_PROVED] V07: Bulk-vacuum-aligned Z4(s) double-zero quartic integrability (2 beta_s > 4 k_s) & exact asymmetric infinite-exterior Bessel DtN photon solution x^{nu_s} K_{nu_s}(x) | Z4(s_pm)=Z4'(s_pm)=0; ext ODE=0 for nu_s=1+beta_s/k_s; lim_{q->0} e^{-2 k_s L} Lambda_DtN/q^2 = 1/(2 beta_s)
+
+------------------------------------------------------------------------------
+SUITE B (W01-W07): Independent Wolfram Colliding-Bulk BVP, Modes, DtN, RS2, Cross-Checks, & Inward Shooter
+------------------------------------------------------------------------------
+  [PASS_VERIFIED_NUMERIC] W01: Independent Wolfram 7-point Vandermonde FD (6th-order interior / 5th-order boundary) coupled 5D BVP for V2B_ZeroEps_AsymLocked, V2B_Arch2Match, & 4-point zero-lift continuation | ZeroEps H=12.53035 l/H=394.83456 ham=3.648e-8 vacSR=1.409e-8 MplTot=6395.42966 (>lb 6386.15924) slope=-2.4440 vs -2.4403
+  [PASS_VERIFIED_NUMERIC] W02: Independent 3-level gauge-invariant scalar Sturm-Liouville stability on V2B_ZeroEps_AsymLocked (799/1599 hw=9, 1999 hw=13) | m0^2(fine/ext)=1.72438e-4/1.71625e-4 gRes=0.030 (ref=3.998x) extShift=0.0047 mono3=True
+  [PASS_VERIFIED_NUMERIC] W03: Independent Maxwell zero mode, independent 1-loop Schwinger matching diagnostic, & asymmetric x^{nu_s} K_{nu_s}(x) Bessel DtN photon test with common-node truncated-box discrimination | I_gam=12.69369 |cG/cF_Sch-1|=1.232e-5 nu(-/+)=3993.88620/11216.75460 kIr(1e-4)=1.0000003 cut(9.5200)_DtN/Wrong=2.15e-6/1.73e-4 schurRec=0
+  [PASS_VERIFIED_NUMERIC] W04: Independent single square mutually-adjoint Dirac SVD (599/899/1099), edge/smoothness diagnostics, machine-precision universality (<1e-11 gate), & chiral TT Green | mD0=6.8111e-9 res=2.705e-14 edge=3.959e-31 dG_UV=0.0020 (boxSh=1.793e-5)
+  [PASS_VERIFIED_NUMERIC] W05: High-working-precision (WP=24, PG=14, AG=16; WP=24 vs 36 verified at ZeroEps r/lEff=1,1000) imaginary-axis spectral integral for asymmetric two-sided RS2 crossover | ZeroEps gamma(0.01/1/1000)=0.51152/0.87309/0.9999994; Arch2=0.89116/0.9999996; WP24v36(r=1,1000)=0/1.23e-25
+  [PASS_VERIFIED_NUMERIC] W06: Triple upstream SHA-256 provenance audit (6 frozen v4d sources + Step 4 v4d, Probe 53 v6, Probe 54 v4) & 16-observable Wolfram-vs-Python cross-check | upstreamPins=True | 16/16 Wolfram-vs-Python maxRelErr=7.9888e-4
+  [PASS_VERIFIED_NUMERIC] W07: Independent unclipped first-order 5-ODE inward shooter (W_L(0)-W_R(0)), reconstructed-s(w) & cross-solver kinetic checks, independent Virial integrals, barrier inequality, sensitivity, & analytic benchmark | AnBench D0=-7.502e-17 wErr=0 | V2B 5ODE_mis=4.35e-10 recKinErr=6.61e-7 crossW12=6.46e-7 vir<2.52e-13 d0Diff=3.261e-8 sensErr=2.553e-7
+
+------------------------------------------------------------------------------
+SUITE C (K01-K05): 5 Independent Paired Must-Fail Kill Controls
+------------------------------------------------------------------------------
+  [PASS_KILL_CONTROL] K01: Kill_V2A_OppositeTilt_ZeroFlux: opposite-side spin-1/2 +w bulk with bareLam5=0, c4=0 hits positive-vacuum sign wall Ap^2(+inf) < 0 | V_vac(-/+)=(-0.5672, +0.5672), Ap^2(+inf)=-3.2957e-4 (dS=0.0182)
+  [PASS_KILL_CONTROL] K02: Kill_SymZ2_ZeroEps_Continuation: Z2 symmetric wall as eps -> 0 locks A'(0)=0, decays s'(0)=Sqrt[2 eps], grows H monotonically, & nulls baseline chiral TT signal | H_growth=1.9256x (3.944->7.594), sp0_decay=11.1803x, maxR=9.32e-13, max|A'0|=1.152e-13, Sym dG_UV(eps=2.5e-3)=-1.396e-12
+  [PASS_KILL_CONTROL] K03: Kill_Overcrit_Asym_Delocalized: overcritical asymmetry c=1.05 > 2/3 flips kM < 0 and delocalizes 4D Planck integral Mpl4(L=14)/Mpl4(L=10) >> 1 | kM=-0.12778 < 0, kP=0.57222, Mpl4(L14/L10)=2.89851x (21.9419 -> 63.5987)
+  [PASS_KILL_CONTROL] K04: Kill_Unwarped_Flat5D_RS2: live flat-5D radiation-BC BVP (p*L=0.4..40, discriminating against Dir/Neum) & flat-limit spectral integral (k_flat=1e-9 k_ref) stay locked at 5D 1/r^2 scaling & gamma_PPN = 0.5 | BVP radMax=0.005 (pL=0.4 Dir/Neum fail=0.620/1.632), flat-RS2 slope=-2.00000, max|gam-0.5|=1.178e-6
+  [PASS_KILL_CONTROL] K05: Kill_Unconfined_Z4One_AsymPhoton: setting Z4 === 1 on solved V2B_ZeroEps_AsymLocked causes photon zero-mode norm to grow linearly with box L | I_unconf(L=36/44)=72.02047/88.02614 (ratio=1.22224 vs 44/36=1.22222)
+
+------------------------------------------------------------------------------
+SUITE S: Explicit Open Seams and Scope Boundaries
+------------------------------------------------------------------------------
+  [OPEN_SEAM:OPEN_UNSOLVED] S01 -- E01 Static Flatness Equilibrium Selection & Weinberg Late-Time CC Wall: V2B_ZeroEps_AsymLocked deletes bare Lambda_5, C4 flux, and explicit epsCore simultaneously, but exact static 4D flatness (H_4 = 0) still selects the equilibrium bulk splitting delta_0 via the asymmetric RS2 sum rule (fixed-tension common-scaling derivative d(H_4^2)/d(eps) = -kM kP in V05); dynamical cosmological relaxation and Weinberg's late-time vacuum-shift wall remain open.
+  [OPEN_SEAM:OPEN_EFT_BOUNDARY] S02 -- Microscopic Three-Sector Consolidation, Wilson Mass Matching, & Bulk-Sea Degeneracy Protection: The colliding-bulk action is a shared-regulator three-sector effective ledger (N_bulk=35 degenerate finer bulk sea at Lambda_B=20, N_cw=1 CW slab multiplet, N_sp=1 split multiplet) paired with vacuum-aligned Z4(s) and bilayer Yukawa M_eff(s). On finite graphs, equal scalar and Wilson-Dirac masses still leave a nonzero mass-dependent vacuum shift Gamma(m)-Gamma(m_ref), and Probe 50 vs Probe 53 use distinct Wilson mass placements (Q_50 vs Q_pasted); reconciling the continuum matching prescription, bulk-sea degeneracy protection, and non-perturbative bulk confinement Z4(s_pm)=0 remains open (finite-graph matching queued in Probe 55).
+  [OPEN_SEAM:OPEN_UNSOLVED] S03 -- Open Pillar Q (Quantum Fock Quantization, Single-Click Detection, & Bell Nonlocality): The classical/EFT 5D PDE and discrete grain-graph eigenvalues reproduce continuous waves, spin-1/2 Dirac fields, weak-field Euclidean metric response, and exterior thin-wall RS2 crossover, but do not derive discrete Pauli/Fock occupation, single-click collapse, or Bell-inequality violation.
+  [OPEN_SEAM:OPEN_EFT_BOUNDARY] S04 -- Infinite-Domain Scalar SL Gap, Conformal-Distance Dirac Resonance, & Continuum Doublers: W02 certifies fixed-parameter scalar SL positivity on finite Dirichlet domains [-9,9] and [-13,13], and W04 certifies a clean coupled finite-box mutually-adjoint Dirac pair with exponentially tiny edge weight (<1e-30) and fine-grid smoothness 0.0513/0.0518; infinite-domain scalar spectral gaps, conformal-distance Dirac resonance widths, continuum doubler decoupling, and 0.511 MeV physical electron mass protection remain open.
+  [OPEN_SEAM:OPEN_NEXT_PHASE] S05 -- M-G3 Thick-Wall Conserved-Source 4D Gamma (S/D -> -1/6), Slab-Thickness Susceptibility, & KT-4: W05 independently verifies the asymmetric thin-wall RS2 exterior crossover and W04 confirms a box-convergent short-range chiral TT splitting (+2.017e-3), but thin-wall TT exchange does not prove 4D gamma = 1 on the actual thick wall. Establishing the full thick-wall coupled tensor + scalar conserved-source exchange amplitude A = D(q)(T_{mn}T'^{mn} - T T'/3) + S(q) T T' with S(q)/D(q) -> -1/6 (1 + gamma = (2/3 + S/D)^{-1}) for physical matter and photon profiles, alongside d(ln H)/d(Phi), extended-body screening, dynamical light-light encounters, fermionic Peierls sign, and non-Abelian KT-4 structure, remains open.
+  [OPEN_SEAM:OPEN_NEXT_PHASE] S06 -- E06-2 Live 4+1D Dynamical Two-Body 0PN Free Fall & Lorentzian Grain-Graph Dynamics: V06 formalizes Probe 53's weak-field Euclidean differential-gear bridge and W01-W05 verify the static asymmetric colliding-bulk slab and exterior RS2 crossover, but neither derives live 4+1D dynamical two-body Newtonian (0PN) free fall and Millikan hover on the warped slab or full Lorentzian causal-set graph evolution.
+
+==============================================================================
+STEP 5 (STAGE C2, v3) MASTER SUMMARY
+==============================================================================
+  Symbolic Proofs (Suite A: V01-V07) : 7 / 7 PASS_PROVED (EXACT_IDENTITY)
+  Independent Numerics (Suite B)     : 7 / 7 PASS_VERIFIED_NUMERIC (incl. W06 Cross-Check & W07 Shooter)
+  Independent Kill Controls (Suite C): 5 / 5 PASS_KILL_CONTROL (0 shared-evidence)
+  Explicit Open Seams (Suite S)      : 6 / 6 DOCUMENTED
+  Exact Expected ID-Set Verified     : True
+  Strict Per-ID Role Map Verified    : True
+  Zero Unexpected Global Names(20API): True
+  Failed Checks                      : 0
+  Overall RUN_VALID                  : True
+  Wall-Clock Runtime (s)             : 297.070
+  Persisted JSON                     : /var/projects/toy_physics/research/substructure_gates/results/step5_v2b_colliding_bulk_mathematica_results.json
+  Persisted Stdout                   : /var/projects/toy_physics/research/substructure_gates/results/step5_v2b_colliding_bulk_mathematica_stdout.txt
+  Payload SHA-256                    : 2c6d1dca785633560982e58f07a400b77ed3f07ef810dd44720c7bf38a9282d8

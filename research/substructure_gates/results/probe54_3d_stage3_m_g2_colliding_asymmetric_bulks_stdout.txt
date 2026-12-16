@@ -1,0 +1,40 @@
+================================================================================
+Probe 54 (Track 2 / M-G2 -- probe54_v4): Colliding Asymmetric Spin-0 / Spin-1/2 Bulks
+================================================================================
+RUN_VALID: True (execution_valid=True, evidence_valid=True)
+PAYLOAD_SHA256:  d484dc8bd16cec455c4125b969ab139c3ff5f9fd7015f884d2a73c6cb7488b0a
+ENVELOPE_DIGEST: c2dacb5286faa34b63a101aa17d1c3baeeeabfe21dcc8fa9f1bb00c6d5c3a664
+RUNTIME_S: 97.674 (P54A=5.157, P54B=92.391, workers=8)
+P54A SymPy Proofs: 6/6 passed (all_passed=True)
+
+--- P54B.1-B.3: Coupled Jordan-Frame 5D BVPs, Dual-Box SL Stability, Modes, & Asym RS2 ---
+  V2B_ZeroEps_AsymLocked          : ok=True | F-/F+=1.0833 k+/k-=0.3563 | H_r=12.530 l/H=394.8 | ham=7.34e-11 | m0^2_SL=1.724e-04 (gres=0.030, ref=3.98x)
+    -> QL/QR=1.00000000 GL/GR=1.00000000 dG_UV=+2.017e-03 (box_sh=1.79e-05) |cG/cF_q4-1|=1.23e-05 RS2(1/1000)=0.8731/0.999999
+  V2B_Arch2Match_ZeroLam5_ZeroC4  : ok=True | F-/F+=1.1051 k+/k-=0.6274 | H_r=7.599 l/H=532.0 | ham=1.24e-10 | m0^2_SL=1.627e-02 (gres=0.009, ref=3.72x)
+    -> QL/QR=1.00000000 GL/GR=1.00000000 dG_UV=-6.472e-04 (box_sh=1.77e-03) |cG/cF_q4-1|=2.80e-05 RS2(1/1000)=0.8912/1.000000
+  V1_OppositeSides_C4JordanBal    : ok=True | F-/F+=1.1564 k+/k-=1.1287 | H_r=10.585 l/H=283.4 | ham=1.78e-10 | m0^2_SL=8.045e-03 (gres=0.006, ref=3.93x)
+    -> QL/QR=1.00000000 GL/GR=1.00000000 dG_UV=+2.660e-03 (box_sh=1.70e-04) |cG/cF_q4-1|=4.66e-03 RS2(1/1000)=0.8963/1.000000
+  V1_OppositeSides_C4EinBal       : ok=True | F-/F+=1.1564 k+/k-=1.0000 | H_r=10.586 l/H=283.4 | ham=2.08e-10 | m0^2_SL=8.041e-03 (gres=0.006, ref=3.93x)
+    -> QL/QR=1.00000000 GL/GR=1.00000000 dG_UV=+3.406e-03 (box_sh=1.58e-04) |cG/cF_q4-1|=4.81e-03 RS2(1/1000)=0.8966/1.000000
+  Sym_Z2_EpsLocked_ZeroLam5_ZeroC4: ok=True | F-/F+=1.0000 k+/k-=1.0000 | H_r=3.944 l/H=1978.2 | ham=2.24e-10 | m0^2_SL=5.687e-02 (gres=0.043, ref=4.00x)
+    -> QL/QR=1.00000000 GL/GR=1.00000000 dG_UV=-2.109e-15 (box_sh=7.77e-04) |cG/cF_q4-1|=6.83e-06 RS2(1/1000)=0.8966/1.000000
+
+--- P54B.4: Finite Disordered 5D Hopping-Dirac vs. Scalar Grain Graph (8 Seeds) ---
+  [SmoothK0] spin0_light=-1.2499e-01 | v2b_-w=-1.4044e-01 | v2b_+w=-5.5168e-02 | core=+0.0e+00 | spin12_light=+2.0721e-01
+  [TrLog   ] spin0_light=-2.4937e-01 | v2b_-w=-2.6235e-01 | v2b_+w=-9.8303e-02 | core=+0.0e+00 | spin12_light=+3.5074e-01
+
+--- P54B.5: Paired Must-Fail Controls (2 Live BVP + 3 Analytical/Surrogate) ---
+  V2A_ZeroFlux: Ap^2(+inf)=-3.296e-04 (dS_scale=1.815e-02) | SymZ2_ZeroEps: H_growth=1.93x | Overcrit: Mpl4(L14/L10)=2.90x | Flat5D: gamma_IR=0.500000
+
+--- P54C: Uniform 6-Gate 10-Row Derived Verdict Matrix ---
+  V2B_ZeroEps_AsymLocked             | G1..G6=[1,1,1,1,1,1] | VIABLE_ZERO_LAM5_ZERO_C4_ZERO_EPS
+  V2B_Arch2Match_ZeroLam5_ZeroC4     | G1..G6=[1,1,1,1,1,0] | VIABLE_ZERO_LAM5_ZERO_C4
+  V1_OppositeSides_C4JordanBal       | G1..G6=[1,0,1,1,0,0] | VIABLE_REQUIRES_C4_WALL_BIREF_TENSION
+  V1_OppositeSides_C4EinBal          | G1..G6=[1,0,1,1,0,0] | VIABLE_REQUIRES_C4_WALL_BIREF_TENSION
+  Sym_Z2_EpsLocked_ZeroLam5_ZeroC4   | G1..G6=[1,1,1,1,0,0] | VIABLE_SYMMETRIC_BASELINE
+  Kill_V2A_OppositeTilt_ZeroFlux     | G1..G6=[0,1,-,-,-,-] | KILLED_SIGN_WALL
+  Kill_SymZ2_ZeroEps_Unbounded       | G1..G6=[-,1,-,-,0,0] | KILLED_UNBOUNDED_WIDTH
+  Kill_Overcrit_Asym_Delocalized     | G1..G6=[0,0,-,-,-,-] | KILLED_DELOCALIZED
+  Kill_Ghost_NegativeF_Gravity       | G1..G6=[0,-,0,-,-,-] | KILLED_GHOST
+  Kill_Unwarped_Flat5D_NoRS2         | G1..G6=[0,1,-,0,-,-] | KILLED_NO_4D_GR
+Summary: primary_v2b_cleared=True, controls_killed=5/5, graph_5d_sign_verified=True

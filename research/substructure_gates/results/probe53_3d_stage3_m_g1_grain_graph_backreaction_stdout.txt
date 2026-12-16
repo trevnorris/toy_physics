@@ -1,0 +1,61 @@
+==============================================================================
+PROBE 53 (probe53_v6) -- TRACK 1 (M-G1): GRAIN-LEVEL GRAVITY BACKREACTION SHOWDOWN
+==============================================================================
+Workers used   : 8 CPU(s) | Total runtime: 1679.31s
+Upstream Pin   : Probe 52 v3 file + payload SHA-256 + M_+/x verified=True
+P53A SymPy     : 6/6 checks passed (5 symbolic + 1 conj/Bessel; 2.19s)
+
+--- P53B.1 CONTINUUM BLOCH COMMON-BOX (L=16, M=40) GRAIN-SEA HESSIAN ---
+  D=4 (3+1D) Mult : L=8->12->16 gamma=0.9264 -> 0.9611 -> 0.9751, Hpp/Hps=+0.0398 -> +0.0203 -> +0.0128, M_ind=0.01891, g0=-1.1e-16
+  D=4 (3+1D) Ctrls: 4RealSc gamma=0.3351 (broken), 1Dirac H_ps=+0.2718 (H_ps>0, gamma=0.3327)
+  D=5 (4+1D) Mult : L=8->12->16 gamma=0.4859 -> 0.4921 -> 0.4941, Hpp/Hps=+0.0196 -> +0.0109 -> +0.0082, M_ind=0.01089, g0=-2.8e-17
+  D=5 (4+1D) Ctrls: 4RealSc gamma=0.2510 (broken), 1Dirac H_ps=+0.2806 (H_ps>0, gamma=0.2499)
+
+--- P53B.2 FINITE DISORDERED GRAPHS: CONSTITUENT & ROTATED-CONN RK4, RAW H(q), FACTORIAL ---
+  Spin(D) Cov  : D3/D4/D5 link_cov=5.6e-16/7.8e-16/1.6e-15, rot_conn_D=1.6e-15/3.3e-15/4.4e-16, D4 max20 U_j->i=5.85e-06 vs actual xi=-1=8.66e-02 (14807x)
+  D=3 RAW(16s) : TrLog H_ps=-4.780e-03 (-7.6s, det<0=True, Hss/Hps=-0.212±0.191); K0 Hss/Hps=-0.043±0.148
+  D=4 RAW(16s) : TrLog H_ps=-1.131e-02 (-7.9s, Keff=+1.19e-02), gam=1.1794±0.2877; K0 gam=1.2181±0.2721; hi-rho N=416(8s) gam=0.8804±0.1386
+  D=5 RAW(16s) : TrLog H_ps=-8.319e-03 (-5.7s, Keff=+2.58e-03), gam=0.4130±0.0603; K0 gam=0.4337±0.0506
+  Fixed-rho Lp : D4(rho=0.316) |H0_ps| 9.48e-03->1.13e-03 (8.4x); D5(rho=0.112) |H0_ps| 1.16e-02->1.50e-03 (7.7x); max_bessel_res=8.9e-16
+  2x2 Factorial: (T,T)=1.179, (T,F)=0.360±0.006, (F,T)=0.309±0.005, (F,F)=0.426±0.015 | paired q2 M_ind=1.051e-02 vs 1.418e-02
+  Crystal 4^4  : balanced mult(+/x)=-1.03e-01/+3.66e-02 (opp_sign=True) vs 8s RGG +2.46e-04/+2.11e-04
+
+--- P53B.3 (G5a) STATIONARY INDUCED-METRIC PACKET & MATCHED-dt STRIPE-OPTICS ---
+  Rule1_Bloch_D4_Mult                 : q=0.393, attr=True , a_rat=+0.9848, disp=+1.9550 (gam=+0.9550)
+  Rule1_FiniteRGG_D4_Raw              : q=0.873, attr=True , a_rat=+0.9817, disp=+2.1444 (gam=+1.1444)
+  Rule1_Bloch_D5_Mult                 : q=0.393, attr=True , a_rat=+0.9871, disp=+1.4797 (gam=+0.4797)
+  Rule1_FiniteRGG_D5_Raw              : q=0.982, attr=True , a_rat=+0.9818, disp=+1.3866 (gam=+0.3866)
+  Rule2_WaitOnly_ImposedV0_D4         : q=0.393, attr=True , a_rat=+0.9896, disp=+0.9912 (gam=-0.0088)
+  Control_FiniteRGG_CoordFixed_Raw    : q=0.873, attr=True , a_rat=+0.9856, disp=+1.4072 (gam=+0.4072)
+  Control_FiniteRGG_Fac_remapT_c0F_Raw: q=0.873, attr=True , a_rat=+0.9859, disp=+1.3426 (gam=+0.3426)
+  Control_FiniteRGG_Fac_remapF_c0T_Raw: q=0.873, attr=True , a_rat=+0.9862, disp=+1.2923 (gam=+0.2923)
+  Control_WrongSign_AntiGravity_D4    : q=0.873, attr=False, a_rat=+0.9818, disp=+2.1644 (gam=+1.1644)
+  Control_Bloch_1Dirac_Only           : q=0.393, attr=True , a_rat=+0.9879, disp=+1.3198 (gam=+0.3198)
+  Control_Bloch_4RealSc_Only          : q=0.393, attr=True , a_rat=+0.9879, disp=+1.3225 (gam=+0.3225)
+  Central y=0  : Rule1_D4=1.9598x, Rule1_D5=1.4881x, Rule2_V0=0.9976x | flat spec_bwd=6.2e-18
+  Refinement   : 1D da=1.54e-04, off-axis ddisp=4.86e-03, ddel_rel=1.14e-02, central_y0 ddel=5.56e-03
+
+--- P53B.3 (G5b) LIVE TWO-BODY RECIPROCAL PDE + FROZEN DISCRIMINATION ---
+  Live2Body_Bloch_D4_EqualMass        : a1=+2.445e-03, a2=-2.445e-03, a2/a1=-1.0000 (tgt -1.0000), N3=1.6e-13, dsep=+0.0153, dU=1.25e-04, sync=1.0e-17
+  Live2Body_Bloch_D4_UnequalMass      : a1=+3.703e-03, a2=-2.413e-03, a2/a1=-0.6517 (tgt -0.6667), N3=1.1e-02, dsep=+0.0191, dU=1.40e-04, sync=7.5e-16
+  Live2Body_FiniteRGG_D4_Raw_EqualMass: a1=+1.112e-02, a2=-1.112e-02, a2/a1=-1.0000 (tgt -1.0000), N3=3.9e-10, dsep=+0.0218, dU=1.87e-04, sync=2.8e-17
+  Live2Body_WrongSign_AntiGravity     : a1=-2.587e-03, a2=+2.587e-03, a2/a1=-1.0000 (tgt -1.0000), N3=8.5e-14, dsep=-0.0162, dU=2.00e-04, sync=2.3e-17
+  Live2Body_Discrim_Live              : a1=+1.161e-02, a2=-1.161e-02, a2/a1=-1.0000 (tgt -1.0000), N3=1.4e-09, dsep=+0.6419, dU=1.64e-02, sync=4.4e-12
+  Live2Body_Discrim_Frozen            : a1=+9.176e-03, a2=-9.176e-03, a2/a1=-1.0000 (tgt -1.0000), N3=1.6e-09, dsep=+0.5627, dU=0.00e+00, sync=0.0e+00
+  Discrim/WEP  : live_vs_frozen=+14.08%, WEP a2_rat=0.9870, dt_diff=4.25e-05 | G6(prescribed) c_loc_err=0.0e+00
+
+--- P53C DERIVED 9-ROW TRACK-1 SHOWDOWN MATRIX ('-' = UNEVALUATED) ---
+  [SCOPED_TRACK1_PASS_WEAK_FIELD        ] Rule1_SelfConsistent_GrainSea_Eq       | G1=1 G2a=1 G2b=1 G3=1 G4=1 G5a=1 G5b=1 G6=-
+  [COMPATIBLE_PRESCRIBED_BENCHMARK      ] Rule1_Plus_2B_Prescribed_Ceiling       | G1=1 G2a=1 G2b=1 G3=1 G4=1 G5a=1 G5b=1 G6=1
+  [ELIMINATED_FOR_TESTED_V0_LAW         ] Rule2A_ImposedWaitOnly_V0_Control      | G1=- G2a=- G2b=- G3=- G4=- G5a=0 G5b=- G6=-
+  [ELIMINATED_FOR_TESTED_Tij0_LAW       ] Rule2B_LocalZeroStress_Tij0_Law        | G1=- G2a=- G2b=- G3=- G4=- G5a=0 G5b=- G6=1
+  [ELIMINATED_FOR_LINEAR_SHEAR_COUPLING ] Rule3_LinearIsoScalarConductance       | G1=- G2a=- G2b=- G3=- G4=0 G5a=- G5b=- G6=-
+  [ELIMINATED_ON_MATCHED_2x2_FACTORIAL  ] Control_Matched_2x2_DensityFactorial   | G1=- G2a=- G2b=- G3=0 G4=- G5a=0 G5b=- G6=-
+  [ELIMINATED_IN_BLOCH_CONTROL          ] Control_Unbalanced_SingleSpecies       | G1=0 G2a=- G2b=- G3=0 G4=- G5a=0 G5b=- G6=-
+  [ELIMINATED_BY_SPIN_COVARIANCE_TEST   ] Control_BrokenOrWrongSign_SpinConn     | G1=- G2a=- G2b=- G3=- G4=0 G5a=- G5b=- G6=-
+  [ELIMINATED_BY_STATIC_SHEAR_ANISOTROPY] Control_Balanced_Crystal_4D            | G1=- G2a=- G2b=- G3=- G4=0 G5a=- G5b=- G6=-
+
+Execution/Derived/G6 Valid: True/True/True | Rule1 Weak-Field Passed: True
+Overall ENV_VALID: True
+Payload SHA-256  : 9be96d820a5e4926ed607cf335ea54d6f69a9a936417eebb308050f74cd24d8f
+Envelope Digest  : f9808bafdaa67fecd313006be9dea824c4d3a4d7b2666d02aba501bda2be85f5

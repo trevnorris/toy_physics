@@ -1,0 +1,90 @@
+==================================================================================================
+PROBE 56 (probe56_v4): M-G3 ASYMMETRIC THICK-WALL 4D GAMMA (S/D -> -1/6) & SCREENING
+==================================================================================================
+Run Valid        : True (6/6 checks)
+Payload SHA-256  : d793e7b09fa21aceb21f77ac984e38afabbd53161e7b7a18d41b818238704e22
+Envelope Digest  : afe7c2a876c6108135102ca925fc45eda4697f2e4425ff69983c8ff9b2baa06a
+Upstream Pins OK : True
+
+[P56A] SymPy Derivations & Conditional Benchmarks (T1-T6): 6/6 passed
+  - T1_asymmetric_5d_einstein_scalar_decoupling_and_all6_eqs: passed=True (direct_metric_and_scalar_eom_derivation_from_5d_einstein_scalar_system)
+  - T2_gauge_invariant_overlap_proper_thickness_and_exchange_map: passed=True (direct_5d_diffeo_invariance_derivation_and_conditional_exchange_map_benchmark)
+  - T3_two_sided_asymmetric_ads5_bessels_and_gt_enhancement: passed=True (direct_exterior_ads5_bessel_ode_and_small_q_asymptotic_derivation)
+  - T4_exact_onshell_dirac_scalar_photon_conservation: passed=True (direct_zero_transfer_onshell_eom_conservation_and_laue_virial_derivation)
+  - T5_extended_sphere_thin_shell_yukawa_screening: passed=True (direct_3d_spherical_yukawa_integration_and_massive_helmholtz_pde_derivation)
+  - T6_frozen_slab_and_brans_dicke_obstructions: passed=True (direct_frozen_slab_compatibility_obstruction_and_conditional_brans_dicke_benchmark)
+
+[P56B.1] Live V2B_ZeroEps_AsymLocked Background, Conserved Sources, & Raw 5D Einstein Residuals (N=1441):
+  Background: H=12.53035 (dP54=1.00e-08) | k-/k+=2.980645e-04/1.061871e-04 | k_eff=1.565886e-04 (dC2=1.02e-08) | I_tot=6395.430 | H_face=12.4658
+  Dirac_Ground_Bilayer (BVP): mD0=6.807356e-09 (dP54=1.35e-03) | ode_res=1.00e-10 | cons_an=2.55e-15
+  Scalar_Z4_Ground     (BVP): om0=0.276367 | virial_int_p=+5.01e-14 | cons_x=7.13e-05 cons_w=8.87e-07 | c0_uv=+6.1382
+  WarpPeak_ClosureA         : w_eq=6.256811 | pw_leak=1.15e-16 | cons_fd4=4.02e-08
+  Raw 5-Eq (Dirac_Ground_Bilayer              ): /op E00=3.06e-07 E22=2.97e-07 | /src E00=5.46e-04 E22=5.29e-04 Eww=5.20e-04 E00-E22=1.91e-05 Exw_fd2=1.41e-04
+  Raw 5-Eq (Kill_TransverseTraceless_Conserved): /op E00=3.01e-07 E22=3.01e-07 | /src E00=3.74e-03 E22=3.74e-03 Eww=3.74e-03 E00-E22=1.95e-05 Exw_fd2=1.42e-04
+  Raw 5-Eq (Scalar_Z4_Ground                  ): /op E00=2.89e-07 E22=2.92e-07 | /src E00=5.33e-04 E22=5.38e-04 Eww=5.44e-04 E00-E22=1.28e-05 Exw_fd2=1.41e-04
+  Raw 5-Eq (WarpPeak_ClosureA                 ): /op E00=3.29e-07 E22=3.00e-07 | /src E00=1.96e-04 E22=1.79e-04 Eww=1.88e-04 E00-E22=2.32e-05 Exw_fd2=1.41e-04
+  Omitted-pp Kill Check (K4): E22_with_pp/src=3.74e-03 -> omit_pp=5.00e-01 (133.8x jump)
+  Raw 5-Eq FD4 Convergence (pk): E00/op 541=1.49e-05 -> 721=4.80e-06 -> 1441=3.29e-07 (p=3.94/3.87)
+
+[P56B.2] Momentum-Space Thick-Wall S/D -> -1/6 (Physical Photon vs Coincident Matter), Gauge Invariance, & Breathing:
+  q/keff= 0.0001 | pk(phot): gam=1.000000 S/D=-0.166667 | pk(coinc): gam=1.000000 | Sc0(ph)=+1.00000 | D0(ph)=+0.99973 | recip=9.02e-15
+  q/keff=  0.001 | pk(phot): gam=0.999996 S/D=-0.166666 | pk(coinc): gam=0.999996 | Sc0(ph)=+1.00000 | D0(ph)=+0.97310 | recip=8.71e-13
+  q/keff=   0.01 | pk(phot): gam=0.999756 S/D=-0.166606 | pk(coinc): gam=0.999756 | Sc0(ph)=+0.99966 | D0(ph)=-0.15354 | recip=7.92e-11
+  q/keff=    0.1 | pk(phot): gam=0.988344 S/D=-0.163736 | pk(coinc): gam=0.988347 | Sc0(ph)=+0.97907 | D0(ph)=-0.98518 | recip=7.00e-09
+  q/keff=      1 | pk(phot): gam=0.817741 S/D=-0.116533 | pk(coinc): gam=0.817994 | Sc0(ph)=+0.39313 | D0(ph)=-0.99979 | recip=4.22e-07
+  q/keff=     10 | pk(phot): gam=0.556983 S/D=-0.024399 | pk(coinc): gam=0.565607 | Sc0(ph)=-0.78391 | D0(ph)=-0.99999 | recip=8.55e-06
+  q/keff=     50 | pk(phot): gam=0.462361 S/D=+0.017159 | pk(coinc): gam=0.513483 | Sc0(ph)=-0.94501 | D0(ph)=-1.00000 | recip=3.79e-05
+  q/keff=    200 | pk(phot): gam=0.307730 S/D=+0.098017 | pk(coinc): gam=0.502804 | Sc0(ph)=-0.93846 | D0(ph)=-1.00000 | recip=4.12e-05
+  5D Gauge Test (w->w+eta): ClosureB_ov_d=1.16e-16 | ScalarZ4_ov_d(incl g_xw)=6.56e-07 | proper_dlnH_d=2.34e-12 | naive_Phi(0)_d=0.320
+  Convergence (q=keff): grid(541 vs 721) dgam=7.44e-08 (3-grid ratio=3.04x FEM O(h^2)) | dH_rel=3.68e-03 (3.02x O(h^2)) | box(L18 vs L22) dgam=1.11e-12
+  Euclidean Breathing Resonance: D0 m_b^2=1.716270e-04 (dW02=9.40e-06, winAB=1.39e-06, |alp|=9768.0) | Sc0 m_b^2=1.681900e-04 (|alp|=57.22)
+  Constant-Contact-Invariant Breathing (given c2_cont): rank1(q13/q24/free)=0.99698/0.99926/1.03019 | shared-mass held-out Sc0(q2/q4)=1.70e-03/9.83e-04 Cross(q4)=3.52e-06
+
+[P56B.3] Real-Space 5-Decade Asymmetric Thick-Wall Crossover & Multi-Source Dual Inversion:
+  Asym GT Theory: eta_asym=1.67587 | thin=(cPhi=1.11725, cPsi=0.55862) | thick_pred=(1.11563, 0.55781)
+  Dual Inversion (all 3 sources): angle(pi/4 vs pi/6) dgam=3.68e-08 dphi=2.07e-08 | matched-width pure quad(all 9 r) dgam=6.85e-05 dphi=4.94e-05 | finite-width Filon(0.1..100) dgam=9.68e-05 dphi=1.57e-04
+  r/leff=   0.01 | thinRS2=0.511522 | pk=0.493025 (S/D=+0.003115, cP=0.0042, cS=0.0020) | Sc0=-0.95669 (wep=3.37e+01) | D0=-1.00000 (wep=9.54e+05)
+  r/leff=   0.05 | thinRS2=0.552988 | pk=0.553243 (S/D=-0.022852, cP=0.0210, cS=0.0105) | Sc0=-0.75947 (wep=5.46e+00) | D0=-0.99999 (wep=1.55e+05)
+  r/leff=   0.10 | thinRS2=0.596426 | pk=0.597355 (S/D=-0.040632, cP=0.0418, cS=0.0209) | Sc0=+0.38655 (wep=1.53e-01) | D0=-0.99963 (wep=4.29e+03)
+  r/leff=   0.50 | thinRS2=0.782794 | pk=0.783284 (S/D=-0.105903, cP=0.1917, cS=0.0960) | Sc0=+0.78289 (wep=3.85e-04) | D0=+0.78266 (wep=5.09e-04)
+  r/leff=   1.00 | thinRS2=0.873093 | pk=0.873328 (S/D=-0.132857, cP=0.3397, cS=0.1700) | Sc0=+0.87317 (wep=1.37e-04) | D0=+0.87301 (wep=2.24e-04)
+  r/leff=   5.00 | thinRS2=0.984049 | pk=0.984070 (S/D=-0.162652, cP=0.8228, cS=0.4114) | Sc0=+0.98407 (wep=2.31e-06) | D0=+0.98404 (wep=1.49e-05)
+  r/leff=  10.00 | thinRS2=0.995161 | pk=0.995168 (S/D=-0.165456, cP=0.9759, cS=0.4879) | Sc0=+0.99517 (wep=2.34e-07) | D0=+0.99516 (wep=4.08e-06)
+  r/leff= 100.00 | thinRS2=0.999944 | pk=0.999944 (S/D=-0.166653, cP=1.1115, cS=0.5557) | Sc0=+0.99994 (wep=3.46e-10) | D0=+0.99994 (wep=4.47e-08)
+  r/leff=1000.00 | thinRS2=0.999999 | pk=0.999999 (S/D=-0.166667, cP=1.1156, cS=0.5578) | Sc0=+1.00000 (wep=3.28e-12) | D0=+1.00000 (wep=4.48e-10)
+
+[P56B.4] Gauge-Invariant Proper Thickness Susceptibility c_H(q) & Extended-Sphere Thin-Shell Screening:
+  q=1.0e-07 | cH(pk)=-1.027e-08 | cH(Sc0)=-1.763e-06 | cH(D0)=-2.974e-04
+  q=1.0e-06 | cH(pk)=-1.025e-06 | cH(Sc0)=-1.763e-04 | cH(D0)=-2.974e-02
+  q=1.0e-05 | cH(pk)=-1.024e-04 | cH(Sc0)=-1.763e-02 | cH(D0)=-2.974e+00
+  q=1.0e-04 | cH(pk)=-1.022e-02 | cH(Sc0)=-1.763e+00 | cH(D0)=-2.974e+02
+  q=1.0e-03 | cH(pk)=-1.016e+00 | cH(Sc0)=-1.753e+02 | cH(D0)=-2.957e+04
+  q=1.0e-02 | cH(pk)=-6.457e+01 | cH(Sc0)=-1.112e+04 | cH(D0)=-1.879e+06
+  q=5.0e-02 | cH(pk)=-1.641e+02 | cH(Sc0)=-2.711e+04 | cH(D0)=-4.777e+06
+  Live Complex-Ray 3D Spherical-Ball Screening (Dirac_Ground_Bilayer, qmax_d0=50, tail_5->50=1.67e-03->1.67e-04, grid541_721=3.68e-06, 3-grid ratio=5.95x):
+    mR= 0.5 md= 0.0 | live=8.9038e+07 | T5_exact=8.8997e+07 (rel=4.55e-04) | thin_shell=2.8624e+08 | pt_src=8.6808e+07
+    mR= 0.5 md=10.0 | live=3.0976e+04 | T5_exact=3.0977e+04 (rel=2.29e-05) | thin_shell=2.7290e+05 | pt_src=3.0215e+04
+    mR= 5.0 md= 0.0 | live=2.7485e+07 | T5_exact=2.7481e+07 (rel=1.38e-04) | thin_shell=2.8624e+07 | pt_src=3.8574e+06
+    mR= 5.0 md=10.0 | live=3.3311e+03 | T5_exact=3.3271e+03 (rel=1.20e-03) | thin_shell=3.8986e+03 | pt_src=4.6700e+02
+    mR=50.0 md= 0.0 | live=2.8617e+06 | T5_exact=2.8613e+06 (rel=1.31e-04) | thin_shell=2.8624e+06 | pt_src=9.3855e-13
+    mR=50.0 md=10.0 | live=1.5532e+02 | T5_exact=1.5537e+02 (rel=3.68e-04) | thin_shell=1.5594e+02 | pt_src=5.0965e-17
+  Live Finite-Gap Cross-Check (Scalar_Z4_Ground mR=50.0 md=2.0): live=1.4227e+01 | common_mD0_T5=1.3808e+01 (rel=3.04e-02) | channel_mSc0_T5=1.4232e+01 (rel=2.92e-04)
+  Benchmark (GUT_scale_Arch2_Lambda   ): lam_b=1.03e-28 m | Earth(d=0) Sc0/D0=7.94e-32/2.31e-27 | log10_gap(38.6um)=-1.63e+23 | log10_orbit=-2.99e+33
+  Benchmark (Submm_RS2_Boundary_38p6um): lam_b=4.61e-07 m | Earth(d=0) Sc0/D0=3.56e-10/1.04e-05 | log10_gap(38.6um)=-3.25e+01 | log10_orbit=-6.68e+11
+
+[P56B.5] Five Paired Must-Fail Kill Controls (K1-K5):
+  K1 Unwarped Flat-5D Raw 2Nx2N       : max|gam-0.5|=1.52e-06 | killed=True
+  K2 Frozen Slab (dsig = 0)           : ode_res=5.68e-05 | Eww_viol=5472.5x | killed=True
+  K3 Off-Peak ClosureA (Jsig = 0)     : w0 leak=1.000 | w=-5.5 leak=1.000 | killed=True
+  K4 Transverse Traceless (T=0 ctrl)  : active_mass=1.999976 | gamma=0.500018 | killed=True
+  K5 Massless Breathing Scalar (m=0)  : gam(Sc0)=-0.999389 (Cassini=8.69e+04x) | gam(a=0.1)=0.980198 (861.0x) | killed=True
+
+[P56C] Gate Summary:
+  - G1_sympy_proofs_and_upstream_pins: True
+  - G2_raw_5_einstein_residuals_and_bvp_sources: True
+  - G3_qspace_SD_to_minus_1_6_gauge_reciprocity_and_breathing: True
+  - G4_realspace_5dec_crossover_gt_and_dual_method: True
+  - G5_proper_thickness_cH_and_extended_sphere_screening: True
+  - G6_five_paired_must_fail_controls: True
+Runtime (s): 52.547
+==================================================================================================

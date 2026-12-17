@@ -1,0 +1,91 @@
+================================================================================================================
+PROBE 57A (probe57a_v3): S02 SINGLE-RULE DISCRETE GRAIN UNIFICATION PREFLIGHT FALSIFICATION
+================================================================================================================
+Run Valid        : True (6/6 gates)
+Payload SHA-256  : 31e23a6358f195d4152f0d996a401af830c202d8c5c08050e9f8976e595083d2
+Envelope Digest  : dd097d47d09883804ffd64eb7d371061c40a8a113da23c4df3ee8ce099e3cd24
+Upstream Pins OK : True | Ref V2B_ZeroEps: H=12.53035 ell_s/H=394.835 d_I_cap=0.12327 F-/F+=1.0833
+
+[P57A_1] Symbolic, Quadrature & BVP-IVP Checks (T1-T7): 7/7 passed (obx1_d2B=4.28e-09, obmix_ep01=7.54e-07, pic10=0.00e+00)
+  - T1_cauchy_schwarz_excursion_tension_and_htt [symbolic_identity_plus_bvp_ivp_numerical_verification]: passed=True
+  - T2_common_mass_continuum_obstruction_and_neutral_split [symbolic_identity_plus_quadrature_and_reference_bound]: passed=True
+  - T3_contact_interval_paired_affine_and_3a_wilson_sign [symbolic_identity_noncommutative_and_concavity]: passed=True
+  - T4_diag_cancellation_zero_core_stiffness_and_divdiff [symbolic_identity]: passed=True
+  - T5_nonuniform_3a_homotopy_nogo_and_1d_chain [symbolic_identity_plus_1d_synthetic_control]: passed=True
+  - T6_warped_logarithmic_leakage_and_proca_higgs_kill [symbolic_ibp_identity_plus_asymptotic_sampling]: passed=True
+  - T7_optical_quartic_discriminator_and_simple_area_obstruction [symbolic_identity]: passed=True
+  Continuum Caps: b=0.5 -> ell_s/W<=3.843 | ref ell_s/H -> Z_face>=93.39% | inert neutral f<=0.02214 vs f>=0.07685 (empty=True)
+
+[P57A_2] 5D RGG Geometry (AP5 Antiperiodic Twist), Calibration (4 seeds), Ward, FD & Sampled 8-Twist Gaps:
+  Box1  : N=144 Ls=[4.0, 4.0, 4.0, 4.0, 4.0] rho=0.1406 q1z*ell=1.0210 deg=1.60 (min=0.34)
+  Box2  : N=216 Ls=[4.0, 4.0, 4.0, 4.0, 6.0] rho=0.1406 q1z*ell=0.6807 deg=1.61 (min=0.40)
+  Box3  : N=288 Ls=[4.0, 4.0, 4.0, 4.0, 8.0] rho=0.1406 q1z*ell=0.5105 deg=1.58 (min=0.36)
+  BoxRes: N=288 Ls=[4.0, 4.0, 4.0, 4.0, 6.0] rho=0.1875 q1z*ell=0.6807 deg=2.05 (min=0.69)
+  Ward pure_gauge=1.39e-17 | Rep3B iso_err=4.80e-14 |[D,R]|=9.56 | TT pic10=2.89e-15 hsym=5.12e-17
+  Eig-vs-FD(s0): C0a_even log=7.03e-12 K0=1.46e-11 | C2b rel_err log=4.57e-07 K0=1.51e-06 | K_bare/k_micro=0.05941406
+  8-Twist Min-Gap (3A): -6.00:4.267 -4.80:3.080 -2.20:0.579 -1.80:0.219 -1.50:0.003 -1.20:0.005 -0.90:0.056 -0.60:0.003 -0.35:0.054 +0.00:0.289 +0.35:0.572 +0.60:0.789 +1.50:1.623 +2.00:2.103
+  8-Twist Min-Gap (R2): -6.00:3.315 -4.80:2.132 -2.20:0.013 -1.80:0.001 -1.50:0.000 -1.20:0.001 -0.90:0.022 -0.60:0.019 -0.35:0.035 +0.00:0.272 +0.35:0.558 +0.60:0.778 +1.50:1.616 +2.00:2.097
+
+[P57A_3a] Finite-Box AP5 IR K_J Screen (Matched-q Vol, Isotropy, +33% Res) & Optical Quartic (q*ell=1.021):
+  C1_Strict_SignedLinear_3A      | log: IR=+1.341e-03+-2.10e-05 vol=1.026 iso=0.961 res=0.944+-0.013 | K0: IR=+1.526e-03+-3.16e-05 vol=1.052 res=0.872+-0.019
+  C2b_Diag_TwoCross_3A_DeepNeg   | log: IR=+5.366e-05+-8.39e-07 vol=1.026 iso=0.961 res=0.944+-0.013 | K0: IR=+6.104e-05+-1.26e-06 vol=1.052 res=0.872+-0.019
+  C2c_Diag_KaplanCore_3A         | log: IR=+4.334e-04+-6.69e-06 vol=1.021 iso=0.967 res=0.988+-0.011 | K0: IR=+1.388e-03+-3.18e-05 vol=1.059 res=0.844+-0.021
+  C3_Diag_TwoCross_R2            | log: IR=+5.492e-05+-8.00e-07 vol=1.021 iso=0.969 res=0.988+-0.011 | K0: IR=+6.251e-05+-1.23e-06 vol=1.050 res=0.900+-0.018
+  Optical tri_loop_local    : C_40=-1.2586e-06 C_22=-1.2427e-06 SD_t4=-3.7155e-06+-1.16e-07 2C22/(C40+C04)=+1.004+-0.024 (C22/C40=+0.998)
+  Optical det_bos_K0_m1p5   : C_40=+7.8139e-06 C_22=-1.1432e-06 SD_t4=+1.4397e-05+-8.29e-07 2C22/(C40+C04)=-0.145+-0.023 (C22/C40=-0.144)
+  Optical det_ferm_rW0_m1p5 : C_40=+2.0548e-06 C_22=+3.3604e-06 SD_t4=+9.1267e-06+-1.99e-06 2C22/(C40+C04)=+0.478+-0.660 (C22/C40=-1.708)
+  Optical det_eq_3A_K0_m1p5 : C_40=-4.2914e-06 C_22=+5.9351e-06 SD_t4=-2.7369e-06+-1.15e-06 2C22/(C40+C04)=-1.458+-0.205 (C22/C40=-1.553)
+  Optical det_eq_3A_K0_core : C_40=+6.7905e-06 C_22=+4.4151e-05 SD_t4=+5.4921e-05+-1.25e-05 2C22/(C40+C04)=-1.812+-3.333 (C22/C40=+2.190)
+  Optical det_c2b_3A_K0_core: C_40=-6.8501e-06 C_22=+5.2529e-05 SD_t4=+3.6841e-05+-1.12e-05 2C22/(C40+C04)=+1.419+-4.558 (C22/C40=-7.021)
+
+[P57A_3b] Candidate Pre-BVP Decision Table (Matched-Box Unclipped Einstein-Frame Excursion & Screening R):
+  Candidate                      Reg  Eq4    K_E(0)     MF(0)    K_E_min     d_I      R +- SE (2SE-LCB)    Verdict
+  C0a_Kill_EvenSlots             log  NO     +0.00e+00  0.0110   +0.00e+00   undef    undef                 REJECTED_MUST_FAIL_CONTROL_AS_EXPECTED
+  C0a_Kill_EvenSlots             K0   NO     +0.00e+00  0.0032   +0.00e+00   undef    undef                 REJECTED_MUST_FAIL_CONTROL_AS_EXPECTED
+  C0b_Kill_PairedAffine          log  0/12   --         --       --          --       --                    REJECTED_MUST_FAIL_CONTROL_EMPTY_EQ4
+  C0b_Kill_PairedAffine          K0   0/12   --         --       --          --       --                    REJECTED_MUST_FAIL_CONTROL_EMPTY_EQ4
+  C0c_Kill_Repaired3B            log  n/a    --         --       --          --       --                    REJECTED_MUST_FAIL_CONTROL_HOMOTOPY_OBSTRUCTION
+  C0c_Kill_Repaired3B            K0   n/a    --         --       --          --       --                    REJECTED_MUST_FAIL_CONTROL_HOMOTOPY_OBSTRUCTION
+  C1_Strict_SignedLinear_3A      log  NO     +2.83e-03  0.0108   +7.70e-04    1.3616  122.01+-18.90 (84.21)  REJECTED_PRE_BVP
+  C1_Strict_SignedLinear_3A      K0   NO     +3.31e-03  0.0030   +6.82e-04    2.6352  456.96+-86.60 (283.76)  REJECTED_PRE_BVP
+  C2a_Diag_TwoCross_3A_InWindow  log  NO     +1.25e-04  0.0108   +1.25e-04    2.5015  411.78+-32.45 (346.87)  REJECTED_PRE_BVP
+  C2a_Diag_TwoCross_3A_InWindow  K0   NO     +1.63e-04  0.0030   +1.63e-04    3.6357  869.82+-122.51 (624.80)  REJECTED_PRE_BVP
+  C2b_Diag_TwoCross_3A_DeepNeg   log  YES    +1.13e-04  0.0108   undef(MF)   undef    undef                 UNRESOLVED_PRE_BVP
+  C2b_Diag_TwoCross_3A_DeepNeg   K0   YES    +1.18e-04  0.0030   undef(MF)   undef    undef                 UNRESOLVED_PRE_BVP
+  C2c_Diag_KaplanCore_3A         log  NO     +9.74e-04  0.0191   +9.74e-04    4.2716  1200.73+-84.63 (1031.47)  REJECTED_PRE_BVP
+  C2c_Diag_KaplanCore_3A         K0   NO     +2.34e-03  0.0078   +2.34e-03    9.3487  5751.37+-241.14 (5269.09)  REJECTED_PRE_BVP
+  C3_Diag_TwoCross_R2            log  YES    +1.07e-04  0.0138   undef(MF)   undef    undef                 UNRESOLVED_PRE_BVP
+  C3_Diag_TwoCross_R2            K0   YES    +1.14e-04  0.0035   undef(MF)   undef    undef                 UNRESOLVED_PRE_BVP
+  C4_Relax_NeutralPlusCharged    log  YES    +2.91e-06  0.0108   -2.59e+00   undef    undef                 UNRESOLVED_PRE_BVP
+  C4_Relax_NeutralPlusCharged    K0   YES    +3.47e-06  0.0030   -9.24e-01   undef    undef                 UNRESOLVED_PRE_BVP
+  C5_Relax_TreeKineticOrderField log  YES    +4.85e-01  0.0108   undef(MF)   undef    undef                 UNRESOLVED_PRE_BVP
+  C5_Relax_TreeKineticOrderField K0   YES    +4.85e-01  0.0030   undef(MF)   undef    undef                 UNRESOLVED_PRE_BVP
+  Conditional Sweep C4 (f_charged, K0):
+    f=0.02: F-/F+=1.0059 KE_min=-8.43e-01 d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    f=0.05: F-/F+=1.0150 KE_min=-9.24e-01 d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    f=0.10: F-/F+=undef KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    f=0.25: F-/F+=undef KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+  Conditional Sweep C4 (f_charged, log):
+    f=0.02: F-/F+=1.0022 KE_min=-1.56e+00 d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    f=0.05: F-/F+=1.0056 KE_min=-2.59e+00 d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    f=0.10: F-/F+=1.0118 KE_min=-3.19e+00 d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    f=0.25: F-/F+=undef KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+  Conditional Sweep C5 (K_bare, K0):
+    K_bare=0.00: KE(0)=+1.18e-04 KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    K_bare=0.50: KE(0)=+4.85e-01 KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    K_bare=2.00: KE(0)=+1.94e+00 KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+  Conditional Sweep C5 (K_bare, log):
+    K_bare=0.00: KE(0)=+1.13e-04 KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    K_bare=0.50: KE(0)=+4.85e-01 KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+    K_bare=2.00: KE(0)=+1.94e+00 KE_min=undef d_I=undef R=undef+-undef (LCB=undef) -> UNRESOLVED_PRE_BVP
+  P57A Survivors Promoted to P57B: []
+
+[P57A_4] Gate Summary:
+  - G1_sympy_bvp_proofs_and_upstream_pins: True
+  - G2_three_mandatory_must_fail_controls: True
+  - G3_eigenbasis_vs_fd_kj_and_pure_gauge_ward: True
+  - G4_multibox_ap5_fixed_density_and_resolution_screen: True
+  - G5_optical_quartic_simple_area_vs_full_det: True
+  - G6_complete_unclipped_einstein_decision_table: True
+Runtime (s): 1229.764
+================================================================================================================

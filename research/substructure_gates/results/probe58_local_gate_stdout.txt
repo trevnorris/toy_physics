@@ -1,0 +1,14 @@
+PROBE_ID: probe58_v5
+MODE: local_gate
+RUN_VALID: True
+PAYLOAD_SHA256: ffc05e8a0aa2acdd4b2136589c44272aa66ccd3f6bd7d0045bc0055f4a5a68ca
+ENVELOPE_DIGEST: f52caae5478e825a58ffc2e14b7590d436f18929dcc1d42a75aac888dc1690a9
+STAGE1_MANIFEST: cloud_1pass_shards=7763 opt_shards=4197 part_b_shards=3470 2pass_batch_h=9.9207 est_vm_usd_conc_cal=21.39
+P58_0_PROOFS: passed=9/9 all_passed=True
+  T4a_LOCAL_CONTINUUM: status=CONVERGED max_rel_err=2.131e-05 r(pi/2,m=1.5,K0)=-1.686137 r(pi/4,m=1.5,K0)=-1.938209
+  T4b_DENSE_GAUSSIAN: status=CONVERGED max_rel_err=9.434e-04 light_ok=True light_max_dr=1.254e-03 3A_K0_m1p5(pi/2,pi/3,pi/4)=(+1.31117,+1.10556,+1.00949) r0_3A_K0_m1p5=+0.91889
+PROBE57A_REPLAY: passed=True opt11_err=0.000e+00 cal_err=3.553e-15 e0b_err=6.939e-11 ext_log_def=8.14% geo_R_lb=16.91
+LOCAL_SHARDED_SMOKE: passed=True shards=28 conj_diff=1.110e-16 cc_nonzero_err=1.041e-17 step_diag_C40=3.238e-06
+LOCAL_RSS_CALIBRATION: passed=True n_probes=9 all_within_5mat_model=True
+REDUCED_STAGE1_E2E_FIXTURE: passed=True shards=37 kinds=10/10 restart_ok=True pass2_bit_exact=True merged_sha=bbe792d324f2a2d2
+VALIDATOR_REGRESSION_13: passed=13/13 all_passed=True

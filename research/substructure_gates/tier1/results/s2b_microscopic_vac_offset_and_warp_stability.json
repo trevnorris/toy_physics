@@ -1,0 +1,148 @@
+{
+  "mechanism_a_spin_imbalance_zero_bare_C": {
+    "ds_hi_where_Vext_zero": null,
+    "scan_summary": [
+      {
+        "V_L": -0.040058,
+        "V_M": -0.03889,
+        "V_R": -0.040116,
+        "V_bmax": -0.031771,
+        "delta_s": 0.0
+      },
+      {
+        "V_L": -0.039566,
+        "V_M": -0.038115,
+        "V_R": -0.039624,
+        "V_bmax": -0.031124,
+        "delta_s": 0.01
+      },
+      {
+        "V_L": -0.039076,
+        "V_M": -0.037339,
+        "V_R": -0.039133,
+        "V_bmax": -0.030477,
+        "delta_s": 0.02
+      },
+      {
+        "V_L": -0.038586,
+        "V_M": -0.036564,
+        "V_R": -0.038643,
+        "V_bmax": -0.029829,
+        "delta_s": 0.03
+      },
+      {
+        "V_L": -0.038097,
+        "V_M": -0.035788,
+        "V_R": -0.038153,
+        "V_bmax": -0.029181,
+        "delta_s": 0.04
+      },
+      {
+        "V_L": -0.037609,
+        "V_M": -0.035013,
+        "V_R": -0.037665,
+        "V_bmax": -0.028532,
+        "delta_s": 0.05
+      },
+      {
+        "V_L": -0.037122,
+        "V_M": -0.034237,
+        "V_R": -0.037178,
+        "V_bmax": -0.027882,
+        "delta_s": 0.06
+      },
+      {
+        "V_L": -0.036637,
+        "V_M": -0.033462,
+        "V_R": -0.036692,
+        "V_bmax": -0.027231,
+        "delta_s": 0.07
+      },
+      {
+        "V_L": -0.036152,
+        "V_M": -0.032686,
+        "V_R": -0.036206,
+        "V_bmax": -0.02658,
+        "delta_s": 0.08
+      },
+      {
+        "V_L": -0.035668,
+        "V_M": -0.031911,
+        "V_R": -0.035722,
+        "V_bmax": -0.025928,
+        "delta_s": 0.09
+      },
+      {
+        "V_L": -0.017761,
+        "V_M": -0.001666,
+        "V_R": -0.017795,
+        "V_bmax": 0.000137,
+        "delta_s": 0.48
+      },
+      {
+        "V_L": -0.017331,
+        "V_M": -0.000891,
+        "V_R": -0.017365,
+        "V_bmax": 0.000826,
+        "delta_s": 0.49
+      },
+      {
+        "V_L": -0.016904,
+        "V_M": -0.000115,
+        "V_R": -0.016937,
+        "V_bmax": 0.001517,
+        "delta_s": 0.5
+      },
+      {
+        "V_L": -0.016478,
+        "V_M": 0.00066,
+        "V_R": -0.016511,
+        "V_bmax": 0.002209,
+        "delta_s": 0.51
+      },
+      {
+        "V_L": -0.016055,
+        "V_M": 0.001436,
+        "V_R": -0.016087,
+        "V_bmax": 0.002902,
+        "delta_s": 0.52
+      }
+    ],
+    "solved": null
+  },
+  "mechanism_b_heavy_spectator_fermion_zero_bare_C": {
+    "M_spec_star_for_1_fermion": 0.36433729043484114,
+    "V_spec_at_M_star": 0.040052986867687934,
+    "matches_C_star_diff": 1.1796119636642288e-16
+  },
+  "must_fail_neg_delta_s": {
+    "delta_s": -0.02,
+    "ok": false,
+    "reason": "sign_obstruction"
+  },
+  "s1c_warped_slab_stability": {
+    "C_star": 0.040052986867687816,
+    "D_half_field": 10.966856044184876,
+    "H_grad_phi0_center_V2B": 9.79386255714014,
+    "H_grad_warp_center": 11.68583566642483,
+    "W_box": 25.0,
+    "dfgk_zero_mode_identity_rel_res": 0.005681573107503699,
+    "ell_s_over_H_grad_phi0_center_V2B": 694.6712213840864,
+    "ell_s_over_H_grad_warp_center": 582.2017918824527,
+    "ham_constraint_max_res": 9.541914533748273e-06,
+    "lowest_5_m2_eigs": [
+      0.00015170469493881467,
+      0.017723229540611094,
+      0.05826307900235674,
+      0.09197847970067174,
+      0.11069472238913289
+    ],
+    "lowest_mode_core_prob_w_lt_8": 0.643158246873556,
+    "m0_breathing": 0.012316845981776937,
+    "m0_sq_positive_dynamically_stable": true,
+    "phi_eom_max_res": 0.0030738414891392533
+  },
+  "sprint": "S2B_microscopic_vac_offset_and_DFGK_stability",
+  "verdict": "ZERO_BARE_C_WARP_CLOSED_AND_DFGK_STABLE",
+  "wall_seconds": 26.61
+}

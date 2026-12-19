@@ -1,0 +1,269 @@
+{
+  "mc_5d_N385_slab": {
+    "C1_rank1_dominance": 1.3517487726347888,
+    "C1_top3_eigs": [
+      0.3242597050529784,
+      0.23988163452957384,
+      0.19704891941025998
+    ],
+    "C1_top_eigvec_slab_prob": 0.8848017408848915,
+    "C2_top3_eigs": [
+      0.2574686455739058,
+      0.1861411108156692,
+      0.12400288149604843
+    ],
+    "C2_top_eigvec_slab_prob": 0.8724905502152328,
+    "eff_mass_t1_to_t2": 0.2306468055927925,
+    "free_massless_p": 1.0471975511965976,
+    "mon_bulk_mean": 0.4129115226337448,
+    "mon_by_w": [
+      0.409568,
+      0.413855,
+      0.405178,
+      0.316598,
+      0.039506,
+      0.037723,
+      0.049246,
+      0.041838,
+      0.044239,
+      0.03714,
+      0.323422,
+      0.415432,
+      0.416667,
+      0.41677
+    ],
+    "mon_slab_mean": 0.04161522633744855,
+    "plaq_bulk_mean": 0.11845191682275948,
+    "plaq_by_w": [
+      0.11514,
+      0.12024,
+      0.12416,
+      0.23274,
+      0.83696,
+      0.8344,
+      0.81861,
+      0.82564,
+      0.8307,
+      0.83324,
+      0.22703,
+      0.11974,
+      0.11542,
+      0.11602
+    ],
+    "plaq_slab_mean": 0.829924458488101
+  },
+  "mc_5d_control_uniform_5d_coulomb": {
+    "C1_rank1_dominance": 1.5198658022381402,
+    "C1_top3_eigs": [
+      0.397172585569607,
+      0.2613208251575464,
+      0.2068209824691632
+    ],
+    "C1_top_eigvec_slab_prob": 0.36237049981714897,
+    "C2_top3_eigs": [
+      0.3140660414384556,
+      0.2362610509916543,
+      0.18937498181876827
+    ],
+    "C2_top_eigvec_slab_prob": 0.32769543065799295,
+    "eff_mass_t1_to_t2": 0.23476762373275906,
+    "free_massless_p": 1.0471975511965976,
+    "mon_bulk_mean": 0.05894326866549088,
+    "mon_by_w": [
+      0.063272,
+      0.05582,
+      0.063713,
+      0.064859,
+      0.061287,
+      0.061596,
+      0.073721,
+      0.059215,
+      0.050573,
+      0.062831,
+      0.061684,
+      0.059127,
+      0.053131,
+      0.058598
+    ],
+    "mon_slab_mean": 0.06153733098177542,
+    "plaq_bulk_mean": 0.8033859361352441,
+    "plaq_by_w": [
+      0.79757,
+      0.80615,
+      0.80171,
+      0.79811,
+      0.79895,
+      0.8024,
+      0.79428,
+      0.80252,
+      0.81045,
+      0.80166,
+      0.80457,
+      0.81297,
+      0.80767,
+      0.79425
+    ],
+    "plaq_slab_mean": 0.8017084206316131
+  },
+  "mc_5d_control_uniform_confining": {
+    "C1_rank1_dominance": 1.445236234433638,
+    "C1_top3_eigs": [
+      0.16276053988496958,
+      0.11261864047350881,
+      0.08031150603420659
+    ],
+    "C1_top_eigvec_slab_prob": 0.33339391776793387,
+    "C2_top3_eigs": [
+      0.14067416135738786,
+      0.10983548510527215,
+      0.09181099099189673
+    ],
+    "C2_top_eigvec_slab_prob": 0.06654136484499254,
+    "eff_mass_t1_to_t2": 0.14583373644929132,
+    "free_massless_p": 1.0471975511965976,
+    "mon_bulk_mean": 0.4158583186360964,
+    "mon_by_w": [
+      0.412654,
+      0.417328,
+      0.416578,
+      0.413536,
+      0.41261,
+      0.414374,
+      0.412831,
+      0.411772,
+      0.402601,
+      0.410362,
+      0.409347,
+      0.419312,
+      0.415432,
+      0.413845
+    ],
+    "mon_slab_mean": 0.41075837742504406,
+    "plaq_bulk_mean": 0.1155167425736487,
+    "plaq_by_w": [
+      0.11845,
+      0.11434,
+      0.11244,
+      0.11309,
+      0.11389,
+      0.12054,
+      0.1134,
+      0.11387,
+      0.11583,
+      0.11643,
+      0.11495,
+      0.11581,
+      0.11521,
+      0.11686
+    ],
+    "plaq_slab_mean": 0.11565947422253059
+  },
+  "monopole_bulk_over_slab_suppression": 9.922126081582201,
+  "sprint": "S1D_multimultiplet_U1_backreaction_and_5D_slab_MC",
+  "thermo_backreaction": {
+    "F_gauge": [
+      0.0,
+      0.97432,
+      2.18601,
+      3.60202,
+      4.74733,
+      5.44984,
+      6.19755,
+      6.74751,
+      7.68082,
+      8.30483,
+      8.8729,
+      9.48238,
+      9.80937
+    ],
+    "betas": [
+      0.0,
+      0.1,
+      0.232,
+      0.4,
+      0.55,
+      0.65,
+      0.8,
+      1.0,
+      1.5,
+      2.0,
+      2.615,
+      3.5,
+      4.1
+    ],
+    "by_N_mult": [
+      {
+        "N_mult": 1,
+        "beta_bulk": 0.0006,
+        "beta_slab": 0.00679,
+        "bulk_confining_lt_0p65": true,
+        "exact_gauge_backreaction_dF": 0.06029,
+        "gauge_over_matter_ratio": 50.194,
+        "matter_gap_N_DeltaM": 0.0012,
+        "note_sign": "dF_gauge > 0 raises V_M above V_bulk (reinforces bulk-favored Delta_M > 0)",
+        "slab_deconfined_gt_0p65": false
+      },
+      {
+        "N_mult": 50,
+        "beta_bulk": 0.03014,
+        "beta_slab": 0.33955,
+        "bulk_confining_lt_0p65": true,
+        "exact_gauge_backreaction_dF": 2.79885,
+        "gauge_over_matter_ratio": 46.601,
+        "matter_gap_N_DeltaM": 0.06006,
+        "note_sign": "dF_gauge > 0 raises V_M above V_bulk (reinforces bulk-favored Delta_M > 0)",
+        "slab_deconfined_gt_0p65": false
+      },
+      {
+        "N_mult": 150,
+        "beta_bulk": 0.09042,
+        "beta_slab": 1.01865,
+        "bulk_confining_lt_0p65": true,
+        "exact_gauge_backreaction_dF": 5.90134,
+        "gauge_over_matter_ratio": 32.752,
+        "matter_gap_N_DeltaM": 0.18018,
+        "note_sign": "dF_gauge > 0 raises V_M above V_bulk (reinforces bulk-favored Delta_M > 0)",
+        "slab_deconfined_gt_0p65": true
+      },
+      {
+        "N_mult": 385,
+        "beta_bulk": 0.23208,
+        "beta_slab": 2.61454,
+        "bulk_confining_lt_0p65": true,
+        "exact_gauge_backreaction_dF": 6.6858,
+        "gauge_over_matter_ratio": 14.457,
+        "matter_gap_N_DeltaM": 0.46246,
+        "note_sign": "dF_gauge > 0 raises V_M above V_bulk (reinforces bulk-favored Delta_M > 0)",
+        "slab_deconfined_gt_0p65": true
+      },
+      {
+        "N_mult": 600,
+        "beta_bulk": 0.36168,
+        "beta_slab": 4.0746,
+        "bulk_confining_lt_0p65": true,
+        "exact_gauge_backreaction_dF": 6.51649,
+        "gauge_over_matter_ratio": 9.042,
+        "matter_gap_N_DeltaM": 0.72072,
+        "note_sign": "dF_gauge > 0 raises V_M above V_bulk (reinforces bulk-favored Delta_M > 0)",
+        "slab_deconfined_gt_0p65": true
+      }
+    ],
+    "one_minus_plaq": [
+      1.0,
+      0.94864,
+      0.88725,
+      0.79847,
+      0.72861,
+      0.67641,
+      0.32055,
+      0.22941,
+      0.14391,
+      0.10569,
+      0.07905,
+      0.05869,
+      0.05031
+    ]
+  },
+  "verdict": "NOT_LOCALIZED_OR_NEEDS_BIGGER_BOX",
+  "wall_seconds": 18.64
+}

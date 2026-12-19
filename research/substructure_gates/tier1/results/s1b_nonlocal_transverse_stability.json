@@ -1,0 +1,78 @@
+{
+  "min_eig_across_all_k_par": 5.268431848977992e-05,
+  "must_fail_confirmed": true,
+  "must_fail_neg_c2_min_eig_at_pi": -2.7923514047295175,
+  "realspace_2d_fd_check": {
+    "d2_analytic_H_NL": 0.9768864797548009,
+    "d2_fd_realspace_2d": 0.9768864758785689,
+    "k_par": 1.0471975511965976,
+    "passed": true,
+    "rel_err": 3.876232002042457e-09
+  },
+  "sprint": "S1B_exact_nonlocal_transverse_stability",
+  "stationary_wall_N48_M12": {
+    "D_lda": 10.913517741054125,
+    "D_nonlocal": 11.052709664345144,
+    "converged": true,
+    "ev0_first4_M12": [
+      5.621576004209738e-05,
+      0.004485082059631483,
+      0.01925174083458811,
+      0.020765227679342215
+    ],
+    "max_grad": 1.4692090593070386e-12
+  },
+  "transverse_H_NL_M8": [
+    {
+      "eig1_exact_NL": 0.004468090099008688,
+      "k_par": 0.0,
+      "min_eig_exact_NL": 5.268431848977992e-05,
+      "min_eig_naive_local_shift": 5.268431848977992e-05,
+      "nonlocal_1loop_shift": 0.0
+    },
+    {
+      "eig1_exact_NL": 0.005099143359215161,
+      "k_par": 0.05,
+      "min_eig_exact_NL": 0.0006866950956864878,
+      "min_eig_naive_local_shift": 0.000677554121006773,
+      "nonlocal_1loop_shift": 9.140974679714797e-06
+    },
+    {
+      "eig1_exact_NL": 0.014531700419596585,
+      "k_par": 0.2,
+      "min_eig_exact_NL": 0.01016321810138833,
+      "min_eig_naive_local_shift": 0.010019395397868737,
+      "nonlocal_1loop_shift": 0.00014382270351959332
+    },
+    {
+      "eig1_exact_NL": 0.06622154880667747,
+      "k_par": 0.5,
+      "min_eig_exact_NL": 0.06208253640783948,
+      "min_eig_naive_local_shift": 0.06126140337330309,
+      "nonlocal_1loop_shift": 0.0008211330345363893
+    },
+    {
+      "eig1_exact_NL": 0.23598181633803456,
+      "k_par": 1.0,
+      "min_eig_exact_NL": 0.2324593176707826,
+      "min_eig_naive_local_shift": 0.2299015313844197,
+      "nonlocal_1loop_shift": 0.002557786286362884
+    },
+    {
+      "eig1_exact_NL": 0.5072463891213558,
+      "k_par": 1.570796,
+      "min_eig_exact_NL": 0.5044267022061202,
+      "min_eig_naive_local_shift": 0.5000526843184896,
+      "nonlocal_1loop_shift": 0.004374017887630588
+    },
+    {
+      "eig1_exact_NL": 1.0080048961917465,
+      "k_par": 3.141593,
+      "min_eig_exact_NL": 1.0059518605024085,
+      "min_eig_naive_local_shift": 1.0000526843184891,
+      "nonlocal_1loop_shift": 0.00589917618391933
+    }
+  ],
+  "verdict": "NONLOCAL_TRANSVERSE_STABLE_ALL_KPAR",
+  "wall_seconds": 612.24
+}

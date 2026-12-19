@@ -1,0 +1,39 @@
+=== Probe 59A (probe59a_v2) — Frontier A Discrete Grain-Wall Mechanism Showdown ===
+payload_sha256  : 6c3fb64b38b3091cad6a3a00ba990c9e114e61b78fbd912e8d39ea642e1bf4ce
+manifest_sha256 : 00bdefd8f931fac0b64767ccaaa7be8b23536eb1a4831d1be7db56ef3e646bb4 (candidates=12)
+script_sha256   : 53c2c37b44a288ba90cb3052e0915479f6f711b7375a6aab6cd6f4adb02fcb04
+controls        : C1(passed=True, red=2.13e-14, brk=5.28e-01, fdPi=1.60e-10)
+                  C2(passed=True, disc_err=0.00%, cont_err=68.70%, same_attr=True)
+                  C3(passed=True, pure=1.85e-13, brk/pure=3.75e+10) | C4(passed=True, kink_E0=3.38e-06, chi=+1.0000, const_E0=0.504)
+
+--- Candidate & Control Showdown Summary (Gates W1-W5) ---
+  A1_pure1L              | W1=True  (n=3) | W2(k8=1.1790, flips= 0) | Z_1L=0.01036 (pure-1L)             | chiral=N/A   | DIAGNOSTIC_PURE_1LOOP_MONOTONE_DECAY_REQUIRES_STIFFNESS
+  A1_stiff_asym_raw      | W1=True  (n=3) | W2(k8=0.7343, flips= 0) | drift=-17.94 kWarp=0.0018          | chiral=N/A   | DIAGNOSTIC_UNWARPED_PRESSURE_DRIFT_REQUIRES_WARP
+  A1_stiff_asym_eqp      | W1=True  (n=3) | W2(k8=0.7348, flips= 0) | D*= 10.96 E=+0.17685 trPD=True     | chiral=True  | LOCAL_SLAB_AND_CHIRAL_SURVIVOR_EM_NONCONFINING
+  A1_stiff_paired_same_c | W1=False (n=3) | W2(k8=0.6414, flips= 0) | no_3phase_slab                     | chiral=N/A   | KILLED_GATE_W1_PHASE_SELECTION
+  A1_stiff_paired_eqp    | W1=True  (n=3) | W2(k8=0.1704, flips= 0) | D*= 12.22 E=+0.07294 trPD=True     | chiral=True  | LOCAL_SLAB_AND_CHIRAL_SURVIVOR_EM_NONCONFINING
+  A2_bond_aniso          | W1=False (n=1) | W2(k8=1.2760, flips=14) | no_3phase_slab                     | chiral=N/A   | KILLED_GATE_W1_PHASE_SELECTION
+  A3a_lifshitz_neg       | W1=True  (n=3) | W2(k8=-0.1499, flips= 4) | D*=  1.89 E=-0.02778 trPD=True     | chiral=N/A   | KILLED_GATE_W3_NEGATIVE_WALL_TENSION
+  A3b_biharm_pos         | W1=True  (n=3) | W2(k8=1.1924, flips= 3) | D*=  5.49 E=+0.08723 trPD=True     | chiral=True  | LOCAL_SLAB_AND_CHIRAL_SURVIVOR_EM_NONCONFINING
+  A3b_samesign           | W1=True  (n=3) | W2(k8=1.1924, flips= 3) | D*=  9.60 E=+0.09236 trPD=True     | chiral=False | KILLED_GATE_W4_NO_TOPOLOGICAL_CHIRAL_MODE
+  MF1_sym_partner        | W1=False (n=3) | W2(k8=0.7360, flips= 0) | D*= 10.97 E=+0.17640 trPD=True     | chiral=True  | MUST_FAIL_CONTROL_CONFIRMED_SYM_PARTNER
+  MF2_same_sign_1hop     | W1=True  (n=3) | W2(k8=0.7348, flips= 0) | D*=  0.00 E=+0.00000 trPD=True     | chiral=N/A   | MUST_FAIL_CONTROL_CONFIRMED_COLLAPSE
+  MF3_locked_mass        | W1=False (n=1) | W2(k8=0.4152, flips= 0) | no_3phase_slab                     | chiral=N/A   | MUST_FAIL_CONTROL_CONFIRMED_LOCKED_MASS
+
+--- Highlighted Mechanics & Excitation Measurements ---
+  A1_stiff_asym_eqp: D*=10.9625, E=+0.176854, ev0=(3.85e-05, 4.40e-03), tail=MONOTONE_FINITE_DIST_STIFFENED, k_w8=0.7348
+    breathing@kp=0.05: opp_proj=87.61% (raw=52.38%, m0_contam=43.1%), tog(vs 0)=5.80%, m1_pure=87.56%
+    Manton pre-slab: A_L=-4.7555, A_R=+4.9625, D*_pred=11.591 (rel_err=5.73%), asymp_signs=True, max_g=3.89e-16
+    Exact 5D 1-loop fixed-profile bracket (zero LDA, N_w=48): min@D=12, interior=True, crop_ok=True (min_bar=1.55e-03, crop_diff=9.01e-05), rep@8=True, rise12_14=True
+    W4 Dirac/EM: bulk_mult E0=0.4008 (gap=2.510/2.378, slab=100.0%), Kaplan_SVD E0=1.06e-07 (chi=+1.0, edge0=1, Wpi=0.824), dbl E0=1.19e-03 | Z_EM(slab/L,R)=(11.27x, 11.36x), bulk_Z>0=True
+  A1_stiff_paired_eqp: D*=12.2224, E=+0.072943, ev0=(8.76e-06, 6.33e-03), tail=MONOTONE_FINITE_DIST_STIFFENED, k_w8=0.1704
+    breathing@kp=0.05: opp_proj=91.75% (raw=6.41%, m0_contam=94.4%), tog(vs 0)=1.38%, m1_pure=91.02%
+    Manton pre-slab: A_L=-0.6913, A_R=+1.9600, D*_pred=13.343 (rel_err=9.17%), asymp_signs=True, max_g=5.33e-14
+    Exact 5D 1-loop fixed-profile bracket (zero LDA, N_w=48): min@D=12, interior=True, crop_ok=True (min_bar=3.56e-04, crop_diff=1.52e-04), rep@8=True, rise12_14=True
+    W4 Dirac/EM: bulk_mult E0=0.4004 (gap=1.819/1.713, slab=100.0%), Kaplan_SVD E0=8.62e-06 (chi=+1.0, edge0=1, Wpi=1.465), dbl E0=8.09e-04 | Z_EM(slab/L,R)=(3.58x, 3.61x), bulk_Z>0=True
+  A3b_biharm_pos: D*=5.4949, E=+0.087227, ev0=(2.32e-03, 8.88e-03), tail=OSCILLATORY_SIGN_FLIPPING_FINITE_DIST, k_w8=1.1924
+    breathing@kp=0.05: opp_proj=97.61% (raw=97.52%, m0_contam=1.8%), tog(vs 0)=93.48%, m1_pure=98.11%
+    W4 Dirac/EM: bulk_mult E0=0.4081 (gap=2.510/2.378, slab=100.0%), Kaplan_SVD E0=3.67e-08 (chi=+1.0, edge0=1, Wpi=0.824), dbl E0=8.98e-03 | Z_EM(slab/L,R)=(11.27x, 11.36x), bulk_Z>0=True
+  A3b_samesign: D*=9.6006, E=+0.092362, ev0=(7.51e-05, 3.24e-03), tail=OSCILLATORY_SIGN_FLIPPING_FINITE_DIST, k_w8=1.1924
+    breathing@kp=0.05: opp_proj=94.14% (raw=94.14%, m0_contam=0.0%), tog(vs 0)=23.69%, m1_pure=94.20%
+    W4 Dirac/EM: bulk_mult E0=0.5031 (gap=2.378/2.378, slab=100.0%), Kaplan_SVD E0=1.70e-01 (chi=+1.0, edge0=0, Wpi=0.824), dbl E0=2.89e-01 | EM=N/A

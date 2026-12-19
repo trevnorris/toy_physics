@@ -1,0 +1,97 @@
+{
+  "manifest_payload": {
+    "candidates": {
+      "A1_pure1L": {
+        "candidate_key": "A1_pure1L",
+        "coupling_mode": "split",
+        "record_sha256": "013ee5e606b103c136ce33a18cc4b30354a3a824d6474c264cc5846df3ee0adc",
+        "stencil": "hop1",
+        "verdict": "DIAGNOSTIC_PURE_1LOOP_MONOTONE_DECAY_REQUIRES_STIFFNESS"
+      },
+      "A1_stiff_asym_eqp": {
+        "candidate_key": "A1_stiff_asym_eqp",
+        "coupling_mode": "split",
+        "record_sha256": "2e8bd52d8a87bd1d2a0887404b1a263efba92bba0d0bf0b943c532afb9934e5a",
+        "stencil": "hop1",
+        "verdict": "LOCAL_SLAB_AND_CHIRAL_SURVIVOR_EM_NONCONFINING"
+      },
+      "A1_stiff_asym_raw": {
+        "candidate_key": "A1_stiff_asym_raw",
+        "coupling_mode": "split",
+        "record_sha256": "916b1e591e6a17899b77ae292f44793660ba2068368444e0bff0d62abccb1807",
+        "stencil": "hop1",
+        "verdict": "DIAGNOSTIC_UNWARPED_PRESSURE_DRIFT_REQUIRES_WARP"
+      },
+      "A1_stiff_paired_eqp": {
+        "candidate_key": "A1_stiff_paired_eqp",
+        "coupling_mode": "split",
+        "record_sha256": "2e58734de0bd1f4de411cfe6060c2ffb59e85050e998a39bac0baac3caa5bac7",
+        "stencil": "paired",
+        "verdict": "LOCAL_SLAB_AND_CHIRAL_SURVIVOR_EM_NONCONFINING"
+      },
+      "A1_stiff_paired_same_c": {
+        "candidate_key": "A1_stiff_paired_same_c",
+        "coupling_mode": "split",
+        "record_sha256": "3ae9c5f369733ae1ff12194ab8aa165255016a71f1a8f97e3b5afc49db9886a7",
+        "stencil": "paired",
+        "verdict": "KILLED_GATE_W1_PHASE_SELECTION"
+      },
+      "A2_bond_aniso": {
+        "candidate_key": "A2_bond_aniso",
+        "coupling_mode": "aniso",
+        "record_sha256": "9f17d8779e4bad7c0f047e5cb581f89581b645cc32f9121aebcf202fde5df127",
+        "stencil": "hop1",
+        "verdict": "KILLED_GATE_W1_PHASE_SELECTION"
+      },
+      "A3a_lifshitz_neg": {
+        "candidate_key": "A3a_lifshitz_neg",
+        "coupling_mode": "split",
+        "record_sha256": "8c637fb61a7505bec59f8b77db3cad3482e5990a58641f8c3d5c82d4fbaebcb8",
+        "stencil": "hop1",
+        "verdict": "KILLED_GATE_W3_NEGATIVE_WALL_TENSION"
+      },
+      "A3b_biharm_pos": {
+        "candidate_key": "A3b_biharm_pos",
+        "coupling_mode": "split",
+        "record_sha256": "1e3c956a211e1e0421eb3e56042e54c77eb9396f5714c0e8ffa87188e10c7fd0",
+        "stencil": "hop1",
+        "verdict": "LOCAL_SLAB_AND_CHIRAL_SURVIVOR_EM_NONCONFINING"
+      },
+      "A3b_samesign": {
+        "candidate_key": "A3b_samesign",
+        "coupling_mode": "split",
+        "record_sha256": "7490fa240d565a5bc94237398ef1d40b8effde9aa4769c80c4f44da636327e1a",
+        "stencil": "hop1",
+        "verdict": "KILLED_GATE_W4_NO_TOPOLOGICAL_CHIRAL_MODE"
+      },
+      "MF1_sym_partner": {
+        "candidate_key": "MF1_sym_partner",
+        "coupling_mode": "split",
+        "record_sha256": "eb7f04fb259e4a8fcbb5a0fa61d201e40f1dc3880bbeda0ec84345822f5ca7c3",
+        "stencil": "hop1",
+        "verdict": "MUST_FAIL_CONTROL_CONFIRMED_SYM_PARTNER"
+      },
+      "MF2_same_sign_1hop": {
+        "candidate_key": "MF2_same_sign_1hop",
+        "coupling_mode": "split",
+        "record_sha256": "164ecab315c8044a547700fb5389a2252d8c8447f6e28bf29824ebba5c7d85cb",
+        "stencil": "hop1",
+        "verdict": "MUST_FAIL_CONTROL_CONFIRMED_COLLAPSE"
+      },
+      "MF3_locked_mass": {
+        "candidate_key": "MF3_locked_mass",
+        "coupling_mode": "locked",
+        "record_sha256": "6bb93ca87f07fe26d7a3b165bc75cfe385819c3c96a5592319029514cf9f160a",
+        "stencil": "hop1",
+        "verdict": "MUST_FAIL_CONTROL_CONFIRMED_LOCKED_MASS"
+      }
+    },
+    "controls_sha256": "3e207eccbbe9a2b4059470df26a4c1653d4bfa66f9307b46eef85310a4c20c48",
+    "n_candidates": 12,
+    "protocol_sha256": "3fbea988597193285315794d0ccc8b6af96c191ec01201ca0c4f48056e8432ba",
+    "results_payload_sha256": "6c3fb64b38b3091cad6a3a00ba990c9e114e61b78fbd912e8d39ea642e1bf4ce",
+    "script_sha256": "53c2c37b44a288ba90cb3052e0915479f6f711b7375a6aab6cd6f4adb02fcb04",
+    "script_version": "probe59a_v2"
+  },
+  "manifest_payload_sha256": "00bdefd8f931fac0b64767ccaaa7be8b23536eb1a4831d1be7db56ef3e646bb4"
+}

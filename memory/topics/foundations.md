@@ -6,7 +6,7 @@ sources:
   - research/4d/paper/4d.tex
   - research/brane_bulk_ontology/paper/brane_bulk_ontology.tex
   - research/pde/paper/pde.tex
-last_updated: 2026-11-27
+last_updated: 2026-12-19
 ---
 
 # Foundations
@@ -28,6 +28,8 @@ The [live-contact correction](../../software/stage1_solver/reports/force_live_ba
 **Standing rule from the user, 10 December:** Do not spend work solving problems that already have known textbook solutions; known solutions may be used only as brief calibration baselines. Focus every new investigation on open, non-trivial questions unique to our specific brane/bulk assembly.
 
 **Standing verification & anti-hardcoding rule from the user, 11 December:** Because we are moving into genuinely novel, non-textbook territory for our assembly, every new probe must derive all symbolic and numerical results from raw first-principles actions/operators (no hardcoded target constants or hand-substituted effective formulas), include paired passing and must-fail broken controls run through the exact same solver, and undergo a strict blind read-only Codex audit (`codex exec --sandbox read-only`) explicitly tasked with catching hardcoding, tautological SymPy checks, sign errors, or rigged pass conditions before any result is accepted or committed.
+
+**Standing research-partner & anti-drift rule from the user, 19 December:** Act as an active research partner with an independent say on direction, not merely a calculation runner for another AI (e.g., GPT Pro). Use external AI reviews for high-leverage theory, theorems, independent verification, and kill-tests, **but push back immediately** whenever the back-and-forth drifts into incremental discretization weeds, bookkeeping diagnostics, or replicating already-settled coarse-grid outcomes instead of testing a decisive physical fork for the model. Reserve full guarded + Codex-audited production runs for questions that materially decide physical mechanisms or advance the core model milestones.
 
 Light, gravity and electromagnetism are observable behaviors to explain through the organization and motion of one underlying material. Their equations tell us what a deeper material law must reproduce. When several microscopic arrangements fit the same observation, propose a physically motivated local rule, say what was assumed, and test a prediction that distinguishes it from the alternatives. Use the same rule across mouths, radii and sectors. A result earns explanatory weight when a second outcome follows without having been supplied as an input. This is the user's standing research direction. [Research instructions](../../AGENTS.md#standing-direction-for-the-common-medium-research)
 

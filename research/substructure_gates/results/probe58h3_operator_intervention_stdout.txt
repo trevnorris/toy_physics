@@ -1,0 +1,90 @@
+=== Probe 58H-3 (probe58h3_v1) — VR2 Operator Intervention (B vs K & Sigma = C_s + C_W) ===
+payload_sha256  : 781c73352797b7e68589926d736489945ffb1d75efb41a9f595cdb161f4a4de0
+manifest_sha256 : c95e30f10dc98ee9244609519e211bf4240722ffda213a4d22f3b6bea5829940 (stage1=48, stage2=10)
+engine_sha256   : 6f2e0d91f6d25a668f5b5305a8d42504a506395ea95346611ed10dd74511d5b5 (probe58_optics_engine_v2)
+script_sha256   : dd00889eb6a9b588e3e139bb284eee4357df173e4f8537d8916e50bac220c92e
+upstream_58H2B  : af71e4993e3f503ebc3d2169d9acacd0b6f00c9e738800901ccc66954fbbc97f (manifest 23271a925930c07a14cbd20a66db0414661410ec91a0698072c7a16c02e6fb60)
+continuum_audit : passed=True (nmax8v9=1.73e-18, vs_58H2B=3.69e-18, orb_fd=6.94e-13)
+controls        : C1(passed=True, split=4.55e-13, herm=0.00e+00, tr=2.78e-17, Bchain=2.21e-16)
+                  C2(passed=True, an_fd=6.26e-12, even=1.25e-16, pos=45/45) | C3(passed=True, pure=9.71e-17, eig=6.57e-14, brk/pure=1.12e+10)
+                  C4(passed=True, Z_swap=1.65e-17, E_neg=1.26e-17) | C5(passed=True, D5_hs=4.44e-16, bloch=7.89e-17, R_K=6.46e-17, R_B=3.32e-17, comm0=6.94e-17)
+
+--- Smooth Continuum References at N=576 (10^3 units, K0_fixed) ---
+  fixed  (ell_W=0.650000): orb Z0=(-1.653, -0.897) D=(+1.620, -1.833) | full Z0=(+1.367, +1.628) D=(+0.914, -1.065)
+  scaled (ell_W=0.492608): orb Z0=(-1.956, -0.881) D=(-4.987, +5.297) | full Z0=(+1.661, +2.220) D=(-4.853, +5.162)
+
+--- Stage 1: Scalar-Size N x N (B vs K) Replication on N=576 (48 meshes, 10^3 D_j units) ---
+  withheld_pair_2_6_passed=True | withheld_pair_3_7_passed=True | stage2_gate_passed=True | max_bos_parity=2.16e-16
+  Group pilot_pair_0_4 (passed=8/8):
+    scaled fresh_box_32 (2/2): D_B=(-4.096, +4.470) | D_K=(+7.016, -7.418) | D_VR2=(+10.772, -12.519)
+    scaled raw          (2/2): D_B=(-4.317, +4.631) | D_K=(-1.830, +1.954) | D_VR2=(-3.022, +3.089)
+    fixed  fresh_box_32 (2/2): D_B=(-3.712, +4.088) | D_K=(-9.396, +9.202) | D_VR2=(-9.062, +8.285)
+    fixed  raw          (2/2): D_B=(-3.863, +4.187) | D_K=(-7.128, +7.458) | D_VR2=(-8.366, +8.349)
+  Group gpt_confirm_pair_1_5 (passed=8/8):
+    scaled fresh_box_32 (2/2): D_B=(-4.141, +4.469) | D_K=(+7.666, -7.507) | D_VR2=(+11.861, -11.856)
+    scaled raw          (2/2): D_B=(-4.010, +4.299) | D_K=(-1.806, +2.081) | D_VR2=(-2.655, +3.028)
+    fixed  fresh_box_32 (2/2): D_B=(-3.757, +4.087) | D_K=(-9.373, +9.458) | D_VR2=(-8.675, +8.766)
+    fixed  raw          (2/2): D_B=(-3.592, +3.889) | D_K=(-6.758, +7.035) | D_VR2=(-7.824, +7.923)
+  Group withheld_pair_2_6 (passed=8/8):
+    scaled fresh_box_32 (2/2): D_B=(-4.112, +4.426) | D_K=(+8.617, -7.796) | D_VR2=(+13.027, -12.076)
+    scaled raw          (2/2): D_B=(-4.154, +4.455) | D_K=(-1.665, +2.021) | D_VR2=(-2.209, +2.547)
+    fixed  fresh_box_32 (2/2): D_B=(-3.733, +4.050) | D_K=(-8.850, +9.207) | D_VR2=(-7.994, +8.585)
+    fixed  raw          (2/2): D_B=(-3.726, +4.029) | D_K=(-7.132, +7.266) | D_VR2=(-7.981, +8.013)
+  Group withheld_pair_3_7 (passed=8/8):
+    scaled fresh_box_32 (2/2): D_B=(-4.177, +4.495) | D_K=(+7.847, -7.333) | D_VR2=(+13.112, -12.168)
+    scaled raw          (2/2): D_B=(-4.002, +4.281) | D_K=(-1.914, +2.096) | D_VR2=(-3.458, +3.672)
+    fixed  fresh_box_32 (2/2): D_B=(-3.793, +4.115) | D_K=(-9.580, +9.928) | D_VR2=(-8.760, +9.362)
+    fixed  raw          (2/2): D_B=(-3.590, +3.878) | D_K=(-6.749, +6.914) | D_VR2=(-7.799, +7.727)
+  Group all_8 (passed=32/32):
+    scaled fresh_box_32 (8/8): D_B=(-4.132, +4.465) | D_K=(+7.787, -7.513) | D_VR2=(+12.193, -12.155)
+    scaled raw          (8/8): D_B=(-4.121, +4.417) | D_K=(-1.804, +2.038) | D_VR2=(-2.836, +3.084)
+    fixed  fresh_box_32 (8/8): D_B=(-3.749, +4.085) | D_K=(-9.300, +9.449) | D_VR2=(-8.623, +8.749)
+    fixed  raw          (8/8): D_B=(-3.693, +3.996) | D_K=(-6.942, +7.169) | D_VR2=(-7.993, +8.003)
+
+--- Stage 2: Sigma = C_s + C_W Amplitude Decomposition at s=0 (10^3 Z_0 units, K0_fixed) ---
+  Branch=fixed (ell_W=0.650000):
+    [K-base: Z_K, dZ_Cs, dZ_CW, R_nonadd, Z_Full | min_lam(K_Cs, K_CW)]
+      ordered_D5:order:001        : K= +0.694 dCs= +2.672 dCW= +1.157 rem= -0.000 Full= +4.524 | lmin=(+1.242e+00, +1.242e+00)
+      ordered_D5:order:111        : K= +2.126 dCs= +1.947 dCW= +1.237 rem= -0.000 Full= +5.311 | lmin=(+1.577e+00, +1.577e+00)
+      p58_vision_s0:raw:001       : K= +0.377 dCs= +2.169 dCW= +1.210 rem= +0.577 Full= +4.333 | lmin=(+1.243e+00, +1.177e+00)
+      p58_vision_s0:raw:111       : K= +1.742 dCs= +1.654 dCW= +1.446 rem= +0.557 Full= +5.398 | lmin=(+1.401e+00, +1.312e+00)
+      p58_vision_s0:fresh:001     : K= +0.880 dCs= +2.465 dCW= +1.318 rem= +0.105 Full= +4.768 | lmin=(+1.251e+00, +1.249e+00)
+      p58_vision_s0:fresh:111     : K= +2.244 dCs= +1.879 dCW= +1.304 rem= +0.097 Full= +5.523 | lmin=(+1.560e+00, +1.566e+00)
+      p58_haa_fresh_s0:raw:001    : K= +0.376 dCs= +2.139 dCW= +1.204 rem= +0.582 Full= +4.301 | lmin=(+1.221e+00, +1.160e+00)
+      p58_haa_fresh_s0:raw:111    : K= +1.703 dCs= +1.668 dCW= +1.405 rem= +0.569 Full= +5.344 | lmin=(+1.366e+00, +1.276e+00)
+      p58_haa_fresh_s0:fresh:001  : K= +0.881 dCs= +2.471 dCW= +1.306 rem= +0.105 Full= +4.762 | lmin=(+1.252e+00, +1.250e+00)
+      p58_haa_fresh_s0:fresh:111  : K= +2.245 dCs= +1.866 dCW= +1.311 rem= +0.098 Full= +5.519 | lmin=(+1.564e+00, +1.570e+00)
+    [B-base: Z_B, dZ_Cs, dZ_CW, R_nonadd, Z_B+Sig | min_lam(B_Cs, B_CW, B_Sig)]
+      ordered_D5:order:001        : B= -0.862 dCs= +0.746 dCW= +0.145 rem= +0.000 BSig= +0.029 | lmin=(+1.778e+00, +1.778e+00, +1.778e+00)
+      ordered_D5:order:111        : B= +0.162 dCs= +0.332 dCW= +0.160 rem= +0.000 BSig= +0.655 | lmin=(+2.827e+00, +2.827e+00, +2.827e+00)
+      p58_vision_s0:raw:001       : B= -0.853 dCs= +0.823 dCW= +0.240 rem= +0.077 BSig= +0.288 | lmin=(+1.653e+00, +1.617e+00, +1.597e+00)
+      p58_vision_s0:raw:111       : B= +0.134 dCs= +0.427 dCW= +0.266 rem= +0.053 BSig= +0.881 | lmin=(+2.380e+00, +2.357e+00, +2.265e+00)
+      p58_vision_s0:fresh:001     : B= -0.846 dCs= +0.764 dCW= +0.197 rem= +0.008 BSig= +0.123 | lmin=(+1.773e+00, +1.777e+00, +1.770e+00)
+      p58_vision_s0:fresh:111     : B= +0.103 dCs= +0.381 dCW= +0.207 rem= +0.006 BSig= +0.697 | lmin=(+2.781e+00, +2.796e+00, +2.772e+00)
+      p58_haa_fresh_s0:raw:001    : B= -0.838 dCs= +0.811 dCW= +0.245 rem= +0.076 BSig= +0.295 | lmin=(+1.658e+00, +1.628e+00, +1.599e+00)
+      p58_haa_fresh_s0:raw:111    : B= +0.128 dCs= +0.430 dCW= +0.256 rem= +0.054 BSig= +0.869 | lmin=(+2.371e+00, +2.340e+00, +2.247e+00)
+      p58_haa_fresh_s0:fresh:001  : B= -0.843 dCs= +0.764 dCW= +0.196 rem= +0.007 BSig= +0.124 | lmin=(+1.774e+00, +1.776e+00, +1.771e+00)
+      p58_haa_fresh_s0:fresh:111  : B= +0.103 dCs= +0.380 dCW= +0.207 rem= +0.006 BSig= +0.696 | lmin=(+2.783e+00, +2.800e+00, +2.775e+00)
+  Branch=scaled (ell_W=0.492608):
+    [K-base: Z_K, dZ_Cs, dZ_CW, R_nonadd, Z_Full | min_lam(K_Cs, K_CW)]
+      ordered_D5:order:001        : K= -6.035 dCs= +8.861 dCW= +0.941 rem= +0.000 Full= +3.767 | lmin=(+7.586e-01, +7.586e-01)
+      ordered_D5:order:111        : K= +3.100 dCs= +7.126 dCW= +1.028 rem= +0.000 Full=+11.254 | lmin=(+9.862e-01, +9.862e-01)
+      p58_vision_s0:raw:001       : K= +0.107 dCs= +4.140 dCW= +0.811 rem= +0.833 Full= +5.890 | lmin=(+7.800e-01, +8.424e-01)
+      p58_vision_s0:raw:111       : K= +0.856 dCs= +3.364 dCW= +0.669 rem= +0.839 Full= +5.727 | lmin=(+7.741e-01, +8.448e-01)
+      p58_vision_s0:fresh:001     : K= -0.782 dCs= +5.749 dCW= +0.877 rem= +0.242 Full= +6.086 | lmin=(+7.512e-01, +8.455e-01)
+      p58_vision_s0:fresh:111     : K= -0.076 dCs= +5.022 dCW= +0.790 rem= +0.231 Full= +5.967 | lmin=(+7.577e-01, +8.455e-01)
+      p58_haa_fresh_s0:raw:001    : K= +0.088 dCs= +4.050 dCW= +0.781 rem= +0.860 Full= +5.779 | lmin=(+7.401e-01, +7.755e-01)
+      p58_haa_fresh_s0:raw:111    : K= +0.834 dCs= +3.337 dCW= +0.655 rem= +0.826 Full= +5.652 | lmin=(+7.344e-01, +7.682e-01)
+      p58_haa_fresh_s0:fresh:001  : K= -0.853 dCs= +5.768 dCW= +0.867 rem= +0.241 Full= +6.024 | lmin=(+7.519e-01, +8.476e-01)
+      p58_haa_fresh_s0:fresh:111  : K= -0.048 dCs= +4.977 dCW= +0.797 rem= +0.232 Full= +5.957 | lmin=(+7.583e-01, +8.489e-01)
+    [B-base: Z_B, dZ_Cs, dZ_CW, R_nonadd, Z_B+Sig | min_lam(B_Cs, B_CW, B_Sig)]
+      ordered_D5:order:001        : B= -0.891 dCs= +0.859 dCW= +0.040 rem= -0.000 BSig= +0.008 | lmin=(+1.724e+00, +1.724e+00, +1.724e+00)
+      ordered_D5:order:111        : B= +0.162 dCs= +0.429 dCW= +0.043 rem= -0.000 BSig= +0.634 | lmin=(+2.652e+00, +2.652e+00, +2.652e+00)
+      p58_vision_s0:raw:001       : B= -0.867 dCs= +0.972 dCW= +0.079 rem= +0.034 BSig= +0.218 | lmin=(+1.600e+00, +1.605e+00, +1.578e+00)
+      p58_vision_s0:raw:111       : B= +0.136 dCs= +0.559 dCW= +0.085 rem= +0.026 BSig= +0.806 | lmin=(+2.233e+00, +2.308e+00, +2.191e+00)
+      p58_vision_s0:fresh:001     : B= -0.866 dCs= +0.890 dCW= +0.057 rem= +0.003 BSig= +0.084 | lmin=(+1.718e+00, +1.725e+00, +1.717e+00)
+      p58_vision_s0:fresh:111     : B= +0.092 dCs= +0.493 dCW= +0.058 rem= +0.002 BSig= +0.645 | lmin=(+2.605e+00, +2.631e+00, +2.602e+00)
+      p58_haa_fresh_s0:raw:001    : B= -0.849 dCs= +0.956 dCW= +0.082 rem= +0.034 BSig= +0.223 | lmin=(+1.603e+00, +1.617e+00, +1.579e+00)
+      p58_haa_fresh_s0:raw:111    : B= +0.129 dCs= +0.562 dCW= +0.084 rem= +0.026 BSig= +0.801 | lmin=(+2.224e+00, +2.297e+00, +2.176e+00)
+      p58_haa_fresh_s0:fresh:001  : B= -0.864 dCs= +0.890 dCW= +0.056 rem= +0.003 BSig= +0.085 | lmin=(+1.720e+00, +1.725e+00, +1.719e+00)
+      p58_haa_fresh_s0:fresh:111  : B= +0.092 dCs= +0.491 dCW= +0.058 rem= +0.002 BSig= +0.644 | lmin=(+2.607e+00, +2.635e+00, +2.605e+00)

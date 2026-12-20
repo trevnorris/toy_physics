@@ -1,0 +1,1190 @@
+{
+  "disordered_voronoi_bilayer_checks": {
+    "R2_chiral_bilayer_f025_rw075_c4": {
+      "Delta_M_disordered": 0.024853,
+      "bulk_favored_3phase": true,
+      "minima": [
+        {
+          "V": -0.031555,
+          "phi": -1.6
+        },
+        {
+          "V": -0.006702,
+          "phi": 0.0
+        },
+        {
+          "V": -0.031555,
+          "phi": 1.6
+        }
+      ],
+      "n_minima": 3,
+      "n_pts": 144,
+      "prep": "relaxed_32_AP5"
+    },
+    "R3_chiral_bilayer_f010_mch040_rw075_c4": {
+      "Delta_M_disordered": 0.033202,
+      "bulk_favored_3phase": true,
+      "minima": [
+        {
+          "V": -0.049028,
+          "phi": -2.0
+        },
+        {
+          "V": -0.015826,
+          "phi": 0.0
+        },
+        {
+          "V": -0.049028,
+          "phi": 2.0
+        }
+      ],
+      "n_minima": 3,
+      "n_pts": 144,
+      "prep": "relaxed_32_AP5"
+    }
+  },
+  "gate_checks": {
+    "disordered_voronoi_3phase_survived": true,
+    "must_fail_p59a_floor_confirmed": true,
+    "pure_100pct_commuting_zero_clean_hits": true,
+    "r1_m0f_zero_breaks_floor": true,
+    "r2_r3_anomaly_free_chiral_bilayers_verified": true
+  },
+  "models": [
+    {
+      "Delta_M": 0.0012013,
+      "bilayer_dirac_mass_protection_width_ladder_N64": null,
+      "g_odd_eq": 0.12400758,
+      "kind": "p59a_2flav",
+      "min_barrier_above_M": 0.0063272,
+      "name": "MF_P59A_2flav_anticomm",
+      "padding_ladder_open": [
+        {
+          "D_star": 10.1752,
+          "E_wall": 0.180092,
+          "max_grad": 2.306089725429006e-09,
+          "n_w": 32,
+          "open_k0_sigma_min": 0.4010676887162601,
+          "open_min_doubler_sigma": 1.2581410929761616,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7112840763871086,
+              "sigma_min": 0.4010676887162601,
+              "w_mean": 0.065
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7112840763871088,
+              "sigma_min": 0.40106768871626025,
+              "w_mean": 0.065
+            }
+          ]
+        },
+        {
+          "D_star": 10.9135,
+          "E_wall": 0.177002,
+          "max_grad": 6.040086326930538e-09,
+          "n_w": 48,
+          "open_k0_sigma_min": 0.40078436742186807,
+          "open_min_doubler_sigma": 1.2545119187875668,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6828725372023398,
+              "sigma_min": 0.40078436742186807,
+              "w_mean": 0.177
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6828725372023399,
+              "sigma_min": 0.4007843674218681,
+              "w_mean": 0.177
+            }
+          ]
+        },
+        {
+          "D_star": 10.9625,
+          "E_wall": 0.176854,
+          "max_grad": 5.302902400181053e-09,
+          "n_w": 64,
+          "open_k0_sigma_min": 0.4007692783403886,
+          "open_min_doubler_sigma": 1.2543046422151916,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6811772213294544,
+              "sigma_min": 0.4007692783403886,
+              "w_mean": 0.294
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6811772213294537,
+              "sigma_min": 0.4007692783403887,
+              "w_mean": 0.294
+            }
+          ]
+        },
+        {
+          "D_star": 10.9648,
+          "E_wall": 0.176847,
+          "max_grad": 9.30999526863735e-09,
+          "n_w": 80,
+          "open_k0_sigma_min": 0.40076855261049055,
+          "open_min_doubler_sigma": 1.2542947445195707,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6810962204416949,
+              "sigma_min": 0.40076855261049055,
+              "w_mean": 0.303
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6810962204416962,
+              "sigma_min": 0.4007685526104908,
+              "w_mean": 0.303
+            }
+          ]
+        }
+      ],
+      "periodic_bc_N64_compensating_mode": {
+        "boundary": "periodic",
+        "k0_sigma_min": 0.40076927834038834,
+        "min_doubler_sigma": 1.2543046422151918,
+        "modes": [
+          {
+            "branch": "2flav_coupled",
+            "chi": 1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.6811772213294542,
+            "sigma_min": 0.40076927834038834,
+            "w_mean": 0.294
+          },
+          {
+            "branch": "2flav_coupled",
+            "chi": -1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.6811772213294538,
+            "sigma_min": 0.4007692783403886,
+            "w_mean": 0.294
+          }
+        ],
+        "n_w": 64
+      },
+      "phi_L_M_R": [
+        -2.26684,
+        0.01299,
+        2.11226
+      ],
+      "ring_momentum_identity_err": 2.220446049250313e-15,
+      "status": "MUST_FAIL_FLOOR_CONFIRMED",
+      "topology_and_gaps": {
+        "W1_first_doubler": 0.82388,
+        "universal_Tf_mass_floor": 0.39958741608411985,
+        "zero_doubler_inversions": true
+      }
+    },
+    {
+      "Delta_M": 0.0161994,
+      "bilayer_dirac_mass_protection_width_ladder_N64": null,
+      "g_odd_eq": 0.10671635,
+      "kind": "p59a_m0f_zero",
+      "min_barrier_above_M": 0.0035207,
+      "name": "R1a_P59A_m0f_zero_c4",
+      "padding_ladder_open": [
+        {
+          "D_star": 6.737,
+          "E_wall": 0.316903,
+          "max_grad": 3.9189188213994974e-09,
+          "n_w": 32,
+          "open_k0_sigma_min": 0.007888944142001869,
+          "open_min_doubler_sigma": 0.9031127408178049,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7211886196912376,
+              "sigma_min": 0.007888944142001869,
+              "w_mean": 0.001
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7211886196912378,
+              "sigma_min": 0.007888944142001888,
+              "w_mean": 0.001
+            }
+          ]
+        },
+        {
+          "D_star": 6.787,
+          "E_wall": 0.315554,
+          "max_grad": 6.470507497857714e-09,
+          "n_w": 48,
+          "open_k0_sigma_min": 0.007792300023189967,
+          "open_min_doubler_sigma": 0.9025628698861669,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7212765649891272,
+              "sigma_min": 0.007792300023189967,
+              "w_mean": -0.087
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7212765649891272,
+              "sigma_min": 0.007792300023190181,
+              "w_mean": -0.087
+            }
+          ]
+        },
+        {
+          "D_star": 6.7886,
+          "E_wall": 0.315505,
+          "max_grad": 4.8872905444863335e-09,
+          "n_w": 64,
+          "open_k0_sigma_min": 0.007789528701612332,
+          "open_min_doubler_sigma": 0.9025460042869978,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.721257386725428,
+              "sigma_min": 0.007789528701612332,
+              "w_mean": -0.092
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7212573867254275,
+              "sigma_min": 0.00778952870161244,
+              "w_mean": -0.092
+            }
+          ]
+        },
+        {
+          "D_star": 6.7887,
+          "E_wall": 0.315503,
+          "max_grad": 5.154324514075603e-09,
+          "n_w": 80,
+          "open_k0_sigma_min": 0.007789435775989169,
+          "open_min_doubler_sigma": 0.9025454029050264,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7212562615697912,
+              "sigma_min": 0.007789435775989169,
+              "w_mean": -0.092
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.7212562615697912,
+              "sigma_min": 0.0077894357759891964,
+              "w_mean": -0.092
+            }
+          ]
+        }
+      ],
+      "periodic_bc_N64_compensating_mode": {
+        "boundary": "periodic",
+        "k0_sigma_min": 0.007789528701612441,
+        "min_doubler_sigma": 0.902546004286997,
+        "modes": [
+          {
+            "branch": "2flav_coupled",
+            "chi": 1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.7212573867254275,
+            "sigma_min": 0.007789528701612441,
+            "w_mean": -0.092
+          },
+          {
+            "branch": "2flav_coupled",
+            "chi": -1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.7212573867254269,
+            "sigma_min": 0.007789528701612505,
+            "w_mean": -0.092
+          }
+        ],
+        "n_w": 64
+      },
+      "phi_L_M_R": [
+        -2.55054,
+        0.0189,
+        2.4221
+      ],
+      "ring_momentum_identity_err": 1.3322676295501878e-15,
+      "status": "LIGHT_VECTOR_LIKE_CORE_MODE_NO_FLOOR",
+      "topology_and_gaps": {
+        "W1_first_doubler": 0.82388,
+        "universal_Tf_mass_floor": 0.0,
+        "zero_doubler_inversions": true
+      }
+    },
+    {
+      "Delta_M": 0.0029497,
+      "bilayer_dirac_mass_protection_width_ladder_N64": null,
+      "g_odd_eq": 0.11390511,
+      "kind": "p59a_m0f_zero",
+      "min_barrier_above_M": 0.0172338,
+      "name": "R1b_P59A_m0f_zero_wide_c11",
+      "padding_ladder_open": [
+        {
+          "D_star": 8.583,
+          "E_wall": 0.349768,
+          "max_grad": 2.5118951099689646e-08,
+          "n_w": 32,
+          "open_k0_sigma_min": 0.004849714034630644,
+          "open_min_doubler_sigma": 0.8836089382673835,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6952580088856665,
+              "sigma_min": 0.004849714034630644,
+              "w_mean": 0.462
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6952580088856667,
+              "sigma_min": 0.004849714034630803,
+              "w_mean": 0.462
+            }
+          ]
+        },
+        {
+          "D_star": 8.867,
+          "E_wall": 0.345319,
+          "max_grad": 1.3564545844196862e-08,
+          "n_w": 48,
+          "open_k0_sigma_min": 0.004521227221307246,
+          "open_min_doubler_sigma": 0.881013145064786,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6828921045633612,
+              "sigma_min": 0.004521227221307246,
+              "w_mean": -0.498
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6828921045633612,
+              "sigma_min": 0.00452122722130735,
+              "w_mean": -0.498
+            }
+          ]
+        },
+        {
+          "D_star": 8.8848,
+          "E_wall": 0.345033,
+          "max_grad": 5.945145999629309e-09,
+          "n_w": 64,
+          "open_k0_sigma_min": 0.004499867529137423,
+          "open_min_doubler_sigma": 0.8808498849314556,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6821120418774983,
+              "sigma_min": 0.004499867529137423,
+              "w_mean": -0.501
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.682112041877499,
+              "sigma_min": 0.0044998675291376,
+              "w_mean": -0.501
+            }
+          ]
+        },
+        {
+          "D_star": 8.886,
+          "E_wall": 0.345014,
+          "max_grad": 5.209493017521716e-09,
+          "n_w": 80,
+          "open_k0_sigma_min": 0.0044984232124947714,
+          "open_min_doubler_sigma": 0.8808389056514644,
+          "top_modes_open": [
+            {
+              "branch": "2flav_coupled",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6820595862632015,
+              "sigma_min": 0.0044984232124947714,
+              "w_mean": -0.502
+            },
+            {
+              "branch": "2flav_coupled",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.6820595862632007,
+              "sigma_min": 0.004498423212494826,
+              "w_mean": -0.502
+            }
+          ]
+        }
+      ],
+      "periodic_bc_N64_compensating_mode": {
+        "boundary": "periodic",
+        "k0_sigma_min": 0.0044998675291376454,
+        "min_doubler_sigma": 0.8808498849314562,
+        "modes": [
+          {
+            "branch": "2flav_coupled",
+            "chi": -1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.6821120418774985,
+            "sigma_min": 0.0044998675291376454,
+            "w_mean": -0.501
+          },
+          {
+            "branch": "2flav_coupled",
+            "chi": 1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.6821120418774986,
+            "sigma_min": 0.004499867529137697,
+            "w_mean": -0.501
+          }
+        ],
+        "n_w": 64
+      },
+      "phi_L_M_R": [
+        -2.94714,
+        0.00552,
+        2.80795
+      ],
+      "ring_momentum_identity_err": 1.3322676295501878e-15,
+      "status": "LIGHT_VECTOR_LIKE_CORE_MODE_NO_FLOOR",
+      "topology_and_gaps": {
+        "W1_first_doubler": 0.82388,
+        "universal_Tf_mass_floor": 0.0,
+        "zero_doubler_inversions": true
+      }
+    },
+    {
+      "Delta_M": 0.0011241,
+      "bilayer_dirac_mass_protection_width_ladder_N64": [
+        {
+          "D_star": 7.1475,
+          "boundary": "open",
+          "c2": 0.15,
+          "delta_mix": 0.05,
+          "edge_compensator_sv": 2.120719684078782e-07,
+          "first_order_overlap_pred": 0.033054116703199805,
+          "low_mode_localization": [
+            {
+              "is_wall_localized": false,
+              "left_edge_weight": 0.950757,
+              "right_edge_weight": 0.950757,
+              "sv": 2.120719684078782e-07
+            },
+            {
+              "is_wall_localized": true,
+              "left_edge_weight": 7e-06,
+              "right_edge_weight": 7e-06,
+              "sv": 0.03322865041064371
+            }
+          ],
+          "n_w": 64,
+          "wall_dirac_mass_sv_chi_minus": 0.03322865041064374,
+          "wall_dirac_mass_sv_chi_plus": 0.03322865041064371,
+          "wall_exact_over_pert_ratio": 1.00528,
+          "wall_suppression_vs_delta_mix": 0.664573
+        },
+        {
+          "D_star": 9.2353,
+          "boundary": "open",
+          "c2": 0.25,
+          "delta_mix": 0.05,
+          "edge_compensator_sv": 5.487381269431441e-07,
+          "first_order_overlap_pred": 0.029713822807049435,
+          "low_mode_localization": [
+            {
+              "is_wall_localized": false,
+              "left_edge_weight": 0.950601,
+              "right_edge_weight": 0.950601,
+              "sv": 5.487381269431441e-07
+            },
+            {
+              "is_wall_localized": true,
+              "left_edge_weight": 2e-05,
+              "right_edge_weight": 2e-05,
+              "sv": 0.029994492574080874
+            }
+          ],
+          "n_w": 64,
+          "wall_dirac_mass_sv_chi_minus": 0.02999449257408088,
+          "wall_dirac_mass_sv_chi_plus": 0.029994492574080874,
+          "wall_exact_over_pert_ratio": 1.00945,
+          "wall_suppression_vs_delta_mix": 0.59989
+        },
+        {
+          "D_star": 12.3946,
+          "boundary": "open",
+          "c2": 0.45,
+          "delta_mix": 0.05,
+          "edge_compensator_sv": 2.3170460439713277e-06,
+          "first_order_overlap_pred": 0.02513239036655153,
+          "low_mode_localization": [
+            {
+              "is_wall_localized": false,
+              "left_edge_weight": 0.949912,
+              "right_edge_weight": 0.949912,
+              "sv": 2.3170460439713277e-06
+            },
+            {
+              "is_wall_localized": true,
+              "left_edge_weight": 9.4e-05,
+              "right_edge_weight": 9.4e-05,
+              "sv": 0.025602277557282185
+            }
+          ],
+          "n_w": 64,
+          "wall_dirac_mass_sv_chi_minus": 0.025602277557282165,
+          "wall_dirac_mass_sv_chi_plus": 0.025602277557282185,
+          "wall_exact_over_pert_ratio": 1.0187,
+          "wall_suppression_vs_delta_mix": 0.512046
+        }
+      ],
+      "g_odd_eq": 0.0,
+      "kind": "bilayer_in_bulk_medium",
+      "min_barrier_above_M": 0.0038386,
+      "name": "R2_chiral_bilayer_f025_rw075_c4",
+      "padding_ladder_open": [
+        {
+          "D_star": 9.0023,
+          "E_wall": 0.095014,
+          "max_grad": 5.90446270522238e-09,
+          "n_w": 32,
+          "open_k0_sigma_min": 0.01181293336195826,
+          "open_min_doubler_sigma": 0.6369570154525489,
+          "top_modes_open": [
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 0.003937,
+              "sigma_2": 0.29267634437120776,
+              "sigma_min": 0.01181293336195826,
+              "w_mean": 3.328
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.943396,
+              "sigma_2": 0.292676344371207,
+              "sigma_min": 0.011812933361958261,
+              "w_mean": 14.934
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.943396,
+              "sigma_2": 0.29267634437120715,
+              "sigma_min": 0.011812933361958279,
+              "w_mean": -14.934
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 0.003937,
+              "sigma_2": 0.2926763443712072,
+              "sigma_min": 0.011812933361958326,
+              "w_mean": -3.328
+            }
+          ]
+        },
+        {
+          "D_star": 9.2303,
+          "E_wall": 0.094507,
+          "max_grad": 3.561712372951442e-09,
+          "n_w": 48,
+          "open_k0_sigma_min": 0.001372574093228601,
+          "open_min_doubler_sigma": 0.581244355689796,
+          "top_modes_open": [
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 5.4e-05,
+              "sigma_2": 0.27717272159668055,
+              "sigma_min": 0.001372574093228601,
+              "w_mean": -3.475
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.948074,
+              "sigma_2": 0.27717272159667994,
+              "sigma_min": 0.0013725740932286254,
+              "w_mean": -22.964
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 5.4e-05,
+              "sigma_2": 0.2771727215966802,
+              "sigma_min": 0.001372574093228628,
+              "w_mean": 3.475
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.948074,
+              "sigma_2": 0.27717272159668027,
+              "sigma_min": 0.0013725740932286614,
+              "w_mean": 22.964
+            }
+          ]
+        },
+        {
+          "D_star": 9.2353,
+          "E_wall": 0.094496,
+          "max_grad": 2.4817711618413396e-09,
+          "n_w": 64,
+          "open_k0_sigma_min": 0.00014122258824806683,
+          "open_min_doubler_sigma": 0.5580184045887011,
+          "top_modes_open": [
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.949141,
+              "sigma_2": 0.2747180353134385,
+              "sigma_min": 0.00014122258824806683,
+              "w_mean": 30.971
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 1e-06,
+              "sigma_2": 0.27471803531343914,
+              "sigma_min": 0.0001412225882480748,
+              "w_mean": -3.479
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 1e-06,
+              "sigma_2": 0.27471803531343925,
+              "sigma_min": 0.0001412225882480922,
+              "w_mean": 3.479
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.949141,
+              "sigma_2": 0.27471803531343914,
+              "sigma_min": 0.00014122258824809223,
+              "w_mean": -30.971
+            }
+          ]
+        },
+        {
+          "D_star": 9.2354,
+          "E_wall": 0.094496,
+          "max_grad": 8.217983529790196e-09,
+          "n_w": 80,
+          "open_k0_sigma_min": 1.4287732668416287e-05,
+          "open_min_doubler_sigma": 0.5475866021877019,
+          "top_modes_open": [
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.949299,
+              "sigma_2": 0.27426407853180307,
+              "sigma_min": 1.4287732668416287e-05,
+              "w_mean": 38.973
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.949299,
+              "sigma_2": 0.2742640785318031,
+              "sigma_min": 1.4287732668543411e-05,
+              "w_mean": -38.973
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.2742640785318027,
+              "sigma_min": 1.4287732668543516e-05,
+              "w_mean": 3.479
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.27426407853180296,
+              "sigma_min": 1.4287732668550808e-05,
+              "w_mean": -3.479
+            }
+          ]
+        }
+      ],
+      "periodic_bc_N64_compensating_mode": {
+        "boundary": "periodic",
+        "k0_sigma_min": 0.00017554700986209177,
+        "min_doubler_sigma": 0.5574996977137182,
+        "modes": [
+          {
+            "branch": "chiral_minus",
+            "chi": -1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.274806636828346,
+            "sigma_min": 0.00017554700986209177,
+            "w_mean": 3.479
+          },
+          {
+            "branch": "chiral_minus",
+            "chi": 1,
+            "edge_weight": 0.903823,
+            "sigma_2": 0.27480663682834583,
+            "sigma_min": 0.00017554700986211188,
+            "w_mean": 13.428
+          },
+          {
+            "branch": "chiral_plus",
+            "chi": -1,
+            "edge_weight": 0.903823,
+            "sigma_2": 0.2748066368283461,
+            "sigma_min": 0.00017554700986211196,
+            "w_mean": -13.428
+          },
+          {
+            "branch": "chiral_plus",
+            "chi": 1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.2748066368283458,
+            "sigma_min": 0.00017554700986211643,
+            "w_mean": -3.479
+          }
+        ],
+        "n_w": 64
+      },
+      "phi_L_M_R": [
+        -1.47006,
+        0.0,
+        1.47006
+      ],
+      "ring_momentum_identity_err": 8.881784197001252e-16,
+      "status": "VIABLE_ANOMALY_FREE_CHIRAL_BILAYER_NO_DOUBLERS",
+      "topology_and_gaps": {
+        "W1_first_doubler": 0.82388,
+        "branches": [
+          {
+            "M_L": -0.29102,
+            "M_M": 0.15,
+            "M_R": 0.59102,
+            "branch": "chiral_plus",
+            "doubler_flips": [],
+            "index_L_to_M": 1,
+            "index_L_to_R": 1,
+            "index_M_to_R": 0
+          },
+          {
+            "M_L": 0.59102,
+            "M_M": 0.15,
+            "M_R": -0.29102,
+            "branch": "chiral_minus",
+            "doubler_flips": [],
+            "index_L_to_M": 0,
+            "index_L_to_R": -1,
+            "index_M_to_R": -1
+          }
+        ],
+        "chiral_DeltaF_over_DeltaB_at_phiL": 0.24207,
+        "chiral_lowest_gap_at_phiL": 0.29102,
+        "scalar_lowest_gap_at_phiL": 1.20221,
+        "total_4d_anomaly_index_L_to_R": 0,
+        "zero_doubler_inversions": true
+      }
+    },
+    {
+      "Delta_M": 0.0030239,
+      "bilayer_dirac_mass_protection_width_ladder_N64": [
+        {
+          "D_star": 6.3547,
+          "boundary": "open",
+          "c2": 0.15,
+          "delta_mix": 0.05,
+          "edge_compensator_sv": 1.0797119590778485e-08,
+          "first_order_overlap_pred": 0.011932666125909548,
+          "low_mode_localization": [
+            {
+              "is_wall_localized": false,
+              "left_edge_weight": 0.970813,
+              "right_edge_weight": 0.970813,
+              "sv": 1.0797119590778485e-08
+            },
+            {
+              "is_wall_localized": true,
+              "left_edge_weight": 1e-06,
+              "right_edge_weight": 1e-06,
+              "sv": 0.012097434623644533
+            }
+          ],
+          "n_w": 64,
+          "wall_dirac_mass_sv_chi_minus": 0.012097434623644533,
+          "wall_dirac_mass_sv_chi_plus": 0.012097434623644533,
+          "wall_exact_over_pert_ratio": 1.01381,
+          "wall_suppression_vs_delta_mix": 0.241949
+        },
+        {
+          "D_star": 8.2039,
+          "boundary": "open",
+          "c2": 0.25,
+          "delta_mix": 0.05,
+          "edge_compensator_sv": 5.6496809704774414e-08,
+          "first_order_overlap_pred": 0.008209493394298903,
+          "low_mode_localization": [
+            {
+              "is_wall_localized": false,
+              "left_edge_weight": 0.970801,
+              "right_edge_weight": 0.970801,
+              "sv": 5.6496809704774414e-08
+            },
+            {
+              "is_wall_localized": true,
+              "left_edge_weight": 7e-06,
+              "right_edge_weight": 7e-06,
+              "sv": 0.008385753853278595
+            }
+          ],
+          "n_w": 64,
+          "wall_dirac_mass_sv_chi_minus": 0.008385753853278582,
+          "wall_dirac_mass_sv_chi_plus": 0.008385753853278595,
+          "wall_exact_over_pert_ratio": 1.02147,
+          "wall_suppression_vs_delta_mix": 0.167715
+        },
+        {
+          "D_star": 10.954,
+          "boundary": "open",
+          "c2": 0.45,
+          "delta_mix": 0.05,
+          "edge_compensator_sv": 6.655212797378057e-07,
+          "first_order_overlap_pred": 0.004642586797545552,
+          "low_mode_localization": [
+            {
+              "is_wall_localized": false,
+              "left_edge_weight": 0.970642,
+              "right_edge_weight": 0.970642,
+              "sv": 6.655212797378057e-07
+            },
+            {
+              "is_wall_localized": true,
+              "left_edge_weight": 0.000135,
+              "right_edge_weight": 0.000135,
+              "sv": 0.0048048846601325395
+            }
+          ],
+          "n_w": 64,
+          "wall_dirac_mass_sv_chi_minus": 0.004804884660132539,
+          "wall_dirac_mass_sv_chi_plus": 0.0048048846601325395,
+          "wall_exact_over_pert_ratio": 1.03496,
+          "wall_suppression_vs_delta_mix": 0.096098
+        }
+      ],
+      "g_odd_eq": 0.0,
+      "kind": "bilayer_in_bulk_medium",
+      "min_barrier_above_M": 0.0045978,
+      "name": "R3_chiral_bilayer_f010_mch040_rw075_c4",
+      "padding_ladder_open": [
+        {
+          "D_star": 8.0898,
+          "E_wall": 0.140833,
+          "max_grad": 5.511055889417804e-09,
+          "n_w": 32,
+          "open_k0_sigma_min": 0.007299189463263635,
+          "open_min_doubler_sigma": 0.5705947603989171,
+          "top_modes_open": [
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 0.002664,
+              "sigma_2": 0.3693427200909566,
+              "sigma_min": 0.007299189463263635,
+              "w_mean": 4.552
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.970159,
+              "sigma_2": 0.36934272009095664,
+              "sigma_min": 0.0072991894632636395,
+              "w_mean": -15.047
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.970159,
+              "sigma_2": 0.3693427200909569,
+              "sigma_min": 0.0072991894632636655,
+              "w_mean": 15.047
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 0.002664,
+              "sigma_2": 0.3693427200909567,
+              "sigma_min": 0.007299189463263676,
+              "w_mean": -4.552
+            }
+          ]
+        },
+        {
+          "D_star": 8.2011,
+          "E_wall": 0.140188,
+          "max_grad": 7.415017305029137e-09,
+          "n_w": 48,
+          "open_k0_sigma_min": 0.000447077664217159,
+          "open_min_doubler_sigma": 0.5001896849667633,
+          "top_modes_open": [
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 1e-05,
+              "sigma_2": 0.35140945917996425,
+              "sigma_min": 0.000447077664217159,
+              "w_mean": -4.649
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.970785,
+              "sigma_2": 0.35140945917996425,
+              "sigma_min": 0.0004470776642171772,
+              "w_mean": -23.054
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 1e-05,
+              "sigma_2": 0.3514094591799643,
+              "sigma_min": 0.00044707766421718016,
+              "w_mean": 4.649
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.970785,
+              "sigma_2": 0.3514094591799644,
+              "sigma_min": 0.00044707766421721496,
+              "w_mean": 23.054
+            }
+          ]
+        },
+        {
+          "D_star": 8.2039,
+          "E_wall": 0.140172,
+          "max_grad": 7.979615541248153e-09,
+          "n_w": 64,
+          "open_k0_sigma_min": 2.284999434602202e-05,
+          "open_min_doubler_sigma": 0.47005584366296077,
+          "top_modes_open": [
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.3500504184920501,
+              "sigma_min": 2.284999434602202e-05,
+              "w_mean": -4.651
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.97088,
+              "sigma_2": 0.35005041849205026,
+              "sigma_min": 2.284999434607227e-05,
+              "w_mean": 31.055
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.97088,
+              "sigma_2": 0.35005041849205054,
+              "sigma_min": 2.2849994346083097e-05,
+              "w_mean": -31.055
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.3500504184920497,
+              "sigma_min": 2.284999434608321e-05,
+              "w_mean": 4.651
+            }
+          ]
+        },
+        {
+          "D_star": 8.2039,
+          "E_wall": 0.140171,
+          "max_grad": 1.3759603727236946e-08,
+          "n_w": 80,
+          "open_k0_sigma_min": 1.1339594819507707e-06,
+          "open_min_doubler_sigma": 0.45644804929276916,
+          "top_modes_open": [
+            {
+              "branch": "chiral_minus",
+              "chi": 1,
+              "edge_weight": 0.970891,
+              "sigma_2": 0.3499595837908983,
+              "sigma_min": 1.1339594819507707e-06,
+              "w_mean": 39.055
+            },
+            {
+              "branch": "chiral_minus",
+              "chi": -1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.34995958379089825,
+              "sigma_min": 1.133959481974148e-06,
+              "w_mean": 4.651
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": -1,
+              "edge_weight": 0.970891,
+              "sigma_2": 0.3499595837908979,
+              "sigma_min": 1.1339594819741516e-06,
+              "w_mean": -39.055
+            },
+            {
+              "branch": "chiral_plus",
+              "chi": 1,
+              "edge_weight": 0.0,
+              "sigma_2": 0.34995958379089803,
+              "sigma_min": 1.1339594820322578e-06,
+              "w_mean": -4.651
+            }
+          ]
+        }
+      ],
+      "periodic_bc_N64_compensating_mode": {
+        "boundary": "periodic",
+        "k0_sigma_min": 3.160110019096455e-05,
+        "min_doubler_sigma": 0.4698318450519997,
+        "modes": [
+          {
+            "branch": "chiral_plus",
+            "chi": -1,
+            "edge_weight": 0.962716,
+            "sigma_2": 0.3500751775223272,
+            "sigma_min": 3.160110019096455e-05,
+            "w_mean": -21.812
+          },
+          {
+            "branch": "chiral_minus",
+            "chi": 1,
+            "edge_weight": 0.962716,
+            "sigma_2": 0.35007517752232725,
+            "sigma_min": 3.160110019096471e-05,
+            "w_mean": 21.812
+          },
+          {
+            "branch": "chiral_plus",
+            "chi": 1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.35007517752232753,
+            "sigma_min": 3.1601100190976796e-05,
+            "w_mean": -4.651
+          },
+          {
+            "branch": "chiral_minus",
+            "chi": -1,
+            "edge_weight": 0.0,
+            "sigma_2": 0.3500751775223271,
+            "sigma_min": 3.1601100190979067e-05,
+            "w_mean": 4.651
+          }
+        ],
+        "n_w": 64
+      },
+      "phi_L_M_R": [
+        -1.74686,
+        0.0,
+        1.74686
+      ],
+      "ring_momentum_identity_err": 1.7763568394002505e-15,
+      "status": "VIABLE_ANOMALY_FREE_CHIRAL_BILAYER_NO_DOUBLERS",
+      "topology_and_gaps": {
+        "W1_first_doubler": 0.82388,
+        "branches": [
+          {
+            "M_L": -0.38609,
+            "M_M": 0.4,
+            "M_R": 1.18609,
+            "branch": "chiral_plus",
+            "doubler_flips": [],
+            "index_L_to_M": 1,
+            "index_L_to_R": 1,
+            "index_M_to_R": 0
+          },
+          {
+            "M_L": 1.18609,
+            "M_M": 0.4,
+            "M_R": -0.38609,
+            "branch": "chiral_minus",
+            "doubler_flips": [],
+            "index_L_to_M": 0,
+            "index_L_to_R": -1,
+            "index_M_to_R": -1
+          }
+        ],
+        "chiral_DeltaF_over_DeltaB_at_phiL": 0.30208,
+        "chiral_lowest_gap_at_phiL": 0.38609,
+        "scalar_lowest_gap_at_phiL": 1.2781,
+        "total_4d_anomaly_index_L_to_R": 0,
+        "zero_doubler_inversions": true
+      }
+    }
+  ],
+  "pure_100pct_commuting_obstruction_scan": {
+    "mechanism_explanation": "Finite-grid null scan (144 points at fixed g_odd = 0, Delta_phi = 0.1) for 100%-chiral commuting Wilson operators M(phi) + c_W B^2: inverting M(phi) < 0 cancels c_W B^2 across the UV Brillouin zone, lifting the fermion determinant and suppressing bulk-favored exterior minima across the scanned window (not a general all-coupling impossibility proof).",
+    "n_bulk_favored_3_minima": 0,
+    "n_clean_zero_doubler_bulk_favored": 0,
+    "n_with_3_minima": 0,
+    "sample_3min_points": [],
+    "total_parameter_points_scanned": 144
+  },
+  "sprint": "S4A_chiral_fermion_mass_replacement_r4",
+  "verdict": "CHIRAL_OBSTRUCTION_AND_ANOMALY_FREE_BILAYER_REPLACEMENT_VERIFIED",
+  "wall_seconds": 243.01
+}

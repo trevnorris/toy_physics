@@ -1,0 +1,451 @@
+{
+  "converged_lock_disordered_8tw_N550": {
+    "Delta_M_eff": 0.35,
+    "N_mult": 550.0,
+    "N_mult_Delta_M_wet": -7.07619,
+    "beta_L": 0.01001,
+    "beta_M": 1.40299,
+    "c2_per_mult": 0.3,
+    "c_sat_wet_disordered_8tw": 48.05422,
+    "convergence_summary": {
+      "converged_two_sided_lock": false,
+      "inter_start_final_D_sep": 6.6468,
+      "max_last_120_step_drift": 0.0001
+    },
+    "dF_gauge": 7.42619,
+    "g_odd_wet_disordered_8tw": 0.157038,
+    "live_coupled_5D_MC": {
+      "wet_gauge_narrow_D4": {
+        "D_history": [
+          4.0001,
+          8.5431,
+          8.5429,
+          8.5435,
+          8.543,
+          8.543
+        ],
+        "D_init": 4.0,
+        "final_D": 8.543,
+        "final_eq_max_grad": 0.0322,
+        "final_n_core_sites_within_0p25": 2,
+        "final_plaq_bulk": 0.0045,
+        "final_plaq_core": 0.6939,
+        "grad_history": [
+          373.5744,
+          0.0619,
+          0.1307,
+          0.1038,
+          0.0555,
+          0.0421
+        ],
+        "label": "disordered_8tw_N550_140x_narrow",
+        "last_120_step_drift": 0.0,
+        "sample_steps": [
+          0,
+          160,
+          320,
+          480,
+          679,
+          799
+        ],
+        "tail_120_D_mean": 8.5431,
+        "tail_120_D_std": 0.0001
+      },
+      "wet_gauge_wide_D15": {
+        "D_history": [
+          14.9863,
+          15.1896,
+          15.1903,
+          15.1899,
+          15.1897,
+          15.1898
+        ],
+        "D_init": 15.0,
+        "final_D": 15.1898,
+        "final_eq_max_grad": 0.0747,
+        "final_n_core_sites_within_0p25": 10,
+        "final_plaq_bulk": 0.0038,
+        "final_plaq_core": 0.8443,
+        "grad_history": [
+          317.9104,
+          0.0503,
+          0.0728,
+          0.1201,
+          0.1376,
+          0.0896
+        ],
+        "label": "disordered_8tw_N550_140x_wide",
+        "last_120_step_drift": 0.0001,
+        "sample_steps": [
+          0,
+          160,
+          320,
+          480,
+          679,
+          799
+        ],
+        "tail_120_D_mean": 15.1901,
+        "tail_120_D_std": 0.0002
+      },
+      "wet_no_gauge_must_wet": {
+        "D_history": [
+          4.0001,
+          8.779,
+          8.779,
+          8.779,
+          8.779,
+          8.779
+        ],
+        "D_init": 4.0,
+        "final_D": 8.779,
+        "final_eq_max_grad": 0.0,
+        "final_n_core_sites_within_0p25": 2,
+        "final_plaq_bulk": null,
+        "final_plaq_core": null,
+        "grad_history": [
+          367.3162,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "label": "disordered_8tw_N550_140x_nogauge",
+        "last_120_step_drift": 0.0,
+        "sample_steps": [
+          0,
+          160,
+          320,
+          480,
+          679,
+          799
+        ],
+        "tail_120_D_mean": 8.779,
+        "tail_120_D_std": 0.0
+      }
+    },
+    "name": "disordered_8tw_N550_140x",
+    "surrogate_scope_note": "Disordered 8-twist Z_EM (140.1x contrast) mapped directly to cubic Wilson plaquette beta = N_mult * Z_EM as a compact-U(1) surrogate; full Voronoi-dual compact-link simulation remains a separate step.",
+    "thermo_1D_exact": {
+      "wet_gauge_from_D15": {
+        "D_thermo_1D": 15.1744,
+        "max_grad_1D": 6.069537171256301e-06,
+        "n_core_sites_within_0p25": 10
+      },
+      "wet_gauge_from_D4": {
+        "D_thermo_1D": 7.7927,
+        "max_grad_1D": 8.5181712651183e-06,
+        "n_core_sites_within_0p25": 1
+      },
+      "wet_no_gauge_ctrl": {
+        "D_thermo_1D": 8.0535,
+        "max_grad_1D": 2.210697518378879e-06,
+        "n_core_sites_within_0p25": 1
+      }
+    }
+  },
+  "converged_lock_ordered_A1_N220": {
+    "Delta_M_eff": 0.30743,
+    "N_mult": 220.0,
+    "N_mult_Delta_M_wet": -7.29719,
+    "beta_L": 0.00706,
+    "beta_M": 1.49618,
+    "c2_per_mult": 0.3,
+    "c_sat_wet_selfconsistent": 41.78306,
+    "convergence_summary": {
+      "converged_two_sided_lock": false,
+      "inter_start_final_D_sep": 3.7218,
+      "max_last_120_step_drift": 0.0013
+    },
+    "dF_gauge": 7.60462,
+    "live_coupled_5D_MC": {
+      "bulk_favored_gauge_must_collapse": {
+        "D_history": [
+          10.0022,
+          4.7137,
+          4.6755,
+          4.6011,
+          4.6066,
+          4.6027
+        ],
+        "D_init": 10.0,
+        "final_D": 4.6027,
+        "final_eq_max_grad": 0.0464,
+        "final_n_core_sites_within_0p25": 1,
+        "final_plaq_bulk": 0.0064,
+        "final_plaq_core": 0.6545,
+        "grad_history": [
+          66.5798,
+          0.1166,
+          0.2451,
+          0.0795,
+          0.116,
+          0.0853
+        ],
+        "label": "ordered_A1_N220_selfconsistent_bulk_ctrl",
+        "last_120_step_drift": -0.0039,
+        "sample_steps": [
+          0,
+          160,
+          320,
+          480,
+          679,
+          799
+        ],
+        "tail_120_D_mean": 4.6037,
+        "tail_120_D_std": 0.0009
+      },
+      "wet_gauge_narrow_D4": {
+        "D_history": [
+          4.0001,
+          8.5149,
+          8.5151,
+          8.5134,
+          8.5143,
+          8.5148
+        ],
+        "D_init": 4.0,
+        "final_D": 8.5148,
+        "final_eq_max_grad": 0.039,
+        "final_n_core_sites_within_0p25": 1,
+        "final_plaq_bulk": 0.0029,
+        "final_plaq_core": 0.6257,
+        "grad_history": [
+          122.5799,
+          0.0798,
+          0.0855,
+          0.0413,
+          0.0757,
+          0.1372
+        ],
+        "label": "ordered_A1_N220_selfconsistent_narrow",
+        "last_120_step_drift": 0.0005,
+        "sample_steps": [
+          0,
+          160,
+          320,
+          480,
+          679,
+          799
+        ],
+        "tail_120_D_mean": 8.515,
+        "tail_120_D_std": 0.0006
+      },
+      "wet_gauge_wide_D15": {
+        "D_history": [
+          14.991,
+          12.2995,
+          12.2372,
+          12.233,
+          12.2353,
+          12.2366
+        ],
+        "D_init": 15.0,
+        "final_D": 12.2366,
+        "final_eq_max_grad": 0.0483,
+        "final_n_core_sites_within_0p25": 6,
+        "final_plaq_bulk": 0.0039,
+        "final_plaq_core": 0.8538,
+        "grad_history": [
+          105.7742,
+          0.2553,
+          0.1725,
+          0.071,
+          0.2193,
+          0.1281
+        ],
+        "label": "ordered_A1_N220_selfconsistent_wide",
+        "last_120_step_drift": 0.0013,
+        "sample_steps": [
+          0,
+          160,
+          320,
+          480,
+          679,
+          799
+        ],
+        "tail_120_D_mean": 12.2355,
+        "tail_120_D_std": 0.0007
+      },
+      "wet_no_gauge_must_wet": {
+        "D_history": [
+          4.0001,
+          14.9699,
+          15.6513,
+          15.6545,
+          15.6548,
+          15.6548
+        ],
+        "D_init": 4.0,
+        "final_D": 15.6548,
+        "final_eq_max_grad": 0.0,
+        "final_n_core_sites_within_0p25": 9,
+        "final_plaq_bulk": null,
+        "final_plaq_core": null,
+        "grad_history": [
+          116.4341,
+          0.4757,
+          0.0047,
+          0.0003,
+          0.0,
+          0.0
+        ],
+        "label": "ordered_A1_N220_selfconsistent_nogauge",
+        "last_120_step_drift": 0.0,
+        "sample_steps": [
+          0,
+          160,
+          320,
+          480,
+          679,
+          799
+        ],
+        "tail_120_D_mean": 15.6548,
+        "tail_120_D_std": 0.0
+      }
+    },
+    "name": "ordered_A1_N220_selfconsistent",
+    "selfconsistent_beta1_c4_check": {
+      "beta_L_1": 0.0006027,
+      "beta_M_1": 0.006791
+    },
+    "thermo_1D_exact": {
+      "bulk_favored_gauge_ctrl": {
+        "D_thermo_1D": 4.6277,
+        "max_grad_1D": 2.236973688396482e-06,
+        "n_core_sites_within_0p25": 1
+      },
+      "wet_gauge_from_D15": {
+        "D_thermo_1D": 10.4832,
+        "max_grad_1D": 1.630713972286535e-06,
+        "n_core_sites_within_0p25": 4
+      },
+      "wet_gauge_from_D4": {
+        "D_thermo_1D": 8.5838,
+        "max_grad_1D": 1.4841816488239679e-06,
+        "n_core_sites_within_0p25": 1
+      },
+      "wet_no_gauge_ctrl": {
+        "D_thermo_1D": 15.6548,
+        "max_grad_1D": 8.584167088048975e-07,
+        "n_core_sites_within_0p25": 9
+      }
+    }
+  },
+  "deconfinement_threshold_disordered_8tw_140x": [
+    {
+      "N_mult": 250,
+      "Z_flux_4D": -0.0806,
+      "Z_flux_err": 0.1101,
+      "beta_bulk": 0.00455,
+      "beta_slab": 0.63772,
+      "deconfined_slab_confining_bulk": false,
+      "mon_bulk": 0.4659,
+      "mon_slab": 0.29831,
+      "plaq_bulk": 0.0025,
+      "plaq_slab": 0.3203,
+      "tag": "disordered_8tw_140x"
+    },
+    {
+      "N_mult": 420,
+      "Z_flux_4D": 4.8347,
+      "Z_flux_err": 0.0124,
+      "beta_bulk": 0.00765,
+      "beta_slab": 1.07137,
+      "deconfined_slab_confining_bulk": true,
+      "mon_bulk": 0.46669,
+      "mon_slab": 0.00146,
+      "plaq_bulk": 0.0037,
+      "plaq_slab": 0.7762,
+      "tag": "disordered_8tw_140x"
+    },
+    {
+      "N_mult": 550,
+      "Z_flux_4D": 6.9741,
+      "Z_flux_err": 0.0108,
+      "beta_bulk": 0.01001,
+      "beta_slab": 1.40299,
+      "deconfined_slab_confining_bulk": true,
+      "mon_bulk": 0.46454,
+      "mon_slab": 8e-05,
+      "plaq_bulk": 0.0054,
+      "plaq_slab": 0.8372,
+      "tag": "disordered_8tw_140x"
+    },
+    {
+      "N_mult": 650,
+      "Z_flux_4D": 8.5504,
+      "Z_flux_err": 0.0057,
+      "beta_bulk": 0.01183,
+      "beta_slab": 1.65808,
+      "deconfined_slab_confining_bulk": true,
+      "mon_bulk": 0.46448,
+      "mon_slab": 1e-05,
+      "plaq_bulk": 0.0062,
+      "plaq_slab": 0.865,
+      "tag": "disordered_8tw_140x"
+    }
+  ],
+  "deconfinement_threshold_ordered_A1": [
+    {
+      "N_mult": 120,
+      "Z_flux_4D": 2.8703,
+      "Z_flux_err": 0.0431,
+      "beta_bulk": 0.07234,
+      "beta_slab": 0.81492,
+      "deconfined_slab_confining_bulk": false,
+      "mon_bulk": 0.45007,
+      "mon_slab": 0.02544,
+      "plaq_bulk": 0.0357,
+      "plaq_slab": 0.666,
+      "tag": "ordered_A1"
+    },
+    {
+      "N_mult": 180,
+      "Z_flux_4D": 5.8371,
+      "Z_flux_err": 0.0112,
+      "beta_bulk": 0.1085,
+      "beta_slab": 1.22238,
+      "deconfined_slab_confining_bulk": true,
+      "mon_bulk": 0.44148,
+      "mon_slab": 0.00035,
+      "plaq_bulk": 0.0544,
+      "plaq_slab": 0.8093,
+      "tag": "ordered_A1"
+    },
+    {
+      "N_mult": 250,
+      "Z_flux_4D": 8.8027,
+      "Z_flux_err": 0.0083,
+      "beta_bulk": 0.1507,
+      "beta_slab": 1.69775,
+      "deconfined_slab_confining_bulk": true,
+      "mon_bulk": 0.43291,
+      "mon_slab": 0.0,
+      "plaq_bulk": 0.0745,
+      "plaq_slab": 0.8686,
+      "tag": "ordered_A1"
+    },
+    {
+      "N_mult": 385,
+      "Z_flux_4D": 14.4637,
+      "Z_flux_err": 0.0142,
+      "beta_bulk": 0.23208,
+      "beta_slab": 2.61454,
+      "deconfined_slab_confining_bulk": true,
+      "mon_bulk": 0.41523,
+      "mon_slab": 0.0,
+      "plaq_bulk": 0.1152,
+      "plaq_slab": 0.9174,
+      "tag": "ordered_A1"
+    }
+  ],
+  "sprint": "S4B_noncancelling_sweep_threshold_and_converged_wetting_locks",
+  "sweep_verification": {
+    "involution_verified": true,
+    "overrelaxation_exact_involution_err": 1.2291051413029514e-15,
+    "two_sweep_mean_link_displacement": 0.54488
+  },
+  "verdict": "PARTIAL_WETTING_LOCK_CONVERGENCE",
+  "wall_seconds": 1740.53
+}

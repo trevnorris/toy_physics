@@ -6,7 +6,7 @@ sources:
   - research/4d/paper/4d.tex
   - research/brane_bulk_ontology/paper/brane_bulk_ontology.tex
   - research/pde/paper/pde.tex
-last_updated: 2026-12-19
+last_updated: 2026-12-22
 ---
 
 # Foundations
@@ -38,6 +38,14 @@ The [live-contact correction](../../software/stage1_solver/reports/force_live_ba
 **Standing GCP VM safeguard (User, 19 December):** Whenever provisioning or starting a GCP compute VM, keep the local `EXIT` trap for normal cleanup **and** also set a VM-side runtime limit (`--max-run-duration` with `STOP`, per https://docs.cloud.google.com/compute/docs/instances/limit-vm-runtime — validating exact leaf flags via `gcloud help` at launch time). That ensures the VM still stops automatically if the local laptop loses power or the runner dies, and the timer resets cleanly on each VM start.
 
 Light, gravity and electromagnetism are observable behaviors to explain through the organization and motion of one underlying material. Their equations tell us what a deeper material law must reproduce. When several microscopic arrangements fit the same observation, propose a physically motivated local rule, say what was assumed, and test a prediction that distinguishes it from the alternatives. Use the same rule across mouths, radii and sectors. A result earns explanatory weight when a second outcome follows without having been supplied as an input. This is the user's standing research direction. [Research instructions](../../AGENTS.md#standing-direction-for-the-common-medium-research)
+
+### Post-grain-rules validation & discovery roadmap (cataloged 22 December 2026)
+
+Once a unified microscopic grain law (neutral + active together) clears the current Frontier A transfer-covariance and active-corridor hurdles, test it in order on three non-circular predictions that were **not** imposed as inputs:
+
+1. **Test `G-1` (Fastest kill-test — live single-slab excitation menu, "no uninvited guests"):** Build one flat brane slab from the unified neutral+active grain rules and measure its complete low-energy wave spectrum. Require: (i) massless sector contains **only** one 4D graviton and one 4D photon — zero sub-cutoff ghosts and zero extra massless/ultra-light fifth-force scalar (radion); and (ii) light, gravitational waves, and fermions automatically share the same speed ($c_\gamma = c_{\rm GW} = c_f$) with both sectors active together.
+2. **Test `G-2` (Gold-standard truth test — emergent free fall, $\gamma_{\rm PPN} = 1$, and Equivalence Principle, feeding parked `E06-2`):** Place one heavy localized lump made of the grains on the brane alongside three small test probes — a second neutral lump, a charged lump, and a light pulse — with **zero** hand-inserted gravity PDE or geodesic equation. Test whether: (i) the two lumps accelerate toward each other as $1/r^2$ (`0PN` Newtonian free fall); (ii) the light pulse bends at exact $2\times$ Newton ($\gamma_{\rm PPN} = 1$, confirming 1:1 clock-and-ruler warping); and (iii) charged and neutral lumps fall at the exact same rate (Equivalence Principle).
+3. **Test `G-3` (Beyond-textbook-physics payoff — strong-field & emergent-matter predictions):** Push the surviving grain law past smooth continuum EFT into: (i) **black-hole cores** (does an overloaded grain lump hit its hopping/activation ceiling and melt back into a finite-density bulk bubble instead of an $r = 0$ singularity?); (ii) **extreme EM fields** (smooth Born–Infeld saturation vs. sharp vacuum breakdown / pair-production phase transition); and (iii) **emergent weak/strong structure (`KT-4`)** (whether the forced 4D spinor/gauge symmetries naturally generate chiral left/right asymmetry or confined multi-grain bound states).
 
 ## Material phases for the force calculations
 

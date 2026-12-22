@@ -1,0 +1,1005 @@
+{
+  "sprint": "Tier-1 Sprint 17A",
+  "elapsed_s": 224.02527379989624,
+  "timings_s": {
+    "gate1a_twohole": 13.595583200454712,
+    "gate1b_to_1e_relay_dimer_grav_step": 4.959670305252075,
+    "gate2_bulk_crystals_L32_softening": 121.02160954475403,
+    "gate3_full_step_and_quantum_mobility": 84.44838333129883,
+    "gate4_controls": 2.7418136596679688e-05
+  },
+  "all_pass": true,
+  "gate1a_twohole": {
+    "pass": true,
+    "direct_D4_L4": {
+      "n_states": 1020,
+      "sym_err": 0.0,
+      "bnorm_err": 1.7763568394002505e-15,
+      "abs_err": 0.0
+    },
+    "s16_one_plus_free_rel_err": {
+      "E_wilson": 8.50492742898723e-09,
+      "E_zero": 4.838351941316432e-13
+    },
+    "L16_wilson": {
+      "L": 16,
+      "E_med": 0.8456931560422163,
+      "gap2_lb_min": 1.418342628849719,
+      "V_lambda_max": 0.17320847064977432,
+      "one_plus_free": {
+        "C1_sign": 1.4418280641203428e-13,
+        "C2_sign": 6.916435048719391e-12,
+        "C1_pm": 5.86774771591177e-14,
+        "C2_pm": 2.7784286506113482e-12,
+        "C1_deficit_factor": 2083561.8521318524,
+        "C2_deficit_factor": 241061.99700695177
+      },
+      "full_one_mob_plus_top": {
+        "C1_sign": 1.7715429760609027e-13,
+        "C2_sign": 8.28202279241958e-12,
+        "C1_pm": 7.029446364532924e-14,
+        "C2_pm": 3.2518563595830657e-12,
+        "C1_deficit_factor": 1695774.80892622,
+        "C2_deficit_factor": 201314.3028946041
+      }
+    },
+    "L16_zero": {
+      "L": 16,
+      "E_med": 0.0,
+      "gap2_lb_min": 0.07843017992642792,
+      "V_lambda_max": 0.2501523931943104,
+      "one_plus_free": {
+        "C1_sign": 2.194374289090909e-08,
+        "C2_sign": 2.044945745126866e-07,
+        "C1_pm": 4.806377197697458e-09,
+        "C2_pm": 4.5667337922296986e-08,
+        "C1_deficit_factor": 13.69018023346795,
+        "C2_deficit_factor": 8.153221908142768
+      },
+      "full_one_mob_plus_top": {
+        "C1_sign": 2.654704993493383e-08,
+        "C2_sign": 2.5440358668814363e-07,
+        "C1_pm": 5.697553539982082e-09,
+        "C2_pm": 5.532933025860318e-08,
+        "C1_deficit_factor": 11.316277925785855,
+        "C2_deficit_factor": 6.553719099318317
+      }
+    },
+    "L32_wilson": {
+      "L": 32,
+      "E_med": 0.8456931560422163,
+      "gap2_lb_min": 1.418342628849719,
+      "V_lambda_max": 0.17320847064791345,
+      "one_plus_free": {
+        "C1_sign": 1.4418008760846933e-13,
+        "C2_sign": 6.9163658490599565e-12,
+        "C1_pm": 5.8676798691092e-14,
+        "C2_pm": 2.7784121817252455e-12,
+        "C1_deficit_factor": 2083601.1418526825,
+        "C2_deficit_factor": 241064.40888169344
+      },
+      "full_one_mob_plus_top": {
+        "C1_sign": 1.7714660540037872e-13,
+        "C2_sign": 8.281841635465333e-12,
+        "C1_pm": 7.029264170486226e-14,
+        "C2_pm": 3.251815449118805e-12,
+        "C1_deficit_factor": 1695848.4442557895,
+        "C2_deficit_factor": 201318.70644245783
+      }
+    }
+  },
+  "gate1b_to_1e": {
+    "pass": true,
+    "relay": {
+      "A2_ext_lower": 1.4710621618200355,
+      "A2_ext_upper": 1.6132990381297185,
+      "A2_act_lower": 1.735110853885678,
+      "c_Delta_lower": 0.12181181575595966,
+      "J_diag_range": [
+        0.00014710621618200354,
+        0.00016132990381297185
+      ],
+      "unit_speed_w": 0.6930004681646913,
+      "h2_err": 1.7763568394002505e-14,
+      "flat_zpe_err": 8.881784197001252e-15,
+      "kappa": 0.7334492084602735,
+      "r": 0.48024964887648147,
+      "sigma_b": 0.06857879718523276,
+      "sigma_needed_D1_to_D2": 0.0656934819070079,
+      "sigma_margin_pct": 4.3920876081879,
+      "direct_1d_e_err": 2.7755575615628914e-17,
+      "direct_1d_p_err": 6.938893903907228e-18,
+      "C1_frozen": -2.7726227269653236e-07,
+      "C2_frozen": -1.6029891156676968e-06,
+      "C1_pm": 0.00021803535395981122,
+      "C2_pm": 0.0009944483224457734,
+      "C1_pp": -0.00021858987850542633,
+      "C2_pp": -0.0009976543006771088,
+      "load_Pi": 0.0002846599387959543,
+      "load_interval_D8": [
+        0.0002000636955388213,
+        0.00041809904949874355
+      ],
+      "drop_D1_to_D2": 0.0014284301567820084,
+      "T_flat": 0.5367486486859677,
+      "T_stress_diag": 0.5744482402544558,
+      "H_stress_diag": 7.985829791206262,
+      "stress_diagnostic_note": "Discretization-dependent normal-length response diagnostic (matching Relay.py); uniform pressure identity is verified inside the homogeneous film interior, not across source jumps.",
+      "ref16": {
+        "1": 0.801703808486826,
+        "2": 0.8342266150474027,
+        "3": 0.8364338624041627,
+        "4": 0.8366606449760017,
+        "5": 0.8366912003665137,
+        "6": 0.8366981193138123,
+        "7": 0.8367010084373474,
+        "8": 0.8367029429977553,
+        "9": 0.8367046002958904,
+        "10": 0.8367061636925825,
+        "11": 0.8367076906111777,
+        "12": 0.836709201103103,
+        "14": 0.8367121989401021,
+        "16": 0.8367151794698575
+      }
+    },
+    "dimer": {
+      ".009": {
+        "u": 0.009,
+        "Delta_cap": 6.79866,
+        "d": 2.7943915625,
+        "p": 0.998672237294512,
+        "J_gs_lower": 0.00011579257868712589,
+        "H_upper": 11.276166512217767,
+        "T_lower_if_H8": 0.37053625179880284
+      },
+      ".010": {
+        "u": 0.01,
+        "Delta_cap": 6.81252,
+        "d": 2.7978565625,
+        "p": 0.9983648444300178,
+        "J_gs_lower": 0.00014273281308430446,
+        "H_upper": 10.156403128548014,
+        "T_lower_if_H8": 0.4567450018697743
+      },
+      ".014": {
+        "u": 0.014,
+        "Delta_cap": 6.86796,
+        "d": 2.8117165625,
+        "p": 0.996826613551951,
+        "J_gs_lower": 0.0002779483805187884,
+        "H_upper": 7.278129341084549,
+        "T_lower_if_H8": 0.8894348176601228
+      }
+    },
+    "gravity": {
+      "Jlo_span16": {
+        "span": 16.0,
+        "J": 0.00014710621618200354,
+        "M": 329.12201239274157,
+        "T": 0.5389762178725899,
+        "H": 7.985335332080494,
+        "R": 458.8232525828042,
+        "Pi": 0.00028443116353481934,
+        "p_total": 0.0004315373797168229,
+        "max_constraint_err": 2.4948982766878625e-15
+      },
+      "Jlo_span24": {
+        "span": 24.0,
+        "J": 0.00014710621618200354,
+        "M": 329.1220123982224,
+        "T": 0.5389762178787696,
+        "H": 7.985335332346471,
+        "R": 458.82325257278234,
+        "Pi": 0.0002844311635347841,
+        "p_total": 0.00043153737971678765,
+        "max_constraint_err": 1.1389814872503345e-15
+      },
+      "Jhi_span16": {
+        "span": 16.0,
+        "J": 0.00016132990381297185,
+        "M": 300.09954218370933,
+        "T": 0.5389714107903252,
+        "H": 7.985361552966766,
+        "R": 418.36589108038567,
+        "Pi": 0.0002844090493750975,
+        "p_total": 0.0004457389531880694,
+        "max_constraint_err": 2.7405649364459217e-15
+      },
+      "Jhi_span24": {
+        "span": 24.0,
+        "J": 0.00016132990381297185,
+        "M": 300.09954218871553,
+        "T": 0.5389714107965122,
+        "H": 7.9853615532332185,
+        "R": 418.3658910712284,
+        "Pi": 0.0002844090493750626,
+        "p_total": 0.00044573895318803446,
+        "max_constraint_err": 1.248784062268804e-15
+      },
+      "fixed_M_392p62": {
+        "span": 16.0,
+        "J": 0.0001233185732078025,
+        "M": 392.62,
+        "T": 0.5389842569848492,
+        "H": 7.985291481224806,
+        "R": 547.3395305977435,
+        "Pi": 0.0002844681495788352,
+        "p_total": 0.00040778672278663777,
+        "max_constraint_err": 2.083768812881359e-15
+      },
+      "fixed_M_leading_u_range": [
+        0.00874292611427035,
+        0.009155851353557745
+      ]
+    },
+    "step_partial": {
+      "isotropic": {
+        "a_mix": 0.0,
+        "tau_relay": 0.016244180465323686,
+        "tau_orb": 0.0625,
+        "tau_partial": 0.0787441804653237,
+        "two_step_max_err": 5.309364059513655e-13
+      },
+      "mixed_unitspeed": {
+        "a_mix": 0.24012482443824065,
+        "tau_relay": 0.017702304205556452,
+        "tau_orb": 0.0625,
+        "tau_partial": 0.08020230420555645,
+        "two_step_max_err": 5.730763086297941e-13
+      }
+    }
+  },
+  "gate2_relay_bulk_and_interface": {
+    "pass": true,
+    "crystals_K32_plus_relay": {
+      "scope_note": "Conditional all-U lower-bound rows apply exact rational Schur-tail certification to float64 8^4 Bloch polar-curl diagonal coefficients R_diag (not an interval enclosure of R_diag); U=1 Bloch coexistence excess rows are diagnostic comparisons, not all-U lower bounds.",
+      "pure_active_e_ch1_diag": -6.662196770253583,
+      "conditional_polar_schur_allU_positive_64576": [
+        "checkerboard_x0p5",
+        "stagg_dimers_x0p5",
+        "chains_1d_x0p125",
+        "planes_2d_x0p25",
+        "direct_pm_slab_x0"
+      ],
+      "conditional_polar_schur_allU_positive_667142": [
+        "checkerboard_x0p5",
+        "stagg_dimers_x0p5",
+        "chains_1d_x0p125",
+        "planes_2d_x0p25",
+        "direct_pm_slab_x0"
+      ],
+      "n_diagnostic_coex_positive_K32_iso": 10,
+      "min_excess_above_coex_K32_iso": 0.07719354197481668,
+      "rows": [
+        {
+          "name": "pure_active_x1",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 1.0,
+          "s_bar": 1.0,
+          "e_swap_K4": 0.0,
+          "e_swap_K32": 0.0,
+          "e_delta": 0.0,
+          "e_relay_iso": 0.0,
+          "e_relay_mixed": 0.0,
+          "R_diag_mean": 1.3887942671274776,
+          "e_gauge_polar_lb": -5.678218859999999,
+          "e_ferm_U1_bloch": -0.9839779102535839,
+          "e_ferm_h2_lb": -1.4031242374328485,
+          "E_LB_allU_64576": -0.6237430974328477,
+          "E_LB_allU_667142": -0.4099230974328476,
+          "excess_coex_K32_iso": 0.0,
+          "excess_coex_K32_mixed": 0.0,
+          "excess_coex_K4_no_relay": 0.0
+        },
+        {
+          "name": "checkerboard_x0p5",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.5,
+          "s_bar": 0.0,
+          "e_swap_K4": 1.0,
+          "e_swap_K32": 0.125,
+          "e_delta": 0.125,
+          "e_relay_iso": 0.02653301886792453,
+          "e_relay_mixed": 0.027075823455319913,
+          "R_diag_mean": 0.1964051687679477,
+          "e_gauge_polar_lb": 0.0,
+          "e_ferm_U1_bloch": 0.0,
+          "e_ferm_h2_lb": 0.0,
+          "E_LB_allU_64576": 0.27653301886792453,
+          "E_LB_allU_667142": 0.27653301886792453,
+          "excess_coex_K32_iso": 0.27653301886792453,
+          "excess_coex_K32_mixed": 0.2770758234553199,
+          "excess_coex_K4_no_relay": 1.125
+        },
+        {
+          "name": "stagg_dimers_x0p5",
+          "dims": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.5,
+          "s_bar": 0.0625,
+          "e_swap_K4": 0.875,
+          "e_swap_K32": 0.109375,
+          "e_delta": 0.109375,
+          "e_relay_iso": 0.026404908798283267,
+          "e_relay_mixed": 0.026980771568892514,
+          "R_diag_mean": 0.39586727384813614,
+          "e_gauge_polar_lb": -0.32363633999999997,
+          "e_ferm_U1_bloch": -0.007916411459375272,
+          "e_ferm_h2_lb": -0.015824588291478703,
+          "E_LB_allU_64576": 0.30929398050680457,
+          "E_LB_allU_667142": 0.3226577305068047,
+          "excess_coex_K32_iso": 0.329989455479757,
+          "excess_coex_K32_mixed": 0.3305653182503662,
+          "excess_coex_K4_no_relay": 1.0692095466814737
+        },
+        {
+          "name": "chains_1d_x0p125",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.125,
+          "s_bar": 0.03125,
+          "e_swap_K4": 0.1875,
+          "e_swap_K32": 0.0234375,
+          "e_delta": 0.0234375,
+          "e_relay_iso": 0.010966210398549696,
+          "e_relay_mixed": 0.011107772051848005,
+          "R_diag_mean": 0.2990927355890237,
+          "e_gauge_polar_lb": -0.1810501425,
+          "e_ferm_U1_bloch": -0.00779117499415749,
+          "e_ferm_h2_lb": -0.015640054496262767,
+          "E_LB_allU_64576": 0.06295101340228693,
+          "E_LB_allU_667142": 0.06963288840228693,
+          "excess_coex_K32_iso": 0.07719354197481668,
+          "excess_coex_K32_mixed": 0.07733510362811499,
+          "excess_coex_K4_no_relay": 0.23028983157626698
+        },
+        {
+          "name": "planes_2d_x0p25",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.25,
+          "s_bar": 0.125,
+          "e_swap_K4": 0.25,
+          "e_swap_K32": 0.03125,
+          "e_delta": 0.03125,
+          "e_relay_iso": 0.018455185731426856,
+          "e_relay_mixed": 0.018594897311175956,
+          "R_diag_mean": 0.4913754110062374,
+          "e_gauge_polar_lb": -0.741397005,
+          "e_ferm_U1_bloch": -0.06004656114682394,
+          "e_ferm_h2_lb": -0.11591962488799112,
+          "E_LB_allU_64576": 0.030838555843435755,
+          "E_LB_allU_667142": 0.05756605584343577,
+          "excess_coex_K32_iso": 0.11228621586630072,
+          "excess_coex_K32_mixed": 0.11242592744604984,
+          "excess_coex_K4_no_relay": 0.3125810301348739
+        },
+        {
+          "name": "slabs_3d_x0p5",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.5,
+          "s_bar": 0.375,
+          "e_swap_K4": 0.25,
+          "e_swap_K32": 0.03125,
+          "e_delta": 0.03125,
+          "e_relay_iso": 0.024079623287671232,
+          "e_relay_mixed": 0.024079623287671232,
+          "R_diag_mean": 0.8308536095953466,
+          "e_gauge_polar_lb": -2.1892745099999997,
+          "e_ferm_U1_bloch": -0.2702869416093634,
+          "e_ferm_h2_lb": -0.46168067811592717,
+          "E_LB_allU_64576": -0.14277556482825549,
+          "E_LB_allU_667142": -0.06259306482825566,
+          "excess_coex_K32_iso": 0.12534196052340185,
+          "excess_coex_K32_mixed": 0.12534196052340185,
+          "excess_coex_K4_no_relay": 0.32001233723573064
+        },
+        {
+          "name": "hole_2d_x0p75",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.75,
+          "s_bar": 0.625,
+          "e_swap_K4": 0.25,
+          "e_swap_K32": 0.03125,
+          "e_delta": 0.03125,
+          "e_relay_iso": 0.018455185731426856,
+          "e_relay_mixed": 0.018594897311175956,
+          "R_diag_mean": 1.0901387425102296,
+          "e_gauge_polar_lb": -3.569561376875,
+          "e_ferm_U1_bloch": -0.5159762938998469,
+          "e_ferm_h2_lb": -0.8133972578405291,
+          "E_LB_allU_64576": -0.26600344898410144,
+          "E_LB_allU_667142": -0.1323659489841016,
+          "excess_coex_K32_iso": 0.1592904963650703,
+          "excess_coex_K32_mixed": 0.1594302079448191,
+          "excess_coex_K4_no_relay": 0.3595853106336433
+        },
+        {
+          "name": "hole_1d_x0p875",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.875,
+          "s_bar": 0.78125,
+          "e_swap_K4": 0.1875,
+          "e_swap_K32": 0.0234375,
+          "e_delta": 0.0234375,
+          "e_relay_iso": 0.010966210398549696,
+          "e_relay_mixed": 0.011107772051848005,
+          "R_diag_mean": 1.2248723368243393,
+          "e_gauge_polar_lb": -4.4388782625,
+          "e_ferm_U1_bloch": -0.6950382686739172,
+          "e_ferm_h2_lb": -1.0489279392362894,
+          "E_LB_allU_64576": -0.38496499133773976,
+          "E_LB_allU_667142": -0.21791811633773928,
+          "excess_coex_K32_iso": 0.12876590598524462,
+          "excess_coex_K32_mixed": 0.12890746763854288,
+          "excess_coex_K4_no_relay": 0.2818621955866947
+        },
+        {
+          "name": "point_hole_x0p9375",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.9375,
+          "s_bar": 0.875,
+          "e_swap_K4": 0.125,
+          "e_swap_K32": 0.015625,
+          "e_delta": 0.015625,
+          "e_relay_iso": 0.005965070624555398,
+          "e_relay_mixed": 0.006062721757125847,
+          "R_diag_mean": 1.2984360524763159,
+          "e_gauge_polar_lb": -4.9688162,
+          "e_ferm_U1_bloch": -0.8126126014733117,
+          "e_ferm_h2_lb": -1.1962895191552274,
+          "E_LB_allU_64576": -0.47749064853067136,
+          "E_LB_allU_667142": -0.29039814853067103,
+          "excess_coex_K32_iso": 0.08520844312312903,
+          "excess_coex_K32_mixed": 0.08530609425569935,
+          "excess_coex_K4_no_relay": 0.18861837249857327
+        },
+        {
+          "name": "alt_pAmA_slab_x0p5",
+          "dims": [
+            4,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.5,
+          "s_bar": 0.375,
+          "e_swap_K4": 0.25,
+          "e_swap_K32": 0.03125,
+          "e_delta": 0.03125,
+          "e_relay_iso": 0.0428734756097561,
+          "e_relay_mixed": 0.0428734756097561,
+          "R_diag_mean": 0.8308536096000236,
+          "e_gauge_polar_lb": -2.1892745099999997,
+          "e_ferm_U1_bloch": -0.2702869416093443,
+          "e_ferm_h2_lb": -0.46168067811592717,
+          "E_LB_allU_64576": -0.12398171250617052,
+          "E_LB_allU_667142": -0.04379921250617069,
+          "excess_coex_K32_iso": 0.14413581284550592,
+          "excess_coex_K32_mixed": 0.14413581284550592,
+          "excess_coex_K4_no_relay": 0.32001233723574973
+        },
+        {
+          "name": "direct_pm_slab_x0",
+          "dims": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "x_bar": 0.0,
+          "s_bar": 0.0,
+          "e_swap_K4": 1.25,
+          "e_swap_K32": 1.03125,
+          "e_delta": 0.0,
+          "e_relay_iso": 0.09631849315068493,
+          "e_relay_mixed": 0.09631849315068493,
+          "R_diag_mean": 0.1964051687679477,
+          "e_gauge_polar_lb": 0.0,
+          "e_ferm_U1_bloch": 0.0,
+          "e_ferm_h2_lb": 0.0,
+          "E_LB_allU_64576": 1.1275684931506849,
+          "E_LB_allU_667142": 1.1275684931506849,
+          "excess_coex_K32_iso": 1.1275684931506849,
+          "excess_coex_K32_mixed": 1.1275684931506849,
+          "excess_coex_K4_no_relay": 1.25
+        }
+      ]
+    },
+    "L16_vs_L32_cliff": {
+      "L16": {
+        "D_list": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "d12_medium": 0.03252280656057671,
+        "sigma_needed": 0.0656934819070079,
+        "sigma_margin_pct": 4.3920876081879,
+        "drop_D1_to_D2": 0.0014284301567820084,
+        "C1_frozen": -2.7726227269653236e-07,
+        "C2_frozen": -1.6029891156676968e-06,
+        "C1_pm": 0.00021803535395981122,
+        "C2_pm": 0.0009944483224457734,
+        "gap_D1": 0.028490021136911042,
+        "gap_D7": 0.00013343911070278923,
+        "gap_D9": 8.459624325713301e-05,
+        "df_78_pp_loaded": 0.0007066281091105449,
+        "df_89_pp_loaded": 0.00048803823060511854,
+        "E_D8_total": 0.5367486486859677,
+        "all_gaps_pos": true
+      },
+      "L32": {
+        "D_list": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "d12_medium": 0.03252548513038089,
+        "sigma_needed": 0.06569889240491926,
+        "sigma_margin_pct": 4.383490611324015,
+        "drop_D1_to_D2": 0.0014257515869778264,
+        "C1_frozen": -3.230246861107844e-07,
+        "C2_frozen": -1.7952809869825614e-06,
+        "C1_pm": 0.00021798959154639697,
+        "C2_pm": 0.0009942560305744585,
+        "gap_D1": 0.028490418684503,
+        "gap_D7": 0.00013476180668841751,
+        "gap_D9": 8.322778485809047e-05,
+        "df_78_pp_loaded": 0.0007053054131249166,
+        "df_89_pp_loaded": 0.000486669772206076,
+        "E_D8_total": 0.536753067112865,
+        "all_gaps_pos": true
+      }
+    },
+    "direct_D0_wall_energy": 1.305565188740931,
+    "D0_vs_D8_margin_unloaded": 0.768812121628066,
+    "D0_vs_D8_margin_loaded": 0.7665348421176984,
+    "softened_interface_K32": {
+      "scope_note": "Restricted product-state interface diagnostic combining finite-slab (D_core=6) medium energies (SCHA gauge + U=1 Wilson) with isolated-face relaxed relay energy plus exact local product-state relay variance (mu^2 v^2 / 2) * sum n_i(1-n_i).",
+      "includes_exact_product_state_relay_variance": true,
+      "all_scha_converged": true,
+      "scha_eval_counts": {
+        "total_calls": 243,
+        "converged_calls": 243
+      },
+      "sharp_endpoints": {
+        "m1_0": 0.2681778568421389,
+        "m1_1": 0.2681802686841104,
+        "m2_00": 0.26817785684214246,
+        "m2_01": 0.2681802686841068,
+        "m2_11": 0.268181879031524
+      },
+      "sharp_face_energy": 0.2681778568421389,
+      "min_mid_barrier_coh": 0.011059473922687746,
+      "peak_mid_barrier_coh": 0.17120051656365842,
+      "snaps_to_sharp": true,
+      "scan_m1": [
+        {
+          "frac": 0.0,
+          "n1": 0.0,
+          "e_relay_variance": 0.0,
+          "E_coh": 0.2681778568421389,
+          "E_incoh": 0.2681778568421389,
+          "scha_ok": true
+        },
+        {
+          "frac": 0.1,
+          "n1": 0.024471741852423214,
+          "e_relay_variance": 0.0026227524576194353,
+          "E_coh": 0.27923733076482665,
+          "E_incoh": 0.28514586750135174,
+          "scha_ok": true
+        },
+        {
+          "frac": 0.25,
+          "n1": 0.14644660940672624,
+          "e_relay_variance": 0.01373291015625,
+          "E_coh": 0.3334546839276205,
+          "E_incoh": 0.3643921839276205,
+          "scha_ok": true
+        },
+        {
+          "frac": 0.5,
+          "n1": 0.4999999999999999,
+          "e_relay_variance": 0.0274658203125,
+          "E_coh": 0.43937837340579733,
+          "E_incoh": 0.5012533734057973,
+          "scha_ok": true
+        },
+        {
+          "frac": 0.75,
+          "n1": 0.8535533905932737,
+          "e_relay_variance": 0.013732910156250003,
+          "E_coh": 0.37233395913913775,
+          "E_incoh": 0.40327145913913776,
+          "scha_ok": true
+        },
+        {
+          "frac": 0.9,
+          "n1": 0.9755282581475768,
+          "e_relay_variance": 0.0026227524576194314,
+          "E_coh": 0.28876216165699625,
+          "E_incoh": 0.29467069839352134,
+          "scha_ok": true
+        },
+        {
+          "frac": 1.0,
+          "n1": 1.0,
+          "e_relay_variance": 0.0,
+          "E_coh": 0.2681802686841104,
+          "E_incoh": 0.2681802686841104,
+          "scha_ok": true
+        }
+      ],
+      "opt_m1_m2": [
+        {
+          "preparation": "coherent",
+          "m": 1,
+          "optimizer_success": true,
+          "scha_ok": true,
+          "E_opt": 0.2681778568421389,
+          "n_opt": [
+            0.0
+          ],
+          "max_sharpness_dev": 0.0
+        },
+        {
+          "preparation": "coherent",
+          "m": 2,
+          "optimizer_success": true,
+          "scha_ok": true,
+          "E_opt": 0.2681802686841068,
+          "n_opt": [
+            0.0,
+            1.0
+          ],
+          "max_sharpness_dev": 0.0
+        },
+        {
+          "preparation": "incoherent",
+          "m": 1,
+          "optimizer_success": true,
+          "scha_ok": true,
+          "E_opt": 0.2681778568421389,
+          "n_opt": [
+            0.0
+          ],
+          "max_sharpness_dev": 0.0
+        },
+        {
+          "preparation": "incoherent",
+          "m": 2,
+          "optimizer_success": true,
+          "scha_ok": true,
+          "E_opt": 0.2681802686841068,
+          "n_opt": [
+            0.0,
+            1.0
+          ],
+          "max_sharpness_dev": 0.0
+        }
+      ]
+    }
+  },
+  "gate3_step_energy_and_mobility": {
+    "pass": true,
+    "calibrations_2d_vs_1d": {
+      "scha_abs_err": 3.552713678800501e-14,
+      "wilson_perx_abs_err": 5.684341886080802e-14
+    },
+    "wilson_2d_step_corners": {
+      "7|8_Lx10_Lt8": {
+        "ds": -0.25,
+        "tau_raw": 0.20694398993923357,
+        "tau_coex_sub": 0.0839329414672143
+      },
+      "7|8_Lx14_Lt8": {
+        "ds": -0.25,
+        "tau_raw": 0.20697541375534456,
+        "tau_coex_sub": 0.08396436528332885
+      },
+      "8|9_Lx10_Lt8": {
+        "ds": -0.25,
+        "tau_raw": 0.2069440119068986,
+        "tau_coex_sub": 0.08393296343488288
+      },
+      "7|8_Lx10_Lt12": {
+        "ds": -0.25,
+        "tau_raw": 0.20703185850680939,
+        "tau_coex_sub": 0.08403360158462547
+      }
+    },
+    "scha_2d_step_corners": {
+      "7|8_L6": {
+        "ds": -0.25,
+        "tau_raw": 0.7074388029649015,
+        "tau_coex_sub": -0.0012022497379930996,
+        "iters": 10
+      },
+      "8|9_L6": {
+        "ds": -0.25,
+        "tau_raw": 0.7074389235344825,
+        "tau_coex_sub": -0.00120212916843343,
+        "iters": 10
+      },
+      "7|8_L8": {
+        "ds": -0.25,
+        "tau_raw": 0.7074068829412852,
+        "tau_coex_sub": -0.001200809703732375,
+        "iters": 10
+      }
+    },
+    "full_step_nucleation": {
+      "scope_note": "Composite finite-size step estimate combining Step.py (L=256) orbital+relay, 2D-cross-section U=1 Wilson (7|8 at Lx=14,Lt=8; 8|9 at Lx=10,Lt=8), and 2D SCHA gauge (7|8 at L=8; 8|9 at L=6), under isotropic continuum capillarity for both 2D circular (R_c=tau/df, E_c=pi*tau^2/df) and 3D spherical (R_c=2*tau/df, E_c=16*pi*tau^3/(3*df^2)) nucleation geometries.",
+      "df_78_L32": 0.00013476180668841751,
+      "df_89_L32": 8.322778485809047e-05,
+      "df_78_pp_loaded_L32": 0.0007053054131249166,
+      "tau_partial_iso": 0.0787441804653237,
+      "tau_partial_mix": 0.08020230420555645,
+      "tau_wilson_78": 0.08396436528332885,
+      "tau_wilson_89": 0.08393296343488288,
+      "tau_scha_78": -0.001200809703732375,
+      "tau_scha_89": -0.00120212916843343,
+      "tau_full_78_iso": 0.16150773604492016,
+      "tau_full_78_mix": 0.16296585978515293,
+      "tau_full_89_iso": 0.16147501473177314,
+      "tau_full_89_mix": 0.1629331384720059,
+      "amplification_vs_partial_89_iso": 2.0506279165973584,
+      "ledge_89_iso": {
+        "tau": 0.16147501473177314,
+        "df": 8.322778485809047e-05,
+        "circular_2d": {
+          "R_c": 1940.1575448283284,
+          "E_c": 984.220037552414
+        },
+        "spherical_3d_on_3d_face": {
+          "R_c": 3880.3150896566567,
+          "E_c": 10184223.635352198
+        }
+      },
+      "ledge_89_mix": {
+        "tau": 0.1629331384720059,
+        "df": 8.322778485809047e-05,
+        "circular_2d": {
+          "R_c": 1957.6772198108956,
+          "E_c": 1002.0753592138451
+        },
+        "spherical_3d_on_3d_face": {
+          "R_c": 3915.3544396217912,
+          "E_c": 10462613.884089414
+        }
+      },
+      "ledge_78_iso": {
+        "tau": 0.16150773604492016,
+        "df": 0.00013476180668841751,
+        "circular_2d": {
+          "R_c": 1198.468171463016,
+          "E_c": 608.0925836627177
+        },
+        "spherical_3d_on_3d_face": {
+          "R_c": 2396.936342926032,
+          "E_c": 3886824.5697198836
+        }
+      },
+      "ledge_78_mix": {
+        "tau": 0.16296585978515293,
+        "df": 0.00013476180668841751,
+        "circular_2d": {
+          "R_c": 1209.2881788231434,
+          "E_c": 619.1221081840558
+        },
+        "spherical_3d_on_3d_face": {
+          "R_c": 2418.576357646287,
+          "E_c": 3993050.9156002235
+        }
+      }
+    },
+    "point_defect_4d_relay": {
+      "pm": {
+        "dE_relay_bump": 0.029921073485819877,
+        "dE_relay_pit": 0.030542828089440338,
+        "dE_orb_point": 0.375
+      },
+      "pp": {
+        "dE_relay_bump": 0.03032451547316796,
+        "dE_relay_pit": 0.029702760869627157,
+        "dE_orb_point": 0.375
+      }
+    },
+    "quantum_ledge_ed": {
+      "7|8_pm_full_tau_N10": {
+        "N": 10,
+        "E0": -0.004497347846442937,
+        "gap": 0.001342195542899452,
+        "mean_n_frac": 0.9979893674357234,
+        "P_all0": 1.1044599780747566e-06,
+        "P_allN": 0.990017055919592
+      },
+      "8|9_pm_full_tau_N10": {
+        "N": 10,
+        "E0": -0.003151428382600875,
+        "gap": 0.0008289305737042073,
+        "mean_n_frac": 0.002014667406038259,
+        "P_all0": 0.9900043960278421,
+        "P_allN": 2.9182951191858393e-06
+      },
+      "7|8_pm_partial_tau_N10": {
+        "N": 10,
+        "E0": -0.008226423004195627,
+        "gap": 0.0013223994026516639,
+        "mean_n_frac": 0.9891869411109082,
+        "P_all0": 0.0007014465020169669,
+        "P_allN": 0.9505932180368545
+      },
+      "8|9_pm_partial_tau_N10": {
+        "N": 10,
+        "E0": -0.006884619601654762,
+        "gap": 0.0008187247109091578,
+        "mean_n_frac": 0.012037388707970189,
+        "P_all0": 0.949328928367227,
+        "P_allN": 0.0018577054394236991
+      },
+      "7|8_pp_derived_bias_full_tau_N10_MUST_FAIL": {
+        "N": 10,
+        "E0": -0.0031383056986555857,
+        "gap": 0.007024658230948333,
+        "mean_n_frac": 0.0019947645167920783,
+        "P_all0": 0.9900908042732107,
+        "P_allN": 3.7707751782455294e-08
+      },
+      "imposed_pos_bias_5e4_sign_control": {
+        "N": 10,
+        "E0": -0.003142406528970909,
+        "gap": 0.004979870408172715,
+        "mean_n_frac": 0.0020001044920659066,
+        "P_all0": 0.9900647121379873,
+        "P_allN": 7.685638605843569e-08
+      }
+    },
+    "degeneracy_tunneling_suppression_N4_to_N10": {
+      "rows": [
+        {
+          "N": 4,
+          "E0": -0.002551658055623962,
+          "gap": 0.002551658055624517,
+          "mean_n_frac": 0.4999999999997557,
+          "P_all0": 0.49588915295019703,
+          "P_allN": 0.4958891529497081
+        },
+        {
+          "N": 6,
+          "E0": -0.0020135477433767287,
+          "gap": 0.00024302211397799617,
+          "mean_n_frac": 0.49999999999772693,
+          "P_all0": 0.4966032260417249,
+          "P_allN": 0.4966032260371876
+        },
+        {
+          "N": 8,
+          "E0": -0.0025348260569556993,
+          "gap": 2.571690638857732e-05,
+          "mean_n_frac": 0.49999999999701134,
+          "P_all0": 0.49593701272185664,
+          "P_allN": 0.495937012715903
+        },
+        {
+          "N": 10,
+          "E0": -0.003153867670943312,
+          "gap": 2.858003118382836e-06,
+          "mean_n_frac": 0.49999999972275644,
+          "P_all0": 0.49499205975325794,
+          "P_allN": 0.49499205920209616
+        }
+      ],
+      "step_ratios": [
+        0.0952408624824601,
+        0.10582126032738648,
+        0.11113323955840487
+      ]
+    },
+    "isolated_domain_wall_band": {
+      "at_tau_full_78_iso": {
+        "N_free": 8,
+        "n_1wall_positions": 5,
+        "E_band_min": 0.13978227119874442,
+        "E_band_max": 0.17470064897130766,
+        "E_next_3wall": 0.40581715690188885,
+        "measured_bandwidth": 0.034918377772563236,
+        "first_order_4u_open_tb": 0.034641016151377546,
+        "asymptotic_first_order_4u": 0.04,
+        "single_particle_hopping_4K": 0.125
+      },
+      "large_tau_20_control": {
+        "N_free": 8,
+        "n_1wall_positions": 5,
+        "E_band_min": 19.982645387959682,
+        "E_band_max": 20.01728642189041,
+        "E_next_3wall": 59.92513513614516,
+        "measured_bandwidth": 0.03464103393072904,
+        "first_order_4u_open_tb": 0.034641016151377546,
+        "asymptotic_first_order_4u": 0.04,
+        "single_particle_hopping_4K": 0.125
+      }
+    }
+  },
+  "gate4_controls": {
+    "pass": true,
+    "checks": {
+      "twohole_1020_direct_err_ok": true,
+      "gravity_span_16_vs_24_ok": true,
+      "must_fail_K16_v05_D1_trap": true,
+      "must_fail_weak_relay_false_local_min": true,
+      "must_fail_pp_planar_concave": true,
+      "must_fail_pp_quantum_ledge_not_D8": true,
+      "calib_2d_scha_and_wilson_ok": true
+    },
+    "K16_v05_drop12": -0.010794015061467127,
+    "weak_relay_bad_gap_D1": -0.031024140389824047,
+    "weak_relay_p0": 7.1548215413728e-05,
+    "weak_relay_local_interval": [
+      5.477778216433915e-05,
+      9.064087956212052e-05
+    ]
+  }
+}

@@ -1,0 +1,802 @@
+{
+  "sprint": "S20N",
+  "title": "Full Lorentzian A_5* Transfer Stability, Time-Difference Fan Gravity & Retarded Residues, Zero-Drift 2-Layer Mirror Floquet Check, and Single-Cosine Periodic Force",
+  "ALL_PASS": true,
+  "elapsed_seconds": 227.54344868659973,
+  "gates": {
+    "S20N-G1": {
+      "gate": "S20N-G1",
+      "pass": true,
+      "pole_and_realtime_blowup": {
+        "analytic_fd_errs": {
+          "dV": 1.8530585399467725e-10,
+          "dD": 2.439446866731032e-09,
+          "dF": 1.2406129457076531e-09
+        },
+        "axis_0p1": {
+          "ranks": {
+            "C": 14,
+            "lap": 1,
+            "gauge": 4,
+            "Q": 10
+          },
+          "zero_block_err": 0.0,
+          "fan_outside_t0_spatial_err": 0.0,
+          "P_herm_err": 3.6760119274806225e-14,
+          "ward_z2_err": 6.818569275319841e-15,
+          "n_pos_Hplus1": 5,
+          "n_pos_Hminus1": 10,
+          "n_pos_P": 3,
+          "n_neg_P": 7,
+          "max_imag_x": 1.9476868665257352e-13,
+          "five_tt_speeds": [
+            0.9990557435257968,
+            0.9997569294506717,
+            0.9997569294510451,
+            1.0015107625826987,
+            1.0015107625922308
+          ],
+          "five_growing_z": [
+            218.25459871443434,
+            -1566.3810426868579,
+            -1566.6347754536555,
+            -1566.634775456921,
+            1944.0321256431744
+          ],
+          "max_31eq_abs_res": 1.2731887814479662e-12,
+          "max_31eq_rel_res": 7.505320251869754e-16,
+          "max_31eq_sv6": 1.2139008769378397e-13,
+          "min_nongauge_frac": 0.009096752505081865
+        },
+        "diag_0p08": {
+          "ranks": {
+            "C": 14,
+            "lap": 1,
+            "gauge": 4,
+            "Q": 10
+          },
+          "zero_block_err": 0.0,
+          "fan_outside_t0_spatial_err": 0.0,
+          "P_herm_err": 3.37768586157616e-14,
+          "ward_z2_err": 8.422137909411632e-15,
+          "n_pos_Hplus1": 5,
+          "n_pos_Hminus1": 10,
+          "n_pos_P": 3,
+          "n_neg_P": 7,
+          "max_imag_x": 5.177109234975687e-13,
+          "five_tt_speeds": [
+            0.9984952053755444,
+            0.9994463937172976,
+            0.9999299752585786,
+            1.0017420577596412,
+            1.0017561205055252
+          ],
+          "five_growing_z": [
+            218.38902266819304,
+            -1561.157669182096,
+            -1566.8719513235494,
+            -1569.767591427565,
+            1944.9173147969013
+          ],
+          "max_31eq_abs_res": 1.247682815270498e-12,
+          "max_31eq_rel_res": 9.818702885473352e-16,
+          "max_31eq_sv6": 6.279441832795103e-13,
+          "min_nongauge_frac": 0.005073077718963106
+        },
+        "realtime_evolution_comparison": {
+          "common_frame": "Cartesian (x_n amplitudes; Local TD uses T_cart = P - 0.5 exp(i phi) F_Q, equivalent to y_n = exp(i n phi) x_n)",
+          "excited_z_star": 218.25459871443434,
+          "unmodified_eigenmode_step5_norm_ratio": 495241483876.2378,
+          "predicted_z_star_pow5": 495241483876.1133,
+          "blowup_rel_err": 2.5141617332918565e-13,
+          "unmodified_matched_x0_x0_step5_norm": 2258750725.3210754,
+          "td_fan_matched_x0_x0_50step_max_norm": 1.161924233942201,
+          "td_fan_50step_energy_rel_drift": 2.809546727756007e-15,
+          "td_fan_initial_energy_E0": 21.496753174789543
+        }
+      },
+      "null_unreduced_complex_step": [
+        {
+          "z_root": -1566.634775456921,
+          "ward_rel": 2.704686441204258e-19,
+          "sv6_at_root": 9.223151678597667e-14,
+          "sv7_at_root": 9.612619555982934e-14,
+          "sv6_at_1p01z": 0.0010104870116967618
+        },
+        {
+          "z_root": -1566.3810426868579,
+          "ward_rel": 3.3776444234002404e-19,
+          "sv6_at_root": 2.872413248936737e-14,
+          "sv7_at_root": 1.6476576761293164e-05,
+          "sv6_at_1p01z": 0.0009940654069950986
+        },
+        {
+          "z_root": 218.25459871443434,
+          "ward_rel": 2.0109525341298098e-18,
+          "sv6_at_root": 1.0627312428359407e-13,
+          "sv7_at_root": 0.10071662367890213,
+          "sv6_at_1p01z": 0.0025709188170964055
+        },
+        {
+          "z_root": 1944.0321256431744,
+          "ward_rel": 2.193171407275046e-19,
+          "sv6_at_root": 4.716641167503401e-14,
+          "sv7_at_root": 0.10195792164585281,
+          "sv6_at_1p01z": 0.0017605899765806687
+        }
+      ],
+      "star_62x62_curved_weyl": {
+        "ad_vs_s19n_action_err": 4.9641280669421306e-15,
+        "ad_vs_fd4_grad_err": 5.60103207303958e-11,
+        "flat_herm_err": 1.2767721092297847e-14,
+        "flat_ward_norm": 3.3527436605703216e-14,
+        "runs": {
+          "kap_+0.5": {
+            "eps_+0.004": {
+              "grad_norm": 8.454408940626827e-15,
+              "hess_asym": 2.749628717030728e-14,
+              "hard_n_neg": 1,
+              "hard_min_abs_eig": 0.041285229129778944,
+              "Z00_over_eps2": 4.106695272754722,
+              "Z_eigs_over_eps2": [
+                1.6446217907633665,
+                3.746056894070785,
+                4.106695272754722,
+                4.329814159445134,
+                6.923112781819709
+              ]
+            },
+            "eps_+0.002": {
+              "grad_norm": 3.398237943877217e-14,
+              "hess_asym": 2.786944663318023e-14,
+              "hard_n_neg": 1,
+              "hard_min_abs_eig": 0.04128561012060217,
+              "Z00_over_eps2": 4.106196838970624,
+              "Z_eigs_over_eps2": [
+                1.6439842295244942,
+                3.744597111655421,
+                4.106196838970626,
+                4.3305135223338045,
+                6.9236359491254635
+              ]
+            },
+            "eps_-0.002": {
+              "grad_norm": 3.31337105326373e-14,
+              "hess_asym": 3.1167381690207216e-14,
+              "hard_n_neg": 1,
+              "hard_min_abs_eig": 0.04128561013598231,
+              "Z00_over_eps2": 4.105229266930812,
+              "Z_eigs_over_eps2": [
+                1.6427168879572822,
+                3.7416557697796415,
+                4.105229266930812,
+                4.331928171437526,
+                6.92467607981737
+              ]
+            },
+            "eps_+0.001": {
+              "grad_norm": 1.046977330880323e-14,
+              "hess_asym": 2.2665374938961085e-14,
+              "hard_n_neg": 1,
+              "hard_min_abs_eig": 0.0412857053611515,
+              "Z00_over_eps2": 4.105951244776356,
+              "Z_eigs_over_eps2": [
+                1.6436664917209711,
+                3.743864492233645,
+                4.105951244776356,
+                4.330865224706495,
+                6.923896786217897
+              ]
+            }
+          },
+          "kap_-0.5": {
+            "eps_+0.004": {
+              "grad_norm": 6.880952672605176e-14,
+              "hess_asym": 2.71543838261523e-14,
+              "hard_n_neg": 26,
+              "hard_min_abs_eig": 0.10185859401089836,
+              "Z00_over_eps2": -5.697951668423587,
+              "Z_eigs_over_eps2": [
+                -9.070313626935095,
+                -6.3604231205305455,
+                -5.836053904877434,
+                -5.697951668423587,
+                -4.038612062711549
+              ]
+            },
+            "eps_+0.002": {
+              "grad_norm": 8.929161922033059e-15,
+              "hess_asym": 2.3503236146438678e-14,
+              "hard_n_neg": 26,
+              "hard_min_abs_eig": 0.10185823764646673,
+              "Z00_over_eps2": -5.698123737190757,
+              "Z_eigs_over_eps2": [
+                -9.070374262472697,
+                -6.361077845674688,
+                -5.835054641606818,
+                -5.698123737190757,
+                -4.038167525962138
+              ]
+            }
+          }
+        }
+      },
+      "transport_bz_comoving_stability": {
+        "torus_4_255": {
+          "n_modes": 255,
+          "min_Hplus_margin": 0.5109412858303717,
+          "min_Hminus_margin": 0.4174880325406578,
+          "max_radial_err": 5.329070518200751e-15,
+          "min_v_cherenkov_local": 0.07282217272075872,
+          "n_nonpos_energy": 0
+        },
+        "torus_5_624": {
+          "n_modes": 624,
+          "min_Hplus_margin": 0.2865250424828467,
+          "min_Hminus_margin": 0.14329741090138548,
+          "max_radial_err": 2.020605904817785e-14,
+          "min_v_cherenkov_local": 0.08876810657193297,
+          "n_nonpos_energy": 0
+        },
+        "rand_128": {
+          "n_modes": 128,
+          "min_Hplus_margin": 0.07542785840515563,
+          "min_Hminus_margin": 0.10580541212497924,
+          "max_radial_err": 2.531308496145357e-14,
+          "min_v_cherenkov_local": 0.08690900579283882,
+          "n_nonpos_energy": 0
+        }
+      },
+      "drift_cartesian_static_pole": {
+        "drift_speed_v_over_c": 0.40824829046386296,
+        "alpha_pole_over_pi": 0.6971912606247693,
+        "comoving_freq_at_pole": 0.7743847891157275,
+        "pole_31eq_res": 1.2509013452267383e-14,
+        "pole_source_ward": 1.980844573395077e-15,
+        "pole_sv6": 1.3118857990032792e-14,
+        "pole_phase_slope_dH_dtheta": -52.059984984403286,
+        "pole_freq_slope_dH_dom": -73.62393682188281,
+        "comoving_margins_at_pole": [
+          1.2104965668763237,
+          1.7020056056481587
+        ],
+        "timelike_26dim_inertia_comparison": {
+          "k0_w0p2": {
+            "unmodified_0": {
+              "n_neg": 1,
+              "min_abs_eig": 0.0020352460343860674
+            },
+            "cartesian_td": {
+              "n_neg": 6,
+              "min_abs_eig": 0.002035281060521944
+            },
+            "local_td": {
+              "n_neg": 6,
+              "min_abs_eig": 0.002035281060521944
+            }
+          },
+          "k0p2_w0p25": {
+            "unmodified_0": {
+              "n_neg": 1,
+              "min_abs_eig": 0.001132567283608357
+            },
+            "cartesian_td": {
+              "n_neg": 6,
+              "min_abs_eig": 0.0010900120753465515
+            },
+            "local_td": {
+              "n_neg": 6,
+              "min_abs_eig": 0.0010904849566490266
+            }
+          }
+        }
+      },
+      "force_single_cosine_2q": {
+        "N8": {
+          "scalar": {
+            "A0": -0.22058069381208092,
+            "cos_force_norm": 8.07919646769121e-12,
+            "sin_force_norm": 0.014638097238939603,
+            "quadrature_pair_sum_force_norm": 2.1049183704606886e-16,
+            "longitudinal_alignment": 0.9999999999978488,
+            "first_newton_strain_2k_d": 0.2121149418911391,
+            "frac_response_change": 0.0031682796997904166
+          },
+          "hinge_bary": {
+            "A0": -0.2202308697238844,
+            "cos_force_norm": 8.01003125656476e-12,
+            "sin_force_norm": 0.016434905617318238,
+            "quadrature_pair_sum_force_norm": 4.239856224303023e-16,
+            "longitudinal_alignment": 0.9999999999982699,
+            "first_newton_strain_2k_d": 0.21718428235659365,
+            "frac_response_change": 0.0036479807773062327
+          }
+        },
+        "N16": {
+          "scalar": {
+            "A0": -0.8830641780397264,
+            "cos_force_norm": 9.307388780961484e-09,
+            "sin_force_norm": 0.006213307339533652,
+            "quadrature_pair_sum_force_norm": 7.858205522290922e-15,
+            "longitudinal_alignment": 0.9999999999333542,
+            "first_newton_strain_2k_d": 0.17348113241585528,
+            "frac_response_change": 0.0005494745629488084
+          },
+          "hinge_bary": {
+            "A0": -0.8827081445607972,
+            "cos_force_norm": 1.0489793552101394e-08,
+            "sin_force_norm": 0.0071334920603830934,
+            "quadrature_pair_sum_force_norm": 3.820971530554764e-15,
+            "longitudinal_alignment": 0.9999999995034384,
+            "first_newton_strain_2k_d": 0.17959233715234205,
+            "frac_response_change": 0.0006533291711749323
+          }
+        },
+        "N32": {
+          "scalar": {
+            "A0": -3.5305425947598077,
+            "cos_force_norm": 1.1804777720349522e-08,
+            "sin_force_norm": 0.002916413778448662,
+            "quadrature_pair_sum_force_norm": 7.038348861160167e-14,
+            "longitudinal_alignment": 0.9999999983395028,
+            "first_newton_strain_2k_d": 0.16646103638947268,
+            "frac_response_change": 0.00012378672975828713
+          },
+          "hinge_bary": {
+            "A0": -3.5301829841841323,
+            "cos_force_norm": 1.358938124832332e-08,
+            "sin_force_norm": 0.0033769410409014195,
+            "quadrature_pair_sum_force_norm": 2.2621389808683915e-14,
+            "longitudinal_alignment": 0.9999999964149622,
+            "first_newton_strain_2k_d": 0.17277275305966855,
+            "frac_response_change": 0.00014874703119075266
+          }
+        },
+        "N64_s4e4": {
+          "scalar": {
+            "A0": -14.119820637723276,
+            "cos_force_norm": 1.613516497865968e-08,
+            "sin_force_norm": 0.0014297779487048056,
+            "quadrature_pair_sum_force_norm": 2.308728194106668e-13,
+            "longitudinal_alignment": 0.9999998958821863,
+            "first_newton_strain_2k_d": 0.1655628921344857,
+            "frac_response_change": 2.999907311907108e-05
+          },
+          "hinge_bary": {
+            "A0": -14.11945996384658,
+            "cos_force_norm": 1.804692978564642e-08,
+            "sin_force_norm": 0.0016598442064421637,
+            "quadrature_pair_sum_force_norm": 4.66712788361688e-13,
+            "longitudinal_alignment": 0.9999999787772356,
+            "first_newton_strain_2k_d": 0.17165739010064537,
+            "frac_response_change": 3.615406577188998e-05
+          }
+        },
+        "N64_s2e4": {
+          "scalar": {
+            "A0": -14.119820637723276,
+            "cos_force_norm": 1.4019851829061088e-08,
+            "sin_force_norm": 0.0014319228625209422,
+            "quadrature_pair_sum_force_norm": 6.47694449295603e-13,
+            "longitudinal_alignment": 0.9999999933541436,
+            "first_newton_strain_2k_d": 0.16636456281772244,
+            "frac_response_change": 3.02252370742245e-05
+          },
+          "hinge_bary": {
+            "A0": -14.11945996384658,
+            "cos_force_norm": 1.4118584870628997e-08,
+            "sin_force_norm": 0.0016621555992098506,
+            "quadrature_pair_sum_force_norm": 6.011481340228548e-13,
+            "longitudinal_alignment": 0.9999999987318936,
+            "first_newton_strain_2k_d": 0.17178908520029637,
+            "frac_response_change": 3.640903666872437e-05
+          }
+        }
+      }
+    },
+    "S20N-G2": {
+      "gate": "S20N-G2",
+      "pass": true,
+      "static_5d_eh_and_gamma5": {
+        "scope_note": "Cartesian static (omega=0) 10x10 transverse metric Schur complement; comoving static response remains open.",
+        "k_0p02": {
+          "S19N_static_pos0p5": {
+            "c_scale": -8.164794339855048e-05,
+            "rel_EH": 4.562135711519753e-05,
+            "gamma_5": 0.5000070579247978,
+            "optical_min_abs_eig": 0.20413690266180046
+          },
+          "Cart_TD_static_neg0p5": {
+            "c_scale": -8.165292658963328e-05,
+            "rel_EH": 8.676562539621104e-05,
+            "gamma_5": 0.5000302639468437,
+            "optical_min_abs_eig": 0.2041369026617948
+          },
+          "Local_TD_CartStatic": {
+            "c_scale": -8.165292656871829e-05,
+            "rel_EH": 8.676527891237285e-05,
+            "gamma_5": 0.5000302638640671,
+            "optical_min_abs_eig": 0.20413690266179468
+          },
+          "Pure_Regge_0": {
+            "c_scale": -8.165056292733594e-05,
+            "rel_EH": 5.207304938659729e-05,
+            "gamma_5": 0.5000212005890254,
+            "optical_min_abs_eig": 0.2041369026617958
+          }
+        },
+        "k_0p04": {
+          "S19N_static_pos0p5": {
+            "c_scale": -0.0003265711968127419,
+            "rel_EH": 0.00018249094427045056,
+            "gamma_5": 0.5000282320469879,
+            "optical_min_abs_eig": 0.20417517100098811
+          },
+          "Cart_TD_static_neg0p5": {
+            "c_scale": -0.00032665094360921014,
+            "rel_EH": 0.0003470889502932032,
+            "gamma_5": 0.5001210638977691,
+            "optical_min_abs_eig": 0.20417517100098045
+          },
+          "Local_TD_CartStatic": {
+            "c_scale": -0.00032665094229242,
+            "rel_EH": 0.000347083704619404,
+            "gamma_5": 0.5001210624322725,
+            "optical_min_abs_eig": 0.20417517100098997
+          },
+          "Pure_Regge_0": {
+            "c_scale": -0.00032661311675733916,
+            "rel_EH": 0.0002083200105640925,
+            "gamma_5": 0.5000848037040512,
+            "optical_min_abs_eig": 0.2041751710009896
+          }
+        },
+        "local_td_rel_EH_halving_ratio_ideal_4": 4.000260345730409
+      },
+      "retarded_pole_residues_k_0p1": {
+        "Cartesian_TD": {
+          "n_positive_modes": 10,
+          "min_retarded_slope": 0.014801868610610103,
+          "min_conserved_energy": 0.0014781512140573088,
+          "grav5_om": [
+            0.1001471173448097,
+            0.10019744889430242,
+            0.10019744889510336,
+            0.1003655041296492,
+            0.10036550413064262
+          ],
+          "opt5_om": [
+            0.7737108680475814,
+            0.7906732018893937,
+            0.7907076878613702,
+            0.7907076878613717,
+            0.8299070950708388
+          ],
+          "modes": [
+            {
+              "om_frame": 0.1001471173448097,
+              "rad_err": 1.9984014443252818e-14,
+              "retarded_slope_dH_dom": 0.021484677355740937,
+              "conserved_energy": 0.0021444425018844913
+            },
+            {
+              "om_frame": 0.10019744889430242,
+              "rad_err": 1.425526363618701e-13,
+              "retarded_slope_dH_dom": 0.014801868610610103,
+              "conserved_energy": 0.0014781512140573088
+            },
+            {
+              "om_frame": 0.10019744889510336,
+              "rad_err": 1.0658141036401503e-13,
+              "retarded_slope_dH_dom": 0.014801868626925278,
+              "conserved_energy": 0.0014781512156946544
+            },
+            {
+              "om_frame": 0.1003655041296492,
+              "rad_err": 2.1649348980190553e-14,
+              "retarded_slope_dH_dom": 0.028099336796822985,
+              "conserved_energy": 0.002810744111942127
+            },
+            {
+              "om_frame": 0.10036550413064262,
+              "rad_err": 3.064215547965432e-14,
+              "retarded_slope_dH_dom": 0.028099336860743243,
+              "conserved_energy": 0.0028107441183630117
+            },
+            {
+              "om_frame": 0.7737108680475814,
+              "rad_err": 3.3306690738754696e-16,
+              "retarded_slope_dH_dom": 31.8951637035092,
+              "conserved_energy": 20.039904130520963
+            },
+            {
+              "om_frame": 0.7906732018893937,
+              "rad_err": 8.881784197001252e-16,
+              "retarded_slope_dH_dom": 49.029110058216034,
+              "conserved_energy": 31.17788636607825
+            },
+            {
+              "om_frame": 0.7907076878613702,
+              "rad_err": 1.887379141862766e-15,
+              "retarded_slope_dH_dom": 42.1241873604917,
+              "conserved_energy": 26.787642512992555
+            },
+            {
+              "om_frame": 0.7907076878613717,
+              "rad_err": 3.3306690738754696e-16,
+              "retarded_slope_dH_dom": 42.12418736049967,
+              "conserved_energy": 26.787642512997664
+            },
+            {
+              "om_frame": 0.8299070950708388,
+              "rad_err": 1.7763568394002505e-15,
+              "retarded_slope_dH_dom": 61.76675989809587,
+              "conserved_energy": 40.27661866773298
+            }
+          ]
+        },
+        "Local_Comoving_TD": {
+          "n_positive_modes": 10,
+          "min_retarded_slope": 0.014795801530729683,
+          "min_conserved_energy": 0.0016268753578332496,
+          "grav5_om": [
+            0.110352797747345,
+            0.11040321989838935,
+            0.11040321989888868,
+            0.1105711984516773,
+            0.11057119845261451
+          ],
+          "opt5_om": [
+            0.7737271182905995,
+            0.7906675233481099,
+            0.7907020131613504,
+            0.7907020131613512,
+            0.8299334987166004
+          ],
+          "modes": [
+            {
+              "om_frame": 0.110352797747345,
+              "rad_err": 3.441691376337985e-14,
+              "retarded_slope_dH_dom": 0.021484675232266142,
+              "conserved_energy": 0.002361281690061569
+            },
+            {
+              "om_frame": 0.11040321989838935,
+              "rad_err": 3.6637359812630166e-14,
+              "retarded_slope_dH_dom": 0.014795801530729683,
+              "conserved_energy": 0.0016268753578332496
+            },
+            {
+              "om_frame": 0.11040321989888868,
+              "rad_err": 7.704947790898586e-14,
+              "retarded_slope_dH_dom": 0.014795801537160359,
+              "conserved_energy": 0.0016268753585457654
+            },
+            {
+              "om_frame": 0.1105711984516773,
+              "rad_err": 6.961098364399732e-14,
+              "retarded_slope_dH_dom": 0.028121211189091732,
+              "conserved_energy": 0.0030967396918007775
+            },
+            {
+              "om_frame": 0.11057119845261451,
+              "rad_err": 1.532107773982716e-14,
+              "retarded_slope_dH_dom": 0.02812121124236977,
+              "conserved_energy": 0.003096739697695754
+            },
+            {
+              "om_frame": 0.7737271182905995,
+              "rad_err": 3.219646771412954e-15,
+              "retarded_slope_dH_dom": 31.888571388504854,
+              "conserved_energy": 20.035999868258664
+            },
+            {
+              "om_frame": 0.7906675233481099,
+              "rad_err": 8.881784197001252e-16,
+              "retarded_slope_dH_dom": 49.02990417388345,
+              "conserved_energy": 31.17826958999585
+            },
+            {
+              "om_frame": 0.7907020131613504,
+              "rad_err": 4.440892098500626e-16,
+              "retarded_slope_dH_dom": 42.115429852983226,
+              "conserved_energy": 26.781968926366087
+            },
+            {
+              "om_frame": 0.7907020131613512,
+              "rad_err": 8.881784197001252e-16,
+              "retarded_slope_dH_dom": 42.11542985296954,
+              "conserved_energy": 26.781968926357393
+            },
+            {
+              "om_frame": 0.8299334987166004,
+              "rad_err": 6.661338147750939e-16,
+              "retarded_slope_dH_dom": 61.763043753702874,
+              "conserved_energy": 40.27482617006365
+            }
+          ]
+        }
+      },
+      "nonlinear_bent_flat_5d_embedding": {
+        "corrugation_A0": 0.05,
+        "max_abs_onesided_boost_K": 0.01398758412554743,
+        "max_abs_deficit_D": 4.440892098500626e-15,
+        "max_abs_fan_defect_df": 2.6645352591003757e-15,
+        "S_regge": -1.1919238739631915e-13,
+        "S_fan": 6.53855858324462e-29
+      },
+      "sampled_uv_phase_speed_ratios": {
+        "scope_note": "Sampled minimum phase speed ratio min(om/|k|) over all 10 branches on the 1,007 tested reciprocal-lattice representatives (depends on representative choice and does not by itself establish directional source-overlap emission).",
+        "local_comoving_min_phase_ratio_by_set": {
+          "torus_4_255": 0.07282217272075872,
+          "torus_5_624": 0.08876810657193297,
+          "rand_128": 0.08690900579283882
+        },
+        "cartesian_nonlocal_min_phase_ratio_by_set": {
+          "torus_4_255": 0.0728221727207588,
+          "torus_5_624": 0.09013416492051315,
+          "rand_128": 0.08826831454764245
+        },
+        "min_phase_ratio_local_1007pts": 0.07282217272075872,
+        "min_phase_ratio_cartesian_1007pts": 0.0728221727207588,
+        "cartesian_max_imag_x": 1.0065277891950274e-14,
+        "cartesian_n_out_of_band": 0,
+        "worst_cart_k_and_om": [
+          10.882796185405308,
+          0.7925088634984003
+        ],
+        "lattice_drift_speed": 0.40824829046386296
+      }
+    },
+    "S20N-G3": {
+      "gate": "S20N-G3",
+      "pass": true,
+      "slab_above_below_symmetry_errs": {
+        "axis_0p1": 7.138757369821234e-14,
+        "diag_0p08": 6.62225351358564e-14,
+        "drift_pole": 1.9051095809661858e-15
+      },
+      "slab_above_below_symmetry_err": 7.138757369821234e-14,
+      "unreduced_62x62_mirror_checks": {
+        "IR_axis_static_Z1": {
+          "herm_rel": 1.3507744299302173e-16,
+          "ward10_rel": 3.066308201208987e-18,
+          "sv10_gauge_null": 1.1025383573340464e-14,
+          "sv11_physical_gap": 5.3773410424596105e-05
+        },
+        "IR_axis_dyn_Zexp0p3j": {
+          "herm_rel": 1.773842579734345e-16,
+          "ward10_rel": 3.049589769528712e-18,
+          "sv10_gauge_null": 2.9952504073441158e-15,
+          "sv11_physical_gap": 6.0767907338309225e-05
+        },
+        "drift_pole_static_Z1": {
+          "herm_rel": 1.1830737314990858e-16,
+          "ward10_rel": 5.157403115493978e-17,
+          "sv10_gauge_null": 2.0078667543914266e-14,
+          "sv11_physical_gap": 0.03364185604416627
+        },
+        "drift_pole_dyn_Zexp0p5j": {
+          "herm_rel": 1.214707222321761e-16,
+          "ward10_rel": 5.046886695875493e-17,
+          "sv10_gauge_null": 2.142973943167919e-14,
+          "sv11_physical_gap": 0.03300623387488277
+        }
+      },
+      "ir_graviton_speeds": {
+        "axis_0p1": {
+          "max_imag_s": 7.669013019978482e-14,
+          "five_tt_speeds": [
+            1.0014709212347845,
+            1.001974279255033,
+            1.001974279260653,
+            1.0036547960946016,
+            1.0036547961045241
+          ],
+          "five_optical_oms": [
+            0.7737108074583607,
+            0.7906732219000961,
+            0.7907077078613044,
+            0.7907077078613045,
+            0.8299070151991407
+          ]
+        },
+        "diag_0p08": {
+          "max_imag_s": 6.379182850430834e-14,
+          "five_tt_speeds": [
+            1.0025856229805858,
+            1.00279757510731,
+            1.002811580330714,
+            1.004184662087616,
+            1.0043612104321766
+          ],
+          "five_optical_oms": [
+            0.7737123761120902,
+            0.7906824213314788,
+            0.7906951320009941,
+            0.7907170802344277,
+            0.8299038002542316
+          ]
+        }
+      },
+      "bz_scan_and_static_invertibility": {
+        "torus_4_255": {
+          "n_modes": 255,
+          "n_unstable": 0,
+          "max_imag_s": 1.1355656190484646e-14,
+          "max_real_s": 0.9422066750575114,
+          "min_static_eig_abs": 0.4174880325406637
+        },
+        "torus_5_624": {
+          "n_modes": 624,
+          "n_unstable": 0,
+          "max_imag_s": 1.641280813989877e-14,
+          "max_real_s": 1.1782171761486118,
+          "min_static_eig_abs": 0.14329741090138268
+        },
+        "rand_128": {
+          "n_modes": 128,
+          "n_unstable": 1,
+          "max_imag_s": 0.004890349193521512,
+          "max_real_s": 1.0478212069684285,
+          "min_static_eig_abs": 0.07998796469684281
+        }
+      },
+      "off_symmetry_floquet_instability": {
+        "q_covector": [
+          -0.43091218838557266,
+          0.7917597687700977,
+          -0.8755157888454015,
+          0.0800430345377503
+        ],
+        "max_imag_s": 0.004890349193521512,
+        "max_abs_Z_growth_per_2step": 1.005449876900686,
+        "unstable_Z_real_imag": [
+          -0.6225606263784286,
+          0.7895237307661521
+        ],
+        "unstable_folded_freq_om": 0.7914300291299591,
+        "min_ev_A_folded": -0.1534407099516839,
+        "note": "Complex unstable multiplier pair in the 2-layer alternating transfer matrix at folded frequency inside the optical range (~0.79, below Nyquist 1.1107); exact collision/Krein branch continuation left open."
+      }
+    },
+    "S20N-G4": {
+      "gate": "S20N-G4",
+      "pass": true,
+      "must_fail_controls": {
+        "C1_s19n_instantaneous_fan_realtime_runaway_blowup": {
+          "pass": true,
+          "unmodified_eigenmode_step5_blowup": 495241483876.2378,
+          "unmodified_matched_x0_x0_step5_norm": 2258750725.3210754,
+          "td_fan_matched_x0_x0_50step_max_norm": 1.161924233942201
+        },
+        "C2_single_layer_local_cartesian_static_pole_vs_mirror": {
+          "pass": true,
+          "single_layer_sv6_at_pole": 1.3118857990032792e-14,
+          "mirror_62x62_sv11_at_same_k": 0.03364185604416627
+        },
+        "C3_mirror_period2_floquet_instability_vs_comoving_positive_energy": {
+          "pass": true,
+          "mirror_unstable_imag_s": 0.004890349193521512,
+          "mirror_2step_growth_Z": 1.005449876900686,
+          "mirror_unstable_folded_freq": 0.7914300291299591,
+          "comoving_rand128_nonpos_energy": 0
+        },
+        "C4_single_cosine_nonzero_2q_flat_force_vs_quadrature_cancel": {
+          "pass": true,
+          "N64_scalar_sin_force": 0.0014297779487048056,
+          "N64_scalar_first_newton_strain": 0.1655628921344857,
+          "N64_quadrature_pair_sum_force_norm": 2.308728194106668e-13
+        }
+      }
+    }
+  },
+  "physics_verdict": {
+    "direct_s19n_instantaneous_fan_realtime": "REJECTED_FIVE_RUNAWAY_MODES_Z_218_TO_1944",
+    "local_single_layer_time_difference_fan": "SURVIVES_POSITIVE_ENERGY_1007_BZ_MODES_CART_STATIC_5D_EH_GAMMA5_0P50003_POSITIVE_RESIDUES_TESTED_BENT_FLAT_EXACT",
+    "drift_static_pole_interpretation": "OPTICAL_BAND_CROSSING_COMOVING_FREQ_0P774_LOW_UV_PHASE_RATIOS_0P0728C_LOCAL_AND_CART_ON_1007_SAMPLED_BZ",
+    "two_layer_mirror_alternating_slicing": "ELIMINATES_CARTESIAN_STATIC_POLE_BUT_HAS_OFF_SYMMETRY_UNSTABLE_MULTIPLIER_1_OF_128_FOLDED_FREQ_0P79",
+    "curved_62x62_clamped_instantaneous_star": "WELL_CONDITIONED_O_EPS2_LIFTING_SIGN_FLIPS_TO_NEG_5P698_AT_KAP_NEG0P5_WITHOUT_INTERLAYER_TD_COUPLING",
+    "scope_note": "Linearized flat transfer, Cartesian static 5D EH Schur complement, tested bent flat embedding, and clamped instantaneous 62x62 curved Weyl star verified. Comoving static EH, curved TD Hessian with interlayer couplings, exact mirror instability branch continuation, and nonlinear multi-harmonic single-cosine backreaction remain open."
+  }
+}

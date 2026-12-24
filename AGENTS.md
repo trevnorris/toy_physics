@@ -21,7 +21,9 @@ how you work in the repository.
 ## Project research priority
 
 At natural research milestones, ask whether a new result supplies an independent input or a decisive test for
-Newtonian (0PN) free fall of two draining mouths. The user considers a derivation from the model worth a paper.
+Newtonian (0PN) / 1PN 3+1D $1/r^2$ free fall and cross-sector (gravity + EM + chiral matter) coexistence of two
+conserved brane-trapped excitations on the warped slab (updating the earlier hydrodynamic "draining mouths"
+terminology retired on 24 December 2026). The user considers a derivation from the model worth a paper.
 Flag a concrete connection when one appears, and keep working in the agreed sector when the gravity input is still open.
 
 ### Standing direction for the common-medium research
@@ -35,7 +37,7 @@ map. Preserve paused runs; a candidate in the map does not by itself authorize l
 
 The user authorizes Codex to pursue the [joint requirements](research/pde_ledger_v3/SUBSTRATE_REQUIREMENTS.md#joint-requirements-for-one-brane-and-bulk-medium) for light, 0PN gravity, electric charge, magnetism and gravitomagnetism. The aim is to find which physically plausible laws can coexist in one medium and what each would predict.
 
-The observable forces are behaviors we want to explain. Use what we know about them to constrain lower-level laws for the same material in its brane and bulk states. When the written equations allow several different outcomes, identify the material property or local interaction that could distinguish them. State each new law as a hypothesis, give an independent way to test it, and derive what an observer would measure. Assigning a mouth the desired charge or acceleration as input leaves its origin open. [Project memory](memory/topics/foundations.md#how-we-use-the-force-requirements)
+The observable forces are behaviors we want to explain. Use what we know about them to constrain lower-level laws for the same material in its brane and bulk states. When the written equations allow several different outcomes, identify the material property or local interaction that could distinguish them. State each new law as a hypothesis, give an independent way to test it, and derive what an observer would measure. Assigning a defect or brane-trapped excitation the desired charge or acceleration as input leaves its origin open. [Project memory](memory/topics/foundations.md#how-we-use-the-force-requirements)
 
 1. Start from the existing results. State the assumption you are adding, why the medium might behave that way, and an outcome that would rule it out. You may introduce a material law, coupling or parameter. Identify what would fix each new parameter independently.
 2. Run a test that distinguishes the hypothesis from a plausible alternative. Use the same parameters across the preparations being compared. Check the prediction against the other sectors' requirements, and record which conclusions depend on the new assumption.

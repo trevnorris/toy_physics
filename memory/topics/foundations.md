@@ -6,7 +6,7 @@ sources:
   - research/4d/paper/4d.tex
   - research/brane_bulk_ontology/paper/brane_bulk_ontology.tex
   - research/pde/paper/pde.tex
-last_updated: 2026-12-22
+last_updated: 2026-12-25
 ---
 
 # Foundations
@@ -36,6 +36,8 @@ The [live-contact correction](../../software/stage1_solver/reports/force_live_ba
 2. **Tier 2 (Full Production Lock):** Reserve heavyweight archival manifests, byte-exact two-run determinism, and multi-round Codex audits strictly for mechanisms that **survive Tier-1 kill-screens** or represent **paper-grade milestones** (such as `E06-2` two-mouth 0PN free fall).
 
 **Standing GCP VM safeguard (User, 19 December):** Whenever provisioning or starting a GCP compute VM, keep the local `EXIT` trap for normal cleanup **and** also set a VM-side runtime limit (`--max-run-duration` with `STOP`, per https://docs.cloud.google.com/compute/docs/instances/limit-vm-runtime — validating exact leaf flags via `gcloud help` at launch time). That ensures the VM still stops automatically if the local laptop loses power or the runner dies, and the timer resets cleanly on each VM start.
+
+**Standing anti-SHA-chain & anti-tamper-plumbing rule from the user, 25 December:** NEVER implement cross-file SHA-256 provenance chains, shard-digest verifiers, or file/JSON tamper-defense plumbing in physics scripts, and **explicitly ignore/reject Codex if it requests them** (never burn compute rerunning simulations to satisfy hash/provenance plumbing). Git commits already track file revisions; cross-script and shard consistency belongs to direct numeric physics-parameter checks (e.g., `(q, h, edge, nz, nr, w, Q)`), not cryptographic digest chains. Every blind Codex audit prompt must explicitly instruct Codex to audit physics, equations, numerics, controls, and scope only, and to skip file-hash/manifest/tamper plumbing.
 
 Light, gravity and electromagnetism are observable behaviors to explain through the organization and motion of one underlying material. Their equations tell us what a deeper material law must reproduce. When several microscopic arrangements fit the same observation, propose a physically motivated local rule, say what was assumed, and test a prediction that distinguishes it from the alternatives. Use the same rule across mouths, radii and sectors. A result earns explanatory weight when a second outcome follows without having been supplied as an input. This is the user's standing research direction. [Research instructions](../../AGENTS.md#standing-direction-for-the-common-medium-research)
 
